@@ -1,0 +1,46 @@
+TÍTULO
+Bitcoin por dentro: hashes, firmas, UTXO, minería y Lightning | Cripto desde cero
+
+DESCRIPCIÓN
+🪙 BITCOIN POR DENTRO — El modo técnico: qué pasa de verdad en cada transacción y en cada bloque.
+
+Segunda parte de la serie sobre Bitcoin. Todos los hashes que ves en pantalla son reales, y minamos un bloque de juguete para que veas la búsqueda del nonce. Si no viste la primera parte, conviene empezar por ahí.
+
+⏱️ CAPÍTULOS
+00:00 Introducción
+00:37 El hash: la huella digital
+01:46 Claves y firmas: qué es tuyo y por qué
+03:48 Transacciones: no hay saldos, hay billetes
+05:55 Del mempool al bloque
+07:53 Minería: la búsqueda del nonce
+10:09 Consenso: la cadena con más trabajo
+11:45 La matemática de la emisión
+13:06 Cómo se actualiza una red sin dueño
+14:53 Lightning y lo que vive encima
+16:48 Los desafíos abiertos
+17:52 Lo que te llevás
+
+📖 GLOSARIO
+• Hash: huella digital de tamaño fijo, imposible de revertir en la práctica.
+• UTXO: salida no gastada, cada "billete" que forma tu saldo.
+• Nonce: el número que los mineros cambian en cada intento.
+• Merkle: árbol de hashes que resume todas las transacciones de un bloque.
+• Soft fork: cambio de reglas compatible con los nodos viejos.
+• HTLC: contrato con candado de hash y de tiempo, base de Lightning.
+
+⚠️ OJO CON
+Nadie legítimo te pide tu frase semilla. Ninguna herramienta "técnica" ni soporte la necesita. Nunca.
+
+🎓 SIGUIENTE VIDEO: Ethereum: la computadora mundial
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo con otro nerd.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Bitcoin #Blockchain #Criptografia #CriptoDesdeCero #Lightning
+
+TAGS
+bitcoin técnico, cómo funciona la minería de bitcoin, sha-256, qué es un hash, utxo, árbol de merkle, nonce, lightning network, segwit, taproot, ataque del 51, bitcoin explicado en español, cripto desde cero

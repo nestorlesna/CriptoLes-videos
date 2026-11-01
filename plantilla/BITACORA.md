@@ -45,9 +45,11 @@ Problemas encontrados al generar videos, cómo se resolvieron y qué conviene ha
 | 10-22 | (voz) | Palabras nuevas: whitepaper, Satoshis, halving, altcoin, Stablecoin, ether, pendrive, shopping, CBU | agregadas a `pronunciacion.json`, **pendiente que el dueño las escuche**. En Windows `Halving.wav` pisa a `halving.wav` (mismo nombre sin mayúsculas): da igual, suenan igual |
 | 10-18 | descripcion_inicial | Video de presentación del canal, más largo que los temas | 14 escenas → ~92 s sin problemas de layout; va primero en `temas.csv` (nivel "Bienvenida") y su cierre apunta a ¿Qué es el dinero? |
 | 10-31 | 34-59 | Segunda tanda (26 videos de la charla, ver `PLAN-NUEVOS-VIDEOS.md`) | Voz: la "r" suave antes de consonante se perdía (servidor, participar…). Prueba A/B de oído: partir la palabra tras la r ("ser vidor") mejora; "ll"→"y" no hace falta. Regla automática en `vozText` (palabras de 5+ letras, excluye rr/rl/rh). Cierres con título entre ¿? no llevan punto extra. Lanzar `make-video` en paralelo pisa `hyperframes init`: correr de a uno |
+| 11-01 | largos | Serie de videos largos 16:9 (`PLAN-REDES.md`) | Plantilla aparte en `plantilla/largos/` para no tocar los Shorts: voz por oración, un proyecto por capítulo, audio armado aparte. `phonemize` de Piper deja revisar cómo lee números sin escuchar: años, miles y decimales salen bien. 272 oraciones ≈ 9 min de voz |
+| 11-01 | largos | Con `cue` en oraciones largas, 31 escenas quedaban con el escenario vacío entre 4 y 14 s: el contact sheet no lo muestra porque captura el final de cada escena | `MAX_VACIO`: el primer elemento entra como mucho a los 2 s, el resto sigue atado a su cue |
+| 11-01 | largos | Un `cat` suelto en un comando en segundo plano quedó esperando stdin y frenó el render sin avisar | correr los procesos largos con `< /dev/null` y confirmar que arrancaron (que exista el log) |
 
 ## Pendientes / ideas
 
 - Palabras nuevas en inglés: sumarlas a `pronunciacion.json` y pasarle el audio de `--pronunciacion <palabra>` al dueño antes de renderizar.
-- Versión 16:9: tokens listos, falta el layout (texto a la izquierda, visual a la derecha).
 - Kind posible a futuro: "números" (un dato verificable grande, ej. 21.000.000) y "línea de tiempo" (2008 → 2009 → hoy).

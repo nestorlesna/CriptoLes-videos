@@ -1,0 +1,490 @@
+{
+  "slug": "bitcoin-2-tecnico",
+  "titulo": "Bitcoin por dentro: el modo técnico",
+  "red": "Bitcoin",
+  "parte": "Parte 2 de 2",
+  "color": "#F7931A",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Ethereum: la computadora mundial",
+  "miniatura": { "ticker": "₿", "titulo": ["Bitcoin", "**por dentro**"], "sello": "Modo técnico" },
+  "youtube": {
+    "titulo": "Bitcoin por dentro: hashes, firmas, UTXO, minería y Lightning | Cripto desde cero",
+    "descripcion": "🪙 BITCOIN POR DENTRO — El modo técnico: qué pasa de verdad en cada transacción y en cada bloque.\n\nSegunda parte de la serie sobre Bitcoin. Todos los hashes que ves en pantalla son reales, y minamos un bloque de juguete para que veas la búsqueda del nonce. Si no viste la primera parte, conviene empezar por ahí.\n\n⏱️ CAPÍTULOS\n{{CAPITULOS}}\n\n📖 GLOSARIO\n• Hash: huella digital de tamaño fijo, imposible de revertir en la práctica.\n• UTXO: salida no gastada, cada \"billete\" que forma tu saldo.\n• Nonce: el número que los mineros cambian en cada intento.\n• Merkle: árbol de hashes que resume todas las transacciones de un bloque.\n• Soft fork: cambio de reglas compatible con los nodos viejos.\n• HTLC: contrato con candado de hash y de tiempo, base de Lightning.\n\n⚠️ OJO CON\nNadie legítimo te pide tu frase semilla. Ninguna herramienta \"técnica\" ni soporte la necesita. Nunca.\n\n🎓 SIGUIENTE VIDEO: {{SIGUIENTE}}\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con otro nerd.\n\n{{DESLINDE}}\n\n#Bitcoin #Blockchain #Criptografia #CriptoDesdeCero #Lightning",
+    "tags": ["bitcoin técnico", "cómo funciona la minería de bitcoin", "sha-256", "qué es un hash", "utxo", "árbol de merkle", "nonce", "lightning network", "segwit", "taproot", "ataque del 51", "bitcoin explicado en español", "cripto desde cero"]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "nerd": true,
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 1 · MODO TÉCNICO",
+        "titulo": ["Bitcoin", "**por dentro**"],
+        "sub": "Lo que pasa de verdad en cada transacción y en cada bloque",
+        "ticker": "₿",
+        "vo": "En el video anterior contamos la historia de Bitcoin y explicamos la mecánica con analogías. Hoy sacamos las analogías y abrimos la máquina. Este es el video para los curiosos, para quienes escucharon la palabra hash mil veces y quieren saber qué es exactamente."
+      },
+      "escenas": [
+        { "kind": "capas", "head": "El mapa del video",
+          "capas": [
+            { "titulo": "Lightning y lo que se construye encima", "icono": "rayo", "cue": "encima" },
+            { "titulo": "Consenso: minería y cadena con más trabajo", "icono": "pico", "cue": "consenso" },
+            { "titulo": "Bloques: cabecera y árbol de Merkle", "icono": "bloque", "cue": "bloques" },
+            { "titulo": "Transacciones: UTXO y Script", "icono": "intercambio", "cue": "transacciones" },
+            { "titulo": "Criptografía: hashes y firmas", "icono": "llave", "cue": "criptografía" }
+          ],
+          "vo": "Vamos a subir por capas, como un edificio. Abajo de todo está la criptografía: hashes y firmas digitales. Sobre eso se arman las transacciones. Las transacciones se agrupan en bloques. Los bloques compiten por el consenso. Y por encima se construyen otras cosas, como Lightning. Te aviso una cosa: todos los hashes que vas a ver son reales, calculados de verdad para este video." }
+      ]
+    },
+    {
+      "titulo": "El hash: la huella digital",
+      "sub": "La pieza que sostiene todo lo demás",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo dos. El hash: la huella digital.",
+      "escenas": [
+        { "kind": "hash", "head": "SHA-256: cualquier cosa entra, 64 caracteres salen",
+          "ejemplos": [
+            { "texto": "Hola", "cue": "Hola" },
+            { "texto": "Una frase bastante más larga que la anterior", "cue": "larga" }
+          ],
+          "vo": "Una función de hash toma cualquier dato y devuelve una huella de tamaño fijo. Bitcoin usa una llamada SHA-256, que devuelve 256 bits, que se suelen escribir como 64 caracteres hexadecimales. Acá la palabra Hola da este resultado. Y una frase más larga da otro resultado, del mismo largo. Da igual si metés una palabra o una película entera: la huella siempre mide lo mismo." },
+        { "kind": "hash", "head": "Efecto avalancha: cambia una letra, cambia todo",
+          "ejemplos": [
+            { "texto": "**H**ola", "cue": "mayúscula" },
+            { "texto": "**h**ola", "cue": "minúscula" },
+            { "texto": "Hola**!**", "cue": "signo" }
+          ],
+          "vo": "La segunda propiedad es mi favorita. Mirá: Hola con mayúscula da una huella. Con minúscula, una letra de diferencia, da otra que no se parece en nada. Si agregás un signo de exclamación, lo mismo. A esto se le llama efecto avalancha. Por eso los bloques no se pueden tocar: cualquier mínimo cambio se nota de inmediato." },
+        { "kind": "ideas", "head": "Las tres propiedades que importan", "icono": "chip",
+          "items": [
+            { "text": "Determinista", "detalle": "El mismo dato da siempre la misma huella", "cue": "siempre" },
+            { "text": "De una sola vía", "detalle": "No se puede volver de la huella al dato", "cue": "una sola vía" },
+            { "text": "Resistente a colisiones", "detalle": "En la práctica, nadie encuentra dos datos con igual huella", "cue": "colisiones" }
+          ],
+          "vo": "Las propiedades que importan son tres. Es determinista: el mismo dato da siempre la misma huella, en cualquier computadora del mundo. Es de una sola vía: a partir de la huella no se puede volver al dato, salvo probando al azar. Y es resistente a colisiones: hay más huellas posibles que átomos en la Tierra, así que en la práctica nadie encuentra dos datos distintos que den la misma. Bitcoin suele aplicarla dos veces seguidas, lo que se conoce como doble hash." }
+      ]
+    },
+    {
+      "titulo": "Claves y firmas: qué es tuyo y por qué",
+      "sub": "Curva elíptica, direcciones y frase semilla",
+      "icono": "llave",
+      "nerd": true,
+      "vo": "Capítulo tres. Claves y firmas.",
+      "escenas": [
+        { "kind": "dato", "head": "Tu clave privada es un número",
+          "datos": [ { "valor": "78 cifras", "etiqueta": "un número al azar de 256 bits: ese es todo el secreto", "cue": "78" } ],
+          "nota": { "text": "Se cuida por el azar: elegir un número fácil es regalar las monedas.", "cue": "al azar" },
+          "vo": "Una clave privada no tiene nada de misterioso: es un número de 256 bits, de unas 78 cifras en decimal. No hay ningún registro donde pedirla, ni nadie que la entregue: tu billetera la genera al azar en tu dispositivo. Y es segura porque hay tantos números posibles que encontrar uno ya usado, probando, es inviable. Eso sí: tiene que ser azar de verdad. Hubo gente que perdió monedas por usar claves creadas con una frase o con un generador malo." },
+        { "kind": "flujo", "head": "De la clave a la dirección, siempre en una dirección",
+          "nodos": [
+            { "icono": "llave", "label": "Clave privada", "detalle": "El número secreto", "cue": "privada" },
+            { "icono": "atomo", "label": "Clave pública", "detalle": "Curva elíptica secp256k1", "cue": "curva elíptica" },
+            { "icono": "chip", "label": "Hash", "detalle": "Se resume y se acorta", "cue": "se le aplican" },
+            { "icono": "mensaje", "label": "Dirección", "detalle": "Lo que compartís", "cue": "dirección" }
+          ],
+          "nota": { "text": "Cada paso es fácil hacia adelante e inviable hacia atrás.", "cue": "hacia atrás" },
+          "vo": "De la privada se deriva la clave pública, con una operación sobre una curva elíptica llamada secp256k1. Después se le aplican funciones de hash y se le da un formato, y así nace tu dirección. Cada paso es muy fácil hacia adelante e inviable hacia atrás. Por eso podés mostrarle a todo el mundo tu dirección, y nadie puede deducir tu clave." },
+        { "kind": "comparacion", "head": "Firmar sin mostrar el secreto",
+          "cols": [
+            { "titulo": "Vos firmás", "icono": "llave", "items": [
+              { "text": "Clave privada + esta transacción = firma", "cue": "con tu clave privada" },
+              { "text": "La firma solo sirve para esa transacción", "cue": "esa transacción" }
+            ] },
+            { "titulo": "El nodo verifica", "icono": "servidor", "items": [
+              { "text": "Clave pública + transacción + firma = válida o no", "cue": "clave pública" },
+              { "text": "Nunca ve tu clave privada", "cue": "nunca ve" }
+            ] }
+          ],
+          "vo": "La magia de todo esto es la firma digital. Con tu clave privada, generás una firma para un mensaje exacto, en este caso, tu transacción. Como la firma depende del contenido, si alguien le cambia el destinatario o el monto, deja de valer: cada firma sirve solo para esa transacción. Y cualquier nodo puede comprobarla usando tu clave pública, pero nunca ve la privada. Bitcoin usó desde el principio un esquema llamado ECDSA, y desde 2021 también permite firmas Schnorr." },
+        { "kind": "tabla", "head": "Las direcciones que vas a ver",
+          "cols": ["Empieza con", "Tipo", "Desde", "Para qué"],
+          "filas": [
+            { "celdas": ["1…", "Clásica", "2009", "El formato original"], "cue": "empiezan con uno" },
+            { "celdas": ["3…", "Script", "2012", "Multifirma y condiciones"], "cue": "empiezan con tres" },
+            { "celdas": ["bc1q…", "SegWit", "2017", "Comisiones más bajas"], "cue": "bc1q" },
+            { "celdas": ["bc1p…", "Taproot", "2021", "Firmas Schnorr, más privacidad"], "cue": "bc1p" }
+          ],
+          "vo": "Con los años aparecieron distintos formatos, y por el comienzo los reconocés. Las que empiezan con uno son las clásicas. Las que empiezan con tres permiten condiciones, como pedir varias firmas. Las bc1q son de SegWit, y pagan menos comisión. Y las bc1p son las de Taproot, las más nuevas. Todas conviven: podés mandar plata de un formato a otro sin problema." },
+        { "kind": "flujo", "head": "La frase semilla: muchas claves desde una sola raíz",
+          "nodos": [
+            { "icono": "semilla", "label": "12 o 24 palabras", "detalle": "De una lista de 2048", "cue": "palabras" },
+            { "icono": "llave", "label": "Semilla", "detalle": "Se convierte en un número", "cue": "se convierten" },
+            { "icono": "bloques", "label": "Árbol de claves", "detalle": "Una dirección nueva cada vez", "cue": "un árbol" }
+          ],
+          "nota": { "text": "Tu billetera no guarda monedas: guarda este secreto.", "cue": "no guarda monedas" },
+          "vo": "Y como anotar números de 78 cifras es imposible, existe la frase semilla: 12 o 24 palabras elegidas de una lista estándar de 2048. Esas palabras se convierten en un número raíz, y de ahí sale un árbol de claves, todas calculadas de forma determinista. Por eso, con las mismas palabras, en cualquier otra billetera compatible, recuperás todo. Y por eso tu billetera no guarda monedas: lo único que guarda es este secreto." }
+      ]
+    },
+    {
+      "titulo": "Transacciones: no hay saldos, hay billetes",
+      "sub": "El modelo UTXO y el lenguaje Script",
+      "icono": "intercambio",
+      "nerd": true,
+      "vo": "Capítulo cuatro. Transacciones: no hay saldos, hay billetes.",
+      "escenas": [
+        { "kind": "comparacion", "head": "En Bitcoin no existe tu saldo",
+          "cols": [
+            { "titulo": "Banco: modelo de cuentas", "icono": "banco", "items": [
+              { "text": "Una fila por cliente, con su saldo", "cue": "fila" },
+              { "text": "Se resta y se suma", "cue": "resta" }
+            ] },
+            { "titulo": "Bitcoin: modelo UTXO", "icono": "billetes", "items": [
+              { "text": "Pedazos de bitcoin sin gastar", "cue": "sin gastar" },
+              { "text": "Tu saldo es la suma que hace tu billetera", "cue": "suma que hace" }
+            ] }
+          ],
+          "vo": "Acá viene algo que sorprende hasta a gente que usa Bitcoin desde hace años: en la cadena no existe tu saldo. En un banco hay una fila por cliente, y se resta y se suma. En Bitcoin hay pedazos de bitcoin sin gastar, cada uno bloqueado a una dirección. Se los llama UTXO, que es la sigla en inglés de salida de transacción no gastada. Lo que ves como saldo es la suma que hace tu billetera de todos tus pedazos." },
+        { "kind": "utxo", "head": "Una transacción real: querés mandar 0,3",
+          "entradas": [ { "monto": "0,5 BTC", "label": "Un UTXO que recibiste antes", "cue": "un billete de" } ],
+          "caja": { "cue": "se gasta entero" },
+          "cajaTexto": "Transacción firmada",
+          "salidas": [
+            { "monto": "0,3 BTC", "label": "Para el destinatario", "cue": "al destinatario" },
+            { "monto": "0,1999 BTC", "label": "Tu vuelto: va a una dirección tuya", "tipo": "vuelto", "cue": "vuelto" },
+            { "monto": "0,0001 BTC", "label": "Comisión: es lo que falta", "tipo": "comision", "cue": "comisión" }
+          ],
+          "vo": "Funciona igual que los billetes. Supongamos que querés pagar 0,3 y lo que tenés es un billete de 0,5. Ese billete no se puede partir: se gasta entero. La transacción lo consume y crea billetes nuevos: uno de 0,3 al destinatario, y otro por el resto, que es tu vuelto, a una dirección tuya. ¿Y la comisión? Ni siquiera se escribe en ningún lado: es lo que falta entre lo que entra y lo que sale, y se la lleva el minero que incluya la transacción." },
+        { "kind": "ideas", "head": "Lo que implica este modelo", "icono": "lupa",
+          "items": [
+            { "text": "El doble gasto se ve fácil", "detalle": "Un UTXO se gasta una vez: al segundo intento, no existe", "cue": "doble gasto" },
+            { "text": "Se verifica en paralelo", "detalle": "Cada UTXO es independiente", "cue": "en paralelo" },
+            { "text": "La comisión depende del tamaño en bytes", "detalle": "Muchos billetes chicos: transacción más cara", "cue": "tamaño" }
+          ],
+          "vo": "Este modelo tiene consecuencias interesantes. Detectar el doble gasto es trivial: cada nodo mantiene la lista de billetes sin gastar, y si querés gastar uno que no está, te rechaza. Se puede verificar en paralelo, porque cada billete es independiente. Y la comisión no depende de cuánta plata movés, sino del tamaño en bytes. Podés mover una fortuna por una comisión mínima, y puede salirte carísimo mandar poca plata si la armás con cien billetes chiquitos." },
+        { "kind": "codigo", "head": "Script: el mini lenguaje de Bitcoin",
+          "titulo": "Candado de un pago clásico",
+          "lineas": [
+            { "text": "# Lo que pone quien gasta:", "tono": "dim", "cue": "dos partes" },
+            { "text": "<firma> <clave pública>", "tono": "ok", "cue": "tu firma" },
+            { "text": " ", "at": 0 },
+            { "text": "# El candado que ya estaba en la moneda:", "tono": "dim", "cue": "candado" },
+            { "text": "OP_DUP OP_HASH160 <hash de la clave>", "cue": "duplica" },
+            { "text": "OP_EQUALVERIFY OP_CHECKSIG", "cue": "verifica la firma" }
+          ],
+          "vo": "Pero estos billetes no están atados a una dirección, en realidad, sino a un pequeño programa. Bitcoin tiene un lenguaje llamado Script, y cada gasto tiene dos partes. Vos ponés tu firma y tu clave pública. Y la moneda trae un candado escrito en Script. El nodo junta ambos y los ejecuta: duplica tu clave, le aplica un hash, comprueba que coincida con el candado, y al final verifica la firma. Si el resultado da verdadero, se puede gastar." },
+        { "kind": "comparacion", "head": "Limitado, y a propósito",
+          "cols": [
+            { "titulo": "Lo que permite", "marca": "si", "tono": "si", "items": [
+              { "text": "**Multifirma:** dos de tres firmas", "cue": "dos de tres" },
+              { "text": "**Bloqueo por tiempo:** no se gasta hasta tal fecha", "cue": "fecha" },
+              { "text": "**Candados de hash:** la base de Lightning", "cue": "secreto" }
+            ] },
+            { "titulo": "Lo que no permite", "marca": "no", "tono": "no", "items": [
+              { "text": "Bucles: ningún programa queda colgado", "cue": "bucles" },
+              { "text": "Aplicaciones complejas con estado", "cue": "aplicaciones" }
+            ] }
+          ],
+          "vo": "Script permite cosas muy útiles: un ahorro que exige dos de tres firmas, un pago que no se puede gastar hasta cierta fecha, o un pago que se libera si alguien revela un secreto. Pero está limitado a propósito: no tiene bucles, así que ningún programa puede quedar corriendo para siempre y colgar a la red. Por eso no se pueden hacer aplicaciones complejas directamente en la capa base. Esa limitación es, justamente, lo que motivó la creación de Ethereum, el tema de nuestro próximo video." }
+      ]
+    },
+    {
+      "titulo": "Del mempool al bloque",
+      "sub": "Cabecera de 80 bytes y árbol de Merkle",
+      "icono": "bloque",
+      "nerd": true,
+      "vo": "Capítulo cinco. Del mempool al bloque.",
+      "escenas": [
+        { "kind": "red", "head": "El mempool: la sala de espera",
+          "nodos": 24, "semilla": 37, "origen": 3,
+          "aparece": { "at": 0.2 },
+          "onda": { "cue": "de nodo en nodo" },
+          "notas": [
+            { "text": "Cada nodo tiene su propio mempool", "cue": "propia" },
+            { "text": "No hay un único mempool global", "cue": "global" },
+            { "text": "El minero elige: más comisión por byte, primero", "cue": "por byte" }
+          ],
+          "vo": "Cuando emitís una transacción, viaja de nodo en nodo, y cada uno la guarda en su memoria, en lo que se llama mempool, la sala de espera. Cada nodo tiene su propia lista, no hay un mempool global único. Los mineros eligen de ahí, y como quieren cobrar lo máximo, van tomando primero las que pagan más comisión por byte. Si la red está congestionada, se arma una verdadera subasta por entrar al próximo bloque." },
+        { "kind": "header", "head": "La cabecera: 80 bytes que resumen todo",
+          "campos": [
+            { "nombre": "Versión", "bytes": 4, "detalle": "Qué reglas sigue y qué señales da", "cue": "versión" },
+            { "nombre": "Hash anterior", "bytes": 32, "detalle": "El eslabón con el bloque previo", "cue": "bloque anterior" },
+            { "nombre": "Raíz de Merkle", "bytes": 32, "detalle": "Resume todas las transacciones", "cue": "raíz" },
+            { "nombre": "Hora", "bytes": 4, "detalle": "Cuándo se armó, aproximadamente", "cue": "hora" },
+            { "nombre": "Dificultad", "bytes": 4, "detalle": "El objetivo a alcanzar, comprimido", "cue": "dificultad" },
+            { "nombre": "Nonce", "bytes": 4, "detalle": "El número que se va probando", "cue": "nonce" }
+          ],
+          "vo": "Un bloque tiene dos partes: la lista de transacciones y una cabecera de apenas 80 bytes. Y esa cabecera tiene seis campos. La versión. El hash del bloque anterior, que es el eslabón de la cadena. La raíz de Merkle, que resume todas las transacciones. La hora. La dificultad, en formato comprimido. Y el nonce, el número que los mineros van cambiando. Lo importante: el hash del bloque se calcula solo sobre estos 80 bytes." },
+        { "kind": "arbol", "head": "El árbol de Merkle: todo cabe en una huella",
+          "cues": { "hojas": "cada transacción", "pares": "de a pares", "raiz": "una sola" },
+          "vo": "¿Y cómo pueden 32 bytes representar miles de transacciones? Con un árbol de Merkle. Se calcula el hash de cada transacción. Después se agrupan de a pares, se juntan y se les calcula otro hash. Y se repite, nivel por nivel, hasta que queda una sola huella: la raíz. Si alguien toca cualquier transacción, por mínimo que sea, cambia su hash, cambia el de su par, y termina cambiando la raíz." },
+        { "kind": "arbol", "head": "Probar una transacción sin bajar toda la cadena",
+          "cues": { "hojas": "truco", "pares": "truco", "raiz": "truco" },
+          "camino": { "cue": "alcanza con" },
+          "vo": "Y ese árbol tiene un truco muy útil. Supongamos que querés comprobar que la transacción C está en este bloque. Alcanza con pedir apenas estas huellas de abajo hacia arriba, y comparar el resultado con la raíz que está en la cabecera. En un bloque de miles de transacciones, son apenas una docena de hashes. Esto lo describía el documento original, y hace posible que una billetera de celular verifique pagos sin tener que guardar cientos de gigabytes." },
+        { "kind": "dato", "head": "¿De qué tamaño es un bloque?",
+          "datos": [ { "valor": "4 millones", "etiqueta": "de unidades de peso, el límite desde SegWit", "cue": "4 millones" }, { "valor": "≈7 tx/s", "etiqueta": "el techo aproximado de la capa base", "cue": "siete" } ],
+          "nota": { "text": "Cuanto más chico el bloque, más fácil correr un nodo. Esa es la decisión de diseño.", "cue": "decisión" },
+          "vo": "Hoy el límite no se mide directo en bytes sino en unidades de peso, con un máximo de 4 millones por bloque. En la práctica, los bloques suelen pesar entre uno y dos megabytes, según el tipo de transacción. Eso da un techo de unas siete transacciones por segundo. Parece poquísimo, y lo es. Pero fue una decisión de diseño: si los bloques son pequeños, cualquiera puede validar toda la cadena con una computadora normal." }
+      ]
+    },
+    {
+      "titulo": "Minería: la búsqueda del nonce",
+      "sub": "Vamos a minar un bloque de verdad",
+      "icono": "pico",
+      "nerd": true,
+      "vo": "Capítulo seis. Minería: la búsqueda del nonce.",
+      "escenas": [
+        { "kind": "minado", "head": "Minemos un bloque, ahora sí en serio",
+          "texto": "Ana paga a Beto", "ceros": 4,
+          "objetivo": { "cue": "regla" },
+          "intentos": { "cue": "probamos" },
+          "ganador": { "cue": "ahí está" },
+          "vo": "Vamos a minar uno de verdad. Nuestros datos dicen: Ana paga a Beto. Y la regla es que la huella tiene que empezar con cuatro ceros. Como el hash no se puede predecir, no queda otra que probar. Le agregamos un número, el nonce, y calculamos. Probamos con cero, con uno, con dos, y va fallando. El contador corre y corre, y ahí está: encontramos un número que produce una huella con cuatro ceros adelante. Cualquiera puede comprobar en un instante que es correcto, pero encontrarlo requirió más de cien mil intentos. Esa asimetría es la prueba de trabajo." },
+        { "kind": "dato", "head": "Cada cero extra: 16 veces más difícil",
+          "datos": [ { "valor": "4 ceros", "etiqueta": "unos 65 mil intentos: una fracción de segundo", "cue": "cuatro ceros" }, { "valor": "≈20 ceros", "etiqueta": "lo que exige la red real, aproximadamente", "cue": "veinte" } ],
+          "nota": { "text": "Orden de magnitud: la red prueba cerca de mil trillones de hashes por segundo.", "cue": "mil trillones" },
+          "vo": "Nuestro ejemplo, con cuatro ceros, requiere en promedio unos 65 mil intentos, lo resuelve una laptop en una fracción de segundo. Pero cada cero más multiplica el trabajo por 16. Y en la red real, los hashes ganadores empiezan con cerca de veinte ceros. Para llegar a eso, el conjunto de mineros prueba, como orden de magnitud, mil trillones de hashes por segundo. En rigor no se cuentan ceros: la regla es que el hash, leído como número, sea menor a un objetivo." },
+        { "kind": "flujo", "head": "Ajuste de dificultad",
+          "nodos": [
+            { "icono": "reloj", "label": "Pasan 2016 bloques", "detalle": "Deberían ser dos semanas", "cue": "2016" },
+            { "icono": "lupa", "label": "Se compara el tiempo", "detalle": "Tiempo real contra esperado", "cue": "compara" },
+            { "icono": "balanza", "label": "Se corrige el objetivo", "detalle": "Máximo: 4 veces, de una", "cue": "corrige" }
+          ],
+          "nota": { "text": "Lo calcula cada nodo solo, con la misma cuenta. Nadie da la orden.", "cue": "por su cuenta" },
+          "vo": "Y ese objetivo se recalcula cada 2016 bloques. Cada nodo, por su cuenta, compara cuánto se tardó con las dos semanas esperadas, y corrige el objetivo en la misma proporción, con un tope de cuatro veces por ajuste. Un dato para nerds de verdad: el código original mide 2015 intervalos en vez de 2016, un pequeño error que se volvió parte de las reglas, porque cambiarlo requeriría cambiar el consenso." },
+        { "kind": "ideas", "head": "De la laptop a la industria", "icono": "fabrica",
+          "items": [
+            { "text": "**2009:** procesador de una computadora común", "cue": "procesador" },
+            { "text": "**2010:** placas de video", "cue": "placas de video" },
+            { "text": "**2013:** chips ASIC: solo calculan este hash", "cue": "ASIC" },
+            { "text": "**Hoy:** pools que reparten el premio", "cue": "pools" }
+          ],
+          "vo": "Al principio se minaba con el procesador de una computadora común. Pronto la gente descubrió que las placas de video eran mucho más rápidas. Y desde 2013 hay chips ASIC, diseñados exclusivamente para calcular este único hash, y contra los que nada más puede competir. Como ganar en solitario se volvió una lotería imposible, los mineros se agrupan en pools, que combinan potencia y reparten el premio. Unos pocos pools concentran gran parte de los bloques, aunque los mineros individuales pueden cambiar de pool si algo no les gusta." },
+        { "kind": "ideas", "head": "Detalles finos para nerds", "icono": "lupa",
+          "items": [
+            { "text": "El nonce solo tiene **32 bits**: un chip lo agota en menos de un segundo", "cue": "32 bits" },
+            { "text": "Por eso se cambia la transacción del premio, y con ella la raíz", "cue": "raíz" },
+            { "text": "El premio no se puede gastar hasta **100 bloques** después", "cue": "100 bloques" }
+          ],
+          "vo": "Algunos detalles finos. El nonce solo tiene 32 bits, unas cuatro mil millones de posibilidades, y un chip moderno las agota en menos de un segundo. ¿Entonces? Se modifica la primera transacción del bloque, la que le paga el premio al minero. Eso cambia la raíz de Merkle, y con ella toda la cabecera, y se vuelve a empezar. Y ese premio, llamado transacción coinbase, no se puede gastar hasta 100 bloques después, por si el bloque termina descartado." }
+      ]
+    },
+    {
+      "titulo": "Consenso: la cadena con más trabajo",
+      "sub": "Empates, confirmaciones y el famoso 51 %",
+      "icono": "cadena",
+      "nerd": true,
+      "vo": "Capítulo siete. Consenso: la cadena con más trabajo.",
+      "escenas": [
+        { "kind": "fork", "head": "Dos mineros encuentran un bloque a la vez",
+          "comun": 4,
+          "ramas": [
+            { "nombre": "Rama A", "detalle": "Le agregan el bloque siguiente: gana", "n": 3, "tono": "gold", "cue": "encuentra el siguiente" },
+            { "nombre": "Rama B", "detalle": "Queda descartada: sus transacciones vuelven a la espera", "n": 1, "tono": "alert", "muere": true, "cue": "descarta" }
+          ],
+          "vo": "¿Qué pasa si dos mineros encuentran un bloque casi al mismo tiempo? Durante un rato la red queda dividida: algunos nodos ven uno, otros ven el otro. Se resuelve solo. Cada minero sigue trabajando sobre el primero que vio, y apenas alguien encuentra el siguiente bloque, esa rama pasa a tener más trabajo acumulado. Todos los nodos se pasan a ella, y descartan la otra. Las transacciones de la rama descartada vuelven a la sala de espera. La regla, entonces, no es la cadena más larga, como se suele decir, sino la que tiene más trabajo acumulado." },
+        { "kind": "barras", "head": "Por qué se esperan confirmaciones",
+          "small": "Probabilidad de que un atacante con el 10 % de la potencia reescriba, según el documento de Satoshi",
+          "barras": [
+            { "label": "1 confirm.", "valor": 20.5, "texto": "20,5 %", "cue": "un bloque" },
+            { "label": "2", "valor": 5.1, "texto": "5,1 %", "cue": "dos" },
+            { "label": "3", "valor": 1.3, "texto": "1,3 %", "cue": "tres" },
+            { "label": "4", "valor": 0.35, "texto": "0,35 %", "cue": "cuatro" },
+            { "label": "5", "valor": 0.09, "texto": "0,09 %", "cue": "cinco" },
+            { "label": "6", "valor": 0.02, "texto": "0,02 %", "actual": true, "cue": "seis" }
+          ],
+          "vo": "Por eso una transacción nunca es definitiva de golpe: se vuelve más segura a medida que se apilan bloques encima. Cada uno de esos bloques es una confirmación. El propio documento de Satoshi calcula las probabilidades para un atacante con el diez por ciento de la potencia. Después de un bloque, tiene un 20 por ciento de chances de alcanzarte. Con dos, un 5. Con tres, poco más de uno. Con cuatro, mucho menos. Con cinco, casi nada. Y con seis, menos de tres en diez mil. De ahí sale la costumbre de esperar seis confirmaciones, más o menos una hora, para montos grandes." },
+        { "kind": "comparacion", "head": "El ataque del 51 %: qué se puede hacer y qué no",
+          "cols": [
+            { "titulo": "Con mayoría de potencia, sí", "marca": "si", "tono": "no", "items": [
+              { "text": "Revertir tus propias transacciones recientes", "cue": "revertir" },
+              { "text": "Dejar afuera ciertas transacciones", "cue": "censurar" }
+            ] },
+            { "titulo": "Ni así", "marca": "no", "tono": "si", "items": [
+              { "text": "Robar monedas sin la clave", "cue": "robar" },
+              { "text": "Crear monedas de más", "cue": "crear monedas" },
+              { "text": "Cambiar las reglas de los nodos", "cue": "las reglas" }
+            ] }
+          ],
+          "vo": "Y el fantasma de siempre: el ataque del 51 por ciento. Quien controle más de la mitad de la potencia podría hacer dos cosas. Podría revertir sus propias transacciones recientes, para gastar dos veces. Y podría censurar, dejando afuera las transacciones que no le gusten. Lo que no puede hacer, ni con toda la potencia del mundo, es robar monedas de otros sin su clave, ni crear monedas de más, ni cambiar las reglas, porque los nodos rechazarían esos bloques. El ataque es carísimo, muy visible y destruiría el valor de lo que el propio atacante tiene." }
+      ]
+    },
+    {
+      "titulo": "La matemática de la emisión",
+      "sub": "De dónde sale exactamente el 21 millones",
+      "icono": "grafico",
+      "nerd": true,
+      "vo": "Capítulo ocho. La matemática de la emisión.",
+      "escenas": [
+        { "kind": "barras", "head": "Monedas emitidas acumuladas (millones)",
+          "barras": [
+            { "label": "Etapa 1", "valor": 10.5, "texto": "10,5", "cue": "primera" },
+            { "label": "Etapa 2", "valor": 15.75, "texto": "15,75", "cue": "segunda" },
+            { "label": "Etapa 3", "valor": 18.375, "texto": "18,38", "cue": "tercera" },
+            { "label": "Etapa 4", "valor": 19.6875, "texto": "19,69", "cue": "cuarta" },
+            { "label": "Etapa 5 (hoy)", "valor": 20.34375, "texto": "20,34", "actual": true, "cue": "actual" },
+            { "label": "Límite", "valor": 21, "texto": "21", "futuro": true, "cue": "acerca" }
+          ],
+          "vo": "El número 21 millones no aparece escrito como tal en el código: sale de una cuenta. La primera etapa tiene 210.000 bloques de 50 monedas: 10 millones y medio. La segunda agrega la mitad, 5 millones y cuarto. La tercera, la mitad de eso. Y así sigue la cuarta, y la actual. Es una suma geométrica: cada etapa agrega la mitad de la anterior, y el total se acerca a 21 millones, sin llegar a pasarlo." },
+        { "kind": "codigo", "head": "La regla, en el código",
+          "titulo": "Recompensa según la altura del bloque",
+          "lineas": [
+            { "text": "halvings = altura / 210000", "cue": "se divide" },
+            { "text": "si halvings >= 64: devolver 0", "tono": "dim", "cue": "64" },
+            { "text": "premio = 50 * 100000000   # en satoshis", "cue": "en satoshis" },
+            { "text": "premio = premio >> halvings", "tono": "ok", "cue": "corre" }
+          ],
+          "nota": { "text": "Como se trabaja con enteros, se pierden fracciones: el total real queda apenas abajo de 21 millones.", "cue": "fracciones" },
+          "vo": "Y así se ve en el código, simplificado. La altura del bloque se divide por 210.000 para saber cuántos halvings pasaron. Si son 64 o más, el resultado es cero. Se parte de 50 bitcoins expresados en satoshis, y se corre un bit a la derecha por cada halving, que es dividir por dos en binario. Como se trabaja con enteros, se van perdiendo fracciones al redondear. Por eso el total real queda apenas por debajo de los 21 millones." },
+        { "kind": "comparacion", "head": "El presupuesto de seguridad",
+          "cols": [
+            { "titulo": "Lo que paga la seguridad", "icono": "escudo", "items": [
+              { "text": "Premio de cada bloque + comisiones", "cue": "premio" },
+              { "text": "Más ingreso: más máquinas, más caro atacar", "cue": "más caro" }
+            ] },
+            { "titulo": "La pregunta sin resolver", "icono": "pregunta", "items": [
+              { "text": "El premio se reduce a la mitad cada 4 años", "cue": "cada cuatro años" },
+              { "text": "¿Las comisiones van a compensar?", "cue": "compensar" }
+            ] }
+          ],
+          "vo": "Y acá está el debate más serio a largo plazo. El ingreso de los mineros, premio más comisiones, es lo que paga la seguridad: a mayor ingreso, más máquinas, y es más caro atacar. Pero el premio se reduce a la mitad cada cuatro años. Si las comisiones no crecen para compensar, ¿qué pasa con la seguridad? Algunos dicen que el precio o el mayor uso van a resolverlo. Otros lo consideran el talón de Aquiles de todo el diseño. Es una pregunta para las próximas décadas, y nadie tiene la respuesta." }
+      ]
+    },
+    {
+      "titulo": "Cómo se actualiza una red sin dueño",
+      "sub": "Soft forks, SegWit, Taproot y la pelea por los datos",
+      "icono": "horquilla",
+      "nerd": true,
+      "vo": "Capítulo nueve. Cómo se actualiza una red sin dueño.",
+      "escenas": [
+        { "kind": "comparacion", "head": "Soft fork y hard fork",
+          "cols": [
+            { "titulo": "Soft fork", "icono": "check", "items": [
+              { "text": "Las reglas se **ajustan**", "cue": "más estrictas" },
+              { "text": "Los nodos viejos siguen aceptando los bloques", "cue": "nodos viejos" },
+              { "text": "Así se hicieron SegWit y Taproot", "cue": "Taproot" }
+            ] },
+            { "titulo": "Hard fork", "icono": "horquilla", "items": [
+              { "text": "Las reglas se **amplían**", "cue": "permite" },
+              { "text": "Los nodos viejos rechazan los bloques nuevos", "cue": "rechazan" },
+              { "text": "Si no actualizan todos, la cadena se parte", "cue": "se parte" }
+            ] }
+          ],
+          "vo": "Un cambio de reglas es un fork, y hay dos tipos. En un soft fork, las reglas se vuelven más estrictas: lo que antes era válido, ahora quizás no. Como los nodos viejos siguen aceptando esos bloques, no quedan afuera. Así se hicieron SegWit y Taproot. En un hard fork, se permite algo que antes estaba prohibido. Los nodos que no actualizan rechazan los bloques nuevos, y si no actualizan todos, la cadena se parte en dos. Por eso Bitcoin prefiere los soft forks." },
+        { "kind": "flujo", "head": "SegWit (2017): separar las firmas",
+          "nodos": [
+            { "icono": "alerta", "label": "El problema", "detalle": "Se podía alterar el identificador de una transacción", "cue": "maleabilidad" },
+            { "icono": "bloques", "label": "La solución", "detalle": "Las firmas van en una parte aparte", "cue": "parte separada" },
+            { "icono": "rayo", "label": "El resultado", "detalle": "Más capacidad y Lightning viable", "cue": "Lightning" }
+          ],
+          "vo": "SegWit resolvió un problema técnico muy puntual, llamado maleabilidad: un tercero podía alterar levemente una firma, y eso cambiaba el identificador de la transacción, sin invalidarla. Eso hacía muy frágil construir encima. La solución fue mover las firmas a una parte separada de la transacción, que no entra en el identificador. Además, a esos datos se les hizo un descuento en el peso, lo que aumentó la capacidad. Y lo más importante: hizo viable a Lightning." },
+        { "kind": "ideas", "head": "Taproot (2021): firmas Schnorr", "icono": "candado",
+          "items": [
+            { "text": "Varias firmas se pueden combinar en una", "cue": "combinar" },
+            { "text": "Un contrato complejo puede verse como un pago normal", "cue": "pago normal" },
+            { "text": "Se revela solo la condición que se usa", "cue": "condición" }
+          ],
+          "vo": "Taproot, de noviembre de 2021, sumó firmas Schnorr, que tienen una propiedad muy elegante: permiten combinar varias firmas en una sola. Así, un acuerdo entre varias personas puede verse en la cadena como un pago normal de una sola firma. Y si un contrato tiene varias ramas posibles, solo se revela la condición que se usa. Resultado: más privacidad, y menos espacio ocupado." },
+        { "kind": "comparacion", "head": "La pelea por los datos: ¿para qué es la cadena?",
+          "cols": [
+            { "titulo": "Solo dinero", "icono": "bitcoin", "items": [
+              { "text": "Imágenes y tokens son correo basura", "cue": "correo basura" },
+              { "text": "Encarecen correr un nodo", "cue": "nodo" }
+            ] },
+            { "titulo": "El espacio se paga", "icono": "etiqueta", "items": [
+              { "text": "Si pagan la comisión, es un uso válido", "cue": "pagan" },
+              { "text": "Filtrar solo lo manda por otro lado", "cue": "filtrar" }
+            ] }
+          ],
+          "vo": "Y el debate actual. Desde 2023, con los llamados Ordinals, mucha gente empezó a guardar imágenes y tokens dentro de la cadena, aprovechando el descuento de SegWit y el espacio de Taproot. Un bando dice que eso es correo basura, y que encarece correr un nodo. El otro dice que si pagan la comisión, es un uso válido, y que filtrar solo lo manda por otro lado. En 2025, el programa más usado, Bitcoin Core, relajó su filtro de datos, y de esa bronca salió la propuesta BIP-110 del año siguiente, la que vimos fracasar en el video anterior." }
+      ]
+    },
+    {
+      "titulo": "Lightning y lo que vive encima",
+      "sub": "Pagos instantáneos y las monedas de la red",
+      "icono": "rayo",
+      "nerd": true,
+      "vo": "Capítulo diez. Lightning y lo que vive encima.",
+      "escenas": [
+        { "kind": "flujo", "head": "Un canal de pago",
+          "nodos": [
+            { "icono": "candado", "label": "Abrir", "detalle": "Dos personas bloquean fondos en multifirma", "cue": "abren" },
+            { "icono": "intercambio", "label": "Pagarse", "detalle": "Actualizan quién tiene cuánto, fuera de la cadena", "cue": "se actualiza" },
+            { "icono": "bloque", "label": "Cerrar", "detalle": "Se publica el saldo final", "cue": "cerrar" }
+          ],
+          "token": { "icono": "rayo", "cue": "millones de veces" },
+          "vo": "Lightning es una red construida sobre Bitcoin para los pagos chicos. La pieza básica es el canal. Dos personas abren un canal con una transacción en la cadena, que bloquea fondos en una multifirma. A partir de ahí, cada pago entre ellas es solo un papel firmado que se actualiza: quién tiene cuánto. Se pueden pagar millones de veces, gratis e instantáneamente, sin tocar la cadena. Y cuando quieren cerrar, publican el saldo final. Si alguien trampea y publica un saldo viejo, la otra parte puede quedarse con todo." },
+        { "kind": "flujo", "head": "Pagar a quien no conocés: HTLC",
+          "nodos": [
+            { "icono": "persona", "label": "Ana", "detalle": "Paga si le muestran el secreto", "cue": "Ana" },
+            { "icono": "servidor", "label": "Intermediario", "detalle": "No puede quedarse la plata", "cue": "intermediario" },
+            { "icono": "persona", "label": "Beto", "detalle": "Revela el secreto para cobrar", "cue": "Beto" }
+          ],
+          "token": { "icono": "llave", "cue": "revela" },
+          "nota": { "text": "Candado de hash + candado de tiempo = el pago sucede entero o no sucede.", "cue": "no sucede" },
+          "vo": "Pero no hace falta tener un canal con cada persona: los pagos saltan por una red de canales. Supongamos que Ana quiere pagarle a Beto a través de un intermediario. Se usa un contrato con dos candados. El pago solo se libera si alguien revela un secreto, cuyo hash todos conocen. Y si no aparece en cierto tiempo, se devuelve. Cuando Beto revela el secreto para cobrar, el intermediario lo usa para cobrarle a Ana. Por eso, o el pago sucede entero, o no sucede." },
+        { "kind": "comparacion", "head": "Lightning: el precio de lo instantáneo",
+          "cols": [
+            { "titulo": "Lo que ganás", "marca": "si", "tono": "si", "items": [
+              { "text": "Pagos en segundos y muy baratos", "cue": "segundos" },
+              { "text": "Montos ínfimos: fracciones de centavo", "cue": "fracciones" },
+              { "text": "No queda cada pago en la cadena", "cue": "cada pago" }
+            ] },
+            { "titulo": "Lo que cedés", "marca": "no", "tono": "no", "items": [
+              { "text": "Tu nodo debe estar conectado o delegar vigilancia", "cue": "conectado" },
+              { "text": "Hay que gestionar capacidad en los canales", "cue": "capacidad" },
+              { "text": "Mucha gente usa versiones custodiadas", "cue": "custodiadas" }
+            ] }
+          ],
+          "vo": "Lo que ganás con Lightning: pagos en segundos, comisiones muy bajas, y montos muy chicos, de fracciones de centavo. Además, no queda cada pago en la cadena, lo que suma privacidad. Lo que cedés: tu nodo tiene que estar conectado, o delegar la vigilancia en alguien, para evitar que te hagan trampa. Hay que gestionar la capacidad de los canales. Y por eso, en la práctica, mucha gente usa versiones custodiadas, donde una empresa maneja todo. Es cómodo, pero estás confiando en un tercero, justo lo que se quería evitar." },
+        { "kind": "monedas", "head": "Las monedas de esta red",
+          "monedas": [
+            { "ticker": "BTC", "color": "#F7931A", "nombre": "Bitcoin", "rol": "La moneda nativa, y la única con la que se pagan comisiones", "cue": "moneda nativa" },
+            { "ticker": "sat", "color": "#FFC83D", "nombre": "Satoshi", "rol": "No es otra moneda: la unidad mínima. Lightning se mide en esto", "cue": "unidad mínima" },
+            { "ticker": "wBTC", "color": "#6FA8FF", "nombre": "Bitcoin envuelto", "rol": "Un representante en otras redes, con un custodio detrás", "cue": "envuelto" },
+            { "ticker": "ORD", "color": "#4FE0B6", "nombre": "Ordinals y Runes", "rol": "Inscripciones y tokens hechos sobre Bitcoin", "cue": "Runes" }
+          ],
+          "vo": "¿Y qué monedas hay en esta red? A diferencia de lo que vamos a ver en Ethereum, acá el ecosistema es muy concentrado. Está la moneda nativa, BTC, la única con la que se pagan comisiones. El satoshi no es otra moneda: es la unidad mínima, y Lightning se mide en eso. Después está el bitcoin envuelto, que no vive en esta red: es un representante en otras redes, respaldado por un custodio, con el riesgo que eso supone. Y por último, las inscripciones de Ordinals, y los tokens de Runes, que son un fenómeno bastante más nuevo y discutido." }
+      ]
+    },
+    {
+      "titulo": "Los desafíos abiertos",
+      "sub": "Computación cuántica, concentración y escala",
+      "icono": "atomo",
+      "nerd": true,
+      "vo": "Capítulo once. Los desafíos abiertos.",
+      "escenas": [
+        { "kind": "comparacion", "head": "La amenaza cuántica",
+          "cols": [
+            { "titulo": "Lo vulnerable", "marca": "no", "tono": "no", "items": [
+              { "text": "**Las firmas:** una computadora cuántica potente podría derivar la clave privada", "cue": "derivar" },
+              { "text": "Sobre todo, las claves públicas ya expuestas", "cue": "expuestas" }
+            ] },
+            { "titulo": "Lo que aguanta mejor", "marca": "si", "tono": "si", "items": [
+              { "text": "**La minería:** el hash se debilita bastante menos", "cue": "minería" },
+              { "text": "**Propuesta BIP-360:** todavía en borrador, sin activar", "cue": "BIP-360" }
+            ] }
+          ],
+          "vo": "Primer desafío: las computadoras cuánticas. Hoy no existe ninguna capaz de hacerlo, pero una lo bastante potente podría derivar la clave privada a partir de la pública, con lo que las firmas actuales dejarían de ser seguras. Las más expuestas son las monedas cuyas claves públicas ya se ven en la cadena, incluidas las primeras monedas de la historia. La minería aguanta mejor, porque el hash se debilita bastante menos. Ya hay trabajo en marcha: la propuesta BIP-360 entró en el repositorio en 2026 como borrador, pero no está activada, y un cambio así llevaría años de consenso." },
+        { "kind": "ideas", "head": "Otros frentes", "icono": "alerta",
+          "items": [
+            { "text": "**Concentración:** pocos pools, pocos fabricantes de chips", "cue": "concentración" },
+            { "text": "**Costo de un nodo:** la cadena crece todo el tiempo", "cue": "crece" },
+            { "text": "**Rigidez:** lo que da seguridad también frena las mejoras", "cue": "rigidez" },
+            { "text": "**Adopción:** mucha gente lo usa a través de terceros", "cue": "terceros" }
+          ],
+          "vo": "Hay otros frentes. La concentración: pocos pools arman la mayoría de los bloques, y pocas empresas fabrican los chips. El costo de un nodo: la cadena crece todo el tiempo y ya pesa cientos de gigabytes, aunque sigue al alcance de una computadora hogareña. La rigidez: lo que hace que Bitcoin sea tan seguro, también hace que cualquier mejora tarde años. Y la adopción: cada vez más gente lo tiene a través de terceros, como fondos o casas de cambio, lo que le quita parte de la gracia a un sistema pensado para no depender de nadie." }
+      ]
+    },
+    {
+      "titulo": "Lo que te llevás",
+      "sub": "Y por qué el próximo video es Ethereum",
+      "icono": "libro",
+      "nerd": true,
+      "vo": "Para cerrar, lo que te llevás.",
+      "escenas": [
+        { "kind": "cierre", "head": "Bitcoin por dentro, en cinco ideas",
+          "resumen": [
+            { "text": "Hash y firma: la base criptográfica de todo", "cue": "hash" },
+            { "text": "No hay saldos: hay billetes con candado (UTXO y Script)", "cue": "billetes" },
+            { "text": "Una cabecera de 80 bytes resume todo el bloque", "cue": "80 bytes" },
+            { "text": "Gana la cadena con **más trabajo acumulado**", "cue": "trabajo" },
+            { "text": "Escalar pasa por capas, como Lightning", "cue": "capas" }
+          ],
+          "proximoCue": "próximo video",
+          "vo": "Te llevás cinco ideas. Todo se apoya en el hash y la firma digital. No hay saldos: hay billetes con candado. Una cabecera de 80 bytes resume todo un bloque. Gana la cadena con más trabajo acumulado. Y la manera de escalar pasa por capas, como Lightning. Ahora bien, ¿qué pasaría si en vez de un lenguaje limitado, la cadena pudiera correr cualquier programa? Esa pregunta se la hizo un programador de 19 años. Y de ahí nació Ethereum, la red del próximo video." }
+      ]
+    }
+  ]
+}

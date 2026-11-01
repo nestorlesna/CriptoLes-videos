@@ -1,6 +1,8 @@
 # Plantilla — Cripto desde cero
 
 > Antes de empezar un tema nuevo leé también **`plantilla/BITACORA.md`** (problemas ya resueltos y flujo que funciona).
+>
+> Este archivo describe los **Shorts**. Los videos largos horizontales por red están en **`plantilla/largos/README.md`** y `PLAN-REDES.md`.
 
 Canal de YouTube que explica criptomonedas a gente que no sabe nada del tema. Arranca por lo más básico (qué es el dinero)
 y la complejidad sube de a poco. Un video = una ficha JSON en `temas/<slug>.json`. Todo lo demás se genera.

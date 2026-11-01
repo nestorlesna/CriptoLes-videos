@@ -1,0 +1,90 @@
+# Plantilla de videos largos (1920×1080)
+
+Convive con los Shorts sin tocarlos: los Shorts siguen en `temas/`, `plantilla/make-video.mjs` y `salida/`. Temario y reglas: `PLAN-REDES.md`.
+
+```
+largos/<slug>.json          ← ficha (lo único que se escribe a mano)
+plantilla/largos/           ← make-largo.mjs, kit-largo.mjs, runtime-largo.js, styles-largo.css, pronunciacion.json
+videos/_largos/<slug>/      ← voz, un proyecto HyperFrames por capítulo y audio final (no va a git)
+salida/largos/<slug>.mp4    ← video final, + .youtube.txt con los capítulos + .miniatura.png de 1280×720
+CHECKLIST-LARGOS.md         ← estado (autogenerado)
+```
+
+## Comandos
+
+| Comando | Qué hace |
+|---|---|
+| `node plantilla/largos/make-largo.mjs <slug> --info` | duración estimada por capítulo, sin voz ni render |
+| `node plantilla/largos/make-largo.mjs <slug>` | voz de las oraciones nuevas → capítulos → check → snapshots → miniatura |
+| `… <slug> --cap 3` | lo mismo, check y snapshots solo del capítulo 3 |
+| `… <slug> --render` | además renderiza los capítulos que cambiaron y arma el mp4 (**en segundo plano**) |
+| `… --checklist` | regenera `CHECKLIST-LARGOS.md` |
+
+Flags: `--no-check`, `--no-snapshot`, `--draft`.
+
+## Por qué es distinto a los Shorts
+
+- **Voz por oración:** cambiar una frase regenera solo esa frase. Los `cue` y los subtítulos usan tiempos reales de cada oración.
+- **Un proyecto por capítulo:** si falla un render o cambiás un capítulo, se rehace solo ese. Cada capítulo dura segundos enteros, así los cuadros son exactos.
+- **Audio aparte:** voz colocada por muestra + música en loop con crossfade, y se une al final con el video. No se puede desincronizar.
+- **Sin límite de largo:** una escena de más de 60 s da aviso, porque una imagen no aguanta tanto. Conviene 15–40 s.
+
+## Ficha
+
+```jsonc
+{
+  "slug": "bitcoin-1-historia", "titulo": "…", "red": "Bitcoin", "parte": "Parte 1 de 2",
+  "color": "#F7931A",           // color de la red: número de capítulo, ficha, barras
+  "proximo": "…", "revisado": false, "musicVolume": 0.09,
+  "miniatura": { "ticker": "₿", "titulo": ["Bitcoin", "**de punta**"], "sello": "Historia" },
+  "youtube": { "titulo": "…", "descripcion": "… {{CAPITULOS}} … {{SIGUIENTE}} … {{DESLINDE}} …\n\n#hashtags", "tags": [] },
+  "capitulos": [
+    { "titulo": "…", "sub": "…", "icono": "…", "nerd": false, "vo": "Voz de la portada del capítulo.",
+      "escenas": [ { "kind": "…", "head": "Título de la escena", "small": "bajada opcional", "vo": "Voz…", "…": "…" } ] }
+  ]
+}
+```
+
+El primer capítulo lleva `"portada": { "kicker", "titulo": [], "sub", "ticker", "vo" }`. `"nerd": true` agrega la marca MODO TÉCNICO.
+`{{CAPITULOS}}` se reemplaza por los tiempos reales para YouTube.
+
+Tiempos: cada elemento acepta `"cue": "palabras de la voz"` (lo más usado) o `"at": segundos`; sin nada se reparte a lo largo de la voz. El texto acepta `**acento**`. Evitá comillas dobles dentro de la voz.
+
+## Kit de escenas
+
+| Kind | Para qué | Campos |
+|---|---|---|
+| `ideas` | Lista corta con ícono (usar poco) | `icono`, `items[{text, detalle, icono}]` |
+| `analogia` | A y B, con símbolo | `a`, `simbolo`, `b` (`icono`, `label`, `detalle`), `nota` |
+| `flujo` | Pasos en horizontal, con token | `nodos[{icono, label, detalle}]`, `token{icono o ticker}`, `nota` |
+| `comparacion` | 2–3 columnas, o veredicto | `cols[{titulo, icono, marca: si/no, tono: si/no, items}]` |
+| `tabla` | Filas que aparecen | `cols[]`, `filas[{celdas[]}]`, `resaltar` |
+| `linea` | Línea de tiempo (hasta 6) | `eventos[{fecha, titulo, detalle}]` |
+| `dato` | Número grande, se anima si es entero | `datos[{valor, etiqueta}]`, `nota` |
+| `cita` | Texto citado; `estilo: oscura` o papel | `fuente`, `texto`, `traduccion` |
+| `cadena` | Bloques con hashes reales y rotura | `bloques[{altura, datos}]`, `rompe{i, datos, cue}`, `nota` |
+| `fork` | Cadena que se parte | `comun`, `ramas[{nombre, detalle, n, tono, muere}]` |
+| `hash` | SHA-256 real de cada texto | `ejemplos[{texto}]` |
+| `minado` | Búsqueda real del nonce | `texto`, `ceros`, `objetivo`, `intentos`, `ganador` |
+| `header` | Campos con ancho por bytes | `campos[{nombre, bytes, detalle}]` |
+| `arbol` | Árbol de Merkle real de 4 hojas | `cues{hojas, pares, raiz}`, `camino{cue}` |
+| `barras` | Barras verticales | `barras[{label, valor, texto, actual, futuro}]`, `nota` |
+| `utxo` | Entradas → transacción → salidas | `entradas`, `salidas[{monto, label, tipo: vuelto/comision}]`, `caja`, `cajaTexto` |
+| `red` | Red de nodos: onda o caídas | `nodos`, `semilla`, `onda{cue}`, `caida{cue, nodos[]}`, `notas[]` |
+| `codigo` | Terminal | `titulo`, `lineas[{text, tono: dim/ok/warn}]`, `nota` |
+| `capas` | Capas en el orden escrito | `capas[{titulo, detalle, icono, color}]` |
+| `monedas` | Fichas de la red | `monedas[{ticker, color, nombre, rol}]` |
+| `glosario` | Términos | `terminos[{termino, definicion}]` |
+| `alerta` | Riesgo | `titulo`, `items[]`, `consejo` |
+| `cierre` | Resumen y próximo video | `resumen[]`, `proximoCue` |
+
+## Pasos para una red nueva
+
+1. Verificar los datos con búsqueda y anotarlos en `PLAN-REDES.md`.
+2. Escribir la ficha y correr `--info`. Regla: 17,7 caracteres de voz ≈ 1 segundo, pausas incluidas (medido en Bitcoin).
+3. Sumar los términos nuevos a `plantilla/largos/pronunciacion.json`.
+4. Correr `make-largo` y mirar `videos/_largos/<slug>/cap-NN/snapshots/contact-sheet*.jpg`, y los `⚠` por cada `cue` que no aparece en la voz.
+5. Correr `--render` en segundo plano.
+6. Sumar a la BITÁCORA lo que haya salido mal.
+
+Para revisar cómo lee Daniela sin escuchar: `PiperVoice.load(modelo).phonemize(texto)` devuelve los fonemas. Sirve para números y siglas; igual hace falta que el dueño lo escuche.

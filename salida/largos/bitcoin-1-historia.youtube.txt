@@ -1,0 +1,44 @@
+TÍTULO
+Bitcoin explicado de punta a punta: historia, cómo funciona, ventajas y riesgos | Cripto desde cero
+
+DESCRIPCIÓN
+🪙 BITCOIN, DE PUNTA A PUNTA — De dónde salió, cómo funciona sin un banco atrás y para qué sirve de verdad.
+
+Este es el primer video largo de la serie sobre las grandes redes. Acá no hace falta saber nada técnico: contamos la historia entera y la mecánica con ejemplos cotidianos. La parte para nerds viene en la segunda entrega.
+
+⏱️ CAPÍTULOS
+00:00 Introducción
+00:51 El problema que había que resolver
+02:13 Los que lo intentaron antes
+03:39 2008: aparece Satoshi Nakamoto
+05:39 De juguete de nerds a fenómeno mundial
+07:57 Cómo funciona, sin tecnicismos
+11:26 La regla que no cambia: 21 millones
+13:23 Las peleas por las reglas
+15:30 Mitos y verdades
+17:09 Ventajas, desventajas y para quién es
+19:00 Lo que aprendiste
+
+📖 GLOSARIO
+• Doble gasto: usar la misma plata digital dos veces.
+• Nodo: una computadora que guarda una copia del libro y controla las reglas.
+• Minero: quien compite para agregar el próximo bloque y cobra una recompensa.
+• Halving: el recorte a la mitad de la emisión nueva, cada 210.000 bloques.
+• Satoshi: la unidad mínima, una cien millonésima de bitcoin.
+
+⚠️ OJO CON
+Nadie legítimo te va a prometer ganancias con Bitcoin ni te va a pedir tu frase semilla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+🎓 SIGUIENTE VIDEO: Bitcoin por dentro: el modo técnico
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Bitcoin #Criptomonedas #Blockchain #CriptoDesdeCero #QueEsBitcoin
+
+TAGS
+bitcoin, qué es bitcoin, cómo funciona bitcoin, historia de bitcoin, satoshi nakamoto, minería de bitcoin, halving, blockchain explicado, bitcoin para principiantes, criptomonedas en español, cripto desde cero, ventajas y desventajas de bitcoin

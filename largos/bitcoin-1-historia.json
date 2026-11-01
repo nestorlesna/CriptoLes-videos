@@ -1,0 +1,493 @@
+{
+  "slug": "bitcoin-1-historia",
+  "titulo": "Bitcoin: la historia completa y cómo funciona",
+  "red": "Bitcoin",
+  "parte": "Parte 1 de 2",
+  "color": "#F7931A",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Bitcoin por dentro: el modo técnico",
+  "miniatura": { "ticker": "₿", "titulo": ["Bitcoin", "**de punta**", "**a punta**"], "sello": "Historia y cómo funciona" },
+  "youtube": {
+    "titulo": "Bitcoin explicado de punta a punta: historia, cómo funciona, ventajas y riesgos | Cripto desde cero",
+    "descripcion": "🪙 BITCOIN, DE PUNTA A PUNTA — De dónde salió, cómo funciona sin un banco atrás y para qué sirve de verdad.\n\nEste es el primer video largo de la serie sobre las grandes redes. Acá no hace falta saber nada técnico: contamos la historia entera y la mecánica con ejemplos cotidianos. La parte para nerds viene en la segunda entrega.\n\n⏱️ CAPÍTULOS\n{{CAPITULOS}}\n\n📖 GLOSARIO\n• Doble gasto: usar la misma plata digital dos veces.\n• Nodo: una computadora que guarda una copia del libro y controla las reglas.\n• Minero: quien compite para agregar el próximo bloque y cobra una recompensa.\n• Halving: el recorte a la mitad de la emisión nueva, cada 210.000 bloques.\n• Satoshi: la unidad mínima, una cien millonésima de bitcoin.\n\n⚠️ OJO CON\nNadie legítimo te va a prometer ganancias con Bitcoin ni te va a pedir tu frase semilla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\n🎓 SIGUIENTE VIDEO: {{SIGUIENTE}}\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Bitcoin #Criptomonedas #Blockchain #CriptoDesdeCero #QueEsBitcoin",
+    "tags": ["bitcoin", "qué es bitcoin", "cómo funciona bitcoin", "historia de bitcoin", "satoshi nakamoto", "minería de bitcoin", "halving", "blockchain explicado", "bitcoin para principiantes", "criptomonedas en español", "cripto desde cero", "ventajas y desventajas de bitcoin"]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 1",
+        "titulo": ["Bitcoin", "**de punta**", "**a punta**"],
+        "sub": "De dónde salió, cómo funciona y para qué sirve de verdad",
+        "ticker": "₿",
+        "vo": "Hay una red que funciona desde enero de 2009, todos los días, a toda hora. No tiene dueño, no tiene oficina, no tiene empleados y no tiene a quién llamar si algo sale mal. Y sin embargo, mueve valor entre personas de todo el mundo sin pedirle permiso a nadie."
+      },
+      "escenas": [
+        { "kind": "ideas", "head": "Tres preguntas para este video", "icono": "pregunta",
+          "items": [
+            { "text": "¿Por qué hizo falta inventarla?", "cue": "por qué alguien" },
+            { "text": "¿Cómo funciona sin nadie a cargo?", "cue": "cómo puede funcionar" },
+            { "text": "¿Para qué sirve, y para qué no?", "cue": "para qué sirve" }
+          ],
+          "vo": "En este video vamos a responder tres preguntas. Primero, por qué alguien necesitó inventar algo así. Segundo, cómo puede funcionar algo que no tiene a nadie a cargo. Y tercero, para qué sirve de verdad y para qué no, porque de Bitcoin se dicen muchas cosas exageradas, tanto a favor como en contra." },
+        { "kind": "capas", "head": "Dos videos, dos niveles",
+          "capas": [
+            { "titulo": "Parte 1: este video", "detalle": "Historia y mecánica, con ejemplos cotidianos. Sin saber nada técnico.", "icono": "persona", "cue": "este video" },
+            { "titulo": "Parte 2: modo técnico", "detalle": "Hashes, firmas, cómo se arma un bloque, matemática de la emisión.", "icono": "codigo", "cue": "segundo video" }
+          ],
+          "vo": "Este video no te pide ningún conocimiento previo: si sabés usar un homebanking, alcanza. En el segundo video bajamos al detalle técnico, para los que quieran mirar debajo del capó. Y una aclaración importante antes de arrancar: acá no vas a escuchar ni un solo precio, ni ninguna sugerencia de comprar o vender. Lo que nos interesa es entender cómo funciona." }
+      ]
+    },
+    {
+      "titulo": "El problema que había que resolver",
+      "sub": "Por qué la plata digital no era tan fácil como parece",
+      "icono": "pregunta",
+      "vo": "Capítulo dos. El problema que había que resolver.",
+      "escenas": [
+        { "kind": "analogia", "head": "Un billete se va. Un archivo se copia.",
+          "a": { "icono": "billete", "label": "Un billete", "detalle": "Si te lo doy, ya no lo tengo", "cue": "billete" },
+          "simbolo": "≠",
+          "b": { "icono": "computadora", "label": "Un archivo", "detalle": "Si te lo mando, los dos lo tenemos", "cue": "foto" },
+          "vo": "Empecemos por algo muy simple. Si yo te doy un billete, ese billete deja de ser mío. No hay forma de que siga en mi bolsillo. Ahora, si yo te mando una foto por el celular, la foto la tenés vos y la sigo teniendo yo. Lo digital se copia. Y eso, que es fantástico para compartir fotos, es un desastre para el dinero." },
+        { "kind": "flujo", "head": "El doble gasto",
+          "nodos": [
+            { "icono": "persona", "label": "Ana", "detalle": "Tiene una sola moneda digital", "cue": "Ana" },
+            { "icono": "persona", "label": "Se la paga a Beto", "cue": "Beto" },
+            { "icono": "persona", "label": "Y también a Carla", "detalle": "Con una copia del mismo archivo", "cue": "Carla" }
+          ],
+          "nota": { "text": "A esto se le llama **doble gasto**.", "cue": "doble gasto" },
+          "vo": "Imaginá que Ana tiene una moneda digital, que no es más que un archivo. Le paga a Beto con ese archivo. Pero antes de mandarlo se guardó una copia, y con esa copia le paga también a Carla. Con una sola moneda pagó dos veces. A esto se le llama el problema del doble gasto, y durante décadas fue la gran traba de cualquier dinero digital." },
+        { "kind": "flujo", "head": "La solución de siempre: alguien lleva la cuenta",
+          "nodos": [
+            { "icono": "persona", "label": "Vos", "cue": "homebanking" },
+            { "icono": "banco", "label": "El banco", "detalle": "Anota y controla el saldo", "cue": "banco" },
+            { "icono": "persona", "label": "Quien recibe", "cue": "resta de tu cuenta" }
+          ],
+          "token": { "icono": "billete", "cue": "resta de tu cuenta" },
+          "vo": "La solución que encontró el mundo fue muy sencilla: que alguien lleve la cuenta. Cuando hacés una transferencia por homebanking, no viaja ningún billete. El banco tiene una planilla, resta de tu cuenta, suma en la otra y listo. Como hay una sola planilla y la maneja uno solo, no se puede gastar dos veces la misma plata." },
+        { "kind": "comparacion", "head": "Funciona, pero tiene un costo",
+          "cols": [
+            { "titulo": "Lo que te da el intermediario", "icono": "check", "items": [
+              { "text": "No hay doble gasto", "cue": "Funciona" },
+              { "text": "Si hay un error, hay a quién reclamar", "cue": "reclamar" }
+            ] },
+            { "titulo": "Lo que te pide a cambio", "icono": "cruz", "items": [
+              { "text": "Confiar en que no se equivoque ni abuse", "cue": "tenés que confiar" },
+              { "text": "Puede bloquear o rechazar tu operación", "cue": "bloquear" },
+              { "text": "Es un único punto de falla", "cue": "punto único" }
+            ] }
+          ],
+          "vo": "Funciona, y funciona muy bien. Además, si algo sale mal, tenés a quién reclamar. Pero tiene un costo que normalmente no vemos: tenés que confiar en que ese alguien no se equivoque y no abuse de su lugar. Puede bloquear una cuenta, rechazar una operación o quedarse sin sistema un feriado. Y todo depende de un punto único. La pregunta que se hacía un grupo muy particular de personas era esta: ¿se puede tener dinero digital sin ese punto único?" }
+      ]
+    },
+    {
+      "titulo": "Los que lo intentaron antes",
+      "sub": "Bitcoin no salió de la nada: hubo veinte años de intentos",
+      "icono": "foco",
+      "vo": "Capítulo tres. Los que lo intentaron antes.",
+      "escenas": [
+        { "kind": "analogia", "head": "Los cypherpunks",
+          "a": { "icono": "mensaje", "label": "Una lista de correo", "detalle": "Criptógrafos y programadores, desde los años noventa", "cue": "lista de correo" },
+          "simbolo": "+",
+          "b": { "icono": "candado", "label": "Una idea fija", "detalle": "La criptografía como herramienta de libertad", "cue": "herramienta" },
+          "vo": "Esas personas se conocían como cypherpunks. A principios de los años noventa armaron una lista de correo donde discutían criptografía, privacidad y qué iba a pasar con la libertad individual en un mundo digital. Para ellos, la criptografía era una herramienta política: una manera de que la gente pudiera comunicarse y comerciar sin tener que pedir permiso. Y el dinero digital era el gran proyecto pendiente." },
+        { "kind": "linea", "head": "Veinte años de intentos",
+          "eventos": [
+            { "fecha": "1989", "titulo": "DigiCash", "detalle": "Pagos privados, pero con una empresa al centro", "cue": "David Chaum" },
+            { "fecha": "1997", "titulo": "Hashcash", "detalle": "Costo de cómputo como prueba", "cue": "Hashcash" },
+            { "fecha": "1998", "titulo": "b-money", "detalle": "Un libro en manos de todos", "cue": "b-money" },
+            { "fecha": "1998", "titulo": "Bit Gold", "detalle": "Escasez digital creada con cómputo", "cue": "Bit Gold" }
+          ],
+          "vo": "El primer gran intento lo hizo David Chaum, un criptógrafo que en 1989 fundó DigiCash. Sus pagos eran realmente privados, pero dependían de su empresa, y cuando la empresa quebró a fines de los noventa, el sistema murió con ella. Después vinieron las ideas sueltas. En 1997, Adam Back creó Hashcash, un sistema para frenar el correo basura obligando a la computadora a hacer un trabajo costoso. En 1998, Wei Dai describió b-money, donde todos los participantes guardan una copia de las cuentas. Y ese mismo año, Nick Szabo propuso Bit Gold: producir escasez digital a fuerza de cómputo, como quien extrae oro." },
+        { "kind": "ideas", "head": "Tenían las piezas, faltaba el rompecabezas", "icono": "bloques",
+          "items": [
+            { "text": "Firmas digitales", "detalle": "Probar que algo es tuyo sin mostrar tu secreto", "cue": "firmas digitales" },
+            { "text": "Trabajo de cómputo", "detalle": "Hacer que falsificar sea caro", "cue": "trabajo de cómputo" },
+            { "text": "Copias distribuidas", "detalle": "Que nadie tenga la única planilla", "cue": "copias distribuidas" },
+            { "text": "**Faltaba:** ponerse de acuerdo sin un jefe", "cue": "ponerse de acuerdo" }
+          ],
+          "vo": "Para mediados de los dos mil, estaban casi todas las piezas sobre la mesa. Había firmas digitales, había trabajo de cómputo y había ideas de copias distribuidas. Pero faltaba lo más difícil: cómo hacer que miles de desconocidos, que no confían entre sí y entre los que puede haber tramposos, logren ponerse de acuerdo sobre cuál es la lista verdadera de operaciones. Nadie lo había resuelto de una manera que funcionara en la práctica." }
+      ]
+    },
+    {
+      "titulo": "2008: aparece Satoshi Nakamoto",
+      "sub": "Una crisis, un documento de nueve páginas y un bloque con mensaje",
+      "icono": "diario",
+      "vo": "Capítulo cuatro. Dos mil ocho: aparece Satoshi Nakamoto.",
+      "escenas": [
+        { "kind": "linea", "head": "Unas semanas muy particulares",
+          "eventos": [
+            { "fecha": "Ago 2008", "titulo": "Se registra bitcoin.org", "cue": "agosto" },
+            { "fecha": "Sep 2008", "titulo": "Cae un gigante de Wall Street", "detalle": "Explota la crisis financiera", "cue": "septiembre" },
+            { "fecha": "31 Oct 2008", "titulo": "Se publica el documento", "detalle": "Nueve páginas en una lista de correo", "cue": "31 de octubre" }
+          ],
+          "vo": "En agosto de 2008, alguien registra el dominio bitcoin.org. En septiembre, quiebra uno de los mayores bancos de inversión de Estados Unidos y estalla la peor crisis financiera en décadas. La gente ve a los gobiernos rescatar con dinero público a los mismos bancos que causaron el problema. Y el 31 de octubre de 2008, en una lista de correo de criptografía, una persona que firma como Satoshi Nakamoto publica un documento de apenas nueve páginas." },
+        { "kind": "cita", "head": "El título ya lo decía todo", "estilo": "oscura",
+          "fuente": "Satoshi Nakamoto, 2008",
+          "texto": "Bitcoin: A **Peer-to-Peer** Electronic Cash System",
+          "traduccion": { "text": "Bitcoin: un sistema de **efectivo electrónico entre pares**", "cue": "entre pares" },
+          "vo": "El título ya resume la idea: un sistema de efectivo electrónico entre pares. Entre pares quiere decir de persona a persona, sin nadie en el medio. Fijate en la palabra efectivo. Cuando le das un billete a alguien, no le avisás a ningún banco. Lo que Satoshi proponía era llevar esa experiencia a internet." },
+        { "kind": "ideas", "head": "¿Quién es Satoshi? Nadie lo sabe", "icono": "persona",
+          "items": [
+            { "text": "Puede ser una persona o un grupo", "cue": "una persona o un grupo" },
+            { "text": "Se cree que minó cerca de un millón de bitcoins", "detalle": "Es una estimación: nunca se movieron", "cue": "un millón" },
+            { "text": "Las teorías abundan, las pruebas no", "cue": "pruebas" }
+          ],
+          "vo": "Hasta el día de hoy, nadie sabe quién fue. Puede ser una persona o un grupo. Se escribía con un inglés muy cuidado y dominaba tanto la criptografía como la programación. Según algunas estimaciones, minó cerca de un millón de bitcoins en los primeros años, y esas monedas nunca se movieron. Hubo periodistas y documentales que señalaron a distintas personas, y hasta gente que dijo ser Satoshi, pero nadie presentó pruebas concluyentes. Y eso, aunque suene raro, le terminó sirviendo a Bitcoin: no hay fundador a quien seguir, ni a quien presionar." },
+        { "kind": "cita", "head": "3 de enero de 2009: el primer bloque",
+          "fuente": "Diario de Londres, 3 de enero de 2009",
+          "texto": "Chancellor on brink of second **bailout for banks**",
+          "traduccion": { "text": "El ministro de Hacienda, al borde de un segundo **rescate a los bancos**", "cue": "rescate" },
+          "vo": "El 3 de enero de 2009, Satoshi genera el primer bloque de la cadena, conocido como bloque génesis. Y adentro deja escondido un mensaje: el titular de The Times de ese mismo día, que habla de un segundo rescate a los bancos. Ese titular cumple dos funciones. La primera es práctica: demuestra que el bloque no se creó antes de esa fecha. La segunda es más simbólica, y mucha gente la lee como un manifiesto." },
+        { "kind": "flujo", "head": "Las primeras semanas",
+          "nodos": [
+            { "icono": "computadora", "label": "9 de enero", "detalle": "Se publica el programa", "cue": "9 de enero" },
+            { "icono": "persona", "label": "Hal Finney", "detalle": "El primero en sumarse", "cue": "Hal Finney" },
+            { "icono": "intercambio", "label": "12 de enero", "detalle": "Primera transacción: 10 bitcoins", "cue": "12 de enero" }
+          ],
+          "token": { "icono": "bitcoin", "cue": "diez bitcoins" },
+          "vo": "El 9 de enero se publica el programa para que cualquiera lo instale. Casi nadie le presta atención, pero un criptógrafo con experiencia, Hal Finney, sí. Lo instala, le escribe a Satoshi y reporta errores. Y el 12 de enero recibe la primera transacción de la historia: Satoshi le manda diez bitcoins. Durante meses, la red entera eran unas pocas computadoras de aficionados." }
+      ]
+    },
+    {
+      "titulo": "De juguete de nerds a fenómeno mundial",
+      "sub": "Las pizzas, el bug más grave y la desaparición de Satoshi",
+      "icono": "cohete",
+      "vo": "Capítulo cinco. De juguete de nerds a fenómeno mundial.",
+      "escenas": [
+        { "kind": "dato", "head": "22 de mayo de 2010: dos pizzas",
+          "datos": [ { "valor": 10000, "etiqueta": "bitcoins por **dos pizzas**", "cue": "diez mil" } ],
+          "nota": { "text": "La primera compra documentada de un bien real con bitcoin.", "cue": "primera vez" },
+          "vo": "Durante más de un año, los bitcoins no compraban nada. Hasta que en mayo de 2010, un programador llamado Laszlo Hanyecz ofreció en un foro diez mil bitcoins a quien le consiguiera dos pizzas. Otra persona aceptó, le encargó las pizzas y cobró las monedas. Fue la primera vez que quedó documentada la compra de algo real con Bitcoin, y por eso cada 22 de mayo la comunidad festeja el Pizza Day. Para ellos no era una mala decisión: era una prueba de que el sistema servía." },
+        { "kind": "dato", "head": "Agosto de 2010: el peor error de su historia",
+          "datos": [ { "valor": "184 mil millones", "etiqueta": "de bitcoins creados de la nada por un error", "cue": "184 mil millones" } ],
+          "nota": { "text": "Se corrigió en horas: la red se puso de acuerdo en una versión arreglada.", "cue": "unas horas" },
+          "vo": "Pero no todo fue tan lindo. El 15 de agosto de 2010 alguien encontró una falla en el código y generó una transacción con más de 184 mil millones de bitcoins, muchísimo más que los 21 millones que deberían existir jamás. Fue el error más grave de su historia. Satoshi y los demás publicaron una corrección en unas horas, la gente actualizó y la cadena con el error fue reemplazada. Esto deja una lección que retomaremos: las reglas de Bitcoin las hace cumplir la gente que corre el programa." },
+        { "kind": "fork", "head": "Satoshi se va",
+          "comun": 4,
+          "ramas": [
+            { "nombre": "Abril de 2011", "detalle": "Último contacto conocido: dice que pasó a otras cosas", "n": 1, "tono": "sky", "cue": "2011" },
+            { "nombre": "Bitcoin sigue sin él", "detalle": "El desarrollo pasa a una comunidad abierta", "n": 6, "tono": "gold", "cue": "sigue funcionando" }
+          ],
+          "vo": "En diciembre de 2010, Satoshi publica su último mensaje en el foro. En abril de 2011, le escribe a otros programadores que se dedicó a otras cosas, y desaparece. Pensá en cómo sería algo así en cualquier empresa: se va el fundador, sin aviso, y nadie sabe quién es. Pero Bitcoin sigue funcionando exactamente igual. El mantenimiento del código pasó a un grupo abierto de voluntarios, y la red no notó la diferencia." },
+        { "kind": "alerta", "head": "Los años oscuros",
+          "titulo": "Lo que pasó a su alrededor",
+          "items": [
+            { "text": "**2011-2013:** un mercado ilegal de la web oscura aceptaba solo bitcoin", "cue": "mercado ilegal" },
+            { "text": "**2014:** Mt. Gox, la mayor casa de cambio de la época, quiebra", "cue": "quebró" },
+            { "text": "Desaparecieron unos 850.000 bitcoins de sus clientes", "cue": "850.000" }
+          ],
+          "consejo": { "text": "Cayó la empresa, **no la red**: Bitcoin nunca dejó de funcionar.", "cue": "no fue" },
+          "vo": "Vinieron años complicados. Entre 2011 y 2013, un mercado ilegal de la web oscura usaba Bitcoin para sus operaciones, y mucha gente conoció la tecnología por ese lado, hasta que el FBI lo cerró. Y en 2014 llega el golpe más duro. Mt. Gox, la casa de cambio más grande de ese momento, quebró tras perder unos 850.000 bitcoins de sus clientes. Pero prestá atención a un detalle clave: no fue Bitcoin el que falló, sino una empresa que guardaba las monedas de otros. Esa diferencia la seguimos pagando hasta hoy." },
+        { "kind": "linea", "head": "Del foro a los grandes titulares",
+          "eventos": [
+            { "fecha": "2017", "titulo": "Guerra de los bloques", "detalle": "Se separa Bitcoin Cash", "cue": "2017" },
+            { "fecha": "2021", "titulo": "Un país y una prohibición", "detalle": "El Salvador, China", "cue": "2021" },
+            { "fecha": "2024", "titulo": "Fondos cotizados en EE. UU.", "cue": "fondos cotizados" },
+            { "fecha": "2026", "titulo": "Otra pelea por las reglas", "cue": "2026" }
+          ],
+          "vo": "A partir de ahí la historia se acelera. En 2017, la comunidad vive su pelea interna más dura, y de ahí nace una moneda separada. En 2021, un país, El Salvador, la adopta como moneda de curso legal, mientras China prohíbe la minería. En 2024, Estados Unidos autoriza fondos cotizados en bolsa que invierten en Bitcoin. Y en 2026 hay otro intento fallido de cambiar las reglas. Vamos a volver sobre varios de estos momentos, pero antes hay que entender cómo funciona la máquina." }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona, sin tecnicismos",
+      "sub": "La planilla de todos, los mineros y por qué nadie puede hacer trampa",
+      "icono": "red",
+      "vo": "Capítulo seis. Cómo funciona, sin tecnicismos.",
+      "escenas": [
+        { "kind": "analogia", "head": "La gran idea: una planilla que tienen todos",
+          "a": { "icono": "banco", "label": "Banco", "detalle": "Una sola planilla, guardada por uno", "cue": "un banco" },
+          "simbolo": "→",
+          "b": { "icono": "grupo", "label": "Bitcoin", "detalle": "La misma planilla, en miles de computadoras", "cue": "copia" },
+          "nota": { "text": "Bitcoin no elimina el registro: elimina al **único dueño** del registro.", "cue": "Nadie es dueño" },
+          "vo": "Acá está la gran idea. Recordá que en un banco hay una sola planilla y la tiene el banco. Bitcoin también usa una planilla, pero en vez de que la guarde uno solo, hay miles de computadoras en todo el mundo con una copia completa. Y es pública: cualquiera puede mirarla. Nadie es dueño de ese registro, y todos pueden verificar que esté bien." },
+        { "kind": "red", "head": "Los nodos: quienes guardan la copia",
+          "nodos": 24, "semilla": 11,
+          "aparece": { "at": 0.3 },
+          "caida": { "cue": "se apagaran", "nodos": [2, 5, 9, 14, 17, 20] },
+          "notas": [
+            { "text": "Cualquiera puede correr uno", "cue": "cualquiera" },
+            { "text": "Controlan todas las reglas", "cue": "revisa" },
+            { "text": "Si caen algunos, la red sigue", "cue": "se apagaran" }
+          ],
+          "vo": "Cada una de esas computadoras se llama nodo. No hace falta permiso para tener uno: cualquiera puede instalar el programa, incluso en una computadora hogareña. Un nodo recibe cada operación, la revisa según las reglas y descarta lo que no cumple. No le cree a nadie, controla todo por su cuenta. Y si muchos de ellos se apagaran mañana, los demás seguirían funcionando sin enterarse siquiera. Para apagar Bitcoin, habría que apagarlos a todos." },
+        { "kind": "analogia", "head": "Tu cuenta: un buzón y una llave",
+          "a": { "icono": "mensaje", "label": "Dirección", "detalle": "Como un buzón: la podés compartir con cualquiera", "cue": "dirección" },
+          "simbolo": "+",
+          "b": { "icono": "llave", "label": "Clave privada", "detalle": "La llave del buzón: solo vos la tenés", "cue": "clave privada" },
+          "nota": { "text": "Sin nombre, sin documento, sin formulario. Quien tiene la clave, tiene las monedas.", "cue": "no hay cuenta" },
+          "vo": "¿Y cómo se sabe qué monedas son tuyas? Pensalo como un buzón en la calle. La dirección es el buzón: la podés compartir con cualquiera para que te manden plata. La clave privada es la llave, y solo con ella se pueden sacar las monedas. No hay cuenta, ni nombre, ni documento en la red. Y esto tiene una consecuencia muy fuerte: quien tiene la clave, tiene las monedas. Si la perdés, no hay nadie a quien llamar." },
+        { "kind": "flujo", "head": "Qué pasa cuando mandás bitcoin",
+          "nodos": [
+            { "icono": "billetera", "label": "1. Firmás", "detalle": "Tu billetera autoriza con tu clave", "cue": "firmás" },
+            { "icono": "red", "label": "2. Se difunde", "detalle": "Pasa de nodo en nodo", "cue": "se difunde" },
+            { "icono": "reloj", "label": "3. Espera", "detalle": "Queda en una sala de espera", "cue": "sala de espera" },
+            { "icono": "bloque", "label": "4. Entra a un bloque", "detalle": "Ya es parte del registro", "cue": "bloque" }
+          ],
+          "token": { "icono": "bitcoin", "cue": "confirmada" },
+          "vo": "Veamos qué pasa cuando mandás bitcoin. Primero, tu billetera arma la orden y la firmás con tu clave: es una firma matemática que prueba que sos vos sin mostrar la clave. Después, esa orden se difunde por la red, de nodo en nodo, y en segundos llega a todo el mundo. Pero todavía no es definitiva: queda en una especie de sala de espera. Recién cuando entra a un bloque queda anotada, y se la considera confirmada." },
+        { "kind": "cadena", "head": "¿Por qué se llama cadena de bloques?",
+          "bloques": [
+            { "altura": "100", "datos": "Ana paga a Beto", "cue": "un bloque" },
+            { "altura": "101", "datos": "Beto paga a Carla", "cue": "anterior" },
+            { "altura": "102", "datos": "Carla paga a Dani", "cue": "encadenado" }
+          ],
+          "rompe": { "i": 0, "datos": "Ana paga a Eva", "cue": "cambiar" },
+          "vo": "Un bloque es como una página del libro contable, con un montón de operaciones. Cada página tiene una huella digital, calculada a partir de todo su contenido. Y cada página también guarda la huella de la página anterior. Por eso queda todo encadenado. Mirá lo que pasa si alguien quiere cambiar algo viejo: cambia una operación, cambia su huella, y eso rompe la siguiente, y la siguiente. Falsificar un dato obliga a rehacer todas las páginas posteriores." },
+        { "kind": "ideas", "head": "Falta lo más difícil: ¿quién anota?", "icono": "pregunta",
+          "items": [
+            { "text": "Si anota uno solo, volvemos al banco", "cue": "volvemos" },
+            { "text": "Si votan todos, alguien puede inventar mil votos", "cue": "mil computadoras" },
+            { "text": "Hace falta un voto **que cueste algo de verdad**", "cue": "cuesten" }
+          ],
+          "vo": "Ahora, falta lo más difícil. Si todos tienen su copia, ¿quién decide qué página se agrega ahora? Si la anota uno solo siempre, volvemos al banco. Si la deciden por votación, alguien podría crear mil computadoras falsas y ganar cualquier elección. Este es el nudo que nadie había podido resolver. Y la solución de Satoshi fue brillante: que los votos cuesten algo de verdad." },
+        { "kind": "analogia", "head": "La minería es una lotería muy cara",
+          "a": { "icono": "chip", "label": "Tirar los dados", "detalle": "Billones de intentos, sin atajos", "cue": "dados" },
+          "simbolo": "→",
+          "b": { "icono": "bloque", "label": "El ganador anota", "detalle": "Y cobra una recompensa", "cue": "gana" },
+          "nota": { "text": "Tirar los dados cuesta **electricidad y máquinas**. No se puede hacer trampa.", "cue": "electricidad" },
+          "vo": "Imaginá una lotería mundial que se juega todo el tiempo. Para participar hay que tirar unos dados matemáticos, y hay que tirarlos muchísimas veces hasta que salga un resultado muy poco probable. Los que juegan son los mineros: empresas y personas con máquinas especializadas. El primero que lo consigue gana el derecho a escribir la próxima página, y cobra una recompensa. Tirar los dados consume electricidad, una cuenta muy real, y eso es lo que le da peso a su voto." },
+        { "kind": "dato", "head": "El ritmo de la red",
+          "datos": [ { "valor": "≈10 min", "etiqueta": "por bloque, en promedio", "cue": "diez minutos" }, { "valor": "2016", "etiqueta": "bloques: cada tanto se ajusta la dificultad", "cue": "2016" } ],
+          "nota": { "text": "Más máquinas no significan más bitcoins: la dificultad sube sola.", "cue": "se hace más difícil" },
+          "vo": "La lotería está calibrada para que salga un ganador cada diez minutos en promedio. ¿Y si entran más mineros? Cada 2016 bloques, unas dos semanas, todos los nodos miran cuánto tardaron y ajustan la dificultad. Si se está yendo muy rápido, la lotería se hace más difícil. Si baja la cantidad de mineros, se hace más fácil. Es un termostato automático, sin que nadie decida nada." },
+        { "kind": "comparacion", "head": "Por qué conviene ser honesto",
+          "cols": [
+            { "titulo": "Si jugás limpio", "marca": "si", "tono": "si", "items": [
+              { "text": "Cobrás la recompensa", "cue": "cobra" },
+              { "text": "Pagás la luz con eso", "cue": "paga la luz" }
+            ] },
+            { "titulo": "Si hacés trampa", "marca": "no", "tono": "no", "items": [
+              { "text": "Los nodos rechazan tu bloque", "cue": "rechazan" },
+              { "text": "Gastaste la luz y no cobrás nada", "cue": "no cobró nada" }
+            ] }
+          ],
+          "vo": "Y acá viene lo más lindo del diseño. El minero que anota bien cobra su recompensa, y con eso paga la luz y las máquinas. Pero si intenta colar una operación falsa, los nodos de todo el mundo lo rechazan en segundos, y el bloque no vale nada: gastó la electricidad y no cobró nada. Nadie necesita ser buena persona. El sistema está armado para que lo más rentable sea cumplir las reglas." }
+      ]
+    },
+    {
+      "titulo": "La regla que no cambia: 21 millones",
+      "sub": "Por qué hay un límite y qué es el halving",
+      "icono": "lingote",
+      "vo": "Capítulo siete. La regla que no cambia: veintiún millones.",
+      "escenas": [
+        { "kind": "dato", "head": "El número más famoso",
+          "datos": [ { "valor": 21000000, "etiqueta": "es la cantidad máxima de bitcoins que van a existir", "dur": 2.2, "cue": "21 millones" } ],
+          "nota": { "text": "Los dólares se emiten por decisión de un banco central. Los bitcoins, según un calendario fijo.", "cue": "banco central" },
+          "vo": "Las monedas nuevas nacen en la recompensa de los mineros: esa es la única forma de que aparezca un bitcoin. Y la cantidad total está fijada en el código desde el principio: 21 millones, y nunca más. Con el dinero común es distinto: un banco central puede decidir emitir más según las necesidades de la economía. En Bitcoin, nadie decide nada: la emisión es un calendario conocido por todos, desde el primer día." },
+        { "kind": "barras", "head": "El halving: bitcoins nuevos por cada bloque",
+          "barras": [
+            { "label": "2009", "valor": 50, "cue": "cincuenta" },
+            { "label": "2012", "valor": 25, "cue": "veinticinco" },
+            { "label": "2016", "valor": 12.5, "texto": "12,5", "cue": "doce y medio" },
+            { "label": "2020", "valor": 6.25, "texto": "6,25", "cue": "seis" },
+            { "label": "2024", "valor": 3.125, "texto": "3,125", "actual": true, "cue": "ahora" },
+            { "label": "≈2028", "valor": 1.5625, "texto": "1,5625", "futuro": true, "cue": "próximo" }
+          ],
+          "vo": "El calendario tiene una regla simple. Al principio, cada bloque nuevo traía cincuenta bitcoins de recompensa. Y cada 210.000 bloques, cerca de cuatro años, esa cantidad se corta a la mitad. Eso se llama halving. En 2012 bajó a veinticinco, en 2016 a doce y medio, en 2020 a seis con veinticinco. Y desde abril de 2024 estamos en la etapa de ahora, con 3,125 por bloque. El próximo halving se espera para 2028." },
+        { "kind": "dato", "head": "¿Cuánto falta emitir?",
+          "datos": [ { "valor": "+20 millones", "etiqueta": "ya emitidos: más del 95 % del total", "cue": "20 millones" }, { "valor": "≈2140", "etiqueta": "el año en que se emite el último", "cue": "2140" } ],
+          "nota": { "text": "Muchas monedas se perdieron para siempre: claves olvidadas, discos en la basura.", "cue": "perdieron" },
+          "vo": "Como la emisión se va achicando, la mayor parte salió muy rápido. A esta altura ya se emitieron más de 20 millones, es decir, más del 95 por ciento. Lo que queda va a tardar más de un siglo: el último bitcoin se va a minar alrededor del año 2140. Y hay otro detalle: muchas monedas se perdieron para siempre, porque alguien olvidó la clave o tiró el disco. Nadie sabe bien cuántas, aunque las estimaciones hablan de varios millones." },
+        { "kind": "analogia", "head": "No hace falta comprar uno entero",
+          "a": { "icono": "bitcoin", "label": "1 bitcoin", "cue": "un bitcoin" },
+          "simbolo": "=",
+          "b": { "icono": "moneda", "label": "100 millones de satoshis", "cue": "satoshi" },
+          "nota": { "text": "Como un peso y sus centavos, pero con ocho decimales.", "cue": "centavos" },
+          "vo": "Algo que confunde a mucha gente es creer que hay que comprar un bitcoin entero. Y no. Un bitcoin se divide en cien millones de partes. A la parte más chica se la llama satoshi, en homenaje a su creador. Es como un peso y sus centavos, solo que con ocho decimales. Podés tener una fracción muy pequeña, y funciona igual." },
+        { "kind": "comparacion", "head": "¿Y cuando no queden más por emitir?",
+          "cols": [
+            { "titulo": "Hoy cobra el minero", "icono": "pico", "items": [
+              { "text": "**Monedas nuevas** del bloque", "cue": "monedas nuevas" },
+              { "text": "**Comisiones** de quienes envían", "cue": "comisiones" }
+            ] },
+            { "titulo": "En el largo plazo", "icono": "reloj", "items": [
+              { "text": "Solo comisiones", "cue": "solo de las comisiones" },
+              { "text": "¿Alcanzan para pagar la seguridad? Es un debate abierto", "cue": "debate abierto" }
+            ] }
+          ],
+          "vo": "Hoy el minero cobra dos cosas: las monedas nuevas de cada bloque y las comisiones de quienes mandan operaciones. A medida que la emisión baja, los mineros van a tener que vivir cada vez más solo de las comisiones. ¿Van a alcanzar esas comisiones para pagar toda la seguridad que hoy tiene la red? Nadie lo sabe. Es un debate abierto, y uno de los puntos más serios que señalan sus críticos." }
+      ]
+    },
+    {
+      "titulo": "Las peleas por las reglas",
+      "sub": "Quién manda en una red sin dueño",
+      "icono": "horquilla",
+      "vo": "Capítulo ocho. Las peleas por las reglas.",
+      "escenas": [
+        { "kind": "capas", "head": "¿Quién manda en Bitcoin? Nadie… y varios",
+          "capas": [
+            { "titulo": "Programadores", "detalle": "Proponen cambios. No pueden obligar a nadie a instalarlos.", "icono": "codigo", "cue": "programadores" },
+            { "titulo": "Mineros", "detalle": "Arman los bloques. Si rompen las reglas, se los rechaza.", "icono": "pico", "cue": "mineros" },
+            { "titulo": "Quienes corren nodos", "detalle": "Deciden qué versión del programa usan.", "icono": "servidor", "cue": "corre un nodo" },
+            { "titulo": "Usuarios y empresas", "detalle": "Le dan valor a una cadena o a la otra.", "icono": "grupo", "cue": "usan la moneda" }
+          ],
+          "vo": "Si no hay dueño, ¿quién decide los cambios? Hay un equilibrio de fuerzas. Los programadores proponen, pero no pueden obligar a nadie a actualizar. Los mineros arman los bloques, pero si no siguen las reglas, se les rechaza el trabajo. Cada persona que corre un nodo elige qué versión usar. Y quienes usan la moneda terminan dándole valor a una versión o a otra. Cambiar algo importante en Bitcoin es lentísimo, a propósito, porque hace falta un acuerdo muy amplio." },
+        { "kind": "comparacion", "head": "2015-2017: la guerra de los bloques",
+          "cols": [
+            { "titulo": "Bloques más grandes", "icono": "bloque", "items": [
+              { "text": "Más operaciones y comisiones bajas", "cue": "más operaciones" },
+              { "text": "Bitcoin como efectivo de todos los días", "cue": "efectivo" }
+            ] },
+            { "titulo": "Bloques chicos", "icono": "computadora", "items": [
+              { "text": "Que cualquiera pueda correr un nodo", "cue": "cualquiera pudiera" },
+              { "text": "Escalar con otras capas por encima", "cue": "otras capas" }
+            ] }
+          ],
+          "vo": "El ejemplo más famoso es la guerra de los bloques. Cada bloque tiene un tamaño máximo, y con el auge de la red, entraba cada vez menos gente y las comisiones subían. Un bando quería bloques más grandes, que permitieran más operaciones y mantuvieran a Bitcoin como un efectivo para todos los días. El otro bando decía: si los bloques crecen, solo los centros de datos van a poder guardar la cadena. Querían que cualquiera pudiera correr un nodo, y que los pagos chicos se resolvieran en otras capas por encima." },
+        { "kind": "fork", "head": "Agosto de 2017: la red se parte",
+          "comun": 4,
+          "ramas": [
+            { "nombre": "Bitcoin", "detalle": "Mantiene bloques chicos y activa una mejora: SegWit", "n": 6, "tono": "gold", "cue": "mejora" },
+            { "nombre": "Bitcoin Cash", "detalle": "Una moneda aparte, con bloques más grandes", "n": 6, "tono": "leaf", "cue": "Bitcoin Cash" }
+          ],
+          "vo": "Después de años de peleas muy amargas, en agosto de 2017 no hubo acuerdo. La facción de bloques grandes se fue con su propia cadena, llamada Bitcoin Cash, y el resto siguió con Bitcoin, que activó una mejora técnica de la que hablamos en el próximo video. Es la prueba más clara de cómo se resuelven los conflictos en una red sin dueño: si no hay acuerdo, cada uno sigue su camino. Después, el mercado y la gente eligen." },
+        { "kind": "fork", "head": "Agosto de 2026: la historia se repite en chiquito",
+          "comun": 4,
+          "ramas": [
+            { "nombre": "La cadena principal", "detalle": "Siguió como si nada", "n": 7, "tono": "gold", "cue": "siguió" },
+            { "nombre": "La propuesta BIP-110", "detalle": "Apenas el 2,5 % de los bloques la apoyó", "n": 2, "tono": "alert", "muere": true, "cue": "se frenó" }
+          ],
+          "vo": "Y esto no es historia antigua. En agosto de 2026, un grupo quiso imponer límites a los datos que no son pagos, porque considera que ensucian la cadena. Su propuesta se conoció como BIP-110. Apenas un dos y medio por ciento de los bloques la apoyó, y cuando sus seguidores se separaron, esa cadena minoritaria se frenó casi de inmediato, mientras la principal siguió sin problemas. Quedó claro lo difícil que es cambiar las reglas sin un acuerdo amplio." },
+        { "kind": "red", "head": "2021: la prueba de fuego",
+          "nodos": 26, "semilla": 23,
+          "aparece": { "at": 0.3 },
+          "caida": { "cue": "cerca de la mitad", "nodos": [1, 3, 6, 8, 11, 13, 16, 18, 21, 24] },
+          "notas": [
+            { "text": "China prohíbe la minería", "cue": "China" },
+            { "text": "Se va cerca de la mitad de la potencia", "cue": "cerca de la mitad" },
+            { "text": "La dificultad baja y la red sigue", "cue": "ajustó" }
+          ],
+          "vo": "Y un último episodio que muestra algo notable. En 2021, China, donde estaba gran parte de la minería, la prohibió de un día para el otro. La red perdió cerca de la mitad de su potencia en unas semanas. Cualquier sistema centralizado se habría caído. Bitcoin simplemente tuvo bloques más lentos por un tiempo, la dificultad se ajustó sola, las máquinas se mudaron a otros países, y siguió funcionando sin que nadie tuviera que hacer nada." }
+      ]
+    },
+    {
+      "titulo": "Mitos y verdades",
+      "sub": "Lo que se dice de Bitcoin y qué hay de cierto",
+      "icono": "lupa",
+      "vo": "Capítulo nueve. Mitos y verdades.",
+      "escenas": [
+        { "kind": "comparacion", "head": "Mito: Bitcoin es anónimo",
+          "cols": [
+            { "titulo": "Lo que se cree", "marca": "no", "tono": "no", "items": [ { "text": "Nadie sabe quién hace qué", "cue": "anónimo" } ] },
+            { "titulo": "Lo que pasa de verdad", "marca": "si", "tono": "si", "items": [
+              { "text": "Todo queda público para siempre", "cue": "pública" },
+              { "text": "Hay direcciones en vez de nombres: es seudónimo", "cue": "seudónimo" },
+              { "text": "Una casa de cambio con tus datos te identifica", "cue": "casa de cambio" }
+            ] }
+          ],
+          "vo": "Primer mito: Bitcoin es anónimo. No lo es. Es exactamente lo contrario: cada operación queda pública para siempre, a la vista de cualquiera. Lo que hay son direcciones en lugar de nombres, por eso se dice que es seudónimo. Y en cuanto una dirección queda vinculada con tu nombre, por ejemplo porque compraste en una casa de cambio con tus datos, se puede seguir el rastro. Hay empresas enteras dedicadas a eso, y varios delincuentes fueron atrapados justamente así." },
+        { "kind": "comparacion", "head": "Mito: hackearon Bitcoin",
+          "cols": [
+            { "titulo": "Lo que se hackea", "marca": "no", "tono": "no", "items": [
+              { "text": "Casas de cambio", "cue": "casas de cambio" },
+              { "text": "Billeteras con mala seguridad", "cue": "billeteras" },
+              { "text": "Personas engañadas", "cue": "engañar" }
+            ] },
+            { "titulo": "Lo que nunca cayó", "marca": "si", "tono": "si", "items": [
+              { "text": "La red, funcionando desde 2009", "cue": "la red" },
+              { "text": "Hoy no se conoce cómo falsificar monedas", "cue": "falsificar" }
+            ] }
+          ],
+          "vo": "Segundo mito: hackearon Bitcoin. Cuando leés ese titular, casi siempre hackearon otra cosa: casas de cambio, billeteras con mala seguridad, o directamente, lograron engañar a una persona para que entregue sus claves. La red en sí sigue funcionando desde 2009. Tuvo errores de software, como el de 2010, pero hoy no se conoce ninguna manera práctica de falsificar monedas o robarlas sin la clave." },
+        { "kind": "comparacion", "head": "Tema serio: el consumo de energía",
+          "cols": [
+            { "titulo": "Lo que dicen sus críticos", "icono": "alerta", "items": [
+              { "text": "Consume como un país mediano", "cue": "país" },
+              { "text": "No se usa tanto como para justificarlo", "cue": "justifica" }
+            ] },
+            { "titulo": "Lo que dicen sus defensores", "icono": "foco", "items": [
+              { "text": "Ese gasto es lo que da la seguridad", "cue": "seguridad" },
+              { "text": "Usa energía sobrante en zonas remotas", "cue": "sobrante" }
+            ] }
+          ],
+          "vo": "Tercer tema, y este no es un mito, sino una discusión seria: el consumo de energía. Las estimaciones comparan su consumo con el de un país mediano. Sus críticos dicen que el uso real no justifica semejante gasto. Sus defensores responden que ese gasto es, justamente, lo que da seguridad, y que muchos mineros buscan energía sobrante en lugares remotos, adonde nadie más la aprovecha. Las dos cosas tienen algo de cierto, y vale la pena tener las dos en la cabeza." },
+        { "kind": "ideas", "head": "Mito: un gobierno lo puede apagar", "icono": "banco",
+          "items": [
+            { "text": "**Lo que sí pueden:** regular casas de cambio, prohibir minar, cobrar impuestos", "cue": "regular" },
+            { "text": "**Lo que no pueden, solos:** apagar la red global", "cue": "no puede apagar" },
+            { "text": "Pero una acción coordinada le pegaría muy fuerte al uso cotidiano", "cue": "coordinada" }
+          ],
+          "vo": "Cuarto mito: un gobierno lo puede apagar. Un gobierno puede regular las casas de cambio, prohibir la minería en su territorio, y exigir que se paguen impuestos, y eso afecta mucho a sus ciudadanos. Pero no puede apagar una red que está repartida en más de cien países. Ahora, tampoco es invencible. Una acción coordinada entre las grandes potencias le pegaría muy fuerte al uso cotidiano, aunque la red técnica siguiera andando." }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y para quién es",
+      "sub": "Para qué sirve hoy y cuándo conviene mirar otra red",
+      "icono": "balanza",
+      "vo": "Capítulo diez. Ventajas, desventajas y para quién es.",
+      "escenas": [
+        { "kind": "comparacion", "head": "De efectivo digital a reserva de valor",
+          "cols": [
+            { "titulo": "La idea de 2008", "icono": "billete", "items": [
+              { "text": "Efectivo electrónico", "cue": "efectivo" },
+              { "text": "Para pagar el café", "cue": "café" }
+            ] },
+            { "titulo": "El uso principal hoy", "icono": "lingote", "items": [
+              { "text": "Muchos lo ven como oro digital", "cue": "oro digital" },
+              { "text": "Pagos chicos, en una capa aparte", "cue": "pagos chicos" }
+            ] }
+          ],
+          "vo": "Antes del balance, una aclaración. El título del documento de Satoshi hablaba de efectivo, y al principio la idea era pagar hasta el café. Pero con el paso del tiempo, sobre todo después de la guerra de los bloques, muchos pasaron a verlo más como oro digital: algo escaso, difícil de confiscar, y que se guarda más de lo que se gasta. Para los pagos chicos existe hoy una capa aparte, llamada Lightning, que vemos en el próximo video." },
+        { "kind": "comparacion", "head": "El balance",
+          "cols": [
+            { "titulo": "A favor", "marca": "si", "tono": "si", "items": [
+              { "text": "La red más probada: sigue en pie desde 2009", "cue": "más de diecisiete años" },
+              { "text": "Muy difícil de censurar o de cambiarle las reglas", "cue": "censurar" },
+              { "text": "Emisión fija y conocida", "cue": "emisión" },
+              { "text": "No depende de ninguna empresa", "cue": "empresa" }
+            ] },
+            { "titulo": "En contra", "marca": "no", "tono": "no", "items": [
+              { "text": "Pocas operaciones: unas siete por segundo", "cue": "siete" },
+              { "text": "Comisiones altas cuando hay mucho uso", "cue": "comisiones" },
+              { "text": "Precio muy volátil", "cue": "volátil" },
+              { "text": "Errores irreversibles", "cue": "irreversible" }
+            ] }
+          ],
+          "vo": "Vamos al balance. A favor: es la red más probada, con más de diecisiete años funcionando. Es muy difícil de censurar, y aún más difícil cambiarle las reglas. Su emisión es fija y conocida. Y no depende de ninguna empresa. En contra: la red base procesa pocas operaciones, unas siete por segundo como mucho, contra las miles de una red de tarjetas. Las comisiones se disparan cuando hay mucho uso. El precio es muy volátil, así que no es un lugar tranquilo para guardar la plata del mes. Y un error es irreversible: si mandás mal o perdés la clave, no hay vuelta atrás." },
+        { "kind": "comparacion", "head": "¿Elegir Bitcoin o elegir otra red?",
+          "cols": [
+            { "titulo": "Bitcoin encaja si buscás", "marca": "si", "tono": "si", "items": [
+              { "text": "Guardar valor con reglas que no cambian", "cue": "guardar" },
+              { "text": "Tener el control sin depender de nadie", "cue": "control" },
+              { "text": "La mayor seguridad de la red base", "cue": "seguridad" }
+            ] },
+            { "titulo": "Otra red encaja mejor si buscás", "marca": "no", "tono": "no", "items": [
+              { "text": "Aplicaciones y contratos complejos", "cue": "aplicaciones" },
+              { "text": "Muchísimas operaciones muy baratas", "cue": "muy baratas" },
+              { "text": "Dólares digitales para el día a día", "cue": "dólares digitales" }
+            ] }
+          ],
+          "vo": "¿Cuándo tiene sentido Bitcoin y cuándo otra red? Esto no es un consejo de inversión, es una comparación de herramientas. Bitcoin encaja si lo que querés es guardar valor con reglas que no cambian, tener el control sin depender de nadie y aprovechar la mayor seguridad de la red base. Pero si querés aplicaciones y contratos complejos, o miles de operaciones muy baratas, o usar dólares digitales en el día a día, seguramente haya otra red pensada para eso. Y de eso se trata esta serie." },
+        { "kind": "alerta", "head": "Antes de tocar un bitcoin",
+          "titulo": "Lo que nadie te avisa",
+          "items": [
+            { "text": "Si te prometen ganancia segura, **es una estafa**", "cue": "ganancia" },
+            { "text": "Tu frase semilla no se comparte. Nunca.", "cue": "frase semilla" },
+            { "text": "En una casa de cambio, dependés de esa empresa", "cue": "casa de cambio" }
+          ],
+          "consejo": { "text": "Poné solo lo que podés perder, y andá probando con poco.", "cue": "podés perder" },
+          "vo": "Y tres avisos, porque este canal es para gente que está empezando. Si alguien te promete una ganancia segura con Bitcoin, es una estafa, sin excepciones. Tu frase semilla no se comparte con nadie, ni aunque te escriba alguien que parezca del soporte técnico. Y si dejás tus monedas en una casa de cambio, dependés de esa empresa, como les pasó a los clientes de Mt. Gox. Si algún día decidís usarlo, poné solo lo que podés perder, y andá probando con montos chicos." }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Y qué viene en el modo técnico",
+      "icono": "libro",
+      "vo": "Para cerrar, lo que aprendiste.",
+      "escenas": [
+        { "kind": "cierre", "head": "Bitcoin en cinco ideas",
+          "resumen": [
+            { "text": "Resuelve el doble gasto **sin un intermediario**", "cue": "doble gasto" },
+            { "text": "Una planilla pública, copiada en miles de nodos", "cue": "planilla" },
+            { "text": "La minería hace **caro** falsificar", "cue": "carísimo" },
+            { "text": "Máximo 21 millones, con recorte cada cuatro años", "cue": "21 millones" },
+            { "text": "Se cambia poco y lento, a propósito", "cue": "muy lento" }
+          ],
+          "proximoCue": "próximo video",
+          "vo": "Resumamos. Bitcoin resolvió el problema del doble gasto sin un intermediario. Lo hace con una planilla pública, copiada en miles de nodos. La minería hace que falsificar sea carísimo, porque cada bloque cuesta energía real, y cambiar el pasado cuesta más todavía. Hay un máximo de 21 millones, con recortes a la emisión cada cuatro años. Y todo se cambia muy lento, a propósito. En el próximo video abrimos la máquina: vamos a ver un hash de verdad, a minar un bloque real y a entender qué hay adentro de cada transacción. Te espero ahí." }
+      ]
+    }
+  ]
+}

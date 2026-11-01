@@ -37,3 +37,7 @@ desktop.ini
 
 # Modelo de voz Piper (114 MB, ver plantilla/README.md → Voz)
 plantilla/voces-piper/
+
+# Videos largos: el mp4 final se regenera con plantilla/largos/make-largo.mjs
+salida/largos/*.mp4
+salida/largos/subidos/*.mp4
