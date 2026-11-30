@@ -19,6 +19,8 @@ CHECKLIST-LARGOS.md         ← estado (autogenerado)
 | `… <slug> --cap 3` | lo mismo, check y snapshots solo del capítulo 3 |
 | `… <slug> --render` | además renderiza los capítulos que cambiaron y arma el mp4 (**en segundo plano**) |
 | `… --checklist` | regenera `CHECKLIST-LARGOS.md` |
+| `… <slug> --verificar` | transcribe **todas** las oraciones con Whisper y lista las que no se entienden (no cambia nada; ~20 min) |
+| `… <slug> --retomar "fragmento"` | rehace las oraciones que contienen el fragmento: varias tomas, Whisper elige la buena (se puede repetir; `--tomas N`, por defecto 6) |
 
 Flags: `--no-check`, `--no-snapshot`, `--draft`.
 
@@ -88,3 +90,27 @@ Tiempos: cada elemento acepta `"cue": "palabras de la voz"` (lo más usado) o `"
 6. Sumar a la BITÁCORA lo que haya salido mal.
 
 Para revisar cómo lee Daniela sin escuchar: `PiperVoice.load(modelo).phonemize(texto)` devuelve los fonemas. Sirve para números y siglas; igual hace falta que el dueño lo escuche.
+
+## Cuando una palabra suena mal (texto bien, audio mal)
+
+Ejemplo real: en `bitcoin-1-historia` Daniela decía «hay una **ped**» en vez de «red», y «dueño» sin la ñ. Los fonemas estaban bien:
+el problema es que **Piper sintetiza con azar**, así que la misma oración puede salir bien en una toma y mal en otra. Por eso:
+
+1. **Confirmar:** `node plantilla/largos/make-largo.mjs <slug> --verificar` transcribe cada oración con Whisper (local, `tomas-voz.py`)
+   y marca con ✗ las que no coinciden con la ficha. Hay muchos falsos avisos (Whisper escribe números con cifras, pasa el voseo
+   a «tú» y destroza los nombres en inglés): buscar palabras comunes mal oídas que se repiten. En Bitcoin 1 fueron «red» → «app»,
+   «grada», «perca» y «reglas» → «velas»: la «r» suave de Daniela.
+2. **Si la palabra falla siempre** (en varias oraciones o tomas): sumar una forma escrita solo para la voz en `pronunciacion.json`
+   (el subtítulo sigue mostrando el texto original). Elegir entre variantes con Whisper, no a ciegas: `dueño` → `duenio` funcionó
+   en todos los contextos; `dueñio`, `duéño` y `due ño` no.
+3. **Si falla una oración puntual** (como «red», que ninguna reescritura arregla siempre):
+   `node plantilla/largos/make-largo.mjs <slug> --retomar "Hay una red que funciona"` genera hasta 6 tomas y se queda con la que
+   Whisper entiende igual a la ficha. La toma actual compite con las nuevas, así que nunca se cambia por una peor.
+   Se puede repetir `--retomar` (ej. `--retomar " red" --retomar "reglas"`) y subir `--tomas 10`.
+4. **Reglas automáticas en `vozText`** (solo afectan la voz): la «r» suave antes de consonante parte la palabra («ser vidor»,
+   igual que en los Shorts) y la «s» final antes de una palabra con «r» se escribe «h» («lah reglas», «se leh rechaza»): sin eso,
+   Daniela se come la r y se oye «las velas».
+5. `--render` rehace solo los capítulos cuya voz cambió (cambian las duraciones y, con ellas, el hash del capítulo).
+
+La toma elegida queda guardada con el mismo nombre (`assets/voice/<hash>.wav`), así que no se pierde al volver a correr `make-largo`.
+Si se borra `videos/_largos/<slug>/` o cambia el texto de la oración, hay que volver a `--retomar`.

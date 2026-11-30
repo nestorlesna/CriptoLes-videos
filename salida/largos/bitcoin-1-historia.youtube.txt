@@ -11,13 +11,13 @@ Este es el primer video largo de la serie sobre las grandes redes. Acá no hace 
 00:51 El problema que había que resolver
 02:13 Los que lo intentaron antes
 03:39 2008: aparece Satoshi Nakamoto
-05:39 De juguete de nerds a fenómeno mundial
-07:57 Cómo funciona, sin tecnicismos
-11:26 La regla que no cambia: 21 millones
-13:23 Las peleas por las reglas
-15:30 Mitos y verdades
-17:09 Ventajas, desventajas y para quién es
-19:00 Lo que aprendiste
+05:40 De juguete de nerds a fenómeno mundial
+07:58 Cómo funciona, sin tecnicismos
+11:27 La regla que no cambia: 21 millones
+13:24 Las peleas por las reglas
+15:31 Mitos y verdades
+17:10 Ventajas, desventajas y para quién es
+19:01 Lo que aprendiste
 
 📖 GLOSARIO
 • Doble gasto: usar la misma plata digital dos veces.

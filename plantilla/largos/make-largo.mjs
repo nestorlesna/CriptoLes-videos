@@ -5,6 +5,8 @@
 //   node plantilla/largos/make-largo.mjs <slug> --render           lo anterior + render capítulo por capítulo (retoma los ya hechos) → mp4 final
 //   node plantilla/largos/make-largo.mjs <slug> --info             duración estimada por capítulo, sin voz ni render
 //   node plantilla/largos/make-largo.mjs --checklist               regenera CHECKLIST-LARGOS.md
+//   … <slug> --retomar "fragmento"   rehace con Whisper las oraciones que contienen el fragmento (se puede repetir; --tomas N, def. 6)
+//   … <slug> --verificar             transcribe TODAS las oraciones con Whisper y lista las que no se entienden (no cambia nada)
 //
 // Flags: --no-check · --no-snapshot · --draft (render borrador)
 // A diferencia de los Shorts: la voz se genera por ORACIÓN (los cue y los subtítulos usan tiempos reales), cada capítulo es un
@@ -24,7 +26,9 @@ const HF = "npx --yes hyperframes@0.8.150";
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
 const opt = (f) => (args.includes(f) ? args[args.indexOf(f) + 1] : null);
-const slug = args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--cap");
+const CON_VALOR = ["--cap", "--retomar", "--tomas"];
+const slug = args.find((a, i) => !a.startsWith("--") && !CON_VALOR.includes(args[i - 1]));
+const optAll = (f) => args.flatMap((a, i) => (a === f && args[i + 1] ? [args[i + 1]] : []));
 const VOICE = "es_AR-daniela-high";
 const VO_LEAD = 0.35, GAP = 0.3, TAIL = 0.65, CPS = 17.7; // CPS: caracteres por segundo incluyendo pausas (solo para --info)
 const SUB_MAX = 112; // caracteres por subtítulo (2 líneas)
@@ -51,7 +55,10 @@ function vozText(s, map) {
     out = out.replace(new RegExp(`(?<![\\p{L}\\p{N}])${safe}(?![\\p{L}\\p{N}])`, "gu"), map[k]);
   }
   // Misma regla que los Shorts: la "r" suave antes de consonante se pierde si no se parte la palabra.
-  return out.replace(/\p{L}{5,}/gu, (w) => w.replace(/(?<=[aeiouáéíóú]r)(?=[^aeiouáéíóúhlr\s])/giu, " "));
+  out = out.replace(/\p{L}{5,}/gu, (w) => w.replace(/(?<=[aeiouáéíóú]r)(?=[^aeiouáéíóúhlr\s])/giu, " "));
+  // La "s" final pegada a una palabra con "r" inicial se come la r ("las reglas" → "las velas", "les rechaza" → "les echa").
+  // Escribirla "h" (muda para Piper, como la s aspirada rioplatense) lo arregla: medido con Whisper, 10/12 contra 0/8.
+  return out.replace(/(?<=\p{L})s (?=[rR])/gu, "h ");
 }
 function oraciones(vo) {
   const parts = String(vo).trim().split(/(?<=[.!?…])\s+(?=[¿¡"«A-ZÁÉÍÓÚÑ0-9])/u);
@@ -120,6 +127,24 @@ function generarVoz(dir, caps) {
     meta.voices.forEach((v) => (manifest[v.id] = v.duration_s));
     writeFileSync(manifestPath, JSON.stringify(manifest, null, 0));
   } else console.log("· voz: sin cambios");
+  // Tomas verificadas: Piper es aleatorio, así que se generan varias y Whisper elige la que se entiende (ver tomas-voz.py).
+  const frags = optAll("--retomar").map((f) => f.toLowerCase());
+  if (frags.length || has("--verificar")) {
+    const lines = new Map();
+    for (const c of caps) for (const e of c.escenas) for (const o of e.oraciones)
+      if (has("--verificar") || frags.some((f) => plain(o.t).toLowerCase().includes(f))) lines.set(o.key, { id: o.key, text: vozText(o.t, map), esperado: plain(o.t) });
+    if (!lines.size) throw new Error(`ninguna oración contiene: ${frags.join(" / ")}`);
+    const tomas = has("--verificar") ? 0 : Number(opt("--tomas") || 6);
+    console.log(`· whisper: ${tomas ? `retomando ${lines.size} oraciones (hasta ${tomas} tomas)` : `verificando ${lines.size} oraciones`}`);
+    writeFileSync(join(dir, "tomas_request.json"), JSON.stringify({ voice: VOICE, tomas, lines: [...lines.values()] }));
+    const r = spawnSync(`python "${join(HERE, "tomas-voz.py")}" tomas_request.json tomas_meta.json`, { cwd: dir, shell: true, stdio: ["ignore", "inherit", "pipe"], encoding: "utf8" });
+    if (r.status !== 0) { console.error(r.stderr); throw new Error("tomas-voz falló"); }
+    const meta = JSON.parse(readFileSync(join(dir, "tomas_meta.json"), "utf8"));
+    if (tomas) { meta.forEach((v) => (manifest[v.id] = v.duration_s)); writeFileSync(manifestPath, JSON.stringify(manifest, null, 0)); }
+    const malas = meta.filter((v) => v.score < 0.999);
+    console.log(malas.length ? `  ⚠ ${malas.length} oraciones con diferencias (ver tomas_meta.json; Whisper también se equivoca: escuchar antes de tocar)` : "  ✓ todas se entienden");
+    if (has("--verificar")) process.exit(0);
+  }
   return manifest;
 }
 
