@@ -3,7 +3,7 @@
 Videos de 20 minutos o más, en 1920×1080, pensados para verse en PC. Cada red tiene una explicación para cualquiera y después una
 parte técnica. Se producen con `plantilla/largos/` (ver `plantilla/largos/README.md`). Las fichas van en `largos/<slug>.json`.
 
-Estado (2026-11-01): Bitcoin renderizado como piloto (2 videos: 19:34 y 18:22), sin subir. **Las otras nueve redes esperan la revisión del formato.**
+Estado (2026-12-01): **Piloto de Bitcoin aprobado por el dueño** (2 videos: 19:35 y 18:23, voz corregida y verificada con Whisper), sin subir. Se puede seguir con las otras nueve redes.
 
 ## Las 10 redes y por qué
 

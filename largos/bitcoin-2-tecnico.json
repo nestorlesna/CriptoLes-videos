@@ -4,7 +4,7 @@
   "red": "Bitcoin",
   "parte": "Parte 2 de 2",
   "color": "#F7931A",
-  "revisado": false,
+  "revisado": true,
   "musicVolume": 0.09,
   "proximo": "Ethereum: la computadora mundial",
   "miniatura": { "ticker": "₿", "titulo": ["Bitcoin", "**por dentro**"], "sello": "Modo técnico" },
