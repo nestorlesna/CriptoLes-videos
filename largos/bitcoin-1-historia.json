@@ -4,7 +4,7 @@
   "red": "Bitcoin",
   "parte": "Parte 1 de 2",
   "color": "#F7931A",
-  "revisado": false,
+  "revisado": true,
   "musicVolume": 0.09,
   "proximo": "Bitcoin por dentro: el modo técnico",
   "miniatura": { "ticker": "₿", "titulo": ["Bitcoin", "**de punta**", "**a punta**"], "sello": "Historia y cómo funciona" },

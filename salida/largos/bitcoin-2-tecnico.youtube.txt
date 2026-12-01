@@ -12,13 +12,13 @@ Segunda parte de la serie sobre Bitcoin. Todos los hashes que ves en pantalla so
 01:46 Claves y firmas: qué es tuyo y por qué
 03:48 Transacciones: no hay saldos, hay billetes
 05:55 Del mempool al bloque
-07:53 Minería: la búsqueda del nonce
-10:09 Consenso: la cadena con más trabajo
-11:45 La matemática de la emisión
-13:06 Cómo se actualiza una red sin dueño
-14:53 Lightning y lo que vive encima
-16:48 Los desafíos abiertos
-17:52 Lo que te llevás
+07:54 Minería: la búsqueda del nonce
+10:10 Consenso: la cadena con más trabajo
+11:46 La matemática de la emisión
+13:07 Cómo se actualiza una red sin dueño
+14:54 Lightning y lo que vive encima
+16:49 Los desafíos abiertos
+17:53 Lo que te llevás
 
 📖 GLOSARIO
 • Hash: huella digital de tamaño fijo, imposible de revertir en la práctica.
