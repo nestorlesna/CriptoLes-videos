@@ -1,101 +1,753 @@
-# Serie «Las grandes redes»: videos largos horizontales
+# Serie «Las grandes redes»: plan completo (largos + Shorts)
 
-Videos de 20 minutos o más, en 1920×1080, pensados para verse en PC. Cada red tiene una explicación para cualquiera y después una
-parte técnica. Se producen con `plantilla/largos/` (ver `plantilla/largos/README.md`). Las fichas van en `largos/<slug>.json`.
+Este archivo es la **guía de producción** de la serie: con lo que está acá se tienen que poder escribir las fichas y producir los
+videos sin volver a planificar. Cada red tiene un video largo horizontal (o dos) y un paquete de Shorts verticales que lo acompañan.
 
-Estado (2026-12-01): **Piloto de Bitcoin aprobado por el dueño** (2 videos: 19:35 y 18:23, voz corregida y verificada con Whisper), sin subir. Se puede seguir con las otras nueve redes.
+- Largos: 1920×1080, se producen con `plantilla/largos/` (ver `plantilla/largos/README.md`). Fichas en `largos/<slug>.json`.
+- Shorts: 1080×1920, se producen con el pipeline de siempre (`plantilla/make-video.mjs`, ver `plantilla/README.md`). Fichas en
+  `temas/<clave>.json` y una fila en `temas/temas.csv`.
+- Estado de los largos: `CHECKLIST-LARGOS.md`. Estado de los Shorts: `CHECKLIST.md`.
 
-## Las 10 redes y por qué
+## Estado (2026-12-01)
 
-| # | Red | Moneda | Videos | Por qué entra | Ángulo de la historia |
-|---|---|---|---|---|---|
-| 1 | **Bitcoin** | BTC | 2 | La red original | Dinero sin intermediario |
-| 2 | **Ethereum** | ETH | 2 | Donde nacieron los contratos inteligentes, y la red con más valor en DeFi | Una computadora mundial |
-| 3 | **Solana** | SOL | 2 | La gran apuesta por la velocidad en una sola capa | Rápida a costa de exigirle más a los nodos |
-| 4 | **BNB Chain** | BNB | 1 | Pedida por el dueño; la más ligada a una empresa | Comodidad contra descentralización |
-| 5 | **XRP Ledger** | XRP | 1 | De las más antiguas, con otro consenso | Pagos internacionales y su juicio con el regulador |
-| 6 | **Tron** | TRX | 1 | Muy usada para mover dólares digitales, relevante en Latinoamérica | Una red famosa por una sola cosa |
-| 7 | **Cardano** | ADA | 1 | Pedida por el dueño; el enfoque académico | Lento y revisado por pares, ¿virtud o defecto? |
-| 8 | **Polkadot** | DOT | 1 | Pedida por el dueño; muchas cadenas conectadas | Del cofundador de Ethereum, una idea que tuvo que cambiar |
-| 9 | **Avalanche** | AVAX | 1 | Otro consenso y cadenas a medida | Redes propias para empresas y activos reales |
-| 10 | **Hyperliquid** | HYPE | 1 | La novedad que más da que hablar en 2026 | Una red entera construida para operar derivados |
+| Red | Largo | Estado |
+|---|---|---|
+| Bitcoin | `bitcoin-1-historia`, `bitcoin-2-tecnico` | ✅ Aprobados por el dueño, **subidos a mano y programados: 1/12 y 2/12 a las 12:00** (en `salida/largos/subidos/`) |
+| Ethereum en adelante | — | Planificado en este archivo, sin fichas todavía |
 
-Quedan como candidatas si la serie sigue: Sui, TON y las capas 2 de Ethereum (que igual aparecen en el video de Ethereum).
+Ningún Short de redes está escrito todavía.
 
-Total estimado: 13 videos.
+## Orden de producción y por qué
 
-## Esqueleto de cada video
+| # | Red | Largos | Shorts | Por qué en este lugar |
+|---|---|---|---|---|
+| 1 | **Bitcoin** | 2 ✅ | 3 | La red original (hecha) |
+| 2 | **Ethereum** | 2 | 6 | El video 2 de Bitcoin ya termina anunciándola |
+| 3 | **Capas 2 de Ethereum** | 1 | 5 | Sigue directo de Ethereum: cómo escala |
+| 4 | **Polygon** | 1 | 3 | La «capa 2» más conocida, que en su origen no lo era: cierra el bloque Ethereum |
+| 5 | **Solana** | 2 | 5 | La apuesta contraria: escalar en una sola capa |
+| 6 | **BNB Chain** | 1 | 4 | Compatible con Ethereum y ligada a una empresa |
+| 7 | **Tron** | 1 | 4 | Otra red de empresa, famosa por mover dólares digitales |
+| 8 | **XRP Ledger** | 1 | 4 | De las más antiguas, sin minería ni participación |
+| 9 | **TON** | 1 | 4 | Una red nacida dentro de una app de mensajería |
+| 10 | **Cardano** | 1 | 4 | El enfoque académico |
+| 11 | **Polkadot** | 1 | 4 | Muchas cadenas conectadas, del cofundador de Ethereum |
+| 12 | **Avalanche** | 1 | 4 | Otro consenso y redes propias para empresas |
+| 13 | **Sui** | 1 | 4 | Nueva generación: modelo de objetos |
+| 14 | **Hyperliquid** | 1 | 4 | Una red entera hecha para operar derivados (la más riesgosa de explicar, va al final) |
+| — | **Shorts cruzados** | — | 4 | Temas que atraviesan varias redes (puentes, EVM, misma moneda en varias redes) |
+
+**Total: 15 largos nuevos + 2 hechos, y 62 Shorts.**
+
+Quedan como candidatas si la serie sigue: Aptos (hermana de Sui), Stellar (hermana de XRP), Near, Cosmos, Litecoin y Dogecoin
+(estas dos podrían ir en un solo largo: «las copias de Bitcoin»).
+
+## Calendario propuesto (lo decide el dueño)
+
+- **Largos:** uno por semana a las 12:00 hora Uruguay (GMT-3). Las redes de dos partes publican la parte 2 al día siguiente,
+  igual que Bitcoin.
+- **Shorts:** uno por día a las 18:00, de la red del largo de esa semana. Así los Shorts llevan público al largo y viceversa.
+- **Mientras se produce Ethereum:** los 3 Shorts de Bitcoin cubren los días vacíos desde el 3/12.
+- Ritmo de producción: un largo lleva ~1 día de guion + ~1 h de voz y verificación + ~1 h de render. Los Shorts de cada red se
+  escriben juntos, después del largo, reutilizando los datos ya verificados.
+
+## Flujo de producción de cada red
+
+1. **Verificar datos con búsqueda** (la lista de cada red está abajo, en «Datos a verificar») y anotar los confirmados en la
+   sección «Datos verificados» del final, como se hizo con Bitcoin. Lo que no se pueda confirmar no entra, o va sin cifra.
+2. **Escribir la ficha del largo** siguiendo los capítulos de esta guía. Correr `--info` (17,7 caracteres de voz ≈ 1 s).
+3. **Pronunciación:** sumar a `plantilla/largos/pronunciacion.json` los términos de la lista de cada red.
+4. `node plantilla/largos/make-largo.mjs <slug>` → mirar contact sheets y los `⚠` de `cue`.
+5. **Voz:** `--verificar` (Whisper) → `--retomar "fragmento"` en las frases mal oídas de verdad (ignorar cifras, siglas y el
+   voseo que Whisper pasa a «tú»). Palabras que fallan siempre → `pronunciacion.json`, eligiendo la escritura con Whisper.
+   Ver «Cuando una palabra suena mal» en `plantilla/largos/README.md`.
+6. `--render` en segundo plano, **con la PC sin suspenderse** (si se corta, volver a correr: retoma).
+7. Revisión del dueño → `"revisado": true` → subir (el dueño o el skill `youtube-upload`) → mover a `salida/largos/subidos/`.
+8. **Shorts de la red:** escribir las fichas (`temas/`), sumarlas a `temas/temas.csv`, `node plantilla/validar-fichas.mjs`,
+   `make-video` de a uno, revisar contact sheets, render. Una red por vez, con revisión del dueño.
+9. Sumar a `plantilla/BITACORA.md` lo que haya salido mal.
+
+## Esqueleto de cada video largo
 
 1. **Gancho:** una pregunta o una historia concreta, nunca una definición.
 2. **El problema:** qué quería resolver esta red que las anteriores no resolvían.
 3. **Historia:** personas, fechas, crisis y decisiones.
 4. **Cómo funciona, sin tecnicismos:** con un ejemplo que atraviesa todo el capítulo.
-5. **Modo técnico:** consenso, modelo de datos, comisiones, lenguaje, cifras verificables.
+5. **Modo técnico** (`"nerd": true`): consenso, modelo de datos, comisiones, lenguaje, cifras verificables.
 6. **Monedas importantes de la red:** nativa, estables y las principales aplicaciones (`kind: monedas`).
 7. **En qué se especializa, ventajas y desventajas.**
 8. **Cuándo elegirla y cuándo no:** comparación de herramientas, no consejo de inversión.
-9. **Cierre:** cinco ideas y el enlace con la próxima red.
+9. **Cierre:** cinco ideas y el enlace con la próxima red (`kind: cierre`, `proximo` de la ficha).
 
-Si la red da para dos videos: la parte 1 llega hasta el punto 4 y a su propio balance (7 y 8), y la parte 2 es técnica (5 y 6).
+Si la red da para dos videos: la parte 1 llega hasta el punto 4 y su propio balance (7 y 8), y la parte 2 es técnica (5 y 6).
+Las redes de un solo video llevan todo, con el modo técnico más corto (2–3 capítulos). Duración: 15–20 min las de un video,
+~20 min cada parte las de dos. Modelo a copiar: `largos/bitcoin-1-historia.json` y `largos/bitcoin-2-tecnico.json`.
 
-## Temario
+## Reglas de los Shorts de redes
 
-### 2. Ethereum (2 videos)
-- **Parte 1:** los límites de Script que vimos en Bitcoin, Vitalik Buterin con 19 años, la DAO y la división de 2016 (Ethereum y Ethereum Classic), el auge de las aplicaciones, la Fusión de 2022 y qué cambió, las comisiones y por qué aparecieron las capas 2. Balance.
-- **Parte 2:** máquina virtual, modelo de cuentas contra UTXO, gas y quema de comisiones, prueba de participación y validadores, capas 2 y cómo publican datos, contratos con un ejemplo real.
-- **Monedas:** ETH, las estables (USDT, USDC y las descentralizadas), UNI, AAVE, LINK, bitcoin envuelto.
+- **Formato:** el de siempre (`plantilla/README.md`): una sola idea, ~50–60 s, voseo, Daniela, Noche Dorada.
+- **Clave:** `red-<red>-<tema>` (ej. `red-eth-el-gas`), así quedan agrupados y no chocan con los 59 existentes.
+- **Nivel en `temas.csv`:** `Redes` (nuevo; revisar que el validador y la descripción lo acepten). Estado inicial: `propuesto`.
+- **Cierre:** en vez de enlazar al próximo tema del CSV, invita al largo de la red («el video completo de Ethereum está en el
+  canal») y `youtube.descripcion` lo nombra en `{{SIGUIENTE}}`.
+- **No repetir lo que ya existe.** Ya hay Shorts de: qué es Bitcoin, quién lo creó, qué es Ethereum, contratos inteligentes,
+  prueba de participación, quemar cripto, tipos de stablecoin, capas 2 con Lightning, trilema, ataque del 51 %, minería,
+  21 millones y halving, comisiones, tokens y altcoins, DeFi, NFT. Los de redes **los citan y van un paso más allá**.
+- **Marcas (decisión pendiente del dueño):** la regla de los Shorts es «nada de marcas». Propuesta: en los Shorts de redes se
+  nombra la red, su moneda y sus fundadores (ya se hacía con Bitcoin y Ethereum) y, de forma descriptiva y solo cuando la red no
+  se entiende sin ella, la empresa ligada (Binance en BNB Chain, Ripple en XRP, Telegram en TON, la casa de cambio que quebró en
+  Solana). Nunca logos, precios, capitalización ni recomendaciones.
+- **Riesgo:** los Shorts de memecoins, derivados, apalancamiento y «tocar para ganar» llevan escena de alerta obligatoria.
 
-### 3. Solana (2 videos)
-- **Parte 1:** Anatoly Yakovenko y el reloj de la red, el golpe de la quiebra de FTX en 2022, los cortes de servicio, el regreso con las memecoins y los pagos. Balance.
-- **Parte 2:** prueba de historia, ejecución en paralelo, requisitos de hardware de un validador, clientes alternativos, modelo de comisiones.
-- **Monedas:** SOL, USDC y USDT en Solana, las principales de sus aplicaciones (se confirman al escribir).
+## Reglas de contenido (largos y Shorts de redes)
 
-### 4. BNB Chain
-Del token de una casa de cambio a una red, compatibilidad con Ethereum, pocos validadores y qué implica, quema periódica de BNB, la relación con Binance y sus problemas legales. Monedas: BNB, CAKE, estables.
+| Regla | Shorts de siempre | Videos largos | Shorts de redes |
+|---|---|---|---|
+| Formato | 1080×1920, ~60 s | 1920×1080, sin máximo | 1080×1920, ~60 s |
+| Ideas por video | Una | Una historia completa, por capítulos | Una |
+| Marcas | Ninguna | **Se nombran cuando son parte de la historia**, de forma descriptiva | Red, moneda y fundadores; empresa ligada solo si hace falta (pendiente) |
+| Logos | Ninguno | Ninguno: fichas con el símbolo de la moneda | Ninguno |
+| Precios | Ninguno | Ninguno, tampoco capitalización ni rankings por valor | Ninguno |
+| Recomendaciones | Ninguna | Ninguna. «Cuándo elegirla» compara herramientas | Ninguna |
+| Voseo, voz, identidad | Daniela, Noche Dorada | Igual | Igual |
+| Música | 0,18 | 0,09 | 0,18 |
+| Datos | Verificables | Verificados con búsqueda antes de escribir; lo que cambia, sin cifra o como orden de magnitud | Igual que los largos |
 
-### 5. XRP Ledger
-El origen de 2012, por qué no hay minería, consenso entre validadores de confianza, Ripple la empresa contra XRP la moneda, el juicio con la SEC, la emisión y el libro de órdenes propio. Monedas: XRP, RLUSD.
+---
 
-### 6. Tron
-Justin Sun, la compatibilidad con Ethereum, por qué terminó siendo la vía de muchos dólares digitales, energía y ancho de banda en lugar de gas, 27 superrepresentantes, críticas sobre centralización. Monedas: TRX, USDT, USDD.
+# Plan por red
 
-### 7. Cardano
-Charles Hoskinson, el camino académico, Ouroboros, el modelo eUTXO y por qué es distinto a las cuentas, gobernanza en cadena, las críticas por la lentitud y el uso. Monedas: ADA y las principales de su ecosistema.
+Convenciones de cada sección:
+- **Ficha:** `slug`, `color` (número de capítulo, barras y miniatura; revisar contraste en el `check`), `miniatura.ticker`,
+  `sello`, `proximo`.
+- **Capítulos:** título y contenido, con los `kind` sugeridos entre corchetes (ver el kit en `plantilla/largos/README.md`).
+- **Datos a verificar:** escritos de memoria (corte a mediados de 2026). **Ninguno entra al guion sin confirmarlo.**
+- **Pronunciación:** términos para `plantilla/largos/pronunciacion.json` (y el de los Shorts si se usan ahí); la escritura
+  propuesta se confirma con Whisper.
 
-### 8. Polkadot
-Gavin Wood y el documento que definió Solidity, cadena central y cadenas conectadas, seguridad compartida, las subastas que no terminaron de funcionar, el giro hacia un modelo más flexible. Monedas: DOT y las principales de sus cadenas.
+## 1. Bitcoin (hecho) — Shorts complementarios
 
-### 9. Avalanche
-La familia de consensos Snow, las tres cadenas y las redes propias, por qué interesa a empresas y a la tokenización de activos reales, sus límites. Monedas: AVAX, estables, las principales de su ecosistema.
+Los largos están subidos. Ya hay muchos Shorts de Bitcoin; estos tres salen de lo que contó el largo y ningún Short cubre:
 
-### 10. Hyperliquid
-Qué es un derivado perpetuo (explicado de cero y con su riesgo bien claro), una red hecha a medida, HyperBFT, HyperCore y HyperEVM, el lanzamiento sin inversores, el incidente de marzo de 2025 y la crítica por los pocos validadores. Monedas: HYPE, USDC.
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-btc-guerra-de-los-bloques` | La guerra de los bloques | ¿Bloques más grandes o más chicos? Dos visiones, años de pelea y en 2017 la red se partió en dos. Nadie pudo imponerse: así se decide en una red sin dueño. | SegWit 24/8/2017 y la separación del 1/8/2017 (ya verificados) |
+| `red-btc-satoshi-desaparecio` | El creador que desapareció | En 2011 Satoshi deja un último mensaje y nunca más se supo de él. Por qué eso, raro como suena, le hizo bien a Bitcoin. | Últimos mensajes (dic 2010 / abr 2011) |
+| `red-btc-el-error-de-2010` | El día que aparecieron 184 mil millones de bitcoins | Una falla en el código creó monedas de la nada; en horas la comunidad corrigió el programa y la cadena volvió atrás. Las reglas las hace cumplir la gente que corre nodos. | Fecha 15/8/2010 y cifra |
 
-## Reglas de contenido (qué cambia respecto de los Shorts)
+## 2. Ethereum — 2 largos + 6 Shorts
 
-| Regla | Shorts | Videos largos |
+**Ángulo:** «¿Y si la cadena, en vez de anotar pagos, pudiera correr cualquier programa?». Una computadora mundial, sus crisis
+y su decisión de escalar por capas.
+
+### Largo 1 — `ethereum-1-historia`
+**Ficha:** color `#627EEA` · ticker `Ξ` · miniatura «Ethereum / **la computadora** / **mundial**» · sello «Historia y cómo
+funciona» · próximo: «Ethereum por dentro: el modo técnico».
+
+1. **Introducción** — portada; gancho con la pregunta del ángulo; qué vas a ver en los dos videos [ideas, capas].
+2. **Lo que Bitcoin no podía hacer** — Script es a propósito limitado (lo vimos en Bitcoin 2): sirve para candados, no para
+   programas. La idea de un lenguaje completo dentro de la cadena [analogia: calculadora vs computadora, comparacion].
+3. **Un programador de 19 años** — Vitalik Buterin, la revista donde escribía sobre Bitcoin, el documento de fines de 2013,
+   el anuncio de enero de 2014, la preventa de 2014 y el lanzamiento del 30/7/2015; cofundadores [linea, cita].
+4. **La DAO y la gran división** — un fondo de inversión manejado por un contrato, el ataque de junio de 2016, el dilema
+   («el código es la ley» contra devolver el dinero), la bifurcación del 20/7/2016: Ethereum y Ethereum Classic [linea, fork,
+   comparacion].
+5. **El auge: tokens, gatitos y finanzas** — la ola de ofertas de tokens de 2017 (y sus estafas), el juego de gatitos que
+   congestionó la red en diciembre de 2017, el verano de las finanzas descentralizadas de 2020, los NFT de 2021 [linea, ideas,
+   alerta].
+6. **Cómo funciona, sin tecnicismos** — una sola computadora que copian miles; cuentas en vez de billetes; un contrato es una
+   máquina expendedora; el gas es la nafta que pagás para que la computadora trabaje. Ejemplo que atraviesa el capítulo: Ana
+   cambia dólares digitales por ETH en una aplicación [analogia, flujo, red, comparacion].
+7. **La Fusión: de mineros a validadores** — la cadena de participación que corrió en paralelo desde diciembre de 2020 y el
+   cambio del 15/9/2022; el consumo de energía cae más del 99 %; qué es un validador [linea, dato, comparacion].
+8. **Comisiones caras y el camino de las capas 2** — por qué las comisiones se dispararon, la quema de agosto de 2021, la
+   decisión de escalar con capas 2 y la actualización de marzo de 2024 que las abarató [flujo, capas, dato].
+9. **Mitos y verdades** — «Ethereum es una empresa» (la fundación no controla la red), «ETH no tiene límite y se emite sin
+   control» (emisión y quema), «Las capas 2 son redes distintas» (sí y no) [comparacion ×3].
+10. **Ventajas, desventajas y para quién es** — la red con más aplicaciones y desarrolladores, muy probada; contra: comisiones
+    variables en la capa base, complejidad, experiencia fragmentada entre capas 2. Cuándo tiene sentido y cuándo otra red
+    [comparacion ×2, alerta].
+11. **Lo que aprendiste** [cierre].
+
+### Largo 2 — `ethereum-2-tecnico`
+**Ficha:** color `#627EEA` · ticker `Ξ` · miniatura «Ethereum / **por dentro**» · sello «Modo técnico» · próximo: «Las capas 2:
+cómo escala Ethereum».
+
+1. **Introducción** — mapa del video [capas].
+2. **La máquina virtual** — EVM: código de bytes, pila, instrucciones, por qué todos los nodos tienen que llegar al mismo
+   resultado (determinismo) [codigo, flujo].
+3. **Cuentas en lugar de billetes** — cuentas de personas y cuentas de contrato, nonce, estado global; comparación directa con
+   los UTXO de Bitcoin 2 [comparacion, tabla].
+4. **Gas: cuánto cuesta pensar** — unidades de gas por instrucción, límite por bloque, tarifa base que se quema + propina al
+   validador (EIP-1559), por qué una transacción fallida igual cobra [flujo, dato, barras].
+5. **Un contrato de verdad** — Solidity con un ejemplo mínimo (una alcancía o un contador); un token ERC-20 por dentro:
+   `transfer`, `balanceOf`, `approve` y por qué `approve` es peligroso si firmás cualquier cosa [codigo, alerta].
+6. **Prueba de participación por dentro** — ranuras de 12 s, épocas de 32 ranuras, comités, finalidad en dos épocas, 32 ETH
+   por validador, castigos (slashing), retiros desde abril de 2023 [flujo, dato, alerta].
+7. **El mercado de los bloques (MEV)** — quién ordena las transacciones y cuánto vale ese orden; constructores y
+   proponentes; adelantarse a una operación ajena [flujo, comparacion].
+8. **Capas 2 y datos** — los rollups publican sus datos en Ethereum; los «blobs» de marzo de 2024 y el muestreo de datos de
+   diciembre de 2025 [capas, flujo].
+9. **Cómo se actualiza** — propuestas de mejora (EIP), clientes múltiples, la lista de actualizaciones con nombre
+   (Fusión, Shanghai, Dencun, Pectra, Fusaka y la próxima) [linea].
+10. **Monedas importantes de la red** — ETH, USDT, USDC, la estable descentralizada (DAI/USDS), ETH envuelto, bitcoin envuelto,
+    staking líquido, UNI, AAVE, LINK [monedas].
+11. **Los desafíos abiertos** — concentración del staking líquido, MEV, complejidad, fragmentación entre capas 2 [comparacion,
+    ideas].
+12. **Lo que te llevás** [cierre].
+
+**Datos a verificar:** edad de Vitalik al publicar el documento; fecha del documento (nov/dic 2013) y del anuncio (enero 2014);
+preventa (jul–ago 2014, cuánto se recaudó en BTC); lanzamiento 30/7/2015; ataque a la DAO (junio 2016, ~3,6 M ETH) y
+bifurcación 20/7/2016; congestión de diciembre de 2017; Beacon Chain 1/12/2020; London/EIP-1559 5/8/2021; Fusión 15/9/2022
+(−99,95 % de energía); Shanghai abril 2023; Dencun 13/3/2024; Pectra 7/5/2025 (saldo efectivo máximo de 2048 ETH); Fusaka
+diciembre de 2025 (PeerDAS); próxima actualización (Glamsterdam) y su fecha; finalidad ~13 min; cantidad de validadores como
+orden de magnitud.
+
+**Pronunciación:** Vitalik Buterin, Gavin Wood, Solidity, EVM, ERC-20, EIP-1559, gas, slashing, MEV, Dencun, Pectra, Fusaka,
+Shanghai, blobs, rollup, DAI, USDS, USDC, USDT, AAVE, Uniswap/UNI, Chainlink/LINK, Ethereum Classic.
+
+### Shorts de Ethereum
+| Clave | Título | Idea |
 |---|---|---|
-| Formato | 1080×1920, ~60 s | 1920×1080, sin máximo; mínimo el que el tema pida |
-| Ideas por video | Una | Una historia completa, por capítulos |
-| Marcas | Ninguna | **Se nombran cuando son parte de la historia** (Binance, Mt. Gox, Uniswap), y siempre de forma descriptiva |
-| Logos | Ninguno | Siguen sin usarse: fichas con el símbolo de la moneda |
-| Precios | Ninguno | **Siguen sin usarse**, tampoco capitalización ni rankings por valor |
-| Recomendaciones | Ninguna | **Siguen sin usarse.** «Cuándo elegirla» compara herramientas |
-| Voseo, voz, identidad | Daniela, Noche Dorada | Igual |
-| Música | 0,18 | 0,09: 20 minutos de cama exigen menos volumen |
-| Datos | Verificables | Verificados con búsqueda antes de escribir; los que cambian se escriben sin cifra o como orden de magnitud |
+| `red-eth-diecinueve-anios` | Un programador de 19 años | Vitalik ve que Bitcoin no puede correr programas y propone una red que sí. De una idea en un documento a una red en 2015. |
+| `red-eth-la-dao` | El robo que partió Ethereum en dos | Un contrato con millones adentro, una falla, y la decisión de dar vuelta la historia. Por eso existen Ethereum y Ethereum Classic. |
+| `red-eth-la-fusion` | El día que Ethereum apagó a sus mineros | Septiembre de 2022: cambia el motor con el avión en vuelo. Mineros afuera, validadores adentro, casi toda la energía ahorrada. |
+| `red-eth-el-gas` | ¿Qué es el gas? | Cada instrucción cuesta unidades de gas; vos elegís cuánto pagar por unidad. Por qué una operación fallida igual cobra. |
+| `red-eth-cuentas-vs-billetes` | Cuentas contra billetes | Bitcoin guarda billetes con candado; Ethereum guarda saldos en cuentas. Dos formas de llevar la planilla. |
+| `red-eth-firmar-con-cuidado` | El permiso que te puede vaciar la billetera | «Aprobar» a un contrato es darle permiso para mover tus tokens. Cómo funciona y por qué no hay que firmar a ciegas (alerta). |
 
-## Datos de Bitcoin verificados
+## 3. Las capas 2 de Ethereum — 1 largo + 5 Shorts
 
-Confirmados con búsqueda: documento del 31/10/2008, bloque génesis del 3/1/2009 con su titular, SegWit del 24/8/2017, Taproot del 14/11/2021 en el bloque 709.632, halving de abril de 2024 en el bloque 840.000, próximo halving en el bloque 1.050.000 (2028), BIP-110 y su separación en agosto de 2026 con 2,53 % de bloques a favor, BIP-360 todavía en borrador.
+**Ángulo:** «Ethereum decidió no hacerse más rápida: decidió que otros hagan el trabajo y ella solo controle».
+
+### Largo — `capas2-ethereum`
+**Ficha:** color `#28A0F0` · ticker `L2` · miniatura «Las capas 2 / **de Ethereum**» · sello «Cómo escala» · próximo: «Polygon:
+de MATIC a POL».
+
+1. **Introducción** — portada; el problema en una imagen: una autopista de un carril [ideas].
+2. **El problema: lugar caro** — espacio de bloque limitado, subasta de comisiones, trilema (citar el Short) [analogia, barras].
+3. **Lo que se intentó antes** — canales (el Lightning de Ethereum), Plasma (2017) y cadenas laterales: qué resolvía cada una y
+   por qué no alcanzó [linea, comparacion].
+4. **La idea del rollup** — ejecutar afuera, publicar los datos adentro; Ethereum como juez. Analogía: un alumno resuelve el
+   examen afuera y entrega la hoja con todas las cuentas [analogia, flujo, capas].
+5. **Rollups optimistas** — se supone que todo está bien y cualquiera puede impugnar durante ~7 días; las pruebas de fraude.
+   Ejemplos: Arbitrum, OP Mainnet, Base (de una casa de cambio, sin token propio) y la «superred» de cadenas con el mismo
+   código [flujo, comparacion].
+6. **Rollups de conocimiento cero** — una prueba matemática garantiza que las cuentas están bien, sin rehacerlas; qué es
+   demostrar sin mostrar (sin fórmulas). Ejemplos: zkSync, Starknet, Linea, Scroll [analogia, comparacion].
+7. **El secuenciador: quién ordena** — casi todos tienen un solo secuenciador; qué puede y qué no puede hacer; las «etapas» de
+   descentralización (0, 1 y 2) y las «rueditas de entrenamiento» [flujo, barras, alerta].
+8. **Puentes y retiros** — depositar y retirar, por qué un retiro optimista tarda una semana, los puentes rápidos de terceros
+   y los grandes robos a puentes [flujo, alerta].
+9. **El cambio que las abarató** — los blobs de marzo de 2024: lugar barato y temporal para datos de rollups [dato, barras].
+10. **Monedas importantes** — ETH como nafta en casi todas, ARB, OP, ZK, STRK; muchas capas 2 sin token propio [monedas].
+11. **Ventajas, desventajas y cuándo usarlas** — comisiones bajas y seguridad heredada; contra: secuenciador centralizado,
+    liquidez repartida, enviar a la red equivocada [comparacion, alerta].
+12. **Lo que aprendiste** [cierre].
+
+**Datos a verificar:** Plasma (Poon y Buterin, agosto 2017); lanzamientos de Arbitrum One (2021), OP Mainnet (2021), Base
+(agosto 2023), zkSync Era (marzo 2023), Starknet (2021/2022), Linea (2023), Scroll (2023); tokens ARB (marzo 2023), OP (2022),
+ZK (junio 2024), STRK (febrero 2024), Linea (2025); ventana de impugnación de 7 días; definición actual de etapas (sitio de
+seguimiento de capas 2) y qué rollups están en etapa 1 o 2; Dencun 13/3/2024; robos a puentes (Ronin 2022, que era cadena
+lateral; Nomad 2022; Wormhole 2022).
+
+**Pronunciación:** rollup(s), Arbitrum, Optimism, OP Stack, Base, zkSync, Starknet, Linea, Scroll, Plasma, sequencer →
+«secuenciador» (decirlo en español), blobs, ZK («zeta ka»), STARK/SNARK.
+
+### Shorts de capas 2
+| Clave | Título | Idea |
+|---|---|---|
+| `red-l2-que-es-un-rollup` | ¿Qué es un rollup? | Muchas operaciones se hacen afuera y se entregan juntas a Ethereum, que guarda los datos y hace de juez. |
+| `red-l2-optimista-o-zk` | Optimistas contra conocimiento cero | Uno confía y deja impugnar; el otro prueba con matemática. Por eso uno tarda una semana en retirar y el otro no. |
+| `red-l2-siete-dias` | ¿Por qué tarda 7 días retirar? | La ventana de impugnación explicada: el tiempo que tiene cualquiera para demostrar un fraude. |
+| `red-l2-secuenciador` | ¿Quién ordena las operaciones en una capa 2? | Hoy casi siempre una sola empresa. Qué puede hacer (demorar, ordenar) y qué no (robar). |
+| `red-l2-demostrar-sin-mostrar` | Demostrar sin mostrar | La prueba de conocimiento cero con un ejemplo cotidiano: probar que sabés la clave sin decirla. |
+
+## 4. Polygon — 1 largo + 3 Shorts
+
+**Ángulo:** «La red que todos llamaban capa 2… y que al principio no lo era».
+
+### Largo — `polygon`
+**Ficha:** color `#8247E5` · ticker `POL` · miniatura «Polygon / **de MATIC** / **a POL**» · sello «Historia y cómo funciona» ·
+próximo: «Solana: la apuesta por la velocidad».
+
+1. **Introducción** — portada con el gancho [ideas].
+2. **Matic Network** — 2017, fundadores en India, la idea de abaratar Ethereum; lanzamiento en 2019 [linea].
+3. **¿Cadena lateral o capa 2?** — la red PoS tiene sus propios validadores y manda «fotos» (checkpoints) a Ethereum; dónde
+   está la seguridad en cada modelo [comparacion, flujo, capas].
+4. **2021: el gran salto** — cambio de nombre a Polygon, comisiones bajas en plena congestión de Ethereum, llegada de
+   aplicaciones y empresas (sin cifras de precio) [linea, ideas].
+5. **La apuesta por el conocimiento cero** — compras de equipos ZK en 2021, la zkEVM de 2023 y qué pasó con ella, la idea de
+   «Polygon 2.0» y la AggLayer: muchas cadenas que se ven como una [linea, capas].
+6. **De MATIC a POL** — la migración de septiembre de 2024: qué cambió para el que tenía MATIC y qué hace POL [flujo, dato].
+7. **Por dentro (modo técnico corto)** — productores de bloques y validadores (Bor y Heimdall), checkpoints, el puente PoS y
+   cuánto tarda un retiro [flujo, codigo o tabla].
+8. **Hoy: pagos y activos tokenizados** — el foco actual de la red, las mejoras de velocidad y los incidentes recientes [ideas,
+   alerta].
+9. **Monedas importantes** — POL, USDC, USDT, ETH envuelto, las principales de sus aplicaciones [monedas].
+10. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+11. **Lo que aprendiste** [cierre].
+
+**Datos a verificar:** fundadores (Jaynti Kanani, Sandeep Nailwal, Anurag Arjun; Mihailo Bjelić); fundación 2017 y lanzamiento
+2019; cambio de nombre (febrero 2021); compra de Hermez (2021) y Mir; zkEVM (marzo 2023) y su retiro anunciado (2025);
+migración MATIC→POL (4/9/2024) y emisión anual de POL; AggLayer; cantidad de validadores (~100); mejoras de 2025 (Heimdall v2,
+bloques más rápidos) e incidentes de finalidad de 2025; estrategia actual centrada en pagos.
+
+**Pronunciación:** Polygon («Pólígon»), MATIC («Mátic»), POL, AggLayer, Heimdall, Bor, Hermez, checkpoint.
+
+### Shorts de Polygon
+| Clave | Título | Idea |
+|---|---|---|
+| `red-pol-cadena-lateral` | ¿Cadena lateral o capa 2? | Una tiene validadores propios; la otra hereda la seguridad de Ethereum. Polygon nació como la primera. |
+| `red-pol-de-matic-a-pol` | De MATIC a POL | Por qué una red cambia el nombre y la moneda, y qué pasa con lo que ya tenías (sin precios). |
+| `red-pol-muchas-cadenas-una` | Muchas cadenas que se ven como una | La idea de unir redes distintas para que pasar de una a otra no se note. |
+
+## 5. Solana — 2 largos + 5 Shorts
+
+**Ángulo:** «Rápida a costa de exigirle más a cada computadora»: todo en una sola capa.
+
+### Largo 1 — `solana-1-historia`
+**Ficha:** color `#9945FF` (o `#14F195` si el contraste falla) · ticker `◎` · miniatura «Solana / **la apuesta** / **por la
+velocidad**» · sello «Historia y cómo funciona» · próximo: «Solana por dentro: el modo técnico».
+
+1. **Introducción** — gancho: «¿Y si la blockchain tuviera un reloj?» [ideas, capas].
+2. **El problema: ponerse de acuerdo sobre el tiempo** — en Bitcoin y Ethereum los nodos discuten qué pasó primero; la idea
+   de un reloj verificable [analogia, comparacion].
+3. **Anatoly y el reloj** — un ingeniero de telecomunicaciones, el documento de noviembre de 2017, el lanzamiento de marzo de
+   2020 [linea, cita].
+4. **El golpe de 2022** — la quiebra de una gran casa de cambio muy ligada a Solana (noviembre de 2022) y el derrumbe de
+   confianza; los cortes de servicio de 2021 y 2022 [linea, alerta, red: caídas].
+5. **El regreso** — memecoins, pagos, redes de dispositivos (DePIN), el teléfono propio; con alerta sobre memecoins [linea,
+   ideas, alerta].
+6. **Cómo funciona, sin tecnicismos** — un reloj compartido, líderes que se turnan, operaciones en paralelo como cajas de un
+   supermercado; ejemplo: un pago chico de punta a punta [analogia, flujo, comparacion].
+7. **Mitos y verdades** — «se cae todo el tiempo», «está controlada por pocos», «es solo memecoins» [comparacion ×3].
+8. **Ventajas, desventajas y para quién es** [comparacion ×2, alerta].
+9. **Lo que aprendiste** [cierre].
+
+### Largo 2 — `solana-2-tecnico`
+**Ficha:** igual color y ticker · miniatura «Solana / **por dentro**» · sello «Modo técnico» · próximo: «BNB Chain».
+
+1. **Introducción** [capas].
+2. **Prueba de historia** — una cadena de hashes como reloj (enlazar con el `hash` de Bitcoin 2) [hash, flujo].
+3. **Consenso** — votos de validadores, cronograma de líderes, Tower BFT y lo que lo reemplaza (Alpenglow) [flujo, linea].
+4. **Sin sala de espera** — las transacciones van directo al próximo líder (Gulf Stream); cómo se difunden los bloques
+   (Turbine) [red, flujo].
+5. **Ejecución en paralelo** — cada transacción declara qué cuentas toca (Sealevel); programas sin estado y cuentas que guardan
+   datos; alquiler de espacio [comparacion, codigo].
+6. **Comisiones** — comisión base + prioridad, unidades de cómputo, mercados de comisiones por cuenta [flujo, dato].
+7. **El costo de ser validador** — requisitos de hardware y de ancho de banda, votar cuesta, cantidad de validadores (orden de
+   magnitud) [dato, comparacion].
+8. **Clientes** — por qué importa tener más de un programa (Agave, Firedancer y su versión intermedia) [comparacion].
+9. **Tokens en Solana** — el estándar de tokens y su versión extendida [codigo, ideas].
+10. **Monedas importantes** — SOL, USDC, USDT, staking líquido, JUP, JTO, PYTH, las memecoins como fenómeno (sin nombrar como
+    inversión) [monedas].
+11. **Desafíos** — concentración, requisitos crecientes, MEV [comparacion].
+12. **Lo que te llevás** [cierre].
+
+**Datos a verificar:** Anatoly Yakovenko (ex Qualcomm) y cofundadores; documento noviembre 2017; mainnet beta 16/3/2020; corte
+de septiembre 2021 (~17 h) y otros cortes (2022, febrero 2024); quiebra de FTX (noviembre 2022) y su vínculo con Solana; auge de
+memecoins 2024; Firedancer/Frankendancer (fechas); Alpenglow (aprobación 2025, estado en 2026, finalidad); ranura de ~400 ms;
+cantidad de validadores; requisitos de hardware vigentes.
+
+**Pronunciación:** Solana («Solána»), Anatoly Yakovenko, Proof of History, Tower BFT, Alpenglow, Turbine, Gulf Stream, Sealevel,
+Agave, Firedancer, Jupiter/JUP, Jito/JTO, Pyth, DePIN, memecoin(s).
+
+### Shorts de Solana
+| Clave | Título | Idea |
+|---|---|---|
+| `red-sol-un-reloj` | Un reloj para la blockchain | La prueba de historia: una cadena de huellas que demuestra que pasó tiempo. |
+| `red-sol-en-paralelo` | Transacciones en paralelo | Como las cajas del súper: si dos compras no tocan lo mismo, se cobran a la vez. |
+| `red-sol-cuando-se-detuvo` | Cuando la red se detuvo | Qué pasó en los cortes, cómo se reinició y qué enseña sobre el costo de la velocidad. |
+| `red-sol-el-golpe-de-2022` | El golpe de 2022 | Una casa de cambio enorme quiebra y arrastra a la red que más apoyaba. Por qué la red siguió funcionando. |
+| `red-sol-memecoins` | La fiebre de las memecoins | Qué son, por qué explotaron en Solana y por qué la mayoría termina en cero (alerta). |
+
+## 6. BNB Chain — 1 largo + 4 Shorts
+
+**Ángulo:** «Comodidad contra descentralización»: una red rápida y barata, muy ligada a la casa de cambio más grande.
+
+### Largo — `bnb-chain`
+**Ficha:** color `#F3BA2F` · ticker `BNB` · miniatura «BNB Chain / **comodidad** / **o control**» · sello «Historia y cómo
+funciona» · próximo: «Tron».
+
+1. **Introducción** [ideas].
+2. **De ficha de descuento a red** — BNB nace en 2017 como token en Ethereum para pagar menos comisiones en la casa de cambio;
+   la cadena propia de 2019 y la compatible con Ethereum de 2020 [linea].
+3. **Copiar Ethereum, cambiar el consenso** — compatible con la EVM, pocos validadores elegidos por participación y
+   autoridad; qué se gana (velocidad, comisiones) y qué se pierde [comparacion, red].
+4. **El día que frenaron la red** — el robo al puente de octubre de 2022 y la decisión de detener la cadena: prueba de que
+   unos pocos pueden pararla [linea, alerta, red: caídas].
+5. **La quema** — quema trimestral automática y quema de parte de cada comisión; la meta de oferta [dato, barras].
+6. **La empresa y sus problemas legales** — el acuerdo de 2023 en Estados Unidos, la condena de su fundador y el indulto de
+   2025; por qué importa para la red (sin opinar) [linea, comparacion].
+7. **Por dentro (técnico corto)** — bloques rápidos, finalidad, la capa 2 propia y el almacenamiento [flujo, capas].
+8. **Monedas importantes** — BNB, USDT, USDC, CAKE, las principales de sus aplicaciones [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2, alerta].
+10. **Lo que aprendiste** [cierre].
+
+**Datos a verificar:** oferta inicial de BNB (julio 2017); Binance Chain (abril 2019); Binance Smart Chain (septiembre 2020);
+cambio de nombre a BNB Chain (febrero 2022); cantidad de validadores activos hoy; robo al puente (6/10/2022, ~2 M BNB) y parada
+de la red; mecanismo y meta de quema (100 M); acuerdo de noviembre de 2023; condena de CZ (2024) e indulto (octubre 2025);
+opBNB y Greenfield; tiempos de bloque y finalidad tras las mejoras de 2025.
+
+**Pronunciación:** BNB («be ene be»), Binance («Báinans»), Changpeng Zhao / CZ («ce zeta»), PancakeSwap/CAKE («Péncueic» / «Queic»),
+opBNB, Greenfield.
+
+### Shorts de BNB Chain
+| Clave | Título | Idea |
+|---|---|---|
+| `red-bnb-de-ficha-a-red` | De ficha de descuento a red | Cómo un token para pagar menos comisiones terminó siendo la moneda de una blockchain. |
+| `red-bnb-pocos-validadores` | ¿Pocos validadores es malo? | Menos computadoras deciden más rápido… y también pueden frenar todo. El intercambio en un minuto. |
+| `red-bnb-la-quema` | La quema de BNB | Cada tanto se destruyen monedas a propósito: cómo se hace y qué se busca (sin hablar de precio). |
+| `red-bnb-el-dia-que-frenaron` | El día que frenaron la red | Un robo al puente en 2022 y la red detenida en horas. ¿Es bueno o malo que se pueda? |
+
+## 7. Tron — 1 largo + 4 Shorts
+
+**Ángulo:** «Una red famosa por una sola cosa»: mover dólares digitales barato.
+
+### Largo — `tron`
+**Ficha:** color `#FF060A` · ticker `TRX` · miniatura «Tron / **la ruta** / **del dólar digital**» · sello «Historia y cómo
+funciona» · próximo: «XRP Ledger».
+
+1. **Introducción** — gancho: «¿Por qué tanta gente en Latinoamérica manda dólares digitales por una red que casi nadie sabe
+   explicar?» [ideas].
+2. **Justin Sun y el origen** — oferta de tokens de 2017, red propia en 2018, la compra de un famoso programa de descarga,
+   las acusaciones sobre el documento [linea].
+3. **Cómo funciona, sin tecnicismos** — 27 superrepresentantes votados; energía y ancho de banda en lugar de gas: congelar
+   TRX para usar la red [analogia, flujo, comparacion].
+4. **La autopista de los dólares digitales** — por qué el dólar digital más usado terminó viviendo sobre todo en Tron; uso en
+   Latinoamérica, África y Asia (enlazar con el Short de cobrar en dólares digitales) [dato, flujo].
+5. **Las sombras** — centralización, uso ilícito y congelamiento de fondos por el emisor de la estable, los problemas
+   legales del fundador [alerta, comparacion].
+6. **Por dentro (técnico corto)** — participación delegada, máquina virtual compatible con Ethereum, alquiler de energía [flujo,
+   tabla].
+7. **Monedas importantes** — TRX, USDT, USDD, las principales de sus aplicaciones [monedas].
+8. **Ventajas, desventajas y cuándo elegirla** — incluir el error clásico: mandar a una dirección de otra red [comparacion,
+   alerta].
+9. **Lo que aprendiste** [cierre].
+
+**Datos a verificar:** oferta de 2017 y red propia (mayo/junio 2018); compra de BitTorrent (2018); acusaciones de plagio del
+documento (2018); 27 superrepresentantes y ciclo de votación; mecánica actual de energía y ancho de banda; participación de Tron
+en la oferta de USDT (orden de magnitud, sin cifras que caduquen); USDD (algorítmica → sobrecolateralizada); demanda de la SEC
+(marzo 2023) y su estado; unidad conjunta para congelar fondos ilícitos (2024).
+
+**Pronunciación:** Tron («Tron»), TRX («te erre equis»), Justin Sun («Yástin San»), USDD, TVM, superrepresentantes, BitTorrent
+(«Bit Tórrent»).
+
+### Shorts de Tron
+| Clave | Título | Idea |
+|---|---|---|
+| `red-trx-dolares-digitales` | ¿Por qué tantos dólares digitales viajan por Tron? | Barato, rápido y llegó primero: cómo una red se volvió la ruta preferida de las estables. |
+| `red-trx-energia` | Energía en lugar de gas | Congelás monedas y a cambio podés usar la red: otra forma de cobrar comisiones. |
+| `red-trx-27-elegidos` | Los 27 que producen los bloques | Participación delegada: votás a quién produce bloques. Rápido, pero en pocas manos. |
+| `red-trx-misma-moneda-otra-red` | La misma moneda, otra red | El mismo dólar digital existe en varias redes; mandarlo por la equivocada puede hacer que lo pierdas (alerta). |
+
+## 8. XRP Ledger — 1 largo + 4 Shorts
+
+**Ángulo:** «Pagos internacionales sin mineros ni validadores que apuestan», y el juicio más largo con el regulador.
+
+### Largo — `xrp-ledger`
+**Ficha:** color `#23292F` con detalles `#00AAE4` (revisar contraste) · ticker `XRP` · miniatura «XRP Ledger / **pagos** / **sin
+minería**» · sello «Historia y cómo funciona» · próximo: «TON».
+
+1. **Introducción** [ideas].
+2. **El origen de 2012** — tres programadores, una red sin minería y 100.000 millones de monedas creadas de entrada; la
+   empresa que se quedó con la mayor parte [linea, dato].
+3. **Ripple no es XRP** — la empresa contra la moneda contra la red; los fondos en depósito de garantía (2017) [comparacion].
+4. **Cómo se ponen de acuerdo** — cada nodo tiene una lista de validadores de confianza y se acepta lo que apoya una mayoría
+   amplia; sin premio por bloque [flujo, red].
+5. **Un mercado de cambio dentro de la red** — libro de órdenes nativo, tokens emitidos con líneas de confianza, el formador
+   de mercado automático [flujo, tabla].
+6. **El juicio** — la demanda de diciembre de 2020, la decisión de julio de 2023 y el cierre del caso [linea, cita].
+7. **Monedas importantes** — XRP, RLUSD, otras estables emitidas en la red [monedas].
+8. **Ventajas, desventajas y cuándo elegirla** — rápida y barata; contra: concentración de monedas en la empresa, lista de
+   validadores, reserva mínima por cuenta [comparacion ×2].
+9. **Lo que aprendiste** [cierre].
+
+**Datos a verificar:** fundadores (David Schwartz, Jed McCaleb, Arthur Britto) y lanzamiento (junio 2012); OpenCoin → Ripple;
+100.000 M creados y 80.000 M a la empresa; depósito de 55.000 M (diciembre 2017); umbral de acuerdo (80 %); tiempo de cierre de
+libro (3–5 s); quema de comisiones y reserva por cuenta (valor vigente); AMM (2024); demanda de la SEC (diciembre 2020), fallo
+Torres (13/7/2023) y cierre (2025: monto final y retiro de apelaciones); RLUSD (diciembre 2024); cadena lateral compatible con
+Ethereum (2025).
+
+**Pronunciación:** XRP («equis erre pe»), Ripple («Rípol»), ledger («léyer»), RLUSD («erre ele u ese de»), Jed McCaleb, David
+Schwartz, AMM.
+
+### Shorts de XRP Ledger
+| Clave | Título | Idea |
+|---|---|---|
+| `red-xrp-sin-mineros` | Una red sin mineros | Ni minería ni apuestas: validadores de confianza que votan. Cómo se ponen de acuerdo. |
+| `red-xrp-ripple-no-es-xrp` | Ripple no es XRP | Una empresa, una moneda y una red: tres cosas que se confunden siempre. |
+| `red-xrp-el-juicio` | El juicio con el regulador | Por qué el regulador de Estados Unidos demandó a la empresa y qué se decidió, sin tecnicismos legales. |
+| `red-xrp-mercado-adentro` | Un mercado de cambio dentro de la red | Cambiar una moneda por otra sin salir de la cadena, desde 2012. |
+
+## 9. TON — 1 largo + 4 Shorts
+
+**Ángulo:** «La blockchain que una app de mensajería abandonó… y después volvió a abrazar».
+
+### Largo — `ton`
+**Ficha:** color `#0098EA` · ticker `TON` · miniatura «TON / **la red** / **dentro del chat**» · sello «Historia y cómo funciona» ·
+próximo: «Cardano».
+
+1. **Introducción** — gancho: pagar dentro de un chat [ideas].
+2. **El proyecto de Telegram** — los hermanos Durov, la venta privada de 2018, el regulador que la frena y el abandono de 2020
+   [linea, alerta].
+3. **La comunidad lo rescata** — la red sigue con otro nombre y una fundación; la distribución inicial de monedas y sus
+   críticas [linea, comparacion].
+4. **El regreso a Telegram** — billetera dentro de la app, mini apps, publicidad pagada en TON, la decisión de 2025 de usarla
+   como única red de las mini apps [linea, flujo].
+5. **El fenómeno de «tocar para ganar»** — juegos de 2024 con millones de jugadores: qué eran y qué quedó (alerta) [dato,
+   alerta].
+6. **Por dentro (técnico)** — cadena maestra, cadenas de trabajo y fragmentación dinámica; mensajes asíncronos entre
+   contratos; las billeteras también son contratos; su propio lenguaje y máquina virtual [capas, flujo, comparacion].
+7. **Monedas importantes** — TON, USDT, los tokens de la red (jettons) más conocidos [monedas].
+8. **Ventajas, desventajas y cuándo elegirla** — alcance enorme por Telegram; contra: dependencia de una empresa, la detención
+   de su fundador en 2024, concentración [comparacion ×2].
+9. **Lo que aprendiste** [cierre].
+
+**Datos a verificar:** venta privada (2018, ~1.700 M USD); demanda de la SEC (octubre 2019) y abandono (mayo 2020); NewTON /
+TON Foundation (2021); subastas de nombres de usuario; billetera en Telegram (2023); USDT en TON (abril 2024); juegos de 2024
+y sus cantidades de jugadores; detención de Pavel Durov (agosto 2024, Francia) y estado; exclusividad para mini apps (enero /
+febrero 2025); fragmentación dinámica; lenguajes (FunC, Tact, Tolk).
+
+**Pronunciación:** TON («Ton»), Telegram, Pavel / Nikolai Durov («Dúrov»), jetton(s) («yéton»), mini apps («mini aps»),
+Notcoin, Hamster Kombat, FunC, Tact, Tolk, sharding («shárding»).
+
+### Shorts de TON
+| Clave | Título | Idea |
+|---|---|---|
+| `red-ton-la-red-de-telegram` | La blockchain que Telegram abandonó | Venta millonaria, demanda, abandono… y la comunidad que la siguió adelante. |
+| `red-ton-cripto-en-el-chat` | Cripto dentro de un chat | Mini apps y billetera dentro de la mensajería: la gran ventaja de TON. |
+| `red-ton-tocar-para-ganar` | Tocar la pantalla para ganar | Qué fueron esos juegos, por qué atrajeron millones y qué conviene saber (alerta). |
+| `red-ton-red-en-pedazos` | Una red partida en pedazos | La fragmentación: dividir el trabajo en cadenas que se reparten la carga según la demanda. |
+
+## 10. Cardano — 1 largo + 4 Shorts
+
+**Ángulo:** «Lento y revisado por pares: ¿virtud o defecto?».
+
+### Largo — `cardano`
+**Ficha:** color `#0033AD` (probablemente oscuro sobre Noche Dorada: alternativa `#3468D1`) · ticker `₳` · miniatura «Cardano /
+**despacio** / **y con papers**» · sello «Historia y cómo funciona» · próximo: «Polkadot».
+
+1. **Introducción** [ideas].
+2. **El cofundador que se fue de Ethereum** — Charles Hoskinson, la empresa de investigación, la venta en Japón y el
+   lanzamiento de 2017 [linea].
+3. **Ciencia primero** — protocolos publicados y revisados por pares antes de programarse; las eras con nombres de poetas y
+   científicos [linea, capas].
+4. **Ouroboros** — participación con sorteo por turnos; delegar sin bloquear ni entregar tus monedas; miles de grupos de
+   participación [flujo, analogia].
+5. **eUTXO** — los billetes de Bitcoin con más información; ventaja (predecible) y el problema de concurrencia de 2021 [comparacion,
+   utxo].
+6. **Contratos y lenguajes** — llegada de los contratos en septiembre de 2021, Haskell y sus derivados [codigo, linea].
+7. **Una red que se gobierna sola** — las actualizaciones de 2024–2025, la constitución, los votos sobre el tesoro [flujo,
+   linea].
+8. **Monedas importantes** — ADA, sus estables y las principales de su ecosistema (confirmar al escribir) [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** — rigor y estabilidad; contra: lentitud, poco uso comparado [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Datos a verificar:** IOHK (2015), Emurgo, Cardano Foundation; venta (2015–2017, Japón); Byron 29/9/2017; Shelley (julio 2020);
+Alonzo (12/9/2021); Vasil (2022); Chang (1/9/2024) y Plomin (enero 2025); constitución aprobada (2025); cantidad de grupos de
+participación (orden de magnitud); Hydra; cadena de privacidad Midnight y su token (2025); estables del ecosistema.
+
+**Pronunciación:** Cardano, ADA («Ada»), Charles Hoskinson («Chárls Jóskinson»), Ouroboros («Uroboros»), eUTXO («e iu te equis
+o»), Plutus, Haskell («Jáskel»), Aiken, Hydra («Jaidra»), Midnight, Chang, Plomin.
+
+### Shorts de Cardano
+| Clave | Título | Idea |
+|---|---|---|
+| `red-ada-revisado-por-pares` | Una blockchain revisada por pares | Primero el paper, después el código. Por qué Cardano va despacio a propósito. |
+| `red-ada-delegar-sin-entregar` | Delegar sin entregar tus monedas | Participás en la seguridad sin bloquear ni mandar tus ADA a nadie. |
+| `red-ada-eutxo` | Billetes con instrucciones | eUTXO: el modelo de Bitcoin con datos extra para contratos. |
+| `red-ada-vota-su-presupuesto` | Una red que vota su presupuesto | Constitución, representantes y un tesoro que se reparte con votos en la cadena. |
+
+## 11. Polkadot — 1 largo + 4 Shorts
+
+**Ángulo:** «Del cofundador de Ethereum: una idea de muchas cadenas que tuvo que cambiar».
+
+### Largo — `polkadot`
+**Ficha:** color `#E6007A` · ticker `DOT` · miniatura «Polkadot / **muchas cadenas** / **una seguridad**» · sello «Historia y cómo
+funciona» · próximo: «Avalanche».
+
+1. **Introducción** [ideas].
+2. **Gavin Wood** — el documento técnico de Ethereum, la propuesta de Solidity, su salida y su nueva empresa [linea].
+3. **La venta de 2017 y el error que congeló todo** — la venta de octubre de 2017 y la falla de noviembre de 2017 que dejó
+   congelados cientos de miles de ETH, buena parte del propio proyecto [linea, alerta].
+4. **La idea: cadena central y cadenas conectadas** — seguridad compartida; mensajes entre cadenas [capas, red, flujo].
+5. **Kusama, la hermana caótica** — la red de pruebas con dinero real [comparacion].
+6. **Las subastas de lugares** — préstamos de la comunidad para ganar un lugar, por qué el modelo no escaló [flujo, alerta].
+7. **El giro** — tiempo de cómputo a demanda (2024), la nueva máquina (JAM) y los contratos en la red central [linea, capas].
+8. **Por dentro (técnico corto)** — participación nominada, gobierno en cadena, el kit para crear cadenas [flujo, tabla].
+9. **Monedas importantes** — DOT, estables en su cadena de activos, tokens de sus principales cadenas [monedas].
+10. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+11. **Lo que aprendiste** [cierre].
+
+**Datos a verificar:** papel de Gavin Wood en Ethereum (Yellow Paper, Solidity); Parity y Web3 Foundation; documento (2016);
+venta (octubre 2017, ~145 M USD); falla de la billetera multifirma (6/11/2017, ~513.000 ETH); Kusama (2019); red principal
+(mayo 2020); redenominación de DOT (agosto 2020); subastas (fines de 2021); coretime ágil (2024); JAM (graypaper abril 2024) y
+su estado; migración a la cadena de activos y contratos (2025–2026); límite de emisión de DOT votado en 2025.
+
+**Pronunciación:** Polkadot («Pólcadot»), DOT («dot»), Gavin Wood («Gávin Gud»), Kusama («Cusáma»), parachain(s) («paracheins»),
+relay chain («rilei chein»), Substrate, XCM, JAM («Yam»), coretime («cortáim»), crowdloan.
+
+### Shorts de Polkadot
+| Clave | Título | Idea |
+|---|---|---|
+| `red-dot-cadenas-conectadas` | Muchas cadenas, una sola seguridad | Cada cadena hace lo suyo y la central las protege a todas. |
+| `red-dot-el-error-de-2017` | El error que congeló medio millón de ETH | Alguien tocó una billetera compartida y quedó todo bloqueado para siempre. |
+| `red-dot-subastas` | Subastas para conseguir un lugar | Cómo se repartían los lugares en la red y por qué cambiaron el modelo. |
+| `red-dot-la-hermana-caotica` | Una red de pruebas con plata de verdad | Kusama: probar primero donde el error cuesta menos. |
+
+## 12. Avalanche — 1 largo + 4 Shorts
+
+**Ángulo:** «Redes propias para empresas y activos reales».
+
+### Largo — `avalanche`
+**Ficha:** color `#E84142` · ticker `AVAX` · miniatura «Avalanche / **una red** / **para cada uno**» · sello «Historia y cómo
+funciona» · próximo: «Sui».
+
+1. **Introducción** [ideas].
+2. **El paper anónimo y el profesor** — el documento de 2018 de un grupo con seudónimo, Emin Gün Sirer y su empresa, el
+   lanzamiento de 2020 [linea].
+3. **Decidir preguntando a unos pocos** — la familia de consensos Snow: muestreo repetido hasta que la opinión se vuelve
+   avalancha [analogia, red, flujo].
+4. **Tres cadenas** — una para activos, una para validadores y redes, una compatible con Ethereum [capas, tabla].
+5. **Redes propias** — de las «subredes» a las L1 de Avalanche; la actualización de fines de 2024 que las abarató [flujo,
+   linea].
+6. **Activos reales y empresas** — fondos, bonos y juegos con su propia red; ejemplos confirmados al escribir [ideas, alerta].
+7. **Monedas importantes** — AVAX, USDC, USDT, las principales de su ecosistema [monedas].
+8. **Ventajas, desventajas y cuándo elegirla** — finalidad rápida, redes a medida; contra: liquidez repartida, las redes propias
+   heredan menos seguridad [comparacion ×2].
+9. **Lo que aprendiste** [cierre].
+
+**Datos a verificar:** documento de Team Rocket (mayo 2018); Emin Gün Sirer y Ava Labs; red principal 21/9/2020; X, P y C;
+finalidad (orden de segundos o menos); actualización Etna / Avalanche9000 (diciembre 2024) y cambios para validadores de L1;
+quema de comisiones; casos de tokenización y empresas (confirmar cada uno antes de nombrarlo).
+
+**Pronunciación:** Avalanche («Ávalanch»), AVAX («Ávax»), Emin Gün Sirer («Emín Gun Sirér»), Snowman («Snóuman»), subnet(s)
+(«subred», decirlo en español), Etna.
+
+### Shorts de Avalanche
+| Clave | Título | Idea |
+|---|---|---|
+| `red-avax-preguntar-a-pocos` | Decidir preguntando a unos pocos | Cada nodo pregunta a un grupito al azar, una y otra vez, hasta que todos coinciden. |
+| `red-avax-tres-cadenas` | Una red, tres cadenas | Activos, validadores y contratos: por qué separarlos. |
+| `red-avax-una-red-propia` | Una blockchain propia para tu empresa | Qué gana una empresa con su propia red y qué deja de compartir. |
+| `red-avax-fondos-en-blockchain` | Fondos y bonos en la cadena | La tokenización de activos reales, con un ejemplo concreto y sus límites. |
+
+## 13. Sui — 1 largo + 4 Shorts
+
+**Ángulo:** «Todo es un objeto»: una red nueva, con un lenguaje nacido en un proyecto de dinero digital de una red social.
+
+### Largo — `sui`
+**Ficha:** color `#4DA2FF` · ticker `SUI` · miniatura «Sui / **todo es** / **un objeto**» · sello «Historia y cómo funciona» ·
+próximo: «Hyperliquid».
+
+1. **Introducción** [ideas].
+2. **El proyecto que no salió** — la moneda de una gran red social (2019–2022), su lenguaje Move y los ingenieros que fundaron
+   dos redes distintas [linea].
+3. **Objetos en lugar de cuentas** — cada cosa tiene dueño y versión; comparación con billetes (Bitcoin) y cuentas (Ethereum)
+   [comparacion, tabla].
+4. **El camino rápido** — lo que tiene un solo dueño no necesita consenso; lo compartido sí [flujo, analogia].
+5. **Consenso** — del primer diseño a Mysticeti (2024) [linea, flujo].
+6. **Experiencia de usuario** — entrar con una cuenta conocida (zkLogin), transacciones pagadas por terceros, varias acciones
+   en una sola transacción [ideas, flujo].
+7. **El robo de 2025 y el dilema** — un robo a una aplicación y validadores que congelan los fondos: ¿protección o falta de
+   descentralización? [linea, comparacion, alerta].
+8. **Monedas importantes** — SUI, USDC, las principales de su ecosistema [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Datos a verificar:** Diem / Novi (2019–2022) y fundadores de Mysten Labs; red principal (3/5/2023); Narwhal y Bullshark →
+Mysticeti (julio 2024); zkLogin; fondo de almacenamiento; robo a Cetus (22/5/2025, cifras) y congelamiento / devolución votada;
+Walrus, DeepBook; relación con Aptos.
+
+**Pronunciación:** Sui («Súi»), Move («Muv»), Mysten Labs («Místen Labs»), Mysticeti («Místiseti»), zkLogin («zeta ka loguin»),
+Walrus («Uólrus»), Aptos, Diem («Díem»).
+
+### Shorts de Sui
+| Clave | Título | Idea |
+|---|---|---|
+| `red-sui-todo-es-un-objeto` | Todo es un objeto | Monedas, fichas y obras digitales como objetos con dueño: la idea central de Sui. |
+| `red-sui-sin-consenso` | Transacciones que no necesitan consenso | Si nadie más toca tu objeto, no hace falta preguntarle a toda la red. |
+| `red-sui-el-lenguaje-move` | Un lenguaje nacido en una red social | Move y por qué trata a las monedas como objetos que no se pueden copiar. |
+| `red-sui-congelar-un-robo` | Cuando los validadores congelan un robo | Proteger a los usuarios o no tocar nada nunca: el dilema de 2025. |
+
+## 14. Hyperliquid — 1 largo + 4 Shorts
+
+**Ángulo:** «Una red entera construida para operar derivados». **Video de alto riesgo**: el derivado perpetuo se explica de
+cero, con el riesgo de liquidación bien claro, y sin ninguna invitación a operar.
+
+### Largo — `hyperliquid`
+**Ficha:** color `#97FCE4` · ticker `HYPE` · miniatura «Hyperliquid / **una red** / **para derivados**» · sello «Historia y cómo
+funciona» · próximo: «se viene pronto» (o la red candidata que siga).
+
+1. **Introducción** — gancho + alerta temprana: esto es para entender, no para operar [ideas, alerta].
+2. **Qué es un derivado perpetuo** — apostar a que algo sube o baja sin tenerlo; la tasa de financiamiento; apalancamiento y
+   liquidación con un ejemplo numérico simple y redondo [analogia, flujo, alerta].
+3. **Por qué una red propia** — un libro de órdenes necesita velocidad que las redes generales no daban [comparacion].
+4. **La historia** — un equipo chico venido del trading, el lanzamiento sin inversores y la entrega de monedas a usuarios de
+   noviembre de 2024 [linea, dato].
+5. **Por dentro** — HyperBFT, HyperCore (el libro de órdenes en la cadena) y HyperEVM [capas, flujo].
+6. **El fondo de la comunidad y los incidentes de marzo de 2025** — una liquidación gigante y un token manipulado que los
+   validadores sacaron del mercado [linea, alerta, comparacion].
+7. **Pocos validadores** — la crítica central y lo que cambió después [red, comparacion].
+8. **Mercados creados por terceros y su estable propia** (2025) [ideas].
+9. **Monedas importantes** — HYPE, USDC, la estable propia [monedas].
+10. **Ventajas, desventajas y cuándo tiene sentido** — siempre como herramienta, con alerta final [comparacion, alerta].
+11. **Lo que aprendiste** [cierre].
+
+**Datos a verificar:** Jeff Yan y el equipo; lanzamiento (2023); génesis de HYPE (29/11/2024) y porcentaje a la comunidad;
+HyperBFT; HyperEVM (febrero 2025); incidente de la liquidación de ETH (12/3/2025) y de JELLY (26/3/2025); cantidad de
+validadores y cambios posteriores; HIP-3 (octubre 2025); USDH (septiembre 2025); estado en 2026.
+
+**Pronunciación:** Hyperliquid («Jáiperlicuid»), HYPE («Jáip»), HyperBFT, HyperCore, HyperEVM, Jeff Yan, perpetuo (en español),
+funding → «tasa de financiamiento».
+
+### Shorts de Hyperliquid
+| Clave | Título | Idea |
+|---|---|---|
+| `red-hype-que-es-un-perpetuo` | ¿Qué es un derivado perpetuo? | Apostar a que algo sube o baja, sin fecha de vencimiento. Explicado de cero (alerta). |
+| `red-hype-apalancamiento` | Apalancamiento y liquidación | Con poco movimiento podés perder todo: el ejemplo con números redondos (alerta fuerte). |
+| `red-hype-sin-inversores` | Una red lanzada sin inversores | Por qué repartir las monedas a los usuarios llamó tanto la atención. |
+| `red-hype-libro-en-la-cadena` | Un libro de órdenes dentro de la cadena | Compradores y vendedores en una lista pública, en vez de un fondo automático. |
+
+## 15. Shorts cruzados — 4 Shorts
+
+Van al final de la serie o intercalados cuando el tema aparezca en un largo.
+
+| Clave | Título | Idea |
+|---|---|---|
+| `red-x-por-que-tantas-redes` | ¿Por qué hay tantas redes? | Cada una elige distinto en el trilema: velocidad, seguridad, descentralización, comodidad. |
+| `red-x-puentes` | Puentes entre redes | Cómo pasa una moneda de una red a otra (bloquear y emitir una copia) y por qué los puentes son el blanco favorito de los robos. |
+| `red-x-compatible-con-ethereum` | ¿Qué significa «compatible con Ethereum»? | La misma máquina virtual en muchas redes: mismos programas, mismas direcciones, distintas reglas. |
+| `red-x-elegir-la-red-al-enviar` | Elegí bien la red antes de enviar | El mismo dólar digital vive en varias redes; la dirección puede parecer igual. El error más caro del principiante (alerta). |
+
+---
+
+# Datos verificados
+
+Se completa red por red antes de escribir cada guion.
+
+## Bitcoin
+
+Confirmados con búsqueda: documento del 31/10/2008, bloque génesis del 3/1/2009 con su titular, SegWit del 24/8/2017, Taproot del
+14/11/2021 en el bloque 709.632, halving de abril de 2024 en el bloque 840.000, próximo halving en el bloque 1.050.000 (2028),
+BIP-110 y su separación en agosto de 2026 con 2,53 % de bloques a favor, BIP-360 todavía en borrador.
 
 Calculados a partir del calendario de emisión: más de 20 millones emitidos a esta altura, más del 95 % del total, suma de cada etapa.
 
 Tomados del documento de Satoshi: tabla de probabilidades del atacante con el 10 % de la potencia.
 
-**Escritos de memoria, sin confirmar con búsqueda (conviene una segunda mirada):** el cambio de filtro de datos de Bitcoin Core en 2025; las fechas de DigiCash, Hashcash, b-money y Bit Gold; el error del 15/8/2010 y los 184 mil millones; la pérdida de cerca de la mitad de la potencia por la prohibición china de 2021; los últimos mensajes de Satoshi (diciembre de 2010 y abril de 2011); el millón de monedas que se le atribuye (estimación); los años de las placas de video y los ASIC; los fondos cotizados de 2024. El consumo de energía y la potencia de la red se dicen solo como orden de magnitud.
+**Escritos de memoria, sin confirmar con búsqueda (conviene una segunda mirada):** el cambio de filtro de datos de Bitcoin Core en
+2025; las fechas de DigiCash, Hashcash, b-money y Bit Gold; el error del 15/8/2010 y los 184 mil millones; la pérdida de cerca de
+la mitad de la potencia por la prohibición china de 2021; los últimos mensajes de Satoshi (diciembre de 2010 y abril de 2011); el
+millón de monedas que se le atribuye (estimación); los años de las placas de video y los ASIC; los fondos cotizados de 2024. El
+consumo de energía y la potencia de la red se dicen solo como orden de magnitud.
 
-## Pendiente
+# Decisiones pendientes del dueño
 
-- Revisión del dueño: formato, largo, modo técnico y pronunciación (`plantilla/largos/pronunciacion.json`).
-- Subir y programar: no se hizo. El flujo de `youtube-upload` debería servir apuntando a `salida/largos/`, sin probar todavía.
+1. **Marcas en los Shorts de redes:** aprobar o ajustar la propuesta de «Reglas de los Shorts de redes».
+2. **Calendario:** confirmar un largo por semana a las 12:00 y un Short de redes por día a las 18:00 (o el ritmo que prefiera).
+3. **Orden:** confirmar el de la tabla (Ethereum → capas 2 → Polygon → Solana → BNB → Tron → XRP → TON → Cardano → Polkadot →
+   Avalanche → Sui → Hyperliquid).
+4. **Hyperliquid:** confirmar que entra, dado que el tema central (derivados con apalancamiento) es el más riesgoso del canal.

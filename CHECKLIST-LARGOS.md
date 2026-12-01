@@ -4,5 +4,5 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 
 | Red | Video | Parte | Duración | Render | Revisado | Subido |
 |---|---|---|---|---|---|---|
-| Bitcoin | Bitcoin: la historia completa y cómo funciona | Parte 1 de 2 | 19:35 | ✅ | ✅ | ⬜ |
-| Bitcoin | Bitcoin por dentro: el modo técnico | Parte 2 de 2 | 18:23 | ✅ | ✅ | ⬜ |
+| Bitcoin | Bitcoin: la historia completa y cómo funciona | Parte 1 de 2 | 19:35 | ✅ | ✅ | ✅ |
+| Bitcoin | Bitcoin por dentro: el modo técnico | Parte 2 de 2 | 18:23 | ✅ | ✅ | ✅ |
