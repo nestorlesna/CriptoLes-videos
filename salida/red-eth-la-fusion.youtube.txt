@@ -1,0 +1,37 @@
+TÍTULO
+El día que Ethereum apagó a sus mineros ⚡ La Fusión explicada | Cripto desde cero
+
+DESCRIPCIÓN
+⚡ EL DÍA QUE ETHEREUM APAGÓ A SUS MINEROS
+
+El 15 de septiembre de 2022, Ethereum cambió su forma de funcionar sin detenerse ni un minuto.
+
+📚 EN ESTE VIDEO
+1️⃣ Mineros: competir con energía
+2️⃣ Validadores: poner ether en garantía
+3️⃣ Dos años de ensayo en paralelo
+4️⃣ Lo que cambió: casi toda la energía
+
+💡 LA IDEA CLAVE
+Ethereum dejó de elegir quién anota por energía gastada y pasó a elegirlo por ether depositado en garantía.
+
+📖 GLOSARIO
+• Validador: quien deposita ether como garantía para revisar y proponer bloques.
+• La Fusión: el cambio de minería a participación, en 2022.
+
+⚠️ OJO CON
+Dejar tu ether «en staking» con una empresa también es confiarle tus monedas. Entendé quién las tiene.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Ethereum: la computadora mundial (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #TheMerge #LaFusion #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+the merge ethereum, la fusión ethereum, prueba de participación, validadores ethereum, ethereum energía, cripto desde cero, las grandes redes, ethereum en español

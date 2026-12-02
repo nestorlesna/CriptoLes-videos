@@ -1,0 +1,37 @@
+TÍTULO
+Cuentas contra billetes 🧾 Cómo guardan los saldos Bitcoin y Ethereum | Cripto desde cero
+
+DESCRIPCIÓN
+🧾 CUENTAS CONTRA BILLETES
+
+Bitcoin y Ethereum llevan las cuentas de formas muy distintas. Acá ves cuáles y por qué.
+
+📚 EN ESTE VIDEO
+1️⃣ Bitcoin: billetes sueltos con candado
+2️⃣ Ethereum: cuentas con un saldo
+3️⃣ Los contratos también son cuentas
+4️⃣ Ventajas de cada forma
+
+💡 LA IDEA CLAVE
+En Bitcoin tu saldo es la suma de tus billetes. En Ethereum es un número en tu cuenta, como en un homebanking sin banco.
+
+📖 GLOSARIO
+• Cuenta: una dirección con un saldo que sube y baja.
+• Vuelto: lo que vuelve a tu billetera cuando pagás con un billete más grande.
+
+⚠️ OJO CON
+La misma dirección de Ethereum sirve en muchas redes. Revisá siempre en qué red estás antes de enviar.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Ethereum: la computadora mundial (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #Bitcoin #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+bitcoin vs ethereum, cómo funciona ethereum, cuentas ethereum, utxo explicado, saldo cripto, cripto desde cero, las grandes redes, ethereum en español

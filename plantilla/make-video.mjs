@@ -83,13 +83,14 @@ const VOICE_CREDIT = "🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), da
 const DESLINDE = () => readFileSync(join(HERE, "youtube-deslinde.txt"), "utf8").trim();
 
 // salida/<slug>.youtube.txt — TÍTULO / DESCRIPCIÓN / TAGS listos para YouTube Studio. Devuelve los avisos de validación.
-// En la descripción: {{DESLINDE}} = plantilla/youtube-deslinde.txt tal cual; {{SIGUIENTE}} = título del próximo tema del CSV.
+// En la descripción: {{DESLINDE}} = plantilla/youtube-deslinde.txt tal cual; {{SIGUIENTE}} = "proximo" del cierre o, si no hay, título del próximo tema del CSV.
 export function exportYoutube(spec) {
   const yt = spec.youtube;
   if (!yt?.descripcion) return null;
   const warns = [];
   const next = neighbours(spec.slug).next;
-  let desc = yt.descripcion.replace("{{DESLINDE}}", DESLINDE()).replace("{{SIGUIENTE}}", next?.titulo || "¡se viene pronto!");
+  // los Shorts de redes invitan al largo: si el cierre trae "proximo", manda ese
+  let desc = yt.descripcion.replace("{{DESLINDE}}", DESLINDE()).replace("{{SIGUIENTE}}", spec.frames?.at(-1)?.proximo || next?.titulo || "¡se viene pronto!");
   if (!desc.includes(DESLINDE())) warns.push("falta el deslinde ({{DESLINDE}})");
   // Crédito de la voz (CC BY-SA 4.0): antes de la línea de hashtags (la última).
   if (!desc.includes("Voz: Daniela")) {

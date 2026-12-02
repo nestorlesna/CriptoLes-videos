@@ -1,0 +1,37 @@
+TÍTULO
+El robo que partió Ethereum en dos 💔 La DAO y Ethereum Classic | Cripto desde cero
+
+DESCRIPCIÓN
+💔 EL ROBO QUE PARTIÓ ETHEREUM EN DOS
+
+En 2016, un error en un contrato puso a Ethereum ante la decisión más difícil de su historia.
+
+📚 EN ESTE VIDEO
+1️⃣ Un fondo manejado por un programa
+2️⃣ La falla y el ataque
+3️⃣ El dilema: devolver o no tocar nada
+4️⃣ Por qué hay dos Ethereum
+
+💡 LA IDEA CLAVE
+La red funcionó bien: falló un programa escrito encima. Y para arreglarlo hubo que elegir entre devolver la plata o respetar la historia.
+
+📖 GLOSARIO
+• DAO: una organización manejada por contratos, sin gerentes.
+• Bifurcación: cuando una red se parte en dos versiones.
+
+⚠️ OJO CON
+Un contrato con errores no tiene a quién reclamar. Antes de poner plata en uno, fijate si fue auditado.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Ethereum: la computadora mundial (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #TheDAO #EthereumClassic #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+the dao, hackeo de la dao, ethereum classic, qué es ethereum classic, historia de ethereum, bifurcación, cripto desde cero, las grandes redes, ethereum en español

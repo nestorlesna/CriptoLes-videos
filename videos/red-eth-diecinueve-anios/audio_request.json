@@ -1,0 +1,39 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En 2013, un chico de diecinueve años que escribía sobre Bitcóin le encontró un límite. Y propuso otra red."
+    },
+    {
+      "id": "02",
+      "text": "Bitcóin es como una calculadora muy segura: hace pocas cosas, a propósito. No corre cualquier programa, como una computadora."
+    },
+    {
+      "id": "03",
+      "text": "Vitálik Búterin vio que cada proyecto nuevo ar maba su propia red. ¿Por qué no una sola red donde cualquiera programe?"
+    },
+    {
+      "id": "04",
+      "text": "A esos programas se los llama contratos inteligentes: reglas que viven en la cadena y se cumplen solas."
+    },
+    {
+      "id": "05",
+      "text": "Publicó la idea en noviembre de 2013. En 2014 se sumó un equipo y se financió. Y el 30 de julio de 2015 arrancó la red."
+    },
+    {
+      "id": "06",
+      "text": "De ahí salieron los tóquens que se crean en minutos, las finanzas sin banco y muchas redes que después copiaron la idea."
+    },
+    {
+      "id": "07",
+      "text": "Ojo: hay per files falsos con su nombre que prometen devolver te el doble si mandás íter. Es estafa. Nadie regala cripto."
+    },
+    {
+      "id": "08",
+      "text": "Así, una idea se volvió una computadora mundial. La historia completa está en el video lar go de Etérium, en el canal."
+    }
+  ]
+}

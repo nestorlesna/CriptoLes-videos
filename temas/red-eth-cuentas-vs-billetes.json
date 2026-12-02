@@ -1,0 +1,176 @@
+{
+  "slug": "red-eth-cuentas-vs-billetes",
+  "titulo": "Cuentas contra billetes",
+  "nivel": "Redes",
+  "descripcion": "Bitcoin guarda billetes sueltos con candado, y Ethereum guarda saldos en cuentas. Dos formas de llevar la planilla, con sus ventajas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cuentas contra billetes 🧾 Cómo guardan los saldos Bitcoin y Ethereum | Cripto desde cero",
+    "descripcion": "🧾 CUENTAS CONTRA BILLETES\n\nBitcoin y Ethereum llevan las cuentas de formas muy distintas. Acá ves cuáles y por qué.\n\n📚 EN ESTE VIDEO\n1️⃣ Bitcoin: billetes sueltos con candado\n2️⃣ Ethereum: cuentas con un saldo\n3️⃣ Los contratos también son cuentas\n4️⃣ Ventajas de cada forma\n\n💡 LA IDEA CLAVE\nEn Bitcoin tu saldo es la suma de tus billetes. En Ethereum es un número en tu cuenta, como en un homebanking sin banco.\n\n📖 GLOSARIO\n• Cuenta: una dirección con un saldo que sube y baja.\n• Vuelto: lo que vuelve a tu billetera cuando pagás con un billete más grande.\n\n⚠️ OJO CON\nLa misma dirección de Ethereum sirve en muchas redes. Revisá siempre en qué red estás antes de enviar.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #Bitcoin #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bitcoin vs ethereum",
+      "cómo funciona ethereum",
+      "cuentas ethereum",
+      "utxo explicado",
+      "saldo cripto",
+      "cripto desde cero",
+      "las grandes redes",
+      "ethereum en español"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Billetes o",
+        "cuentas?"
+      ],
+      "sub": "Dos formas de llevar la planilla",
+      "icono": "billetera",
+      "orbita": [
+        "billetes",
+        "banco",
+        "bitcoin",
+        "cripto"
+      ],
+      "vo": "Bitcoin y Ethereum guardan los saldos de dos formas muy distintas. Y esa diferencia explica muchas cosas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "BITCOIN",
+      "head": [
+        "Billetes",
+        "sueltos"
+      ],
+      "icono": "billetes",
+      "etiquetas": [
+        {
+          "text": "Cada uno con su candado",
+          "cue": "candado"
+        },
+        {
+          "text": "Al pagar, hay vuelto",
+          "cue": "vuelto"
+        }
+      ],
+      "vo": "Bitcoin guarda billetes sueltos, cada uno con su candado. Si pagás con uno grande, te vuelve el vuelto, como en un kiosco."
+    },
+    {
+      "kind": "concepto",
+      "badge": "ETHEREUM",
+      "head": [
+        "Cuentas con",
+        "saldo"
+      ],
+      "icono": "banco",
+      "etiquetas": [
+        {
+          "text": "Un número que sube y baja",
+          "cue": "número"
+        },
+        {
+          "text": "Sin vuelto",
+          "cue": "sin vuelto"
+        }
+      ],
+      "vo": "Ethereum guarda cuentas, cada una con un número que sube y baja. Como un homebanking sin banco, y sin vuelto."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA CLAVE",
+      "head": [
+        "Los contratos",
+        "son cuentas"
+      ],
+      "icono": "bloque",
+      "etiquetas": [
+        {
+          "text": "Con saldo propio",
+          "cue": "saldo"
+        },
+        {
+          "text": "Y reglas propias",
+          "cue": "reglas"
+        }
+      ],
+      "vo": "En Ethereum, los contratos también son cuentas, con saldo y reglas propias. Por eso es tan fácil programar encima."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Cada una",
+        "con lo suyo"
+      ],
+      "a": {
+        "titulo": "Billetes",
+        "icono": "billetes",
+        "items": [
+          {
+            "text": "Más fácil de revisar",
+            "cue": "revisar"
+          },
+          {
+            "text": "Algo más privada",
+            "cue": "privados"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Cuentas",
+        "icono": "banco",
+        "items": [
+          {
+            "text": "Más simple de programar",
+            "cue": "programar"
+          },
+          {
+            "text": "Un orden estricto",
+            "cue": "orden"
+          }
+        ]
+      },
+      "vo": "Los billetes son más fáciles de revisar y algo más privados. Las cuentas son más simples de programar, con un orden estricto."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Misma",
+        "dirección"
+      ],
+      "titulo": "Tu cuenta existe en muchas redes",
+      "items": [
+        {
+          "text": "Misma dirección en varias redes",
+          "cue": "varias redes"
+        },
+        {
+          "text": "Enviar a la red equivocada",
+          "cue": "equivocada"
+        }
+      ],
+      "consejo": "Revisá **en qué red** estás antes de enviar.",
+      "vo": "Ojo: tu misma dirección existe en varias redes parecidas. Enviar a la red equivocada puede costarte las monedas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Bitcoin: billetes con candado",
+        "Ethereum: cuentas con saldo",
+        "Los contratos son cuentas"
+      ],
+      "proximo": "Ethereum: la computadora mundial (video completo)",
+      "vo": "Billetes o cuentas: dos planillas distintas. La historia completa está en el video largo de Ethereum, en el canal."
+    }
+  ]
+}

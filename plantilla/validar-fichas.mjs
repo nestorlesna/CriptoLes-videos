@@ -47,7 +47,7 @@ for (const slug of slugs) {
   if (last?.kind !== "cierre") warn.push("la última escena no es cierre");
   else {
     if (!next && !last.proximo) err.push('cierre sin "proximo" y no hay tema siguiente en el CSV');
-    if (!/pr[oó]ximo/i.test(last.vo || "")) warn.push("la voz del cierre no nombra el próximo video");
+    if (!/pr[oó]ximo|video (largo|completo)/i.test(last.vo || "")) warn.push("la voz del cierre no nombra el próximo video");
   }
   if (frames.length < 7 || frames.length > 9) warn.push(`${frames.length} escenas (ideal 7–9)`);
 
@@ -64,7 +64,7 @@ for (const slug of slugs) {
   const yt = spec.youtube || {};
   if (!yt.titulo || !yt.descripcion) err.push("falta youtube.titulo o youtube.descripcion");
   else {
-    const desc = yt.descripcion.replace("{{DESLINDE}}", deslinde).replace("{{SIGUIENTE}}", next?.titulo || "¡se viene pronto!");
+    const desc = yt.descripcion.replace("{{DESLINDE}}", deslinde).replace("{{SIGUIENTE}}", frames.at(-1)?.proximo || next?.titulo || "¡se viene pronto!");
     if (!yt.descripcion.includes("{{DESLINDE}}")) err.push("descripción sin {{DESLINDE}}");
     if (!yt.descripcion.includes("{{SIGUIENTE}}")) warn.push("descripción sin {{SIGUIENTE}}");
     if (/\{\{/.test(desc)) err.push("marcador {{…}} sin reemplazar");

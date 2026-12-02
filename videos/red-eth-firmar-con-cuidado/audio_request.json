@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Hay una fir ma en Etérium que no envía nada, pero puede vaciar te la billetera. Se llama aprobar."
+    },
+    {
+      "id": "02",
+      "text": "Para cambiar tóquens, la aplicación necesita tu per miso para que su contrato los mueva. Aprobás y después hace el cambio."
+    },
+    {
+      "id": "03",
+      "text": "El per miso puede ser solo por lo que vas a usar, o ilimitado: todo, y para siempre, hasta que lo quites."
+    },
+    {
+      "id": "04",
+      "text": "La trampa: una página copiada te pide aprobar, pero el contrato es del estafador, y se lleva tus tóquens cuando quiere."
+    },
+    {
+      "id": "05",
+      "text": "Tres cuidados: leé qué per miso estás dando, limitá el monto cuando se pueda, y revocá los per misos que ya no usás."
+    },
+    {
+      "id": "06",
+      "text": "Revocar es quitar un per miso que diste antes. Tu billetera o un explorador de bloques te muestran cuáles tenés activos."
+    },
+    {
+      "id": "07",
+      "text": "Fir mar con cuidado es par te de usar Etérium. La historia completa está en el video lar go de Etérium, en el canal."
+    }
+  ]
+}

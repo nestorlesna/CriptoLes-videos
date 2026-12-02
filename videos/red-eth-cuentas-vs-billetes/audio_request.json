@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Bitcóin y Etérium guar dan los saldos de dos for mas muy distintas. Y esa diferencia explica muchas cosas."
+    },
+    {
+      "id": "02",
+      "text": "Bitcóin guar da billetes sueltos, cada uno con su candado. Si pagás con uno grande, te vuelve el vuelto, como en un kiosco."
+    },
+    {
+      "id": "03",
+      "text": "Etérium guar da cuentas, cada una con un número que sube y baja. Como un homebanking sin banco, y sin vuelto."
+    },
+    {
+      "id": "04",
+      "text": "En Etérium, los contratos también son cuentas, con saldo y reglas propias. Por eso es tan fácil programar encima."
+    },
+    {
+      "id": "05",
+      "text": "Los billetes son más fáciles de revisar y algo más privados. Las cuentas son más simples de programar, con un or den estricto."
+    },
+    {
+      "id": "06",
+      "text": "Ojo: tu misma dirección existe en varias redes parecidas. Enviar a la red equivocada puede costar te las monedas."
+    },
+    {
+      "id": "07",
+      "text": "Billetes o cuentas: dos planillas distintas. La historia completa está en el video lar go de Etérium, en el canal."
+    }
+  ]
+}

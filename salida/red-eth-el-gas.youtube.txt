@@ -1,0 +1,37 @@
+TÍTULO
+¿Qué es el gas en Ethereum? ⛽ Y por qué una operación fallida igual cobra | Cripto desde cero
+
+DESCRIPCIÓN
+⛽ ¿QUÉ ES EL GAS?
+
+Si usaste Ethereum, viste la palabra gas. Acá entendés qué pagás y por qué.
+
+📚 EN ESTE VIDEO
+1️⃣ El gas es la nafta de la computadora
+2️⃣ Cuánto gas gasta cada operación
+3️⃣ Por qué sube el precio
+4️⃣ Por qué una operación fallida igual cobra
+
+💡 LA IDEA CLAVE
+El gas mide el trabajo que hace la red por vos. Pagás unidades de trabajo por un precio que sube cuando hay mucha gente.
+
+📖 GLOSARIO
+• Gas: unidad que mide el trabajo de cada operación.
+• Tarifa base: la parte de la comisión que se quema.
+
+⚠️ OJO CON
+Si una aplicación te pide una comisión rarísima de alta, frená: puede ser un error o una trampa.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Ethereum: la computadora mundial (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #GasEthereum #Comisiones #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+qué es el gas, gas ethereum, comisiones ethereum, por qué es caro ethereum, transacción fallida, cripto desde cero, las grandes redes, ethereum en español

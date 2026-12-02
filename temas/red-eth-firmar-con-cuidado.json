@@ -1,0 +1,176 @@
+{
+  "slug": "red-eth-firmar-con-cuidado",
+  "titulo": "El permiso que te puede vaciar la billetera",
+  "nivel": "Redes",
+  "descripcion": "Aprobar a un contrato es darle permiso para mover tus tokens. Cómo funciona, por qué existe y por qué no hay que firmar a ciegas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum. Alerta obligatoria.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El permiso que te puede vaciar la billetera 🔓 Firmá con cuidado | Cripto desde cero",
+    "descripcion": "🔓 EL PERMISO QUE TE PUEDE VACIAR LA BILLETERA\n\nEn Ethereum, a veces no firmás un envío: firmás un permiso. Y ese permiso puede ser enorme.\n\n📚 EN ESTE VIDEO\n1️⃣ Por qué las aplicaciones piden permiso\n2️⃣ Permiso limitado o ilimitado\n3️⃣ Cómo te vacían la billetera\n4️⃣ Qué hacer: leer, limitar y revocar\n\n💡 LA IDEA CLAVE\nAprobar es darle a un contrato permiso para mover tus tokens. Si el contrato es trampa, ese permiso alcanza para vaciarte.\n\n📖 GLOSARIO\n• Aprobar: darle a un contrato permiso para mover tus tokens.\n• Revocar: quitar un permiso que diste.\n\n⚠️ OJO CON\nPáginas copiadas, regalos que no pediste y mensajes urgentes que te piden firmar. Si no entendés qué firmás, no firmes.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #Seguridad #Estafas #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "aprobar tokens",
+      "permisos ethereum",
+      "revocar permisos",
+      "estafas cripto",
+      "seguridad billetera",
+      "cripto desde cero",
+      "las grandes redes",
+      "ethereum en español"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un permiso",
+        "peligroso"
+      ],
+      "sub": "Firmar no siempre es enviar",
+      "icono": "candado",
+      "orbita": [
+        "billetera",
+        "alerta",
+        "llave",
+        "celular"
+      ],
+      "vo": "Hay una firma en Ethereum que no envía nada, pero puede vaciarte la billetera. Se llama aprobar."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Por qué",
+        "existe"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Aprobás",
+          "detalle": "Le das permiso",
+          "cue": "permiso"
+        },
+        {
+          "icono": "bloque",
+          "label": "El contrato",
+          "detalle": "Mueve tus tokens",
+          "cue": "mueva"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Hace el cambio",
+          "cue": "hace el cambio"
+        }
+      ],
+      "vo": "Para cambiar tokens, la aplicación necesita tu permiso para que su contrato los mueva. Aprobás y después hace el cambio."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Limitado o",
+        "ilimitado"
+      ],
+      "a": {
+        "titulo": "Limitado",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Solo lo que vas a usar",
+            "cue": "solo"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Ilimitado",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Todo, para siempre",
+            "cue": "para siempre"
+          }
+        ]
+      },
+      "vo": "El permiso puede ser solo por lo que vas a usar, o ilimitado: todo, y para siempre, hasta que lo quites."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Así te",
+        "vacían"
+      ],
+      "titulo": "La trampa más común",
+      "items": [
+        {
+          "text": "Una página copiada te pide aprobar",
+          "cue": "copiada"
+        },
+        {
+          "text": "El contrato es del estafador",
+          "cue": "estafador"
+        },
+        {
+          "text": "Se lleva tus tokens cuando quiere",
+          "cue": "cuando quiere"
+        }
+      ],
+      "consejo": "Si no entendés qué firmás, **no firmes**.",
+      "vo": "La trampa: una página copiada te pide aprobar, pero el contrato es del estafador, y se lleva tus tokens cuando quiere."
+    },
+    {
+      "kind": "claves",
+      "badge": "QUÉ HACER",
+      "head": [
+        "Tres",
+        "cuidados"
+      ],
+      "items": [
+        {
+          "text": "**Leé** qué permiso das",
+          "cue": "leé"
+        },
+        {
+          "text": "**Limitá** el monto",
+          "cue": "limitá"
+        },
+        {
+          "text": "**Revocá** lo que no usás",
+          "cue": "revocá"
+        }
+      ],
+      "vo": "Tres cuidados: leé qué permiso estás dando, limitá el monto cuando se pueda, y revocá los permisos que ya no usás."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Revocar"
+      ],
+      "terminos": [
+        {
+          "termino": "Revocar",
+          "definicion": "Quitar un **permiso** que diste antes.",
+          "icono": "llave"
+        }
+      ],
+      "vo": "Revocar es quitar un permiso que diste antes. Tu billetera o un explorador de bloques te muestran cuáles tenés activos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Aprobar es dar permiso",
+        "Puede ser ilimitado",
+        "Leé, limitá y revocá"
+      ],
+      "proximo": "Ethereum: la computadora mundial (video completo)",
+      "vo": "Firmar con cuidado es parte de usar Ethereum. La historia completa está en el video largo de Ethereum, en el canal."
+    }
+  ]
+}

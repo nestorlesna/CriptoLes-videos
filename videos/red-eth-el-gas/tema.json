@@ -1,0 +1,168 @@
+{
+  "slug": "red-eth-el-gas",
+  "titulo": "¿Qué es el gas?",
+  "nivel": "Redes",
+  "descripcion": "Cada paso de un programa en Ethereum gasta unidades de gas, y vos elegís cuánto pagar por unidad. Por qué una operación fallida igual cobra.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Qué es el gas en Ethereum? ⛽ Y por qué una operación fallida igual cobra | Cripto desde cero",
+    "descripcion": "⛽ ¿QUÉ ES EL GAS?\n\nSi usaste Ethereum, viste la palabra gas. Acá entendés qué pagás y por qué.\n\n📚 EN ESTE VIDEO\n1️⃣ El gas es la nafta de la computadora\n2️⃣ Cuánto gas gasta cada operación\n3️⃣ Por qué sube el precio\n4️⃣ Por qué una operación fallida igual cobra\n\n💡 LA IDEA CLAVE\nEl gas mide el trabajo que hace la red por vos. Pagás unidades de trabajo por un precio que sube cuando hay mucha gente.\n\n📖 GLOSARIO\n• Gas: unidad que mide el trabajo de cada operación.\n• Tarifa base: la parte de la comisión que se quema.\n\n⚠️ OJO CON\nSi una aplicación te pide una comisión rarísima de alta, frená: puede ser un error o una trampa.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #GasEthereum #Comisiones #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "qué es el gas",
+      "gas ethereum",
+      "comisiones ethereum",
+      "por qué es caro ethereum",
+      "transacción fallida",
+      "cripto desde cero",
+      "las grandes redes",
+      "ethereum en español"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Qué es",
+        "el gas?"
+      ],
+      "sub": "La comisión de Ethereum",
+      "icono": "etiqueta",
+      "orbita": [
+        "computadora",
+        "reloj",
+        "moneda",
+        "grupo"
+      ],
+      "vo": "Si usaste Ethereum, viste la palabra gas. ¿Qué estás pagando, exactamente? Vamos por partes."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "La nafta de",
+        "la computadora"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "computadora",
+        "label": "Ethereum trabaja"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "etiqueta",
+        "label": "Gastás nafta",
+        "cue": "nafta"
+      },
+      "nota": "Cada paso del programa **consume gas**.",
+      "vo": "Ethereum es una computadora que comparten miles. El gas es su nafta: cada paso de un programa consume un poco."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Poco o",
+        "mucho gas"
+      ],
+      "a": {
+        "titulo": "Envío simple",
+        "icono": "billetera",
+        "items": [
+          {
+            "text": "Pocos pasos",
+            "cue": "pocos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Cambio de monedas",
+        "icono": "intercambio",
+        "items": [
+          {
+            "text": "Muchos pasos",
+            "cue": "muchos"
+          }
+        ]
+      },
+      "vo": "Un envío simple tiene pocos pasos y gasta poco gas. Un cambio de monedas tiene muchos pasos y gasta bastante más."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL PRECIO",
+      "head": [
+        "Hora pico,",
+        "más caro"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Precio por unidad",
+          "cue": "precio"
+        },
+        {
+          "text": "Sube con la demanda",
+          "cue": "mucha gente"
+        }
+      ],
+      "vo": "Además, cada unidad de gas tiene un precio, y sube cuando mucha gente quiere usar la red al mismo tiempo, como un peaje."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Dos partes"
+      ],
+      "terminos": [
+        {
+          "termino": "Tarifa base",
+          "definicion": "La fija la red y **se quema**.",
+          "icono": "moneda",
+          "cue": "tarifa base"
+        },
+        {
+          "termino": "Propina",
+          "definicion": "La elegís vos, para **entrar antes**.",
+          "icono": "regalo",
+          "cue": "propina"
+        }
+      ],
+      "vo": "La comisión tiene dos partes: una tarifa base, que fija la red y se quema, y una propina que elegís vos para entrar antes."
+    },
+    {
+      "kind": "claves",
+      "badge": "LO RARO",
+      "head": [
+        "Si falla,",
+        "igual cobra"
+      ],
+      "items": [
+        {
+          "text": "La red **trabajó** igual",
+          "cue": "trabajó"
+        },
+        {
+          "text": "El gas pone un **tope**",
+          "cue": "tope"
+        }
+      ],
+      "vo": "¿Y por qué una operación fallida igual cobra? Porque la red trabajó hasta que falló. El gas pone un tope y evita abusos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Gas: trabajo de la red",
+        "Precio que sube en hora pico",
+        "Si falla, igual cobra"
+      ],
+      "proximo": "Ethereum: la computadora mundial (video completo)",
+      "vo": "El gas es el trabajo que pagás. La historia completa está en el video largo de Ethereum, en el canal."
+    }
+  ]
+}

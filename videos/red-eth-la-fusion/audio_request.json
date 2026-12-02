@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Un día de 2022, Etérium apagó a todos sus mineros. Y la red siguió funcionando sin detener se ni un minuto."
+    },
+    {
+      "id": "02",
+      "text": "Antes, para anotar bloques se competía gastando ener gía. Ahora se deja íter en garantía, y quien hace trampa lo pier de."
+    },
+    {
+      "id": "03",
+      "text": "En diciembre de 2020 nació una cadena nueva que corrió en paralelo, como ensayo. En septiembre de 2022 se unieron las dos."
+    },
+    {
+      "id": "04",
+      "text": "Fue como cambiar el motor de un avión en pleno vuelo. Y la gente común no tuvo que hacer nada con su íter."
+    },
+    {
+      "id": "05",
+      "text": "El consumo de ener gía cayó más del noventa y nueve por ciento. Hoy la red funciona con computadoras comunes."
+    },
+    {
+      "id": "06",
+      "text": "Ojo con las ofer tas de ganar por dejar tu íter: si una empresa lo guar da, confiás en ella. Desconfiá de rendimientos altos."
+    },
+    {
+      "id": "07",
+      "text": "Etérium pasó de mineros a validadores sin frenar. La historia completa está en el video lar go de Etérium, en el canal."
+    }
+  ]
+}

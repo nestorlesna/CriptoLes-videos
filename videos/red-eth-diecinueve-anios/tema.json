@@ -1,0 +1,186 @@
+{
+  "slug": "red-eth-diecinueve-anios",
+  "titulo": "Un programador de 19 años",
+  "nivel": "Redes",
+  "descripcion": "Vitalik Buterin ve que Bitcoin no puede correr programas y propone una red que sí. De un documento en 2013 a una red en marcha en 2015.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum. Nombres nuevos para la voz: Vitalik Buterin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Un programador de 19 años y la red que corre programas 💠 | Cripto desde cero",
+    "descripcion": "💠 UN PROGRAMADOR DE 19 AÑOS\n\nEn 2013, un chico que escribía sobre Bitcoin vio algo que le faltaba. Así nació Ethereum.\n\n📚 EN ESTE VIDEO\n1️⃣ Lo que Bitcoin hace a propósito, y lo que no\n2️⃣ La idea de Vitalik: una red donde cualquiera programa\n3️⃣ De un documento a una red en marcha\n4️⃣ Qué cambió para siempre\n\n💡 LA IDEA CLAVE\nBitcoin es como una calculadora muy segura. Ethereum quiso ser una computadora que comparte todo el mundo.\n\n📖 GLOSARIO\n• Contrato inteligente: un programa que vive en la cadena y se cumple solo.\n• Ether: la moneda propia de Ethereum.\n\n⚠️ OJO CON\nNadie habla en nombre de Vitalik por mensaje privado. Los «sorteos» con su cara son estafas.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #VitalikButerin #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "vitalik buterin",
+      "historia de ethereum",
+      "quién creó ethereum",
+      "ethereum explicado",
+      "contratos inteligentes",
+      "cripto desde cero",
+      "las grandes redes",
+      "ethereum en español"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tenía 19",
+        "años"
+      ],
+      "sub": "Y le encontró un límite a Bitcoin",
+      "icono": "persona",
+      "orbita": [
+        "computadora",
+        "bitcoin",
+        "foco",
+        "red"
+      ],
+      "vo": "En 2013, un chico de diecinueve años que escribía sobre Bitcoin le encontró un límite. Y propuso otra red."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Calculadora o",
+        "computadora"
+      ],
+      "conector": "no es",
+      "a": {
+        "icono": "candado",
+        "label": "Bitcoin"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "computadora",
+        "label": "Una computadora",
+        "cue": "computadora"
+      },
+      "nota": "Bitcoin se limita **a propósito**.",
+      "vo": "Bitcoin es como una calculadora muy segura: hace pocas cosas, a propósito. No corre cualquier programa, como una computadora."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA IDEA",
+      "head": [
+        "Una red para",
+        "programar"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Vitalik Buterin",
+          "cue": "Vitalik"
+        },
+        {
+          "text": "Un solo lugar para todo",
+          "cue": "una sola red"
+        }
+      ],
+      "vo": "Vitalik Buterin vio que cada proyecto nuevo armaba su propia red. ¿Por qué no una sola red donde cualquiera programe?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Contrato",
+        "inteligente"
+      ],
+      "terminos": [
+        {
+          "termino": "Contrato inteligente",
+          "definicion": "Un **programa** que vive en la cadena y se cumple solo.",
+          "icono": "bloque"
+        }
+      ],
+      "vo": "A esos programas se los llama contratos inteligentes: reglas que viven en la cadena y se cumplen solas."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "De idea",
+        "a red"
+      ],
+      "nodos": [
+        {
+          "icono": "libro",
+          "label": "Nov 2013",
+          "detalle": "El documento",
+          "cue": "2013"
+        },
+        {
+          "icono": "grupo",
+          "label": "2014",
+          "detalle": "Equipo y preventa",
+          "cue": "2014"
+        },
+        {
+          "icono": "cadena",
+          "label": "30 jul 2015",
+          "detalle": "El primer bloque",
+          "cue": "2015"
+        }
+      ],
+      "vo": "Publicó la idea en noviembre de 2013. En 2014 se sumó un equipo y se financió. Y el 30 de julio de 2015 arrancó la red."
+    },
+    {
+      "kind": "claves",
+      "badge": "LO QUE CAMBIÓ",
+      "head": [
+        "Lo que",
+        "trajo"
+      ],
+      "items": [
+        {
+          "text": "Crear **tokens** en minutos",
+          "cue": "tokens"
+        },
+        {
+          "text": "**Finanzas** sin banco",
+          "cue": "finanzas"
+        },
+        {
+          "text": "Muchas redes que **la copian**",
+          "cue": "copiaron"
+        }
+      ],
+      "vo": "De ahí salieron los tokens que se crean en minutos, las finanzas sin banco y muchas redes que después copiaron la idea."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "los sorteos"
+      ],
+      "titulo": "Su cara en estafas",
+      "items": [
+        {
+          "text": "«Mandá ether y te devuelvo el doble»",
+          "cue": "doble"
+        },
+        {
+          "text": "Perfiles falsos con su nombre",
+          "cue": "falsos"
+        }
+      ],
+      "consejo": "Nadie regala cripto. **Nunca.**",
+      "vo": "Ojo: hay perfiles falsos con su nombre que prometen devolverte el doble si mandás ether. Es estafa. Nadie regala cripto."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Bitcoin se limita a propósito",
+        "Ethereum corre programas",
+        "Nació en 2015"
+      ],
+      "proximo": "Ethereum: la computadora mundial (video completo)",
+      "vo": "Así, una idea se volvió una computadora mundial. La historia completa está en el video largo de Ethereum, en el canal."
+    }
+  ]
+}

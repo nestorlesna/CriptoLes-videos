@@ -1,0 +1,37 @@
+TÍTULO
+El permiso que te puede vaciar la billetera 🔓 Firmá con cuidado | Cripto desde cero
+
+DESCRIPCIÓN
+🔓 EL PERMISO QUE TE PUEDE VACIAR LA BILLETERA
+
+En Ethereum, a veces no firmás un envío: firmás un permiso. Y ese permiso puede ser enorme.
+
+📚 EN ESTE VIDEO
+1️⃣ Por qué las aplicaciones piden permiso
+2️⃣ Permiso limitado o ilimitado
+3️⃣ Cómo te vacían la billetera
+4️⃣ Qué hacer: leer, limitar y revocar
+
+💡 LA IDEA CLAVE
+Aprobar es darle a un contrato permiso para mover tus tokens. Si el contrato es trampa, ese permiso alcanza para vaciarte.
+
+📖 GLOSARIO
+• Aprobar: darle a un contrato permiso para mover tus tokens.
+• Revocar: quitar un permiso que diste.
+
+⚠️ OJO CON
+Páginas copiadas, regalos que no pediste y mensajes urgentes que te piden firmar. Si no entendés qué firmás, no firmes.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Ethereum: la computadora mundial (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #Seguridad #Estafas #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+aprobar tokens, permisos ethereum, revocar permisos, estafas cripto, seguridad billetera, cripto desde cero, las grandes redes, ethereum en español

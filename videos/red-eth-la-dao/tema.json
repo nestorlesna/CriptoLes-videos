@@ -1,0 +1,181 @@
+{
+  "slug": "red-eth-la-dao",
+  "titulo": "El robo que partió Ethereum en dos",
+  "nivel": "Redes",
+  "descripcion": "Un contrato con millones de ether adentro, una falla, y la decisión de dar vuelta la historia. Por eso existen Ethereum y Ethereum Classic.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum. Voz: DAO, Ethereum Classic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El robo que partió Ethereum en dos 💔 La DAO y Ethereum Classic | Cripto desde cero",
+    "descripcion": "💔 EL ROBO QUE PARTIÓ ETHEREUM EN DOS\n\nEn 2016, un error en un contrato puso a Ethereum ante la decisión más difícil de su historia.\n\n📚 EN ESTE VIDEO\n1️⃣ Un fondo manejado por un programa\n2️⃣ La falla y el ataque\n3️⃣ El dilema: devolver o no tocar nada\n4️⃣ Por qué hay dos Ethereum\n\n💡 LA IDEA CLAVE\nLa red funcionó bien: falló un programa escrito encima. Y para arreglarlo hubo que elegir entre devolver la plata o respetar la historia.\n\n📖 GLOSARIO\n• DAO: una organización manejada por contratos, sin gerentes.\n• Bifurcación: cuando una red se parte en dos versiones.\n\n⚠️ OJO CON\nUn contrato con errores no tiene a quién reclamar. Antes de poner plata en uno, fijate si fue auditado.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #TheDAO #EthereumClassic #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "the dao",
+      "hackeo de la dao",
+      "ethereum classic",
+      "qué es ethereum classic",
+      "historia de ethereum",
+      "bifurcación",
+      "cripto desde cero",
+      "las grandes redes",
+      "ethereum en español"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un robo que",
+        "partió una red"
+      ],
+      "sub": "Ethereum, junio de 2016",
+      "icono": "alerta",
+      "orbita": [
+        "cadena",
+        "candado",
+        "grupo",
+        "balanza"
+      ],
+      "vo": "En 2016, un robo dentro de Ethereum terminó partiendo la red en dos. Y las dos siguen funcionando hasta hoy."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Un fondo",
+        "sin gerentes"
+      ],
+      "nodos": [
+        {
+          "icono": "grupo",
+          "label": "Miles ponen ether",
+          "cue": "miles"
+        },
+        {
+          "icono": "bloque",
+          "label": "Un contrato lo guarda",
+          "cue": "contrato"
+        },
+        {
+          "icono": "balanza",
+          "label": "Se vota qué financiar",
+          "cue": "votaban"
+        }
+      ],
+      "token": {
+        "icono": "cripto",
+        "until": "end"
+      },
+      "vo": "Se llamaba La DAO: un fondo sin gerentes. Miles ponían ether, un contrato lo guardaba y votaban qué financiar."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Junio",
+        "de 2016"
+      ],
+      "titulo": "Una falla en el contrato",
+      "items": [
+        {
+          "text": "Pagaba antes de anotar",
+          "cue": "anotar"
+        },
+        {
+          "text": "Más de 3,6 millones de ether",
+          "cue": "millones"
+        }
+      ],
+      "consejo": "No falló Ethereum: **falló el programa**.",
+      "vo": "El contrato pagaba antes de anotar el retiro. Un atacante retiró una y otra vez: más de tres millones seiscientos mil ether."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "¿Devolver o",
+        "no tocar?"
+      ],
+      "a": {
+        "titulo": "Devolver",
+        "icono": "regalo",
+        "items": [
+          {
+            "text": "Salvar a los afectados",
+            "cue": "afectados"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "No tocar",
+        "icono": "candado",
+        "items": [
+          {
+            "text": "El código es la ley",
+            "cue": "ley"
+          }
+        ]
+      },
+      "vo": "Unos querían devolver el ether para salvar a los afectados. Otros decían que el código es la ley y no se toca."
+    },
+    {
+      "kind": "concepto",
+      "badge": "20 DE JULIO DE 2016",
+      "head": [
+        "La red",
+        "se parte"
+      ],
+      "icono": "cadena",
+      "etiquetas": [
+        {
+          "text": "Ethereum: devuelve",
+          "cue": "devolución"
+        },
+        {
+          "text": "Ethereum Classic: sigue igual",
+          "cue": "Classic"
+        }
+      ],
+      "vo": "Ganó la devolución y la mayoría cambió de cadena. Pero una parte siguió con la historia original: Ethereum Classic."
+    },
+    {
+      "kind": "claves",
+      "badge": "LO QUE DEJÓ",
+      "head": [
+        "Tres",
+        "lecciones"
+      ],
+      "items": [
+        {
+          "text": "Un error **pierde plata real**",
+          "cue": "error"
+        },
+        {
+          "text": "Auditar antes de confiar",
+          "cue": "auditar"
+        },
+        {
+          "text": "La historia **no se volvió a tocar**",
+          "cue": "nunca más"
+        }
+      ],
+      "vo": "Lecciones: un error en un contrato pierde plata real, hay que auditar el código, y nunca más se dio vuelta la historia."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Falló un contrato, no la red",
+        "La comunidad votó devolver",
+        "Así nació Ethereum Classic"
+      ],
+      "proximo": "Ethereum: la computadora mundial (video completo)",
+      "vo": "Por eso hoy hay dos Ethereum. La historia completa está en el video largo de Ethereum, en el canal."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Si usaste Etérium, viste la palabra gas. ¿Qué estás pagando, exactamente? Vamos por par tes."
+    },
+    {
+      "id": "02",
+      "text": "Etérium es una computadora que compar ten miles. El gas es su nafta: cada paso de un programa consume un poco."
+    },
+    {
+      "id": "03",
+      "text": "Un envío simple tiene pocos pasos y gasta poco gas. Un cambio de monedas tiene muchos pasos y gasta bastante más."
+    },
+    {
+      "id": "04",
+      "text": "Además, cada unidad de gas tiene un precio, y sube cuando mucha gente quiere usar la red al mismo tiempo, como un peaje."
+    },
+    {
+      "id": "05",
+      "text": "La comisión tiene dos par tes: una tarifa base, que fija la red y se quema, y una propina que elegís vos para entrar antes."
+    },
+    {
+      "id": "06",
+      "text": "¿Y por qué una operación fallida igual cobra? Por que la red trabajó hasta que falló. El gas pone un tope y evita abusos."
+    },
+    {
+      "id": "07",
+      "text": "El gas es el trabajo que pagás. La historia completa está en el video lar go de Etérium, en el canal."
+    }
+  ]
+}

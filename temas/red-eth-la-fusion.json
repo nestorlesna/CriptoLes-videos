@@ -1,0 +1,176 @@
+{
+  "slug": "red-eth-la-fusion",
+  "titulo": "El día que Ethereum apagó a sus mineros",
+  "nivel": "Redes",
+  "descripcion": "Septiembre de 2022: Ethereum cambia el motor con el avión en vuelo. Mineros afuera, validadores adentro, casi toda la energía ahorrada.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum. Dato: −99,95 % estimado por la fundación.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El día que Ethereum apagó a sus mineros ⚡ La Fusión explicada | Cripto desde cero",
+    "descripcion": "⚡ EL DÍA QUE ETHEREUM APAGÓ A SUS MINEROS\n\nEl 15 de septiembre de 2022, Ethereum cambió su forma de funcionar sin detenerse ni un minuto.\n\n📚 EN ESTE VIDEO\n1️⃣ Mineros: competir con energía\n2️⃣ Validadores: poner ether en garantía\n3️⃣ Dos años de ensayo en paralelo\n4️⃣ Lo que cambió: casi toda la energía\n\n💡 LA IDEA CLAVE\nEthereum dejó de elegir quién anota por energía gastada y pasó a elegirlo por ether depositado en garantía.\n\n📖 GLOSARIO\n• Validador: quien deposita ether como garantía para revisar y proponer bloques.\n• La Fusión: el cambio de minería a participación, en 2022.\n\n⚠️ OJO CON\nDejar tu ether «en staking» con una empresa también es confiarle tus monedas. Entendé quién las tiene.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #TheMerge #LaFusion #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "the merge ethereum",
+      "la fusión ethereum",
+      "prueba de participación",
+      "validadores ethereum",
+      "ethereum energía",
+      "cripto desde cero",
+      "las grandes redes",
+      "ethereum en español"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Apagó a sus",
+        "mineros"
+      ],
+      "sub": "Ethereum, 15 de septiembre de 2022",
+      "icono": "computadora",
+      "orbita": [
+        "reloj",
+        "candado",
+        "mundo",
+        "cadena"
+      ],
+      "vo": "Un día de 2022, Ethereum apagó a todos sus mineros. Y la red siguió funcionando sin detenerse ni un minuto."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Antes y",
+        "después"
+      ],
+      "a": {
+        "titulo": "Mineros",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Compiten gastando energía",
+            "cue": "energía"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Validadores",
+        "icono": "candado",
+        "items": [
+          {
+            "text": "Dejan ether en garantía",
+            "cue": "garantía"
+          }
+        ]
+      },
+      "vo": "Antes, para anotar bloques se competía gastando energía. Ahora se deja ether en garantía, y quien hace trampa lo pierde."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Dos años",
+        "de ensayo"
+      ],
+      "nodos": [
+        {
+          "icono": "cadena",
+          "label": "Dic 2020",
+          "detalle": "Nace una cadena nueva",
+          "cue": "2020"
+        },
+        {
+          "icono": "reloj",
+          "label": "Corre en paralelo",
+          "detalle": "Sin mover nada real",
+          "cue": "paralelo"
+        },
+        {
+          "icono": "check",
+          "label": "15 sep 2022",
+          "detalle": "Las dos se unen",
+          "cue": "2022"
+        }
+      ],
+      "vo": "En diciembre de 2020 nació una cadena nueva que corrió en paralelo, como ensayo. En septiembre de 2022 se unieron las dos."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Cambiar el",
+        "motor en vuelo"
+      ],
+      "conector": "fue como",
+      "a": {
+        "icono": "cadena",
+        "label": "La Fusión"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "cohete",
+        "label": "Cambiar el motor en vuelo",
+        "cue": "motor"
+      },
+      "nota": "Nadie tuvo que **hacer nada** con su ether.",
+      "vo": "Fue como cambiar el motor de un avión en pleno vuelo. Y la gente común no tuvo que hacer nada con su ether."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL RESULTADO",
+      "head": [
+        "Casi nada",
+        "de energía"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Más del 99,9 % menos",
+          "cue": "noventa y nueve"
+        },
+        {
+          "text": "Computadoras comunes",
+          "cue": "comunes"
+        }
+      ],
+      "vo": "El consumo de energía cayó más del noventa y nueve por ciento. Hoy la red funciona con computadoras comunes."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "el staking"
+      ],
+      "titulo": "Ganar por dejar tu ether",
+      "items": [
+        {
+          "text": "Promesas de rendimientos altos",
+          "cue": "altos"
+        },
+        {
+          "text": "Una empresa guarda tus monedas",
+          "cue": "empresa"
+        }
+      ],
+      "consejo": "Entendé **quién tiene** tus monedas.",
+      "vo": "Ojo con las ofertas de ganar por dejar tu ether: si una empresa lo guarda, confiás en ella. Desconfiá de rendimientos altos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "De mineros a validadores",
+        "Sin frenar la red",
+        "Casi toda la energía ahorrada"
+      ],
+      "proximo": "Ethereum: la computadora mundial (video completo)",
+      "vo": "Ethereum pasó de mineros a validadores sin frenar. La historia completa está en el video largo de Ethereum, en el canal."
+    }
+  ]
+}
