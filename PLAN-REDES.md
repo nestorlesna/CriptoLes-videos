@@ -13,7 +13,8 @@ videos sin volver a planificar. Cada red tiene un video largo horizontal (o dos)
 | Red | Largo | Estado |
 |---|---|---|
 | Bitcoin | `bitcoin-1-historia`, `bitcoin-2-tecnico` | ✅ Aprobados por el dueño, **subidos a mano y programados: 1/12 y 2/12 a las 12:00** (en `salida/largos/subidos/`) |
-| Ethereum en adelante | — | Planificado en este archivo, sin fichas todavía |
+| Ethereum | `ethereum-1-historia`, `ethereum-2-tecnico` | Fichas escritas, en producción (voz + verificación + render) |
+| Capas 2 en adelante | — | Planificado en este archivo, sin fichas todavía |
 
 Ningún Short de redes está escrito todavía.
 
@@ -728,6 +729,27 @@ Van al final de la serie o intercalados cuando el tema aparezca en un largo.
 
 Se completa red por red antes de escribir cada guion.
 
+## Ethereum
+
+Confirmados con búsqueda (2026-12-01): documento de noviembre de 2013 con Vitalik de 19 años; revista cofundada en 2011 con Mihai
+Alisie; anuncio a principios de 2014 (enero, Miami: menos fuentes); preventa jul–sep 2014, ~31.000 BTC; ocho cofundadores
+(Buterin, Wood, Hoskinson, Lubin, Di Iorio, Alisie, Chetrit, Wilcke); primer bloque 30/7/2015 (Frontier); DAO: ataque en junio
+de 2016, más de 3,6 M ETH; bifurcación 20/7/2016 en el bloque 1.920.000, ~85 % a favor; CryptoKitties dic 2017: 11–12 % de las
+operaciones y las pendientes ×6 (según la fecha llega a 20–25 %); Beacon Chain 1/12/2020; London/EIP-1559 5/8/2021; Fusión
+15/9/2022, −99,95 % estimado por la fundación (mediciones posteriores ~−99,99 %); Shapella 12/4/2023; Dencun 13/3/2024; Pectra
+7/5/2025 (saldo efectivo máximo 2048 ETH); Fusaka 3/12/2025 (PeerDAS); Glamsterdam **sin fecha** de red principal (nov 2026,
+se postergó en Hoodi); validadores activos ~860–900 mil en 2026; staking ~36 % de la oferta; oferta ~120 M ETH, sin tope.
+
+Para el video 2 (2026-12-01): límite de gas por bloque 60 M desde el 25/11/2025 (por señal de validadores, sin bifurcación;
+plan de pasar de 100 M); Glamsterdam con ePBS (EIP-7732) como cambio principal, en Sepolia desde el 6/10/2026 y en Hoodi el
+15/12/2026, **sin fecha** en la red principal; ~90 % de los bloques vía MEV-Boost y pocos constructores con la mayoría; Lido ~21 %
+del ether en staking a mediados de 2026 (llegó a ~32 % en 2022); castigo inicial de slashing 1/4096 del saldo efectivo desde
+Pectra, más un castigo por correlación a mitad de los 36 días (en el guion, sin cifras).
+
+De memoria, sin confirmar: que La DAO juntó ~14 % del ether; costos de gas aproximados (21.000 exacto; token ~55.000, cambio
+~150.000, contrato 1 M+); SSTORE ~20.000; tarifa base ±12,5 % por bloque; blobs se borran a ~18 días; DAI → USDS (2024); comisiones de «decenas de dólares» en los picos; finalidad ~13 min
+(dos épocas, se deduce de 12 s × 32 × 2).
+
 ## Bitcoin
 
 Confirmados con búsqueda: documento del 31/10/2008, bloque génesis del 3/1/2009 con su titular, SegWit del 24/8/2017, Taproot del
@@ -744,10 +766,10 @@ la mitad de la potencia por la prohibición china de 2021; los últimos mensajes
 millón de monedas que se le atribuye (estimación); los años de las placas de video y los ASIC; los fondos cotizados de 2024. El
 consumo de energía y la potencia de la red se dicen solo como orden de magnitud.
 
-# Decisiones pendientes del dueño
+# Decisiones del dueño (2026-12-01)
 
-1. **Marcas en los Shorts de redes:** aprobar o ajustar la propuesta de «Reglas de los Shorts de redes».
-2. **Calendario:** confirmar un largo por semana a las 12:00 y un Short de redes por día a las 18:00 (o el ritmo que prefiera).
-3. **Orden:** confirmar el de la tabla (Ethereum → capas 2 → Polygon → Solana → BNB → Tron → XRP → TON → Cardano → Polkadot →
-   Avalanche → Sui → Hyperliquid).
-4. **Hyperliquid:** confirmar que entra, dado que el tema central (derivados con apalancamiento) es el más riesgoso del canal.
+Aprobadas tal como estaban propuestas:
+1. **Marcas en los Shorts de redes:** red, moneda y fundadores; la empresa ligada solo cuando la red no se entiende sin ella.
+2. **Calendario:** un largo por semana a las 12:00 y un Short de redes por día a las 18:00; los Shorts de Bitcoin cubren desde el 3/12.
+3. **Orden:** el de la tabla.
+4. **Hyperliquid:** entra, con escena de alerta en el largo y en cada Short de derivados.

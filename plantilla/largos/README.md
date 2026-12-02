@@ -20,6 +20,7 @@ CHECKLIST-LARGOS.md         ← estado (autogenerado)
 | `… <slug> --render` | además renderiza los capítulos que cambiaron y arma el mp4 (**en segundo plano**) |
 | `… --checklist` | regenera `CHECKLIST-LARGOS.md` |
 | `… <slug> --verificar` | transcribe **todas** las oraciones con Whisper y lista las que no se entienden (no cambia nada; ~20 min) |
+| `node plantilla/largos/retomar-dudosas.mjs <slug>` | después de `--verificar`: retoma todas las oraciones con palabras comunes mal oídas (ignora cifras, nombres y voseo) |
 | `… <slug> --retomar "fragmento"` | rehace las oraciones que contienen el fragmento: varias tomas, Whisper elige la buena (se puede repetir; `--tomas N`, por defecto 6) |
 
 Flags: `--no-check`, `--no-snapshot`, `--draft`.

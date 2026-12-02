@@ -1,0 +1,442 @@
+{
+  "slug": "ethereum-1-historia",
+  "titulo": "Ethereum: la computadora mundial, su historia y cómo funciona",
+  "red": "Ethereum",
+  "parte": "Parte 1 de 2",
+  "color": "#627EEA",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Ethereum por dentro: el modo técnico",
+  "miniatura": { "ticker": "Ξ", "titulo": ["Ethereum", "**la computadora**", "**mundial**"], "sello": "Historia y cómo funciona" },
+  "youtube": {
+    "titulo": "Ethereum explicado de punta a punta: historia, cómo funciona, ventajas y riesgos | Cripto desde cero",
+    "descripcion": "💠 ETHEREUM, LA COMPUTADORA MUNDIAL — De dónde salió, cómo funciona una red que corre programas y por qué decidió crecer por capas.\n\nSegunda red de la serie sobre las grandes redes. Acá no hace falta saber nada técnico: contamos la historia entera, con sus crisis, y la mecánica con ejemplos cotidianos. La parte para nerds viene en la segunda entrega.\n\n⏱️ CAPÍTULOS\n{{CAPITULOS}}\n\n📖 GLOSARIO\n• Contrato inteligente: un programa que vive en la cadena y se ejecuta solo.\n• Gas: lo que pagás para que la red haga el trabajo de tu operación.\n• Validador: quien deposita ether como garantía para proponer y revisar bloques.\n• La Fusión: el cambio de 2022 de la minería a la prueba de participación.\n• Capa 2: una red que procesa operaciones afuera y anota el resultado en Ethereum.\n\n⚠️ OJO CON\nNadie legítimo te va a prometer ganancias ni te va a pedir tu frase semilla. Y antes de firmar algo en una aplicación, leé qué permiso estás dando. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\n🎓 SIGUIENTE VIDEO: {{SIGUIENTE}}\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Ethereum #Criptomonedas #Blockchain #CriptoDesdeCero #ContratosInteligentes",
+    "tags": ["ethereum", "qué es ethereum", "cómo funciona ethereum", "historia de ethereum", "vitalik buterin", "contratos inteligentes", "the dao", "ethereum classic", "the merge", "gas ethereum", "capas 2", "criptomonedas en español", "cripto desde cero"]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 2",
+        "titulo": ["Ethereum", "**la computadora**", "**mundial**"],
+        "sub": "De dónde salió, cómo funciona y por qué crece por capas",
+        "ticker": "Ξ",
+        "vo": "En el video de Bitcoin vimos una red que anota pagos sin que nadie esté a cargo. Ahora pensá en otra pregunta. ¿Y si esa misma red, en vez de anotar solamente pagos, pudiera correr cualquier programa? Un programa que nadie puede apagar, que nadie puede cambiar a escondidas y que funciona igual para todo el mundo. Esa pregunta se la hizo un chico de diecinueve años, y la respuesta se llama Ethereum."
+      },
+      "escenas": [
+        { "kind": "ideas", "head": "Tres preguntas para este video", "icono": "pregunta",
+          "items": [
+            { "text": "¿Qué le faltaba a Bitcoin?", "cue": "qué le faltaba" },
+            { "text": "¿Cómo funciona una computadora que nadie apaga?", "cue": "cómo funciona" },
+            { "text": "¿Por qué ahora crece por capas?", "cue": "por qué hoy" }
+          ],
+          "vo": "En este video vamos a responder tres preguntas. Primero, qué le faltaba a Bitcoin para que alguien sintiera la necesidad de inventar otra cosa. Segundo, cómo funciona una computadora que comparten miles de personas y que nadie puede apagar. Y tercero, por qué hoy buena parte de su actividad pasa por otras redes que se apoyan en ella." },
+        { "kind": "capas", "head": "Dos videos, dos niveles",
+          "capas": [
+            { "titulo": "Parte 1: este video", "detalle": "Historia, crisis y mecánica, con ejemplos cotidianos.", "icono": "persona", "cue": "este video" },
+            { "titulo": "Parte 2: modo técnico", "detalle": "La máquina virtual, el gas por dentro, un contrato real y los validadores.", "icono": "codigo", "cue": "segundo video" }
+          ],
+          "vo": "En este video no hace falta saber nada técnico: si viste el de Bitcoin, mejor, pero no es obligatorio. En el segundo video abrimos la máquina, para los que quieran ver cómo está hecha por dentro. Y como siempre, una aclaración: acá no vas a escuchar ningún precio ni ninguna sugerencia de comprar o vender. Lo que queremos es entender cómo funciona." }
+      ]
+    },
+    {
+      "titulo": "Lo que Bitcoin no podía hacer",
+      "sub": "Una calculadora muy segura no es una computadora",
+      "icono": "chip",
+      "vo": "Capítulo dos. Lo que Bitcoin no podía hacer.",
+      "escenas": [
+        { "kind": "analogia", "head": "Una calculadora y una computadora",
+          "a": { "icono": "candado", "label": "Bitcoin", "detalle": "Hace pocas cosas, muy bien y muy seguro", "cue": "calculadora" },
+          "simbolo": "≠",
+          "b": { "icono": "computadora", "label": "Ethereum", "detalle": "Corre cualquier programa que le cargues", "cue": "computadora" },
+          "vo": "Pensá en la diferencia entre una calculadora y una computadora. La calculadora hace pocas cosas, pero las hace muy bien y casi nunca falla. La computadora, en cambio, hace lo que le pidas, siempre que alguien escriba el programa. Bitcoin se parece a la calculadora: está hecho para mover y guardar bitcoin con reglas muy firmes. Ethereum quiso ser la computadora." },
+        { "kind": "comparacion", "head": "Bitcoin se limitó a propósito",
+          "cols": [
+            { "titulo": "Lo que sí podía", "icono": "check", "items": [
+              { "text": "Mandar y recibir bitcoin", "cue": "mandar" },
+              { "text": "Candados simples: varias firmas, esperar una fecha", "cue": "varias firmas" }
+            ] },
+            { "titulo": "Lo que no", "icono": "cruz", "items": [
+              { "text": "Programas que repiten pasos sin fin", "cue": "repetir pasos" },
+              { "text": "Guardar datos y reglas propias de una aplicación", "cue": "aplicación entera" }
+            ] }
+          ],
+          "vo": "Bitcoin tiene un pequeño lenguaje para armar candados, que vimos en el modo técnico. Con eso se puede mandar plata, pedir varias firmas para mover una cuenta o bloquear monedas hasta una fecha. Pero es limitado a propósito. No puede repetir pasos sin fin ni sostener una aplicación entera con sus propias reglas. Esa limitación lo hace más seguro, y también le pone un techo." },
+        { "kind": "flujo", "head": "La idea: un lenguaje completo dentro de la cadena",
+          "nodos": [
+            { "icono": "codigo", "label": "Escribís un programa", "cue": "escribe un programa" },
+            { "icono": "cadena", "label": "Lo subís a la cadena", "cue": "lo sube" },
+            { "icono": "grupo", "label": "Todos lo ejecutan igual", "detalle": "Nadie lo puede frenar ni cambiar", "cue": "todos los nodos" }
+          ],
+          "nota": { "text": "A esos programas se los llama **contratos inteligentes**.", "cue": "contratos inteligentes" },
+          "vo": "La idea de Ethereum fue esta. Alguien escribe un programa y lo sube a la cadena. A partir de ese momento, todos los nodos de la red lo ejecutan exactamente igual, y nadie lo puede frenar ni cambiar por su cuenta. A esos programas se los llama contratos inteligentes. El nombre es un poco engañoso: no son contratos legales ni son inteligentes. Son condiciones que se cumplen solas." }
+      ]
+    },
+    {
+      "titulo": "Un programador de diecinueve años",
+      "sub": "De un documento a una red en marcha",
+      "icono": "persona",
+      "vo": "Capítulo tres. Un programador de diecinueve años.",
+      "escenas": [
+        { "kind": "analogia", "head": "Vitalik Buterin",
+          "a": { "icono": "diario", "label": "Escribía sobre Bitcoin", "detalle": "Cofundó una revista especializada en 2011", "cue": "revista" },
+          "simbolo": "→",
+          "b": { "icono": "foco", "label": "Vio un límite", "detalle": "Cada idea nueva necesitaba su propia red", "cue": "su propia red" },
+          "vo": "Vitalik Buterin nació en Rusia y creció en Canadá. Descubrió Bitcoin de adolescente y en 2011 cofundó una revista dedicada a contarlo. Viajando y escribiendo, vio que muchos proyectos querían hacer cosas nuevas sobre Bitcoin, y que cada uno terminaba armando su propia red desde cero. Se preguntó por qué no hacer una sola red donde cualquiera pudiera programar lo que quisiera." },
+        { "kind": "linea", "head": "De la idea a la red",
+          "eventos": [
+            { "fecha": "Nov 2013", "titulo": "El documento", "detalle": "Vitalik, con 19 años, describe Ethereum", "cue": "noviembre de 2013" },
+            { "fecha": "Ene 2014", "titulo": "El anuncio", "detalle": "Se presenta en público y se suma el equipo", "cue": "principios de 2014" },
+            { "fecha": "Jul 2014", "titulo": "La preventa", "detalle": "Unos 31.000 bitcoins a cambio de ether", "cue": "preventa" },
+            { "fecha": "30 jul 2015", "titulo": "Arranca la red", "detalle": "Se crea el primer bloque", "cue": "30 de julio de 2015" }
+          ],
+          "vo": "En noviembre de 2013, con diecinueve años, Vitalik publica el documento que describe Ethereum. A principios de 2014 lo presenta en público y se forma un equipo. A mitad de ese año hacen una preventa: cualquiera podía mandar bitcoins y recibir a cambio la moneda de la nueva red, el ether. Se juntaron unos treinta y un mil bitcoins para financiar el desarrollo. Y el 30 de julio de 2015 se crea el primer bloque. Ethereum estaba en marcha." },
+        { "kind": "ideas", "head": "Ocho cofundadores, caminos distintos", "icono": "grupo",
+          "items": [
+            { "text": "**Gavin Wood** escribió la especificación técnica", "cue": "Gavin Wood" },
+            { "text": "**Joseph Lubin** armó una empresa para construir encima", "cue": "Joseph Lubin" },
+            { "text": "**Charles Hoskinson** se fue y fundó Cardano", "cue": "Charles Hoskinson" },
+            { "text": "Gavin Wood también se fue y fundó Polkadot", "cue": "Polkadot" }
+          ],
+          "vo": "Vitalik no lo hizo solo. Se cuentan ocho cofundadores. Gavin Wood escribió la especificación técnica, el documento que dice con precisión cómo tiene que comportarse cada nodo. Joseph Lubin armó una empresa para construir herramientas encima de la red. Varios se fueron por diferencias de rumbo, y algunos fundaron redes propias: Charles Hoskinson creó Cardano y, años después, Gavin Wood creó Polkadot. Las dos tienen su propio video en esta serie." },
+        { "kind": "capas", "head": "¿Quién maneja Ethereum?",
+          "capas": [
+            { "titulo": "La Fundación Ethereum", "detalle": "Financia investigación y desarrollo. No controla la red.", "icono": "edificio", "cue": "fundación" },
+            { "titulo": "Equipos de programación", "detalle": "Varios programas distintos que siguen las mismas reglas", "icono": "codigo", "cue": "varios equipos" },
+            { "titulo": "Quienes corren nodos", "detalle": "Deciden qué versión instalan", "icono": "red", "cue": "corren los nodos" }
+          ],
+          "vo": "Detrás del proyecto quedó una fundación sin fines de lucro, con sede en Suiza. Financia investigación y paga parte del desarrollo, pero no es dueña de la red. El software lo escriben varios equipos independientes, cada uno con su propio programa, y todos siguen las mismas reglas. Y al final, como en Bitcoin, los que corren los nodos deciden qué versión instalan. Esto va a ser importante en el próximo capítulo." }
+      ]
+    },
+    {
+      "titulo": "La DAO y la gran división",
+      "sub": "El código es la ley… ¿o no?",
+      "icono": "horquilla",
+      "vo": "Capítulo cuatro. La DAO y la gran división.",
+      "escenas": [
+        { "kind": "flujo", "head": "2016: un fondo manejado por un programa",
+          "nodos": [
+            { "icono": "grupo", "label": "Miles ponen ether", "cue": "miles de personas" },
+            { "icono": "codigo", "label": "Un contrato guarda todo", "detalle": "Sin gerentes ni oficina", "cue": "un contrato" },
+            { "icono": "balanza", "label": "Se vota qué financiar", "cue": "votaban" }
+          ],
+          "token": { "ticker": "Ξ", "cue": "un contrato" },
+          "vo": "En 2016 se lanzó un proyecto llamado La DAO. La idea era un fondo de inversión sin gerentes: miles de personas ponían ether, todo quedaba guardado en un contrato, y los participantes votaban qué proyectos financiar. Nadie podía llevarse la plata salvo lo que dijera el código. Juntó cerca del catorce por ciento de todo el ether que existía en ese momento." },
+        { "kind": "alerta", "head": "Junio de 2016: el ataque",
+          "titulo": "Una falla en el contrato",
+          "items": [
+            { "text": "El contrato tenía un error en cómo devolvía fondos", "cue": "un error" },
+            { "text": "Alguien lo usó para retirar una y otra vez", "cue": "una y otra vez" },
+            { "text": "Se llevó **más de 3,6 millones de ether**", "cue": "tres millones" }
+          ],
+          "consejo": { "text": "Ethereum funcionó bien. **Falló un programa** escrito encima.", "cue": "no falló" },
+          "vo": "En junio de 2016 apareció el problema. El contrato tenía un error en la forma de devolver fondos: antes de anotar que alguien ya había retirado, le mandaba el dinero. Un atacante aprovechó eso para retirar una y otra vez en la misma operación, y se llevó más de tres millones seiscientos mil ether. Ojo con un detalle: Ethereum no falló, la red hizo exactamente lo que el programa decía. El que estaba mal escrito era el contrato." },
+        { "kind": "comparacion", "head": "El dilema",
+          "cols": [
+            { "titulo": "Dar vuelta la historia", "icono": "regalo", "items": [
+              { "text": "Devolver el ether a quienes lo pusieron", "cue": "devolverles" },
+              { "text": "Un robo así podía hundir a la red recién nacida", "cue": "recién nacida" }
+            ] },
+            { "titulo": "El código es la ley", "icono": "candado", "items": [
+              { "text": "Si se cambia una vez, se puede cambiar siempre", "cue": "una vez" },
+              { "text": "Una red que no se toca no elige ganadores", "cue": "no se toca" }
+            ] }
+          ],
+          "vo": "Y ahí se abrió un dilema enorme. Un grupo decía: hay que devolverles el ether a quienes lo pusieron, porque un robo de ese tamaño puede hundir a una red recién nacida. El otro grupo respondía: el código es la ley. Si cambiamos la historia una vez, porque nos conviene, ¿quién nos garantiza que no la vamos a cambiar otra vez? Una red que no se toca no elige ganadores ni perdedores." },
+        { "kind": "fork", "head": "20 de julio de 2016: la red se parte",
+          "comun": 4,
+          "ramas": [
+            { "nombre": "Ethereum", "detalle": "Mueve los fondos a un contrato de devolución", "n": 6, "tono": "sky", "cue": "la mayoría" },
+            { "nombre": "Ethereum Classic", "detalle": "Sigue la historia original, sin tocar nada", "n": 6, "tono": "gold", "cue": "Ethereum Classic" }
+          ],
+          "vo": "La comunidad votó y ganó la devolución, con más del ochenta por ciento a favor. El 20 de julio de 2016, en el bloque un millón novecientos veinte mil, los nodos actualizados movieron los fondos a un contrato desde donde cada persona podía recuperar lo suyo. La mayoría siguió esa cadena, que es el Ethereum de hoy. Pero una parte se negó y siguió con la historia original. Esa cadena sobrevive hasta hoy con el nombre de Ethereum Classic." },
+        { "kind": "ideas", "head": "Lo que dejó la DAO", "icono": "libro",
+          "items": [
+            { "text": "Un contrato con un error **pierde plata de verdad**", "cue": "pierde plata" },
+            { "text": "Nació la costumbre de auditar el código", "cue": "auditar" },
+            { "text": "Nunca más se dio vuelta la historia", "cue": "nunca más" }
+          ],
+          "vo": "La DAO dejó tres lecciones. La primera: un contrato con un error pierde plata de verdad, y no hay a quién llamar. La segunda: nació la costumbre de auditar el código, es decir, que expertos independientes lo revisen antes de confiarle dinero. Y la tercera: aunque después hubo otros robos, nunca más se dio vuelta la historia de la cadena. Esa decisión se tomó una sola vez." }
+      ]
+    },
+    {
+      "titulo": "El auge: tokens, gatitos y finanzas",
+      "sub": "Cuando todos quisieron construir encima",
+      "icono": "cohete",
+      "vo": "Capítulo cinco. El auge: tokens, gatitos y finanzas.",
+      "escenas": [
+        { "kind": "flujo", "head": "2017: la fiebre de los tokens",
+          "nodos": [
+            { "icono": "foco", "label": "Un proyecto con una idea", "cue": "un proyecto" },
+            { "icono": "codigo", "label": "Crea su token en minutos", "cue": "en minutos" },
+            { "icono": "grupo", "label": "Lo vende al público", "detalle": "Sin control ni garantía", "cue": "al público" }
+          ],
+          "token": { "icono": "moneda", "cue": "en minutos" },
+          "vo": "Ethereum permitió algo que parecía magia: crear una moneda propia, un token, con un contrato de pocas líneas y en minutos. En 2017 explotó la fiebre de las ventas de tokens. Un proyecto publicaba una idea, creaba su token y lo vendía al público para financiarse. Se juntaron sumas enormes, sin ningún control y muchas veces sin ningún producto." },
+        { "kind": "alerta", "head": "Lo que salió mal",
+          "titulo": "La otra cara de la fiebre",
+          "items": [
+            { "text": "Muchos proyectos nunca entregaron nada", "cue": "nunca entregaron" },
+            { "text": "Otros eran **estafas** desde el principio", "cue": "estafas" },
+            { "text": "Los reguladores empezaron a intervenir", "cue": "reguladores" }
+          ],
+          "consejo": { "text": "Que un token exista **no dice nada** de que valga algo.", "cue": "no dice nada" },
+          "vo": "La otra cara fue dura. Muchos de esos proyectos nunca entregaron nada, y otros eran estafas desde el primer día. Después llegaron los reguladores a poner límites. La lección sigue vigente: que un token exista no dice nada de que valga algo. Crearlo es fácil y barato. Lo difícil es que haya algo real detrás." },
+        { "kind": "dato", "head": "Diciembre de 2017: gatitos que trabaron la red",
+          "datos": [ { "valor": 6, "etiqueta": "veces más operaciones **esperando turno**", "cue": "seis veces" } ],
+          "nota": { "text": "Un juego de coleccionar gatos digitales llegó a más del 10 % del tráfico.", "cue": "diez por ciento" },
+          "vo": "A fines de 2017 apareció un juego llamado CryptoKitties, donde la gente compraba, cruzaba y vendía gatitos digitales. Parece un chiste, pero en pocos días llegó a más del diez por ciento de todas las operaciones de la red, y las operaciones que esperaban turno se multiplicaron unas seis veces. Las comisiones subieron y todo se volvió lento. Fue el primer aviso claro: Ethereum tenía un problema de capacidad." },
+        { "kind": "linea", "head": "Las olas que vinieron después",
+          "eventos": [
+            { "fecha": "2020", "titulo": "Finanzas descentralizadas", "detalle": "Prestar, pedir prestado y cambiar sin banco", "cue": "verano" },
+            { "fecha": "2021", "titulo": "Los NFT", "detalle": "Certificados digitales de obras y coleccionables", "cue": "NFT" },
+            { "fecha": "Hoy", "titulo": "Dólares digitales", "detalle": "Buena parte de las monedas estables vive acá", "cue": "monedas estables" }
+          ],
+          "vo": "Después llegaron otras olas. En 2020 llegó lo que se llamó el verano de las finanzas descentralizadas: aplicaciones para prestar, pedir prestado o cambiar una moneda por otra sin un banco en el medio, todas hechas con contratos. En 2021 fue el turno de los NFT, certificados digitales de obras y coleccionables. Y hoy, buena parte de las monedas estables, los dólares digitales, circula sobre Ethereum. Cada ola trajo más uso, y más presión sobre la red." }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona, sin tecnicismos",
+      "sub": "Una sola computadora, copiada miles de veces",
+      "icono": "computadora",
+      "vo": "Capítulo seis. Cómo funciona, sin tecnicismos.",
+      "escenas": [
+        { "kind": "red", "head": "Una computadora que copian miles",
+          "nodos": 24, "semilla": 7,
+          "onda": { "cue": "mismo resultado" },
+          "notas": [
+            { "text": "Cada nodo corre la misma cuenta", "cue": "cada nodo" },
+            { "text": "Todos llegan al mismo resultado", "cue": "mismo resultado" },
+            { "text": "Si uno miente, los demás lo descartan", "cue": "miente" }
+          ],
+          "vo": "Imaginá una sola computadora que no está en ningún lado, porque está copiada en miles de lugares. Cada vez que alguien usa un programa de Ethereum, cada nodo hace la misma cuenta por su lado y todos llegan al mismo resultado. Si uno solo miente o se equivoca, los demás lo notan y lo descartan. Es lenta y cara comparada con una computadora común, pero nadie la controla." },
+        { "kind": "comparacion", "head": "Cuentas en lugar de billetes",
+          "cols": [
+            { "titulo": "Bitcoin", "icono": "billetes", "items": [
+              { "text": "Guarda billetes sueltos con candado", "cue": "billetes" },
+              { "text": "Tu saldo es la suma de tus billetes", "cue": "suma" }
+            ] },
+            { "titulo": "Ethereum", "icono": "banco", "items": [
+              { "text": "Guarda cuentas con un saldo", "cue": "cuentas" },
+              { "text": "Como en un banco, pero sin banco", "cue": "cuenta de un banco" }
+            ] }
+          ],
+          "vo": "La forma de llevar las cuentas también cambia. En Bitcoin no hay saldos: hay billetes sueltos, cada uno con su candado, y tu saldo es la suma de los billetes que podés abrir. Ethereum se parece más a lo que conocemos: hay cuentas, y cada cuenta tiene un saldo que sube y baja. Es como la cuenta de un banco, pero sin banco. Y los contratos también son cuentas, con su propio saldo y sus propias reglas." },
+        { "kind": "analogia", "head": "Un contrato es una máquina expendedora",
+          "a": { "icono": "moneda", "label": "Ponés la moneda", "detalle": "Y elegís el producto", "cue": "ponés la moneda" },
+          "simbolo": "→",
+          "b": { "icono": "regalo", "label": "La máquina entrega", "detalle": "Sin vendedor y sin pedir permiso", "cue": "te entrega" },
+          "vo": "La mejor forma de entender un contrato inteligente es pensar en una máquina expendedora. Ponés la moneda, apretás el botón y la máquina te entrega la gaseosa. No hay vendedor, no hay que convencer a nadie y la regla es la misma para todos. Si la máquina está bien hecha, funciona. Si tiene una falla, también la tiene para todos. Un contrato es eso, pero con dinero digital." },
+        { "kind": "flujo", "head": "Ana cambia dólares digitales por ether",
+          "nodos": [
+            { "icono": "persona", "label": "Ana firma", "detalle": "Con su llave, desde su billetera", "cue": "Ana" },
+            { "icono": "codigo", "label": "El contrato de cambio", "detalle": "Recibe sus dólares, calcula y le entrega ether", "cue": "el contrato" },
+            { "icono": "cadena", "label": "Queda anotado", "detalle": "En el próximo bloque, para siempre", "cue": "próximo bloque" }
+          ],
+          "token": { "ticker": "Ξ", "cue": "se lo entrega" },
+          "vo": "Veamos un ejemplo. Ana tiene cien dólares digitales en su billetera y quiere cambiarlos por ether. Entra a una aplicación de cambio, que en el fondo es un contrato. Firma la operación con su llave, el contrato recibe sus dólares, calcula cuánto ether corresponde y se lo entrega. Todo pasa en un solo paso: o sale completo o no sale nada. Y queda anotado en el próximo bloque, para siempre." },
+        { "kind": "analogia", "head": "El gas: la nafta de la computadora",
+          "a": { "icono": "rayo", "label": "Cada paso del programa", "detalle": "Consume una cantidad de gas", "cue": "cada paso" },
+          "simbolo": "×",
+          "b": { "icono": "etiqueta", "label": "El precio del gas", "detalle": "Sube cuando hay mucha gente", "cue": "precio" },
+          "vo": "Ahora, ¿quién le paga a esta computadora por el trabajo? Lo pagás vos, con algo que se llama gas. Pensalo como la nafta: cada paso del programa consume un poco. Un envío simple gasta poco, y un cambio como el de Ana gasta bastante más. Y el precio de cada unidad de gas sube cuando hay mucha gente queriendo usar la red al mismo tiempo, como un peaje que cobra más en hora pico." },
+        { "kind": "comparacion", "head": "Para qué sirve el gas",
+          "cols": [
+            { "titulo": "Sin gas", "icono": "cruz", "tono": "no", "items": [
+              { "text": "Un programa con un error podría trabar a todos", "cue": "trabar" },
+              { "text": "Llenar la red de basura sería gratis", "cue": "gratis" }
+            ] },
+            { "titulo": "Con gas", "icono": "check", "tono": "si", "items": [
+              { "text": "Cada operación tiene un tope", "cue": "un tope" },
+              { "text": "El que usa la red, la paga", "cue": "la paga" }
+            ] }
+          ],
+          "vo": "El gas no está solo para cobrar. Sin él, un programa con un error que repite pasos sin fin podría trabar a toda la red, y llenarla de basura sería gratis. Con gas, cada operación tiene un tope: cuando se acaba lo que pagaste, el programa se corta. Por eso una operación que falla igual cobra: la red trabajó hasta que se cortó. El que usa la red, la paga." }
+      ]
+    },
+    {
+      "titulo": "La Fusión: de mineros a validadores",
+      "sub": "Cambiar el motor con el avión en vuelo",
+      "icono": "rayo",
+      "vo": "Capítulo siete. La Fusión: de mineros a validadores.",
+      "escenas": [
+        { "kind": "comparacion", "head": "Dos maneras de elegir quién anota",
+          "cols": [
+            { "titulo": "Minería", "icono": "pico", "items": [
+              { "text": "Gana quien gasta más energía en cálculos", "cue": "energía" },
+              { "text": "Así nació Ethereum, igual que Bitcoin", "cue": "Ethereum nació" }
+            ] },
+            { "titulo": "Participación", "icono": "candado", "items": [
+              { "text": "Gana quien deja **ether en garantía**", "cue": "en garantía" },
+              { "text": "Si hace trampa, pierde parte de lo depositado", "cue": "pierde" }
+            ] }
+          ],
+          "vo": "Ethereum nació con minería, igual que Bitcoin: para anotar el próximo bloque había que ganar una competencia de cálculos que consume muchísima energía. Pero desde el principio el plan era cambiar a otro sistema, la prueba de participación. Ahí no se compite con energía: se deja ether en garantía. Quien anota bien cobra una recompensa, y quien hace trampa pierde parte de lo que depositó." },
+        { "kind": "linea", "head": "El cambio, paso a paso",
+          "eventos": [
+            { "fecha": "1 dic 2020", "titulo": "Nace la cadena nueva", "detalle": "Validadores en paralelo, sin mover nada real", "cue": "diciembre de 2020" },
+            { "fecha": "15 sep 2022", "titulo": "La Fusión", "detalle": "Las dos cadenas se unen y se apaga la minería", "cue": "15 de septiembre de 2022" },
+            { "fecha": "12 abr 2023", "titulo": "Retiros", "detalle": "Los validadores ya pueden sacar su ether", "cue": "abril de 2023" }
+          ],
+          "vo": "El cambio tardó años. El 1 de diciembre de 2020 arrancó una cadena nueva, con validadores en lugar de mineros, que funcionó en paralelo casi dos años sin mover nada real, como un ensayo general. El 15 de septiembre de 2022 llegó la Fusión: las dos cadenas se unieron y la minería se apagó, sin que la red se detuviera ni un minuto. Fue como cambiar el motor de un avión en pleno vuelo. Y en abril de 2023 se habilitó que los validadores retiraran su ether." },
+        { "kind": "dato", "head": "El consumo de energía",
+          "datos": [ { "valor": "−99,9 %", "etiqueta": "de energía después de **la Fusión**", "cue": "noventa y nueve" } ],
+          "nota": { "text": "La propia fundación estimó al menos un 99,95 % menos.", "cue": "fundación" },
+          "vo": "El efecto más visible fue la energía. Sin la competencia de cálculos, el consumo de la red cayó más del noventa y nueve por ciento. La fundación estimó una baja de al menos noventa y nueve coma noventa y cinco por ciento, y mediciones posteriores llegaron a números parecidos. Hoy Ethereum funciona con computadoras comunes, que consumen como cualquier equipo de una casa." },
+        { "kind": "analogia", "head": "Qué es un validador",
+          "a": { "icono": "candado", "label": "Deja 32 ether en garantía", "detalle": "Como un depósito", "cue": "treinta y dos ether" },
+          "simbolo": "+",
+          "b": { "icono": "computadora", "label": "Corre un nodo todo el día", "detalle": "Propone y revisa bloques", "cue": "todo el día" },
+          "vo": "Un validador es alguien que deposita treinta y dos ether como garantía y mantiene una computadora conectada todo el día. Cada tanto le toca proponer un bloque, y todo el tiempo revisa y vota los bloques de los demás. Si hace bien su trabajo, cobra. Si se desconecta, pierde un poco. Y si intenta hacer trampa, la red le saca una parte grande del depósito y lo expulsa. Hoy hay cerca de novecientos mil validadores activos." }
+      ]
+    },
+    {
+      "titulo": "Comisiones caras y el camino de las capas 2",
+      "sub": "Por qué Ethereum decidió crecer hacia arriba",
+      "icono": "edificio",
+      "vo": "Capítulo ocho. Comisiones caras y el camino de las capas dos.",
+      "escenas": [
+        { "kind": "flujo", "head": "El problema: todos quieren el mismo bloque",
+          "nodos": [
+            { "icono": "grupo", "label": "Mucha gente quiere entrar", "cue": "mucha gente" },
+            { "icono": "bloque", "label": "Lugar limitado por bloque", "cue": "lugar limitado" },
+            { "icono": "etiqueta", "label": "Gana el que paga más", "detalle": "Y la comisión se dispara", "cue": "paga más" }
+          ],
+          "vo": "Volvamos al problema que mostraron los gatitos. Cada bloque tiene un lugar limitado, y cada nodo tiene que procesar todo. Cuando mucha gente quiere entrar al mismo tiempo, se arma una subasta: gana el que paga más. En los momentos de furor, una simple operación en Ethereum llegó a costar decenas de dólares. Para alguien que quería mover cien, no tenía sentido." },
+        { "kind": "comparacion", "head": "Agosto de 2021: parte de la comisión se quema",
+          "cols": [
+            { "titulo": "Tarifa base", "icono": "rayo", "items": [
+              { "text": "La fija la red según cuán lleno está el bloque", "cue": "la fija la red" },
+              { "text": "Se **quema**: desaparece para siempre", "cue": "se quema" }
+            ] },
+            { "titulo": "Propina", "icono": "regalo", "items": [
+              { "text": "La elegís vos", "cue": "la elegís" },
+              { "text": "Se la lleva quien arma el bloque", "cue": "se la lleva" }
+            ] }
+          ],
+          "vo": "En agosto de 2021, una actualización cambió cómo se cobra. Ahora la comisión tiene dos partes. Una tarifa base, que la fija la red según cuán lleno viene el bloque, y que se quema: desaparece para siempre. Y una propina, que la elegís vos y se la lleva quien arma el bloque. Las comisiones se volvieron más previsibles, aunque no más baratas. Para eso hacía falta otra cosa." },
+        { "kind": "capas", "head": "La decisión: crecer por capas",
+          "capas": [
+            { "titulo": "Capas 2", "detalle": "Procesan miles de operaciones afuera, rápido y barato", "icono": "cohete", "cue": "afuera" },
+            { "titulo": "Ethereum", "detalle": "Guarda el resumen y garantiza la seguridad", "icono": "escudo", "cue": "garantiza" }
+          ],
+          "vo": "La comunidad tomó una decisión de fondo: en vez de agrandar mucho la capa base, que la haría difícil de mantener para cualquiera, crecer por capas. Arriba aparecieron las capas dos, redes que procesan miles de operaciones afuera, rápido y barato, y cada tanto anotan un resumen en Ethereum. Ethereum queda como la base que garantiza la seguridad, como un tribunal que guarda las actas. A las capas dos les dedicamos un video entero." },
+        { "kind": "linea", "head": "Las actualizaciones que abarataron las capas 2",
+          "eventos": [
+            { "fecha": "13 mar 2024", "titulo": "Espacio propio para las capas 2", "detalle": "Datos baratos que se borran después de un tiempo", "cue": "marzo de 2024" },
+            { "fecha": "7 may 2025", "titulo": "Más espacio y mejoras de uso", "detalle": "", "cue": "mayo de 2025" },
+            { "fecha": "3 dic 2025", "titulo": "Muestreo de datos", "detalle": "Los nodos revisan una parte, no todo", "cue": "diciembre de 2025" }
+          ],
+          "vo": "Las actualizaciones que siguieron fueron en esa dirección. En marzo de 2024, Ethereum les dio a las capas dos un espacio propio y mucho más barato para publicar sus datos, que se borran después de unas semanas. Las comisiones en las capas dos bajaron a centavos. En mayo de 2025 se amplió ese espacio, con mejoras para las billeteras. Y en diciembre de 2025 llegó el muestreo de datos: cada nodo revisa solo una parte, y así entra mucho más sin que nadie necesite una computadora más grande." }
+      ]
+    },
+    {
+      "titulo": "Mitos y verdades",
+      "sub": "Tres frases que escuchás seguido",
+      "icono": "lupa",
+      "vo": "Capítulo nueve. Mitos y verdades.",
+      "escenas": [
+        { "kind": "comparacion", "head": "Mito: Ethereum es una empresa",
+          "cols": [
+            { "titulo": "Lo que se dice", "icono": "cruz", "tono": "no", "items": [
+              { "text": "Vitalik o la fundación lo controlan", "cue": "controlan" }
+            ] },
+            { "titulo": "Lo que pasa", "icono": "check", "tono": "si", "items": [
+              { "text": "Tienen mucha **influencia**, no el control", "cue": "influencia" },
+              { "text": "Los cambios los adoptan los nodos, uno por uno", "cue": "uno por uno" }
+            ] }
+          ],
+          "vo": "Primer mito: Ethereum es una empresa, y Vitalik o la fundación lo controlan. No es así. Tienen mucha influencia, eso es cierto: Vitalik es la voz más escuchada y la fundación financia buena parte de la investigación. Pero no pueden cambiar la red por su cuenta. Cada cambio lo tienen que adoptar los nodos, uno por uno, instalando la versión nueva. La división por la DAO mostró que, si una parte no está de acuerdo, se puede ir." },
+        { "kind": "comparacion", "head": "Mito: el ether se emite sin control",
+          "cols": [
+            { "titulo": "Lo que se dice", "icono": "cruz", "tono": "no", "items": [
+              { "text": "No tiene tope, así que se imprime sin control", "cue": "sin control" }
+            ] },
+            { "titulo": "Lo que pasa", "icono": "check", "tono": "si", "items": [
+              { "text": "No tiene tope fijo, pero la emisión es baja y conocida", "cue": "tope fijo" },
+              { "text": "Una parte de cada comisión **se quema**", "cue": "se quema" }
+            ] }
+          ],
+          "vo": "Segundo mito: el ether no tiene límite, así que se imprime sin control. La primera parte es verdad: a diferencia de Bitcoin, no tiene un tope fijo. Pero la emisión está escrita en las reglas, es baja y cualquiera la puede calcular. Y además una parte de cada comisión se quema. Cuando la red se usa mucho, se quema más de lo que se emite y la cantidad total baja. Cuando se usa poco, sube un poco. Hoy hay alrededor de ciento veinte millones de ether." },
+        { "kind": "comparacion", "head": "Mito: las capas 2 son redes distintas",
+          "cols": [
+            { "titulo": "Sí", "icono": "check", "items": [
+              { "text": "Tienen su propia comisión, sus reglas y su empresa detrás", "cue": "su propia" },
+              { "text": "Mandar a la red equivocada puede costar caro", "cue": "red equivocada" }
+            ] },
+            { "titulo": "Y no", "icono": "red", "items": [
+              { "text": "Usan ether y anotan su resumen en Ethereum", "cue": "anotan su resumen" },
+              { "text": "Se apoyan en su seguridad", "cue": "se apoyan" }
+            ] }
+          ],
+          "vo": "Tercer mito, o mejor dicho, media verdad: las capas dos son redes distintas. Sí y no. Sí, porque cada una tiene su propia comisión, sus propias reglas y casi siempre una empresa detrás. Mandar algo a la red equivocada puede costar caro. Y no, porque usan ether, anotan su resumen en Ethereum y se apoyan en su seguridad. Son más bien barrios de la misma ciudad que países distintos." }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y para quién es",
+      "sub": "Una herramienta, no una camiseta",
+      "icono": "balanza",
+      "vo": "Capítulo diez. Ventajas, desventajas y para quién es.",
+      "escenas": [
+        { "kind": "comparacion", "head": "El balance",
+          "cols": [
+            { "titulo": "A favor", "icono": "check", "tono": "si", "items": [
+              { "text": "La red con más aplicaciones y desarrolladores", "cue": "más aplicaciones" },
+              { "text": "Diez años funcionando, muy probada", "cue": "diez años" },
+              { "text": "Muchos validadores y varios programas distintos", "cue": "varios programas" }
+            ] },
+            { "titulo": "En contra", "icono": "cruz", "tono": "no", "items": [
+              { "text": "La capa base puede ser cara en hora pico", "cue": "hora pico" },
+              { "text": "Es compleja: más cosas que pueden fallar", "cue": "compleja" },
+              { "text": "La experiencia se reparte entre muchas capas 2", "cue": "se reparte" }
+            ] }
+          ],
+          "vo": "Hagamos el balance. A favor: es la red con más aplicaciones y más desarrolladores, lleva más de diez años funcionando y resistió crisis muy serias. Tiene muchísimos validadores y varios programas distintos, así que un error en uno no tira abajo todo. En contra: la capa base puede ser cara en hora pico. Es compleja, y cuanto más complejo, más cosas pueden fallar. Y la experiencia se reparte entre muchas capas dos, que confunden a cualquiera que empieza." },
+        { "kind": "comparacion", "head": "¿Ethereum o una capa 2?",
+          "cols": [
+            { "titulo": "Ethereum directo", "icono": "escudo", "items": [
+              { "text": "Montos grandes o que van a quedar mucho tiempo", "cue": "montos grandes" },
+              { "text": "Cuando la seguridad pesa más que la comisión", "cue": "pesa más" }
+            ] },
+            { "titulo": "Una capa 2", "icono": "cohete", "items": [
+              { "text": "Pagos chicos y frecuentes", "cue": "pagos chicos" },
+              { "text": "Probar aplicaciones sin gastar de más", "cue": "probar" }
+            ] },
+            { "titulo": "Otra red", "icono": "mundo", "items": [
+              { "text": "Si solo querés guardar valor, Bitcoin es más simple", "cue": "más simple" },
+              { "text": "Cada red tiene su punto fuerte", "cue": "punto fuerte" }
+            ] }
+          ],
+          "vo": "¿Cuándo tiene sentido usar Ethereum? Para montos grandes, o que van a quedar guardados mucho tiempo, la capa base, porque ahí la seguridad pesa más que la comisión. Para pagos chicos y frecuentes, o para probar aplicaciones sin gastar de más, una capa dos. Y si lo único que querés es guardar valor con reglas que no cambian, Bitcoin es más simple. Cada red tiene su punto fuerte, y de eso se trata esta serie." },
+        { "kind": "alerta", "head": "Antes de usar Ethereum",
+          "titulo": "Tres cuidados básicos",
+          "items": [
+            { "text": "Revisá **en qué red** estás antes de enviar", "cue": "en qué red" },
+            { "text": "Leé qué permiso das antes de firmar", "cue": "antes de firmar" },
+            { "text": "Un contrato con errores no tiene a quién reclamar", "cue": "reclamar" }
+          ],
+          "consejo": { "text": "Nadie legítimo te pide **tu frase semilla**. Nunca.", "cue": "frase semilla" },
+          "vo": "Y antes de tocar Ethereum, tres cuidados. Revisá siempre en qué red estás antes de enviar, porque la misma dirección existe en muchas capas dos. Leé qué permiso estás dando antes de firmar en una aplicación: algunos permisos dejan que un contrato mueva tus monedas. Y recordá la DAO: un contrato con errores no tiene a quién reclamar. Lo de siempre: nadie legítimo te va a pedir tu frase semilla." }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Y qué viene en el modo técnico",
+      "icono": "libro",
+      "vo": "Para cerrar, lo que aprendiste.",
+      "escenas": [
+        { "kind": "cierre", "head": "Ethereum en cinco ideas",
+          "resumen": [
+            { "text": "Una cadena que corre **programas**, no solo pagos", "cue": "programas" },
+            { "text": "Los contratos se cumplen solos… con sus errores", "cue": "errores" },
+            { "text": "Cada paso se paga con **gas**", "cue": "gas" },
+            { "text": "Desde 2022, validadores en lugar de mineros", "cue": "validadores" },
+            { "text": "Crece por capas: la base guarda, arriba se opera", "cue": "por capas" }
+          ],
+          "proximoCue": "próximo video",
+          "vo": "En resumen. Ethereum es una cadena que corre programas, no solo pagos. Esos programas, los contratos, se cumplen solos, con sus aciertos y con sus errores, como enseñó la DAO. Cada paso que da la computadora se paga con gas. Desde 2022 la cuidan validadores en lugar de mineros, con mucha menos energía. Y crece por capas: la base guarda y garantiza, y arriba se opera rápido y barato. En el próximo video abrimos la máquina: la computadora por dentro, el gas en detalle, un contrato de verdad y cómo trabajan los validadores. Te espero ahí."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+TÍTULO
+Ethereum explicado de punta a punta: historia, cómo funciona, ventajas y riesgos | Cripto desde cero
+
+DESCRIPCIÓN
+💠 ETHEREUM, LA COMPUTADORA MUNDIAL — De dónde salió, cómo funciona una red que corre programas y por qué decidió crecer por capas.
+
+Segunda red de la serie sobre las grandes redes. Acá no hace falta saber nada técnico: contamos la historia entera, con sus crisis, y la mecánica con ejemplos cotidianos. La parte para nerds viene en la segunda entrega.
+
+⏱️ CAPÍTULOS
+00:00 Introducción
+00:58 Lo que Bitcoin no podía hacer
+02:03 Un programador de diecinueve años
+03:40 La DAO y la gran división
+05:34 El auge: tokens, gatitos y finanzas
+07:04 Cómo funciona, sin tecnicismos
+09:12 La Fusión: de mineros a validadores
+10:46 Comisiones caras y el camino de las capas 2
+12:23 Mitos y verdades
+13:36 Ventajas, desventajas y para quién es
+14:49 Lo que aprendiste
+
+📖 GLOSARIO
+• Contrato inteligente: un programa que vive en la cadena y se ejecuta solo.
+• Gas: lo que pagás para que la red haga el trabajo de tu operación.
+• Validador: quien deposita ether como garantía para proponer y revisar bloques.
+• La Fusión: el cambio de 2022 de la minería a la prueba de participación.
+• Capa 2: una red que procesa operaciones afuera y anota el resultado en Ethereum.
+
+⚠️ OJO CON
+Nadie legítimo te va a prometer ganancias ni te va a pedir tu frase semilla. Y antes de firmar algo en una aplicación, leé qué permiso estás dando. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+🎓 SIGUIENTE VIDEO: Ethereum por dentro: el modo técnico
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #Criptomonedas #Blockchain #CriptoDesdeCero #ContratosInteligentes
+
+TAGS
+ethereum, qué es ethereum, cómo funciona ethereum, historia de ethereum, vitalik buterin, contratos inteligentes, the dao, ethereum classic, the merge, gas ethereum, capas 2, criptomonedas en español, cripto desde cero

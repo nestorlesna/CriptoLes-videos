@@ -1,0 +1,1236 @@
+{
+  "slug": "ethereum-2-tecnico",
+  "titulo": "Ethereum por dentro: el modo técnico",
+  "red": "Ethereum",
+  "parte": "Parte 2 de 2",
+  "color": "#627EEA",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Las capas 2: cómo escala Ethereum",
+  "miniatura": {
+    "ticker": "Ξ",
+    "titulo": [
+      "Ethereum",
+      "**por dentro**"
+    ],
+    "sello": "Modo técnico"
+  },
+  "youtube": {
+    "titulo": "Ethereum por dentro: máquina virtual, gas, contratos, validadores y MEV | Cripto desde cero",
+    "descripcion": "💠 ETHEREUM POR DENTRO — El modo técnico: qué hace de verdad la computadora mundial cada vez que firmás algo.\n\nSegunda parte de la serie sobre Ethereum. Abrimos la máquina virtual, calculamos el gas, leemos un contrato real en Solidity y seguimos a los validadores ranura por ranura. Si no viste la primera parte, conviene empezar por ahí.\n\n⏱️ CAPÍTULOS\n{{CAPITULOS}}\n\n📖 GLOSARIO\n• EVM: la máquina virtual que ejecutan todos los nodos, igual en todos lados.\n• Gas: unidad que mide el trabajo de cada instrucción.\n• EIP-1559: tarifa base que se quema + propina para quien arma el bloque.\n• ERC-20: el estándar de los tokens (balanceOf, transfer, approve).\n• Ranura y época: 12 segundos por bloque, 32 ranuras por época.\n• Slashing: castigo a un validador que firma cosas contradictorias.\n• MEV: el valor de elegir el orden de las transacciones.\n• Blob: espacio barato y temporal donde las capas 2 publican sus datos.\n\n⚠️ OJO CON\nUn «approve» le da permiso a un contrato para mover tus tokens. No firmes a ciegas, y revisá y quitá los permisos que ya no uses. Nadie legítimo te pide tu frase semilla. Nunca.\n\n🎓 SIGUIENTE VIDEO: {{SIGUIENTE}}\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con otro nerd.\n\n{{DESLINDE}}\n\n#Ethereum #EVM #Solidity #CriptoDesdeCero #Blockchain",
+    "tags": [
+      "ethereum técnico",
+      "cómo funciona ethereum por dentro",
+      "evm",
+      "máquina virtual de ethereum",
+      "gas ethereum",
+      "eip-1559",
+      "solidity",
+      "erc-20",
+      "approve",
+      "prueba de participación",
+      "validadores ethereum",
+      "mev",
+      "blobs",
+      "fusaka",
+      "glamsterdam",
+      "cripto desde cero"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "nerd": true,
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 2 · MODO TÉCNICO",
+        "titulo": [
+          "Ethereum",
+          "**por dentro**"
+        ],
+        "sub": "Lo que hace de verdad la computadora mundial cada vez que firmás",
+        "ticker": "Ξ",
+        "vo": "En el video anterior contamos la historia de Ethereum y explicamos la mecánica con una máquina expendedora y un tanque de nafta. Hoy guardamos las analogías y abrimos la máquina. Este es el video para los curiosos: qué pasa exactamente, instrucción por instrucción, cuando firmás algo en Ethereum."
+      },
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "El mapa del video",
+          "capas": [
+            {
+              "titulo": "Capas 2, monedas y desafíos",
+              "icono": "cohete",
+              "cue": "arriba de todo"
+            },
+            {
+              "titulo": "Validadores y el mercado de los bloques",
+              "icono": "servidor",
+              "cue": "validadores"
+            },
+            {
+              "titulo": "Contratos reales: Solidity y tokens",
+              "icono": "codigo",
+              "cue": "contratos"
+            },
+            {
+              "titulo": "Gas: cuánto cuesta cada paso",
+              "icono": "rayo",
+              "cue": "gas"
+            },
+            {
+              "titulo": "La máquina virtual y las cuentas",
+              "icono": "chip",
+              "cue": "abajo"
+            }
+          ],
+          "vo": "Vamos a subir por capas, como hicimos con Bitcoin. Abajo de todo están la máquina virtual y las cuentas: dónde se guarda todo y quién lo ejecuta. Arriba, el gas, que mide cuánto cuesta cada paso. Después, contratos reales, escritos en el lenguaje más usado. Más arriba, los validadores y el mercado que se armó alrededor de los bloques. Y arriba de todo, las capas dos, las monedas de la red y los problemas que todavía no tienen solución."
+        }
+      ]
+    },
+    {
+      "titulo": "La máquina virtual",
+      "sub": "Una computadora que tiene que dar igual en todos lados",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo dos. La máquina virtual.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Del programa al código de bytes",
+          "nodos": [
+            {
+              "icono": "codigo",
+              "label": "Código en Solidity",
+              "detalle": "Lo que escribe una persona",
+              "cue": "lo escribe"
+            },
+            {
+              "icono": "chip",
+              "label": "Compilador",
+              "detalle": "Lo traduce a instrucciones simples",
+              "cue": "compilador"
+            },
+            {
+              "icono": "bloque",
+              "label": "Código de bytes",
+              "detalle": "Queda guardado en la cadena",
+              "cue": "código de bytes"
+            }
+          ],
+          "nota": {
+            "text": "Ese código ya no se puede cambiar: cada nodo lo ejecuta en su **EVM**.",
+            "cue": "EVM"
+          },
+          "vo": "Un contrato empieza como texto, en un lenguaje parecido a los de cualquier programador. Alguien lo escribe, un compilador lo traduce a una lista de instrucciones muy simples, y eso, el código de bytes, es lo que se sube a la cadena. A partir de ahí no se puede cambiar. Cada nodo lo ejecuta dentro de su propia copia de la máquina virtual de Ethereum, que se conoce por su sigla en inglés, EVM."
+        },
+        {
+          "kind": "codigo",
+          "head": "Una máquina de pila",
+          "titulo": "Sumar dos más tres, instrucción por instrucción",
+          "lineas": [
+            {
+              "text": "PUSH1 0x02    # pila: [2]          gas: 3",
+              "cue": "apila el dos"
+            },
+            {
+              "text": "PUSH1 0x03    # pila: [2, 3]       gas: 3",
+              "cue": "apila el tres"
+            },
+            {
+              "text": "ADD           # pila: [5]          gas: 3",
+              "tono": "ok",
+              "cue": "los saca"
+            },
+            {
+              "text": " ",
+              "at": 0
+            },
+            {
+              "text": "SSTORE        # guardar un dato nuevo: unos 20.000 de gas",
+              "tono": "warn",
+              "cue": "guardar"
+            }
+          ],
+          "vo": "La EVM es una máquina de pila. Imaginá una pila de platos: solo podés poner arriba o sacar de arriba. Para sumar dos más tres, una instrucción apila el dos, otra apila el tres, y la instrucción de sumar los saca a los dos y deja un cinco. Cada instrucción tiene un costo fijo en gas: estas tres cuestan tres unidades cada una. En cambio, guardar un dato nuevo en la memoria permanente de la cadena cuesta unas veinte mil. Escribir para siempre en miles de computadoras es lo más caro que existe."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué tiene que ser tan estricta",
+          "icono": "balanza",
+          "items": [
+            {
+              "text": "**Determinista**",
+              "detalle": "Mismo estado y misma transacción: mismo resultado, en cualquier nodo",
+              "cue": "mismo resultado"
+            },
+            {
+              "text": "**Aislada**",
+              "detalle": "No puede leer internet, ni la hora exacta, ni un archivo",
+              "cue": "internet"
+            },
+            {
+              "text": "**Con tope**",
+              "detalle": "Todo programa se corta cuando se acaba el gas",
+              "cue": "se corta"
+            }
+          ],
+          "vo": "Esta máquina tiene reglas muy estrictas, y todas apuntan a lo mismo. Tiene que ser determinista: con el mismo estado y la misma transacción, todos los nodos del mundo tienen que llegar exactamente al mismo resultado. Por eso está aislada: no puede leer internet, ni la hora exacta de tu computadora, ni un archivo, porque cada nodo vería algo distinto. Y tiene tope: un programa que repite pasos sin fin se corta cuando se acaba el gas. Sin estas tres reglas, los nodos no se pondrían de acuerdo nunca."
+        }
+      ]
+    },
+    {
+      "titulo": "Cuentas en lugar de billetes",
+      "sub": "El estado global y el número de cada operación",
+      "icono": "banco",
+      "nerd": true,
+      "vo": "Capítulo tres. Cuentas en lugar de billetes.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos tipos de cuenta",
+          "cols": [
+            {
+              "titulo": "Cuenta de una persona",
+              "icono": "persona",
+              "items": [
+                {
+                  "text": "La controla una **clave privada**",
+                  "cue": "clave privada"
+                },
+                {
+                  "text": "Es la única que puede iniciar una operación",
+                  "cue": "iniciar"
+                },
+                {
+                  "text": "Tiene saldo y un contador de operaciones",
+                  "cue": "contador"
+                }
+              ]
+            },
+            {
+              "titulo": "Cuenta de contrato",
+              "icono": "codigo",
+              "items": [
+                {
+                  "text": "La controla **su código**, no una clave",
+                  "cue": "su código"
+                },
+                {
+                  "text": "Solo actúa cuando alguien la llama",
+                  "cue": "la llama"
+                },
+                {
+                  "text": "Tiene saldo, código y su propio almacenamiento",
+                  "cue": "almacenamiento"
+                }
+              ]
+            }
+          ],
+          "vo": "En Ethereum hay dos tipos de cuenta. La de una persona la controla una clave privada, igual que en Bitcoin, y es la única que puede iniciar una operación. Tiene un saldo y un contador de operaciones, que ya vamos a ver para qué sirve. La cuenta de contrato, en cambio, no tiene clave: la controla su código. Nunca hace nada por su cuenta, solo reacciona cuando alguien la llama. Y además del saldo, guarda su código y su propio almacenamiento, como una pequeña base de datos."
+        },
+        {
+          "kind": "tabla",
+          "head": "Bitcoin y Ethereum, lado a lado",
+          "cols": [
+            "Tema",
+            "Bitcoin",
+            "Ethereum"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Qué guarda",
+                "Billetes sin gastar",
+                "Cuentas con saldo"
+              ],
+              "cue": "guarda billetes"
+            },
+            {
+              "celdas": [
+                "Tu saldo",
+                "Lo suma tu billetera",
+                "Está escrito en la cuenta"
+              ],
+              "cue": "está escrito"
+            },
+            {
+              "celdas": [
+                "Contra el doble gasto",
+                "Cada billete se gasta una vez",
+                "Un número de orden por operación"
+              ],
+              "cue": "número de orden"
+            },
+            {
+              "celdas": [
+                "Privacidad",
+                "Una dirección nueva cada vez",
+                "Se suele reusar la misma"
+              ],
+              "cue": "reusar"
+            }
+          ],
+          "resaltar": 2,
+          "vo": "Comparemos con lo que vimos en Bitcoin. Bitcoin guarda billetes sin gastar, y tu saldo es una suma que hace tu billetera. En Ethereum el saldo está escrito en la cuenta, como en un banco. Para evitar el doble gasto, Bitcoin se apoya en que cada billete se gasta una sola vez. Ethereum usa un número de orden en cada operación. Y hay una diferencia de privacidad: en Bitcoin lo normal es usar una dirección nueva cada vez, y en Ethereum la gente suele reusar la misma, así que es más fácil seguirle el rastro."
+        },
+        {
+          "kind": "flujo",
+          "head": "El nonce: el número de orden",
+          "nodos": [
+            {
+              "icono": "mensaje",
+              "label": "Operación 0",
+              "detalle": "La primera que mandás",
+              "cue": "la primera"
+            },
+            {
+              "icono": "mensaje",
+              "label": "Operación 1",
+              "detalle": "Tiene que ir después de la 0",
+              "cue": "la siguiente"
+            },
+            {
+              "icono": "cruz",
+              "label": "Otra con el 1",
+              "detalle": "Se rechaza: ese número ya se usó",
+              "cue": "se rechaza"
+            }
+          ],
+          "nota": {
+            "text": "Por eso una operación trabada frena a las que vienen detrás.",
+            "cue": "trabada"
+          },
+          "vo": "Ese número de orden se llama nonce. La primera operación que mandás desde tu cuenta lleva el cero, la siguiente el uno, y así. La red solo acepta el número que sigue. Si alguien copia tu operación firmada e intenta mandarla otra vez, se rechaza: ese número ya se usó. Esto tiene un efecto que mucha gente sufre sin entender: si una operación tuya queda trabada por pagar poco, las que mandes después quedan esperando detrás de ella."
+        },
+        {
+          "kind": "ideas",
+          "head": "El estado global",
+          "icono": "mundo",
+          "items": [
+            {
+              "text": "Todas las cuentas, saldos y datos de contratos",
+              "cue": "todas las cuentas"
+            },
+            {
+              "text": "Cada bloque lo transforma en un estado nuevo",
+              "cue": "estado nuevo"
+            },
+            {
+              "text": "Una sola huella lo resume entero",
+              "cue": "una sola huella"
+            }
+          ],
+          "vo": "La suma de todas las cuentas, con sus saldos y los datos de cada contrato, es lo que se llama el estado global. Cada bloque toma ese estado y, aplicando sus transacciones una por una, lo transforma en un estado nuevo. Y todo ese estado, que pesa cientos de gigabytes, se resume en una sola huella digital que va en la cabecera del bloque, con un árbol parecido al de Merkle que vimos en Bitcoin. Si un nodo calcula una huella distinta, sabe que algo está mal."
+        }
+      ]
+    },
+    {
+      "titulo": "Gas: cuánto cuesta pensar",
+      "sub": "Unidades, precio, tarifa base y propina",
+      "icono": "rayo",
+      "nerd": true,
+      "vo": "Capítulo cuatro. Gas: cuánto cuesta pensar.",
+      "escenas": [
+        {
+          "kind": "barras",
+          "head": "Unidades de gas, según lo que hagas",
+          "small": "Valores aproximados de operaciones comunes",
+          "barras": [
+            {
+              "label": "Enviar ether",
+              "valor": 21000,
+              "texto": "21.000",
+              "cue": "veintiún mil"
+            },
+            {
+              "label": "Enviar un token",
+              "valor": 55000,
+              "texto": "≈ 55.000",
+              "cue": "token"
+            },
+            {
+              "label": "Un cambio",
+              "valor": 150000,
+              "texto": "≈ 150.000",
+              "actual": true,
+              "cue": "un cambio"
+            }
+          ],
+          "vo": "El gas mide trabajo, no plata. Mandar ether de una cuenta a otra cuesta siempre veintiún mil unidades. Mandar un token, que implica llamar a un contrato y cambiar dos saldos guardados, ronda las cincuenta y cinco mil. Un cambio como el de Ana, en una aplicación de cambio, suele andar por las ciento cincuenta mil. Y crear un contrato nuevo puede costar un millón o más. Cuanto más trabaja la máquina, más unidades.",
+          "nota": {
+            "text": "Crear un contrato nuevo puede pasar del **millón** de unidades.",
+            "cue": "crear un contrato"
+          }
+        },
+        {
+          "kind": "codigo",
+          "head": "La cuenta de la comisión",
+          "titulo": "Desde agosto de 2021 (EIP-1559)",
+          "lineas": [
+            {
+              "text": "comisión = gas usado × (tarifa base + propina)",
+              "tono": "ok",
+              "cue": "se multiplica"
+            },
+            {
+              "text": " ",
+              "at": 0
+            },
+            {
+              "text": "# Ejemplo: enviar ether",
+              "tono": "dim",
+              "cue": "ejemplo"
+            },
+            {
+              "text": "21.000 × (2 gwei + 0,1 gwei) = 44.100 gwei",
+              "cue": "dos gwei"
+            },
+            {
+              "text": "= 0,0000441 ETH",
+              "tono": "ok",
+              "cue": "millonésimas"
+            },
+            {
+              "text": "# La tarifa base se quema; la propina va al validador",
+              "tono": "dim",
+              "cue": "se quema"
+            }
+          ],
+          "vo": "La comisión se calcula así: el gas que usó tu operación se multiplica por el precio de cada unidad, que tiene dos partes, la tarifa base y la propina. Ese precio se mide en gwei, que es una milmillonésima de ether. Un ejemplo con números redondos: si la tarifa base está en dos gwei y dejás una propina de cero coma uno, mandar ether te cuesta cuarenta y cuatro mil cien gwei, unas cuarenta y cuatro millonésimas de ether. La tarifa base se quema, y la propina va al validador que arma el bloque."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cómo se mueve la tarifa base",
+          "nodos": [
+            {
+              "icono": "bloque",
+              "label": "Bloque más lleno que la meta",
+              "detalle": "La tarifa sube, hasta un 12,5 %",
+              "cue": "más lleno"
+            },
+            {
+              "icono": "bloque",
+              "label": "Bloque más vacío",
+              "detalle": "La tarifa baja",
+              "cue": "más vacío"
+            },
+            {
+              "icono": "balanza",
+              "label": "Se busca la mitad",
+              "detalle": "La meta es medio bloque",
+              "cue": "la mitad"
+            }
+          ],
+          "nota": {
+            "text": "Desde fines de 2025, cada bloque admite hasta **60 millones** de gas.",
+            "cue": "sesenta millones"
+          },
+          "vo": "La tarifa base no la elige nadie: la calcula cada nodo con una regla fija. Cada bloque tiene una meta, que es llenarse hasta la mitad. Si el bloque anterior vino más lleno que la meta, la tarifa sube, como mucho un doce y medio por ciento. Si vino más vacío, baja. Así, cuando hay furor, el precio sube bloque a bloque hasta que la gente deja de entrar. Desde fines de 2025, cada bloque admite hasta sesenta millones de gas, y hay planes para seguir subiéndolo."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Por qué una operación fallida igual cobra",
+          "cols": [
+            {
+              "titulo": "Lo que se pierde",
+              "icono": "cruz",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "El gas consumido hasta el error",
+                  "cue": "hasta el error"
+                },
+                {
+                  "text": "Los nodos ya hicieron el trabajo",
+                  "cue": "ya hicieron"
+                }
+              ]
+            },
+            {
+              "titulo": "Lo que se salva",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Todos los cambios se deshacen",
+                  "cue": "se deshacen"
+                },
+                {
+                  "text": "El gas que no se usó vuelve",
+                  "cue": "vuelve"
+                }
+              ]
+            }
+          ],
+          "vo": "Y acá está la respuesta a una pregunta que aparece siempre: ¿por qué una operación que falla igual cobra? Porque los nodos ya hicieron el trabajo hasta el error, y ese trabajo se paga. Lo que sí se salva es todo lo demás: los cambios que había hecho la operación se deshacen, como si nunca hubiera pasado, y el gas que reservaste y no se usó vuelve a tu cuenta. Pagás el intento, no el resultado."
+        }
+      ]
+    },
+    {
+      "titulo": "Un contrato de verdad",
+      "sub": "Solidity, una alcancía y un token por dentro",
+      "icono": "codigo",
+      "nerd": true,
+      "vo": "Capítulo cinco. Un contrato de verdad.",
+      "escenas": [
+        {
+          "kind": "codigo",
+          "head": "Una alcancía en Solidity",
+          "titulo": "Alcancia.sol",
+          "lineas": [
+            {
+              "text": "contract Alcancia {",
+              "cue": "contrato"
+            },
+            {
+              "text": "  address public duenio;",
+              "cue": "una variable"
+            },
+            {
+              "text": "  constructor() { duenio = msg.sender; }",
+              "cue": "quien lo crea"
+            },
+            {
+              "text": "  receive() external payable {}",
+              "tono": "ok",
+              "cue": "recibir"
+            },
+            {
+              "text": "  function romper() external {",
+              "cue": "romper"
+            },
+            {
+              "text": "    require(msg.sender == duenio);",
+              "tono": "warn",
+              "cue": "require"
+            },
+            {
+              "text": "    payable(duenio).transfer(address(this).balance);",
+              "tono": "ok",
+              "cue": "todo el saldo"
+            },
+            {
+              "text": "  }",
+              "at": 0
+            },
+            {
+              "text": "}",
+              "at": 0
+            }
+          ],
+          "vo": "Veamos un contrato completo, en Solidity, el lenguaje más usado de la red. Es una alcancía. Guarda en una variable la dirección de su dueño, y el dueño es quien lo crea. Puede recibir ether de cualquiera, sin condiciones. Y tiene una sola función, romper. La línea clave es la que empieza con require: si quien llama no es el dueño, todo se cancela. Si es el dueño, le manda todo el saldo de la alcancía. Nueve líneas, y una vez subidas, ni el propio autor las puede cambiar."
+        },
+        {
+          "kind": "codigo",
+          "head": "Un token es una planilla",
+          "titulo": "Lo esencial de un token ERC-20",
+          "lineas": [
+            {
+              "text": "mapping(address => uint256) saldos;",
+              "tono": "ok",
+              "cue": "una tabla"
+            },
+            {
+              "text": " ",
+              "at": 0
+            },
+            {
+              "text": "balanceOf(cuenta)                 # cuánto tiene",
+              "cue": "cuánto tiene"
+            },
+            {
+              "text": "transfer(destino, monto)          # mover lo mío",
+              "cue": "mover lo suyo"
+            },
+            {
+              "text": "approve(gastador, monto)          # dar permiso",
+              "tono": "warn",
+              "cue": "permiso"
+            },
+            {
+              "text": "transferFrom(origen, destino, monto)  # usar el permiso",
+              "tono": "warn",
+              "cue": "usar ese permiso"
+            }
+          ],
+          "vo": "Ahora, un token. Acá viene una sorpresa: un token no es algo que viaja a tu billetera. Es una tabla dentro de un contrato, que dice qué dirección tiene cuánto. El estándar más usado, ERC-20, define unas pocas funciones. Una dice cuánto tiene cada cuenta. Otra sirve para mover lo suyo a otra dirección. Y hay dos que merecen atención: una para dar permiso a otra cuenta, y otra para usar ese permiso y mover tokens ajenos."
+        },
+        {
+          "kind": "flujo",
+          "head": "Para qué existe el permiso",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Ana aprueba",
+              "detalle": "La aplicación puede mover hasta 100 dólares digitales",
+              "cue": "aprueba"
+            },
+            {
+              "icono": "codigo",
+              "label": "La aplicación los toma",
+              "detalle": "Con transferFrom, en el momento del cambio",
+              "cue": "los toma"
+            },
+            {
+              "icono": "check",
+              "label": "Ana recibe ether",
+              "detalle": "Todo en la misma operación",
+              "cue": "le entrega"
+            }
+          ],
+          "vo": "El permiso existe por una buena razón. Un contrato no puede ver que le mandaste tokens: solo cambia una tabla en otro contrato. Así que para que Ana use la aplicación de cambio, primero aprueba que la aplicación pueda mover hasta cien de sus dólares digitales. Después, cuando hace el cambio, la aplicación los toma con ese permiso y en la misma operación le entrega el ether. Son dos firmas: aprobar y cambiar."
+        },
+        {
+          "kind": "alerta",
+          "head": "El permiso que te puede vaciar la billetera",
+          "titulo": "Firmar un approve es dar una llave",
+          "items": [
+            {
+              "text": "Muchas aplicaciones piden permiso **ilimitado**",
+              "cue": "ilimitado"
+            },
+            {
+              "text": "El permiso sigue vigente aunque cierres la página",
+              "cue": "sigue vigente"
+            },
+            {
+              "text": "Un sitio falso solo necesita **una firma tuya**",
+              "cue": "sola firma"
+            }
+          ],
+          "consejo": {
+            "text": "Leé qué firmás, aprobá montos justos y **revocá** los permisos que no uses.",
+            "cue": "revocá"
+          },
+          "vo": "Y acá está el peligro. Muchas aplicaciones piden permiso ilimitado, para que no tengas que aprobar cada vez. Ese permiso sigue vigente aunque cierres la página, y aunque pasen años. Si el contrato tiene un error, o si firmaste en un sitio falso que se hace pasar por uno real, alcanza con esa sola firma para que se lleven todos los tokens de ese tipo. No hace falta tu frase semilla. Por eso: leé qué firmás, aprobá montos justos y revocá los permisos que ya no uses."
+        }
+      ]
+    },
+    {
+      "titulo": "Prueba de participación por dentro",
+      "sub": "Ranuras, épocas, comités y castigos",
+      "icono": "servidor",
+      "nerd": true,
+      "vo": "Capítulo seis. Prueba de participación por dentro.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "El reloj de Ethereum",
+          "datos": [
+            {
+              "valor": "12 s",
+              "etiqueta": "una **ranura**: un lugar para un bloque",
+              "cue": "doce segundos"
+            },
+            {
+              "valor": 32,
+              "etiqueta": "ranuras forman una **época**: 6,4 minutos",
+              "cue": "treinta y dos ranuras"
+            }
+          ],
+          "nota": {
+            "text": "Si a quien le tocaba no aparece, la ranura queda vacía y el reloj sigue.",
+            "cue": "queda vacía"
+          },
+          "vo": "A diferencia de Bitcoin, donde un bloque llega cuando alguien gana la competencia, Ethereum tiene un reloj. El tiempo se divide en ranuras de doce segundos, y en cada ranura hay lugar para un bloque. Treinta y dos ranuras forman una época, que dura seis minutos y veinticuatro segundos. Si al validador que le tocaba una ranura no aparece, la ranura queda vacía y el reloj sigue igual."
+        },
+        {
+          "kind": "flujo",
+          "head": "Qué pasa en cada ranura",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Se sortea un proponente",
+              "detalle": "Con un azar que nadie puede prever",
+              "cue": "se sortea"
+            },
+            {
+              "icono": "bloque",
+              "label": "Propone el bloque",
+              "detalle": "Y lo difunde a la red",
+              "cue": "propone"
+            },
+            {
+              "icono": "grupo",
+              "label": "Un comité vota",
+              "detalle": "Validadores al azar dan fe de lo que vieron",
+              "cue": "comité"
+            }
+          ],
+          "token": {
+            "ticker": "Ξ",
+            "cue": "propone"
+          },
+          "vo": "En cada ranura pasa lo mismo. Primero se sortea un proponente entre todos los validadores, con un azar que se genera entre todos y que nadie puede prever con mucha anticipación. Ese validador arma el bloque y lo difunde a la red. Después, un comité de validadores elegidos también al azar revisa el bloque y vota: dan fe de cuál es, para ellos, la punta correcta de la cadena. En cada época, todos los validadores votan una vez."
+        },
+        {
+          "kind": "linea",
+          "head": "La finalidad: cuando ya no hay vuelta atrás",
+          "eventos": [
+            {
+              "fecha": "Época 1",
+              "titulo": "Se vota",
+              "detalle": "Dos tercios del ether en garantía la respaldan",
+              "cue": "dos tercios"
+            },
+            {
+              "fecha": "Época 2",
+              "titulo": "Justificada",
+              "detalle": "La siguiente también junta dos tercios",
+              "cue": "justificada"
+            },
+            {
+              "fecha": "≈ 13 min",
+              "titulo": "Final",
+              "detalle": "Revertirla le costaría a alguien un tercio de todo lo depositado",
+              "cue": "final"
+            }
+          ],
+          "vo": "En Bitcoin, un bloque nunca es definitivo del todo: solo se vuelve cada vez más difícil de revertir. Ethereum tiene finalidad. Cuando los votos de una época suman dos tercios de todo el ether en garantía, esa época queda justificada. Cuando la siguiente también lo logra, la anterior pasa a ser final. Eso lleva unos trece minutos. A partir de ahí, revertirla obligaría a que validadores con al menos un tercio de todo lo depositado firmaran cosas contradictorias, y la red les quemaría ese depósito."
+        },
+        {
+          "kind": "alerta",
+          "head": "Los castigos",
+          "titulo": "Slashing: firmar dos cosas contradictorias",
+          "items": [
+            {
+              "text": "Proponer **dos bloques distintos** para la misma ranura",
+              "cue": "dos bloques"
+            },
+            {
+              "text": "Votar dos cosas que se contradicen",
+              "cue": "se contradicen"
+            },
+            {
+              "text": "Se pierde una parte, **más si muchos lo hacen a la vez**, y se expulsa al validador",
+              "cue": "a la vez"
+            }
+          ],
+          "consejo": {
+            "text": "Estar desconectado **no** es slashing: solo se pierde lo que se habría ganado, y un poco más.",
+            "cue": "desconectado"
+          },
+          "vo": "Los castigos se llaman slashing, y no son por equivocarse: son por firmar dos cosas contradictorias. Por ejemplo, proponer dos bloques distintos para la misma ranura, o votar dos cosas que se contradicen. El validador pierde una parte de su depósito y queda expulsado. Y el castigo crece si muchos lo hacen a la vez, porque eso parece un ataque coordinado y no un error. En cambio, estar desconectado no es slashing: solo pierde lo que habría ganado, y un poco más."
+        },
+        {
+          "kind": "dato",
+          "head": "Validadores, en números",
+          "datos": [
+            {
+              "valor": "32 ETH",
+              "etiqueta": "el mínimo para ser validador",
+              "cue": "treinta y dos"
+            },
+            {
+              "valor": "2048 ETH",
+              "etiqueta": "el máximo que cuenta por validador desde 2025",
+              "cue": "dos mil cuarenta y ocho"
+            }
+          ],
+          "nota": {
+            "text": "Alrededor de un tercio de todo el ether está depositado como garantía.",
+            "cue": "un tercio"
+          },
+          "vo": "Algunos números. Para ser validador hacen falta treinta y dos ether, y desde la actualización de mayo de 2025, un mismo validador puede llegar a tener dos mil cuarenta y ocho, así los grandes operadores necesitan muchos menos nodos. Los retiros están habilitados desde abril de 2023. Hoy hay del orden de novecientos mil validadores activos, y alrededor de un tercio de todo el ether está depositado como garantía."
+        }
+      ]
+    },
+    {
+      "titulo": "El mercado de los bloques",
+      "sub": "Quién ordena las transacciones y cuánto vale ese orden",
+      "icono": "balanza",
+      "nerd": true,
+      "vo": "Capítulo siete. El mercado de los bloques.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "El orden vale plata",
+          "icono": "etiqueta",
+          "items": [
+            {
+              "text": "El que arma el bloque elige **el orden**",
+              "cue": "eligiendo"
+            },
+            {
+              "text": "Comprar justo antes que otro puede dar ganancia",
+              "cue": "ganar plata"
+            },
+            {
+              "text": "A ese valor se lo llama **MEV**",
+              "cue": "MEV"
+            }
+          ],
+          "vo": "Hay algo que en Bitcoin importa poco y en Ethereum importa muchísimo: el orden de las transacciones dentro del bloque. Como hay aplicaciones de cambio con precios que se mueven con cada operación, quien arma el bloque puede ganar plata eligiendo qué va antes y qué va después. A ese valor extra se lo llama MEV, la sigla en inglés de valor máximo extraíble."
+        },
+        {
+          "kind": "flujo",
+          "head": "Un ataque sándwich",
+          "nodos": [
+            {
+              "icono": "lupa",
+              "label": "Un robot ve tu compra",
+              "detalle": "Mientras espera turno",
+              "cue": "un robot"
+            },
+            {
+              "icono": "carrito",
+              "label": "Compra antes que vos",
+              "detalle": "Y el precio sube",
+              "cue": "propia compra"
+            },
+            {
+              "icono": "persona",
+              "label": "Tu compra, más cara",
+              "cue": "más cara"
+            },
+            {
+              "icono": "etiqueta",
+              "label": "Vende justo después",
+              "detalle": "Con ganancia, a tu costa",
+              "cue": "vende"
+            }
+          ],
+          "vo": "El ejemplo más conocido es el ataque sándwich. Mandás una compra grande, y mientras espera turno, un robot la ve. Mete su propia compra justo antes que la tuya, así el precio sube. Tu compra se ejecuta más cara. Y el robot vende justo después, con ganancia. Vos quedaste en el medio del sándwich, pagando la diferencia. Las aplicaciones te dejan fijar cuánto estás dispuesto a perder por estas variaciones, y existen formas de enviar operaciones sin mostrarlas antes."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cómo se arma hoy un bloque",
+          "nodos": [
+            {
+              "icono": "fabrica",
+              "label": "Constructores",
+              "detalle": "Arman el bloque más rentable",
+              "cue": "constructores"
+            },
+            {
+              "icono": "servidor",
+              "label": "Intermediarios",
+              "detalle": "Pasan la mejor oferta",
+              "cue": "intermediarios"
+            },
+            {
+              "icono": "persona",
+              "label": "Proponente",
+              "detalle": "Elige la que más paga y la firma",
+              "cue": "la que más paga"
+            }
+          ],
+          "nota": {
+            "text": "Cerca del 90 % de los bloques se arma así, y pocos constructores hacen la mayoría.",
+            "cue": "noventa por ciento"
+          },
+          "vo": "Sacarle el máximo a un bloque es tan complicado que se volvió un oficio aparte. Hoy, empresas especializadas, los constructores, arman bloques lo más rentables posible y ofrecen pagar por ellos. Unos intermediarios le pasan la mejor oferta al validador que le toca proponer, y el validador elige la que más paga y la firma sin haberla armado. Cerca del noventa por ciento de los bloques se arma así, y unos pocos constructores hacen la mayoría."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Lo bueno y lo malo de este mercado",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Un validador chico gana lo mismo que uno grande",
+                  "cue": "cobra lo mismo"
+                },
+                {
+                  "text": "El MEV no desaparece: así al menos se reparte",
+                  "cue": "se reparte"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "cruz",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Pocos constructores deciden qué entra",
+                  "cue": "transacciones entran"
+                },
+                {
+                  "text": "Depende de intermediarios en los que hay que confiar",
+                  "cue": "confiar"
+                }
+              ]
+            }
+          ],
+          "vo": "Este sistema tiene una ventaja real: un validador chico, en su casa, cobra lo mismo que uno grande, porque los dos venden su ranura al mejor postor. Y el MEV no desaparece por ignorarlo: así al menos se reparte. Pero tiene contras serias. Pocos constructores terminan decidiendo qué transacciones entran, y todo depende de intermediarios en los que hay que confiar. Por eso la próxima gran actualización, llamada Glamsterdam, quiere meter esta separación dentro del propio protocolo, sin intermediarios. Mientras grabamos este video, todavía no tiene fecha."
+        }
+      ]
+    },
+    {
+      "titulo": "Capas 2 y datos",
+      "sub": "Blobs y muestreo: la base como tablero de anuncios",
+      "icono": "edificio",
+      "nerd": true,
+      "vo": "Capítulo ocho. Capas dos y datos.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Qué le pide un rollup a Ethereum",
+          "nodos": [
+            {
+              "icono": "cohete",
+              "label": "Ejecuta miles de operaciones",
+              "detalle": "Afuera, rápido y barato",
+              "cue": "ejecuta"
+            },
+            {
+              "icono": "bloques",
+              "label": "Publica los datos",
+              "detalle": "Para que cualquiera pueda rehacer la cuenta",
+              "cue": "publica"
+            },
+            {
+              "icono": "escudo",
+              "label": "Ethereum hace de juez",
+              "detalle": "Si hay trampa, se puede probar",
+              "cue": "juez"
+            }
+          ],
+          "vo": "Una capa dos de las más comunes, un rollup, ejecuta miles de operaciones afuera de Ethereum. Pero para que sea seguro, tiene que publicar en Ethereum los datos de esas operaciones, así cualquiera puede rehacer la cuenta y comprobar que nadie hizo trampa. Ethereum no ejecuta esas operaciones: solo guarda los datos y hace de juez. En el próximo video vemos cómo funciona ese juez. Acá nos importa otra cosa: publicar esos datos era carísimo."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Marzo de 2024: los blobs",
+          "cols": [
+            {
+              "titulo": "Antes",
+              "icono": "cruz",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Los datos iban adentro de transacciones comunes",
+                  "cue": "comunes"
+                },
+                {
+                  "text": "Se guardaban para siempre y competían con todos",
+                  "cue": "para siempre"
+                }
+              ]
+            },
+            {
+              "titulo": "Con los blobs",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Un espacio aparte, con su propia tarifa",
+                  "cue": "espacio aparte"
+                },
+                {
+                  "text": "Se borran a las **dos semanas y media**",
+                  "cue": "borran a las"
+                }
+              ]
+            }
+          ],
+          "vo": "Hasta 2024, esos datos iban metidos adentro de transacciones comunes. Se guardaban para siempre en todos los nodos y competían por lugar con todos los demás usuarios. En marzo de 2024, la actualización llamada Dencun creó los blobs, unos paquetes de datos que van en un espacio aparte, con su propia tarifa, y que los nodos borran a las dos semanas y media. Alcanza con que estén disponibles un tiempo para que cualquiera pueda revisarlos. Las comisiones de las capas dos cayeron a centavos."
+        },
+        {
+          "kind": "ideas",
+          "head": "Diciembre de 2025: muestreo de datos",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "Los datos se extienden con redundancia, como un código de corrección",
+              "cue": "redundante"
+            },
+            {
+              "text": "Cada nodo descarga **solo algunos pedazos**",
+              "cue": "algunos pedazos"
+            },
+            {
+              "text": "Si los pedazos al azar están, casi seguro está todo",
+              "cue": "casi seguro"
+            }
+          ],
+          "vo": "El siguiente paso llegó en diciembre de 2025, con la actualización Fusaka. Antes, cada nodo tenía que descargar todos los blobs. Ahora los datos se extienden con información redundante, como los códigos que permiten leer un CD rayado. Cada nodo descarga solo algunos pedazos, elegidos al azar. Y si todos los pedazos que pidió están disponibles, es casi seguro que el conjunto entero está. Así entran muchos más blobs sin que nadie necesite una computadora más grande."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo se actualiza",
+      "sub": "Propuestas, varios programas y actualizaciones con nombre",
+      "icono": "horquilla",
+      "nerd": true,
+      "vo": "Capítulo nueve. Cómo se actualiza.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "De una idea a la red principal",
+          "nodos": [
+            {
+              "icono": "mensaje",
+              "label": "Propuesta de mejora",
+              "detalle": "Un documento público: una EIP",
+              "cue": "propuesta"
+            },
+            {
+              "icono": "grupo",
+              "label": "Llamadas abiertas",
+              "detalle": "Los equipos discuten qué entra",
+              "cue": "llamadas"
+            },
+            {
+              "icono": "chip",
+              "label": "Redes de prueba",
+              "detalle": "Se ensaya varias veces",
+              "cue": "redes de prueba"
+            },
+            {
+              "icono": "mundo",
+              "label": "Red principal",
+              "detalle": "En una época fija",
+              "cue": "red principal"
+            }
+          ],
+          "vo": "En Ethereum, los cambios se hacen con actualizaciones programadas, casi siempre una o dos por año. Todo empieza con una propuesta de mejora, un documento público que se conoce como EIP. Los equipos de programación discuten en llamadas abiertas, que cualquiera puede mirar, qué propuestas entran en la próxima actualización. Después se ensaya en varias redes de prueba. Y si todo sale bien, se fija una época exacta para activarla en la red principal."
+        },
+        {
+          "kind": "capas",
+          "head": "Dos programas en cada nodo",
+          "capas": [
+            {
+              "titulo": "Cliente de consenso",
+              "detalle": "Ranuras, votos, validadores, finalidad",
+              "icono": "servidor",
+              "cue": "consenso"
+            },
+            {
+              "titulo": "Cliente de ejecución",
+              "detalle": "La EVM, las transacciones y el estado",
+              "icono": "chip",
+              "cue": "ejecución"
+            }
+          ],
+          "vo": "Desde la Fusión, cada nodo corre dos programas que hablan entre sí. El cliente de ejecución corre la máquina virtual, procesa las transacciones y guarda el estado. El cliente de consenso maneja las ranuras, los votos y los validadores. Y de cada uno hay varias versiones, hechas por equipos distintos en lenguajes distintos. Si una tiene un error grave, los nodos que usan las otras siguen funcionando. Por eso se insiste en que ninguna pase de dos tercios de los nodos."
+        },
+        {
+          "kind": "linea",
+          "head": "Las actualizaciones con nombre",
+          "eventos": [
+            {
+              "fecha": "Sep 2022",
+              "titulo": "La Fusión",
+              "detalle": "Adiós a la minería",
+              "cue": "Fusión"
+            },
+            {
+              "fecha": "Abr 2023",
+              "titulo": "Shanghai",
+              "detalle": "Retiros de los validadores",
+              "cue": "Shanghai"
+            },
+            {
+              "fecha": "Mar 2024",
+              "titulo": "Dencun",
+              "detalle": "Los blobs",
+              "cue": "Dencun"
+            },
+            {
+              "fecha": "May 2025",
+              "titulo": "Pectra",
+              "detalle": "Validadores de hasta 2048 ETH, billeteras más flexibles",
+              "cue": "Pectra"
+            },
+            {
+              "fecha": "Dic 2025",
+              "titulo": "Fusaka",
+              "detalle": "Muestreo de datos",
+              "cue": "Fusaka"
+            },
+            {
+              "fecha": "Próxima",
+              "titulo": "Glamsterdam",
+              "detalle": "Separar constructores y proponentes. Sin fecha",
+              "cue": "Glamsterdam"
+            }
+          ],
+          "vo": "Cada actualización tiene nombre, casi siempre una mezcla de una ciudad y una estrella. La Fusión, en 2022, apagó la minería. Shanghai, en 2023, habilitó los retiros. Dencun, en 2024, trajo los blobs. Pectra, en mayo de 2025, subió el máximo por validador y dio más flexibilidad a las billeteras. Fusaka, en diciembre de 2025, sumó el muestreo de datos. Y la próxima es Glamsterdam, que ya corre en redes de prueba pero todavía no tiene fecha en la red principal."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes de la red",
+      "sub": "Ether, dólares digitales y piezas que se usan en todos lados",
+      "icono": "moneda",
+      "nerd": true,
+      "vo": "Capítulo diez. Monedas importantes de la red.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Las monedas de esta red",
+          "monedas": [
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "La moneda nativa: paga el gas y es la garantía de los validadores",
+              "cue": "moneda nativa"
+            },
+            {
+              "ticker": "WETH",
+              "color": "#8FA3F0",
+              "nombre": "Ether envuelto",
+              "rol": "El mismo ether, con forma de token ERC-20",
+              "cue": "envuelto"
+            },
+            {
+              "ticker": "USDT",
+              "color": "#26A17B",
+              "nombre": "Tether",
+              "rol": "Dólar digital emitido por una empresa",
+              "cue": "dólares digitales"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USD Coin",
+              "rol": "Dólar digital emitido por otra empresa",
+              "cue": "USD Coin"
+            }
+          ],
+          "vo": "Primero, la moneda nativa: el ether, que paga el gas y sirve de garantía para los validadores. Como el ether es anterior al estándar de tokens, para usarlo en muchos contratos se lo envuelve: el ether envuelto es el mismo ether, uno a uno, con forma de token. Después están los dólares digitales, las monedas estables. Las dos más grandes, Tether y USD Coin, las emiten empresas que dicen tener un dólar de respaldo por cada token."
+        },
+        {
+          "kind": "monedas",
+          "head": "Más piezas del ecosistema",
+          "monedas": [
+            {
+              "ticker": "USDS",
+              "color": "#F4B731",
+              "nombre": "USDS (antes DAI)",
+              "rol": "Dólar digital respaldado por cripto en garantía, sin una empresa emisora",
+              "cue": "respaldado"
+            },
+            {
+              "ticker": "stETH",
+              "color": "#00A3FF",
+              "nombre": "Ether en staking líquido",
+              "rol": "Un recibo de ether depositado que sigue generando recompensas",
+              "cue": "recibo"
+            },
+            {
+              "ticker": "WBTC",
+              "color": "#F7931A",
+              "nombre": "Bitcoin envuelto",
+              "rol": "Un representante de bitcoin, con un custodio detrás",
+              "cue": "bitcoin envuelto"
+            },
+            {
+              "ticker": "UNI",
+              "color": "#FF007A",
+              "nombre": "Uniswap, Aave, Chainlink",
+              "rol": "Tokens de aplicaciones: cambio, préstamos y datos de afuera",
+              "cue": "aplicaciones"
+            }
+          ],
+          "vo": "También hay un dólar digital distinto, que hoy se llama USDS y antes se llamaba DAI: no lo emite una empresa, sino un contrato, respaldado por cripto dejada en garantía. Está el ether en staking líquido: un recibo de ether depositado con validadores, que sigue generando recompensas y se puede usar mientras tanto. Está el bitcoin envuelto, que vimos en el video de Bitcoin. Y están los tokens de las aplicaciones más usadas: Uniswap, para cambiar, Aave, para prestar, y Chainlink, que trae datos de afuera, como precios. Nombrarlas no es recomendarlas: es para que las reconozcas."
+        }
+      ]
+    },
+    {
+      "titulo": "Los desafíos abiertos",
+      "sub": "Lo que todavía no está resuelto",
+      "icono": "atomo",
+      "nerd": true,
+      "vo": "Capítulo once. Los desafíos abiertos.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Concentración",
+          "icono": "grupo",
+          "items": [
+            {
+              "text": "**Staking líquido:** una sola plataforma maneja cerca de una quinta parte de lo depositado",
+              "cue": "quinta parte"
+            },
+            {
+              "text": "**Constructores:** pocos arman la mayoría de los bloques",
+              "cue": "constructores arman"
+            },
+            {
+              "text": "**Clientes:** que ningún programa domine",
+              "cue": "ningún programa"
+            }
+          ],
+          "vo": "El primer desafío es la concentración. La plataforma de staking líquido más grande maneja cerca de una quinta parte de todo el ether depositado. Llegó a ser casi un tercio, y bajó, pero sigue siendo mucho para una sola. Ya vimos que pocos constructores arman la mayoría de los bloques. Y hay que cuidar que ningún programa de nodo domine, porque un error en él arrastraría a demasiada gente."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Otros frentes",
+          "cols": [
+            {
+              "titulo": "Para la gente",
+              "icono": "persona",
+              "items": [
+                {
+                  "text": "Muchas capas 2 que no se hablan entre sí",
+                  "cue": "no se hablan"
+                },
+                {
+                  "text": "Firmas y permisos difíciles de entender",
+                  "cue": "difíciles"
+                }
+              ]
+            },
+            {
+              "titulo": "Para la red",
+              "icono": "servidor",
+              "items": [
+                {
+                  "text": "El estado crece y correr un nodo se encarece",
+                  "cue": "costo de correr"
+                },
+                {
+                  "text": "Las firmas tendrán que resistir computadoras cuánticas",
+                  "cue": "cuánticas"
+                }
+              ]
+            }
+          ],
+          "vo": "Hay otros frentes. Para la gente común, la experiencia está partida: muchas capas dos que no se hablan bien entre sí, y firmas y permisos difíciles de entender. Para la red, el estado global crece todo el tiempo, y con él el costo de correr un nodo. Y como en Bitcoin, las firmas actuales tendrán que reemplazarse algún día por otras que resistan computadoras cuánticas. La diferencia es que en Ethereum el plan para todo esto está publicado y se discute abiertamente, aunque llevarlo a cabo tome años."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que te llevás",
+      "sub": "Y por qué el próximo video son las capas 2",
+      "icono": "libro",
+      "nerd": true,
+      "vo": "Para cerrar, lo que te llevás.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Ethereum por dentro, en cinco ideas",
+          "resumen": [
+            {
+              "text": "Una máquina virtual que da igual en todos lados",
+              "cue": "máquina virtual"
+            },
+            {
+              "text": "Cuentas con saldo y un número de orden",
+              "cue": "número de orden"
+            },
+            {
+              "text": "El **gas** mide el trabajo; la tarifa base se quema",
+              "cue": "se quema"
+            },
+            {
+              "text": "Un token es una tabla, y un permiso es una llave",
+              "cue": "una llave"
+            },
+            {
+              "text": "Ranuras, votos y finalidad en unos 13 minutos",
+              "cue": "trece minutos"
+            }
+          ],
+          "proximoCue": "próximo video",
+          "vo": "Te llevás cinco ideas. Ethereum es una máquina virtual que tiene que dar exactamente igual en todos lados. Guarda cuentas con saldo, y cada operación lleva su número de orden. El gas mide el trabajo, y la tarifa base se quema. Un token es una tabla dentro de un contrato, y un permiso es una llave que conviene no regalar. Y los validadores votan ranura por ranura, hasta que un bloque queda final en unos trece minutos. Ahora bien, si la base es lenta a propósito, ¿cómo hacen las capas dos para ser rápidas sin dejar de ser seguras? De eso se trata el próximo video."
+        }
+      ]
+    }
+  ]
+}

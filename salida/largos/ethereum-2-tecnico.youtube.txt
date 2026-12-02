@@ -1,0 +1,48 @@
+TÍTULO
+Ethereum por dentro: máquina virtual, gas, contratos, validadores y MEV | Cripto desde cero
+
+DESCRIPCIÓN
+💠 ETHEREUM POR DENTRO — El modo técnico: qué hace de verdad la computadora mundial cada vez que firmás algo.
+
+Segunda parte de la serie sobre Ethereum. Abrimos la máquina virtual, calculamos el gas, leemos un contrato real en Solidity y seguimos a los validadores ranura por ranura. Si no viste la primera parte, conviene empezar por ahí.
+
+⏱️ CAPÍTULOS
+00:00 Introducción
+00:40 La máquina virtual
+01:58 Cuentas en lugar de billetes
+03:42 Gas: cuánto cuesta pensar
+05:19 Un contrato de verdad
+07:03 Prueba de participación por dentro
+09:07 El mercado de los bloques
+10:49 Capas 2 y datos
+12:10 Cómo se actualiza
+13:31 Monedas importantes de la red
+14:29 Los desafíos abiertos
+15:21 Lo que te llevás
+
+📖 GLOSARIO
+• EVM: la máquina virtual que ejecutan todos los nodos, igual en todos lados.
+• Gas: unidad que mide el trabajo de cada instrucción.
+• EIP-1559: tarifa base que se quema + propina para quien arma el bloque.
+• ERC-20: el estándar de los tokens (balanceOf, transfer, approve).
+• Ranura y época: 12 segundos por bloque, 32 ranuras por época.
+• Slashing: castigo a un validador que firma cosas contradictorias.
+• MEV: el valor de elegir el orden de las transacciones.
+• Blob: espacio barato y temporal donde las capas 2 publican sus datos.
+
+⚠️ OJO CON
+Un «approve» le da permiso a un contrato para mover tus tokens. No firmes a ciegas, y revisá y quitá los permisos que ya no uses. Nadie legítimo te pide tu frase semilla. Nunca.
+
+🎓 SIGUIENTE VIDEO: Las capas 2: cómo escala Ethereum
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo con otro nerd.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #EVM #Solidity #CriptoDesdeCero #Blockchain
+
+TAGS
+ethereum técnico, cómo funciona ethereum por dentro, evm, máquina virtual de ethereum, gas ethereum, eip-1559, solidity, erc-20, approve, prueba de participación, validadores ethereum, mev, blobs, fusaka, glamsterdam, cripto desde cero

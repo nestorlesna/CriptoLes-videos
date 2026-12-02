@@ -6,3 +6,5 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 |---|---|---|---|---|---|---|
 | Bitcoin | Bitcoin: la historia completa y cómo funciona | Parte 1 de 2 | 19:35 | ✅ | ✅ | ✅ |
 | Bitcoin | Bitcoin por dentro: el modo técnico | Parte 2 de 2 | 18:23 | ✅ | ✅ | ✅ |
+| Ethereum | Ethereum: la computadora mundial, su historia y cómo funciona | Parte 1 de 2 | 15:24 | ✅ | ⬜ | ⬜ |
+| Ethereum | Ethereum por dentro: el modo técnico | Parte 2 de 2 | 15:55 | ✅ | ⬜ | ⬜ |
