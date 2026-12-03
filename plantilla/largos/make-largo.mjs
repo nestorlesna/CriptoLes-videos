@@ -7,6 +7,7 @@
 //   node plantilla/largos/make-largo.mjs --checklist               regenera CHECKLIST-LARGOS.md
 //   … <slug> --retomar "fragmento"   rehace con Whisper las oraciones que contienen el fragmento (se puede repetir; --tomas N, def. 6)
 //   … <slug> --verificar             transcribe TODAS las oraciones con Whisper y lista las que no se entienden (no cambia nada)
+// Siempre que se genera el video, Whisper controla las oraciones nuevas y rehace las que no se entienden (--no-whisper lo saltea).
 //
 // Flags: --no-check · --no-snapshot · --draft (render borrador)
 // A diferencia de los Shorts: la voz se genera por ORACIÓN (los cue y los subtítulos usan tiempos reales), cada capítulo es un
@@ -17,12 +18,13 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync,
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { identidadActiva } from "../build-index.mjs";
+import { informarDudas, verificarVoz } from "../verificar-voz.mjs";
 import { esc, iconoL, kit, norm, plain, rich } from "./kit-largo.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const PLANTILLA = resolve(HERE, "..");
 const ROOT = resolve(PLANTILLA, "..");
-const HF = "npx --yes hyperframes@0.8.150";
+const HF = "npx --yes hyperframes@0.10.10";
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
 const opt = (f) => (args.includes(f) ? args[args.indexOf(f) + 1] : null);
@@ -127,24 +129,34 @@ function generarVoz(dir, caps) {
     meta.voices.forEach((v) => (manifest[v.id] = v.duration_s));
     writeFileSync(manifestPath, JSON.stringify(manifest, null, 0));
   } else console.log("· voz: sin cambios");
-  // Tomas verificadas: Piper es aleatorio, así que se generan varias y Whisper elige la que se entiende (ver tomas-voz.py).
-  const frags = optAll("--retomar").map((f) => f.toLowerCase());
-  if (frags.length || has("--verificar")) {
-    const lines = new Map();
-    for (const c of caps) for (const e of c.escenas) for (const o of e.oraciones)
-      if (has("--verificar") || frags.some((f) => plain(o.t).toLowerCase().includes(f))) lines.set(o.key, { id: o.key, text: vozText(o.t, map), esperado: plain(o.t) });
-    if (!lines.size) throw new Error(`ninguna oración contiene: ${frags.join(" / ")}`);
-    const tomas = has("--verificar") ? 0 : Number(opt("--tomas") || 6);
-    console.log(`· whisper: ${tomas ? `retomando ${lines.size} oraciones (hasta ${tomas} tomas)` : `verificando ${lines.size} oraciones`}`);
-    writeFileSync(join(dir, "tomas_request.json"), JSON.stringify({ voice: VOICE, tomas, lines: [...lines.values()] }));
-    const r = spawnSync(`python "${join(HERE, "tomas-voz.py")}" tomas_request.json tomas_meta.json`, { cwd: dir, shell: true, stdio: ["ignore", "inherit", "pipe"], encoding: "utf8" });
-    if (r.status !== 0) { console.error(r.stderr); throw new Error("tomas-voz falló"); }
-    const meta = JSON.parse(readFileSync(join(dir, "tomas_meta.json"), "utf8"));
-    if (tomas) { meta.forEach((v) => (manifest[v.id] = v.duration_s)); writeFileSync(manifestPath, JSON.stringify(manifest, null, 0)); }
-    const malas = meta.filter((v) => v.score < 0.999);
-    console.log(malas.length ? `  ⚠ ${malas.length} oraciones con diferencias (ver tomas_meta.json; Whisper también se equivoca: escuchar antes de tocar)` : "  ✓ todas se entienden");
-    if (has("--verificar")) process.exit(0);
+  // Control con Whisper: Piper es aleatorio, así que lo que no se entiende se vuelve a generar (ver tomas-voz.py).
+  const todas = new Map();
+  for (const c of caps) for (const e of c.escenas) for (const o of e.oraciones)
+    todas.set(o.key, { id: o.key, text: vozText(o.t, map), esperado: plain(o.t) });
+  const lines = [...todas.values()];
+  const actualizar = (res) => {
+    res.forEach((v) => (manifest[v.id] = v.duration_s));
+    writeFileSync(manifestPath, JSON.stringify(manifest, null, 0));
+  };
+  if (has("--verificar")) {
+    informarDudas(dir, lines, verificarVoz(dir, { lines, voice: VOICE, modo: "verificar" }));
+    process.exit(0);
   }
+  const frags = optAll("--retomar").map((f) => f.toLowerCase());
+  if (frags.length) {
+    const pedidas = lines.filter((l) => frags.some((f) => l.esperado.toLowerCase().includes(f)));
+    if (!pedidas.length) throw new Error(`ninguna oración contiene: ${frags.join(" / ")}`);
+    console.log(`· whisper: retomando ${pedidas.length} oraciones`);
+    actualizar(verificarVoz(dir, { lines: pedidas, voice: VOICE, modo: "retomar", tomas: Number(opt("--tomas") || 6) }));
+  }
+  let dudas = [];
+  if (!has("--no-whisper")) {
+    console.log(`· whisper: controlando ${lines.length} oraciones (solo escucha las nuevas o cambiadas)`);
+    const res = verificarVoz(dir, { lines, voice: VOICE, tomas: Number(opt("--tomas") || 6) });
+    actualizar(res);
+    dudas = informarDudas(dir, lines, res);
+  }
+  caps.dudas = dudas.length;
   return manifest;
 }
 
@@ -354,7 +366,7 @@ html, body { width: 1280px; height: 720px; }</style></head><body>
   writeFileSync(join(T, "hyperframes.json"), readFileSync(join(dir, "cap-01", "hyperframes.json")));
   writeFileSync(join(T, "meta.json"), JSON.stringify({ id: "miniatura", name: "miniatura" }));
   rmSync(join(T, "snapshots"), { recursive: true, force: true });
-  const r = sh(`${HF} snapshot . --at 0.5 --no-end --describe false`, T, false);
+  const r = sh(`${HF} snapshot . --output snapshots --at 0.5 --no-end --describe false`, T, false);
   const png = existsSync(join(T, "snapshots")) && readdirSync(join(T, "snapshots")).find((f) => f.endsWith(".png"));
   if (r.status !== 0 || !png) { console.log("  ⚠ falló la miniatura"); return false; }
   mkdirSync(OUT, { recursive: true });
@@ -418,11 +430,12 @@ function main() {
   if (!has("--no-snapshot")) sel.forEach(({ c, P }) => {
     const at = c.escenas.map((e) => Math.min(e.start + e.dur - 0.45, e.start + Math.max(e.ready + 0.3, e.dur * 0.75)).toFixed(2)).join(",");
     rmSync(join(P, "snapshots"), { recursive: true, force: true });
-    sh(`${HF} snapshot --at ${at} --describe false`, P);
+    sh(`${HF} snapshot --at ${at} --output snapshots --describe false`, P);
   });
   miniatura(dir, spec, ident, css);
   if (has("--render")) renderizar(dir, spec, caps, total, hashes);
   checklist();
+  if (caps.dudas) console.log(`⚠ VOZ: escuchar ${caps.dudas} oración(es) dudosa(s): videos/_largos/${slug}/voz-dudosas.txt`);
 }
 
 main();

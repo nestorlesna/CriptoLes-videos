@@ -35,7 +35,7 @@ CHECKLIST.md                ← estado de toda la lista (autogenerado)
 | `node plantilla/make-video.mjs <slug> --identidad <id>` | el mismo video con otra identidad visual → `videos/_identidad-<id>/` (para comparar) |
 | `npx hyperframes preview` (dentro de `videos/<slug>`) | revisar en el Studio |
 
-Flags: `--force-tts`, `--no-check`, `--no-snapshot`. HyperFrames fijo en **0.8.150** (`HF` en `make-video.mjs`).
+Flags: `--force-tts`, `--no-check`, `--no-snapshot`, `--no-whisper`. HyperFrames fijo en **0.10.10** (`HF` en `make-video.mjs` y `largos/make-largo.mjs`).
 
 ## Pasos para un tema nuevo
 
@@ -171,7 +171,7 @@ computadora, persona, grupo, manzana, pescado, concha, lingote, intercambio, che
 escudo, foco, libro, reloj, mundo, semilla, alcancia, etiqueta, carrito, corazon, apreton, nube, cohete, regalo, mensaje,
 anzuelo, balanza, play.
 
-Para agregar uno: antes buscar en el registry (`npx hyperframes@0.8.150 catalog --query "<en inglés>"`); si no hay, dibujarlo
+Para agregar uno: antes buscar en el registry (`npx hyperframes@0.10.10 catalog --query "<en inglés>"`); si no hay, dibujarlo
 en `iconos.mjs` con el mismo estilo (variables `--line`, `--plate`, `--primary`, `--gold`, `--sky`, `--alert`, `--leaf`,
 `--paper`), revisarlo con `--iconos` y anotarlo en la BITACORA. Nunca logos de marcas reales.
 
@@ -237,6 +237,14 @@ Formato: vertical 1080×1920 (Shorts). 16:9 todavía no está implementado (est�
 - Palabras en inglés (Bitcoin, blockchain, wallet…): `plantilla/pronunciacion.json` cambia cómo se escriben **solo para la voz**.
   Antes de sumar o cambiar una entrada: `--pronunciacion <palabra>` y escucharla.
 - Licencia CC BY-SA 4.0: crédito automático en la descripción. Edge TTS da 403; Kokoro suena robótico (descartados).
+
+## Control de voz con Whisper (siempre)
+
+Cada vez que se genera un video, Whisper (local) escucha la voz. Si una palabra no se entiende, se generan hasta 6 tomas de
+esas oraciones y queda la mejor (nunca una peor que la actual). Lo que sigue dudoso se lista al final, en
+`videos/<slug>/voz-dudosas.txt` y en las Notas del CHECKLIST: **escucharlo antes de publicar**. Lo ya verificado no se
+vuelve a escuchar. Cifras, voseo y los nombres en inglés de `largos/verificacion.json` no cuentan como error, así que
+las palabras en inglés hay que seguir revisándolas de oído. Necesita `python -m pip install faster-whisper`.
 
 ## Skills
 

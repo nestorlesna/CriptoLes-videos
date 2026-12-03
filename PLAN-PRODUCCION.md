@@ -63,7 +63,7 @@ los campos `vo` (en orden). Lo que cambie en `vo` cambia el video; lo que cambie
 ## 3. Cómo producir UN video (receta)
 
 Requisitos en la PC: Node, ffmpeg, Python con `piper-tts` y el modelo de Daniela en `plantilla/voces-piper/`
-(ver README → Voz). HyperFrames se baja solo con `npx` (versión fija 0.8.150).
+(ver README → Voz). HyperFrames se baja solo con `npx` (versión fija 0.10.10).
 
 Desde la raíz `VideosCripto/`:
 

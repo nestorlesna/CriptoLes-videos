@@ -23,7 +23,11 @@ CHECKLIST-LARGOS.md         ← estado (autogenerado)
 | `node plantilla/largos/retomar-dudosas.mjs <slug>` | después de `--verificar`: retoma todas las oraciones con palabras comunes mal oídas (ignora cifras, nombres y voseo) |
 | `… <slug> --retomar "fragmento"` | rehace las oraciones que contienen el fragmento: varias tomas, Whisper elige la buena (se puede repetir; `--tomas N`, por defecto 6) |
 
-Flags: `--no-check`, `--no-snapshot`, `--draft`.
+Flags: `--no-check`, `--no-snapshot`, `--draft`, `--no-whisper`.
+
+**El control de voz con Whisper corre siempre** al generar el video: escucha las oraciones nuevas o cambiadas, rehace las
+que no se entienden y deja lo dudoso en `videos/_largos/<slug>/voz-dudosas.txt`. `--verificar` y `--retomar` quedan para
+revisar o insistir a mano. La primera vez sobre un video ya hecho escucha todas sus oraciones (puede tardar más de una hora).
 
 ## Por qué es distinto a los Shorts
 

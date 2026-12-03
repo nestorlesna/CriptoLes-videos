@@ -10,7 +10,8 @@
 //   node plantilla/make-video.mjs --kit               demo de todos los kinds de escena (plantilla/kit-demo.json → videos/_kit/)
 //   node plantilla/make-video.mjs <slug> --identidad <id>  mismo video con otra identidad visual (videos/_identidad-<id>/)
 //
-// Flags: --force-tts (regenera la voz aunque el texto no cambió) · --no-check · --no-snapshot
+// Flags: --force-tts (regenera la voz aunque el texto no cambió) · --no-check · --no-snapshot · --no-whisper
+// La voz se controla siempre con Whisper: lo que no se entiende se vuelve a generar y lo que sigue dudoso se informa.
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
@@ -18,10 +19,11 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildIndex, identidadActiva } from "./build-index.mjs";
 import { ICON_NAMES, icono } from "./iconos.mjs";
+import { informarDudas, verificarVoz } from "./verificar-voz.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, "..");
-export const HF = "npx --yes hyperframes@0.8.150"; // misma versión que VidesoEjercicios
+export const HF = "npx --yes hyperframes@0.10.10";
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
 const opt = (f) => (args.includes(f) ? args[args.indexOf(f) + 1] : null);
@@ -184,6 +186,25 @@ function tts(dir, spec, frames) {
   return sh(`python "${join(HERE, "piper-tts.py")}" audio_request.json audio_engine_meta.json`, dir).status === 0;
 }
 
+// Whisper escucha cada escena; si una palabra no se entiende rehace sus oraciones y actualiza las duraciones.
+function controlarVoz(dir, spec, frames) {
+  const esperado = (s) => String(s).replace(/\*\*/g, "");
+  const lines = frames.map((f) => ({
+    id: f.id,
+    text: vozText(f.vo),
+    esperado: esperado(f.vo),
+    partes: esperado(f.vo).split(/(?<=[.!?…])\s+(?=[¿¡"«A-ZÁÉÍÓÚÑ0-9])/u).map((o) => ({ text: vozText(o), esperado: o })),
+  }));
+  const res = verificarVoz(dir, { lines, voice: PIPER_VOICE, speed: spec.voiceSpeed ?? 1.0 });
+  const metaPath = join(dir, "audio_engine_meta.json");
+  const meta = JSON.parse(readFileSync(metaPath, "utf8"));
+  const dur = Object.fromEntries(res.map((v) => [v.id, v.duration_s]));
+  meta.voices.forEach((v) => (v.duration_s = dur[v.id] ?? v.duration_s));
+  meta.total_duration_s = +meta.voices.reduce((s, v) => s + v.duration_s, 0).toFixed(3);
+  writeFileSync(metaPath, JSON.stringify(meta, null, 2));
+  return informarDudas(dir, lines, res);
+}
+
 // Proyecto HyperFrames mínimo (para carpetas auxiliares _iconos, _kit, _identidad-*): mismos archivos que deja init.
 function bareProject(dir, name) {
   mkdirSync(dir, { recursive: true });
@@ -197,7 +218,7 @@ function snapshots(dir, b) {
   // un cuadro por escena, cuando ya apareció todo (antes del fundido de salida)
   const at = b.frames.map((f) => Math.min(f.start + f.dur - 0.4, f.start + Math.max(f.dur * 0.6, f.ready + 0.25)).toFixed(2)).join(",");
   rmSync(join(dir, "snapshots"), { recursive: true, force: true });
-  sh(`${HF} snapshot --at ${at}`, dir);
+  sh(`${HF} snapshot --at ${at} --output snapshots`, dir);
 }
 
 // Miniatura de YouTube: una escena quieta (spec.miniatura) sin subtítulo, barra ni audio.
@@ -206,7 +227,7 @@ function miniatura(dir, slug, out = outPath(`${slug}.miniatura.png`), identidad)
   t.warnings.forEach((w) => console.log(`  ⚠ miniatura: ${w}`));
   const shots = join(t.dir, "snapshots");
   rmSync(shots, { recursive: true, force: true });
-  const r = sh(`${HF} snapshot . --at ${t.at} --no-end --describe false`, t.dir);
+  const r = sh(`${HF} snapshot . --output snapshots --at ${t.at} --no-end --describe false`, t.dir);
   const png = existsSync(shots) && readdirSync(shots).find((f) => f.endsWith(".png"));
   if (r.status !== 0 || !png) return false;
   mkdirSync(dirname(out), { recursive: true });
@@ -254,7 +275,7 @@ export function checklist() {
     if (rendered) done++;
     if (subido) subidos++;
     if (ytWarns) yts++;
-    const notas = [spec.notas, ...(ytWarns || []).map((w) => `⚠️ YouTube: ${w}`)].filter(Boolean).join(" · ");
+    const notas = [spec.notas, st.vozDudas ? `🎧 voz: ${st.vozDudas} escena(s) para escuchar` : null, ...(ytWarns || []).map((w) => `⚠️ YouTube: ${w}`)].filter(Boolean).join(" · ");
     const dur = rendered ? `${mp4Duration(out)?.toFixed(1)} s` : st.duracion ? `(${st.duracion.toFixed(1)} s)` : "—";
     const mini = foundPath(`${slug}.miniatura.png`);
     return `| ${n} | ${titulo} | ${nivel} | ✅ | ${ok(st.voz)} | ${ok(st.composicion)} | ${st.check == null ? "⬜" : st.check ? "✅" : "❌"} | ${rendered ? (stale ? "⚠️ desactualizado" : "✅") : "⬜"} | ${ytWarns ? `[${ytWarns.length ? "⚠️" : "✅"}](${rel(outPath(`${slug}.youtube.txt`))})` : "⬜"} | ${existsSync(mini) ? `[✅](${rel(mini)})` : "⬜"} | ${dur} | ${rendered ? `[${slug}.mp4](${rel(out)})` : "—"} | ${ok(spec.revisado)} | ${ok(subido)} | ${notas} |`;
@@ -290,7 +311,7 @@ ${readFileSync(join(HERE, "styles.css"), "utf8")}
 <body><div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="1080" data-height="1920"><div id="bg" class="clip" data-start="0" data-duration="1" data-track-index="0"></div><div class="clip grid" data-start="0" data-duration="1" data-track-index="1">${cells}</div></div>
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script><script>window.__timelines=window.__timelines||{};window.__timelines.main=gsap.timeline({paused:true});</script></body></html>`);
   rmSync(join(dir, "snapshots"), { recursive: true, force: true });
-  sh(`${HF} snapshot . --at 0.5 --no-end --describe false`, dir);
+  sh(`${HF} snapshot . --output snapshots --at 0.5 --no-end --describe false`, dir);
   console.log(`· íconos (${ICON_NAMES.length}): videos/_iconos/snapshots/`);
 }
 
@@ -382,6 +403,8 @@ function main() {
   const vozOk = tts(dir, spec, frames);
   writeStatus(dir, { voz: vozOk });
   if (!vozOk) throw new Error("la generación de voz falló");
+  const dudas = has("--no-whisper") ? null : controlarVoz(dir, spec, frames);
+  writeStatus(dir, { vozDudas: dudas ? dudas.length : null });
 
   const b = buildIndex(dir, { next: nextRow });
   console.log(`✓ index.html — ${b.frames.length} escenas, ${b.total}s, voces ${b.voices}, música ${b.music ? "sí" : "no"}, identidad ${b.identidad}`);
@@ -403,6 +426,7 @@ function main() {
     console.log(`✓ ${rel(outPath(`${slug}.mp4`))}`);
   }
   checklist();
+  if (dudas?.length) console.log(`⚠ VOZ: escuchar ${dudas.length} escena(s) dudosa(s): videos/${slug}/voz-dudosas.txt`);
 }
 
 main();
