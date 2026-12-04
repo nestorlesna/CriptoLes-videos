@@ -1,0 +1,60 @@
+{
+ "01": {
+  "sha": "d05cf7c3745a570cd3ab8f71b094fb94a20dd843",
+  "esperado": "En Ethereum entra una cantidad limitada de operaciones. ¿Cómo hacer lugar? Con algo llamado rollup.",
+  "score": 0.828,
+  "faltan": [
+   "hacer",
+   "lugar"
+  ],
+  "oido": "En Ethereum entra una cantidad limitada de operaciones, como celular, con algo llamado Collab."
+ },
+ "02": {
+  "sha": "f1fe4eb8a5b9674364dfd937fa74847a6d522932",
+  "esperado": "Pensá en un viaje largo. Si vas solo, pagás todo vos. Si viajan entre muchos, el costo se divide y cada uno paga poco.",
+  "score": 0.958,
+  "faltan": [
+   "pensa"
+  ],
+  "oido": "Tenza en un viaje largo. Si vas solo, pagas todo vos. Si viajan entre muchos, el costo se divide y cada uno paga poco."
+ },
+ "03": {
+  "sha": "9c28582f394bbe14dff1fd2f528179582c6642ec",
+  "esperado": "La capa 2 recibe muchas operaciones, hace las cuentas fuera de Ethereum y junta todo en un paquete.",
+  "score": 0.8,
+  "faltan": [
+   "junta"
+  ],
+  "oido": "La CAPA2 recibe muchas operaciones, hace las cuentas fuera de Termi y Funta, todo en un paquete."
+ },
+ "04": {
+  "sha": "8e3454b94614f7414439a5f8b890d8cc7aeeeb1f",
+  "esperado": "Después manda el paquete a Ethereum, que guarda los datos para revisarlos y además hace de juez.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "Después manda el paquete de Ethereum que guarda los datos para revisarlos y además hace de juez."
+ },
+ "05": {
+  "sha": "d0739ac7c7e73afb9f1b719df78031387097e70d",
+  "esperado": "El costo de anotar abajo se reparte entre todos. Por eso pagás mucho menos y la respuesta llega en segundos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "el costo de anotar abajo se reparte entre todos, por eso pagas mucho menos y la respuesta llega en segundos."
+ },
+ "06": {
+  "sha": "ce752a9eeebde2ffaad37aea4830016e05998fdb",
+  "esperado": "Ojo: no toda red conectada a Ethereum es un rollup. Algunas tienen su propia seguridad. Confirmá antes de mover fondos.",
+  "score": 0.9,
+  "faltan": [],
+  "oido": "Ojo, no toda red conectada de Terium es un Rollup. Algunas tienen su propia seguridad. Confirma antes de mover fondos."
+ },
+ "07": {
+  "sha": "11d0a2b9093c4a273c210f1c3b91aad76b7ade30",
+  "esperado": "Un rollup trabaja afuera y anota adentro. La historia completa está en el video de capas dos, en el canal.",
+  "score": 0.872,
+  "faltan": [
+   "capas"
+  ],
+  "oido": "Un Rolab trabaja afuera y anota adentro. La historia completa está en el video de Capas2, en el canal."
+ }
+}

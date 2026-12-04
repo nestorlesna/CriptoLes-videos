@@ -1,0 +1,164 @@
+{
+  "slug": "red-l2-que-es-un-rollup",
+  "titulo": "¿Qué es un rollup?",
+  "nivel": "Redes",
+  "descripcion": "Muchas operaciones se hacen afuera y se entregan juntas a Ethereum, que guarda los datos y hace de juez.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Capas 2.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Qué es un rollup? 🧱 La idea detrás de las capas 2 explicada fácil | Cripto desde cero",
+    "descripcion": "🧱 ¿QUÉ ES UN ROLLUP?\n\nEthereum tiene poco lugar. La solución fue juntar muchas operaciones en un solo paquete.\n\n📚 EN ESTE VIDEO\n1️⃣ El problema del lugar limitado\n2️⃣ Qué hace un rollup\n3️⃣ El papel de Ethereum\n4️⃣ Por qué sale más barato\n\n💡 LA IDEA CLAVE\nEs como compartir un viaje: el costo se divide entre todos los pasajeros.\n\n📖 GLOSARIO\n• Rollup: junta operaciones y las entrega en paquetes.\n• Capa 2: red que trabaja encima de Ethereum.\n\n⚠️ OJO CON\nNo todo lo que se conecta a Ethereum es una capa 2: mirá quién garantiza tus fondos.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #Rollup #Capas2 #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "qué es un rollup",
+      "rollup ethereum",
+      "layer 2",
+      "escalabilidad",
+      "comisiones ethereum",
+      "capas 2 ethereum",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Qué es",
+        "un rollup?"
+      ],
+      "sub": "La idea de las capas 2",
+      "icono": "bloques",
+      "orbita": [
+        "cadena",
+        "grupo",
+        "moneda",
+        "cohete"
+      ],
+      "vo": "En Ethereum entra una cantidad limitada de operaciones. ¿Cómo hacer lugar? Con algo llamado rollup."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Un viaje",
+        "compartido"
+      ],
+      "conector": "contra",
+      "a": {
+        "icono": "persona",
+        "label": "Viajar solo"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "grupo",
+        "label": "Viajar entre muchos",
+        "cue": "entre muchos"
+      },
+      "nota": "El costo **se divide** entre todos.",
+      "vo": "Pensá en un viaje largo. Si vas solo, pagás todo vos. Si viajan entre muchos, el costo se divide y cada uno paga poco."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Trabajar",
+        "afuera"
+      ],
+      "nodos": [
+        {
+          "icono": "grupo",
+          "label": "Mucha gente opera",
+          "cue": "operaciones"
+        },
+        {
+          "icono": "computadora",
+          "label": "La capa 2 calcula",
+          "cue": "las cuentas"
+        },
+        {
+          "icono": "bloque",
+          "label": "Un solo paquete",
+          "cue": "un paquete"
+        }
+      ],
+      "vo": "La capa 2 recibe muchas operaciones, hace las cuentas fuera de Ethereum y junta todo en un paquete."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Anotar",
+        "adentro"
+      ],
+      "nodos": [
+        {
+          "icono": "bloque",
+          "label": "El paquete",
+          "cue": "el paquete"
+        },
+        {
+          "icono": "cadena",
+          "label": "Ethereum guarda",
+          "cue": "guarda"
+        },
+        {
+          "icono": "balanza",
+          "label": "Y hace de juez",
+          "cue": "de juez"
+        }
+      ],
+      "vo": "Después manda el paquete a Ethereum, que guarda los datos para revisarlos y además hace de juez."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL AHORRO",
+      "head": [
+        "Cada uno",
+        "paga menos"
+      ],
+      "icono": "billetes",
+      "etiquetas": [
+        {
+          "text": "Se comparte el costo",
+          "cue": "se reparte"
+        },
+        {
+          "text": "Respuesta en segundos",
+          "cue": "segundos"
+        }
+      ],
+      "vo": "El costo de anotar abajo se reparte entre todos. Por eso pagás mucho menos y la respuesta llega en segundos."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Mirá",
+        "dónde estás"
+      ],
+      "titulo": "No toda red conectada es un rollup",
+      "items": [
+        "Algunas tienen su propia seguridad",
+        "Tus saldos no se ven en Ethereum"
+      ],
+      "consejo": "Antes de mover fondos, **confirmá la red**.",
+      "vo": "Ojo: no toda red conectada a Ethereum es un rollup. Algunas tienen su propia seguridad. Confirmá antes de mover fondos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Trabaja afuera",
+        "Anota adentro",
+        "El costo se divide"
+      ],
+      "proximo": "Las capas 2 de Ethereum (video completo)",
+      "vo": "Un rollup trabaja afuera y anota adentro. La historia completa está en el video de capas dos, en el canal."
+    }
+  ]
+}

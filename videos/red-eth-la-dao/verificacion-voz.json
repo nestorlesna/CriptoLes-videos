@@ -1,0 +1,60 @@
+{
+ "01": {
+  "sha": "c2029dc88602095b98fce94066a0debf1d3461f3",
+  "esperado": "En 2016, un robo dentro de Ethereum terminó partiendo la red en dos. Y las dos siguen funcionando hasta hoy.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "En 2016, un robo dentro de Terium terminó partiendo la red en dos, y las dos siguen funcionando hasta hoy."
+ },
+ "02": {
+  "sha": "a1e652d035bc004afccaabaabd4a694a502cfdbf",
+  "esperado": "Se llamaba La DAO: un fondo sin gerentes. Miles ponían ether, un contrato lo guardaba y votaban qué financiar.",
+  "score": 0.737,
+  "faltan": [
+   "ponian",
+   "guardaba"
+  ],
+  "oido": "Se llamaba La Dado, un fondo sin gerentes. Mil exponían ITER, un contrato, lo guardaban y votaban que financiar."
+ },
+ "03": {
+  "sha": "3f2ebae24c57db00569c72ed8e4e3a43335fd23c",
+  "esperado": "El contrato pagaba antes de anotar el retiro. Un atacante retiró una y otra vez: más de tres millones seiscientos mil ether.",
+  "score": 0.844,
+  "faltan": [],
+  "oido": "El contrato pagaba antes de anotar el retiro. Un atacante retiró una y otra vez. Más de 3 millones y cientos mil litros."
+ },
+ "04": {
+  "sha": "41594db19ca4fb843bbdc766fc52b528bed5a0d4",
+  "esperado": "Unos querían devolver el ether para salvar a los afectados. Otros decían que el código es la ley y no se toca.",
+  "score": 0.909,
+  "faltan": [
+   "codigo"
+  ],
+  "oido": "Unos querían devolver el íter para salvar a los afectados. Otros decían que el colio es la ley y no se toca."
+ },
+ "05": {
+  "sha": "b2dc4090c11af808bd59d04990ad2451c5b9f035",
+  "esperado": "Ganó la devolución y la mayoría cambió de cadena. Pero una parte siguió con la historia original: Ethereum Classic.",
+  "score": 0.9,
+  "faltan": [
+   "mayoria"
+  ],
+  "oido": "Ganó la devolución y la emasoría cambió de cadena, pero una parte siguió con la historia de lo original, Ethereum Classic."
+ },
+ "06": {
+  "sha": "50bbf37b5ef3f7999675a88ab796624ec10f66fa",
+  "esperado": "Lecciones: un error en un contrato pierde plata real, hay que auditar el código, y nunca más se dio vuelta la historia.",
+  "score": 0.955,
+  "faltan": [
+   "auditar"
+  ],
+  "oido": "Lecciones. Un error en un contrato pierde plata real, hay que evitar el código y nunca más se dio vuelta la historia."
+ },
+ "07": {
+  "sha": "c24d860145df8d376613e522c41a4b38e81b2166",
+  "esperado": "Por eso hoy hay dos Ethereum. La historia completa está en el video largo de Ethereum, en el canal.",
+  "score": 0.842,
+  "faltan": [],
+  "oido": "Por eso hoy hay 12 terimo, la historia completa está en el video largo de terimo en el canal."
+ }
+}

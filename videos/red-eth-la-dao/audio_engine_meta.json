@@ -18,7 +18,7 @@
     {
       "id": "03",
       "path": "assets/voice/03.wav",
-      "duration_s": 5.979,
+      "duration_s": 6.014,
       "words": []
     },
     {
@@ -36,7 +36,7 @@
     {
       "id": "06",
       "path": "assets/voice/06.wav",
-      "duration_s": 5.875,
+      "duration_s": 5.863,
       "words": []
     },
     {
@@ -47,5 +47,5 @@
     }
   ],
   "sfx": [],
-  "total_duration_s": 39.359
+  "total_duration_s": 39.382
 }

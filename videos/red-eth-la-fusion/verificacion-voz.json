@@ -1,0 +1,59 @@
+{
+ "01": {
+  "sha": "85187285c2ad9b36a69eaff06961e0416944995b",
+  "esperado": "Un día de 2022, Ethereum apagó a todos sus mineros. Y la red siguió funcionando sin detenerse ni un minuto.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un día de 2022, Ethereum apagó a todos sus mineros y la red siguió funcionando sin detenerse ni un minuto."
+ },
+ "02": {
+  "sha": "b90937db67bb42048a4f1dc85c96bfc7a2572aa7",
+  "esperado": "Antes, para anotar bloques se competía gastando energía. Ahora se deja ether en garantía, y quien hace trampa lo pierde.",
+  "score": 0.829,
+  "faltan": [
+   "anotar",
+   "bloques"
+  ],
+  "oido": "antes para notar lo que se competía gastando energía. Ahora se deja ítero en garantía y quien hace trampa lo pierde."
+ },
+ "03": {
+  "sha": "ddfa8ea4ce2317ff0ed469d80fa8494db2515455",
+  "esperado": "En diciembre de 2020 nació una cadena nueva que corrió en paralelo, como ensayo. En septiembre de 2022 se unieron las dos.",
+  "score": 0.889,
+  "faltan": [
+   "paralelo",
+   "ensayo"
+  ],
+  "oido": "En diciembre de 2020 nació una cadena nueva que corrió en paralelos como en zazo. En septiembre de 2022 se unieron las dos."
+ },
+ "04": {
+  "sha": "51188b01cc1611dbaaacdf16264d1bf9a99e25fa",
+  "esperado": "Fue como cambiar el motor de un avión en pleno vuelo. Y la gente común no tuvo que hacer nada con su ether.",
+  "score": 0.957,
+  "faltan": [],
+  "oido": "Fue como cambiar el motor de un avión en pleno vuelo, y la gente común no tuvo que hacer nada con su guitarra."
+ },
+ "05": {
+  "sha": "d281997966cf71d123c90654a9d4657402349570",
+  "esperado": "El consumo de energía cayó más del noventa y nueve por ciento. Hoy la red funciona con computadoras comunes.",
+  "score": 0.824,
+  "faltan": [],
+  "oido": "el consumo de energía cayó más del 99%. Hoy la red funciona con computadoras comunes."
+ },
+ "06": {
+  "sha": "515a6a9e450380271cf61af187d14d9cd9430a14",
+  "esperado": "Ojo con las ofertas de ganar por dejar tu ether: si una empresa lo guarda, confiás en ella. Desconfiá de rendimientos altos.",
+  "score": 0.909,
+  "faltan": [
+   "ganar"
+  ],
+  "oido": "Ojo con las ofertas de Anar por dejar tu ITER. Si una empresa lo guarda, confías en ella. Desconfía de rendimientos altos."
+ },
+ "07": {
+  "sha": "712b30ee6aa77576fe33b0da013561249ae481ba",
+  "esperado": "Ethereum pasó de mineros a validadores sin frenar. La historia completa está en el video largo de Ethereum, en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ethereum pasó de mineros a validadores sin frenar. La historia completa está en el video largo de Ethereum en el canal."
+ }
+}

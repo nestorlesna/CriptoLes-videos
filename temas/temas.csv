@@ -64,3 +64,8 @@ red-eth-la-fusion;El día que Ethereum apagó a sus mineros;Redes;Septiembre de 
 red-eth-el-gas;¿Qué es el gas?;Redes;Cada paso de un programa en Ethereum gasta unidades de gas, y vos elegís cuánto pagar por unidad. Por qué una operación fallida igual cobra.;propuesto
 red-eth-cuentas-vs-billetes;Cuentas contra billetes;Redes;Bitcoin guarda billetes sueltos con candado, y Ethereum guarda saldos en cuentas. Dos formas de llevar la planilla, con sus ventajas.;propuesto
 red-eth-firmar-con-cuidado;El permiso que te puede vaciar la billetera;Redes;Aprobar a un contrato es darle permiso para mover tus tokens. Cómo funciona, por qué existe y por qué no hay que firmar a ciegas.;propuesto
+red-l2-que-es-un-rollup;¿Qué es un rollup?;Redes;Muchas operaciones se hacen afuera y se entregan juntas a Ethereum, que guarda los datos y hace de juez.;propuesto
+red-l2-optimista-o-zk;Optimistas contra conocimiento cero;Redes;"Uno confía y deja impugnar; el otro prueba con matemática. Por eso uno tarda en retirar y el otro menos.";propuesto
+red-l2-siete-dias;¿Por qué tarda 7 días retirar?;Redes;La ventana de impugnación explicada: el tiempo que tiene cualquiera para demostrar un fraude.;propuesto
+red-l2-secuenciador;¿Quién ordena las operaciones en una capa 2?;Redes;Hoy casi siempre un solo operador. Qué puede hacer (demorar, ordenar) y qué no debería poder.;propuesto
+red-l2-demostrar-sin-mostrar;Demostrar sin mostrar;Redes;La prueba de conocimiento cero con un ejemplo cotidiano: probar que sabés la clave sin decirla.;propuesto

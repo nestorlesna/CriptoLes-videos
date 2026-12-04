@@ -1,0 +1,37 @@
+TÍTULO
+Demostrar sin mostrar 🔐 Las pruebas de conocimiento cero explicadas fácil | Cripto desde cero
+
+DESCRIPCIÓN
+🔐 DEMOSTRAR SIN MOSTRAR
+
+¿Se puede probar que sabés algo sin contarlo? Sí, y las capas 2 lo usan.
+
+📚 EN ESTE VIDEO
+1️⃣ El ejemplo de la puerta
+2️⃣ Qué es una prueba de conocimiento cero
+3️⃣ Para qué la usan las capas 2
+4️⃣ Sus límites
+
+💡 LA IDEA CLAVE
+Podés convencer a alguien de que algo es cierto sin entregarle el secreto.
+
+📖 GLOSARIO
+• Prueba de conocimiento cero: demuestra sin revelar.
+• ZK: abreviatura en inglés de conocimiento cero.
+
+⚠️ OJO CON
+Que una red diga ZK no la hace privada ni segura por sí sola.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Las capas 2 de Ethereum (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #ConocimientoCero #Capas2 #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+conocimiento cero, zero knowledge, zk proof, zk rollup, privacidad cripto, capas 2 ethereum, cripto desde cero, las grandes redes

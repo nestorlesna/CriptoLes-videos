@@ -1,0 +1,15 @@
+assets/voice/02.wav · no se entiende: ponian, guardaba
+  texto: Se llamaba La DAO: un fondo sin gerentes. Miles ponían ether, un contrato lo guardaba y votaban qué financiar.
+  oído:  Se llamaba La Dado, un fondo sin gerentes. Mil exponían ITER, un contrato, lo guardaban y votaban que financiar.
+
+assets/voice/04.wav · no se entiende: codigo
+  texto: Unos querían devolver el ether para salvar a los afectados. Otros decían que el código es la ley y no se toca.
+  oído:  Unos querían devolver el íter para salvar a los afectados. Otros decían que el colio es la ley y no se toca.
+
+assets/voice/05.wav · no se entiende: mayoria
+  texto: Ganó la devolución y la mayoría cambió de cadena. Pero una parte siguió con la historia original: Ethereum Classic.
+  oído:  Ganó la devolución y la emasoría cambió de cadena, pero una parte siguió con la historia de lo original, Ethereum Classic.
+
+assets/voice/06.wav · no se entiende: auditar
+  texto: Lecciones: un error en un contrato pierde plata real, hay que auditar el código, y nunca más se dio vuelta la historia.
+  oído:  Lecciones. Un error en un contrato pierde plata real, hay que evitar el código y nunca más se dio vuelta la historia.

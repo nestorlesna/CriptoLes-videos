@@ -1,0 +1,179 @@
+{
+  "slug": "red-l2-optimista-o-zk",
+  "titulo": "Optimistas contra conocimiento cero",
+  "nivel": "Redes",
+  "descripcion": "Uno confía y deja impugnar; el otro prueba con matemática. Por eso uno tarda en retirar y el otro menos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Capas 2.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Rollups optimistas vs ZK ⚖️ La diferencia explicada fácil | Cripto desde cero",
+    "descripcion": "⚖️ OPTIMISTAS CONTRA CONOCIMIENTO CERO\n\nDos formas de convencer a Ethereum de que las cuentas están bien.\n\n📚 EN ESTE VIDEO\n1️⃣ Qué tienen en común\n2️⃣ Cómo funciona el optimista\n3️⃣ Cómo funciona el de conocimiento cero\n4️⃣ Qué cambia para vos\n\n💡 LA IDEA CLAVE\nUno espera reclamos; el otro entrega una demostración.\n\n📖 GLOSARIO\n• Rollup optimista: supone que está bien y permite impugnar.\n• Prueba de conocimiento cero: demostración matemática.\n\n⚠️ OJO CON\nNinguno es mejor en todo. Mirá también quién controla la red.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #ZKRollup #Capas2 #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "rollup optimista",
+      "zk rollup",
+      "conocimiento cero",
+      "prueba de fraude",
+      "arbitrum starknet",
+      "capas 2 ethereum",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Dos tipos",
+        "de rollup"
+      ],
+      "sub": "¿Cómo saber si miente?",
+      "icono": "balanza",
+      "orbita": [
+        "lupa",
+        "reloj",
+        "candado",
+        "check"
+      ],
+      "vo": "Una capa dos le dice a Ethereum: estas cuentas están bien. ¿Cómo se comprueba? Hay dos caminos."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El camino",
+        "optimista"
+      ],
+      "nodos": [
+        {
+          "icono": "bloque",
+          "label": "Se publica",
+          "cue": "se publica"
+        },
+        {
+          "icono": "reloj",
+          "label": "Corre un plazo",
+          "cue": "un plazo"
+        },
+        {
+          "icono": "lupa",
+          "label": "Alguien reclama",
+          "cue": "reclamar"
+        }
+      ],
+      "vo": "En el optimista el resultado se publica y se da por bueno, salvo que en un plazo alguien venga a reclamar."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA TRAMPA",
+      "head": [
+        "Prueba de",
+        "fraude"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Cualquiera puede revisar",
+          "cue": "revisar"
+        },
+        {
+          "text": "Si miente, se rechaza",
+          "cue": "se rechaza"
+        }
+      ],
+      "vo": "Cualquiera puede revisar las cuentas. Si encuentra una trampa, la demuestra y ese resultado se rechaza."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Conocimiento",
+        "cero"
+      ],
+      "nodos": [
+        {
+          "icono": "computadora",
+          "label": "Hace las cuentas",
+          "cue": "las cuentas"
+        },
+        {
+          "icono": "llave",
+          "label": "Fabrica una prueba",
+          "cue": "demostración"
+        },
+        {
+          "icono": "check",
+          "label": "Ethereum verifica",
+          "cue": "verifica"
+        }
+      ],
+      "vo": "El otro camino hace las cuentas y entrega una demostración matemática. Ethereum la verifica y listo."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "¿Qué cambia",
+        "para vos?"
+      ],
+      "a": {
+        "titulo": "Optimista",
+        "icono": "reloj",
+        "items": [
+          {
+            "text": "Retiro oficial lento",
+            "cue": "una semana"
+          },
+          "Más simple de armar"
+        ]
+      },
+      "b": {
+        "titulo": "Cero",
+        "icono": "candado",
+        "items": [
+          {
+            "text": "Confirma antes",
+            "cue": "antes"
+          },
+          "Más difícil de armar"
+        ]
+      },
+      "vo": "Para vos: salir de un optimista tarda cerca de una semana. El de conocimiento cero puede confirmar antes."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA ACORDARTE",
+      "head": [
+        "Dos formas",
+        "de confiar"
+      ],
+      "items": [
+        {
+          "text": "**Optimista:** espera reclamos",
+          "cue": "reclamos"
+        },
+        {
+          "text": "**Cero:** trae la demostración",
+          "cue": "demostración"
+        }
+      ],
+      "vo": "Uno espera reclamos y el otro trae la demostración. Ninguno es mejor en todo: cambia cómo te convencen."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Optimista: reclamo",
+        "Cero: demostración",
+        "Cambia la espera"
+      ],
+      "proximo": "Las capas 2 de Ethereum (video completo)",
+      "vo": "Dos formas de confiar sin creer a ciegas. Mirá la historia completa en el video de capas dos, en el canal."
+    }
+  ]
+}

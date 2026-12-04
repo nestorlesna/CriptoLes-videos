@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "¿Podés probar que sabés una clave sin decirla? Parece un truco, pero es matemática muy seria."
+    },
+    {
+      "id": "02",
+      "text": "Imaginá una puer ta con clave. No la decís: abrís la puer ta adelante mío, tapando el teclado. Quedó probado."
+    },
+    {
+      "id": "03",
+      "text": "Eso busca una prueba de conocimiento cero: que te convenzas de que algo es cier to sin recibir el secreto."
+    },
+    {
+      "id": "04",
+      "text": "Las capas dos la usan así: muchas cuentas se resumen en una prueba chica que se comprueba muy rápido."
+    },
+    {
+      "id": "05",
+      "text": "Fabricar la prueba cuesta mucho cálculo. Revisarla es barato, y por eso conviene hacerlo en Etérium."
+    },
+    {
+      "id": "06",
+      "text": "Ojo: que una red use esto no la vuelve pri vada ni infalible. Muchas muestran todo y el código puede fallar."
+    },
+    {
+      "id": "07",
+      "text": "Demostrar sin mostrar ya sir ve para escalar. La historia completa está en el video de capas dos, en el canal."
+    }
+  ]
+}

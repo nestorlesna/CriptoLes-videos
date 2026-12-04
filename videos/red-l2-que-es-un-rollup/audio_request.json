@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En Etérium entra una cantidad limitada de operaciones. ¿Cómo hacer lugar? Con algo llamado rólap."
+    },
+    {
+      "id": "02",
+      "text": "Pensá en un viaje lar go. Si vas solo, pagás todo vos. Si viajan entre muchos, el costo se divide y cada uno paga poco."
+    },
+    {
+      "id": "03",
+      "text": "La capa 2 recibe muchas operaciones, hace las cuentas fuera de Etérium y junta todo en un paquete."
+    },
+    {
+      "id": "04",
+      "text": "Después manda el paquete a Etérium, que guar da los datos para revisarlos y además hace de juez."
+    },
+    {
+      "id": "05",
+      "text": "El costo de anotar abajo se repar te entre todos. Por eso pagás mucho menos y la respuesta llega en segundos."
+    },
+    {
+      "id": "06",
+      "text": "Ojo: no toda red conectada a Etérium es un rólap. Algunas tienen su propia seguridad. Confir má antes de mover fondos."
+    },
+    {
+      "id": "07",
+      "text": "Un rólap trabaja afuera y anota adentro. La historia completa está en el video de capas dos, en el canal."
+    }
+  ]
+}

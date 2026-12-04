@@ -1,0 +1,167 @@
+{
+  "slug": "red-l2-demostrar-sin-mostrar",
+  "titulo": "Demostrar sin mostrar",
+  "nivel": "Redes",
+  "descripcion": "La prueba de conocimiento cero con un ejemplo cotidiano: probar que sabés la clave sin decirla.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Capas 2.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Demostrar sin mostrar 🔐 Las pruebas de conocimiento cero explicadas fácil | Cripto desde cero",
+    "descripcion": "🔐 DEMOSTRAR SIN MOSTRAR\n\n¿Se puede probar que sabés algo sin contarlo? Sí, y las capas 2 lo usan.\n\n📚 EN ESTE VIDEO\n1️⃣ El ejemplo de la puerta\n2️⃣ Qué es una prueba de conocimiento cero\n3️⃣ Para qué la usan las capas 2\n4️⃣ Sus límites\n\n💡 LA IDEA CLAVE\nPodés convencer a alguien de que algo es cierto sin entregarle el secreto.\n\n📖 GLOSARIO\n• Prueba de conocimiento cero: demuestra sin revelar.\n• ZK: abreviatura en inglés de conocimiento cero.\n\n⚠️ OJO CON\nQue una red diga ZK no la hace privada ni segura por sí sola.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #ConocimientoCero #Capas2 #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "conocimiento cero",
+      "zero knowledge",
+      "zk proof",
+      "zk rollup",
+      "privacidad cripto",
+      "capas 2 ethereum",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Demostrar",
+        "sin mostrar"
+      ],
+      "sub": "Conocimiento cero",
+      "icono": "candado",
+      "orbita": [
+        "llave",
+        "lupa",
+        "check",
+        "pregunta"
+      ],
+      "vo": "¿Podés probar que sabés una clave sin decirla? Parece un truco, pero es matemática muy seria."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "La puerta",
+        "con clave"
+      ],
+      "conector": "entonces",
+      "a": {
+        "icono": "llave",
+        "label": "Sabés la clave"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "candado",
+        "label": "Abrís la puerta",
+        "cue": "abrís"
+      },
+      "nota": "Queda **probado** sin decir nada.",
+      "vo": "Imaginá una puerta con clave. No la decís: abrís la puerta adelante mío, tapando el teclado. Quedó probado."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA IDEA",
+      "head": [
+        "Prueba sin",
+        "secreto"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Convence",
+          "cue": "convenzas"
+        },
+        {
+          "text": "No revela el secreto",
+          "cue": "secreto"
+        }
+      ],
+      "vo": "Eso busca una prueba de conocimiento cero: que te convenzas de que algo es cierto sin recibir el secreto."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "En una",
+        "capa 2"
+      ],
+      "nodos": [
+        {
+          "icono": "computadora",
+          "label": "Muchas cuentas",
+          "cue": "muchas cuentas"
+        },
+        {
+          "icono": "llave",
+          "label": "Una prueba chica",
+          "cue": "prueba chica"
+        },
+        {
+          "icono": "check",
+          "label": "Se verifica rápido",
+          "cue": "rápido"
+        }
+      ],
+      "vo": "Las capas dos la usan así: muchas cuentas se resumen en una prueba chica que se comprueba muy rápido."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Fabricar y",
+        "revisar"
+      ],
+      "a": {
+        "titulo": "Fabricar",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Cuesta mucho cálculo",
+            "cue": "mucho cálculo"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Revisar",
+        "icono": "lupa",
+        "items": [
+          {
+            "text": "Es barato y rápido",
+            "cue": "barato"
+          }
+        ]
+      },
+      "vo": "Fabricar la prueba cuesta mucho cálculo. Revisarla es barato, y por eso conviene hacerlo en Ethereum."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "No es",
+        "magia"
+      ],
+      "titulo": "ZK no quiere decir privado",
+      "items": [
+        "Muchas redes ZK muestran todo",
+        "El código puede tener fallas"
+      ],
+      "consejo": "Mirá **qué prueba** y quién la controla.",
+      "vo": "Ojo: que una red use esto no la vuelve privada ni infalible. Muchas muestran todo y el código puede fallar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Probar sin revelar",
+        "Revisar es barato",
+        "No es magia"
+      ],
+      "proximo": "Las capas 2 de Ethereum (video completo)",
+      "vo": "Demostrar sin mostrar ya sirve para escalar. La historia completa está en el video de capas dos, en el canal."
+    }
+  ]
+}

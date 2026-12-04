@@ -1,0 +1,56 @@
+{
+ "01": {
+  "sha": "59f9d684ab2af22525371b7b78004f50d17e31b0",
+  "esperado": "Cuando operás en una capa dos, alguien decide qué va primero. Se llama secuenciador.",
+  "score": 0.929,
+  "faltan": [],
+  "oido": "Cuando operas en una capa 2, alguien decide que va primero. Se llama secuenciador."
+ },
+ "02": {
+  "sha": "7c62cce2b5071d2412c76a91d02165d468b0cbf8",
+  "esperado": "Recibe tu pedido, lo ordena, te contesta en segundos y después manda todo el paquete a Ethereum.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Recibe tu pedido, lo ordena, te contesta en segundos y después manda todo el paquete a Ethereum."
+ },
+ "03": {
+  "sha": "8142a307bbf9613b9fa42b83663a36f4c96994e9",
+  "esperado": "Hoy, en casi todas, es uno solo y lo maneja el equipo. Es rápido, pero es un punto de control.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hoy, en casi todas, es uno solo y lo maneja el equipo. Es rápido, pero es un punto de control."
+ },
+ "04": {
+  "sha": "c70f9cf4bc3eaf0a4025a926f9cc89ad599e3891",
+  "esperado": "Está en su mano demorar un pedido, elegir el orden y hasta frenarse un rato. Eso ya ocurrió varias veces.",
+  "score": 0.878,
+  "faltan": [
+   "ya",
+   "ocurrio"
+  ],
+  "oido": "Está en su mano demorar un pedido, elegir el orden y hasta frenarse un rato. Eso se ha ocurrido varias veces."
+ },
+ "05": {
+  "sha": "eac9d2cb7eed54461a8b34e34262eb68e0934537",
+  "esperado": "No puede firmar por vos. Y si intenta inventar saldos, el contrato de Ethereum tiene que rechazarlo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "no puede firmar por vos. Y si intenta inventar saldos, el contrato de Ethereum tiene que rechazarlo."
+ },
+ "06": {
+  "sha": "f23b1de2e14c605b97578a63721b57d274a06322",
+  "esperado": "En varias redes podés mandar tu pedido directo por Ethereum si te ignora. Es más lento y más caro.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "En varias redes puedes mandar tu pedido directo por Ethereum si te ignora. Es más lento y más caro."
+ },
+ "07": {
+  "sha": "039789ef0858fdc24ca984195b324b5ed219cfb1",
+  "esperado": "Saber quién arma la fila es saber en quién confiás. Más en el video de capas dos, en el canal.",
+  "score": 0.923,
+  "faltan": [
+   "capas"
+  ],
+  "oido": "Saber quién arma la fila es saber en quién confías. Más en el video de Cacas2 en el canal."
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Cuando operás en una capa dos, alguien decide qué va primero. Se llama secuenciador."
+    },
+    {
+      "id": "02",
+      "text": "Recibe tu pedido, lo or dena, te contesta en segundos y después manda todo el paquete a Etérium."
+    },
+    {
+      "id": "03",
+      "text": "Hoy, en casi todas, es uno solo y lo maneja el equipo. Es rápido, pero es un punto de control."
+    },
+    {
+      "id": "04",
+      "text": "Está en su mano demorar un pedido, elegir el or den y hasta frenar se un rato. Eso ya ocurrió varias veces."
+    },
+    {
+      "id": "05",
+      "text": "No puede fir mar por vos. Y si intenta inventar saldos, el contrato de Etérium tiene que rechazarlo."
+    },
+    {
+      "id": "06",
+      "text": "En varias redes podés mandar tu pedido directo por Etérium si te ignora. Es más lento y más caro."
+    },
+    {
+      "id": "07",
+      "text": "Saber quién arma la fila es saber en quién confiás. Más en el video de capas dos, en el canal."
+    }
+  ]
+}

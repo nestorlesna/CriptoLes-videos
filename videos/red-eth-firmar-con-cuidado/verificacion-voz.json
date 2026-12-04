@@ -1,0 +1,63 @@
+{
+ "01": {
+  "sha": "033f4b3f08d9eea5214ae2c9ee119c0e07e82a30",
+  "esperado": "Hay una firma en Ethereum que no envía nada, pero puede vaciarte la billetera. Se llama aprobar.",
+  "score": 0.941,
+  "faltan": [
+   "envia"
+  ],
+  "oido": "Hay una firma en Ethereum que no envían nada, pero puede vaciarte la billetera. Se llama aprobar."
+ },
+ "02": {
+  "sha": "3f2cc4d32134d24cff81cdefb4392a63c02cedf7",
+  "esperado": "Para cambiar tokens, la aplicación necesita tu permiso para que su contrato los mueva. Aprobás y después hace el cambio.",
+  "score": 0.9,
+  "faltan": [
+   "aprobas"
+  ],
+  "oido": "Para cambiar tokens, la aplicación necesita tu permiso para que su contrato los mueva. Apueba si después hace el cambio."
+ },
+ "03": {
+  "sha": "b800188bbeb3bad577fb27ec0b7bd4f809e47641",
+  "esperado": "El permiso puede ser solo por lo que vas a usar, o ilimitado: todo, y para siempre, hasta que lo quites.",
+  "score": 0.952,
+  "faltan": [
+   "ilimitado"
+  ],
+  "oido": "El permiso puede ser solo por lo que vas a usar o imitado. Todo y para siempre hasta que lo quites."
+ },
+ "04": {
+  "sha": "ba956a01b2e28271ddcb86fc0d88af28346d518d",
+  "esperado": "La trampa: una página copiada te pide aprobar, pero el contrato es del estafador, y se lleva tus tokens cuando quiere.",
+  "score": 0.952,
+  "faltan": [
+   "lleva"
+  ],
+  "oido": "La trampa. Una página copiada te pide aprobar, pero el contrato es del estafador y se suena tus tokens cuando quiere."
+ },
+ "05": {
+  "sha": "2c2edd8e9627a0d434dfffd1fd823ceb78794d92",
+  "esperado": "Tres cuidados: leé qué permiso estás dando, limitá el monto cuando se pueda, y revocá los permisos que ya no usás.",
+  "score": 0.93,
+  "faltan": [
+   "lee"
+  ],
+  "oido": "tres cuidados. Le de que permiso estás dando. Limita el monto cuando se pueda y revoca los permisos que ya no usas."
+ },
+ "06": {
+  "sha": "b532773be20f949f364795e9299af4459690b72f",
+  "esperado": "Revocar es quitar un permiso que diste antes. Tu billetera o un explorador de bloques te muestran cuáles tenés activos.",
+  "score": 0.9,
+  "faltan": [
+   "revocar"
+  ],
+  "oido": "Te vocares quitar un permiso que diste antes, tu billetera o un explorador de bloques te muestran cuales tenes activos."
+ },
+ "07": {
+  "sha": "b76e423b9de4031b3ea590b7ef4ae5843fd3f878",
+  "esperado": "Firmar con cuidado es parte de usar Ethereum. La historia completa está en el video largo de Ethereum, en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Firmar con cuidado es parte de usar Ethereum, la historia completa está en el video largo de Ethereum en el canal."
+ }
+}

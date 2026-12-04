@@ -1,0 +1,63 @@
+{
+ "01": {
+  "sha": "aca603ecbf396d349db0d11d09ab5cf67e018a97",
+  "esperado": "Si usaste Ethereum, viste la palabra gas. ¿Qué estás pagando, exactamente? Vamos por partes.",
+  "score": 0.929,
+  "faltan": [
+   "gas"
+  ],
+  "oido": "Si usaste Ethereum, viste la palabra DASH. ¿Qué estás pagando exactamente? Vamos por partes."
+ },
+ "02": {
+  "sha": "dad7a7f4be83f5d7524093c0698329fda187fe4f",
+  "esperado": "Ethereum es una computadora que comparten miles. El gas es su nafta: cada paso de un programa consume un poco.",
+  "score": 0.923,
+  "faltan": [
+   "su",
+   "nafta"
+  ],
+  "oido": "Ethereum es una computadora que comparten miles. El gas es unaftas, cada paso de un programa consume un poco."
+ },
+ "03": {
+  "sha": "2056761ca3410490a3ef3e8771b9a8f4f6bce380",
+  "esperado": "Un envío simple tiene pocos pasos y gasta poco gas. Un cambio de monedas tiene muchos pasos y gasta bastante más.",
+  "score": 0.864,
+  "faltan": [
+   "gasta",
+   "gasta"
+  ],
+  "oido": "Un envío simple tiene pocos pasos y da hasta poco gas. Un cambio de monedas tiene muchos pasos y da hasta bastante más."
+ },
+ "04": {
+  "sha": "c0a9f52e31473f36e5fca91515faa1978ef3832b",
+  "esperado": "Además, cada unidad de gas tiene un precio, y sube cuando mucha gente quiere usar la red al mismo tiempo, como un peaje.",
+  "score": 0.957,
+  "faltan": [
+   "gas"
+  ],
+  "oido": "Además cada unidad de VAS tiene un precio y sube cuando mucha gente quiere usar la red al mismo tiempo como un peaje."
+ },
+ "05": {
+  "sha": "d047488442ea18872f798080142de3522e713f5a",
+  "esperado": "La comisión tiene dos partes: una tarifa base, que fija la red y se quema, y una propina que elegís vos para entrar antes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La comisión tiene dos partes, una tarifa base que fija la red y se quema, y una propina que elegís vos para entrar antes."
+ },
+ "06": {
+  "sha": "981dcab8382686b30bc4f2b3d6ee540e60d4a36e",
+  "esperado": "¿Y por qué una operación fallida igual cobra? Porque la red trabajó hasta que falló. El gas pone un tope y evita abusos.",
+  "score": 0.957,
+  "faltan": [
+   "gas"
+  ],
+  "oido": "¿Y por qué una operación fallida igual cobra? Porque la red trabajó hasta que falló. El EDAS pone un tope y evita abusos."
+ },
+ "07": {
+  "sha": "8f0ed167a2b4cc9e761b839e5f275aea881c83ff",
+  "esperado": "El gas es el trabajo que pagás. La historia completa está en el video largo de Ethereum, en el canal.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "El gas es el trabajo que pagas. La historia completa está en el video largo de Therium en el canal."
+ }
+}

@@ -8,15 +8,16 @@ videos sin volver a planificar. Cada red tiene un video largo horizontal (o dos)
   `temas/<clave>.json` y una fila en `temas/temas.csv`.
 - Estado de los largos: `CHECKLIST-LARGOS.md`. Estado de los Shorts: `CHECKLIST.md`.
 
-## Estado (2026-12-01)
+## Estado (2026-12-03)
 
 | Red | Largo | Estado |
 |---|---|---|
 | Bitcoin | `bitcoin-1-historia`, `bitcoin-2-tecnico` | ✅ Aprobados por el dueño, **subidos a mano y programados: 1/12 y 2/12 a las 12:00** (en `salida/largos/subidos/`) |
-| Ethereum | `ethereum-1-historia`, `ethereum-2-tecnico` | Fichas escritas, en producción (voz + verificación + render) |
-| Capas 2 en adelante | — | Planificado en este archivo, sin fichas todavía |
+| Ethereum | `ethereum-1-historia`, `ethereum-2-tecnico` | ✅ En `salida/largos/subidos/`. 6 Shorts renderizados, **voz por revisar** |
+| Capas 2 | `capas2-ethereum` | Largo y 5 Shorts renderizados, **voz y contenido por revisar** |
+| Polygon en adelante | — | Planificado en este archivo, sin fichas todavía |
 
-Ningún Short de redes está escrito todavía.
+Shorts de redes escritos: Ethereum (6) y Capas 2 (5). Los 3 de Bitcoin siguen pendientes.
 
 ## Orden de producción y por qué
 
@@ -749,6 +750,16 @@ Pectra, más un castigo por correlación a mitad de los 36 días (en el guion, s
 De memoria, sin confirmar: que La DAO juntó ~14 % del ether; costos de gas aproximados (21.000 exacto; token ~55.000, cambio
 ~150.000, contrato 1 M+); SSTORE ~20.000; tarifa base ±12,5 % por bloque; blobs se borran a ~18 días; DAI → USDS (2024); comisiones de «decenas de dólares» en los picos; finalidad ~13 min
 (dos épocas, se deduce de 12 s × 32 × 2).
+
+## Capas 2
+
+Confirmados con búsqueda (2026-12-03): Plasma (Poon y Buterin, 11/8/2017); Arbitrum One 31/8/2021; OP Mainnet abierta en
+diciembre de 2021 (una sola fuente secundaria); Base 9/8/2023; Starknet 16/11/2021; zkSync Era marzo 2023; Linea agosto 2023;
+Scroll octubre 2023; ARB marzo 2023; Wormhole (feb 2022, ~320 M USD), Ronin (mar 2022, >600 M), Nomad (ago 2022); en febrero
+de 2026 Base anunció que deja el OP Stack y Vitalik escribió (3/2/2026) que la visión original de las capas 2 «ya no tiene
+sentido» (por prensa, no se leyó la publicación original); etapas al 3/12/2026 en ethbeat.org (ex L2BEAT): Arbitrum One, OP
+Mainnet, Base y Starknet en 1; ZKsync Era, Linea y Scroll en 0. No se confirmaron las fechas de los tokens OP, ZK, STRK y
+LINEA: en el guion no se dan.
 
 ## Bitcoin
 

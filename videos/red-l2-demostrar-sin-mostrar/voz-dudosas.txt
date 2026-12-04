@@ -1,0 +1,11 @@
+assets/voice/02.wav · no se entiende: adelante, probado
+  texto: Imaginá una puerta con clave. No la decís: abrís la puerta adelante mío, tapando el teclado. Quedó probado.
+  oído:  Imagina una puerta con clave, no la decís, abrís la puerta delante mío, tapando el teclado. Quedo aprobado.
+
+assets/voice/06.wav · no se entiende: ojo, red, use, vuelve
+  texto: Ojo: que una red use esto no la vuelve privada ni infalible. Muchas muestran todo y el código puede fallar.
+  oído:  Ojos que una reduce, esto no la huele privada ni infalible. Muchas muestran todo y el código puede fallar.
+
+assets/voice/07.wav · no se entiende: capas
+  texto: Demostrar sin mostrar ya sirve para escalar. La historia completa está en el video de capas dos, en el canal.
+  oído:  Demostrar sin mostrar ya sirve para escalar. La historia completa está en el video de Capas2, en el canal.

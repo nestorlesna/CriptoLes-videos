@@ -7,12 +7,13 @@
     "CBU", "KYC", "selfie", "homebanking", "Vitalik", "Buterin", "Gavin", "Wood", "Andresen", "Hoskinson", "Charles",
     "Lubin", "Joseph", "CryptoKitties", "Classic", "Polkadot", "Cardano", "Solidity", "EVM", "ERC", "EIP", "MEV",
     "gwei", "Dencun", "Pectra", "Fusaka", "Shanghai", "Glamsterdam", "USDS", "USDC", "USDT", "DAI", "Tether", "USD",
-    "Coin", "Uniswap", "Aave", "Chainlink", "blob", "blobs", "rollup", "slashing", "nonce", "require", "Merkle",
+    "Coin", "Uniswap", "Aave", "Chainlink", "blob", "blobs", "rollup", "rollups", "slashing", "nonce", "require", "Merkle",
     "SegWit", "Taproot", "mempool", "UTXO", "UTXOs", "Schnorr", "Hal", "Finney", "Laszlo", "Hanyecz", "Mt", "Gox",
     "Nick", "Szabo", "Wei", "Dai", "Hashcash", "Adam", "Back", "Bit", "Gold", "money", "Times", "Script", "ECDSA",
     "hashrate", "hardware", "software", "ASIC", "ASICs", "pool", "pools", "soft", "hard", "fork", "forks", "ETF", "ETFs",
     "Core", "Cash", "Ordinals", "Runes", "sats", "BTC", "WBTC", "Silk", "Road", "bytes", "byte", "email", "BIP",
     "peer", "Cypherpunks", "David", "Chaum", "exahash", "HTLC", "XT", "bc1q", "bc1p", "gigabytes", "megabytes",
-    "secp256k1", "DigiCash", "org"
+    "secp256k1", "DigiCash", "org",
+    "Arbitrum", "One", "OP", "Mainnet", "Optimism", "Stack", "Coinbase", "zkSync", "Starknet", "Linea", "Scroll", "Plasma", "Poon", "ARB", "ZK", "STRK", "Wormhole", "Ronin", "Nomad", "Polygon", "MATIC", "POL"
   ]
 }

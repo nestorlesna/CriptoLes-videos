@@ -1,0 +1,11 @@
+assets/voice/02.wav · no se entiende: pasa
+  texto: Pasa en los rollups optimistas: lo que informan se toma por bueno, salvo que alguien demuestre lo contrario.
+  oído:  pasan los rollups optimistas, lo que informan se toma por bueno salvo que alguien demuestre lo contrario.
+
+assets/voice/06.wav · no se entiende: riesgo
+  texto: Hay puentes rápidos que te adelantan el dinero. Cobran, suman riesgo, y algunos enlaces son directamente falsos.
+  oído:  hay puentes rápidos que te adelantan el dinero, cobran, suman billesos y algunos enlaces son directamente falsos.
+
+assets/voice/07.wav · no se entiende: capas
+  texto: La semana es el precio de poder reclamar. La historia completa está en el video de capas dos, en el canal.
+  oído:  La semana es el precio de poder reclamar. La historia completa está en el video de Capas2, en el canal.

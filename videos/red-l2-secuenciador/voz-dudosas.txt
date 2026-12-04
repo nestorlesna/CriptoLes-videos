@@ -1,0 +1,7 @@
+assets/voice/04.wav · no se entiende: ya, ocurrio
+  texto: Está en su mano demorar un pedido, elegir el orden y hasta frenarse un rato. Eso ya ocurrió varias veces.
+  oído:  Está en su mano demorar un pedido, elegir el orden y hasta frenarse un rato. Eso se ha ocurrido varias veces.
+
+assets/voice/07.wav · no se entiende: capas
+  texto: Saber quién arma la fila es saber en quién confiás. Más en el video de capas dos, en el canal.
+  oído:  Saber quién arma la fila es saber en quién confías. Más en el video de Cacas2 en el canal.

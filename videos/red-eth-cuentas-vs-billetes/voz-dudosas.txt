@@ -1,0 +1,7 @@
+assets/voice/02.wav · no se entiende: kiosco
+  texto: Bitcoin guarda billetes sueltos, cada uno con su candado. Si pagás con uno grande, te vuelve el vuelto, como en un kiosco.
+  oído:  Itcoin guarda billetes sueltos, cada uno con su candado. Si pagas con uno grande, te vuelve el vuelto como en un kiosko.
+
+assets/voice/05.wav · no se entiende: privados
+  texto: Los billetes son más fáciles de revisar y algo más privados. Las cuentas son más simples de programar, con un orden estricto.
+  oído:  Los billetes son más fáciles de revisar y algo más pibados. Las cuentas son más simples de programar con un orden estricto.

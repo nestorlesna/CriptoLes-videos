@@ -1,0 +1,59 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.026,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un día de 2022, Ethereum apagó a todos sus mineros y la red siguió funcionando sin detenerse ni un minuto."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.107,
+    "score": 0.829,
+    "faltan": [
+      "anotar",
+      "bloques"
+    ],
+    "oido": "antes para notar lo que se competía gastando energía. Ahora se deja ítero en garantía y quien hace trampa lo pierde."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.629,
+    "score": 0.889,
+    "faltan": [
+      "paralelo",
+      "ensayo"
+    ],
+    "oido": "En diciembre de 2020 nació una cadena nueva que corrió en paralelos como en zazo. En septiembre de 2022 se unieron las dos."
+  },
+  {
+    "id": "04",
+    "duration_s": 4.737,
+    "score": 0.957,
+    "faltan": [],
+    "oido": "Fue como cambiar el motor de un avión en pleno vuelo, y la gente común no tuvo que hacer nada con su guitarra."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.294,
+    "score": 0.824,
+    "faltan": [],
+    "oido": "el consumo de energía cayó más del 99%. Hoy la red funciona con computadoras comunes."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.525,
+    "score": 0.909,
+    "faltan": [
+      "ganar"
+    ],
+    "oido": "Ojo con las ofertas de Anar por dejar tu ITER. Si una empresa lo guarda, confías en ella. Desconfía de rendimientos altos."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.654,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Ethereum pasó de mineros a validadores sin frenar. La historia completa está en el video largo de Ethereum en el canal."
+  }
+]

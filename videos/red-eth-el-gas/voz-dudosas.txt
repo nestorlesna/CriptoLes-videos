@@ -1,0 +1,19 @@
+assets/voice/01.wav · no se entiende: gas
+  texto: Si usaste Ethereum, viste la palabra gas. ¿Qué estás pagando, exactamente? Vamos por partes.
+  oído:  Si usaste Ethereum, viste la palabra DASH. ¿Qué estás pagando exactamente? Vamos por partes.
+
+assets/voice/02.wav · no se entiende: su, nafta
+  texto: Ethereum es una computadora que comparten miles. El gas es su nafta: cada paso de un programa consume un poco.
+  oído:  Ethereum es una computadora que comparten miles. El gas es unaftas, cada paso de un programa consume un poco.
+
+assets/voice/03.wav · no se entiende: gasta, gasta
+  texto: Un envío simple tiene pocos pasos y gasta poco gas. Un cambio de monedas tiene muchos pasos y gasta bastante más.
+  oído:  Un envío simple tiene pocos pasos y da hasta poco gas. Un cambio de monedas tiene muchos pasos y da hasta bastante más.
+
+assets/voice/04.wav · no se entiende: gas
+  texto: Además, cada unidad de gas tiene un precio, y sube cuando mucha gente quiere usar la red al mismo tiempo, como un peaje.
+  oído:  Además cada unidad de VAS tiene un precio y sube cuando mucha gente quiere usar la red al mismo tiempo como un peaje.
+
+assets/voice/06.wav · no se entiende: gas
+  texto: ¿Y por qué una operación fallida igual cobra? Porque la red trabajó hasta que falló. El gas pone un tope y evita abusos.
+  oído:  ¿Y por qué una operación fallida igual cobra? Porque la red trabajó hasta que falló. El EDAS pone un tope y evita abusos.

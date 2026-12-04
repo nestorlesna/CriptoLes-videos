@@ -1,0 +1,60 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.725,
+    "score": 0.828,
+    "faltan": [
+      "hacer",
+      "lugar"
+    ],
+    "oido": "En Ethereum entra una cantidad limitada de operaciones, como celular, con algo llamado Collab."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.002,
+    "score": 0.958,
+    "faltan": [
+      "pensa"
+    ],
+    "oido": "Tenza en un viaje largo. Si vas solo, pagas todo vos. Si viajan entre muchos, el costo se divide y cada uno paga poco."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.783,
+    "score": 0.8,
+    "faltan": [
+      "junta"
+    ],
+    "oido": "La CAPA2 recibe muchas operaciones, hace las cuentas fuera de Termi y Funta, todo en un paquete."
+  },
+  {
+    "id": "04",
+    "duration_s": 4.331,
+    "score": 0.941,
+    "faltan": [],
+    "oido": "Después manda el paquete de Ethereum que guarda los datos para revisarlos y además hace de juez."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.259,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "el costo de anotar abajo se reparte entre todos, por eso pagas mucho menos y la respuesta llega en segundos."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.026,
+    "score": 0.9,
+    "faltan": [],
+    "oido": "Ojo, no toda red conectada de Terium es un Rollup. Algunas tienen su propia seguridad. Confirma antes de mover fondos."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.981,
+    "score": 0.872,
+    "faltan": [
+      "capas"
+    ],
+    "oido": "Un Rolab trabaja afuera y anota adentro. La historia completa está en el video de Capas2, en el canal."
+  }
+]

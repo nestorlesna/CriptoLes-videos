@@ -1,0 +1,15 @@
+assets/voice/01.wav · no se entiende: hacer, lugar
+  texto: En Ethereum entra una cantidad limitada de operaciones. ¿Cómo hacer lugar? Con algo llamado rollup.
+  oído:  En Ethereum entra una cantidad limitada de operaciones, como celular, con algo llamado Collab.
+
+assets/voice/02.wav · no se entiende: pensa
+  texto: Pensá en un viaje largo. Si vas solo, pagás todo vos. Si viajan entre muchos, el costo se divide y cada uno paga poco.
+  oído:  Tenza en un viaje largo. Si vas solo, pagas todo vos. Si viajan entre muchos, el costo se divide y cada uno paga poco.
+
+assets/voice/03.wav · no se entiende: junta
+  texto: La capa 2 recibe muchas operaciones, hace las cuentas fuera de Ethereum y junta todo en un paquete.
+  oído:  La CAPA2 recibe muchas operaciones, hace las cuentas fuera de Termi y Funta, todo en un paquete.
+
+assets/voice/07.wav · no se entiende: capas
+  texto: Un rollup trabaja afuera y anota adentro. La historia completa está en el video de capas dos, en el canal.
+  oído:  Un Rolab trabaja afuera y anota adentro. La historia completa está en el video de Capas2, en el canal.

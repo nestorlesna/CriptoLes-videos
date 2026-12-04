@@ -1,0 +1,55 @@
+{
+ "01": {
+  "sha": "342987505d0f73e8a9592d76d38089f299e0091f",
+  "esperado": "Bitcoin y Ethereum guardan los saldos de dos formas muy distintas. Y esa diferencia explica muchas cosas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Bitcoin y Ethereum guardan los saldos de dos formas muy distintas. Y esa diferencia explica muchas cosas."
+ },
+ "02": {
+  "sha": "8855989c9f3cfd0cccd032f6a51af6101bdaa129",
+  "esperado": "Bitcoin guarda billetes sueltos, cada uno con su candado. Si pagás con uno grande, te vuelve el vuelto, como en un kiosco.",
+  "score": 0.909,
+  "faltan": [
+   "kiosco"
+  ],
+  "oido": "Itcoin guarda billetes sueltos, cada uno con su candado. Si pagas con uno grande, te vuelve el vuelto como en un kiosko."
+ },
+ "03": {
+  "sha": "09f9cff6e3338aa12310aa229c66ab661699b2fc",
+  "esperado": "Ethereum guarda cuentas, cada una con un número que sube y baja. Como un homebanking sin banco, y sin vuelto.",
+  "score": 0.878,
+  "faltan": [],
+  "oido": "Ethereum guarda cuentas, cada una con un número que sube y baja. ¿Cómo uno me banquin sin banco y sin vuelto?"
+ },
+ "04": {
+  "sha": "3bf8bd1aaaf596babf8c82134bffcec312fa1090",
+  "esperado": "En Ethereum, los contratos también son cuentas, con saldo y reglas propias. Por eso es tan fácil programar encima.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Ethereum, los contratos también son cuentas con saldo y reglas propias, por eso es tan fácil programar encima."
+ },
+ "05": {
+  "sha": "6bab97b6a4b7200a4df677ba27d41cf1cf5892e7",
+  "esperado": "Los billetes son más fáciles de revisar y algo más privados. Las cuentas son más simples de programar, con un orden estricto.",
+  "score": 0.955,
+  "faltan": [
+   "privados"
+  ],
+  "oido": "Los billetes son más fáciles de revisar y algo más pibados. Las cuentas son más simples de programar con un orden estricto."
+ },
+ "06": {
+  "sha": "e04c99f202fa8d75ded5b669af871371c8a579e2",
+  "esperado": "Ojo: tu misma dirección existe en varias redes parecidas. Enviar a la red equivocada puede costarte las monedas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ojo, tu misma dirección existe en varias redes parecidas. Enviar a la red equivocada puede costarte las monedas."
+ },
+ "07": {
+  "sha": "f3984dbf897afe59c6bd048a5cec99014977e803",
+  "esperado": "Billetes o cuentas: dos planillas distintas. La historia completa está en el video largo de Ethereum, en el canal.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "Billetes o cuentas, dos planillas distintas. La historia completa está en el video largo de Terim en el canal."
+ }
+}

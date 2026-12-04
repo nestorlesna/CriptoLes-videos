@@ -1,0 +1,57 @@
+{
+ "01": {
+  "sha": "19bfc4d49150422bb8e6a131e6f4c2c3e9c6c70b",
+  "esperado": "Mandás fondos a una capa dos en minutos, pero volver puede tardar una semana. ¿Por qué tanto?",
+  "score": 0.882,
+  "faltan": [],
+  "oido": "mandas fondos a una capa a 200 minutos, pero volver puede tardar una semana. ¿Por qué tanto?"
+ },
+ "02": {
+  "sha": "3ff16967e5caa7ef8f0b11ecbca84878f0e1f75e",
+  "esperado": "Pasa en los rollups optimistas: lo que informan se toma por bueno, salvo que alguien demuestre lo contrario.",
+  "score": 0.914,
+  "faltan": [
+   "pasa"
+  ],
+  "oido": "pasan los rollups optimistas, lo que informan se toma por bueno salvo que alguien demuestre lo contrario."
+ },
+ "03": {
+  "sha": "22e334368152215ad612b2317aa4c3eac7d24498",
+  "esperado": "Por eso hay una ventana de unos siete días para reclamar. Cuando termina sin reclamos, queda firme.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "Por eso hay una ventana de unos 7 días para reclamar. Cuando termina sin reclamos, queda firme."
+ },
+ "04": {
+  "sha": "847288e33f46297a9a6dd931d20506033beaa2d2",
+  "esperado": "Es parecido a una compra con plazo de devolución: hasta que no vence, la operación todavía se puede discutir.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "es parecido a una compra con plazo de devolución. Hasta que no vence, la operación todavía se puede discutir."
+ },
+ "05": {
+  "sha": "bdc946b08519def337bde9380329a7fc2f272083",
+  "esperado": "El retiro oficial tiene pasos: lo iniciás arriba, esperás el plazo y después reclamás los fondos en Ethereum.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El retiro oficial tiene pasos, lo inicias arriba, esperas el plazo y después reclamas los fondos en Ethereum."
+ },
+ "06": {
+  "sha": "d5e2cdb34499f859cd9e0e6d1686ec36af7de0c5",
+  "esperado": "Hay puentes rápidos que te adelantan el dinero. Cobran, suman riesgo, y algunos enlaces son directamente falsos.",
+  "score": 0.941,
+  "faltan": [
+   "riesgo"
+  ],
+  "oido": "hay puentes rápidos que te adelantan el dinero, cobran, suman billesos y algunos enlaces son directamente falsos."
+ },
+ "07": {
+  "sha": "f11695acf95a7e5865ae92e38fca18467b1c982b",
+  "esperado": "La semana es el precio de poder reclamar. La historia completa está en el video de capas dos, en el canal.",
+  "score": 0.927,
+  "faltan": [
+   "capas"
+  ],
+  "oido": "La semana es el precio de poder reclamar. La historia completa está en el video de Capas2, en el canal."
+ }
+}

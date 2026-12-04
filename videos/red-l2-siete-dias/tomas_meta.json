@@ -1,0 +1,57 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.899,
+    "score": 0.882,
+    "faltan": [],
+    "oido": "mandas fondos a una capa a 200 minutos, pero volver puede tardar una semana. ¿Por qué tanto?"
+  },
+  {
+    "id": "02",
+    "duration_s": 5.085,
+    "score": 0.914,
+    "faltan": [
+      "pasa"
+    ],
+    "oido": "pasan los rollups optimistas, lo que informan se toma por bueno salvo que alguien demuestre lo contrario."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.865,
+    "score": 0.941,
+    "faltan": [],
+    "oido": "Por eso hay una ventana de unos 7 días para reclamar. Cuando termina sin reclamos, queda firme."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.48,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "es parecido a una compra con plazo de devolución. Hasta que no vence, la operación todavía se puede discutir."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.526,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El retiro oficial tiene pasos, lo inicias arriba, esperas el plazo y después reclamas los fondos en Ethereum."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.712,
+    "score": 0.941,
+    "faltan": [
+      "riesgo"
+    ],
+    "oido": "hay puentes rápidos que te adelantan el dinero, cobran, suman billesos y algunos enlaces son directamente falsos."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.062,
+    "score": 0.927,
+    "faltan": [
+      "capas"
+    ],
+    "oido": "La semana es el precio de poder reclamar. La historia completa está en el video de Capas2, en el canal."
+  }
+]

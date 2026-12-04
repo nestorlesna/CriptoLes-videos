@@ -1,0 +1,61 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.923,
+    "score": 0.909,
+    "faltan": [],
+    "oido": "Puedes probar que sabes una clave sin decirla. Parece ser un truco, pero es matemática muy seria."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.538,
+    "score": 0.889,
+    "faltan": [
+      "adelante",
+      "probado"
+    ],
+    "oido": "Imagina una puerta con clave, no la decís, abrís la puerta delante mío, tapando el teclado. Quedo aprobado."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.841,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Eso busca una prueba de conocimiento cero, que te convenzas de que algo es cierto sin recibir el secreto."
+  },
+  {
+    "id": "04",
+    "duration_s": 4.888,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Las capas dos la usan así. Muchas cuentas se resumen en una prueba chica que se comprueba muy rápido."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.108,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Fabricar la prueba cuesta mucho cálculo, revisarla es barato y por eso conviene hacerlo en Ethereum."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.341,
+    "score": 0.821,
+    "faltan": [
+      "ojo",
+      "red",
+      "use",
+      "vuelve"
+    ],
+    "oido": "Ojos que una reduce, esto no la huele privada ni infalible. Muchas muestran todo y el código puede fallar."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.236,
+    "score": 0.923,
+    "faltan": [
+      "capas"
+    ],
+    "oido": "Demostrar sin mostrar ya sirve para escalar. La historia completa está en el video de Capas2, en el canal."
+  }
+]

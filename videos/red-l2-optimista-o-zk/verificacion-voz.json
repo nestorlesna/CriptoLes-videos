@@ -1,0 +1,61 @@
+{
+ "01": {
+  "sha": "73e2ce9fe6b48c788d00b4cc007fa72dbf5b628a",
+  "esperado": "Una capa dos le dice a Ethereum: estas cuentas están bien. ¿Cómo se comprueba? Hay dos caminos.",
+  "score": 0.824,
+  "faltan": [
+   "dice",
+   "caminos"
+  ],
+  "oido": "Una capa, dos le lice a Eteriu. Estas cuentas están bien. ¿Cómo se comprueba? Hay dos caminas."
+ },
+ "02": {
+  "sha": "f902f6f15694cd06e789edc74c610ba56e38932a",
+  "esperado": "En el optimista el resultado se publica y se da por bueno, salvo que en un plazo alguien venga a reclamar.",
+  "score": 0.952,
+  "faltan": [
+   "venga"
+  ],
+  "oido": "En el optimista el resultado se publica y se da por bueno, salvo que en un plazo alguien venda a reclamar."
+ },
+ "03": {
+  "sha": "b70de2d242c75be5c6f749a52cf59e9099ecf603",
+  "esperado": "Cualquiera puede revisar las cuentas. Si encuentra una trampa, la demuestra y ese resultado se rechaza.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cualquiera puede revisar las cuentas. Si encuentra una trampa, la demuestra y ese resultado se rechaza."
+ },
+ "04": {
+  "sha": "88090bb48f744a3db841bb414ac57b76670fdf02",
+  "esperado": "El otro camino hace las cuentas y entrega una demostración matemática. Ethereum la verifica y listo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El otro camino hace las cuentas y entrega una demostración matemática. Ethereum la verifica y listo."
+ },
+ "05": {
+  "sha": "2f31f6adaff1c516e9ba5e958c003985cbb64ec0",
+  "esperado": "Para vos: salir de un optimista tarda cerca de una semana. El de conocimiento cero puede confirmar antes.",
+  "score": 0.919,
+  "faltan": [],
+  "oido": "Para vos, salir de un optimista tarda cerca de una semana. El de conocimiento se lo puede confirmar antes."
+ },
+ "06": {
+  "sha": "0d2ca6eedf502dd570abc661d0fc303814d16a25",
+  "esperado": "Uno espera reclamos y el otro trae la demostración. Ninguno es mejor en todo: cambia cómo te convencen.",
+  "score": 0.865,
+  "faltan": [
+   "todo"
+  ],
+  "oido": "Uno espera, reclamos y el otro trae la demostración. Ninguno eres mejor en show, cambia a como te convencen."
+ },
+ "07": {
+  "sha": "61b17a6858d6d1357716096ef53da01d17e8e881",
+  "esperado": "Dos formas de confiar sin creer a ciegas. Mirá la historia completa en el video de capas dos, en el canal.",
+  "score": 0.85,
+  "faltan": [
+   "ciegas",
+   "capas"
+  ],
+  "oido": "Dos formas de confiar sin creer hacias. Mira la historia completa en el video de Capas2 en el canal."
+ }
+}

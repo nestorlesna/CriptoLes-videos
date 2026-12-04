@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Mandás fondos a una capa dos en minutos, pero volver puede tar dar una semana. ¿Por qué tanto?"
+    },
+    {
+      "id": "02",
+      "text": "Pasa en los rólaps optimistas: lo que infor man se toma por bueno, salvo que alguien demuestre lo contrario."
+    },
+    {
+      "id": "03",
+      "text": "Por eso hay una ventana de unos siete días para reclamar. Cuando ter mina sin reclamos, queda fir me."
+    },
+    {
+      "id": "04",
+      "text": "Es parecido a una compra con plazo de devolución: hasta que no vence, la operación todavía se puede discutir."
+    },
+    {
+      "id": "05",
+      "text": "El retiro oficial tiene pasos: lo iniciás arriba, esperás el plazo y después reclamás los fondos en Etérium."
+    },
+    {
+      "id": "06",
+      "text": "Hay puentes rápidos que te adelantan el dinero. Cobran, suman riesgo, y algunos enlaces son directamente falsos."
+    },
+    {
+      "id": "07",
+      "text": "La semana es el precio de poder reclamar. La historia completa está en el video de capas dos, en el canal."
+    }
+  ]
+}

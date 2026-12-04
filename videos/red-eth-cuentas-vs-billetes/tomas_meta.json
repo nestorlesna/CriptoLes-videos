@@ -1,0 +1,55 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.503,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Bitcoin y Ethereum guardan los saldos de dos formas muy distintas. Y esa diferencia explica muchas cosas."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.898,
+    "score": 0.909,
+    "faltan": [
+      "kiosco"
+    ],
+    "oido": "Itcoin guarda billetes sueltos, cada uno con su candado. Si pagas con uno grande, te vuelve el vuelto como en un kiosko."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.48,
+    "score": 0.878,
+    "faltan": [],
+    "oido": "Ethereum guarda cuentas, cada una con un número que sube y baja. ¿Cómo uno me banquin sin banco y sin vuelto?"
+  },
+  {
+    "id": "04",
+    "duration_s": 5.805,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En Ethereum, los contratos también son cuentas con saldo y reglas propias, por eso es tan fácil programar encima."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.968,
+    "score": 0.955,
+    "faltan": [
+      "privados"
+    ],
+    "oido": "Los billetes son más fáciles de revisar y algo más pibados. Las cuentas son más simples de programar con un orden estricto."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.55,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Ojo, tu misma dirección existe en varias redes parecidas. Enviar a la red equivocada puede costarte las monedas."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.422,
+    "score": 0.947,
+    "faltan": [],
+    "oido": "Billetes o cuentas, dos planillas distintas. La historia completa está en el video largo de Terim en el canal."
+  }
+]

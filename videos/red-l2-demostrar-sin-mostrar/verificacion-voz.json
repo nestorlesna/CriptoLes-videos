@@ -1,0 +1,61 @@
+{
+ "01": {
+  "sha": "618dfb2c4e34b7403c50e2c02e64fe02aa89d897",
+  "esperado": "¿Podés probar que sabés una clave sin decirla? Parece un truco, pero es matemática muy seria.",
+  "score": 0.909,
+  "faltan": [],
+  "oido": "Puedes probar que sabes una clave sin decirla. Parece ser un truco, pero es matemática muy seria."
+ },
+ "02": {
+  "sha": "ba95d18133b222b3d947bf5ff1a70e7d67ba3bc0",
+  "esperado": "Imaginá una puerta con clave. No la decís: abrís la puerta adelante mío, tapando el teclado. Quedó probado.",
+  "score": 0.889,
+  "faltan": [
+   "adelante",
+   "probado"
+  ],
+  "oido": "Imagina una puerta con clave, no la decís, abrís la puerta delante mío, tapando el teclado. Quedo aprobado."
+ },
+ "03": {
+  "sha": "61fdd806e53c31cd836b8cc6a45ec3bc000c42ba",
+  "esperado": "Eso busca una prueba de conocimiento cero: que te convenzas de que algo es cierto sin recibir el secreto.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Eso busca una prueba de conocimiento cero, que te convenzas de que algo es cierto sin recibir el secreto."
+ },
+ "04": {
+  "sha": "dbe56e851b6ff056d55aa39ef7144a5e511f866f",
+  "esperado": "Las capas dos la usan así: muchas cuentas se resumen en una prueba chica que se comprueba muy rápido.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las capas dos la usan así. Muchas cuentas se resumen en una prueba chica que se comprueba muy rápido."
+ },
+ "05": {
+  "sha": "5ede277aed727a418a03e9bb0b6f62a2d27ea97f",
+  "esperado": "Fabricar la prueba cuesta mucho cálculo. Revisarla es barato, y por eso conviene hacerlo en Ethereum.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Fabricar la prueba cuesta mucho cálculo, revisarla es barato y por eso conviene hacerlo en Ethereum."
+ },
+ "06": {
+  "sha": "6bc486b9b2baa51feac8f7b34a001de20b8cdb2f",
+  "esperado": "Ojo: que una red use esto no la vuelve privada ni infalible. Muchas muestran todo y el código puede fallar.",
+  "score": 0.821,
+  "faltan": [
+   "ojo",
+   "red",
+   "use",
+   "vuelve"
+  ],
+  "oido": "Ojos que una reduce, esto no la huele privada ni infalible. Muchas muestran todo y el código puede fallar."
+ },
+ "07": {
+  "sha": "d43ca3b97eece2cc80f8184943d0c714e55267e8",
+  "esperado": "Demostrar sin mostrar ya sirve para escalar. La historia completa está en el video de capas dos, en el canal.",
+  "score": 0.923,
+  "faltan": [
+   "capas"
+  ],
+  "oido": "Demostrar sin mostrar ya sirve para escalar. La historia completa está en el video de Capas2, en el canal."
+ }
+}

@@ -1,0 +1,37 @@
+TÍTULO
+¿Qué es un rollup? 🧱 La idea detrás de las capas 2 explicada fácil | Cripto desde cero
+
+DESCRIPCIÓN
+🧱 ¿QUÉ ES UN ROLLUP?
+
+Ethereum tiene poco lugar. La solución fue juntar muchas operaciones en un solo paquete.
+
+📚 EN ESTE VIDEO
+1️⃣ El problema del lugar limitado
+2️⃣ Qué hace un rollup
+3️⃣ El papel de Ethereum
+4️⃣ Por qué sale más barato
+
+💡 LA IDEA CLAVE
+Es como compartir un viaje: el costo se divide entre todos los pasajeros.
+
+📖 GLOSARIO
+• Rollup: junta operaciones y las entrega en paquetes.
+• Capa 2: red que trabaja encima de Ethereum.
+
+⚠️ OJO CON
+No todo lo que se conecta a Ethereum es una capa 2: mirá quién garantiza tus fondos.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Las capas 2 de Ethereum (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #Rollup #Capas2 #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+qué es un rollup, rollup ethereum, layer 2, escalabilidad, comisiones ethereum, capas 2 ethereum, cripto desde cero, las grandes redes

@@ -1,0 +1,37 @@
+TÍTULO
+Rollups optimistas vs ZK ⚖️ La diferencia explicada fácil | Cripto desde cero
+
+DESCRIPCIÓN
+⚖️ OPTIMISTAS CONTRA CONOCIMIENTO CERO
+
+Dos formas de convencer a Ethereum de que las cuentas están bien.
+
+📚 EN ESTE VIDEO
+1️⃣ Qué tienen en común
+2️⃣ Cómo funciona el optimista
+3️⃣ Cómo funciona el de conocimiento cero
+4️⃣ Qué cambia para vos
+
+💡 LA IDEA CLAVE
+Uno espera reclamos; el otro entrega una demostración.
+
+📖 GLOSARIO
+• Rollup optimista: supone que está bien y permite impugnar.
+• Prueba de conocimiento cero: demostración matemática.
+
+⚠️ OJO CON
+Ninguno es mejor en todo. Mirá también quién controla la red.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Las capas 2 de Ethereum (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #ZKRollup #Capas2 #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+rollup optimista, zk rollup, conocimiento cero, prueba de fraude, arbitrum starknet, capas 2 ethereum, cripto desde cero, las grandes redes

@@ -1,0 +1,23 @@
+assets/voice/01.wav · no se entiende: envia
+  texto: Hay una firma en Ethereum que no envía nada, pero puede vaciarte la billetera. Se llama aprobar.
+  oído:  Hay una firma en Ethereum que no envían nada, pero puede vaciarte la billetera. Se llama aprobar.
+
+assets/voice/02.wav · no se entiende: aprobas
+  texto: Para cambiar tokens, la aplicación necesita tu permiso para que su contrato los mueva. Aprobás y después hace el cambio.
+  oído:  Para cambiar tokens, la aplicación necesita tu permiso para que su contrato los mueva. Apueba si después hace el cambio.
+
+assets/voice/03.wav · no se entiende: ilimitado
+  texto: El permiso puede ser solo por lo que vas a usar, o ilimitado: todo, y para siempre, hasta que lo quites.
+  oído:  El permiso puede ser solo por lo que vas a usar o imitado. Todo y para siempre hasta que lo quites.
+
+assets/voice/04.wav · no se entiende: lleva
+  texto: La trampa: una página copiada te pide aprobar, pero el contrato es del estafador, y se lleva tus tokens cuando quiere.
+  oído:  La trampa. Una página copiada te pide aprobar, pero el contrato es del estafador y se suena tus tokens cuando quiere.
+
+assets/voice/05.wav · no se entiende: lee
+  texto: Tres cuidados: leé qué permiso estás dando, limitá el monto cuando se pueda, y revocá los permisos que ya no usás.
+  oído:  tres cuidados. Le de que permiso estás dando. Limita el monto cuando se pueda y revoca los permisos que ya no usas.
+
+assets/voice/06.wav · no se entiende: revocar
+  texto: Revocar es quitar un permiso que diste antes. Tu billetera o un explorador de bloques te muestran cuáles tenés activos.
+  oído:  Te vocares quitar un permiso que diste antes, tu billetera o un explorador de bloques te muestran cuales tenes activos.

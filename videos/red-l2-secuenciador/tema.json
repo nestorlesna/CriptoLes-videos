@@ -1,0 +1,167 @@
+{
+  "slug": "red-l2-secuenciador",
+  "titulo": "¿Quién ordena las operaciones en una capa 2?",
+  "nivel": "Redes",
+  "descripcion": "Hoy casi siempre un solo operador. Qué puede hacer (demorar, ordenar) y qué no debería poder.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Capas 2.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Quién ordena las operaciones en una capa 2? 🚦 El secuenciador | Cripto desde cero",
+    "descripcion": "🚦 EL SECUENCIADOR\n\nEn una capa 2 alguien arma la fila de operaciones. Hoy casi siempre es uno solo.\n\n📚 EN ESTE VIDEO\n1️⃣ Qué es el secuenciador\n2️⃣ Qué puede hacer\n3️⃣ Qué no debería poder\n4️⃣ La salida de emergencia\n\n💡 LA IDEA CLAVE\nQuien arma la fila tiene poder sobre el orden, pero no sobre tu firma.\n\n📖 GLOSARIO\n• Secuenciador: quien ordena las operaciones.\n• Etapas: miden cuánto depende una capa 2 de su equipo.\n\n⚠️ OJO CON\nSi una red frena, desconfiá de quien te ofrezca ayuda por privado.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #Secuenciador #Capas2 #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "secuenciador",
+      "sequencer",
+      "centralización",
+      "capa 2 segura",
+      "etapas rollup",
+      "capas 2 ethereum",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Quién arma",
+        "la fila?"
+      ],
+      "sub": "El secuenciador",
+      "icono": "grupo",
+      "orbita": [
+        "computadora",
+        "bloque",
+        "reloj",
+        "candado"
+      ],
+      "vo": "Cuando operás en una capa dos, alguien decide qué va primero. Se llama secuenciador."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Su",
+        "trabajo"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Mandás tu pedido",
+          "cue": "tu pedido"
+        },
+        {
+          "icono": "computadora",
+          "label": "Lo ordena",
+          "cue": "lo ordena"
+        },
+        {
+          "icono": "cadena",
+          "label": "Lo manda abajo",
+          "cue": "a Ethereum"
+        }
+      ],
+      "vo": "Recibe tu pedido, lo ordena, te contesta en segundos y después manda todo el paquete a Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "badge": "HOY",
+      "head": [
+        "Casi siempre",
+        "uno solo"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Lo maneja el equipo",
+          "cue": "equipo"
+        },
+        {
+          "text": "Un punto de control",
+          "cue": "control"
+        }
+      ],
+      "vo": "Hoy, en casi todas, es uno solo y lo maneja el equipo. Es rápido, pero es un punto de control."
+    },
+    {
+      "kind": "claves",
+      "badge": "SÍ PUEDE",
+      "head": [
+        "Lo que está",
+        "en su mano"
+      ],
+      "items": [
+        {
+          "text": "Demorarte",
+          "cue": "demorar"
+        },
+        {
+          "text": "Elegir el orden",
+          "cue": "el orden"
+        },
+        {
+          "text": "Dejar de funcionar",
+          "cue": "frenarse"
+        }
+      ],
+      "vo": "Está en su mano demorar un pedido, elegir el orden y hasta frenarse un rato. Eso ya ocurrió varias veces."
+    },
+    {
+      "kind": "claves",
+      "badge": "NO DEBERÍA",
+      "head": [
+        "Lo que no",
+        "puede hacer"
+      ],
+      "items": [
+        {
+          "text": "Firmar por vos",
+          "cue": "firmar"
+        },
+        {
+          "text": "Inventar saldos",
+          "cue": "inventar"
+        }
+      ],
+      "vo": "No puede firmar por vos. Y si intenta inventar saldos, el contrato de Ethereum tiene que rechazarlo."
+    },
+    {
+      "kind": "concepto",
+      "badge": "SALIDA",
+      "head": [
+        "La puerta",
+        "de emergencia"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Pedido directo por Ethereum",
+          "cue": "directo"
+        },
+        {
+          "text": "Más lento y más caro",
+          "cue": "lento"
+        }
+      ],
+      "vo": "En varias redes podés mandar tu pedido directo por Ethereum si te ignora. Es más lento y más caro."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Uno ordena la fila",
+        "Puede demorarte",
+        "No firma por vos"
+      ],
+      "proximo": "Las capas 2 de Ethereum (video completo)",
+      "vo": "Saber quién arma la fila es saber en quién confiás. Más en el video de capas dos, en el canal."
+    }
+  ]
+}

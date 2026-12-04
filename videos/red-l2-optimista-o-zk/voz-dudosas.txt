@@ -1,0 +1,15 @@
+assets/voice/01.wav · no se entiende: dice, caminos
+  texto: Una capa dos le dice a Ethereum: estas cuentas están bien. ¿Cómo se comprueba? Hay dos caminos.
+  oído:  Una capa, dos le lice a Eteriu. Estas cuentas están bien. ¿Cómo se comprueba? Hay dos caminas.
+
+assets/voice/02.wav · no se entiende: venga
+  texto: En el optimista el resultado se publica y se da por bueno, salvo que en un plazo alguien venga a reclamar.
+  oído:  En el optimista el resultado se publica y se da por bueno, salvo que en un plazo alguien venda a reclamar.
+
+assets/voice/06.wav · no se entiende: todo
+  texto: Uno espera reclamos y el otro trae la demostración. Ninguno es mejor en todo: cambia cómo te convencen.
+  oído:  Uno espera, reclamos y el otro trae la demostración. Ninguno eres mejor en show, cambia a como te convencen.
+
+assets/voice/07.wav · no se entiende: ciegas, capas
+  texto: Dos formas de confiar sin creer a ciegas. Mirá la historia completa en el video de capas dos, en el canal.
+  oído:  Dos formas de confiar sin creer hacias. Mira la historia completa en el video de Capas2 en el canal.

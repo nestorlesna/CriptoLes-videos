@@ -1,0 +1,56 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.04,
+    "score": 0.929,
+    "faltan": [],
+    "oido": "Cuando operas en una capa 2, alguien decide que va primero. Se llama secuenciador."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.609,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Recibe tu pedido, lo ordena, te contesta en segundos y después manda todo el paquete a Ethereum."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.853,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Hoy, en casi todas, es uno solo y lo maneja el equipo. Es rápido, pero es un punto de control."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.526,
+    "score": 0.878,
+    "faltan": [
+      "ya",
+      "ocurrio"
+    ],
+    "oido": "Está en su mano demorar un pedido, elegir el orden y hasta frenarse un rato. Eso se ha ocurrido varias veces."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.05,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "no puede firmar por vos. Y si intenta inventar saldos, el contrato de Ethereum tiene que rechazarlo."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.702,
+    "score": 0.947,
+    "faltan": [],
+    "oido": "En varias redes puedes mandar tu pedido directo por Ethereum si te ignora. Es más lento y más caro."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.516,
+    "score": 0.923,
+    "faltan": [
+      "capas"
+    ],
+    "oido": "Saber quién arma la fila es saber en quién confías. Más en el video de Cacas2 en el canal."
+  }
+]

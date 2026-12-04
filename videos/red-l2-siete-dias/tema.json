@@ -1,0 +1,162 @@
+{
+  "slug": "red-l2-siete-dias",
+  "titulo": "¿Por qué tarda 7 días retirar?",
+  "nivel": "Redes",
+  "descripcion": "La ventana de impugnación explicada: el tiempo que tiene cualquiera para demostrar un fraude.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Capas 2.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Por qué tarda 7 días retirar de una capa 2? ⏳ La ventana de impugnación | Cripto desde cero",
+    "descripcion": "⏳ ¿POR QUÉ TARDA 7 DÍAS RETIRAR?\n\nDepositar es rápido, pero salir de un rollup optimista puede tardar una semana.\n\n📚 EN ESTE VIDEO\n1️⃣ Qué pasa al retirar\n2️⃣ La ventana de impugnación\n3️⃣ Los puentes rápidos\n4️⃣ Los riesgos\n\n💡 LA IDEA CLAVE\nEl plazo es el tiempo para que alguien detecte una trampa antes de que sea definitiva.\n\n📖 GLOSARIO\n• Ventana de impugnación: plazo para reclamar.\n• Puente: pasa fondos de una red a otra.\n\n⚠️ OJO CON\nCuidado con puentes que te ofrece un desconocido: pueden vaciarte la billetera.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #Puentes #Capas2 #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "retirar de capa 2",
+      "7 días arbitrum",
+      "ventana de impugnación",
+      "puente cripto",
+      "rollup optimista",
+      "capas 2 ethereum",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Por qué",
+        "7 días?"
+      ],
+      "sub": "Retirar de una capa 2",
+      "icono": "reloj",
+      "orbita": [
+        "billetera",
+        "cadena",
+        "lupa",
+        "moneda"
+      ],
+      "vo": "Mandás fondos a una capa dos en minutos, pero volver puede tardar una semana. ¿Por qué tanto?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "ANTES QUE NADA",
+      "head": [
+        "Confiar",
+        "y esperar"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Rollup optimista",
+          "cue": "optimista"
+        },
+        {
+          "text": "Se supone que está bien",
+          "cue": "por bueno"
+        }
+      ],
+      "vo": "Pasa en los rollups optimistas: lo que informan se toma por bueno, salvo que alguien demuestre lo contrario."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La ventana",
+        "de reclamo"
+      ],
+      "nodos": [
+        {
+          "icono": "bloque",
+          "label": "Se informa",
+          "cue": "ventana"
+        },
+        {
+          "icono": "reloj",
+          "label": "Unos 7 días",
+          "cue": "siete días"
+        },
+        {
+          "icono": "check",
+          "label": "Queda firme",
+          "cue": "firme"
+        }
+      ],
+      "vo": "Por eso hay una ventana de unos siete días para reclamar. Cuando termina sin reclamos, queda firme."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "reclamo"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "etiqueta",
+        "label": "Un cambio en la tienda"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "reloj",
+        "label": "Plazo para quejarte",
+        "cue": "plazo"
+      },
+      "nota": "Primero el **plazo**, después lo definitivo.",
+      "vo": "Es parecido a una compra con plazo de devolución: hasta que no vence, la operación todavía se puede discutir."
+    },
+    {
+      "kind": "claves",
+      "badge": "EL RETIRO OFICIAL",
+      "head": [
+        "Paso a",
+        "paso"
+      ],
+      "items": [
+        {
+          "text": "Iniciás en la capa 2",
+          "cue": "iniciás"
+        },
+        {
+          "text": "Esperás el plazo",
+          "cue": "esperás"
+        },
+        {
+          "text": "Reclamás en Ethereum",
+          "cue": "reclamás"
+        }
+      ],
+      "vo": "El retiro oficial tiene pasos: lo iniciás arriba, esperás el plazo y después reclamás los fondos en Ethereum."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "¿Y los",
+        "atajos?"
+      ],
+      "titulo": "Puentes rápidos de terceros",
+      "items": [
+        "Te adelantan el dinero",
+        "Cobran y suman riesgo"
+      ],
+      "consejo": "Usá solo enlaces **que vos verificaste**.",
+      "vo": "Hay puentes rápidos que te adelantan el dinero. Cobran, suman riesgo, y algunos enlaces son directamente falsos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Plazo para reclamar",
+        "Salir tiene pasos",
+        "Atajos: con cuidado"
+      ],
+      "proximo": "Las capas 2 de Ethereum (video completo)",
+      "vo": "La semana es el precio de poder reclamar. La historia completa está en el video de capas dos, en el canal."
+    }
+  ]
+}

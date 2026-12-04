@@ -1,0 +1,11 @@
+assets/voice/02.wav · no se entiende: anotar, bloques
+  texto: Antes, para anotar bloques se competía gastando energía. Ahora se deja ether en garantía, y quien hace trampa lo pierde.
+  oído:  antes para notar lo que se competía gastando energía. Ahora se deja ítero en garantía y quien hace trampa lo pierde.
+
+assets/voice/03.wav · no se entiende: paralelo, ensayo
+  texto: En diciembre de 2020 nació una cadena nueva que corrió en paralelo, como ensayo. En septiembre de 2022 se unieron las dos.
+  oído:  En diciembre de 2020 nació una cadena nueva que corrió en paralelos como en zazo. En septiembre de 2022 se unieron las dos.
+
+assets/voice/06.wav · no se entiende: ganar
+  texto: Ojo con las ofertas de ganar por dejar tu ether: si una empresa lo guarda, confiás en ella. Desconfiá de rendimientos altos.
+  oído:  Ojo con las ofertas de Anar por dejar tu ITER. Si una empresa lo guarda, confías en ella. Desconfía de rendimientos altos.

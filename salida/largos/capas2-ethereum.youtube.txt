@@ -1,0 +1,46 @@
+TÍTULO
+Capas 2 de Ethereum explicadas: rollups, comisiones, puentes y riesgos | Cripto desde cero
+
+DESCRIPCIÓN
+🧱 LAS CAPAS 2 DE ETHEREUM — Por qué existen, cómo funcionan los rollups y qué riesgos tienen.
+
+Tercera entrega de la serie sobre las grandes redes. Con ejemplos cotidianos: rollups optimistas y de conocimiento cero, el secuenciador, los puentes y el retiro de una semana.
+
+⏱️ CAPÍTULOS
+00:00 Introducción
+00:42 El problema: lugar caro
+02:03 Lo que se intentó antes
+02:52 La idea del rollup
+04:31 Rollups optimistas
+05:55 Conocimiento cero
+07:18 El secuenciador
+08:42 Puentes y retiros
+10:27 El cambio que las abarató
+11:33 Monedas importantes
+12:19 Mitos y verdades
+13:24 Ventajas y desventajas
+14:28 Lo que aprendiste
+
+📖 GLOSARIO
+• Capa 2: una red que procesa operaciones afuera de Ethereum y deja los datos adentro.
+• Rollup: un tipo de capa 2 que junta muchas operaciones y las entrega en paquetes.
+• Secuenciador: quien ordena las operaciones de una capa 2.
+• Puente: el mecanismo para pasar fondos de una red a otra.
+• Prueba de conocimiento cero: una demostración matemática de que las cuentas están bien.
+
+⚠️ OJO CON
+Antes de enviar, revisá en qué red está la dirección de destino. Desconfiá de puentes que llegan por un mensaje privado y nunca compartas tu frase semilla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+🎓 SIGUIENTE VIDEO: Polygon: de MATIC a POL
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #Capas2 #Rollups #CriptoDesdeCero #Criptomonedas
+
+TAGS
+capas 2 ethereum, layer 2, qué es un rollup, rollups optimistas, zk rollups, arbitrum, optimism, base, starknet, ethereum, criptomonedas en español, cripto desde cero

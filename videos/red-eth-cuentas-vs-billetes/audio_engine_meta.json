@@ -6,7 +6,7 @@
     {
       "id": "01",
       "path": "assets/voice/01.wav",
-      "duration_s": 5.352,
+      "duration_s": 5.503,
       "words": []
     },
     {
@@ -24,7 +24,7 @@
     {
       "id": "04",
       "path": "assets/voice/04.wav",
-      "duration_s": 5.944,
+      "duration_s": 5.805,
       "words": []
     },
     {
@@ -47,5 +47,5 @@
     }
   ],
   "sfx": [],
-  "total_duration_s": 39.614
+  "total_duration_s": 39.626
 }

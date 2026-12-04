@@ -1,0 +1,37 @@
+TÍTULO
+¿Por qué tarda 7 días retirar de una capa 2? ⏳ La ventana de impugnación | Cripto desde cero
+
+DESCRIPCIÓN
+⏳ ¿POR QUÉ TARDA 7 DÍAS RETIRAR?
+
+Depositar es rápido, pero salir de un rollup optimista puede tardar una semana.
+
+📚 EN ESTE VIDEO
+1️⃣ Qué pasa al retirar
+2️⃣ La ventana de impugnación
+3️⃣ Los puentes rápidos
+4️⃣ Los riesgos
+
+💡 LA IDEA CLAVE
+El plazo es el tiempo para que alguien detecte una trampa antes de que sea definitiva.
+
+📖 GLOSARIO
+• Ventana de impugnación: plazo para reclamar.
+• Puente: pasa fondos de una red a otra.
+
+⚠️ OJO CON
+Cuidado con puentes que te ofrece un desconocido: pueden vaciarte la billetera.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Las capas 2 de Ethereum (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #Puentes #Capas2 #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+retirar de capa 2, 7 días arbitrum, ventana de impugnación, puente cripto, rollup optimista, capas 2 ethereum, cripto desde cero, las grandes redes

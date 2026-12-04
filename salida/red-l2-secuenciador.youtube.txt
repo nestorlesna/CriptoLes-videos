@@ -1,0 +1,37 @@
+TÍTULO
+¿Quién ordena las operaciones en una capa 2? 🚦 El secuenciador | Cripto desde cero
+
+DESCRIPCIÓN
+🚦 EL SECUENCIADOR
+
+En una capa 2 alguien arma la fila de operaciones. Hoy casi siempre es uno solo.
+
+📚 EN ESTE VIDEO
+1️⃣ Qué es el secuenciador
+2️⃣ Qué puede hacer
+3️⃣ Qué no debería poder
+4️⃣ La salida de emergencia
+
+💡 LA IDEA CLAVE
+Quien arma la fila tiene poder sobre el orden, pero no sobre tu firma.
+
+📖 GLOSARIO
+• Secuenciador: quien ordena las operaciones.
+• Etapas: miden cuánto depende una capa 2 de su equipo.
+
+⚠️ OJO CON
+Si una red frena, desconfiá de quien te ofrezca ayuda por privado.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Las capas 2 de Ethereum (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #Secuenciador #Capas2 #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+secuenciador, sequencer, centralización, capa 2 segura, etapas rollup, capas 2 ethereum, cripto desde cero, las grandes redes

@@ -1,0 +1,63 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.702,
+    "score": 0.941,
+    "faltan": [
+      "envia"
+    ],
+    "oido": "Hay una firma en Ethereum que no envían nada, pero puede vaciarte la billetera. Se llama aprobar."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.968,
+    "score": 0.9,
+    "faltan": [
+      "aprobas"
+    ],
+    "oido": "Para cambiar tokens, la aplicación necesita tu permiso para que su contrato los mueva. Apueba si después hace el cambio."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.387,
+    "score": 0.952,
+    "faltan": [
+      "ilimitado"
+    ],
+    "oido": "El permiso puede ser solo por lo que vas a usar o imitado. Todo y para siempre hasta que lo quites."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.77,
+    "score": 0.952,
+    "faltan": [
+      "lleva"
+    ],
+    "oido": "La trampa. Una página copiada te pide aprobar, pero el contrato es del estafador y se suena tus tokens cuando quiere."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.956,
+    "score": 0.93,
+    "faltan": [
+      "lee"
+    ],
+    "oido": "tres cuidados. Le de que permiso estás dando. Limita el monto cuando se pueda y revoca los permisos que ya no usas."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.002,
+    "score": 0.9,
+    "faltan": [
+      "revocar"
+    ],
+    "oido": "Te vocares quitar un permiso que diste antes, tu billetera o un explorador de bloques te muestran cuales tenes activos."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.468,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Firmar con cuidado es parte de usar Ethereum, la historia completa está en el video largo de Ethereum en el canal."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Una capa dos le dice a Etérium: estas cuentas están bien. ¿Cómo se comprueba? Hay dos caminos."
+    },
+    {
+      "id": "02",
+      "text": "En el optimista el resultado se publica y se da por bueno, salvo que en un plazo alguien venga a reclamar."
+    },
+    {
+      "id": "03",
+      "text": "Cualquiera puede revisar las cuentas. Si encuentra una trampa, la demuestra y ese resultado se rechaza."
+    },
+    {
+      "id": "04",
+      "text": "El otro camino hace las cuentas y entrega una demostración matemática. Etérium la verifica y listo."
+    },
+    {
+      "id": "05",
+      "text": "Para vos: salir de un optimista tar da cer ca de una semana. El de conocimiento cero puede confir mar antes."
+    },
+    {
+      "id": "06",
+      "text": "Uno espera reclamos y el otro trae la demostración. Ninguno es mejor en todo: cambia cómo te convencen."
+    },
+    {
+      "id": "07",
+      "text": "Dos for mas de confiar sin creer a ciegas. Mirá la historia completa en el video de capas dos, en el canal."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.644,
+    "score": 0.824,
+    "faltan": [
+      "dice",
+      "caminos"
+    ],
+    "oido": "Una capa, dos le lice a Eteriu. Estas cuentas están bien. ¿Cómo se comprueba? Hay dos caminas."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.737,
+    "score": 0.952,
+    "faltan": [
+      "venga"
+    ],
+    "oido": "En el optimista el resultado se publica y se da por bueno, salvo que en un plazo alguien venda a reclamar."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.248,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cualquiera puede revisar las cuentas. Si encuentra una trampa, la demuestra y ese resultado se rechaza."
+  },
+  {
+    "id": "04",
+    "duration_s": 4.934,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El otro camino hace las cuentas y entrega una demostración matemática. Ethereum la verifica y listo."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.55,
+    "score": 0.919,
+    "faltan": [],
+    "oido": "Para vos, salir de un optimista tarda cerca de una semana. El de conocimiento se lo puede confirmar antes."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.132,
+    "score": 0.865,
+    "faltan": [
+      "todo"
+    ],
+    "oido": "Uno espera, reclamos y el otro trae la demostración. Ninguno eres mejor en show, cambia a como te convencen."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.248,
+    "score": 0.85,
+    "faltan": [
+      "ciegas",
+      "capas"
+    ],
+    "oido": "Dos formas de confiar sin creer hacias. Mira la historia completa en el video de Capas2 en el canal."
+  }
+]

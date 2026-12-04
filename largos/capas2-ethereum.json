@@ -1,0 +1,1316 @@
+{
+ "slug": "capas2-ethereum",
+ "titulo": "Las capas 2 de Ethereum: cómo escala la red",
+ "red": "Capas 2",
+ "color": "#28A0F0",
+ "revisado": false,
+ "musicVolume": 0.09,
+ "proximo": "Polygon: de MATIC a POL",
+ "miniatura": {
+  "ticker": "L2",
+  "titulo": [
+   "Las capas 2",
+   "**de Ethereum**"
+  ],
+  "sello": "Cómo escala"
+ },
+ "youtube": {
+  "titulo": "Capas 2 de Ethereum explicadas: rollups, comisiones, puentes y riesgos | Cripto desde cero",
+  "descripcion": "🧱 LAS CAPAS 2 DE ETHEREUM — Por qué existen, cómo funcionan los rollups y qué riesgos tienen.\n\nTercera entrega de la serie sobre las grandes redes. Con ejemplos cotidianos: rollups optimistas y de conocimiento cero, el secuenciador, los puentes y el retiro de una semana.\n\n⏱️ CAPÍTULOS\n{{CAPITULOS}}\n\n📖 GLOSARIO\n• Capa 2: una red que procesa operaciones afuera de Ethereum y deja los datos adentro.\n• Rollup: un tipo de capa 2 que junta muchas operaciones y las entrega en paquetes.\n• Secuenciador: quien ordena las operaciones de una capa 2.\n• Puente: el mecanismo para pasar fondos de una red a otra.\n• Prueba de conocimiento cero: una demostración matemática de que las cuentas están bien.\n\n⚠️ OJO CON\nAntes de enviar, revisá en qué red está la dirección de destino. Desconfiá de puentes que llegan por un mensaje privado y nunca compartas tu frase semilla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\n🎓 SIGUIENTE VIDEO: {{SIGUIENTE}}\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Ethereum #Capas2 #Rollups #CriptoDesdeCero #Criptomonedas",
+  "tags": [
+   "capas 2 ethereum",
+   "layer 2",
+   "qué es un rollup",
+   "rollups optimistas",
+   "zk rollups",
+   "arbitrum",
+   "optimism",
+   "base",
+   "starknet",
+   "ethereum",
+   "criptomonedas en español",
+   "cripto desde cero"
+  ]
+ },
+ "capitulos": [
+  {
+   "titulo": "Introducción",
+   "portada": {
+    "kicker": "LAS GRANDES REDES · 3",
+    "titulo": [
+     "Las capas 2",
+     "**de Ethereum**"
+    ],
+    "sub": "Cómo escala una red sin hacerse más grande",
+    "ticker": "L2",
+    "vo": "En los dos videos de Ethereum vimos una computadora que comparten miles de personas y que nadie puede apagar. Esa computadora tiene un problema: entra poco. Cuando mucha gente quiere usarla al mismo tiempo, las comisiones suben. La respuesta fue curiosa. Ethereum decidió que otros hagan buena parte del trabajo, y que ella se dedique sobre todo a controlar. A esos otros se los llama capas 2."
+   },
+   "escenas": [
+    {
+     "kind": "ideas",
+     "head": "Una autopista de un solo carril",
+     "icono": "pregunta",
+     "items": [
+      {
+       "text": "¿Por qué no hacer la red más grande?",
+       "cue": "más grande"
+      },
+      {
+       "text": "¿Cómo se trabaja afuera sin perder seguridad?",
+       "cue": "sin perder seguridad"
+      },
+      {
+       "text": "¿Qué riesgos aparecen?",
+       "cue": "qué riesgos"
+      }
+     ],
+     "vo": "Imaginá una autopista de un solo carril por la que quiere pasar todo el país. En este video vamos a responder tres preguntas. Por qué no se hizo simplemente una red más grande. Cómo se puede trabajar afuera de Ethereum sin perder seguridad. Y qué riesgos aparecen cuando usás una de estas capas. Como siempre, sin precios y sin consejos de compra o venta."
+    }
+   ]
+  },
+  {
+   "titulo": "El problema: lugar caro",
+   "sub": "Cada bloque tiene un espacio limitado",
+   "icono": "bloque",
+   "vo": "Capítulo dos. El problema del lugar caro.",
+   "escenas": [
+    {
+     "kind": "analogia",
+     "head": "Un colectivo con pocos asientos",
+     "a": {
+      "icono": "bloque",
+      "label": "Un bloque",
+      "detalle": "Entra una cantidad limitada de trabajo",
+      "cue": "cada bloque"
+     },
+     "simbolo": "=",
+     "b": {
+      "icono": "grupo",
+      "label": "Un colectivo lleno",
+      "detalle": "Sube primero quien ofrece más",
+      "cue": "colectivo"
+     },
+     "nota": {
+      "text": "Cuando hay cola, la comisión funciona como una **subasta**.",
+      "cue": "subasta"
+     },
+     "vo": "Cada bloque de Ethereum admite una cantidad limitada de trabajo. Pensá en un colectivo con pocos asientos que pasa cada doce segundos. Si hay lugar, subir es barato. Si hay una cola larga, entra primero quien ofrece pagar más. Así la comisión termina funcionando como una subasta, y en los momentos de furor hubo operaciones que costaron decenas de dólares."
+    },
+    {
+     "kind": "comparacion",
+     "head": "¿Y si hacemos el colectivo más grande?",
+     "cols": [
+      {
+       "titulo": "Se gana",
+       "icono": "check",
+       "items": [
+        {
+         "text": "Más operaciones por bloque",
+         "cue": "más operaciones"
+        },
+        {
+         "text": "Comisiones más bajas por un tiempo",
+         "cue": "comisiones más bajas"
+        }
+       ]
+      },
+      {
+       "titulo": "Se pierde",
+       "icono": "cruz",
+       "items": [
+        {
+         "text": "Hace falta una computadora más cara para revisar",
+         "cue": "computadora más cara"
+        },
+        {
+         "text": "Menos gente controla la red",
+         "cue": "menos gente"
+        }
+       ]
+      }
+     ],
+     "vo": "La solución obvia es agrandar los bloques. Se ganan más operaciones y comisiones más bajas, al menos por un tiempo. Pero cada persona que controla la red tiene que revisar todo ese trabajo. Si hace falta una computadora más cara, menos gente puede hacerlo, y la red queda en manos de unos pocos. Ethereum fue subiendo el límite de a poco, pero eso solo no alcanza."
+    },
+    {
+     "kind": "ideas",
+     "head": "El trilema, otra vez",
+     "icono": "balanza",
+     "items": [
+      {
+       "text": "**Seguridad:** que sea muy difícil hacer trampa",
+       "cue": "seguridad"
+      },
+      {
+       "text": "**Descentralización:** que cualquiera pueda controlar",
+       "cue": "descentralización"
+      },
+      {
+       "text": "**Capacidad:** que entren muchas operaciones",
+       "cue": "capacidad"
+      }
+     ],
+     "vo": "Esto tiene nombre: el trilema, que ya vimos en un video corto del canal. Es difícil conseguir a la vez seguridad, descentralización y capacidad. Si empujás mucho una, suele sufrir otra. La apuesta de Ethereum fue repartir el trabajo en pisos. La base cuida la seguridad y la descentralización, y los pisos de arriba se ocupan de la capacidad."
+    },
+    {
+     "kind": "flujo",
+     "head": "El caso de Ana",
+     "nodos": [
+      {
+       "icono": "persona",
+       "label": "Ana",
+       "cue": "Ana quiere",
+       "detalle": "Quiere mandar poca plata"
+      },
+      {
+       "icono": "etiqueta",
+       "label": "La comisión",
+       "cue": "la comisión",
+       "detalle": "No depende del monto"
+      },
+      {
+       "icono": "cruz",
+       "label": "No le conviene",
+       "cue": "no le conviene"
+      }
+     ],
+     "nota": {
+      "text": "La comisión depende del **trabajo y la demanda**, no de cuánto mandás.",
+      "cue": "del trabajo"
+     },
+     "vo": "Pongamos un ejemplo que nos va a acompañar. Ana quiere mandarle a un amigo el equivalente a unos pocos dólares. En un momento de mucha demanda, la comisión puede ser tan alta como lo que manda, o más. Y eso pasa porque no depende del monto: depende del trabajo que pide la operación y de cuánta gente está esperando. Para pagos chicos, así no le conviene."
+    }
+   ]
+  },
+  {
+   "titulo": "Lo que se intentó antes",
+   "sub": "Canales, Plasma y cadenas laterales",
+   "icono": "libro",
+   "vo": "Capítulo tres. Lo que se intentó antes.",
+   "escenas": [
+    {
+     "kind": "comparacion",
+     "head": "Tres caminos anteriores",
+     "cols": [
+      {
+       "titulo": "Canales",
+       "icono": "intercambio",
+       "items": [
+        {
+         "text": "Dos partes anotan entre ellas",
+         "cue": "los canales"
+        },
+        {
+         "text": "Sirven para pagos repetidos",
+         "cue": "pagos repetidos"
+        }
+       ]
+      },
+      {
+       "titulo": "Plasma",
+       "icono": "cadena",
+       "items": [
+        {
+         "text": "Cadenas hijas que informan a la principal",
+         "cue": "cadenas hijas"
+        },
+        {
+         "text": "Retirar era complicado",
+         "cue": "complicado"
+        }
+       ]
+      },
+      {
+       "titulo": "Laterales",
+       "icono": "red",
+       "items": [
+        {
+         "text": "Otra cadena, con sus validadores",
+         "cue": "cadenas laterales"
+        },
+        {
+         "text": "La seguridad es propia",
+         "cue": "su propia seguridad"
+        }
+       ]
+      }
+     ],
+     "vo": "Antes de llegar a la idea actual se probaron otros caminos. Primero, los canales, parecidos a la red Lightning de Bitcoin: dos partes anotan sus cuentas entre ellas y solo registran el principio y el final. Sirven para pagos repetidos, no para cualquier programa. Después apareció Plasma, con cadenas hijas que mandaban resúmenes, pero retirar los fondos era complicado. Y están las cadenas laterales, que tienen su propia seguridad."
+    },
+    {
+     "kind": "linea",
+     "head": "De Plasma a los rollups",
+     "eventos": [
+      {
+       "fecha": "2017",
+       "titulo": "Plasma",
+       "detalle": "Propuesta de Joseph Poon y Vitalik Buterin",
+       "cue": "agosto de 2017"
+      },
+      {
+       "fecha": "2018",
+       "titulo": "Primeras versiones",
+       "detalle": "Aparecen los límites",
+       "cue": "en 2018"
+      },
+      {
+       "fecha": "2021",
+       "titulo": "Rollups en marcha",
+       "detalle": "Arbitrum, OP",
+       "cue": "en 2021"
+      }
+     ],
+     "vo": "La propuesta de Plasma se publicó en agosto de 2017, firmada por Joseph Poon y Vitalik Buterin. Generó mucho entusiasmo. Ya en 2018 salían las primeras versiones concretas, y con ellas los límites: no se sabía bien cómo garantizar que los datos estuvieran disponibles para todos. De ese tropiezo salió la idea de los rollups, que en 2021 empezaron a funcionar para el público."
+    }
+   ]
+  },
+  {
+   "titulo": "La idea del rollup",
+   "sub": "Trabajar afuera, dejar los datos adentro",
+   "icono": "bloques",
+   "vo": "Capítulo cuatro. La idea del rollup.",
+   "escenas": [
+    {
+     "kind": "analogia",
+     "head": "El examen resuelto en casa",
+     "a": {
+      "icono": "persona",
+      "label": "El alumno",
+      "detalle": "Resuelve el examen afuera del aula",
+      "cue": "un alumno"
+     },
+     "simbolo": "→",
+     "b": {
+      "icono": "libro",
+      "label": "La hoja entregada",
+      "detalle": "Con todas las cuentas a la vista",
+      "cue": "la hoja"
+     },
+     "nota": {
+      "text": "Cualquiera puede **rehacer las cuentas** y comprobarlas.",
+      "cue": "rehacer las cuentas"
+     },
+     "vo": "Pensá en un alumno que resuelve el examen en su casa y después entrega la hoja con todas las cuentas escritas. El trabajo pesado se hizo afuera, pero la prueba quedó adentro. Si alguien duda, puede rehacer las cuentas y comprobar el resultado. Eso es un rollup: ejecuta las operaciones afuera de Ethereum y publica adentro los datos necesarios para controlarlas."
+    },
+    {
+     "kind": "flujo",
+     "head": "Muchas operaciones, un solo paquete",
+     "nodos": [
+      {
+       "icono": "grupo",
+       "label": "Mucha gente opera",
+       "detalle": "En la capa 2",
+       "cue": "miles de operaciones"
+      },
+      {
+       "icono": "bloque",
+       "label": "Se juntan",
+       "detalle": "En un paquete",
+       "cue": "un paquete"
+      },
+      {
+       "icono": "cadena",
+       "label": "Van a Ethereum",
+       "detalle": "Datos y resultado",
+       "cue": "lo anota en Ethereum"
+      }
+     ],
+     "nota": {
+      "text": "El costo de la capa de abajo **se reparte** entre todos.",
+      "cue": "se reparte"
+     },
+     "vo": "El nombre rollup viene de enrollar, de juntar muchas cosas en una. La capa 2 recibe miles de operaciones, las procesa, arma un paquete comprimido y lo anota en Ethereum junto con el resultado. Usar el lugar de abajo cuesta, pero ese costo se reparte entre todas las operaciones del paquete. Por eso cada una paga mucho menos."
+    },
+    {
+     "kind": "flujo",
+     "head": "Ana, ahora en una capa 2",
+     "nodos": [
+      {
+       "icono": "celular",
+       "label": "Firma el envío",
+       "cue": "firma",
+       "detalle": "Con su misma billetera"
+      },
+      {
+       "icono": "servidor",
+       "label": "Respuesta rápida",
+       "cue": "en segundos"
+      },
+      {
+       "icono": "bloque",
+       "label": "Va en un paquete",
+       "cue": "junto con muchas"
+      },
+      {
+       "icono": "cadena",
+       "label": "Queda en Ethereum",
+       "cue": "queda anotado"
+      }
+     ],
+     "vo": "Volvamos a Ana. Ahora ella y su amigo usan una capa 2. Ana firma el envío con la misma clase de billetera que usa en Ethereum. En segundos ve que su operación fue aceptada. Más tarde, esa operación viaja junto con muchas otras dentro de un paquete, y queda anotado en Ethereum. Ana paga una fracción, porque comparte el costo del viaje con todos los demás pasajeros."
+    },
+    {
+     "kind": "ideas",
+     "head": "Qué paga una comisión en capa 2",
+     "icono": "billete",
+     "items": [
+      {
+       "text": "**El trabajo arriba:** hacer las cuentas",
+       "cue": "primera parte"
+      },
+      {
+       "text": "**El lugar abajo:** publicar los datos en Ethereum",
+       "cue": "segunda parte"
+      },
+      {
+       "text": "La segunda se comparte entre todo el paquete",
+       "cue": "se divide"
+      }
+     ],
+     "vo": "La comisión que paga Ana tiene dos partes. La primera parte es el trabajo de hacer las cuentas en la capa de arriba, que suele ser muy barato. La segunda parte es el lugar que ocupan sus datos en Ethereum. Esa parte se divide entre todo el paquete. Por eso, cuando la base está muy ocupada, las capas 2 también pueden encarecerse un poco, aunque mucho menos."
+    },
+    {
+     "kind": "capas",
+     "head": "Quién hace cada cosa",
+     "capas": [
+      {
+       "titulo": "Capa 2: ejecuta",
+       "detalle": "Recibe operaciones y hace las cuentas.",
+       "icono": "computadora",
+       "cue": "hace las cuentas"
+      },
+      {
+       "titulo": "Ethereum: guarda",
+       "detalle": "Conserva los datos que permiten revisar.",
+       "icono": "cadena",
+       "cue": "guarda los datos"
+      },
+      {
+       "titulo": "Ethereum: juzga",
+       "detalle": "Decide si el resultado vale.",
+       "icono": "balanza",
+       "cue": "de juez"
+      }
+     ],
+     "vo": "Quedó así el reparto de tareas. La capa de arriba hace las cuentas. Ethereum guarda los datos para que cualquiera pueda revisarlas, y además hace de juez: tiene un contrato que decide si el resultado que le informan vale o no. La gran pregunta es cómo sabe el juez que las cuentas están bien. Hay dos respuestas, y son los dos grandes tipos de rollup."
+    }
+   ]
+  },
+  {
+   "titulo": "Rollups optimistas",
+   "sub": "Se supone que está bien, salvo que alguien demuestre lo contrario",
+   "icono": "reloj",
+   "vo": "Capítulo cinco. Los rollups optimistas.",
+   "escenas": [
+    {
+     "kind": "flujo",
+     "head": "Confiar, pero dejar impugnar",
+     "nodos": [
+      {
+       "icono": "bloque",
+       "label": "Se publica el resultado",
+       "cue": "se publica"
+      },
+      {
+       "icono": "reloj",
+       "label": "Corre el plazo",
+       "detalle": "Unos 7 días",
+       "cue": "siete días"
+      },
+      {
+       "icono": "lupa",
+       "label": "Alguien revisa",
+       "detalle": "Y puede impugnar",
+       "cue": "impugnar"
+      },
+      {
+       "icono": "check",
+       "label": "Queda firme",
+       "cue": "queda firme"
+      }
+     ],
+     "nota": {
+      "text": "La demostración de la trampa se llama **prueba de fraude**.",
+      "cue": "prueba de fraude"
+     },
+     "vo": "El primer tipo es el optimista. El resultado se publica y se supone que está bien. A partir de ahí corre un plazo, por lo general de unos siete días. Durante ese tiempo, alguien que haya rehecho las cuentas puede impugnar y demostrar el error. Esa demostración se llama prueba de fraude. Si nadie demuestra nada, el resultado queda firme."
+    },
+    {
+     "kind": "flujo",
+     "head": "¿Y si alguien hace trampa?",
+     "nodos": [
+      {
+       "icono": "alerta",
+       "label": "Resultado falso",
+       "cue": "resultado falso"
+      },
+      {
+       "icono": "lupa",
+       "label": "Un vigilante lo nota",
+       "cue": "un vigilante",
+       "detalle": "Rehizo las cuentas"
+      },
+      {
+       "icono": "balanza",
+       "label": "El juez compara",
+       "cue": "el contrato compara"
+      },
+      {
+       "icono": "cruz",
+       "label": "Se rechaza",
+       "cue": "se rechaza",
+       "detalle": "Y quien mintió pierde su depósito"
+      }
+     ],
+     "vo": "Veamos qué pasa si alguien hace trampa. Supongamos que se publica un resultado falso. Un vigilante, que es cualquier programa que va rehaciendo las cuentas, nota la diferencia y presenta su reclamo. Entonces el contrato compara las dos versiones, paso por paso, hasta encontrar dónde está el error. El resultado falso se rechaza, y quien mintió puede perder el depósito que había dejado como garantía."
+    },
+    {
+     "kind": "ideas",
+     "head": "Tres nombres conocidos",
+     "icono": "red",
+     "items": [
+      {
+       "text": "**Arbitrum One:** abrió en agosto de 2021",
+       "cue": "Arbitrum"
+      },
+      {
+       "text": "**OP Mainnet:** de Optimism, abierta a fines de 2021",
+       "cue": "OP Mainnet"
+      },
+      {
+       "text": "**Base:** de una casa de cambio, desde 2023, sin moneda propia",
+       "cue": "Base"
+      }
+     ],
+     "vo": "Entre los más conocidos están Arbitrum One, que abrió en agosto de 2021. OP Mainnet, del proyecto Optimism, abierta al público a fines de 2021. Y Base, creada por Coinbase, una casa de cambio de Estados Unidos, que arrancó en agosto de 2023 y no tiene moneda propia. Nombrarlos no es recomendarlos: son ejemplos de redes que mucha gente usa."
+    },
+    {
+     "kind": "comparacion",
+     "head": "Un mismo molde, muchas redes",
+     "cols": [
+      {
+       "titulo": "Código compartido",
+       "icono": "codigo",
+       "items": [
+        {
+         "text": "OP Stack: un molde para armar capas 2",
+         "cue": "un molde"
+        },
+        {
+         "text": "La idea de una superred de cadenas parecidas",
+         "cue": "superred"
+        }
+       ]
+      },
+      {
+       "titulo": "Cada una decide",
+       "icono": "persona",
+       "items": [
+        {
+         "text": "En 2026, Base anunció que sigue con código propio",
+         "cue": "en febrero de 2026"
+        },
+        {
+         "text": "Los planes pueden cambiar",
+         "cue": "los planes cambian"
+        }
+       ]
+      }
+     ],
+     "vo": "El equipo de Optimism publicó su código como un molde para que otros armen su propia capa 2, con la idea de formar una superred de cadenas parecidas. Base nació usando ese molde. Pero en febrero de 2026 anunció que iba a concentrar el desarrollo en su propio código. Sirve para recordar algo: en este mundo los planes cambian rápido."
+    }
+   ]
+  },
+  {
+   "titulo": "Conocimiento cero",
+   "sub": "Demostrar que está bien, sin rehacer las cuentas",
+   "icono": "escudo",
+   "nerd": true,
+   "vo": "Capítulo seis. Los rollups de conocimiento cero.",
+   "escenas": [
+    {
+     "kind": "analogia",
+     "head": "Demostrar sin mostrar",
+     "a": {
+      "icono": "llave",
+      "label": "Sabés la clave",
+      "detalle": "Y no querés decirla",
+      "cue": "la clave"
+     },
+     "simbolo": "→",
+     "b": {
+      "icono": "candado",
+      "label": "Abrís la puerta",
+      "detalle": "Queda probado que la sabías",
+      "cue": "abrís la puerta"
+     },
+     "nota": {
+      "text": "Se prueba que algo es cierto **sin revelar todo**.",
+      "cue": "sin revelar"
+     },
+     "vo": "Hay una forma de demostrar que sabés algo sin contarlo. Si alguien duda de que tenés la clave de una puerta, no hace falta que la digas: abrís la puerta delante de esa persona y queda probado. Las pruebas de conocimiento cero hacen algo parecido con matemática: convencen de que algo es cierto sin revelar todo lo que hay detrás."
+    },
+    {
+     "kind": "flujo",
+     "head": "Una prueba por cada paquete",
+     "nodos": [
+      {
+       "icono": "computadora",
+       "label": "Hace las cuentas",
+       "cue": "hace las cuentas"
+      },
+      {
+       "icono": "chip",
+       "label": "Fabrica una prueba",
+       "detalle": "Cuesta mucho cálculo",
+       "cue": "fabrica una prueba"
+      },
+      {
+       "icono": "balanza",
+       "label": "El contrato la verifica",
+       "detalle": "Rápido y barato",
+       "cue": "la verifica"
+      }
+     ],
+     "nota": {
+      "text": "No hace falta esperar una semana: **si la prueba pasa, vale**.",
+      "cue": "si la prueba pasa"
+     },
+     "vo": "En un rollup de conocimiento cero, la capa 2 hace las cuentas y además fabrica una prueba matemática de que las hizo bien. Fabricarla cuesta mucho cálculo. Comprobarla, en cambio, es rápido: un contrato en Ethereum la verifica sin repetir el trabajo. Entonces no hace falta esperar una semana de reclamos. Si la prueba pasa, el resultado vale."
+    },
+    {
+     "kind": "linea",
+     "head": "Ejemplos de este camino",
+     "eventos": [
+      {
+       "fecha": "2021",
+       "titulo": "Starknet",
+       "detalle": "Abre al público en noviembre",
+       "cue": "Starknet"
+      },
+      {
+       "fecha": "marzo 2023",
+       "titulo": "zkSync Era",
+       "cue": "zkSync"
+      },
+      {
+       "fecha": "agosto 2023",
+       "titulo": "Linea",
+       "cue": "Linea"
+      },
+      {
+       "fecha": "octubre 2023",
+       "titulo": "Scroll",
+       "cue": "Scroll"
+      }
+     ],
+     "vo": "Entre los ejemplos están Starknet, que abrió al público en noviembre de 2021. Después zkSync Era, en marzo de 2023. Ese mismo año llegaron Linea, en agosto, y Scroll, en octubre. Cada una resuelve la prueba a su manera, y no todas son igual de compatibles con los programas escritos para Ethereum. Para quien las usa, la diferencia casi no se nota."
+    },
+    {
+     "kind": "comparacion",
+     "head": "Optimistas contra conocimiento cero",
+     "cols": [
+      {
+       "titulo": "Optimistas",
+       "icono": "reloj",
+       "items": [
+        {
+         "text": "Se revisa solo si alguien reclama",
+         "cue": "reclama"
+        },
+        {
+         "text": "Retirar por la vía oficial tarda cerca de una semana",
+         "cue": "una semana"
+        }
+       ]
+      },
+      {
+       "titulo": "Conocimiento cero",
+       "icono": "chip",
+       "items": [
+        {
+         "text": "Cada paquete llega con su prueba",
+         "cue": "con su prueba"
+        },
+        {
+         "text": "Más rápido para confirmar, más difícil de construir",
+         "cue": "más difícil"
+        }
+       ]
+      }
+     ],
+     "vo": "Comparemos. El optimista revisa solamente si alguien reclama, y por eso retirar por la vía oficial tarda cerca de una semana. El de conocimiento cero manda cada paquete con su prueba, así que puede confirmar bastante antes. A cambio, su tecnología es más difícil de construir y de auditar. Ninguno es mejor en todo: son dos formas distintas de convencer al juez."
+    }
+   ]
+  },
+  {
+   "titulo": "El secuenciador",
+   "sub": "Quién ordena las operaciones",
+   "icono": "servidor",
+   "nerd": true,
+   "vo": "Capítulo siete. El secuenciador: quién pone las operaciones en orden.",
+   "escenas": [
+    {
+     "kind": "flujo",
+     "head": "El que arma la fila",
+     "nodos": [
+      {
+       "icono": "persona",
+       "label": "Mandás tu operación",
+       "cue": "mandás tu operación"
+      },
+      {
+       "icono": "servidor",
+       "label": "El secuenciador",
+       "detalle": "La ordena y responde",
+       "cue": "secuenciador"
+      },
+      {
+       "icono": "cadena",
+       "label": "Ethereum",
+       "detalle": "Recibe el paquete",
+       "cue": "el paquete"
+      }
+     ],
+     "nota": {
+      "text": "Hoy, en casi todas, es **uno solo** y lo maneja el equipo.",
+      "cue": "uno solo"
+     },
+     "vo": "En una capa 2, cuando mandás tu operación, la recibe un programa llamado secuenciador. Es el que arma la fila, te contesta en segundos y después junta todo en el paquete que va a Ethereum. Hoy, en casi todas las capas 2, el secuenciador es uno solo y lo maneja el equipo o la empresa responsable. Es rápido y práctico, y también es un punto de control."
+    },
+    {
+     "kind": "comparacion",
+     "head": "Qué puede y qué no puede hacer",
+     "cols": [
+      {
+       "titulo": "Sí puede",
+       "marca": "si",
+       "items": [
+        {
+         "text": "Demorar o ignorar tu operación",
+         "cue": "demorar"
+        },
+        {
+         "text": "Elegir el orden",
+         "cue": "elegir el orden"
+        },
+        {
+         "text": "Dejar de funcionar un rato",
+         "cue": "dejar de funcionar"
+        }
+       ]
+      },
+      {
+       "titulo": "No debería poder",
+       "marca": "no",
+       "items": [
+        {
+         "text": "Firmar por vos",
+         "cue": "firmar por vos"
+        },
+        {
+         "text": "Inventar saldos sin que el juez lo rechace",
+         "cue": "inventar saldos"
+        }
+       ]
+      }
+     ],
+     "vo": "Qué puede hacer: demorar tu operación, elegir el orden y también dejar de funcionar un rato, como ya pasó en varias redes. Qué no debería poder hacer: firmar por vos, ni inventar saldos sin que el juez lo rechace. Para el caso de que te ignore, varias capas 2 permiten mandar la operación directamente por Ethereum, aunque es más lento y más caro."
+    },
+    {
+     "kind": "tabla",
+     "head": "Las etapas: las rueditas de la bici",
+     "cols": [
+      "Etapa",
+      "Qué significa"
+     ],
+     "filas": [
+      {
+       "celdas": [
+        "0",
+        "Rueditas puestas: el equipo manda mucho"
+       ],
+       "cue": "etapa cero"
+      },
+      {
+       "celdas": [
+        "1",
+        "Ya hay pruebas funcionando y un consejo con límites"
+       ],
+       "cue": "etapa uno"
+      },
+      {
+       "celdas": [
+        "2",
+        "Manda el código; el consejo solo corrige errores demostrables"
+       ],
+       "cue": "etapa dos"
+      }
+     ],
+     "vo": "Para medir cuánto depende una capa 2 de sus creadores se usan etapas, como las rueditas de una bicicleta. En la etapa cero el equipo todavía manda mucho. En la etapa uno ya funcionan las pruebas y hay un consejo de seguridad que necesita una mayoría muy amplia para frenar un retiro. En la etapa dos manda el código, y el consejo solo interviene ante errores que se puedan demostrar."
+    },
+    {
+     "kind": "tabla",
+     "head": "Dónde estaban a fines de 2026",
+     "cols": [
+      "Red",
+      "Etapa"
+     ],
+     "filas": [
+      {
+       "celdas": [
+        "Arbitrum One, OP Mainnet, Base",
+        "1"
+       ],
+       "cue": "Arbitrum"
+      },
+      {
+       "celdas": [
+        "Starknet",
+        "1"
+       ],
+       "cue": "Starknet"
+      },
+      {
+       "celdas": [
+        "zkSync Era, Linea, Scroll",
+        "0"
+       ],
+       "cue": "etapa cero"
+      }
+     ],
+     "vo": "Según un sitio independiente que las sigue, al preparar este video, en diciembre de 2026, Arbitrum One, OP Mainnet y Base figuraban en la etapa uno. También Starknet. En cambio zkSync Era, Linea y Scroll seguían en etapa cero. Ninguna de estas estaba en etapa dos. Esto cambia con el tiempo, así que conviene mirarlo antes de dejar mucho dinero en una."
+    }
+   ]
+  },
+  {
+   "titulo": "Puentes y retiros",
+   "sub": "Cómo se entra, cómo se sale y dónde se rompe",
+   "icono": "intercambio",
+   "vo": "Capítulo ocho. Puentes y retiros.",
+   "escenas": [
+    {
+     "kind": "flujo",
+     "head": "Depositar: se bloquea abajo, aparece arriba",
+     "nodos": [
+      {
+       "icono": "billetera",
+       "label": "Tu billetera",
+       "cue": "tu billetera"
+      },
+      {
+       "icono": "candado",
+       "label": "Contrato del puente",
+       "detalle": "Guarda tus fondos",
+       "cue": "quedan guardados"
+      },
+      {
+       "icono": "moneda",
+       "label": "Capa 2",
+       "detalle": "Aparece el mismo monto",
+       "cue": "aparece"
+      }
+     ],
+     "vo": "Para usar una capa 2 primero hay que llevar fondos. El camino oficial es un puente. Desde tu billetera mandás las monedas a un contrato en Ethereum, donde quedan guardados, y en la capa 2 aparece el mismo monto para que lo uses. Para volver se hace al revés: se descuenta arriba y se libera abajo. También se puede entrar retirando desde una casa de cambio que soporte esa red."
+    },
+    {
+     "kind": "comparacion",
+     "head": "La semana de espera",
+     "cols": [
+      {
+       "titulo": "Puente oficial",
+       "icono": "escudo",
+       "items": [
+        {
+         "text": "En un rollup optimista, cerca de 7 días para salir",
+         "cue": "siete días"
+        },
+        {
+         "text": "Usa la seguridad de la propia capa 2",
+         "cue": "la propia seguridad"
+        }
+       ]
+      },
+      {
+       "titulo": "Puente rápido de terceros",
+       "icono": "cohete",
+       "items": [
+        {
+         "text": "Alguien te adelanta el dinero",
+         "cue": "te adelanta"
+        },
+        {
+         "text": "Cobra una comisión y suma riesgo",
+         "cue": "suma riesgo"
+        }
+       ]
+      }
+     ],
+     "vo": "En un rollup optimista, salir por el puente oficial tarda cerca de siete días, que es el plazo para reclamar. A cambio, usás la propia seguridad de la capa 2. Para no esperar existen puentes rápidos de terceros: alguien te adelanta el dinero del otro lado y después cobra el tuyo. Cobra una comisión y suma riesgo, porque ahora también dependés de ese servicio."
+    },
+    {
+     "kind": "flujo",
+     "head": "Un retiro oficial, paso a paso",
+     "nodos": [
+      {
+       "icono": "celular",
+       "label": "Lo iniciás arriba",
+       "cue": "iniciás"
+      },
+      {
+       "icono": "cadena",
+       "label": "Llega a Ethereum",
+       "cue": "llega a Ethereum"
+      },
+      {
+       "icono": "reloj",
+       "label": "Esperás el plazo",
+       "cue": "esperás"
+      },
+      {
+       "icono": "billetera",
+       "label": "Lo reclamás abajo",
+       "cue": "reclamás",
+       "detalle": "Pagando comisión"
+      }
+     ],
+     "vo": "Así suele ser un retiro por el puente oficial de un rollup optimista. Lo iniciás en la capa 2. Después, la información llega a Ethereum. Ahí esperás el plazo de reclamos. Y al final reclamás los fondos en Ethereum, con otra operación que paga su propia comisión. En varias redes son dos o tres pasos separados, así que conviene anotarse que falta terminar."
+    },
+    {
+     "kind": "linea",
+     "head": "2022: tres golpes a puentes",
+     "eventos": [
+      {
+       "fecha": "febrero 2022",
+       "titulo": "Wormhole",
+       "detalle": "Unos 320 millones de dólares",
+       "cue": "Wormhole"
+      },
+      {
+       "fecha": "marzo 2022",
+       "titulo": "Ronin",
+       "detalle": "Más de 600 millones",
+       "cue": "Ronin"
+      },
+      {
+       "fecha": "agosto 2022",
+       "titulo": "Nomad",
+       "detalle": "Cientos de personas copiaron el ataque",
+       "cue": "Nomad"
+      }
+     ],
+     "vo": "Los puentes juntan mucho dinero en un solo lugar, y eso atrae a los atacantes. En 2022 hubo tres casos muy grandes. Wormhole, en febrero, por unos 320 millones de dólares. Ronin, en marzo, por más de 600 millones. Y Nomad, en agosto, donde cientos de direcciones copiaron el ataque. No eran puentes oficiales de rollups, pero muestran dónde suele estar el punto débil."
+    },
+    {
+     "kind": "alerta",
+     "head": "Antes de mover fondos",
+     "titulo": "Errores que cuestan caro",
+     "items": [
+      {
+       "text": "Enviar por una red que el destino no soporta",
+       "cue": "no soporta"
+      },
+      {
+       "text": "Usar un puente que te pasó un desconocido",
+       "cue": "un desconocido"
+      },
+      {
+       "text": "Quedarte sin ether para la comisión",
+       "cue": "sin ether"
+      }
+     ],
+     "consejo": {
+      "text": "Probá primero con un **monto chico**.",
+      "cue": "monto chico"
+     },
+     "vo": "Tres errores comunes. Enviar fondos por una red que el destino no soporta, porque la dirección puede verse igual en varias redes. Entrar a un puente desde un enlace que te pasó un desconocido. Y quedarte sin ether en la capa 2, que casi siempre hace falta para pagar la comisión. El consejo de siempre: revisá la red dos veces y probá primero con un monto chico."
+    }
+   ]
+  },
+  {
+   "titulo": "El cambio que las abarató",
+   "sub": "Los blobs, desde marzo de 2024",
+   "icono": "rayo",
+   "vo": "Capítulo nueve. El cambio que las abarató.",
+   "escenas": [
+    {
+     "kind": "comparacion",
+     "head": "Un lugar nuevo, barato y temporal",
+     "cols": [
+      {
+       "titulo": "Antes",
+       "icono": "bloque",
+       "items": [
+        {
+         "text": "Los datos iban junto a las operaciones normales",
+         "cue": "competían"
+        },
+        {
+         "text": "Se guardaban para siempre",
+         "cue": "para siempre"
+        }
+       ]
+      },
+      {
+       "titulo": "Con blobs",
+       "icono": "nube",
+       "items": [
+        {
+         "text": "Un espacio aparte para datos de rollups",
+         "cue": "espacio aparte"
+        },
+        {
+         "text": "Se borran después de unas semanas",
+         "cue": "se borran"
+        }
+       ]
+      }
+     ],
+     "vo": "Durante años, los datos de los rollups competían por el mismo lugar que las operaciones normales, y quedaban guardados para siempre. Eso era caro. El 13 de marzo de 2024, la actualización llamada Dencun creó un espacio aparte, los blobs. Son paquetes de datos más baratos que no se guardan para siempre: se borran después de unas semanas, cuando ya hubo tiempo de revisarlos."
+    },
+    {
+     "kind": "linea",
+     "head": "Más lugar para datos",
+     "eventos": [
+      {
+       "fecha": "marzo 2024",
+       "titulo": "Dencun",
+       "detalle": "Nacen los blobs",
+       "cue": "con Dencun"
+      },
+      {
+       "fecha": "diciembre 2025",
+       "titulo": "Fusaka",
+       "detalle": "Muestreo de datos",
+       "cue": "Fusaka"
+      }
+     ],
+     "vo": "El resultado se notó enseguida: las comisiones de muchas capas 2 bajaron muchísimo. El camino siguió. Con Dencun nacieron los blobs, y en diciembre de 2025 la actualización Fusaka sumó el muestreo de datos: cada nodo revisa pedacitos en lugar de bajar todo, y así puede entrar más información sin exigir computadoras mucho más caras."
+    },
+    {
+     "kind": "cita",
+     "head": "2026: la discusión se reabre",
+     "fuente": "Vitalik Buterin, 3 de febrero de 2026 (en inglés, traducido)",
+     "texto": "La visión original de las capas 2 y de su papel en Ethereum **ya no tiene sentido**.",
+     "traduccion": {
+      "text": "Pedía un camino nuevo: no que desaparezcan, sino que aporten algo propio.",
+      "cue": "camino nuevo"
+     },
+     "vo": "Y en febrero de 2026 pasó algo llamativo. Vitalik Buterin escribió que la visión original de las capas 2 ya no tenía sentido. Dio dos razones. Muchas habían avanzado hacia la descentralización más despacio de lo esperado, y la propia Ethereum ya tenía comisiones mucho más bajas y planes para crecer. Pedía un camino nuevo, donde cada capa aporte algo propio. La discusión sigue abierta."
+    }
+   ]
+  },
+  {
+   "titulo": "Monedas importantes",
+   "sub": "Qué se usa y para qué",
+   "icono": "moneda",
+   "vo": "Capítulo diez. Las monedas que vas a ver.",
+   "escenas": [
+    {
+     "kind": "monedas",
+     "head": "La nafta y las monedas de gobierno",
+     "monedas": [
+      {
+       "ticker": "ETH",
+       "color": "#627EEA",
+       "nombre": "Ether",
+       "rol": "Paga la comisión en casi todas",
+       "cue": "ether"
+      },
+      {
+       "ticker": "ARB",
+       "color": "#28A0F0",
+       "nombre": "Arbitrum",
+       "rol": "Votar decisiones de la red",
+       "cue": "ARB"
+      },
+      {
+       "ticker": "OP",
+       "color": "#FF0420",
+       "nombre": "Optimism",
+       "rol": "Gobierno del proyecto",
+       "cue": "OP"
+      },
+      {
+       "ticker": "ZK",
+       "color": "#1E69FF",
+       "nombre": "ZKsync",
+       "rol": "Gobierno de zkSync",
+       "cue": "ZK"
+      },
+      {
+       "ticker": "STRK",
+       "color": "#EC796B",
+       "nombre": "Starknet",
+       "rol": "Comisiones, participación y votos",
+       "cue": "STRK"
+      }
+     ],
+     "vo": "En casi todas las capas 2, la comisión se paga con ether, la misma moneda de Ethereum. Además, algunas tienen una moneda propia. ARB, de Arbitrum, apareció en marzo de 2023 y sirve para votar decisiones. OP cumple un papel parecido en Optimism. ZK es la de zkSync. Y STRK, de Starknet, se usa para comisiones, participación y votos. Tener una moneda propia no es obligatorio."
+    },
+    {
+     "kind": "ideas",
+     "head": "También vas a ver",
+     "icono": "billetes",
+     "items": [
+      {
+       "text": "Dólares digitales como USDC y USDT",
+       "cue": "dólares digitales"
+      },
+      {
+       "text": "El mismo nombre en varias redes",
+       "cue": "mismo nombre"
+      },
+      {
+       "text": "Versiones puenteadas, que no son iguales",
+       "cue": "puenteadas"
+      }
+     ],
+     "vo": "También circulan dólares digitales como USDC y USDT. Ojo con esto: una moneda con el mismo nombre puede existir en muchas redes, y a veces conviven la versión emitida directamente en esa red y versiones puenteadas, que dependen de un puente para valer lo mismo. Antes de recibir o enviar, confirmá exactamente cuál es y en qué red está."
+    }
+   ]
+  },
+  {
+   "titulo": "Mitos y verdades",
+   "sub": "Tres frases que se repiten",
+   "icono": "pregunta",
+   "vo": "Capítulo once. Mitos y verdades.",
+   "escenas": [
+    {
+     "kind": "comparacion",
+     "head": "Es lo mismo que usar Ethereum",
+     "cols": [
+      {
+       "titulo": "El mito",
+       "marca": "no",
+       "items": [
+        {
+         "text": "Usan la misma dirección, así que son iguales",
+         "cue": "misma dirección"
+        }
+       ]
+      },
+      {
+       "titulo": "La verdad",
+       "marca": "si",
+       "items": [
+        {
+         "text": "Cada una lleva sus propios saldos",
+         "cue": "propios saldos"
+        },
+        {
+         "text": "Tiene sus propios riesgos",
+         "cue": "propios riesgos"
+        }
+       ]
+      }
+     ],
+     "vo": "Primer mito: usar una capa 2 es lo mismo que usar Ethereum. Se entiende la confusión, porque muchas veces tu billetera muestra la misma dirección. Pero cada capa lleva sus propios saldos. Lo que tenés en una no aparece en la otra, ni en Ethereum, hasta que lo pases. Y además cada una tiene sus propios riesgos: su secuenciador, su puente y su equipo."
+    },
+    {
+     "kind": "comparacion",
+     "head": "Si es barata, es insegura",
+     "cols": [
+      {
+       "titulo": "El mito",
+       "marca": "no",
+       "items": [
+        {
+         "text": "Comisión baja quiere decir poca seguridad",
+         "cue": "poca seguridad"
+        }
+       ]
+      },
+      {
+       "titulo": "La verdad",
+       "marca": "si",
+       "items": [
+        {
+         "text": "Es barata porque comparte el costo",
+         "cue": "comparte el costo"
+        },
+        {
+         "text": "La seguridad depende de cómo está construida",
+         "cue": "cómo está construida"
+        }
+       ]
+      }
+     ],
+     "vo": "Segundo mito: si es tan barata, tiene que tener poca seguridad. No es así de directo. La comisión es baja porque comparte el costo entre muchas operaciones. La seguridad depende de otra cosa: de cómo está construida, de si publica los datos en Ethereum y de en qué etapa está. Puede haber redes baratas muy cuidadas y otras que todavía dependen mucho de unas pocas personas."
+    },
+    {
+     "kind": "comparacion",
+     "head": "Todo lo que dice capa 2, lo es",
+     "cols": [
+      {
+       "titulo": "El mito",
+       "marca": "no",
+       "items": [
+        {
+         "text": "Cualquier red conectada a Ethereum es capa 2",
+         "cue": "cualquier red"
+        }
+       ]
+      },
+      {
+       "titulo": "La verdad",
+       "marca": "si",
+       "items": [
+        {
+         "text": "Una cadena lateral tiene su propia seguridad",
+         "cue": "cadena lateral"
+        },
+        {
+         "text": "Hay que mirar quién garantiza los fondos",
+         "cue": "quién garantiza"
+        }
+       ]
+      }
+     ],
+     "vo": "Tercer mito: cualquier red conectada a Ethereum es una capa 2. No. Una cadena lateral también se conecta con un puente, pero la cuidan sus propios validadores, y si ellos fallan, Ethereum no puede corregir nada. La pregunta que ordena todo es quién garantiza tus fondos. Si la respuesta es Ethereum, vas bien encaminado. Si es otro grupo, estás confiando en ese grupo."
+    }
+   ]
+  },
+  {
+   "titulo": "Ventajas y desventajas",
+   "sub": "Y cuándo usar una",
+   "icono": "balanza",
+   "vo": "Capítulo doce. Ventajas, desventajas y cuándo usarlas.",
+   "escenas": [
+    {
+     "kind": "comparacion",
+     "head": "Lo bueno y lo que hay que mirar",
+     "cols": [
+      {
+       "titulo": "A favor",
+       "marca": "si",
+       "items": [
+        {
+         "text": "Comisiones mucho más bajas",
+         "cue": "comisiones mucho más bajas"
+        },
+        {
+         "text": "Respuesta en segundos",
+         "cue": "en segundos"
+        },
+        {
+         "text": "Apoyo en la seguridad de Ethereum",
+         "cue": "apoyo"
+        }
+       ]
+      },
+      {
+       "titulo": "En contra",
+       "marca": "no",
+       "items": [
+        {
+         "text": "Secuenciador casi siempre único",
+         "cue": "secuenciador"
+        },
+        {
+         "text": "Dinero repartido entre muchas redes",
+         "cue": "repartido"
+        },
+        {
+         "text": "Fácil equivocarse de red",
+         "cue": "equivocarse"
+        }
+       ]
+      }
+     ],
+     "vo": "A favor: comisiones mucho más bajas, respuesta en segundos y apoyo en la seguridad de Ethereum, en mayor o menor medida según la etapa. En contra: el secuenciador casi siempre es único, el dinero y las aplicaciones quedan repartidos entre muchas redes, y es fácil equivocarse de red. Heredar seguridad no es automático: depende de cómo esté construida cada una."
+    },
+    {
+     "kind": "comparacion",
+     "head": "¿Cuándo tiene sentido?",
+     "cols": [
+      {
+       "titulo": "Capa 2",
+       "icono": "bloques",
+       "items": [
+        {
+         "text": "Operaciones chicas y frecuentes",
+         "cue": "frecuentes"
+        },
+        {
+         "text": "Aplicaciones y juegos",
+         "cue": "juegos"
+        }
+       ]
+      },
+      {
+       "titulo": "Ethereum directo",
+       "icono": "cadena",
+       "items": [
+        {
+         "text": "Movimientos grandes y poco frecuentes",
+         "cue": "movimientos grandes"
+        },
+        {
+         "text": "Cuando preferís menos piezas en el medio",
+         "cue": "menos piezas"
+        }
+       ]
+      }
+     ],
+     "vo": "Como herramienta, y no como consejo de inversión: una capa 2 suele tener sentido para operaciones chicas y frecuentes, aplicaciones o juegos, donde la comisión de la base pesaría demasiado. Ethereum directo puede convenir para movimientos grandes y poco frecuentes, cuando preferís pagar más y tener menos piezas en el medio. Cada pieza extra es algo en lo que hay que confiar."
+    },
+    {
+     "kind": "ideas",
+     "head": "Tres preguntas antes de usar una",
+     "icono": "lupa",
+     "items": [
+      {
+       "text": "¿En qué etapa está?",
+       "cue": "en qué etapa"
+      },
+      {
+       "text": "¿Cómo salgo si algo falla?",
+       "cue": "cómo salgo"
+      },
+      {
+       "text": "¿El destino acepta esta red?",
+       "cue": "destino"
+      }
+     ],
+     "vo": "Antes de usar una, hacete tres preguntas. Primero, en qué etapa está, para saber cuánto dependés del equipo. Segundo, cómo salgo si algo falla, y cuánto tarda. Y tercero, si el destino de mi envío acepta esta red. Si no tenés las tres respuestas, es mejor averiguarlas antes de mover nada. Apurarse es la forma más común de perder fondos."
+    }
+   ]
+  },
+  {
+   "titulo": "Lo que aprendiste",
+   "sub": "Y qué red viene",
+   "icono": "libro",
+   "vo": "Para cerrar, lo que aprendiste.",
+   "escenas": [
+    {
+     "kind": "cierre",
+     "head": "Las capas 2 en cinco ideas",
+     "resumen": [
+      {
+       "text": "El lugar en Ethereum es **limitado** y caro",
+       "cue": "limitado"
+      },
+      {
+       "text": "Un rollup trabaja afuera y deja los datos adentro",
+       "cue": "trabaja afuera"
+      },
+      {
+       "text": "Optimistas reclaman; conocimiento cero **demuestra**",
+       "cue": "demuestra"
+      },
+      {
+       "text": "El secuenciador y las etapas dicen en quién confiás",
+       "cue": "las etapas"
+      },
+      {
+       "text": "Revisá siempre la **red** antes de enviar",
+       "cue": "antes de enviar"
+      }
+     ],
+     "proximoCue": "próximo video",
+     "vo": "En resumen. El lugar en Ethereum es limitado y por eso puede ser caro. Un rollup trabaja afuera y deja los datos adentro. El optimista espera reclamos, y el de conocimiento cero demuestra que las cuentas están bien. El secuenciador y las etapas te dicen cuánto estás confiando en un equipo. Y siempre revisá la red antes de enviar. En el próximo video, Polygon: la red que todos llamaban capa 2 y que al principio no lo era. Te espero ahí."
+    }
+   ]
+  }
+ ]
+}
