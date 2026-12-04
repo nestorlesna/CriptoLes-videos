@@ -1,0 +1,172 @@
+{
+  "slug": "red-pol-de-matic-a-pol",
+  "titulo": "De MATIC a POL",
+  "nivel": "Redes",
+  "descripcion": "Por qué una red cambia el nombre y la moneda, y qué pasa con lo que ya tenías (sin precios).",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polygon.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "De MATIC a POL 🟣 Qué cambió y qué pasó con tus monedas | Cripto desde cero",
+    "descripcion": "🟣 DE MATIC A POL\n\nEn septiembre de 2024 comenzó el reemplazo de MATIC por POL, uno a uno.\n\n📚 EN ESTE VIDEO\n1️⃣ De Matic a Polygon\n2️⃣ El canje\n3️⃣ Quién tenía que hacer algo\n4️⃣ Las estafas de las migraciones\n\n💡 LA IDEA CLAVE\nEl canje fue uno a uno, pero las reglas de emisión cambiaron.\n\n📖 GLOSARIO\n• Migración: reemplazo de una moneda por otra.\n• Emisión: creación de monedas nuevas.\n\n⚠️ OJO CON\nNingún canje necesita tu frase semilla.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polygon #POL #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "matic",
+      "pol",
+      "migración de token",
+      "matic a pol",
+      "criptomonedas en español",
+      "polygon",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Cambió",
+        "tu moneda"
+      ],
+      "sub": "De MATIC a POL",
+      "icono": "intercambio",
+      "orbita": [
+        "moneda",
+        "billetera",
+        "reloj",
+        "alerta"
+      ],
+      "vo": "Imaginá que un día la moneda que tenés pasa a llamarse distinto. Eso pasó con Matic."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El canje"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "Un MATIC",
+          "cue": "cada Matic"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Uno a uno",
+          "cue": "uno a uno"
+        },
+        {
+          "icono": "moneda",
+          "label": "Un POL",
+          "cue": "un POL"
+        }
+      ],
+      "vo": "En septiembre de 2024 empezó el cambio: cada Matic pasó a ser un POL, uno a uno."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "¿Había que",
+        "hacer algo?"
+      ],
+      "a": {
+        "titulo": "En Polygon",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Fue automático",
+            "cue": "automático"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "En Ethereum",
+        "icono": "intercambio",
+        "items": [
+          {
+            "text": "Había que migrar",
+            "cue": "hacer el cambio"
+          }
+        ]
+      },
+      "vo": "Si estaban en Polygon, fue automático. Si estaban en Ethereum, había que hacer el cambio a mano."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LO NUEVO",
+      "head": [
+        "Otras",
+        "reglas"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Se emiten monedas nuevas",
+          "cue": "monedas nuevas"
+        },
+        {
+          "text": "Premios y fondo común",
+          "cue": "fondo común"
+        }
+      ],
+      "vo": "Además cambió una regla: ahora se crean monedas nuevas para premios y para un fondo común."
+    },
+    {
+      "kind": "concepto",
+      "badge": "SU USO",
+      "head": [
+        "¿Para qué",
+        "sirve?"
+      ],
+      "icono": "billetes",
+      "etiquetas": [
+        {
+          "text": "Pagar comisiones",
+          "cue": "comisiones"
+        },
+        {
+          "text": "Garantía de validadores",
+          "cue": "garantía"
+        }
+      ],
+      "vo": "Hoy esa moneda sirve para pagar comisiones y como garantía de quienes confirman."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "las trampas"
+      ],
+      "titulo": "Cada migración atrae estafadores",
+      "items": [
+        {
+          "text": "Mensajes que te apuran",
+          "cue": "te apuran"
+        },
+        {
+          "text": "Páginas copiadas",
+          "cue": "páginas copiadas"
+        }
+      ],
+      "consejo": "Nunca des tu **frase semilla**.",
+      "vo": "Cuidado: aparecen mensajes que te apuran y páginas copiadas. Tu frase semilla no se comparte nunca."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Canje uno a uno",
+        "Reglas nuevas",
+        "Ojo con las trampas"
+      ],
+      "proximo": "Polygon: de MATIC a POL (video completo)",
+      "vo": "Cambió el nombre y cambiaron las condiciones. Mirá el video completo de Polygon en el canal."
+    }
+  ]
+}

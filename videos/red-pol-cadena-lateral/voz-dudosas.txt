@@ -1,0 +1,3 @@
+assets/voice/05.wav · no se entiende: validadores
+  texto: Entonces confiás en sus validadores y en quienes pueden cambiar el puente. Eso conviene saberlo.
+  oído:  Entonces confías en sus aliadores y en quienes pueden cambiar el puente. Eso conviene saberlo.

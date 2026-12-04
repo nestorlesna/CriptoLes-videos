@@ -1,0 +1,37 @@
+TÍTULO
+¿Polygon es capa 2? 🟣 La diferencia con una cadena lateral | Cripto desde cero
+
+DESCRIPCIÓN
+🟣 ¿CADENA LATERAL O CAPA 2?
+
+Polygon suele aparecer como capa 2, pero su cadena principal tiene validadores propios.
+
+📚 EN ESTE VIDEO
+1️⃣ La confusión
+2️⃣ Qué hace un rollup
+3️⃣ Qué hace una cadena lateral
+4️⃣ El resumen que va a Ethereum
+
+💡 LA IDEA CLAVE
+No mires el nombre: mirá quién garantiza tus fondos.
+
+📖 GLOSARIO
+• Cadena lateral: cadena aparte, con validadores propios, unida por un puente.
+• Validador: quien confirma las operaciones.
+
+⚠️ OJO CON
+Que una cadena sea barata no dice nada sobre quién la protege.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Polygon: de MATIC a POL (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Polygon #POL #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+cadena lateral, capa 2, sidechain, validadores, criptomonedas en español, polygon, cripto desde cero, las grandes redes

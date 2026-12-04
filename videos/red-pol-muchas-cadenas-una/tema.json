@@ -1,0 +1,166 @@
+{
+  "slug": "red-pol-muchas-cadenas-una",
+  "titulo": "Muchas cadenas que se ven como una",
+  "nivel": "Redes",
+  "descripcion": "La idea de unir redes distintas para que pasar de una a otra no se note.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polygon.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Muchas cadenas, una sola experiencia 🟣 Qué es la AggLayer | Cripto desde cero",
+    "descripcion": "🟣 MUCHAS CADENAS QUE SE VEN COMO UNA\n\nCada cadena nueva reparte fondos y usuarios. Polygon propone una pieza que las conecte.\n\n📚 EN ESTE VIDEO\n1️⃣ El problema de tener muchas cadenas\n2️⃣ Los puentes\n3️⃣ La idea de agregar pruebas\n4️⃣ Qué falta ver\n\n💡 LA IDEA CLAVE\nLa meta es que cambiar de cadena no se note.\n\n📖 GLOSARIO\n• AggLayer: la pieza de Polygon que conecta cadenas.\n• Puente: el mecanismo para pasar fondos entre cadenas.\n\n⚠️ OJO CON\nEs una tecnología joven: no des por hecho que todo puente es seguro.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polygon #POL #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "agglayer",
+      "interoperabilidad",
+      "puentes",
+      "muchas cadenas",
+      "criptomonedas en español",
+      "polygon",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Muchas",
+        "cadenas"
+      ],
+      "sub": "¿Y si parecieran una?",
+      "icono": "cadena",
+      "orbita": [
+        "bloques",
+        "intercambio",
+        "billetera",
+        "mundo"
+      ],
+      "vo": "Hay cada vez más cadenas. ¿Y si pasar de una a otra no se notara? Esa es la idea."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Dos",
+        "orillas"
+      ],
+      "conector": "pero",
+      "a": {
+        "icono": "banco",
+        "label": "Plata en una orilla",
+        "cue": "una orilla"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "carrito",
+        "label": "Compra en la otra",
+        "cue": "la otra"
+      },
+      "nota": "Los fondos quedan **repartidos**.",
+      "vo": "Hoy es como tener plata en una orilla y querer comprar en la otra. Hay que cruzar."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cruzar",
+        "un puente"
+      ],
+      "nodos": [
+        {
+          "icono": "candado",
+          "label": "Se bloquea",
+          "cue": "se bloquea"
+        },
+        {
+          "icono": "reloj",
+          "label": "Esperás",
+          "cue": "esperás"
+        },
+        {
+          "icono": "moneda",
+          "label": "Aparece del otro lado",
+          "cue": "aparece"
+        }
+      ],
+      "vo": "Con un puente común, tu plata se bloquea, esperás, y aparece una copia del otro lado."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA PROPUESTA",
+      "head": [
+        "Una pieza",
+        "en el medio"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "Conecta cadenas",
+          "cue": "conecta"
+        },
+        {
+          "text": "Controla con pruebas",
+          "cue": "pruebas"
+        }
+      ],
+      "vo": "Polygon propone una pieza en el medio. Su nombre es AggLayer: conecta cadenas y controla con pruebas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA META",
+      "head": [
+        "Que no",
+        "se note"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Menos pasos",
+          "cue": "menos pasos"
+        },
+        {
+          "text": "Fondos menos repartidos",
+          "cue": "repartidos"
+        }
+      ],
+      "vo": "La meta es que hagas menos pasos y que los fondos no queden repartidos por todos lados."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Todavía es",
+        "joven"
+      ],
+      "titulo": "Una promesa no es un hecho",
+      "items": [
+        {
+          "text": "Depende de que otros se sumen",
+          "cue": "se sumen"
+        },
+        {
+          "text": "Es compleja",
+          "cue": "compleja"
+        }
+      ],
+      "consejo": "Probá siempre con un **monto chico**.",
+      "vo": "Pero es compleja y depende de que otros se sumen. Antes de mover tus fondos, probá con un monto chico."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Muchas cadenas",
+        "Una pieza que las une",
+        "Todavía por verse"
+      ],
+      "proximo": "Polygon: de MATIC a POL (video completo)",
+      "vo": "La idea es ambiciosa y falta verla funcionar a gran escala. El video completo está en el canal."
+    }
+  ]
+}

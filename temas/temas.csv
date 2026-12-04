@@ -69,3 +69,6 @@ red-l2-optimista-o-zk;Optimistas contra conocimiento cero;Redes;"Uno confía y d
 red-l2-siete-dias;¿Por qué tarda 7 días retirar?;Redes;La ventana de impugnación explicada: el tiempo que tiene cualquiera para demostrar un fraude.;propuesto
 red-l2-secuenciador;¿Quién ordena las operaciones en una capa 2?;Redes;Hoy casi siempre un solo operador. Qué puede hacer (demorar, ordenar) y qué no debería poder.;propuesto
 red-l2-demostrar-sin-mostrar;Demostrar sin mostrar;Redes;La prueba de conocimiento cero con un ejemplo cotidiano: probar que sabés la clave sin decirla.;propuesto
+red-pol-cadena-lateral;¿Cadena lateral o capa 2?;Redes;"Una tiene validadores propios; la otra se apoya en Ethereum para revisar. Polygon nació como la primera.";propuesto
+red-pol-de-matic-a-pol;De MATIC a POL;Redes;"Por qué una red cambia el nombre y la moneda, y qué pasa con lo que ya tenías (sin precios).";propuesto
+red-pol-muchas-cadenas-una;Muchas cadenas que se ven como una;Redes;"La idea de unir redes distintas para que pasar de una a otra no se note.";propuesto

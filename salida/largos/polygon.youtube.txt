@@ -1,0 +1,45 @@
+TÍTULO
+Polygon explicado: de MATIC a POL, ¿capa 2 o cadena lateral? | Cripto desde cero
+
+DESCRIPCIÓN
+🟣 POLYGON — De Matic Network a POL: qué es, cómo funciona y en quién confiás cuando la usás.
+
+Cuarta entrega de la serie sobre las grandes redes. Con ejemplos cotidianos: cadena lateral contra capa 2, el puente, los puntos de control, la zkEVM, la AggLayer y el cambio de moneda.
+
+⏱️ CAPÍTULOS
+00:00 Introducción
+00:41 Matic Network
+02:07 ¿Cadena lateral o capa 2?
+03:54 2021: el gran salto
+05:21 La apuesta ZK
+07:12 De MATIC a POL
+08:36 Por dentro
+10:24 Hoy: pagos
+11:53 Monedas importantes
+12:58 Mitos y verdades
+13:59 Ventajas y desventajas
+15:22 Lo que aprendiste
+
+📖 GLOSARIO
+• Cadena lateral: una cadena aparte, con sus propios validadores, conectada a otra por un puente.
+• Capa 2: una red que procesa afuera y se apoya en Ethereum para revisar.
+• Punto de control: un resumen de muchos bloques que queda anotado en Ethereum.
+• Puente: el mecanismo para pasar fondos de una red a otra.
+• POL: la moneda de Polygon, que reemplazó a MATIC.
+
+⚠️ OJO CON
+Antes de enviar, revisá la red y la versión de la moneda. Ningún canje necesita tu frase semilla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+🎓 SIGUIENTE VIDEO: Solana: la apuesta por la velocidad
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Polygon #POL #MATIC #CriptoDesdeCero #Criptomonedas
+
+TAGS
+polygon, qué es polygon, matic a pol, pol, cadena lateral, capa 2, ethereum, agglayer, criptomonedas en español, cripto desde cero

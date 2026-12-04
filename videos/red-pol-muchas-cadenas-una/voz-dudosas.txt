@@ -1,0 +1,7 @@
+assets/voice/03.wav · no se entiende: esperas
+  texto: Con un puente común, tu plata se bloquea, esperás, y aparece una copia del otro lado.
+  oído:  con un puente común, tu plata se bloquea, esteras y aparece una copia del otro lado.
+
+assets/voice/06.wav · no se entiende: pero
+  texto: Pero es compleja y depende de que otros se sumen. Antes de mover tus fondos, probá con un monto chico.
+  oído:  Error es compleja y depende de que otros se sumen. Antes de mover tus fondos, prueba con un monto chico.

@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "79af80f18123e473f9562c9a57c06b9da2de0f94",
+  "esperado": "Imaginá que un día la moneda que tenés pasa a llamarse distinto. Eso pasó con Matic.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Imagina que un día la moneda que tenés pasa a llamarse distinto. Eso pasó con Matic."
+ },
+ "02": {
+  "sha": "5b4ac18fa27fd2d7e463adfb4df5236c317726b2",
+  "esperado": "En septiembre de 2024 empezó el cambio: cada Matic pasó a ser un POL, uno a uno.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En septiembre de 2024 empezó el cambio, cada Matic pasó a ser un Pol, uno a uno."
+ },
+ "03": {
+  "sha": "04c32f4e3e8e5af5b6c3f5a8e6ac91c3cbfd2548",
+  "esperado": "Si estaban en Polygon, fue automático. Si estaban en Ethereum, había que hacer el cambio a mano.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "Si estaban en poligón, fue automático. Si estaban en Ethereum, había que hacer el cambio a mano."
+ },
+ "04": {
+  "sha": "6c22b19218204d4ea092893669c989ac0173e1d9",
+  "esperado": "Además cambió una regla: ahora se crean monedas nuevas para premios y para un fondo común.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Además cambió una regla, ahora se crean monedas nuevas para premios y para un fondo común."
+ },
+ "05": {
+  "sha": "6a667c2adc3661543a3ea1d3432beb79b62feb2c",
+  "esperado": "Hoy esa moneda sirve para pagar comisiones y como garantía de quienes confirman.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hoy esa moneda sirve para pagar comisiones y como garantía de quienes confirman."
+ },
+ "06": {
+  "sha": "71162a816f82f3957e6a2cab5d542f60ce70fff9",
+  "esperado": "Cuidado: aparecen mensajes que te apuran y páginas copiadas. Tu frase semilla no se comparte nunca.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "¡Cuidado! Aparecen mensajes que te apuran y páginas copiadas. Tu frase semilla no se comparte nunca."
+ },
+ "07": {
+  "sha": "1bb835adf58398d61505c6520474d924bcbbf477",
+  "esperado": "Cambió el nombre y cambiaron las condiciones. Mirá el video completo de Polygon en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cambió el nombre y cambiaron las condiciones. Mira el video completo de Polygon en el canal."
+ }
+}

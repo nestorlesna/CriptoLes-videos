@@ -8,16 +8,17 @@ videos sin volver a planificar. Cada red tiene un video largo horizontal (o dos)
   `temas/<clave>.json` y una fila en `temas/temas.csv`.
 - Estado de los largos: `CHECKLIST-LARGOS.md`. Estado de los Shorts: `CHECKLIST.md`.
 
-## Estado (2026-12-03)
+## Estado (2026-12-04)
 
 | Red | Largo | Estado |
 |---|---|---|
 | Bitcoin | `bitcoin-1-historia`, `bitcoin-2-tecnico` | ✅ Aprobados por el dueño, **subidos a mano y programados: 1/12 y 2/12 a las 12:00** (en `salida/largos/subidos/`) |
 | Ethereum | `ethereum-1-historia`, `ethereum-2-tecnico` | ✅ En `salida/largos/subidos/`. 6 Shorts renderizados, **voz por revisar** |
 | Capas 2 | `capas2-ethereum` | Largo y 5 Shorts renderizados, **voz y contenido por revisar** |
-| Polygon en adelante | — | Planificado en este archivo, sin fichas todavía |
+| Polygon | `polygon` | Largo y 3 Shorts renderizados, **voz y contenido por revisar** |
+| Solana en adelante | — | Planificado en este archivo, sin fichas todavía |
 
-Shorts de redes escritos: Ethereum (6) y Capas 2 (5). Los 3 de Bitcoin siguen pendientes.
+Shorts de redes escritos: Ethereum (6), Capas 2 (5) y Polygon (3). Los 3 de Bitcoin siguen pendientes.
 
 ## Orden de producción y por qué
 
@@ -760,6 +761,16 @@ de 2026 Base anunció que deja el OP Stack y Vitalik escribió (3/2/2026) que la
 sentido» (por prensa, no se leyó la publicación original); etapas al 3/12/2026 en ethbeat.org (ex L2BEAT): Arbitrum One, OP
 Mainnet, Base y Starknet en 1; ZKsync Era, Linea y Scroll en 0. No se confirmaron las fechas de los tokens OP, ZK, STRK y
 LINEA: en el guion no se dan.
+
+## Polygon
+
+Confirmados el 2026-12-04: Matic Network 2017 (Kanani, Nailwal, Arjun; Bjelic); nombre Polygon 9/2/2021; **la red principal es de
+2020** (no 2019); Hermez ago 2021 (~250 M USD en MATIC); Mir fines de 2021; falla de diciembre 2021 (801.601 MATIC); zkEVM mainnet
+beta marzo 2023, retiro anunciado 11/6/2025 y apagada en julio 2026; Polygon 2.0 jun 2023, AggLayer ene 2024, v1.0 nov 2026;
+MATIC→POL 4/9/2024 uno a uno, automático en PoS, emisión 2 % anual por una década; Bor y Heimdall; Heimdall v2 jul 2025; demora de
+finalidad sep 2025; hasta 105 validadores con entrada permisionada; ethbeat la clasifica como cadena lateral («Other») y marca
+actualizaciones sin demora; Open Money Stack ene 2026. Sin confirmar con búsqueda (conocimiento general): venta del token en 2019,
+versión puente de los dólares digitales con letra agregada. Checkpoints «cada ~30 min» y retiro «30 min a horas»: fuentes secundarias.
 
 ## Bitcoin
 

@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Hay cada vez más cadenas. ¿Y si pasar de una a otra no se notara? Esa es la idea."
+    },
+    {
+      "id": "02",
+      "text": "Hoy es como tener plata en una orilla y querer comprar en la otra. Hay que cruzar."
+    },
+    {
+      "id": "03",
+      "text": "Con un puente común, tu plata se bloquea, esperás, y aparece una copia del otro lado."
+    },
+    {
+      "id": "04",
+      "text": "Poli gon propone una pieza en el medio. Su nombre es ag léyer: conecta cadenas y controla con pruebas."
+    },
+    {
+      "id": "05",
+      "text": "La meta es que hagas menos pasos y que los fondos no queden repar tidos por todos lados."
+    },
+    {
+      "id": "06",
+      "text": "Pero es compleja y depende de que otros se sumen. Antes de mover tus fondos, probá con un monto chico."
+    },
+    {
+      "id": "07",
+      "text": "La idea es ambiciosa y falta verla funcionar a gran escala. El video completo está en el canal."
+    }
+  ]
+}

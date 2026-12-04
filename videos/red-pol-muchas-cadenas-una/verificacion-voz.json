@@ -1,0 +1,55 @@
+{
+ "01": {
+  "sha": "c855b1579c4afd00b8b1b9d38adb9e4b302cb4d0",
+  "esperado": "Hay cada vez más cadenas. ¿Y si pasar de una a otra no se notara? Esa es la idea.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hay cada vez más cadenas. Y si pasar de una a otra no se notará, esa es la idea."
+ },
+ "02": {
+  "sha": "0fe5c13cd01c553935ef28bdbfd31e6d90125b0f",
+  "esperado": "Hoy es como tener plata en una orilla y querer comprar en la otra. Hay que cruzar.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "Hoy es como tener plata en una orilla al querer comprar en la otra, hay que cruzar."
+ },
+ "03": {
+  "sha": "b8af9a0484e4bdd6a25ad0c3eb018feed8ad87f2",
+  "esperado": "Con un puente común, tu plata se bloquea, esperás, y aparece una copia del otro lado.",
+  "score": 0.938,
+  "faltan": [
+   "esperas"
+  ],
+  "oido": "con un puente común, tu plata se bloquea, esteras y aparece una copia del otro lado."
+ },
+ "04": {
+  "sha": "701037eaa58afad465e36a798dd4a6046a33cd28",
+  "esperado": "Polygon propone una pieza en el medio. Su nombre es AggLayer: conecta cadenas y controla con pruebas.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "Polygon propone una pieza en el medio, su nombre es Aleger, conecta cadenas y controla con pruebas."
+ },
+ "05": {
+  "sha": "18a223b170e041d9fdf2ade0feeb9e8bc2857d51",
+  "esperado": "La meta es que hagas menos pasos y que los fondos no queden repartidos por todos lados.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La meta es que hagas menos pasos y que los fondos no queden repartidos por todos lados."
+ },
+ "06": {
+  "sha": "6e006648069ea477893723e2b394dbc182e0f92d",
+  "esperado": "Pero es compleja y depende de que otros se sumen. Antes de mover tus fondos, probá con un monto chico.",
+  "score": 0.9,
+  "faltan": [
+   "pero"
+  ],
+  "oido": "Error es compleja y depende de que otros se sumen. Antes de mover tus fondos, prueba con un monto chico."
+ },
+ "07": {
+  "sha": "c9fd732fd55167c4043cdfd71f26f8567dc834d4",
+  "esperado": "La idea es ambiciosa y falta verla funcionar a gran escala. El video completo está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La idea es ambiciosa y falta verla funcionar a gran escala. El video completo está en el canal."
+ }
+}

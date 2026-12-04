@@ -9,3 +9,4 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | Capas 2 | Las capas 2 de Ethereum: cómo escala la red |  | 14:55 | ✅ | ⬜ | ⬜ |
 | Ethereum | Ethereum: la computadora mundial, su historia y cómo funciona | Parte 1 de 2 | 15:24 | ✅ | ⬜ | ✅ |
 | Ethereum | Ethereum por dentro: el modo técnico | Parte 2 de 2 | 15:55 | ✅ | ⬜ | ✅ |
+| Polygon | Polygon: de MATIC a POL |  | 15:48 | ✅ | ⬜ | ⬜ |

@@ -1,0 +1,53 @@
+{
+ "01": {
+  "sha": "2b09473841d897f378084e81ddc7c6839113ec00",
+  "esperado": "A Polygon la suelen llamar capa dos. Pero cuando nació, funcionaba de otra manera.",
+  "score": 0.815,
+  "faltan": [],
+  "oido": "A poligona suelen llamar capa 2, pero cuando nació funcionaba de otra manera."
+ },
+ "02": {
+  "sha": "d8fcca9ab75f9747b5ac86d2a6d8b1250149b83b",
+  "esperado": "Una cadena puede apoyarse en Ethereum para revisar, o cuidarse con un equipo propio.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una cadena puede apoyarse en Ethereum para revisar o cuidarse con un equipo propio."
+ },
+ "03": {
+  "sha": "bafdad22e7fdeb0242033297a249a1ce0e5799e7",
+  "esperado": "La cadena lateral tiene sus propios validadores. Ellos confirman todo, y se conecta con un puente.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La cadena lateral tiene sus propios validadores. Ellos confirman todo y se conecta con un puente."
+ },
+ "04": {
+  "sha": "8946f42a90fcde4ebd87e747a2c7ff9a6c190633",
+  "esperado": "Polygon junta muchos bloques, hace un resumen y lo deja escrito en Ethereum. Pero no revisa las cuentas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Polygon junta muchos bloques, hace un resumen y lo deja escrito en Ethereum, pero no revisa las cuentas."
+ },
+ "05": {
+  "sha": "4851b8b5bddc6b9ab9f71b0af359b7b89bd410f4",
+  "esperado": "Entonces confiás en sus validadores y en quienes pueden cambiar el puente. Eso conviene saberlo.",
+  "score": 0.933,
+  "faltan": [
+   "validadores"
+  ],
+  "oido": "Entonces confías en sus aliadores y en quienes pueden cambiar el puente. Eso conviene saberlo."
+ },
+ "06": {
+  "sha": "d9c7fdfaa4410c2e698675f94ff87065f49ef2c8",
+  "esperado": "Antes de usar una cadena, preguntá quién confirma y quién puede cambiar las reglas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Antes de usar una cadena, pregunta quién confirma y quién puede cambiar las reglas."
+ },
+ "07": {
+  "sha": "3f62405c2618650c4ba130862a7bfc1d5e8bc9c2",
+  "esperado": "No alcanza con el nombre. Mirá el video completo de Polygon en el canal.",
+  "score": 0.929,
+  "faltan": [],
+  "oido": "No alcanza con el nombre, mira el video completo de poligón en el canal."
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "A Poli gon la suelen llamar capa dos. Pero cuando nació, funcionaba de otra manera."
+    },
+    {
+      "id": "02",
+      "text": "Una cadena puede apoyar se en Etérium para revisar, o cuidar se con un equipo propio."
+    },
+    {
+      "id": "03",
+      "text": "La cadena lateral tiene sus propios validadores. Ellos confir man todo, y se conecta con un puente."
+    },
+    {
+      "id": "04",
+      "text": "Poli gon junta muchos bloques, hace un resumen y lo deja escrito en Etérium. Pero no revisa las cuentas."
+    },
+    {
+      "id": "05",
+      "text": "Entonces confiás en sus validadores y en quienes pueden cambiar el puente. Eso conviene saberlo."
+    },
+    {
+      "id": "06",
+      "text": "Antes de usar una cadena, preguntá quién confir ma y quién puede cambiar las reglas."
+    },
+    {
+      "id": "07",
+      "text": "No alcanza con el nombre. Mirá el video completo de Poli gon en el canal."
+    }
+  ]
+}

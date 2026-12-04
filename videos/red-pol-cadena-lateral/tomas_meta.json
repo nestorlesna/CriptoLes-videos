@@ -1,0 +1,53 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.319,
+    "score": 0.815,
+    "faltan": [],
+    "oido": "A poligona suelen llamar capa 2, pero cuando nació funcionaba de otra manera."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.075,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Una cadena puede apoyarse en Ethereum para revisar o cuidarse con un equipo propio."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.969,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La cadena lateral tiene sus propios validadores. Ellos confirman todo y se conecta con un puente."
+  },
+  {
+    "id": "04",
+    "duration_s": 4.923,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Polygon junta muchos bloques, hace un resumen y lo deja escrito en Ethereum, pero no revisa las cuentas."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.505,
+    "score": 0.933,
+    "faltan": [
+      "validadores"
+    ],
+    "oido": "Entonces confías en sus aliadores y en quienes pueden cambiar el puente. Eso conviene saberlo."
+  },
+  {
+    "id": "06",
+    "duration_s": 3.947,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Antes de usar una cadena, pregunta quién confirma y quién puede cambiar las reglas."
+  },
+  {
+    "id": "07",
+    "duration_s": 3.518,
+    "score": 0.929,
+    "faltan": [],
+    "oido": "No alcanza con el nombre, mira el video completo de poligón en el canal."
+  }
+]

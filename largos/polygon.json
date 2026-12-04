@@ -1,0 +1,1265 @@
+{
+  "slug": "polygon",
+  "titulo": "Polygon: de MATIC a POL",
+  "red": "Polygon",
+  "color": "#9B6CF2",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Solana: la apuesta por la velocidad",
+  "miniatura": {
+    "ticker": "POL",
+    "titulo": [
+      "Polygon",
+      "**de MATIC a POL**"
+    ],
+    "sello": "Historia"
+  },
+  "youtube": {
+    "titulo": "Polygon explicado: de MATIC a POL, ¿capa 2 o cadena lateral? | Cripto desde cero",
+    "descripcion": "🟣 POLYGON — De Matic Network a POL: qué es, cómo funciona y en quién confiás cuando la usás.\n\nCuarta entrega de la serie sobre las grandes redes. Con ejemplos cotidianos: cadena lateral contra capa 2, el puente, los puntos de control, la zkEVM, la AggLayer y el cambio de moneda.\n\n⏱️ CAPÍTULOS\n{{CAPITULOS}}\n\n📖 GLOSARIO\n• Cadena lateral: una cadena aparte, con sus propios validadores, conectada a otra por un puente.\n• Capa 2: una red que procesa afuera y se apoya en Ethereum para revisar.\n• Punto de control: un resumen de muchos bloques que queda anotado en Ethereum.\n• Puente: el mecanismo para pasar fondos de una red a otra.\n• POL: la moneda de Polygon, que reemplazó a MATIC.\n\n⚠️ OJO CON\nAntes de enviar, revisá la red y la versión de la moneda. Ningún canje necesita tu frase semilla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\n🎓 SIGUIENTE VIDEO: {{SIGUIENTE}}\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Polygon #POL #MATIC #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "polygon",
+      "qué es polygon",
+      "matic a pol",
+      "pol",
+      "cadena lateral",
+      "capa 2",
+      "ethereum",
+      "agglayer",
+      "criptomonedas en español",
+      "cripto desde cero"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 4",
+        "titulo": [
+          "Polygon",
+          "**de MATIC a POL**"
+        ],
+        "sub": "La capa 2 que al principio no lo era",
+        "ticker": "POL",
+        "vo": "En el video anterior vimos las capas 2 de Ethereum. Hoy toca una red que casi todo el mundo metía en esa bolsa, y que en realidad había nacido como otra cosa. Se llama Polygon. Antes se llamaba Matic, cambió de nombre, cambió de moneda y cambió varias veces de estrategia. Su historia sirve para aprender algo muy útil: que dos redes baratas pueden protegerte de maneras muy distintas."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Es una capa 2 o una cadena aparte?",
+              "cue": "una cadena aparte"
+            },
+            {
+              "text": "¿Por qué cambió de nombre y de moneda?",
+              "cue": "de moneda"
+            },
+            {
+              "text": "¿Cuánto estás confiando cuando la usás?",
+              "cue": "estás confiando"
+            }
+          ],
+          "vo": "Vamos a responder tres preguntas. La primera: si Polygon es una capa 2 o una cadena aparte. La segunda: por qué cambió de nombre y de moneda, y qué pasó con los que ya tenían la anterior. Y la tercera, la más práctica: cuánto estás confiando, y en quién, cuando mandás plata por ahí. Como en toda la serie, no vamos a hablar de precios ni a decirte qué comprar."
+        }
+      ]
+    },
+    {
+      "titulo": "Matic Network",
+      "sub": "El origen: abaratar Ethereum",
+      "icono": "semilla",
+      "vo": "Capítulo dos. El origen, cuando se llamaba Matic.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De Matic a la red en marcha",
+          "eventos": [
+            {
+              "fecha": "2017",
+              "titulo": "Nace Matic",
+              "detalle": "Un equipo desde India",
+              "cue": "en 2017"
+            },
+            {
+              "fecha": "2019",
+              "titulo": "Venta del token",
+              "detalle": "Financiar el proyecto",
+              "cue": "en 2019"
+            },
+            {
+              "fecha": "2020",
+              "titulo": "Red principal",
+              "detalle": "Empieza a funcionar",
+              "cue": "en 2020"
+            }
+          ],
+          "vo": "El proyecto nació en 2017 con el nombre de Matic Network, impulsado desde India por Jaynti Kanani, Sandeep Nailwal y Anurag Arjun, a quienes después se sumó Mihailo Bjelic. La idea era sencilla de decir y difícil de hacer: que usar aplicaciones de Ethereum saliera mucho menos. Su moneda, MATIC, se vendió al público en 2019, y la red principal empezó a funcionar en 2020."
+        },
+        {
+          "kind": "analogia",
+          "head": "La avenida y la calle paralela",
+          "a": {
+            "icono": "cadena",
+            "label": "Ethereum",
+            "cue": "la avenida",
+            "detalle": "Muy usada, lugar caro"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "intercambio",
+            "label": "Matic",
+            "cue": "calle paralela",
+            "detalle": "Al lado, con más lugar"
+          },
+          "vo": "Imaginalo así. Ethereum era como la avenida principal de una ciudad: segura, conocida por todos, y llena. Cuando hay embotellamiento, avanzar cuesta caro. Matic propuso abrir una calle paralela, con sus propios semáforos, conectada a la avenida por un par de esquinas. Por la calle paralela se circula rápido y barato. La pregunta importante es quién vigila esa calle.",
+          "nota": {
+            "text": "La clave es **quién vigila** la calle paralela.",
+            "cue": "quién vigila"
+          }
+        },
+        {
+          "kind": "flujo",
+          "head": "Ir y volver",
+          "nodos": [
+            {
+              "icono": "candado",
+              "label": "Depositás",
+              "cue": "se bloquean",
+              "detalle": "Los fondos quedan en Ethereum"
+            },
+            {
+              "icono": "moneda",
+              "label": "Recibís",
+              "cue": "una representación",
+              "detalle": "El equivalente del otro lado"
+            },
+            {
+              "icono": "llave",
+              "label": "Volvés",
+              "cue": "para volver",
+              "detalle": "Se destruye y se libera"
+            }
+          ],
+          "vo": "La conexión entre las dos calles es un puente. Cuando mandás fondos hacia Matic, se bloquean en un contrato de Ethereum, y del otro lado aparece una representación de esos fondos, que podés usar libremente. Para volver, hacés el camino inverso: la representación se destruye y se libera lo que había quedado guardado. Todo depende de que el puente esté bien hecho y bien cuidado.",
+          "nota": {
+            "text": "El puente **guarda** de un lado y **representa** del otro.",
+            "cue": "Todo depende"
+          }
+        },
+        {
+          "kind": "ideas",
+          "head": "Compatible con Ethereum",
+          "icono": "computadora",
+          "items": [
+            {
+              "text": "La misma máquina virtual",
+              "cue": "misma máquina"
+            },
+            {
+              "text": "Las mismas direcciones y billeteras",
+              "cue": "las mismas direcciones"
+            },
+            {
+              "text": "Copiar una aplicación es fácil",
+              "cue": "casi sin cambios"
+            }
+          ],
+          "vo": "Hubo una decisión que ayudó mucho. La calle paralela usa la misma máquina virtual que Ethereum, la computadora compartida que vimos en esta serie. Eso significa que podés usar las mismas direcciones y las mismas billeteras, y que los programadores pueden llevar una aplicación casi sin cambios. No había que aprender todo de nuevo. Solo había que elegir otra red en la billetera."
+        }
+      ]
+    },
+    {
+      "titulo": "¿Cadena lateral o capa 2?",
+      "sub": "Dónde está la seguridad",
+      "icono": "balanza",
+      "vo": "Capítulo tres. La gran confusión.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos maneras de escalar",
+          "cols": [
+            {
+              "titulo": "Capa 2 (rollup)",
+              "icono": "escudo",
+              "items": [
+                {
+                  "text": "Deja los datos en Ethereum",
+                  "cue": "datos en Ethereum"
+                },
+                {
+                  "text": "Ethereum puede revisar o juzgar",
+                  "cue": "puede revisar"
+                }
+              ]
+            },
+            {
+              "titulo": "Cadena lateral",
+              "icono": "intercambio",
+              "items": [
+                {
+                  "text": "Tiene sus propios validadores",
+                  "cue": "propios validadores"
+                },
+                {
+                  "text": "La protege su propio grupo",
+                  "cue": "su propio grupo"
+                }
+              ]
+            }
+          ],
+          "vo": "En el video de capas 2 vimos que un rollup trabaja afuera, pero deja los datos en Ethereum, y Ethereum puede revisar el resultado. Una cadena lateral es otra cosa. Tiene sus propios validadores, su propio consenso y su propia seguridad. Se comunica con Ethereum, pero la protege su propio grupo. Las dos pueden ser rápidas y baratas. La diferencia aparece el día que algo sale mal."
+        },
+        {
+          "kind": "flujo",
+          "head": "Las fotos que manda a Ethereum",
+          "nodos": [
+            {
+              "icono": "bloques",
+              "label": "Muchos bloques",
+              "cue": "muchos bloques"
+            },
+            {
+              "icono": "etiqueta",
+              "label": "Un resumen",
+              "cue": "un resumen",
+              "detalle": "Una huella de todo el tramo"
+            },
+            {
+              "icono": "cadena",
+              "label": "Queda en Ethereum",
+              "cue": "queda anotado",
+              "detalle": "Se llama punto de control"
+            }
+          ],
+          "vo": "La red de Polygon, que se llama Polygon PoS, hace algo que alimenta la confusión. Cada cierto tiempo toma muchos bloques, calcula un resumen, una especie de huella de todo ese tramo, y ese resumen queda anotado en Ethereum. Se lo llama punto de control. Sirve como constancia y se usa para los retiros. Pero es una huella firmada por los validadores de Polygon, no los datos completos.",
+          "nota": {
+            "text": "Anotar un resumen **no** es lo mismo que revisar las cuentas.",
+            "cue": "no los datos"
+          }
+        },
+        {
+          "kind": "analogia",
+          "head": "El acta y los comprobantes",
+          "a": {
+            "icono": "etiqueta",
+            "label": "Un acta firmada",
+            "cue": "el acta",
+            "detalle": "Dice cómo quedó todo"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "libro",
+            "label": "Los comprobantes",
+            "cue": "los comprobantes",
+            "detalle": "Permiten rehacer las cuentas"
+          },
+          "vo": "Es como un club que cada semana lleva al escribano el acta firmada por su comisión, donde dice cómo quedaron las cuentas. El escribano guarda el acta y puede probar que existió. Pero no recibe los comprobantes, así que no puede rehacer las sumas. Si la mayoría de la comisión firma algo falso, el acta por sí sola no alcanza para descubrirlo desde afuera.",
+          "nota": {
+            "text": "Con un acta, confiás en **quienes la firman**.",
+            "cue": "no puede rehacer"
+          }
+        },
+        {
+          "kind": "capas",
+          "head": "En quién confiás en cada piso",
+          "capas": [
+            {
+              "titulo": "Tu billetera",
+              "detalle": "Tu clave, tu responsabilidad.",
+              "icono": "llave",
+              "cue": "tu clave"
+            },
+            {
+              "titulo": "Polygon PoS",
+              "detalle": "Sus validadores ordenan y confirman.",
+              "icono": "grupo",
+              "cue": "sus validadores"
+            },
+            {
+              "titulo": "Ethereum",
+              "detalle": "Guarda el puente y los resúmenes.",
+              "icono": "cadena",
+              "cue": "el puente y los resúmenes"
+            }
+          ],
+          "vo": "Cuando usás Polygon PoS hay tres cosas apiladas. Arriba, tu clave, que sigue siendo responsabilidad tuya. En el medio, la red, donde sus validadores ordenan y confirman las operaciones: ahí está la seguridad del día a día. Y abajo, Ethereum, que guarda el puente y los resúmenes, pero que no vuelve a hacer las cuentas. Por eso, estrictamente, no hereda toda su seguridad."
+        },
+        {
+          "kind": "ideas",
+          "head": "¿Cómo la clasifican hoy?",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "Se la suele llamar **capa 2**",
+              "cue": "la llaman"
+            },
+            {
+              "text": "El sitio ethbeat la describe como **cadena lateral**",
+              "cue": "cadena lateral"
+            },
+            {
+              "text": "Mirá quién garantiza, no el nombre",
+              "cue": "no el nombre"
+            }
+          ],
+          "vo": "Y hasta hoy las fuentes no se ponen de acuerdo. En muchos lugares la llaman capa 2. En cambio ethbeat, un sitio dedicado a revisar capas 2, la describe como una cadena lateral compatible con Ethereum, y advierte que desde Ethereum no se revisa si las cuentas son válidas. La enseñanza vale para cualquier red: mirá quién garantiza tus fondos, no el nombre con el que la promocionan."
+        }
+      ]
+    },
+    {
+      "titulo": "2021: el gran salto",
+      "sub": "Nombre nuevo y mucha gente",
+      "icono": "cohete",
+      "vo": "Capítulo cuatro. El año en que explotó.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "El año del cambio",
+          "eventos": [
+            {
+              "fecha": "Feb 2021",
+              "titulo": "Ahora es Polygon",
+              "detalle": "Un proyecto más amplio",
+              "cue": "febrero de 2021"
+            },
+            {
+              "fecha": "2021",
+              "titulo": "Comisiones por las nubes",
+              "detalle": "En Ethereum",
+              "cue": "carísimo"
+            },
+            {
+              "fecha": "2021",
+              "titulo": "Llega el público",
+              "detalle": "Aplicaciones y juegos",
+              "cue": "se mudaron"
+            }
+          ],
+          "vo": "En febrero de 2021, Matic pasó a llamarse Polygon. El nombre nuevo anunciaba una ambición más grande: ya no ser una sola cadena, sino una familia de soluciones para escalar Ethereum. El momento ayudó muchísimo. Ese año usar Ethereum era carísimo, y como en Polygon las operaciones costaban una fracción muy chica, muchas aplicaciones y usuarios se mudaron o abrieron una versión ahí."
+        },
+        {
+          "kind": "flujo",
+          "head": "El caso de Bruno",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Bruno",
+              "cue": "Bruno quiere",
+              "detalle": "Juega y compra cosas chicas"
+            },
+            {
+              "icono": "cruz",
+              "label": "En Ethereum",
+              "cue": "en Ethereum",
+              "detalle": "La comisión supera la compra"
+            },
+            {
+              "icono": "check",
+              "label": "En Polygon",
+              "cue": "En Polygon",
+              "detalle": "La comisión es de centavos"
+            }
+          ],
+          "vo": "Sigamos a un personaje. Bruno quiere comprar un objeto de un juego que vale muy poco. Si la operación se hace en Ethereum en un momento de furor, la comisión puede superar de lejos el precio del objeto, así que no tiene sentido. En Polygon la misma compra paga una comisión de centavos o menos. Juegos, coleccionables y pagos chicos de pronto fueron posibles.",
+          "nota": {
+            "text": "Con comisiones bajas aparecen usos que antes **no cerraban**.",
+            "cue": "fueron posibles"
+          }
+        },
+        {
+          "kind": "ideas",
+          "head": "Las marcas se acercan",
+          "icono": "edificio",
+          "items": [
+            {
+              "text": "Avatares coleccionables en Reddit",
+              "cue": "Reddit"
+            },
+            {
+              "text": "Un programa de fidelidad de Starbucks",
+              "cue": "Starbucks"
+            },
+            {
+              "text": "Varias de esas pruebas se cerraron",
+              "cue": "se cerraron"
+            }
+          ],
+          "vo": "También se acercaron empresas muy conocidas. El foro Reddit lanzó avatares coleccionables sobre Polygon, y la cadena de cafeterías Starbucks probó un programa de fidelidad. Fue una vidriera enorme. Pero conviene contar el final: varias de esas pruebas se enfriaron o se cerraron, como la de Starbucks a comienzos de 2024. Que una empresa pruebe una tecnología no garantiza que se quede."
+        },
+        {
+          "kind": "alerta",
+          "head": "El susto de diciembre de 2021",
+          "titulo": "Una falla grave en un contrato",
+          "items": [
+            {
+              "text": "Alguien podía tomar fondos que no eran suyos",
+              "cue": "que no eran suyos"
+            },
+            {
+              "text": "Se llevaron unas 800 mil monedas",
+              "cue": "ochocientas mil"
+            },
+            {
+              "text": "Se corrigió con una actualización de urgencia",
+              "cue": "de urgencia"
+            }
+          ],
+          "consejo": {
+            "text": "El tamaño trae **riesgo**: el código puede fallar.",
+            "cue": "conviene recordar"
+          },
+          "vo": "En diciembre de 2021 hubo un susto serio. Se descubrió una falla en un contrato de la red que permitía mover monedas que no eran suyos a quien supiera aprovecharla. El equipo la corrigió con una actualización de urgencia, pero antes alguien alcanzó a llevarse unas ochocientas mil monedas MATIC. Es algo que conviene recordar: una red puede ser muy usada y aun así tener errores graves en el código."
+        }
+      ]
+    },
+    {
+      "titulo": "La apuesta ZK",
+      "sub": "Conocimiento cero y muchas cadenas",
+      "icono": "foco",
+      "vo": "Capítulo cinco. La apuesta por el conocimiento cero.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Comprar equipos",
+          "eventos": [
+            {
+              "fecha": "Ago 2021",
+              "titulo": "Hermez",
+              "detalle": "Unos 250 millones de dólares",
+              "cue": "Hermez"
+            },
+            {
+              "fecha": "Fines 2021",
+              "titulo": "Mir",
+              "detalle": "Otro equipo de criptografía",
+              "cue": "Mir"
+            },
+            {
+              "fecha": "Mar 2023",
+              "titulo": "zkEVM",
+              "detalle": "Una capa 2 de verdad",
+              "cue": "marzo de 2023"
+            }
+          ],
+          "vo": "Polygon también quiso tener capas 2 en sentido estricto, y apostó fuerte por las pruebas de conocimiento cero. En agosto de 2021 sumó al equipo de Hermez, en una operación de unos doscientos cincuenta millones de dólares pagada en su propia moneda. A fines de ese año sumó a otro equipo, Mir. Y en marzo de 2023 abrió la zkEVM, una capa 2 aparte que demostraba matemáticamente sus cuentas."
+        },
+        {
+          "kind": "analogia",
+          "head": "Dos redes, un mismo apellido",
+          "a": {
+            "icono": "intercambio",
+            "label": "Polygon PoS",
+            "cue": "la red de siempre",
+            "detalle": "Validadores propios"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "escudo",
+            "label": "Polygon zkEVM",
+            "cue": "la zkEVM",
+            "detalle": "Pruebas en Ethereum"
+          },
+          "vo": "Acá la confusión se multiplicó. Con el apellido Polygon convivían dos cosas distintas. Por un lado, la red de siempre, protegida por sus validadores. Por otro, la zkEVM, que enviaba pruebas a Ethereum para que las controlara. Mismo apellido, garantías diferentes. Y la mayoría de la gente y de los fondos se quedó en la primera, la de siempre.",
+          "nota": {
+            "text": "Mismo apellido, **garantías distintas**.",
+            "cue": "garantías diferentes"
+          }
+        },
+        {
+          "kind": "linea",
+          "head": "Y la zkEVM se apagó",
+          "eventos": [
+            {
+              "fecha": "Jun 2025",
+              "titulo": "El anuncio",
+              "detalle": "Un año de aviso",
+              "cue": "junio de 2025"
+            },
+            {
+              "fecha": "Jul 2026",
+              "titulo": "Apagado",
+              "detalle": "Deja de producir bloques",
+              "cue": "julio de 2026"
+            }
+          ],
+          "vo": "El experimento no prosperó. En junio de 2025 Polygon anunció que iba a retirar la zkEVM, reconociendo demoras técnicas y poca diferenciación frente a otras opciones, y dio un año de aviso. En julio de 2026 la apagó. Quien tenía fondos ahí necesitaba sacarlos o reclamarlos. Es una lección importante: en cripto una red también puede cerrar, y conviene estar atento a los avisos oficiales."
+        },
+        {
+          "kind": "capas",
+          "head": "Polygon 2.0 y AggLayer",
+          "capas": [
+            {
+              "titulo": "Muchas cadenas",
+              "detalle": "Cada una para lo suyo.",
+              "icono": "bloques",
+              "cue": "muchas cadenas"
+            },
+            {
+              "titulo": "AggLayer",
+              "detalle": "Las conecta y controla los traspasos.",
+              "icono": "intercambio",
+              "cue": "agregación"
+            },
+            {
+              "titulo": "Ethereum",
+              "detalle": "La base donde se liquida.",
+              "icono": "cadena",
+              "cue": "la base"
+            }
+          ],
+          "vo": "En paralelo, en 2023 presentaron una visión llamada Polygon 2.0, y en 2024 una pieza clave, la AggLayer, o capa de agregación. La idea es que existan muchas cadenas, cada una para lo suyo, y que esta pieza las conecte usando pruebas criptográficas, con Ethereum como la base. El objetivo es que pasar de una a otra se sienta como moverse dentro de una sola red."
+        },
+        {
+          "kind": "comparacion",
+          "head": "La promesa y la realidad",
+          "cols": [
+            {
+              "titulo": "Lo que promete",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Menos fondos repartidos",
+                  "cue": "fondos repartidos"
+                },
+                {
+                  "text": "Traspasos entre cadenas más simples",
+                  "cue": "más simples"
+                }
+              ]
+            },
+            {
+              "titulo": "A tener presente",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Es compleja y todavía joven",
+                  "cue": "todavía joven"
+                },
+                {
+                  "text": "Depende de que otros se sumen",
+                  "cue": "se sumen"
+                }
+              ]
+            }
+          ],
+          "vo": "Si funciona, resuelve un dolor real: hoy muchas redes tienen sus fondos repartidos y moverse entre ellas es incómodo y riesgoso, así que traspasos más simples serían un avance. Pero es una pieza compleja y todavía joven, y su valor depende de que muchas cadenas se sumen. En noviembre de 2026 anunciaron su versión uno punto cero. Falta ver cuánto se usa."
+        }
+      ]
+    },
+    {
+      "titulo": "De MATIC a POL",
+      "sub": "El cambio de moneda",
+      "icono": "moneda",
+      "vo": "Capítulo seis. El cambio de moneda.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Qué pasó en septiembre de 2024",
+          "nodos": [
+            {
+              "icono": "moneda",
+              "label": "MATIC",
+              "cue": "cada MATIC"
+            },
+            {
+              "icono": "intercambio",
+              "label": "Uno a uno",
+              "cue": "uno a uno",
+              "detalle": "4 de septiembre de 2024"
+            },
+            {
+              "icono": "moneda",
+              "label": "POL",
+              "cue": "un POL"
+            }
+          ],
+          "vo": "El 4 de septiembre de 2024 comenzó el reemplazo de MATIC por una moneda nueva, llamada POL. La proporción fue uno a uno: cada MATIC pasaba a ser un POL. No fue un reparto ni un premio, fue un cambio de ficha. Desde entonces, POL es la moneda con la que se pagan las comisiones en la red de Polygon y con la que los validadores dejan su garantía."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Había que hacer algo?",
+          "cols": [
+            {
+              "titulo": "En Polygon PoS",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "El cambio fue automático",
+                  "cue": "automático"
+                },
+                {
+                  "text": "Solo actualizar el nombre en la billetera",
+                  "cue": "actualizar el nombre"
+                }
+              ]
+            },
+            {
+              "titulo": "En Ethereum",
+              "icono": "intercambio",
+              "items": [
+                {
+                  "text": "Había que migrar",
+                  "cue": "hacer el cambio"
+                },
+                {
+                  "text": "Por el portal oficial",
+                  "cue": "portal oficial"
+                }
+              ]
+            }
+          ],
+          "vo": "Qué tenía que hacer cada persona dependía de dónde guardaba sus monedas. Si estaban en la red de Polygon, el cambio fue automático: como mucho había que actualizar el nombre de la moneda en la billetera. En cambio, quien tenía MATIC en la red de Ethereum tenía que hacer el cambio por su cuenta, usando el portal oficial. Según la propia Polygon, un año después ya se había migrado casi todo."
+        },
+        {
+          "kind": "dato",
+          "head": "Una diferencia importante",
+          "datos": [
+            {
+              "valor": "1 a 1",
+              "etiqueta": "Proporción del cambio",
+              "cue": "proporción"
+            },
+            {
+              "valor": "2 %",
+              "etiqueta": "Emisión nueva por año, prevista por una década",
+              "cue": "dos por ciento"
+            }
+          ],
+          "vo": "El cambio no fue solo de nombre. MATIC tenía un máximo fijo. POL, en cambio, prevé emitir monedas nuevas: un dos por ciento por año durante una década, repartido entre premios para validadores y un fondo comunitario para financiar proyectos. La proporción del canje fue pareja, pero las reglas de emisión cambiaron. Esas reglas se pueden modificar con votaciones de la propia comunidad.",
+          "nota": {
+            "text": "Mismo canje, **otras reglas** de emisión.",
+            "cue": "las reglas de emisión"
+          }
+        },
+        {
+          "kind": "alerta",
+          "head": "La trampa de las migraciones",
+          "titulo": "Cada cambio de moneda atrae estafadores",
+          "items": [
+            {
+              "text": "Mensajes que apuran para canjear",
+              "cue": "te apuran"
+            },
+            {
+              "text": "Páginas que imitan el portal oficial",
+              "cue": "imitan"
+            },
+            {
+              "text": "Pedidos de tu frase semilla",
+              "cue": "frase semilla"
+            }
+          ],
+          "consejo": {
+            "text": "Ningún canje real necesita tu **frase semilla**.",
+            "cue": "Ningún canje"
+          },
+          "vo": "Los cambios de moneda son el momento favorito de los estafadores. Aparecen mensajes que te apuran, páginas que imitan al portal oficial y supuestos asistentes que ofrecen ayuda y piden la frase semilla. Ningún canje real necesita tu frase semilla. Si alguna vez una red que usás anuncia un cambio, entrá escribiendo vos la dirección oficial, sin seguir enlaces que te lleguen."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Validadores, resúmenes y puente",
+      "icono": "computadora",
+      "vo": "Capítulo siete. El modo técnico.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Dos programas, dos tareas",
+          "capas": [
+            {
+              "titulo": "Bor",
+              "detalle": "Arma los bloques y ejecuta.",
+              "icono": "bloques",
+              "cue": "Bor"
+            },
+            {
+              "titulo": "Heimdall",
+              "detalle": "Coordina validadores y confirma.",
+              "icono": "grupo",
+              "cue": "Heimdall"
+            },
+            {
+              "titulo": "Contratos en Ethereum",
+              "detalle": "Reciben los puntos de control.",
+              "icono": "cadena",
+              "cue": "contratos en Ethereum"
+            }
+          ],
+          "vo": "Por dentro, cada participante usa dos programas. Uno se llama Bor y es el que ejecuta las operaciones y arma los bloques. El otro se llama Heimdall, y es la capa de consenso: elige a quién le toca producir, vigila que se cumpla y confirma. Además, Heimdall junta tramos de bloques y envía los puntos de control a contratos en Ethereum. Es como tener un cajero y, al lado, un supervisor."
+        },
+        {
+          "kind": "dato",
+          "head": "Quiénes validan",
+          "datos": [
+            {
+              "valor": "105",
+              "etiqueta": "Tope de validadores activos",
+              "cue": "ciento cinco"
+            },
+            {
+              "valor": "2/3",
+              "etiqueta": "De lo apostado debe firmar",
+              "cue": "dos tercios"
+            }
+          ],
+          "vo": "La red usa prueba de participación: para participar hay que poner POL como garantía. Hay un tope de ciento cinco activos, y según ethbeat la entrada requiere permiso, no alcanza con juntar la garantía. Para dar algo por confirmado hace falta el acuerdo de más de dos tercios de lo apostado. Cualquiera puede delegar sus monedas en un validador, pero producir bloques está en pocas manos comparado con Ethereum.",
+          "nota": {
+            "text": "Pocos validadores: **rápido**, pero más concentrado.",
+            "cue": "en pocas manos"
+          }
+        },
+        {
+          "kind": "flujo",
+          "head": "Cuándo algo queda firme",
+          "nodos": [
+            {
+              "icono": "bloque",
+              "label": "Entra en un bloque",
+              "cue": "en un bloque",
+              "detalle": "Segundos"
+            },
+            {
+              "icono": "check",
+              "label": "Queda confirmado",
+              "cue": "queda confirmado",
+              "detalle": "Por los validadores"
+            },
+            {
+              "icono": "cadena",
+              "label": "Llega a Ethereum",
+              "cue": "punto de control",
+              "detalle": "Más tarde"
+            }
+          ],
+          "vo": "Hay distintos grados de firmeza. Primero tu operación entra en un bloque, y eso tarda segundos. Poco después queda confirmado por los validadores de Polygon; con la actualización de Heimdall de julio de 2025, esa confirmación pasó a tardar pocos segundos. Y más tarde, tu operación queda cubierta por un punto de control en Ethereum, que se envía aproximadamente cada media hora."
+        },
+        {
+          "kind": "flujo",
+          "head": "Retirar hacia Ethereum",
+          "nodos": [
+            {
+              "icono": "cruz",
+              "label": "Destruís en Polygon",
+              "cue": "se destruye"
+            },
+            {
+              "icono": "reloj",
+              "label": "Esperás el resumen",
+              "cue": "esperar",
+              "detalle": "Alrededor de media hora o más"
+            },
+            {
+              "icono": "llave",
+              "label": "Reclamás en Ethereum",
+              "cue": "reclamás",
+              "detalle": "Con comisión de Ethereum"
+            }
+          ],
+          "vo": "Eso explica los retiros. Para volver a Ethereum por el puente oficial, primero se destruye la representación en Polygon. Después hay que esperar a que ese movimiento quede incluido en un punto de control, lo que suele llevar desde cerca de media hora hasta algunas horas. Recién entonces reclamás tus fondos en Ethereum, y esa última operación paga la comisión de Ethereum."
+        },
+        {
+          "kind": "alerta",
+          "head": "Quién puede cambiar las reglas",
+          "titulo": "Los contratos del puente se pueden modificar",
+          "items": [
+            {
+              "text": "Lo hace un grupo con varias firmas",
+              "cue": "varias firmas"
+            },
+            {
+              "text": "Según ethbeat, sin demora previa",
+              "cue": "sin demora"
+            },
+            {
+              "text": "No habría tiempo para salir antes",
+              "cue": "salir antes"
+            }
+          ],
+          "consejo": {
+            "text": "Preguntá siempre **quién puede cambiar** los contratos.",
+            "cue": "la pregunta"
+          },
+          "vo": "Un detalle que casi nadie mira. Los contratos que sostienen el puente en Ethereum se pueden actualizar. Lo hace un grupo que necesita reunir varias firmas, y según ethbeat el cambio puede aplicarse sin demora previa. Eso significa que, si no te gustara un cambio, no habría tiempo asegurado para salir antes. Por eso, en cualquier red, la pregunta es quién puede cambiar los contratos y con cuánto aviso."
+        }
+      ],
+      "nerd": true
+    },
+    {
+      "titulo": "Hoy: pagos",
+      "sub": "El nuevo foco y los tropiezos",
+      "icono": "billetera",
+      "vo": "Capítulo ocho. Dónde está hoy.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Un giro hacia los pagos",
+          "icono": "billetera",
+          "items": [
+            {
+              "text": "Dólares digitales para mandar y cobrar",
+              "cue": "dólares digitales"
+            },
+            {
+              "text": "Activos tradicionales en forma de token",
+              "cue": "activos tradicionales"
+            },
+            {
+              "text": "Herramientas para empresas",
+              "cue": "para empresas"
+            }
+          ],
+          "vo": "En los últimos años Polygon cambió de foco. Hoy se presenta sobre todo como una red para pagos con dólares digitales y para activos tradicionales representados como tokens, como fondos o bonos. En enero de 2026 presentó un conjunto de herramientas para empresas, llamado Open Money Stack, pensado para cobrar, guardar y pagar. En ese camino compró otras compañías y también recortó personal."
+        },
+        {
+          "kind": "flujo",
+          "head": "Un pago, de punta a punta",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Carla",
+              "cue": "Carla cobra",
+              "detalle": "Trabaja para afuera"
+            },
+            {
+              "icono": "billetes",
+              "label": "Dólar digital",
+              "cue": "dólar digital"
+            },
+            {
+              "icono": "billetera",
+              "label": "Su billetera",
+              "cue": "su billetera",
+              "detalle": "Llega en segundos"
+            }
+          ],
+          "vo": "Un ejemplo. Carla cobra un trabajo para un cliente de otro país. El cliente le envía un dólar digital por Polygon, y en segundos aparece en su billetera, con una comisión muy chica. Después ella tiene que decidir qué hace: guardarlo, usarlo o cambiarlo a moneda local, y ese último paso suele ser el más caro. La red resuelve el viaje, no todo lo demás.",
+          "nota": {
+            "text": "La red barata es solo **una parte** del pago.",
+            "cue": "resuelve el viaje"
+          }
+        },
+        {
+          "kind": "linea",
+          "head": "Los tropiezos recientes",
+          "eventos": [
+            {
+              "fecha": "Jul 2025",
+              "titulo": "Problema tras actualizar",
+              "detalle": "Consenso con fallas",
+              "cue": "julio de 2025"
+            },
+            {
+              "fecha": "Sep 2025",
+              "titulo": "Confirmación demorada",
+              "detalle": "Entre 10 y 15 minutos",
+              "cue": "septiembre"
+            },
+            {
+              "fecha": "Después",
+              "titulo": "Parches",
+              "detalle": "Actualizaciones de la red",
+              "cue": "parches"
+            }
+          ],
+          "vo": "Tampoco faltaron tropiezos. En julio de 2025, justo al actualizar Heimdall, hubo problemas en el consenso. En septiembre de ese año, una falla hizo que la confirmación definitiva se demorara entre diez y quince minutos, aunque los bloques seguían saliendo. Se resolvió con parches y actualizaciones. Ninguna red está libre de errores, y conviene saber que a veces una operación puede quedar esperando."
+        },
+        {
+          "kind": "ideas",
+          "head": "Si algo se demora",
+          "icono": "reloj",
+          "items": [
+            {
+              "text": "Mirá el explorador de bloques",
+              "cue": "explorador"
+            },
+            {
+              "text": "Revisá la página de estado de la red",
+              "cue": "página de estado"
+            },
+            {
+              "text": "No reenvíes a ciegas",
+              "cue": "a ciegas"
+            }
+          ],
+          "vo": "Qué hacer si una operación no avanza. Primero, buscala en un explorador de bloques, que te muestra si la red la recibió. Segundo, mirá la página de estado oficial para saber si hay un problema general. Y tercero, no la reenvíes a ciegas ni aceptes ayuda de desconocidos por mensaje privado. Muchas estafas empiezan justamente cuando alguien está nervioso porque su plata no aparece."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por la red",
+      "icono": "moneda",
+      "vo": "Capítulo nueve. Las monedas de la red.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Lo que vas a ver en tu billetera",
+          "monedas": [
+            {
+              "ticker": "POL",
+              "color": "#8247E5",
+              "nombre": "POL",
+              "rol": "Comisiones y garantía de validadores",
+              "cue": "POL"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USD Coin",
+              "rol": "Dólar digital para pagos",
+              "cue": "USD Coin"
+            },
+            {
+              "ticker": "USDT",
+              "color": "#26A17B",
+              "nombre": "Tether",
+              "rol": "Otro dólar digital muy usado",
+              "cue": "Tether"
+            },
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "Representado a través del puente",
+              "cue": "ether"
+            }
+          ],
+          "vo": "La moneda propia es POL: con ella se pagan las comisiones y es la garantía de los validadores. Además circulan los dólares digitales, como USD Coin y Tether, que son los protagonistas de los pagos. También vas a encontrar ether traído desde Ethereum por el puente, que es una representación y no sirve para pagar la comisión acá. Y encima hay miles de tokens de aplicaciones."
+        },
+        {
+          "kind": "comparacion",
+          "head": "El mismo nombre, dos monedas",
+          "cols": [
+            {
+              "titulo": "Emitida en la red",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "La crea la propia empresa emisora",
+                  "cue": "empresa emisora"
+                }
+              ]
+            },
+            {
+              "titulo": "Traída por puente",
+              "icono": "intercambio",
+              "items": [
+                {
+                  "text": "Representa a la de Ethereum",
+                  "cue": "representa"
+                },
+                {
+                  "text": "Suele llevar una marca en el nombre",
+                  "cue": "una letra"
+                }
+              ]
+            }
+          ],
+          "vo": "Un detalle que genera dolores de cabeza. En Polygon pueden convivir dos versiones de un mismo dólar digital. Una emitida directamente en la red por la empresa emisora, y otra traída por el puente, que representa a la de Ethereum y suele llevar una letra agregada en el nombre. Valen parecido, pero para una aplicación o una casa de cambio son monedas diferentes. Fijate bien cuál te piden."
+        },
+        {
+          "kind": "flujo",
+          "head": "Sin POL no te movés",
+          "nodos": [
+            {
+              "icono": "billetes",
+              "label": "Te llega un dólar digital",
+              "cue": "te llega"
+            },
+            {
+              "icono": "cruz",
+              "label": "No podés enviarlo",
+              "cue": "no podés enviarlo",
+              "detalle": "Falta POL para la comisión"
+            },
+            {
+              "icono": "check",
+              "label": "Conseguís un poco",
+              "cue": "un poco de POL"
+            }
+          ],
+          "vo": "Y un clásico. Te llega un dólar digital a una billetera nueva y, cuando querés mandarlo, la billetera dice que no alcanza para la comisión. Tenés los dólares, pero no podés enviarlo porque la comisión se paga en POL. Necesitás conseguir un poco de POL, aunque sea muy poco. Desconfiá de quien se ofrezca a mandártelo a cambio de datos o de conectar tu billetera a una página."
+        }
+      ]
+    },
+    {
+      "titulo": "Mitos y verdades",
+      "sub": "Lo que se dice de Polygon",
+      "icono": "lupa",
+      "vo": "Capítulo diez. Mitos y verdades.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Polygon es una capa 2 y listo",
+          "cols": [
+            {
+              "titulo": "Mito",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "Tiene la misma seguridad que Ethereum",
+                  "cue": "misma seguridad"
+                }
+              ],
+              "tono": "no",
+              "marca": "no"
+            },
+            {
+              "titulo": "Verdad",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "La red principal depende de sus validadores",
+                  "cue": "sus validadores"
+                },
+                {
+                  "text": "Ethereum guarda puente y resúmenes",
+                  "cue": "resúmenes"
+                }
+              ],
+              "tono": "si",
+              "marca": "si"
+            }
+          ],
+          "vo": "Primer mito: que Polygon tiene la misma seguridad que Ethereum porque es una capa 2. La verdad: su red principal depende de sus validadores. Ethereum guarda el puente y los resúmenes, pero no revisa las cuentas. Eso no la vuelve inútil ni peligrosa por sí misma. Significa que la confianza está puesta en otro lado, y que conviene saberlo antes de dejar mucho dinero ahí."
+        },
+        {
+          "kind": "comparacion",
+          "head": "MATIC desapareció y perdí todo",
+          "cols": [
+            {
+              "titulo": "Mito",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "Mis monedas viejas ya no existen",
+                  "cue": "ya no existen"
+                }
+              ],
+              "tono": "no",
+              "marca": "no"
+            },
+            {
+              "titulo": "Verdad",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Se canjean uno a uno por POL",
+                  "cue": "uno a uno"
+                },
+                {
+                  "text": "En la red de Polygon fue automático",
+                  "cue": "automático"
+                }
+              ],
+              "tono": "si",
+              "marca": "si"
+            }
+          ],
+          "vo": "Segundo mito: que si tenías MATIC, tus monedas ya no existen. La verdad es que el canje es uno a uno por POL, y para quienes las tenían en la red de Polygon fue automático. Si tenías MATIC en Ethereum y nunca hiciste el cambio, informate solamente en los canales oficiales. Y no te dejes apurar por nadie que diga que el plazo vence en minutos."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Si es barato, es todo lo mismo",
+          "cols": [
+            {
+              "titulo": "Mito",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "Todas las redes baratas son iguales",
+                  "cue": "son iguales"
+                }
+              ],
+              "tono": "no",
+              "marca": "no"
+            },
+            {
+              "titulo": "Verdad",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Cambian los validadores y el puente",
+                  "cue": "el puente"
+                },
+                {
+                  "text": "Cambia quién puede modificar reglas",
+                  "cue": "modificar las reglas"
+                }
+              ],
+              "tono": "si",
+              "marca": "si"
+            }
+          ],
+          "vo": "Tercer mito: que todas las redes baratas son iguales y solo cambia el nombre. La verdad es que cambia quién ordena y confirma las operaciones, cómo funciona el puente, quién puede modificar las reglas y qué pasa si el equipo decide cerrar algo. La comisión se ve en la pantalla. Esas otras cosas no se ven, y son justamente las que importan cuando hay un problema."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas y desventajas",
+      "sub": "Cuándo elegirla y cuándo no",
+      "icono": "balanza",
+      "vo": "Capítulo once. Ventajas y desventajas.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "El balance",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Comisiones muy bajas",
+                  "cue": "comisiones muy bajas"
+                },
+                {
+                  "text": "Compatible con Ethereum",
+                  "cue": "compatible"
+                },
+                {
+                  "text": "Años en funcionamiento",
+                  "cue": "años funcionando"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Seguridad propia, más concentrada",
+                  "cue": "más concentrado"
+                },
+                {
+                  "text": "Puente con poderes de cambio",
+                  "cue": "el puente"
+                },
+                {
+                  "text": "Cambios de rumbo frecuentes",
+                  "cue": "cambió de rumbo"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: comisiones muy bajas, compatible con las billeteras y aplicaciones de Ethereum, y años funcionando con mucho uso. En contra: su seguridad depende de un grupo de validadores más concentrado que el de Ethereum, el puente tiene contratos que se pueden cambiar, y el proyecto cambió de rumbo varias veces, con productos que se anunciaron con entusiasmo y después se apagaron."
+        },
+        {
+          "kind": "tabla",
+          "head": "Tres redes para comparar",
+          "cols": [
+            "Red",
+            "Quién la protege"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Ethereum",
+                "Muchísimos validadores"
+              ],
+              "cue": "En Ethereum"
+            },
+            {
+              "celdas": [
+                "Un rollup",
+                "Datos y pruebas en Ethereum"
+              ],
+              "cue": "En un rollup"
+            },
+            {
+              "celdas": [
+                "Polygon PoS",
+                "Sus propios validadores"
+              ],
+              "cue": "En Polygon"
+            }
+          ],
+          "vo": "Para ubicarla, tres casos. En Ethereum, la protección la dan muchísimos validadores, y por eso el lugar es más caro. En un rollup, los datos y las pruebas vuelven a Ethereum, que puede controlar. En Polygon PoS, protegen sus propios validadores, y Ethereum cumple un papel más limitado. Son tres niveles distintos de confianza y de costo. Ninguno es el mejor para todo."
+        },
+        {
+          "kind": "ideas",
+          "head": "¿Para qué tiene sentido?",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Pagos chicos y frecuentes",
+              "cue": "pagos chicos"
+            },
+            {
+              "text": "Juegos y coleccionables",
+              "cue": "juegos"
+            },
+            {
+              "text": "Para guardar mucho a largo plazo, pensalo",
+              "cue": "a largo plazo"
+            }
+          ],
+          "vo": "Entonces, cuándo tiene sentido. Para pagos chicos y frecuentes, para juegos y coleccionables, o para probar aplicaciones sin gastar de más. Si en cambio se trata de guardar mucho dinero a largo plazo, vale la pena pensar si no conviene una red donde la seguridad pese más que la comisión. Es una comparación de herramientas, no un consejo de inversión: cada caso es distinto."
+        },
+        {
+          "kind": "alerta",
+          "head": "Antes de mandar nada",
+          "titulo": "Tres controles de un minuto",
+          "items": [
+            {
+              "text": "¿El destino acepta la red de Polygon?",
+              "cue": "acepte"
+            },
+            {
+              "text": "¿Es la versión correcta de la moneda?",
+              "cue": "versión correcta"
+            },
+            {
+              "text": "¿Tenés POL para la comisión?",
+              "cue": "para la comisión"
+            }
+          ],
+          "consejo": {
+            "text": "Probá siempre primero con un **monto chico**.",
+            "cue": "monto chico"
+          },
+          "vo": "Antes de mandar nada, tres controles. Que el destino acepte la red de Polygon, porque tu dirección puede verse idéntica en varias redes y el error cuesta caro. Que sea la versión correcta de la moneda que te piden. Y que tengas algo de POL para la comisión. Si es la primera vez, probá con un monto chico, confirmá que llegó, y recién después mandá el resto."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Y qué red viene",
+      "icono": "libro",
+      "vo": "Para cerrar, lo que aprendiste.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Polygon en cinco ideas",
+          "resumen": [
+            {
+              "text": "Nació como Matic para **abaratar** Ethereum",
+              "cue": "abaratar"
+            },
+            {
+              "text": "Su red principal tiene **validadores propios**",
+              "cue": "validadores propios"
+            },
+            {
+              "text": "Ethereum guarda el puente y los **resúmenes**",
+              "cue": "resúmenes"
+            },
+            {
+              "text": "MATIC se canjeó **uno a uno** por POL",
+              "cue": "uno a uno"
+            },
+            {
+              "text": "Mirá **quién garantiza**, no el nombre",
+              "cue": "quién garantiza"
+            }
+          ],
+          "proximoCue": "próximo video",
+          "vo": "En resumen. Polygon nació como Matic para abaratar el uso de Ethereum. Su red principal funciona con validadores propios. Ethereum guarda el puente y los resúmenes, pero no rehace las cuentas. La moneda MATIC se canjeó uno a uno por POL. Y la idea para llevarte a cualquier red: mirá quién garantiza tus fondos, no el nombre. En el próximo video, Solana: la apuesta por la velocidad. Te espero ahí."
+        }
+      ]
+    }
+  ]
+}

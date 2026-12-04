@@ -5,7 +5,7 @@ La lista y su orden salen de `temas/temas.csv`; el estado, de `temas/<clave>.jso
 Para aprobar un video: `"revisado": true` en su JSON; las notas salen de `"notas"` (y de la columna estado del CSV si no hay ficha).
 Subido = el .mp4 está en `salida/subidos/` (lo mueve el dueño del canal después de publicarlo). Identidad visual activa: `b-noche-dorada`.
 
-**Renderizados:** 70 / 70 · **Fichas:** 70 · **Descripción YouTube:** 70 · **Subidos:** 59
+**Renderizados:** 73 / 73 · **Fichas:** 73 · **Descripción YouTube:** 73 · **Subidos:** 59
 
 | # | Tema | Nivel | Ficha | Voz | Composición | Check | Render | YouTube | Miniatura | Duración | Archivo | Revisado | Subido | Notas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -79,5 +79,8 @@ Subido = el .mp4 está en `salida/subidos/` (lo mueve el dueño del canal despu�
 | 68 | ¿Por qué tarda 7 días retirar? | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-l2-siete-dias.youtube.txt) | [✅](salida/red-l2-siete-dias.miniatura.png) | 43.6 s | [red-l2-siete-dias.mp4](salida/red-l2-siete-dias.mp4) | ⬜ | ⬜ | Serie Las grandes redes · Capas 2. · 🎧 voz: 3 escena(s) para escuchar |
 | 69 | ¿Quién ordena las operaciones en una capa 2? | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-l2-secuenciador.youtube.txt) | [✅](salida/red-l2-secuenciador.miniatura.png) | 40.3 s | [red-l2-secuenciador.mp4](salida/red-l2-secuenciador.mp4) | ⬜ | ⬜ | Serie Las grandes redes · Capas 2. · 🎧 voz: 2 escena(s) para escuchar |
 | 70 | Demostrar sin mostrar | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-l2-demostrar-sin-mostrar.youtube.txt) | [✅](salida/red-l2-demostrar-sin-mostrar.miniatura.png) | 42.9 s | [red-l2-demostrar-sin-mostrar.mp4](salida/red-l2-demostrar-sin-mostrar.mp4) | ⬜ | ⬜ | Serie Las grandes redes · Capas 2. · 🎧 voz: 3 escena(s) para escuchar |
+| 71 | ¿Cadena lateral o capa 2? | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-pol-cadena-lateral.youtube.txt) | [✅](salida/red-pol-cadena-lateral.miniatura.png) | 38.7 s | [red-pol-cadena-lateral.mp4](salida/red-pol-cadena-lateral.mp4) | ⬜ | ⬜ | Serie Las grandes redes · Polygon. · 🎧 voz: 1 escena(s) para escuchar |
+| 72 | De MATIC a POL | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-pol-de-matic-a-pol.youtube.txt) | [✅](salida/red-pol-de-matic-a-pol.miniatura.png) | 37.7 s | [red-pol-de-matic-a-pol.mp4](salida/red-pol-de-matic-a-pol.mp4) | ⬜ | ⬜ | Serie Las grandes redes · Polygon. |
+| 73 | Muchas cadenas que se ven como una | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-pol-muchas-cadenas-una.youtube.txt) | [✅](salida/red-pol-muchas-cadenas-una.miniatura.png) | 38.7 s | [red-pol-muchas-cadenas-una.mp4](salida/red-pol-muchas-cadenas-una.mp4) | ⬜ | ⬜ | Serie Las grandes redes · Polygon. · 🎧 voz: 2 escena(s) para escuchar |
 
 Leyenda: ✅ listo · ⬜ pendiente · ❌ falló · ⚠️ desactualizado = lo que se ve/escucha en la ficha cambió después del último render (volver a renderizar) · Duración entre paréntesis = estimada (todavía sin render).

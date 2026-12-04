@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Imaginá que un día la moneda que tenés pasa a llamar se distinto. Eso pasó con Matic."
+    },
+    {
+      "id": "02",
+      "text": "En septiembre de 2024 empezó el cambio: cada Matic pasó a ser un pol, uno a uno."
+    },
+    {
+      "id": "03",
+      "text": "Si estaban en Poli gon, fue automático. Si estaban en Etérium, había que hacer el cambio a mano."
+    },
+    {
+      "id": "04",
+      "text": "Además cambió una regla: ahora se crean monedas nuevas para premios y para un fondo común."
+    },
+    {
+      "id": "05",
+      "text": "Hoy esa moneda sir ve para pagar comisiones y como garantía de quienes confir man."
+    },
+    {
+      "id": "06",
+      "text": "Cuidado: aparecen mensajes que te apuran y páginas copiadas. Tu frase semilla no se compar te nunca."
+    },
+    {
+      "id": "07",
+      "text": "Cambió el nombre y cambiaron las condiciones. Mirá el video completo de Poli gon en el canal."
+    }
+  ]
+}

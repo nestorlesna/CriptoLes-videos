@@ -1,0 +1,171 @@
+{
+  "slug": "red-pol-cadena-lateral",
+  "titulo": "¿Cadena lateral o capa 2?",
+  "nivel": "Redes",
+  "descripcion": "Una tiene validadores propios; la otra se apoya en Ethereum para revisar. Polygon nació como la primera.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polygon.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Polygon es capa 2? 🟣 La diferencia con una cadena lateral | Cripto desde cero",
+    "descripcion": "🟣 ¿CADENA LATERAL O CAPA 2?\n\nPolygon suele aparecer como capa 2, pero su cadena principal tiene validadores propios.\n\n📚 EN ESTE VIDEO\n1️⃣ La confusión\n2️⃣ Qué hace un rollup\n3️⃣ Qué hace una cadena lateral\n4️⃣ El resumen que va a Ethereum\n\n💡 LA IDEA CLAVE\nNo mires el nombre: mirá quién garantiza tus fondos.\n\n📖 GLOSARIO\n• Cadena lateral: cadena aparte, con validadores propios, unida por un puente.\n• Validador: quien confirma las operaciones.\n\n⚠️ OJO CON\nQue una cadena sea barata no dice nada sobre quién la protege.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polygon #POL #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cadena lateral",
+      "capa 2",
+      "sidechain",
+      "validadores",
+      "criptomonedas en español",
+      "polygon",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Es una",
+        "capa 2?"
+      ],
+      "sub": "El caso de Polygon",
+      "icono": "balanza",
+      "orbita": [
+        "cadena",
+        "escudo",
+        "grupo",
+        "pregunta"
+      ],
+      "vo": "A Polygon la suelen llamar capa dos. Pero cuando nació, funcionaba de otra manera."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Dos formas",
+        "de ayudar"
+      ],
+      "conector": "contra",
+      "a": {
+        "icono": "escudo",
+        "label": "Apoyada en Ethereum",
+        "cue": "en Ethereum"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "grupo",
+        "label": "Con equipo propio",
+        "cue": "equipo propio"
+      },
+      "nota": "La diferencia es **quién protege**.",
+      "vo": "Una cadena puede apoyarse en Ethereum para revisar, o cuidarse con un equipo propio."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La cadena",
+        "lateral"
+      ],
+      "nodos": [
+        {
+          "icono": "grupo",
+          "label": "Validadores propios",
+          "cue": "validadores"
+        },
+        {
+          "icono": "check",
+          "label": "Confirman",
+          "cue": "confirman"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Puente",
+          "cue": "un puente"
+        }
+      ],
+      "vo": "La cadena lateral tiene sus propios validadores. Ellos confirman todo, y se conecta con un puente."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Una foto",
+        "en Ethereum"
+      ],
+      "nodos": [
+        {
+          "icono": "bloques",
+          "label": "Muchos bloques",
+          "cue": "muchos bloques"
+        },
+        {
+          "icono": "etiqueta",
+          "label": "Un resumen",
+          "cue": "un resumen"
+        },
+        {
+          "icono": "cadena",
+          "label": "Queda en Ethereum",
+          "cue": "deja escrito"
+        }
+      ],
+      "vo": "Polygon junta muchos bloques, hace un resumen y lo deja escrito en Ethereum. Pero no revisa las cuentas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA CLAVE",
+      "head": [
+        "¿En quién",
+        "confiás?"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "En sus validadores",
+          "cue": "sus validadores"
+        },
+        {
+          "text": "En el puente",
+          "cue": "el puente"
+        }
+      ],
+      "vo": "Entonces confiás en sus validadores y en quienes pueden cambiar el puente. Eso conviene saberlo."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "No mires",
+        "el nombre"
+      ],
+      "titulo": "Barata no significa igual de segura",
+      "items": [
+        {
+          "text": "Preguntá quién confirma",
+          "cue": "quién confirma"
+        },
+        {
+          "text": "Preguntá quién cambia las reglas",
+          "cue": "las reglas"
+        }
+      ],
+      "consejo": "Mirá **quién garantiza** tus fondos.",
+      "vo": "Antes de usar una cadena, preguntá quién confirma y quién puede cambiar las reglas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Validadores propios",
+        "Ethereum anota el resumen",
+        "Mirá quién garantiza"
+      ],
+      "proximo": "Polygon: de MATIC a POL (video completo)",
+      "vo": "No alcanza con el nombre. Mirá el video completo de Polygon en el canal."
+    }
+  ]
+}
