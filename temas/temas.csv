@@ -130,3 +130,46 @@ red-hype-que-es-un-perpetuo;¿Qué es un derivado perpetuo?;Redes;Apostar a que 
 red-hype-apalancamiento;Apalancamiento y liquidación;Redes;Con poco movimiento podés perder todo: el ejemplo con números redondos y por qué la liquidación no avisa.;propuesto
 red-hype-sin-inversores;Una red lanzada sin inversores;Redes;Por qué repartir las monedas a los usuarios llamó tanto la atención y qué buscaba el equipo con eso.;propuesto
 red-hype-libro-en-la-cadena;Un libro de órdenes dentro de la cadena;Redes;Compradores y vendedores en una lista pública, en vez de un fondo automático. Qué gana y qué arriesga.;propuesto
+
+red-eth-cryptokitties;Los gatitos que trabaron Ethereum;Redes;En diciembre de 2017 un juego de gatos digitales llenó la red: operaciones lentas y caras. La primera señal de que había que escalar.;propuesto
+red-eth-tarifa-base;La comisión que se quema;Redes;Desde 2021, cada operación en Ethereum paga una tarifa base que se destruye y una propina para el validador.;propuesto
+red-eth-ser-validador;Ser validador de Ethereum;Redes;Depositás 32 ether, corrés un programa y votás bloques. Si hacés trampa, perdés parte. Y la opción de delegar en otros.;propuesto
+red-eth-mev;Quién ordena tus operaciones;Redes;El orden de las operaciones dentro de un bloque vale dinero. Qué es el MEV y por qué puede afectarte al hacer un cambio.;propuesto
+red-l2-etapas;Las etapas de una capa 2;Redes;Una escala pública mide cuánto depende cada capa 2 de su equipo. A fines de 2026 ninguna de las grandes había llegado a la etapa más alta.;propuesto
+red-l2-blobs;Blobs: el lugar barato de Ethereum;Redes;En marzo de 2024 Ethereum creó un espacio aparte y temporal para los datos de las capas 2. Las comisiones bajaron mucho.;propuesto
+red-l2-plasma;Antes de los rollups: Plasma;Redes;En 2017 se propuso Plasma para escalar Ethereum. Dejaba los datos afuera, y de esa lección salieron los rollups.;propuesto
+red-pol-checkpoints;La foto que Polygon deja en Ethereum;Redes;Cada tanto, Polygon publica en Ethereum un resumen firmado de lo que pasó. Qué protege esa foto y qué no.;propuesto
+red-pol-la-falla-de-2021;La falla que se arregló casi a tiempo;Redes;En diciembre de 2021 apareció una falla grave en un contrato central de Polygon. Se arregló, pero antes se robaron unos 800 mil MATIC.;propuesto
+red-pol-red-apagada;Una red que se apagó a propósito;Redes;Polygon lanzó su zkEVM en 2023, anunció el retiro en 2025 y la apagó en 2026. Qué pasa con tus fondos cuando una red cierra.;propuesto
+red-sol-dos-programas;¿Por qué importa tener dos programas?;Redes;Si todos los validadores usan el mismo programa, un error los frena a todos. Por eso Solana sumó un segundo cliente, Firedancer.;propuesto
+red-sol-alpenglow;Alpenglow: el nuevo consenso de Solana;Redes;En octubre de 2026 Solana cambió su consenso. La finalidad pasó de unos 12 segundos a un objetivo de 150 milisegundos.;propuesto
+red-sol-ser-validador;Lo que cuesta ser validador en Solana;Redes;Mucha memoria, discos rápidos y mucha conexión: por qué Solana le exige tanto a cada validador y qué se pierde a cambio.;propuesto
+red-sol-sin-sol;Sin SOL no movés nada;Redes;Para mover cualquier token en Solana necesitás un poco de SOL: para la comisión y para el depósito de cada cuenta.;propuesto
+red-bnb-medio-segundo;Un bloque cada menos de un segundo;Redes;En 2025 BNB Chain bajó sus bloques de 3 segundos a 0,75. Qué se gana y qué se exige a cambio.;propuesto
+red-bnb-empresa-y-red;Cuando la empresa tiene problemas legales;Redes;En 2023 Binance firmó un acuerdo millonario en Estados Unidos y su fundador fue condenado. Qué le pasa a una red ligada a una empresa.;propuesto
+red-bnb-bitcoin-envuelto;Bitcoin en otra red: el bitcoin envuelto;Redes;En BNB Chain y otras redes hay bitcoins que en realidad son fichas respaldadas por alguien. Qué es un token envuelto y cuál es su riesgo.;propuesto
+red-trx-usdd;Una estable que perdió el dólar;Redes;USDD nació en 2022 en Tron como estable algorítmica, perdió su paridad ese mismo año y cambió su respaldo.;propuesto
+red-trx-congelar-fondos;Cuando congelan tus dólares digitales;Redes;El emisor de un dólar digital puede bloquear direcciones. En Tron se armó un grupo para frenar fondos ilícitos. Qué significa para vos.;propuesto
+red-xrp-la-reserva;La reserva: XRP que no podés gastar;Redes;Toda cuenta del XRP Ledger tiene que guardar una reserva mínima. Por qué existe y qué pasa si intentás mandar todo.;propuesto
+red-xrp-bajo-llave;Cincuenta y cinco mil millones bajo llave;Redes;En 2017 la empresa ligada a XRP puso 55.000 millones de monedas en depósitos de garantía que se liberan de a 1.000 millones por mes.;propuesto
+red-ton-billetera-contrato;En TON tu billetera es un contrato;Redes;En TON cada billetera es un pequeño programa en la red. Por eso hay versiones de billetera y se activa la primera vez que enviás.;propuesto
+red-ton-gram;La moneda de TON cambió de nombre;Redes;En junio de 2026 Toncoin pasó a llamarse Gram, el nombre que Telegram había elegido en 2018. Qué cambia y qué no.;propuesto
+red-ada-eras;Las eras de Cardano;Redes;Byron, Shelley, Alonzo, Vasil, Chang: Cardano avanza por eras con nombres de personas. Qué trajo cada una.;propuesto
+red-ada-venta-en-japon;Una venta hecha en Japón;Redes;Entre 2015 y 2017 Cardano vendió cupones canjeables por ADA, casi todos en Japón. Cómo se repartieron las monedas al nacer.;propuesto
+red-ada-midnight;Midnight: privacidad en el mundo Cardano;Redes;En 2026 abrió Midnight, una red ligada a Cardano pensada para usar datos sin mostrarlos. Qué promete y qué preguntas deja.;propuesto
+red-dot-tope;Polkadot votó ponerse un tope;Redes;En 2026 los poseedores de DOT votaron un límite de 2.100 millones de monedas. Antes la emisión no tenía techo.;propuesto
+red-dot-gobierno;Una red con cientos de votaciones por año;Redes;En Polkadot los cambios se deciden en referéndums en la cadena. En 2025 hubo 474. Cómo funciona y qué problemas tiene.;propuesto
+red-dot-por-cien;El día que los DOT se multiplicaron por cien;Redes;En agosto de 2020 cada DOT pasó a ser cien. No apareció valor nuevo: cambió la unidad. Por qué se hizo.;propuesto
+red-avax-team-rocket;Un paper firmado por Team Rocket;Redes;El consenso de Avalanche nació en 2018 en un documento firmado con seudónimo. Después un profesor de Cornell lo llevó a una red.;propuesto
+red-avax-finalidad;¿Cuándo un pago es final?;Redes;Finalidad es el momento en que un pago ya no se puede deshacer. En Avalanche suele llegar en uno o dos segundos. Cómo se compara con Bitcoin.;propuesto
+red-avax-quema-y-emision;Se quema, pero se emite más;Redes;En Avalanche las comisiones se queman, pero la emisión para validadores es mayor. Por qué la cantidad de AVAX sigue creciendo.;propuesto
+red-sui-entrar-con-google;Entrar a una red con tu cuenta de Google;Redes;Sui permite crear una billetera iniciando sesión con una cuenta conocida, sin anotar una frase. Cómo funciona y qué riesgo cambia.;propuesto
+red-sui-te-pagan-la-comision;Usar una red sin tener su moneda;Redes;En Sui una aplicación puede pagar la comisión por vos. Así alguien nuevo puede probar sin comprar SUI antes.;propuesto
+red-sui-hermana-aptos;Dos redes de un mismo proyecto fallido;Redes;El proyecto de moneda de Facebook se cerró en 2022, pero de su equipo salieron dos redes: Sui y Aptos.;propuesto
+red-hype-tasa-de-financiamiento;La tasa de financiamiento;Redes;Los perpetuos no vencen. Para que su precio no se aleje del real, unos les pagan a otros cada tanto. Cómo funciona, con alerta.;propuesto
+red-hype-hlp;HLP: el fondo que hace de contraparte;Redes;En Hyperliquid, un fondo al que cualquiera puede aportar hace de contraparte y absorbe liquidaciones. Gana y también pierde, con alerta.;propuesto
+red-hype-jelly;El día que los validadores cerraron un mercado;Redes;En marzo de 2025 alguien manipuló un token chico en Hyperliquid. Los validadores votaron sacarlo del mercado. ¿Protección o control?;propuesto
+red-x-por-que-tantas-redes;¿Por qué hay tantas redes?;Redes;Cada red elige distinto entre velocidad, seguridad y descentralización. Por eso no hay una sola ganadora.;propuesto
+red-x-puentes;Puentes entre redes;Redes;Una moneda no puede viajar de una red a otra: se bloquea en una y se emite una copia en la otra. Por eso los puentes son blanco de robos.;propuesto
+red-x-compatible-con-ethereum;¿Qué significa compatible con Ethereum?;Redes;Muchas redes usan la misma máquina virtual que Ethereum: mismos programas y mismas direcciones, pero otras reglas y otra seguridad.;propuesto
+red-x-memo-o-etiqueta;Memo o etiqueta: el dato que no podés olvidar;Redes;Algunas redes, como XRP Ledger o TON, usan un memo o una etiqueta para saber de quién es cada depósito en una casa de cambio.;propuesto

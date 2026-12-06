@@ -1,0 +1,172 @@
+{
+  "slug": "red-sol-dos-programas",
+  "titulo": "¿Por qué importa tener dos programas?",
+  "nivel": "Redes",
+  "descripcion": "Si todos los validadores usan el mismo programa, un error los frena a todos. Por eso Solana sumó un segundo cliente, Firedancer.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Solana. Tanda 2 (2026-12-06). Voz a vigilar: Agave, Firedancer.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Firedancer y Agave 🧩 Por qué Solana necesita dos programas | Cripto desde cero",
+    "descripcion": "🧩 ¿POR QUÉ IMPORTA TENER DOS PROGRAMAS?\n\nSi todas las computadoras de una red usan el mismo programa, un solo error puede frenarlas a todas.\n\n📚 EN ESTE VIDEO\n1️⃣ Un cliente\n2️⃣ Uno o varios\n3️⃣ En Solana\n4️⃣ Cómo va\n\n💡 LA IDEA CLAVE\nVarios clientes hechos por equipos distintos evitan que un solo error frene toda la red.\n\n📖 GLOSARIO\n• Cliente: el programa que corre cada validador.\n• Diversidad de clientes: que la red no dependa de un solo programa.\n\n⚠️ OJO CON\nQue exista un segundo cliente no alcanza: importa cuánto se usa.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Solana #Firedancer #Validadores #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "firedancer",
+      "agave",
+      "clientes de solana",
+      "validadores de solana",
+      "diversidad de clientes",
+      "solana en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Dos",
+        "programas"
+      ],
+      "sub": "Más de un cliente",
+      "icono": "computadora",
+      "orbita": [
+        "computadora",
+        "escudo",
+        "alerta",
+        "check"
+      ],
+      "vo": "Si todas las computadoras de una red usan el mismo programa, un solo error puede frenarlas a todas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL NOMBRE",
+      "head": [
+        "Un",
+        "cliente"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "El programa",
+          "cue": "programa"
+        },
+        {
+          "text": "Puede haber varios",
+          "cue": "varios"
+        }
+      ],
+      "vo": "El programa que corre cada validador se llama cliente. Una red sana tiene varios, hechos por equipos distintos."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Uno",
+        "o varios"
+      ],
+      "a": {
+        "titulo": "Un cliente",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Un error frena todo",
+            "cue": "frena"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Varios",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Error aislado",
+            "cue": "aislado"
+          }
+        ]
+      },
+      "vo": "Con un solo cliente, un error frena todo. Con varios, el error queda aislado y la red sigue."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "En",
+        "Solana"
+      ],
+      "nodos": [
+        {
+          "icono": "computadora",
+          "label": "Agave",
+          "cue": "Agave"
+        },
+        {
+          "icono": "cohete",
+          "label": "Firedancer",
+          "cue": "Firedancer"
+        },
+        {
+          "icono": "check",
+          "label": "Completo en 2025",
+          "cue": "2025"
+        }
+      ],
+      "vo": "Solana usaba sobre todo Agave. Después llegó Firedancer, de otro equipo, completo desde fines de 2025."
+    },
+    {
+      "kind": "claves",
+      "badge": "A FINES DE 2026",
+      "head": [
+        "Cómo",
+        "va"
+      ],
+      "items": [
+        {
+          "text": "**Casi un quinto** del stake",
+          "cue": "un quinto"
+        },
+        {
+          "text": "Falta repartir",
+          "cue": "repartir"
+        }
+      ],
+      "vo": "A fines de 2026, casi un quinto del stake usaba Firedancer. Todavía falta repartir más."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como dos",
+        "motores"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "cohete",
+        "label": "Un motor"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "escudo",
+        "label": "Dos motores",
+        "cue": "dos motores"
+      },
+      "nota": "Si uno falla, **el otro sigue**.",
+      "vo": "Es como un avión con dos motores de fábricas distintas: si uno falla, el otro lo sigue llevando."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Cliente es el programa",
+        "Varios es más seguro",
+        "Firedancer suma"
+      ],
+      "proximo": "Solana por dentro: el modo técnico (video completo)",
+      "vo": "La diversidad también es seguridad. Mirá el video completo, Solana por dentro."
+    }
+  ]
+}

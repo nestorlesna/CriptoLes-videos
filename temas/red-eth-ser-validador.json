@@ -1,0 +1,173 @@
+{
+  "slug": "red-eth-ser-validador",
+  "titulo": "Ser validador de Ethereum",
+  "nivel": "Redes",
+  "descripcion": "Depositás 32 ether, corrés un programa y votás bloques. Si hacés trampa, perdés parte. Y la opción de delegar en otros.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Ser validador de Ethereum 🛡️ Qué hace falta y qué se arriesga | Cripto desde cero",
+    "descripcion": "🛡️ SER VALIDADOR DE ETHEREUM\n\nEthereum ya no tiene mineros: la cuidan cientos de miles de validadores. ¿Qué hace falta para ser uno?\n\n📚 EN ESTE VIDEO\n1️⃣ Treinta y dos ether\n2️⃣ Qué hace\n3️⃣ Premio y castigo\n4️⃣ Delegar en otro\n\n💡 LA IDEA CLAVE\nLa seguridad de Ethereum se paga con garantía: quien hace trampa pierde parte de lo depositado.\n\n📖 GLOSARIO\n• Validador: quien propone y vota bloques con una garantía.\n• Delegar: dejar que otro valide con tus monedas.\n\n⚠️ OJO CON\nDelegar no es dejar la plata quieta: hay riesgo técnico y dependés del servicio.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #Staking #Validadores #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "validador de ethereum",
+      "staking",
+      "32 eth",
+      "slashing",
+      "prueba de participación",
+      "ethereum en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Ser",
+        "validador"
+      ],
+      "sub": "La seguridad de Ethereum",
+      "icono": "escudo",
+      "orbita": [
+        "computadora",
+        "moneda",
+        "candado",
+        "grupo"
+      ],
+      "vo": "Ethereum ya no tiene mineros: la cuidan cientos de miles de validadores. ¿Qué hace falta para ser uno?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA ENTRADA",
+      "head": [
+        "Treinta y dos",
+        "ether"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Se depositan 32 ETH",
+          "cue": "treinta y dos"
+        },
+        {
+          "text": "Quedan en garantía",
+          "cue": "garantía"
+        }
+      ],
+      "vo": "Hay que depositar treinta y dos ether. Quedan en garantía mientras validás."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Qué",
+        "hace"
+      ],
+      "nodos": [
+        {
+          "icono": "computadora",
+          "label": "Corre un programa",
+          "cue": "programa"
+        },
+        {
+          "icono": "bloque",
+          "label": "Propone bloques",
+          "cue": "propone"
+        },
+        {
+          "icono": "check",
+          "label": "Vota los ajenos",
+          "cue": "vota"
+        }
+      ],
+      "vo": "Corre un programa todo el día: a veces propone un bloque y casi siempre vota los bloques de los demás."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Premio",
+        "y castigo"
+      ],
+      "a": {
+        "titulo": "Si cumple",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Cobra recompensas",
+            "cue": "recompensas"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Si hace trampa",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Pierde parte",
+            "cue": "pierde"
+          }
+        ]
+      },
+      "vo": "Si cumple, cobra recompensas. Si hace trampa, como firmar dos bloques distintos, pierde parte de su garantía."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA OTRA OPCIÓN",
+      "head": [
+        "Delegar",
+        "en otro"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Servicios que juntan",
+          "cue": "juntan"
+        },
+        {
+          "text": "Mucho en pocos",
+          "cue": "pocos"
+        }
+      ],
+      "vo": "Quien no tiene treinta y dos ether usa servicios que juntan depósitos. El riesgo: mucho poder en pocos."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Antes de",
+        "delegar"
+      ],
+      "titulo": "No es plata quieta",
+      "items": [
+        {
+          "text": "Hay riesgo técnico",
+          "cue": "técnico"
+        },
+        {
+          "text": "Dependés del servicio",
+          "cue": "dependés"
+        }
+      ],
+      "consejo": "Preguntá **quién tiene las claves**.",
+      "vo": "Delegar no es plata quieta: hay riesgo técnico y dependés del servicio. Preguntá quién tiene las claves."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Garantía de 32 ether",
+        "Votar y proponer",
+        "Castigo por trampa"
+      ],
+      "proximo": "Ethereum por dentro: el modo técnico (video completo)",
+      "vo": "La seguridad se paga con garantía. El detalle está en el video completo, Ethereum por dentro."
+    }
+  ]
+}

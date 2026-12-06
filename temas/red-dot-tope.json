@@ -1,0 +1,172 @@
+{
+  "slug": "red-dot-tope",
+  "titulo": "Polkadot votó ponerse un tope",
+  "nivel": "Redes",
+  "descripcion": "En 2026 los poseedores de DOT votaron un límite de 2.100 millones de monedas. Antes la emisión no tenía techo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polkadot. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Polkadot votó un tope 🧢 2.100 millones de DOT | Cripto desde cero",
+    "descripcion": "🧢 POLKADOT VOTÓ PONERSE UN TOPE\n\nPolkadot no tenía límite de monedas. En 2026, sus poseedores votaron ponerle uno.\n\n📚 EN ESTE VIDEO\n1️⃣ Sin techo\n2️⃣ Enero de 2026\n3️⃣ Cómo baja\n4️⃣ Bitcoin y Polkadot\n\n💡 LA IDEA CLAVE\nUna red que cambia sus reglas por votación: el tope llegó después, votado por sus poseedores.\n\n📖 GLOSARIO\n• Emisión: monedas nuevas que se crean con el tiempo.\n• Referéndum: votación de los poseedores en la cadena.\n\n⚠️ OJO CON\nUn tope no decide el precio, y lo que se vota se puede volver a votar.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polkadot #DOT #Gobernanza #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "tope de dot",
+      "polkadot 2026",
+      "emisión de dot",
+      "referéndum",
+      "gobernanza",
+      "polkadot en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un",
+        "tope"
+      ],
+      "sub": "Votado en 2026",
+      "icono": "candado",
+      "orbita": [
+        "moneda",
+        "candado",
+        "check",
+        "grafico"
+      ],
+      "vo": "Polkadot no tenía límite de monedas. En 2026, sus poseedores votaron ponerle uno."
+    },
+    {
+      "kind": "concepto",
+      "badge": "ANTES",
+      "head": [
+        "Sin",
+        "techo"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Emisión anual",
+          "cue": "cada año"
+        },
+        {
+          "text": "Sin máximo",
+          "cue": "máximo"
+        }
+      ],
+      "vo": "Antes se emitían DOT nuevos cada año para pagar a quienes aseguran la red, sin ningún máximo."
+    },
+    {
+      "kind": "claves",
+      "badge": "EL VOTO",
+      "head": [
+        "Enero",
+        "de 2026"
+      ],
+      "items": [
+        {
+          "text": "**81 %** a favor",
+          "cue": "ochenta y uno"
+        },
+        {
+          "text": "Tope: **2.100 millones**",
+          "cue": "dos mil cien"
+        }
+      ],
+      "vo": "En enero de 2026, con un ochenta y uno por ciento a favor, se fijó un tope de dos mil cien millones."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "baja"
+      ],
+      "nodos": [
+        {
+          "icono": "grafico",
+          "label": "Marzo: primer recorte",
+          "cue": "marzo"
+        },
+        {
+          "icono": "reloj",
+          "label": "Cada dos años",
+          "cue": "dos años"
+        },
+        {
+          "icono": "candado",
+          "label": "Hacia el tope",
+          "cue": "tope"
+        }
+      ],
+      "vo": "En marzo llegó el primer recorte de emisión. Después baja cada dos años y se acerca al tope de a poco."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Bitcoin",
+        "y Polkadot"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Tope desde el inicio",
+            "cue": "inicio"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Polkadot",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "Tope votado",
+            "cue": "votó"
+          }
+        ]
+      },
+      "vo": "Bitcoin tuvo tope desde el inicio. Polkadot lo votó después: una red que cambia sus reglas por votación."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Tope no",
+        "es precio"
+      ],
+      "titulo": "Lo que no dice",
+      "items": [
+        {
+          "text": "No decide el precio",
+          "cue": "precio"
+        },
+        {
+          "text": "Se puede volver a votar",
+          "cue": "volver a votar"
+        }
+      ],
+      "consejo": "Lo votado **se puede votar otra vez**.",
+      "vo": "Un tope no decide el precio. Y lo que se vota también se puede volver a votar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Sin techo hasta 2026",
+        "Tope de 2.100 millones",
+        "Reglas que se votan"
+      ],
+      "proximo": "Polkadot: muchas cadenas, una seguridad (video completo)",
+      "vo": "Una red que se gobierna con votos. Mirá el video completo de Polkadot en el canal."
+    }
+  ]
+}

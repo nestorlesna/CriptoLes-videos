@@ -1,0 +1,37 @@
+TÍTULO
+Quién ordena tus operaciones ⚖️ Qué es el MEV en Ethereum | Cripto desde cero
+
+DESCRIPCIÓN
+⚖️ QUIÉN ORDENA TUS OPERACIONES
+
+Cuando mandás una operación, alguien decide en qué lugar del bloque va. Y ese lugar vale dinero.
+
+📚 EN ESTE VIDEO
+1️⃣ Valor extraíble
+2️⃣ El sándwich
+3️⃣ Cómo se arma
+4️⃣ Como un cajero
+
+💡 LA IDEA CLAVE
+El lugar de tu operación dentro del bloque vale dinero, y alguien puede aprovecharlo.
+
+📖 GLOSARIO
+• MEV: la ganancia que se saca eligiendo el orden de las operaciones.
+• Tolerancia de precio: cuánto aceptás que cambie el precio en un cambio.
+
+⚠️ OJO CON
+Una tolerancia de precio alta deja lugar para que otro se lleve la diferencia.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Ethereum por dentro: el modo técnico (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #MEV #DeFi #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+mev ethereum, ataque sándwich, orden de transacciones, constructores de bloques, tolerancia de precio, ethereum en español, cripto desde cero, las grandes redes

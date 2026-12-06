@@ -62,14 +62,14 @@
     {
       "kind": "analogia",
       "head": [
-        "Como",
-        "una comunidad"
+        "Premiar",
+        "a los usuarios"
       ],
       "conector": "es como",
       "a": {
         "icono": "edificio",
-        "label": "Una empresa",
-        "cue": "empresa"
+        "label": "Vender a fondos",
+        "cue": "vender a fondos"
       },
       "simbolo": "→",
       "b": {
@@ -81,7 +81,7 @@
         "text": "El equipo también tuvo su parte, con bloqueo.",
         "cue": "bloqueo"
       },
-      "vo": "Es como dar parte de la empresa a los primeros clientes, no toda a fondos. El equipo también tuvo su parte, con bloqueo."
+      "vo": "Es como premiar a los primeros clientes en vez de vender a fondos. El equipo también tuvo su parte, con bloqueo."
     },
     {
       "kind": "flujo",

@@ -1,0 +1,37 @@
+TÍTULO
+Ser validador de Solana 🖥️ La máquina que pide la velocidad | Cripto desde cero
+
+DESCRIPCIÓN
+🖥️ LO QUE CUESTA SER VALIDADOR EN SOLANA
+
+Para ser validador de Solana no alcanza con una computadora común. Te muestro cuánto pide.
+
+📚 EN ESTE VIDEO
+1️⃣ La máquina
+2️⃣ Tanto trabajo
+3️⃣ Más o menos
+4️⃣ Hoy
+
+💡 LA IDEA CLAVE
+La velocidad se paga con máquina: menos gente puede validar y eso concentra la red.
+
+📖 GLOSARIO
+• Validador: computadora que produce y vota bloques.
+• Concentración: cuando pocos juntan gran parte del poder.
+
+⚠️ OJO CON
+Rápido no es lo mismo que repartido: mirá cuántos deciden.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Solana por dentro: el modo técnico (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Solana #Validadores #Hardware #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+validador de solana, requisitos de hardware, descentralización, solana, nodos, solana en español, cripto desde cero, las grandes redes

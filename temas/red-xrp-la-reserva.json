@@ -1,0 +1,159 @@
+{
+  "slug": "red-xrp-la-reserva",
+  "titulo": "La reserva: XRP que no podés gastar",
+  "nivel": "Redes",
+  "descripcion": "Toda cuenta del XRP Ledger tiene que guardar una reserva mínima. Por qué existe y qué pasa si intentás mandar todo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · XRP Ledger. Tanda 2 (2026-12-06). Voz a vigilar: drops.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La reserva de XRP 🐷 Por qué no podés gastar todo tu saldo | Cripto desde cero",
+    "descripcion": "🐷 LA RESERVA: XRP QUE NO PODÉS GASTAR\n\nEn el XRP Ledger, una parte de tus XRP no se puede gastar. Se llama reserva y tiene un motivo.\n\n📚 EN ESTE VIDEO\n1️⃣ La cuenta\n2️⃣ Contra la basura\n3️⃣ Cada envío quema\n4️⃣ Como un depósito\n\n💡 LA IDEA CLAVE\nUna parte del saldo queda apartada para que nadie llene la red de cuentas basura.\n\n📖 GLOSARIO\n• Reserva: XRP que la cuenta tiene que guardar sí o sí.\n• Drop: la parte más chica de un XRP.\n\n⚠️ OJO CON\nEl saldo que ves incluye la reserva: si intentás mandar todo, la operación falla.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#XRP #XRPLedger #Billeteras #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "reserva xrp",
+      "xrp ledger",
+      "cuenta xrp",
+      "línea de confianza",
+      "comisiones xrp",
+      "xrp ledger en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La",
+        "reserva"
+      ],
+      "sub": "XRP que no se gasta",
+      "icono": "alcancia",
+      "orbita": [
+        "alcancia",
+        "moneda",
+        "candado",
+        "billetera"
+      ],
+      "vo": "En el XRP Ledger, una parte de tus XRP no se puede gastar. Se llama reserva y tiene un motivo."
+    },
+    {
+      "kind": "claves",
+      "badge": "CUÁNTO",
+      "head": [
+        "La",
+        "cuenta"
+      ],
+      "items": [
+        {
+          "text": "**1 XRP** por cuenta",
+          "cue": "un XRP"
+        },
+        {
+          "text": "**0,2** por objeto",
+          "cue": "cero coma dos"
+        }
+      ],
+      "vo": "Hoy, cada cuenta tiene que guardar un XRP, más cero coma dos por cada objeto, como una línea de confianza."
+    },
+    {
+      "kind": "concepto",
+      "badge": "POR QUÉ",
+      "head": [
+        "Contra",
+        "la basura"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Evita cuentas basura",
+          "cue": "basura"
+        },
+        {
+          "text": "Cada nodo las guarda",
+          "cue": "cada nodo"
+        }
+      ],
+      "vo": "Evita que alguien llene la red de cuentas basura, porque cada nodo tiene que guardarlas todas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "ADEMÁS",
+      "head": [
+        "Cada envío",
+        "quema"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Se destruye un poquito",
+          "cue": "destruye"
+        },
+        {
+          "text": "Diez drops",
+          "cue": "drops"
+        }
+      ],
+      "vo": "Además, cada operación destruye un poquito de XRP: diez drops, la parte más chica de la moneda."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "depósito"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "Un alquiler"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "alcancia",
+        "label": "El depósito",
+        "cue": "depósito"
+      },
+      "nota": "Queda **apartado** mientras usás el lugar.",
+      "vo": "Es como el depósito de un alquiler: queda apartado mientras usás el lugar."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "el saldo"
+      ],
+      "titulo": "Lo que ves no es todo",
+      "items": [
+        {
+          "text": "Parte está reservada",
+          "cue": "reserva"
+        },
+        {
+          "text": "No mandes todo",
+          "cue": "mandar todo"
+        }
+      ],
+      "consejo": "Saldo **no es** disponible.",
+      "vo": "Ojo: el saldo que ves incluye la reserva. Si intentás mandar todo, la operación falla."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Un XRP por cuenta",
+        "Contra la basura",
+        "Saldo no es disponible"
+      ],
+      "proximo": "XRP Ledger: pagos sin minería (video completo)",
+      "vo": "Un detalle que evita sorpresas. Mirá el video completo en el canal."
+    }
+  ]
+}

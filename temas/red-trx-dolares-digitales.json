@@ -10,7 +10,7 @@
   "musicVolume": 0.18,
   "youtube": {
     "titulo": "¿Por qué tantos dólares digitales viajan por Tron? | Cripto desde cero",
-    "descripcion": "DÓLARES DIGITALES EN TRON\n\nMás de la mitad de todos los dólares digitales de Tether viven en Tron. No fue casualidad: fue precio, velocidad y una ventaja de arranque.\n\nEN ESTE VIDEO\n1. Por qué Tron se volvió la ruta de las estables\n2. Qué gana el usuario y qué paga\n3. La dependencia del emisor\n\nLA IDEA CLAVE\nTron no es la red más grande: es la autopista por donde pasa la mayor parte del dólar digital.\n\nGLOSARIO\n- Stablecoin: una moneda que promete valer siempre un dólar.\n- Emisor: la empresa que crea y puede congelar esa moneda.\n\nOJO CON\nBarato no significa sin riesgo. El emisor de la stablecoin puede congelar fondos por orden legal.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tron #USDT #Stablecoins #CriptoDesdeCero #LasGrandesRedes",
+    "descripcion": "DÓLARES DIGITALES EN TRON\n\nCerca de la mitad de todos los dólares digitales de Tether viven en Tron. No fue casualidad: fue precio, velocidad y una ventaja de arranque.\n\nEN ESTE VIDEO\n1. Por qué Tron se volvió la ruta de las estables\n2. Qué gana el usuario y qué paga\n3. La dependencia del emisor\n\nLA IDEA CLAVE\nTron no es la red más grande: es una de las autopistas principales del dólar digital.\n\nGLOSARIO\n- Stablecoin: una moneda que promete valer siempre un dólar.\n- Emisor: la empresa que crea y puede congelar esa moneda.\n\nOJO CON\nBarato no significa sin riesgo. El emisor de la stablecoin puede congelar fondos por orden legal.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tron #USDT #Stablecoins #CriptoDesdeCero #LasGrandesRedes",
     "tags": [
       "tron",
       "usdt en tron",
@@ -41,7 +41,7 @@
         "reloj",
         "check"
       ],
-      "vo": "Más de la mitad de los dólares digitales de Tether viven en Tron. No fue casualidad."
+      "vo": "Cerca de la mitad de los dólares digitales de Tether viven en Tron. No fue casualidad."
     },
     {
       "kind": "concepto",
@@ -134,8 +134,8 @@
       ],
       "items": [
         {
-          "text": "Más de la mitad del USDT",
-          "cue": "más de la mitad"
+          "text": "Cerca de la mitad del USDT",
+          "cue": "cerca de la mitad"
         },
         {
           "text": "Llegó primero",
@@ -146,7 +146,7 @@
           "cue": "exchanges"
         }
       ],
-      "vo": "La ventaja se retroalimenta: más de la mitad del USDT está en Tron, llegó primero y los exchanges ya la aceptaban."
+      "vo": "La ventaja se retroalimenta: cerca de la mitad del USDT está en Tron, llegó primero y los exchanges ya la aceptaban."
     },
     {
       "kind": "alerta",
@@ -176,7 +176,7 @@
       ],
       "resumen": [
         "Barato y rápido",
-        "Más de la mitad del USDT",
+        "Cerca de la mitad del USDT",
         "Depende de un emisor"
       ],
       "proximo": "Tron: la ruta del dólar digital (video completo)",

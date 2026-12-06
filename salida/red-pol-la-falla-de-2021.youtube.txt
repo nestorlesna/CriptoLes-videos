@@ -1,0 +1,37 @@
+TÍTULO
+La falla de Polygon en 2021 🚨 Un arreglo contra reloj | Cripto desde cero
+
+DESCRIPCIÓN
+🚨 LA FALLA QUE SE ARREGLÓ CASI A TIEMPO
+
+En diciembre de 2021 apareció una falla grave en Polygon. Se arregló rápido, pero no tan rápido como hacía falta.
+
+📚 EN ESTE VIDEO
+1️⃣ Un contrato central
+2️⃣ La carrera
+3️⃣ Lo perdido
+4️⃣ Actualizar rápido
+
+💡 LA IDEA CLAVE
+Poder actualizar rápido salvó la red, pero muestra que pocos pueden cambiar el código.
+
+📖 GLOSARIO
+• Contrato: programa que vive en la cadena.
+• Actualización de urgencia: cambio del código sin el aviso habitual.
+
+⚠️ OJO CON
+Preguntá siempre quién puede cambiar el código de una red y con cuánto aviso.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Polygon: de MATIC a POL (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Polygon #Seguridad #Historia #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+falla polygon 2021, matic, seguridad de contratos, hackeo, polygon, polygon en español, cripto desde cero, las grandes redes

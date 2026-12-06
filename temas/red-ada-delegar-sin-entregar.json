@@ -56,7 +56,7 @@
         "check",
         "escudo"
       ],
-      "vo": "Delegar es asignar tu derecho a producir bloques a un pool. Tus monedas quedan en tu billetera."
+      "vo": "Delegar es sumar tu participación a un pool que produce bloques. Tus monedas quedan en tu billetera."
     },
     {
       "kind": "flujo",

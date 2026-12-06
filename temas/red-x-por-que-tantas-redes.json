@@ -1,0 +1,171 @@
+{
+  "slug": "red-x-por-que-tantas-redes",
+  "titulo": "¿Por qué hay tantas redes?",
+  "nivel": "Redes",
+  "descripcion": "Cada red elige distinto entre velocidad, seguridad y descentralización. Por eso no hay una sola ganadora.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Varias redes. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Por qué hay tantas blockchains? 🗺️ Cada red elige distinto | Cripto desde cero",
+    "descripcion": "🗺️ ¿POR QUÉ HAY TANTAS REDES?\n\nBitcoin, Ethereum, Solana, Tron... ¿Por qué hay tantas redes si todas parecen hacer lo mismo?\n\n📚 EN ESTE VIDEO\n1️⃣ No se puede todo\n2️⃣ Dos apuestas\n3️⃣ Otros caminos\n4️⃣ Como los vehículos\n\n💡 LA IDEA CLAVE\nNinguna red gana en todo: cada una elige qué priorizar y qué resignar.\n\n📖 GLOSARIO\n• Descentralización: que el control esté repartido entre muchos.\n• Escalar: atender a más usuarios sin trabarse.\n\n⚠️ OJO CON\nDesconfiá de la red que promete ganar en todo: preguntá qué resigna.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Blockchain #Criptomonedas #Redes #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "por qué hay tantas blockchains",
+      "redes blockchain",
+      "trilema",
+      "bitcoin",
+      "solana",
+      "blockchain en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Por qué",
+        "tantas?"
+      ],
+      "sub": "Las grandes redes",
+      "icono": "red",
+      "orbita": [
+        "bitcoin",
+        "red",
+        "cohete",
+        "balanza"
+      ],
+      "vo": "Bitcoin, Ethereum, Solana, Tron... ¿Por qué hay tantas redes si todas parecen hacer lo mismo?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA RAZÓN",
+      "head": [
+        "No se puede",
+        "todo"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Rápida y segura",
+          "cue": "rápida"
+        },
+        {
+          "text": "Y muy repartida",
+          "cue": "repartida"
+        }
+      ],
+      "vo": "Es difícil que una red sea rápida, segura y muy repartida a la vez. Cada una elige qué priorizar."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "apuestas"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Lenta y repartida",
+            "cue": "lenta"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Solana",
+        "icono": "cohete",
+        "items": [
+          {
+            "text": "Rápida y exigente",
+            "cue": "exigentes"
+          }
+        ]
+      },
+      "vo": "Bitcoin elige ser lenta y muy repartida. Solana elige velocidad, con máquinas más exigentes."
+    },
+    {
+      "kind": "claves",
+      "badge": "OTRAS",
+      "head": [
+        "Otros",
+        "caminos"
+      ],
+      "items": [
+        {
+          "text": "**Capas 2:** escalar arriba",
+          "cue": "capas"
+        },
+        {
+          "text": "**Empresas:** comodidad",
+          "cue": "comodidad"
+        },
+        {
+          "text": "**Nichos:** un solo uso",
+          "cue": "un solo uso"
+        }
+      ],
+      "vo": "Otras suman capas arriba, otras apuestan a la comodidad de una empresa, y otras a un solo uso, como pagos."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como los",
+        "vehículos"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "cohete",
+        "label": "Un auto"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "grupo",
+        "label": "Un ómnibus",
+        "cue": "ómnibus"
+      },
+      "nota": "Ninguno sirve **para todo**.",
+      "vo": "Es como elegir entre auto, ómnibus y camión: ninguno sirve para todo, cada uno resuelve algo."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con la",
+        "promesa"
+      ],
+      "titulo": "La red que gana en todo",
+      "items": [
+        {
+          "text": "Nadie gana en todo",
+          "cue": "ganar en todo"
+        },
+        {
+          "text": "Qué resigna",
+          "cue": "resigna"
+        }
+      ],
+      "consejo": "Toda red **resigna algo**.",
+      "vo": "Desconfiá de la red que promete ganar en todo. Preguntá siempre qué resigna a cambio."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Nadie gana en todo",
+        "Cada red elige",
+        "Preguntá qué resigna"
+      ],
+      "proximo": "Las grandes redes: un video completo por cada red",
+      "vo": "Por eso hay un video completo para cada red. Buscalos en el canal."
+    }
+  ]
+}

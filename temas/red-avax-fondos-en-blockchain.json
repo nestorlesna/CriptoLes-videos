@@ -120,7 +120,7 @@
         "o tokenizado"
       ],
       "a": {
-        "titulo": "Un tokenizado",
+        "titulo": "Fondo tokenizado",
         "icono": "edificio",
         "items": [
           {
@@ -129,25 +129,25 @@
           },
           {
             "text": "Permisos y restricciones",
-            "cue": "Permisos"
+            "cue": "permisos"
           }
         ]
       },
       "b": {
-        "titulo": "Un cripto nativo",
+        "titulo": "Moneda nativa",
         "icono": "moneda",
         "items": [
           {
             "text": "Vive en su red",
-            "cue": "Vive en su red"
+            "cue": "vive en su red"
           },
           {
             "text": "Liquidez abierta",
-            "cue": "Liquidez abierta"
+            "cue": "liquidez abierta"
           }
         ]
       },
-      "vo": "Un tokenizado como BUIDL tiene permisos y restricciones. Un cripto nativo vive en su red y suele tener liquidez abierta."
+      "vo": "Un fondo tokenizado como BUIDL pide permisos y tiene restricciones. Una moneda nativa vive en su red, con liquidez abierta."
     },
     {
       "kind": "claves",
@@ -199,20 +199,20 @@
       ],
       "resumen": [
         {
-          "text": "Tokenizar es registrar",
-          "cue": "Tokenizar es registrar"
+          "text": "El token representa",
+          "cue": "representa al fondo"
         },
         {
-          "text": "No es lo mismo que nativo",
-          "cue": "No es lo mismo que nativo"
+          "text": "Pide permisos",
+          "cue": "pide permisos"
         },
         {
-          "text": "Mirá el video completo",
-          "cue": "Mirá el video completo"
+          "text": "Liquidez no garantizada",
+          "cue": "no garantiza liquidez"
         }
       ],
       "proximo": "Avalanche: una red para cada uno (video completo)",
-      "vo": "Tokenizar es registrar, no es lo mismo que nativo y la liquidez no está garantizada. Mirá el video completo en el canal."
+      "vo": "El token representa al fondo, pide permisos y no garantiza liquidez. Mirá el video completo en el canal."
     }
   ]
 }

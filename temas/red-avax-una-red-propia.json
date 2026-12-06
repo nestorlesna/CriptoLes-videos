@@ -96,22 +96,22 @@
           "cue": "Proyecto"
         },
         {
-          "icono": "grupo",
-          "label": "Validadores",
-          "cue": "Validadores"
-        },
-        {
           "icono": "llave",
           "label": "Reglas",
           "cue": "Reglas"
         },
         {
+          "icono": "grupo",
+          "label": "Validadores",
+          "cue": "Validadores"
+        },
+        {
           "icono": "intercambio",
-          "label": "Puente",
-          "cue": "puente"
+          "label": "Registro",
+          "cue": "la registra"
         }
       ],
-      "vo": "Un proyecto define sus reglas, consigue validadores, configura su cadena y la conecta con un puente a Avalanche."
+      "vo": "Un proyecto define sus reglas, consigue validadores y la registra en Avalanche para hablar con otras redes."
     },
     {
       "kind": "comparacion",
@@ -187,12 +187,12 @@
           "cue": "Validadores propios"
         },
         {
-          "text": "Un puente a Avalanche",
-          "cue": "puente"
+          "text": "Conectada con Avalanche",
+          "cue": "conexión con Avalanche"
         }
       ],
       "proximo": "Avalanche: una red para cada uno (video completo)",
-      "vo": "Reglas propias, validadores propios y un puente a Avalanche. Esa es la promesa de una L1. Mirá el video completo en el canal."
+      "vo": "Reglas propias, validadores propios y conexión con Avalanche. Esa es la promesa. Mirá el video completo en el canal."
     }
   ]
 }

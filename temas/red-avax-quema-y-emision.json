@@ -1,0 +1,169 @@
+{
+  "slug": "red-avax-quema-y-emision",
+  "titulo": "Se quema, pero se emite más",
+  "nivel": "Redes",
+  "descripcion": "En Avalanche las comisiones se queman, pero la emisión para validadores es mayor. Por qué la cantidad de AVAX sigue creciendo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Avalanche. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "AVAX: se quema, pero se emite más 🛁 El balance que importa | Cripto desde cero",
+    "descripcion": "🛁 SE QUEMA, PERO SE EMITE MÁS\n\nEn Avalanche las comisiones se queman. Aun así, la cantidad de AVAX sigue creciendo. ¿Cómo puede ser?\n\n📚 EN ESTE VIDEO\n1️⃣ Lo que sale\n2️⃣ Lo que entra\n3️⃣ Tercer trimestre\n4️⃣ Como una bañera\n\n💡 LA IDEA CLAVE\nUna quema sola no dice nada: lo que cuenta es el balance entre lo que se quema y lo que se emite.\n\n📖 GLOSARIO\n• Quema: destruir monedas para siempre.\n• Emisión: monedas nuevas que se crean, por ejemplo para pagar a validadores.\n\n⚠️ OJO CON\nQue una moneda se queme no significa que sea escasa ni que su precio suba.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Avalanche #AVAX #Tokenomics #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "quema de avax",
+      "emisión de avax",
+      "oferta de avax",
+      "staking",
+      "avalanche",
+      "avalanche en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Se quema,",
+        "pero sube"
+      ],
+      "sub": "AVAX en 2026",
+      "icono": "grafico",
+      "orbita": [
+        "moneda",
+        "grafico",
+        "balanza",
+        "reloj"
+      ],
+      "vo": "En Avalanche las comisiones se queman. Aun así, la cantidad de AVAX sigue creciendo. ¿Cómo puede ser?"
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Lo que",
+        "sale"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "Pagás comisión",
+          "cue": "pagás"
+        },
+        {
+          "icono": "cruz",
+          "label": "Se destruye",
+          "cue": "destruye"
+        },
+        {
+          "icono": "grafico",
+          "label": "Baja la oferta",
+          "cue": "baja"
+        }
+      ],
+      "vo": "Cada vez que pagás una comisión en la cadena de contratos, ese AVAX se destruye. Eso baja la oferta."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Lo que",
+        "entra"
+      ],
+      "nodos": [
+        {
+          "icono": "grupo",
+          "label": "Validadores",
+          "cue": "validadores"
+        },
+        {
+          "icono": "moneda",
+          "label": "AVAX nuevo",
+          "cue": "nuevo"
+        },
+        {
+          "icono": "grafico",
+          "label": "Sube la oferta",
+          "cue": "sube"
+        }
+      ],
+      "vo": "Al mismo tiempo, los validadores reciben AVAX nuevo como premio. Eso sube la oferta."
+    },
+    {
+      "kind": "claves",
+      "badge": "EL BALANCE",
+      "head": [
+        "Tercer",
+        "trimestre"
+      ],
+      "items": [
+        {
+          "text": "Entró más de lo que salió",
+          "cue": "entró"
+        },
+        {
+          "text": "Unos **2,5 millones** netos",
+          "cue": "dos millones y medio"
+        }
+      ],
+      "vo": "En el tercer trimestre de 2026 entró más de lo que salió: unos dos millones y medio de AVAX netos."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como una",
+        "bañera"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "alcancia",
+        "label": "La bañera"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "grafico",
+        "label": "Canilla y desagüe",
+        "cue": "desagüe"
+      },
+      "nota": "Importa **cuál corre más**.",
+      "vo": "Es como una bañera con la canilla abierta y el desagüe destapado: importa cuál corre más."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Quema no",
+        "es escasez"
+      ],
+      "titulo": "Mirá las dos cosas",
+      "items": [
+        {
+          "text": "Cuánto se quema",
+          "cue": "se quema"
+        },
+        {
+          "text": "Cuánto se emite",
+          "cue": "se emite"
+        }
+      ],
+      "consejo": "Siempre mirá **el balance**.",
+      "vo": "Una quema sola no dice nada. Mirá cuánto se quema y cuánto se emite: lo que cuenta es el balance."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "La comisión se quema",
+        "Se emite para validar",
+        "Mirá el balance"
+      ],
+      "proximo": "Avalanche: una red para cada uno (video completo)",
+      "vo": "Quema no es escasez. Mirá el video completo de Avalanche en el canal."
+    }
+  ]
+}

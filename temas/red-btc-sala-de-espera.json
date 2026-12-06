@@ -98,12 +98,12 @@
       "icono": "persona",
       "etiquetas": [
         {
-          "text": "Primero lo que paga más",
-          "cue": "más"
-        },
-        {
           "text": "El lugar es limitado",
           "cue": "limitado"
+        },
+        {
+          "text": "Primero lo que paga más",
+          "cue": "más"
         }
       ],
       "vo": "Los mineros eligen de ahí. El lugar es limitado y suelen tomar antes lo que paga más."

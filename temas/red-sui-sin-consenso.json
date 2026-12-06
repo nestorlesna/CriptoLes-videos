@@ -96,14 +96,14 @@
           "cue": "firmás"
         },
         {
-          "icono": "reloj",
-          "label": "Versión",
-          "cue": "versión"
-        },
-        {
           "icono": "check",
           "label": "Verifica",
           "cue": "se verifica"
+        },
+        {
+          "icono": "reloj",
+          "label": "Versión",
+          "cue": "versión"
         },
         {
           "icono": "cohete",

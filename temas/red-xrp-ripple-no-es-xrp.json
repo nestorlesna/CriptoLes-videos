@@ -89,15 +89,15 @@
         "items": [
           {
             "text": "Moneda nativa",
-            "cue": "moneda nativa"
+            "cue": "es la moneda"
           },
           {
             "text": "No es una acción",
-            "cue": "no es una acción"
+            "cue": "no una acción"
           }
         ]
       },
-      "vo": "Ripple vende software y recibió ochenta mil millones de XRP, no controla la red. XRP es la moneda nativa, no es una acción."
+      "vo": "Ripple vende software y recibió ochenta mil millones de XRP, pero no controla la red. XRP es la moneda, no una acción."
     },
     {
       "kind": "analogia",

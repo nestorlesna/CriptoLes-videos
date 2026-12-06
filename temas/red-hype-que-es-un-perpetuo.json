@@ -79,10 +79,10 @@
         "cue": "no vence"
       },
       "nota": {
-        "text": "La tasa de financiamiento lo mantiene cerca del spot.",
+        "text": "La tasa de financiamiento lo mantiene cerca del precio real.",
         "cue": "tasa de financiamiento"
       },
-      "vo": "Es como un contrato abierto: no vence, pero se paga una tasa de financiamiento para mantenerlo cerca del spot."
+      "vo": "Es como un contrato abierto: no vence, pero se paga una tasa de financiamiento para mantenerlo cerca del precio real."
     },
     {
       "kind": "flujo",

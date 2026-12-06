@@ -1,0 +1,159 @@
+{
+  "slug": "red-eth-cryptokitties",
+  "titulo": "Los gatitos que trabaron Ethereum",
+  "nivel": "Redes",
+  "descripcion": "En diciembre de 2017 un juego de gatos digitales llenó la red: operaciones lentas y caras. La primera señal de que había que escalar.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum. Tanda 2 (2026-12-06). Voz a vigilar: CryptoKitties.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Los gatitos que trabaron Ethereum 🐱 La historia de CryptoKitties | Cripto desde cero",
+    "descripcion": "🐱 LOS GATITOS QUE TRABARON ETHEREUM\n\nEn diciembre de 2017, un juego de gatitos digitales trabó Ethereum. Parece un chiste, pero enseñó mucho.\n\n📚 EN ESTE VIDEO\n1️⃣ Gatos digitales\n2️⃣ Lo que pasó\n3️⃣ Como una autopista\n4️⃣ Lugar limitado\n\n💡 LA IDEA CLAVE\nCada bloque tiene lugar limitado: si todos quieren entrar a la vez, el lugar se subasta.\n\n📖 GLOSARIO\n• Espacio de bloque: el lugar limitado donde entran las operaciones.\n• Comisión: lo que pagás para que tu operación entre.\n\n⚠️ OJO CON\nEn los picos de uso las comisiones suben mucho. Mirá cuánto vas a pagar antes de enviar.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #CryptoKitties #Historia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cryptokitties",
+      "ethereum 2017",
+      "comisiones de ethereum",
+      "congestión de la red",
+      "historia de ethereum",
+      "ethereum en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Gatitos que",
+        "trabaron todo"
+      ],
+      "sub": "Diciembre de 2017",
+      "icono": "alerta",
+      "orbita": [
+        "corazon",
+        "red",
+        "reloj",
+        "alerta"
+      ],
+      "vo": "En diciembre de 2017, un juego de gatitos digitales trabó Ethereum. Parece un chiste, pero enseñó mucho."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL JUEGO",
+      "head": [
+        "Gatos",
+        "digitales"
+      ],
+      "icono": "corazon",
+      "etiquetas": [
+        {
+          "text": "Únicos",
+          "cue": "únicos"
+        },
+        {
+          "text": "Se cruzaban",
+          "cue": "cruzabas"
+        }
+      ],
+      "vo": "Era un juego de gatos digitales únicos: los comprabas y los cruzabas para tener crías nuevas. Todo en la cadena."
+    },
+    {
+      "kind": "claves",
+      "badge": "EL ATASCO",
+      "head": [
+        "Lo que",
+        "pasó"
+      ],
+      "items": [
+        {
+          "text": "**Una de cada diez** operaciones",
+          "cue": "una de cada diez"
+        },
+        {
+          "text": "Pendientes **por seis**",
+          "cue": "seis"
+        }
+      ],
+      "vo": "Llegó a ser una de cada diez operaciones de la red, y las operaciones pendientes se multiplicaron por seis."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como una",
+        "autopista"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "cohete",
+        "label": "Día de recital"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "red",
+        "label": "Atasco",
+        "cue": "nadie avanza"
+      },
+      "nota": "Todos van **al mismo lugar**.",
+      "vo": "Es como una autopista el día de un recital: todos quieren pasar a la vez y nadie avanza."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA LECCIÓN",
+      "head": [
+        "Lugar",
+        "limitado"
+      ],
+      "icono": "bloque",
+      "etiquetas": [
+        {
+          "text": "Cada bloque, un límite",
+          "cue": "límite"
+        },
+        {
+          "text": "El lugar se subasta",
+          "cue": "subasta"
+        }
+      ],
+      "vo": "Cada bloque tiene un límite. Si muchos quieren entrar, el lugar se subasta y las comisiones suben."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "los picos"
+      ],
+      "titulo": "Cuando todos entran a la vez",
+      "items": [
+        {
+          "text": "Comisiones altas",
+          "cue": "comisiones"
+        },
+        {
+          "text": "Envíos trabados",
+          "cue": "se traban"
+        }
+      ],
+      "consejo": "Antes de enviar, **mirá la comisión**.",
+      "vo": "En los picos de uso, las comisiones suben y los envíos se traban. Antes de enviar, mirá la comisión."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Un juego trabó la red",
+        "El lugar es limitado",
+        "Había que escalar"
+      ],
+      "proximo": "Ethereum: la computadora mundial (video completo)",
+      "vo": "De ahí salió la urgencia por escalar. Mirá el video completo de Ethereum en el canal."
+    }
+  ]
+}

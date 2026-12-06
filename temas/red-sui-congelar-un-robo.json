@@ -147,7 +147,7 @@
           }
         ]
       },
-      "vo": "A favor: usuarios recuperaron dinero, rápido. En contra: validadores intervinieron y queda un precedente."
+      "vo": "A favor: los usuarios recuperaron su dinero rápido. En contra: los validadores intervinieron y queda un precedente."
     },
     {
       "kind": "alerta",
@@ -190,7 +190,7 @@
         }
       ],
       "proximo": "Sui: todo es un objeto (video completo)",
-      "vo": "Cetus fue atacado, 162 millones quedaron congelados y el debate sigue. Mirá el video completo."
+      "vo": "Cetus fue atacado, ciento sesenta y dos millones quedaron congelados y el debate sigue. Mirá el video completo."
     }
   ]
 }

@@ -1,0 +1,172 @@
+{
+  "slug": "red-ada-midnight",
+  "titulo": "Midnight: privacidad en el mundo Cardano",
+  "nivel": "Redes",
+  "descripcion": "En 2026 abrió Midnight, una red ligada a Cardano pensada para usar datos sin mostrarlos. Qué promete y qué preguntas deja.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cardano. Tanda 2 (2026-12-06). Voz a vigilar: Midnight.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Midnight 🌙 La red de privacidad del mundo Cardano | Cripto desde cero",
+    "descripcion": "🌙 MIDNIGHT: PRIVACIDAD EN EL MUNDO CARDANO\n\nEn 2026 abrió Midnight, una red del mundo Cardano para usar datos sin mostrarlos.\n\n📚 EN ESTE VIDEO\n1️⃣ Todo a la vista\n2️⃣ Probar sin mostrar\n3️⃣ Cómo nació\n4️⃣ Privado o anónimo\n\n💡 LA IDEA CLAVE\nDemostrar algo sin revelar el dato: privacidad que elige qué mostrar, no anonimato total.\n\n📖 GLOSARIO\n• Privacidad: elegir qué datos mostrar y a quién.\n• Prueba de conocimiento cero: demostrar algo sin revelar el dato.\n\n⚠️ OJO CON\nEs una red muy joven, con poco historial: mirá cómo funciona antes de confiarle nada.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Cardano #Midnight #Privacidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "midnight cardano",
+      "privacidad blockchain",
+      "night token",
+      "conocimiento cero",
+      "cardano",
+      "cardano en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Medianoche"
+      ],
+      "sub": "Una red privada",
+      "icono": "candado",
+      "orbita": [
+        "candado",
+        "lupa",
+        "red",
+        "llave"
+      ],
+      "vo": "En 2026 abrió Midnight, una red del mundo Cardano para usar datos sin mostrarlos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL PROBLEMA",
+      "head": [
+        "Todo",
+        "a la vista"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "La cadena es pública",
+          "cue": "pública"
+        },
+        {
+          "text": "Todo expuesto",
+          "cue": "a la vista"
+        }
+      ],
+      "vo": "En una blockchain pública todo queda a la vista. Para una empresa o un médico, eso es un problema."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA IDEA",
+      "head": [
+        "Probar",
+        "sin mostrar"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Demostrar algo",
+          "cue": "demostrar"
+        },
+        {
+          "text": "Sin revelar el dato",
+          "cue": "revelar"
+        }
+      ],
+      "vo": "La idea es demostrar que algo es cierto sin revelar el dato. Por ejemplo, ser mayor de edad sin dar tu fecha."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "nació"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "2025: su moneda",
+          "cue": "moneda"
+        },
+        {
+          "icono": "bloque",
+          "label": "Marzo 2026: la red",
+          "cue": "marzo"
+        },
+        {
+          "icono": "grupo",
+          "label": "Abierta al público",
+          "cue": "público"
+        }
+      ],
+      "vo": "Su moneda salió a fines de 2025. La red arrancó en marzo de 2026 y abrió al público ese mismo mes."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Privado",
+        "o anónimo"
+      ],
+      "a": {
+        "titulo": "Privado",
+        "icono": "candado",
+        "items": [
+          {
+            "text": "Mostrás lo que elegís",
+            "cue": "elegís"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Anónimo",
+        "icono": "pregunta",
+        "items": [
+          {
+            "text": "Nadie sabe nada",
+            "cue": "anónimo"
+          }
+        ]
+      },
+      "vo": "Privado no es anónimo: mostrás lo que elegís, y a veces a un regulador. Es otro equilibrio."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Es",
+        "nueva"
+      ],
+      "titulo": "Red muy joven",
+      "items": [
+        {
+          "text": "Poco historial",
+          "cue": "historial"
+        },
+        {
+          "text": "Mirá antes de confiar",
+          "cue": "confiarle"
+        }
+      ],
+      "consejo": "Nueva **no es** probada.",
+      "vo": "Es una red muy joven, con poco historial. Mirá cómo funciona antes de confiarle nada."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Datos sin mostrar",
+        "Abierta en 2026",
+        "Joven y por probar"
+      ],
+      "proximo": "Cardano: despacio y con papers (video completo)",
+      "vo": "La privacidad es un tema que crece. Mirá el video completo de Cardano en el canal."
+    }
+  ]
+}

@@ -58,7 +58,7 @@
         {
           "icono": "computadora",
           "label": "Calcula mucho",
-          "cue": "potente"
+          "cue": "cálculos"
         },
         {
           "icono": "llave",
@@ -66,7 +66,7 @@
           "cue": "privada"
         }
       ],
-      "vo": "Una muy potente podría tomar tu clave pública y deducir la privada. Con eso podría firmar."
+      "vo": "Una muy potente podría tomar tu clave pública, hacer muchísimos cálculos y deducir la privada. Con eso podría firmar."
     },
     {
       "kind": "concepto",

@@ -1,0 +1,37 @@
+TÍTULO
+Firedancer y Agave 🧩 Por qué Solana necesita dos programas | Cripto desde cero
+
+DESCRIPCIÓN
+🧩 ¿POR QUÉ IMPORTA TENER DOS PROGRAMAS?
+
+Si todas las computadoras de una red usan el mismo programa, un solo error puede frenarlas a todas.
+
+📚 EN ESTE VIDEO
+1️⃣ Un cliente
+2️⃣ Uno o varios
+3️⃣ En Solana
+4️⃣ Cómo va
+
+💡 LA IDEA CLAVE
+Varios clientes hechos por equipos distintos evitan que un solo error frene toda la red.
+
+📖 GLOSARIO
+• Cliente: el programa que corre cada validador.
+• Diversidad de clientes: que la red no dependa de un solo programa.
+
+⚠️ OJO CON
+Que exista un segundo cliente no alcanza: importa cuánto se usa.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Solana por dentro: el modo técnico (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Solana #Firedancer #Validadores #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+firedancer, agave, clientes de solana, validadores de solana, diversidad de clientes, solana en español, cripto desde cero, las grandes redes

@@ -1,0 +1,172 @@
+{
+  "slug": "red-ton-gram",
+  "titulo": "La moneda de TON cambió de nombre",
+  "nivel": "Redes",
+  "descripcion": "En junio de 2026 Toncoin pasó a llamarse Gram, el nombre que Telegram había elegido en 2018. Qué cambia y qué no.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · TON. Tanda 2 (2026-12-06). Voz a vigilar: Toncoin, Gram.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "De Toncoin a Gram 🏷️ La moneda de TON cambió de nombre | Cripto desde cero",
+    "descripcion": "🏷️ LA MONEDA DE TON CAMBIÓ DE NOMBRE\n\nEn 2026, la moneda de TON cambió de nombre. Y volvió a uno viejo: Gram.\n\n📚 EN ESTE VIDEO\n1️⃣ La historia\n2️⃣ El voto\n3️⃣ Qué cambia\n4️⃣ Más cerca de Telegram\n\n💡 LA IDEA CLAVE\nCambió el nombre, no tus monedas: un cambio de nombre no te pide hacer nada por enlaces.\n\n📖 GLOSARIO\n• Toncoin: el nombre que usó la moneda de TON desde 2020.\n• Gram: el nombre original de 2018, que volvió en 2026.\n\n⚠️ OJO CON\nLos cambios de nombre atraen estafas: si alguien te pide canjear tus monedas por un enlace, desconfiá.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#TON #Gram #Telegram #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "toncoin gram",
+      "ton cambia de nombre",
+      "telegram",
+      "gram 2026",
+      "ton",
+      "ton en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Volvió",
+        "el nombre"
+      ],
+      "sub": "De Toncoin a Gram",
+      "icono": "etiqueta",
+      "orbita": [
+        "moneda",
+        "etiqueta",
+        "mensaje",
+        "reloj"
+      ],
+      "vo": "En 2026, la moneda de TON cambió de nombre. Y volvió a uno viejo: Gram."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "historia"
+      ],
+      "nodos": [
+        {
+          "icono": "mensaje",
+          "label": "2018: Gram",
+          "cue": "llamó Gram"
+        },
+        {
+          "icono": "cruz",
+          "label": "2020: abandono",
+          "cue": "abandonó"
+        },
+        {
+          "icono": "moneda",
+          "label": "Toncoin",
+          "cue": "Toncoin"
+        }
+      ],
+      "vo": "En 2018, Telegram la llamó Gram. En 2020 abandonó el proyecto y la comunidad la rebautizó Toncoin."
+    },
+    {
+      "kind": "claves",
+      "badge": "JUNIO DE 2026",
+      "head": [
+        "El",
+        "voto"
+      ],
+      "items": [
+        {
+          "text": "**81 %** a favor",
+          "cue": "ochenta y uno"
+        },
+        {
+          "text": "Vuelve Gram",
+          "cue": "Volvió"
+        }
+      ],
+      "vo": "En junio de 2026 se votó el cambio, con un ochenta y uno por ciento a favor. Volvió el nombre Gram."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Qué",
+        "cambia"
+      ],
+      "a": {
+        "titulo": "Cambia",
+        "icono": "etiqueta",
+        "items": [
+          {
+            "text": "Nombre y símbolo",
+            "cue": "nombre"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "No cambia",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Tus monedas",
+            "cue": "tus monedas"
+          }
+        ]
+      },
+      "vo": "Cambia el nombre y cómo se muestra. Tus monedas siguen siendo las mismas, en la misma red."
+    },
+    {
+      "kind": "concepto",
+      "badge": "POR QUÉ",
+      "head": [
+        "Más cerca",
+        "de Telegram"
+      ],
+      "icono": "apreton",
+      "etiquetas": [
+        {
+          "text": "Señal de cercanía",
+          "cue": "cercanía"
+        },
+        {
+          "text": "Mayor validador",
+          "cue": "validador"
+        }
+      ],
+      "vo": "Es una señal de cercanía: en 2026, Telegram ya figuraba como el mayor validador de la red."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "las estafas"
+      ],
+      "titulo": "Cambios de nombre",
+      "items": [
+        {
+          "text": "Nadie te pide canjear",
+          "cue": "canjear"
+        },
+        {
+          "text": "Desconfiá de enlaces",
+          "cue": "enlace"
+        }
+      ],
+      "consejo": "Revisá **solo** en canales oficiales.",
+      "vo": "Los cambios de nombre atraen estafas. Si alguien te pide canjear tus monedas por un enlace, desconfiá."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Gram, en 2018",
+        "Toncoin, desde 2020",
+        "Gram otra vez"
+      ],
+      "proximo": "TON: la red dentro del chat (video completo)",
+      "vo": "Un nombre con historia. Mirá el video completo en el canal."
+    }
+  ]
+}

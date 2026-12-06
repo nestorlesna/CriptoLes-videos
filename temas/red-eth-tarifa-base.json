@@ -1,0 +1,173 @@
+{
+  "slug": "red-eth-tarifa-base",
+  "titulo": "La comisión que se quema",
+  "nivel": "Redes",
+  "descripcion": "Desde 2021, cada operación en Ethereum paga una tarifa base que se destruye y una propina para el validador.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La comisión que se quema 🔥 Cómo cobra Ethereum desde 2021 | Cripto desde cero",
+    "descripcion": "🔥 LA COMISIÓN QUE SE QUEMA\n\nEn Ethereum, parte de lo que pagás de comisión no lo cobra nadie: se destruye. Te explico por qué.\n\n📚 EN ESTE VIDEO\n1️⃣ Otra forma de cobrar\n2️⃣ Cómo se reparte\n3️⃣ Antes y después\n4️⃣ Por qué destruirla\n\n💡 LA IDEA CLAVE\nLa tarifa base se destruye y la propina va al validador. El precio se volvió más previsible.\n\n📖 GLOSARIO\n• Tarifa base: la parte de la comisión que se destruye.\n• Propina: lo que se le paga al validador para entrar antes.\n\n⚠️ OJO CON\nUna quema no decide el precio. Nunca tomes decisiones por eso.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #Comisiones #EIP1559 #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "tarifa base ethereum",
+      "eip 1559",
+      "quema de ether",
+      "comisiones de ethereum",
+      "gas",
+      "ethereum en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La comisión",
+        "que se quema"
+      ],
+      "sub": "Ethereum desde 2021",
+      "icono": "moneda",
+      "orbita": [
+        "moneda",
+        "reloj",
+        "grafico",
+        "check"
+      ],
+      "vo": "En Ethereum, parte de lo que pagás de comisión no lo cobra nadie: se destruye. Te explico por qué."
+    },
+    {
+      "kind": "concepto",
+      "badge": "AGOSTO DE 2021",
+      "head": [
+        "Otra forma",
+        "de cobrar"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Tarifa base",
+          "cue": "tarifa base"
+        },
+        {
+          "text": "Más una propina",
+          "cue": "propina"
+        }
+      ],
+      "vo": "En agosto de 2021 cambió la forma de cobrar: una tarifa base para todos, más una propina opcional."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "se reparte"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "Tarifa base",
+          "cue": "se destruye"
+        },
+        {
+          "icono": "persona",
+          "label": "Propina",
+          "cue": "validador"
+        },
+        {
+          "icono": "grafico",
+          "label": "Se ajusta",
+          "cue": "se ajusta"
+        }
+      ],
+      "vo": "La tarifa base se destruye y la propina va al validador. Y la base se ajusta según lo lleno que esté el bloque."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Antes",
+        "y después"
+      ],
+      "a": {
+        "titulo": "Antes",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Adivinar cuánto",
+            "cue": "adivinar"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Después",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Más previsible",
+            "cue": "previsible"
+          }
+        ]
+      },
+      "vo": "Antes había que adivinar cuánto ofrecer. Ahora el precio es más previsible y las billeteras lo calculan solas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "POR QUÉ QUEMAR",
+      "head": [
+        "Por qué",
+        "destruirla"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Nadie la infla",
+          "cue": "infle"
+        },
+        {
+          "text": "Menos oferta",
+          "cue": "oferta"
+        }
+      ],
+      "vo": "Quemarla evita que un validador infle la tarifa para cobrarla. De paso, reduce la oferta de ether."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "No es",
+        "garantía"
+      ],
+      "titulo": "Quema no es precio",
+      "items": [
+        {
+          "text": "Se puede emitir más",
+          "cue": "emite"
+        },
+        {
+          "text": "El precio es otra cosa",
+          "cue": "precio"
+        }
+      ],
+      "consejo": "Nunca decidas **por una quema**.",
+      "vo": "Ojo: a veces se emite más ether del que se quema. Y la quema no decide el precio."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Tarifa base que se quema",
+        "Propina al validador",
+        "Precio más previsible"
+      ],
+      "proximo": "Ethereum por dentro: el modo técnico (video completo)",
+      "vo": "Así cobra Ethereum desde 2021. El detalle está en el video completo, Ethereum por dentro."
+    }
+  ]
+}

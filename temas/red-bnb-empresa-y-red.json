@@ -1,0 +1,172 @@
+{
+  "slug": "red-bnb-empresa-y-red",
+  "titulo": "Cuando la empresa tiene problemas legales",
+  "nivel": "Redes",
+  "descripcion": "En 2023 Binance firmó un acuerdo millonario en Estados Unidos y su fundador fue condenado. Qué le pasa a una red ligada a una empresa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · BNB Chain. Tanda 2 (2026-12-06). Voz a vigilar: Binance.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La empresa y la red ⚖️ Qué pasó con BNB Chain y Binance | Cripto desde cero",
+    "descripcion": "⚖️ CUANDO LA EMPRESA TIENE PROBLEMAS LEGALES\n\n¿Qué le pasa a una blockchain cuando la empresa que la impulsó tiene problemas con la justicia?\n\n📚 EN ESTE VIDEO\n1️⃣ Lo que pasó\n2️⃣ Las cifras\n3️⃣ Empresa y red\n4️⃣ Lazos fuertes\n\n💡 LA IDEA CLAVE\nRed y empresa no son lo mismo, pero cuando están tan ligadas, la reputación de una toca a la otra.\n\n📖 GLOSARIO\n• Acuerdo judicial: arreglo con la justicia que incluye pagos y condiciones.\n• Lavado de dinero: esconder el origen de fondos ilícitos.\n\n⚠️ OJO CON\nAntes de usar una red, mirá quién la impulsa y qué pasaría si esa empresa cae.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#BNBChain #Binance #Regulacion #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "binance acuerdo 2023",
+      "bnb chain",
+      "regulación cripto",
+      "empresa y blockchain",
+      "cz",
+      "bnb chain en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La empresa",
+        "y la red"
+      ],
+      "sub": "¿Qué pasa si cae?",
+      "icono": "balanza",
+      "orbita": [
+        "edificio",
+        "red",
+        "libro",
+        "pregunta"
+      ],
+      "vo": "¿Qué le pasa a una blockchain cuando la empresa que la impulsó tiene problemas con la justicia?"
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Lo que",
+        "pasó"
+      ],
+      "nodos": [
+        {
+          "icono": "libro",
+          "label": "2023: acuerdo",
+          "cue": "acuerdo"
+        },
+        {
+          "icono": "persona",
+          "label": "2024: condena",
+          "cue": "condena"
+        },
+        {
+          "icono": "mensaje",
+          "label": "2025: indulto",
+          "cue": "indulto"
+        }
+      ],
+      "vo": "En 2023, Binance firmó un acuerdo en Estados Unidos. En 2024, su fundador recibió una condena. En 2025, un indulto."
+    },
+    {
+      "kind": "claves",
+      "badge": "EL ACUERDO",
+      "head": [
+        "Las",
+        "cifras"
+      ],
+      "items": [
+        {
+          "text": "**4.300 millones** de dólares",
+          "cue": "cuatro mil trescientos"
+        },
+        {
+          "text": "Fallas contra el lavado",
+          "cue": "lavado"
+        }
+      ],
+      "vo": "El acuerdo fue por cuatro mil trescientos millones de dólares, por fallas en los controles contra el lavado."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Empresa",
+        "y red"
+      ],
+      "a": {
+        "titulo": "La empresa",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Pagó y cambió de jefe",
+            "cue": "pagó"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "La red",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Siguió funcionando",
+            "cue": "siguió"
+          }
+        ]
+      },
+      "vo": "La empresa pagó y cambió de director. La red siguió funcionando, porque técnicamente es otra cosa."
+    },
+    {
+      "kind": "concepto",
+      "badge": "PERO",
+      "head": [
+        "Lazos",
+        "fuertes"
+      ],
+      "icono": "cadena",
+      "etiquetas": [
+        {
+          "text": "Los usuarios llegan por ahí",
+          "cue": "llegan"
+        },
+        {
+          "text": "La reputación se comparte",
+          "cue": "reputación"
+        }
+      ],
+      "vo": "Pero los lazos son fuertes: muchos usuarios llegan por la empresa, y la reputación de una toca a la otra."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Para",
+        "pensar"
+      ],
+      "titulo": "Separar no es cortar",
+      "items": [
+        {
+          "text": "Quién la impulsa",
+          "cue": "impulsa"
+        },
+        {
+          "text": "Qué pasa si cae",
+          "cue": "cae"
+        }
+      ],
+      "consejo": "Una red **ligada a una empresa** carga con ella.",
+      "vo": "Antes de usar una red, mirá quién la impulsa y preguntate qué pasaría si esa empresa cae."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Acuerdo en 2023",
+        "La red siguió",
+        "Lazos que pesan"
+      ],
+      "proximo": "BNB Chain: comodidad o control (video completo)",
+      "vo": "Red y empresa no son lo mismo, pero se tocan. Mirá el video completo en el canal."
+    }
+  ]
+}

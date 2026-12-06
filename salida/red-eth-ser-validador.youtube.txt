@@ -1,0 +1,37 @@
+TÍTULO
+Ser validador de Ethereum 🛡️ Qué hace falta y qué se arriesga | Cripto desde cero
+
+DESCRIPCIÓN
+🛡️ SER VALIDADOR DE ETHEREUM
+
+Ethereum ya no tiene mineros: la cuidan cientos de miles de validadores. ¿Qué hace falta para ser uno?
+
+📚 EN ESTE VIDEO
+1️⃣ Treinta y dos ether
+2️⃣ Qué hace
+3️⃣ Premio y castigo
+4️⃣ Delegar en otro
+
+💡 LA IDEA CLAVE
+La seguridad de Ethereum se paga con garantía: quien hace trampa pierde parte de lo depositado.
+
+📖 GLOSARIO
+• Validador: quien propone y vota bloques con una garantía.
+• Delegar: dejar que otro valide con tus monedas.
+
+⚠️ OJO CON
+Delegar no es dejar la plata quieta: hay riesgo técnico y dependés del servicio.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Ethereum por dentro: el modo técnico (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #Staking #Validadores #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+validador de ethereum, staking, 32 eth, slashing, prueba de participación, ethereum en español, cripto desde cero, las grandes redes

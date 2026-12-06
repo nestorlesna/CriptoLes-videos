@@ -1,0 +1,37 @@
+TÍTULO
+Sin SOL no movés nada ⛽ El error más común en Solana | Cripto desde cero
+
+DESCRIPCIÓN
+⛽ SIN SOL NO MOVÉS NADA
+
+Tenés dólares digitales en Solana, querés mandarlos y no podés. El problema: te falta SOL.
+
+📚 EN ESTE VIDEO
+1️⃣ Se paga en SOL
+2️⃣ Cuentas con depósito
+3️⃣ Como la nafta
+4️⃣ Tené en cuenta
+
+💡 LA IDEA CLAVE
+Toda operación paga en SOL y cada token vive en una cuenta con depósito: dejá siempre un resto.
+
+📖 GLOSARIO
+• Comisión: lo que se paga por cada operación.
+• Cuenta de token: el lugar donde vive cada token en Solana.
+
+⚠️ OJO CON
+No toques tokens que aparecen solos en tu billetera: pueden ser una estafa.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Solana: la apuesta por la velocidad (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Solana #Billeteras #Principiantes #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+comisiones en solana, sol para gas, cuentas de token, usdc en solana, billetera solana, solana en español, cripto desde cero, las grandes redes

@@ -1,0 +1,173 @@
+{
+  "slug": "red-sol-alpenglow",
+  "titulo": "Alpenglow: el nuevo consenso de Solana",
+  "nivel": "Redes",
+  "descripcion": "En octubre de 2026 Solana cambió su consenso. La finalidad pasó de unos 12 segundos a un objetivo de 150 milisegundos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Solana. Tanda 2 (2026-12-06). Voz a vigilar: Alpenglow.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Alpenglow ⚡ El nuevo consenso de Solana | Cripto desde cero",
+    "descripcion": "⚡ ALPENGLOW: EL NUEVO CONSENSO DE SOLANA\n\nEn octubre de 2026, Solana cambió su forma de ponerse de acuerdo. Sin apagar la red.\n\n📚 EN ESTE VIDEO\n1️⃣ Qué es final\n2️⃣ Antes y ahora\n3️⃣ Cómo votan\n4️⃣ El reloj sale\n\n💡 LA IDEA CLAVE\nLa finalidad, el momento en que un pago ya no se deshace, busca bajar a una fracción de segundo.\n\n📖 GLOSARIO\n• Finalidad: el momento en que una operación ya no se puede deshacer.\n• Consenso: cómo se ponen de acuerdo los validadores.\n\n⚠️ OJO CON\nUn objetivo no es una promesa: hay que medirlo en la red real durante meses.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Solana #Alpenglow #Consenso #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "alpenglow solana",
+      "consenso de solana",
+      "finalidad",
+      "validadores",
+      "solana 2026",
+      "solana en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Cambiar",
+        "el motor"
+      ],
+      "sub": "En pleno vuelo",
+      "icono": "cohete",
+      "orbita": [
+        "reloj",
+        "check",
+        "cohete",
+        "red"
+      ],
+      "vo": "En octubre de 2026, Solana cambió su forma de ponerse de acuerdo. Sin apagar la red."
+    },
+    {
+      "kind": "concepto",
+      "badge": "FINALIDAD",
+      "head": [
+        "Qué es",
+        "final"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "No se deshace",
+          "cue": "deshacer"
+        },
+        {
+          "text": "Lo que espera un comercio",
+          "cue": "comercio"
+        }
+      ],
+      "vo": "Finalidad es el momento en que un pago ya no se puede deshacer. Es lo que espera un comercio para entregar."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Antes",
+        "y ahora"
+      ],
+      "a": {
+        "titulo": "Antes",
+        "icono": "reloj",
+        "items": [
+          {
+            "text": "Unos 12 segundos",
+            "cue": "doce segundos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Alpenglow",
+        "icono": "cohete",
+        "items": [
+          {
+            "text": "Objetivo: 150 ms",
+            "cue": "milisegundos"
+          }
+        ]
+      },
+      "vo": "Antes, la finalidad tardaba unos doce segundos. Con Alpenglow, el objetivo es ciento cincuenta milisegundos."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "votan"
+      ],
+      "nodos": [
+        {
+          "icono": "grupo",
+          "label": "Votan aparte",
+          "cue": "aparte"
+        },
+        {
+          "icono": "check",
+          "label": "Se juntan",
+          "cue": "juntan"
+        },
+        {
+          "icono": "bloque",
+          "label": "Bloque final",
+          "cue": "final"
+        }
+      ],
+      "vo": "Los validadores votan aparte, se juntan los votos en un certificado y el bloque queda final."
+    },
+    {
+      "kind": "concepto",
+      "badge": "OTRO CAMBIO",
+      "head": [
+        "El reloj",
+        "sale"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Ya no decide",
+          "cue": "decide"
+        },
+        {
+          "text": "Marca el tiempo",
+          "cue": "marcando"
+        }
+      ],
+      "vo": "Otro cambio: el famoso reloj de Solana ya no decide el consenso. Solo sigue marcando el tiempo."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "las cifras"
+      ],
+      "titulo": "Objetivo no es promesa",
+      "items": [
+        {
+          "text": "Hay que medirlo",
+          "cue": "medirlo"
+        },
+        {
+          "text": "En la red real",
+          "cue": "red real"
+        }
+      ],
+      "consejo": "Objetivo **no es** promesa.",
+      "vo": "Ciento cincuenta milisegundos es un objetivo. Hay que medirlo en la red real, con uso real, durante meses."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Finalidad más rápida",
+        "Votos aparte",
+        "El reloj ya no decide"
+      ],
+      "proximo": "Solana por dentro: el modo técnico (video completo)",
+      "vo": "Un cambio grande en pleno vuelo. Mirá el video completo, Solana por dentro."
+    }
+  ]
+}

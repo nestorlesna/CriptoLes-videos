@@ -1,0 +1,173 @@
+{
+  "slug": "red-trx-congelar-fondos",
+  "titulo": "Cuando congelan tus dólares digitales",
+  "nivel": "Redes",
+  "descripcion": "El emisor de un dólar digital puede bloquear direcciones. En Tron se armó un grupo para frenar fondos ilícitos. Qué significa para vos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Tron. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Dólares digitales congelados 🧊 El poder del emisor | Cripto desde cero",
+    "descripcion": "🧊 CUANDO CONGELAN TUS DÓLARES DIGITALES\n\nTu dólar digital puede quedar congelado. No es un error del sistema: el emisor tiene ese poder.\n\n📚 EN ESTE VIDEO\n1️⃣ El emisor puede\n2️⃣ En Tron\n3️⃣ Dos caras\n4️⃣ Como un banco\n\n💡 LA IDEA CLAVE\nEl dólar digital se parece más a un banco que a Bitcoin: su emisor puede congelarlo.\n\n📖 GLOSARIO\n• Emisor: la empresa que crea el dólar digital.\n• Congelar: bloquear una dirección para que no pueda mover fondos.\n\n⚠️ OJO CON\nNo aceptes pagos de origen dudoso: la dirección congelada puede terminar siendo la tuya.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tron #USDT #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "congelar usdt",
+      "tether congela fondos",
+      "tron",
+      "dólares digitales",
+      "seguridad",
+      "tron en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Dólares",
+        "congelados"
+      ],
+      "sub": "Sí, se puede",
+      "icono": "candado",
+      "orbita": [
+        "moneda",
+        "candado",
+        "escudo",
+        "alerta"
+      ],
+      "vo": "Tu dólar digital puede quedar congelado. No es un error del sistema: el emisor tiene ese poder."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL PODER",
+      "head": [
+        "El emisor",
+        "puede"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Bloquear una dirección",
+          "cue": "bloquear"
+        },
+        {
+          "text": "Por orden legal",
+          "cue": "orden legal"
+        }
+      ],
+      "vo": "La empresa que emite el dólar digital puede bloquear una dirección, por ejemplo por una orden legal."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "En",
+        "Tron"
+      ],
+      "nodos": [
+        {
+          "icono": "grupo",
+          "label": "Un grupo especial",
+          "cue": "grupo especial"
+        },
+        {
+          "icono": "lupa",
+          "label": "Sigue fondos",
+          "cue": "sigue"
+        },
+        {
+          "icono": "candado",
+          "label": "Pide congelar",
+          "cue": "congelarlos"
+        }
+      ],
+      "vo": "En 2024, en Tron se armó un grupo especial que sigue fondos ilícitos y pide congelarlos."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "caras"
+      ],
+      "a": {
+        "titulo": "A favor",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Frena estafas",
+            "cue": "estafas"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "En contra",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Alguien puede bloquear",
+            "cue": "puede bloquear"
+          }
+        ]
+      },
+      "vo": "A favor: frena estafas y robos. En contra: muestra que alguien puede bloquear tu dinero digital."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "banco"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "banco",
+        "label": "Un banco"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "candado",
+        "label": "Cuenta congelada",
+        "cue": "congelada"
+      },
+      "nota": "Se parece más **a un banco** que a Bitcoin.",
+      "vo": "Es como una cuenta bancaria congelada: el dólar digital se parece más a un banco que a Bitcoin."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Cuidá lo",
+        "que recibís"
+      ],
+      "titulo": "Fondos de origen dudoso",
+      "items": [
+        {
+          "text": "No aceptes cualquier pago",
+          "cue": "cualquier pago"
+        },
+        {
+          "text": "Puede ser la tuya",
+          "cue": "la tuya"
+        }
+      ],
+      "consejo": "Lo que **recibís** también cuenta.",
+      "vo": "No aceptes cualquier pago: si te llegan fondos de un robo, la dirección congelada puede ser la tuya."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "El emisor puede congelar",
+        "Frena estafas",
+        "Cuidá lo que recibís"
+      ],
+      "proximo": "Tron: la ruta del dólar digital (video completo)",
+      "vo": "Dólar digital no es dinero sin dueño. Mirá el video completo de Tron en el canal."
+    }
+  ]
+}

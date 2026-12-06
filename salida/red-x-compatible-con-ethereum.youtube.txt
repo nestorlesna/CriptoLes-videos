@@ -1,0 +1,37 @@
+TÍTULO
+Compatible con Ethereum 🔌 Misma dirección, otra red | Cripto desde cero
+
+DESCRIPCIÓN
+🔌 ¿QUÉ SIGNIFICA COMPATIBLE CON ETHEREUM?
+
+Muchas redes dicen ser compatibles con Ethereum. Suena técnico, pero te afecta cada vez que enviás.
+
+📚 EN ESTE VIDEO
+1️⃣ La misma máquina
+2️⃣ Algunas de ellas
+3️⃣ Misma dirección
+4️⃣ Igual y distinto
+
+💡 LA IDEA CLAVE
+Misma máquina y misma dirección no significan misma red: cambian la seguridad y las reglas.
+
+📖 GLOSARIO
+• Máquina virtual: el programa que ejecuta los contratos de una red.
+• Dirección: el código público para recibir fondos.
+
+⚠️ OJO CON
+Con la misma dirección podés mandar a la red equivocada: revisá la red elegida.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Las grandes redes: un video completo por cada red, en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #EVM #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+compatible con ethereum, evm, misma dirección distintas redes, bnb chain, polygon, blockchain en español, cripto desde cero, las grandes redes

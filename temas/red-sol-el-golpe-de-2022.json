@@ -133,12 +133,12 @@
       "icono": "lupa",
       "etiquetas": [
         {
-          "text": "No son lo mismo",
-          "cue": "no son lo mismo"
-        },
-        {
           "text": "El protocolo sigue",
           "cue": "protocolo"
+        },
+        {
+          "text": "No son lo mismo",
+          "cue": "no son lo mismo"
         }
       ],
       "vo": "Una empresa y un protocolo no son lo mismo. El protocolo puede seguir aunque la empresa desaparezca."
@@ -152,7 +152,7 @@
       "titulo": "Concentración de riesgo",
       "items": [
         {
-          "text": "Una exchange tenía mucho SOL",
+          "text": "Esa casa de cambio tenía mucho SOL",
           "cue": "mucho SOL"
         },
         {
@@ -161,7 +161,7 @@
         }
       ],
       "consejo": "No confundas **precio** con **salud de la red**.",
-      "vo": "Una exchange tenía mucho SOL y su quiebra afectó el precio. Pero precio y salud de la red no son lo mismo."
+      "vo": "Esa casa de cambio tenía mucho SOL y su quiebra afectó el precio. Pero precio y salud de la red no son lo mismo."
     },
     {
       "kind": "claves",

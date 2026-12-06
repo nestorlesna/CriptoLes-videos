@@ -129,10 +129,10 @@
         "cue": "carriles"
       },
       "nota": {
-        "text": "Más carriles, más tráfico.",
+        "text": "Más carriles, más autos a la vez.",
         "cue": "más carriles"
       },
-      "vo": "Es como una autopista: cuando hay mucho tráfico, se agregan carriles. Y cuando baja, se cierran. Más carriles, más tráfico."
+      "vo": "Es como una autopista: con mucho tráfico se agregan carriles y después se cierran. Más carriles, más autos a la vez."
     },
     {
       "kind": "alerta",

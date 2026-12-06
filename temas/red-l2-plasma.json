@@ -1,0 +1,168 @@
+{
+  "slug": "red-l2-plasma",
+  "titulo": "Antes de los rollups: Plasma",
+  "nivel": "Redes",
+  "descripcion": "En 2017 se propuso Plasma para escalar Ethereum. Dejaba los datos afuera, y de esa lección salieron los rollups.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Capas 2. Tanda 2 (2026-12-06). Voz a vigilar: Plasma.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Antes de los rollups 🧪 Plasma, la idea de 2017 | Cripto desde cero",
+    "descripcion": "🧪 ANTES DE LOS ROLLUPS: PLASMA\n\nAntes de los rollups hubo otra idea para escalar Ethereum. Se llamó Plasma y casi nadie la recuerda.\n\n📚 EN ESTE VIDEO\n1️⃣ Cadenas hijas\n2️⃣ ¿Y los datos?\n3️⃣ Plasma o rollup\n4️⃣ Como un ticket\n\n💡 LA IDEA CLAVE\nSin datos a la vista no hay control: por eso los rollups publican sus datos.\n\n📖 GLOSARIO\n• Plasma: cadenas hijas que mandaban resúmenes a Ethereum.\n• Rollup: capa 2 que publica sus datos en Ethereum.\n\n⚠️ OJO CON\nQue una idea sea nueva no la vuelve segura: mirá qué pasa si el operador falla.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #Capas2 #Plasma #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "plasma ethereum",
+      "historia de capas 2",
+      "rollups",
+      "escalabilidad",
+      "disponibilidad de datos",
+      "capas 2 en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Antes de",
+        "los rollups"
+      ],
+      "sub": "La idea de 2017",
+      "icono": "foco",
+      "orbita": [
+        "cadena",
+        "bloque",
+        "libro",
+        "pregunta"
+      ],
+      "vo": "Antes de los rollups hubo otra idea para escalar Ethereum. Se llamó Plasma y casi nadie la recuerda."
+    },
+    {
+      "kind": "concepto",
+      "badge": "AGOSTO DE 2017",
+      "head": [
+        "Cadenas",
+        "hijas"
+      ],
+      "icono": "cadena",
+      "etiquetas": [
+        {
+          "text": "Operan aparte",
+          "cue": "aparte"
+        },
+        {
+          "text": "Mandan resúmenes",
+          "cue": "resúmenes"
+        }
+      ],
+      "vo": "En agosto de 2017 se propuso: cadenas hijas que operan aparte y mandan resúmenes a Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL PROBLEMA",
+      "head": [
+        "¿Y los",
+        "datos?"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "Quedaban afuera",
+          "cue": "afuera"
+        },
+        {
+          "text": "Salir era difícil",
+          "cue": "salir"
+        }
+      ],
+      "vo": "El problema: los datos quedaban afuera. Si el operador los escondía, salir con tus fondos era muy difícil."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Plasma",
+        "o rollup"
+      ],
+      "a": {
+        "titulo": "Plasma",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Solo el resumen",
+            "cue": "resumen"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Rollup",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Publica los datos",
+            "cue": "publica"
+          }
+        ]
+      },
+      "vo": "Plasma subía solo el resumen. El rollup publica también los datos, y así cualquiera puede reconstruir todo."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "ticket"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "etiqueta",
+        "label": "El total"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "libro",
+        "label": "El detalle",
+        "cue": "detalle"
+      },
+      "nota": "Sin el detalle, **no podés reclamar**.",
+      "vo": "Es como tener el ticket con el total pero sin el detalle: si hay un error, no podés demostrar qué te cobraron."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA LECCIÓN",
+      "head": [
+        "Los datos",
+        "importan"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Sin datos, sin control",
+          "cue": "control"
+        },
+        {
+          "text": "De ahí los rollups",
+          "cue": "rollups"
+        }
+      ],
+      "vo": "La lección: sin datos a la vista no hay control. De ahí nacieron los rollups que se usan hoy."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Plasma, en 2017",
+        "Faltaban los datos",
+        "Los rollups, la respuesta"
+      ],
+      "proximo": "Las capas 2 de Ethereum (video completo)",
+      "vo": "Las ideas también se equivocan. Mirá el video completo de las capas 2 en el canal."
+    }
+  ]
+}

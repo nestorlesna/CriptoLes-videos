@@ -1,0 +1,37 @@
+TÍTULO
+Puentes entre redes 🌉 Cómo viaja una moneda y por qué los roban | Cripto desde cero
+
+DESCRIPCIÓN
+🌉 PUENTES ENTRE REDES
+
+Las monedas no pueden saltar de una red a otra. Lo que existe son puentes, y son el blanco favorito de los robos.
+
+📚 EN ESTE VIDEO
+1️⃣ Cómo funciona
+2️⃣ Como un depósito
+3️⃣ Mucho junto
+4️⃣ Un mal año
+
+💡 LA IDEA CLAVE
+Un puente bloquea la moneda de un lado y emite una copia del otro: todo lo bloqueado junto es un gran blanco.
+
+📖 GLOSARIO
+• Puente: sistema que pasa valor de una red a otra.
+• Copia envuelta: la ficha que representa a la moneda bloqueada.
+
+⚠️ OJO CON
+Cruzá solo lo necesario y no dejes la copia guardada para siempre.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Las grandes redes: un video completo por cada red, en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Blockchain #Puentes #Seguridad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+puentes blockchain, bridge cripto, hackeo de puentes, ronin, wormhole, blockchain en español, cripto desde cero, las grandes redes

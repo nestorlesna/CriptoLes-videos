@@ -5,7 +5,7 @@ La lista y su orden salen de `temas/temas.csv`; el estado, de `temas/<clave>.jso
 Para aprobar un video: `"revisado": true` en su JSON; las notas salen de `"notas"` (y de la columna estado del CSV si no hay ficha).
 Subido = el .mp4 está en `salida/subidos/` (lo mueve el dueño del canal después de publicarlo). Identidad visual activa: `b-noche-dorada`.
 
-**Renderizados:** 76 / 131 · **Fichas:** 131 · **Descripción YouTube:** 131 · **Subidos:** 76
+**Renderizados:** 76 / 173 · **Fichas:** 173 · **Descripción YouTube:** 173 · **Subidos:** 76
 
 | # | Tema | Nivel | Ficha | Voz | Composición | Check | Render | YouTube | Miniatura | Duración | Archivo | Revisado | Subido | Notas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -140,5 +140,47 @@ Subido = el .mp4 está en `salida/subidos/` (lo mueve el dueño del canal despu�
 | 129 | Apalancamiento y liquidación | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-hype-apalancamiento.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Hyperliquid. |
 | 130 | Una red lanzada sin inversores | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-hype-sin-inversores.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Hyperliquid. |
 | 131 | Un libro de órdenes dentro de la cadena | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-hype-libro-en-la-cadena.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Hyperliquid. |
+| 132 | Los gatitos que trabaron Ethereum | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-eth-cryptokitties.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Ethereum. Tanda 2 (2026-12-06). Voz a vigilar: CryptoKitties. |
+| 133 | La comisión que se quema | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-eth-tarifa-base.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Ethereum. Tanda 2 (2026-12-06). |
+| 134 | Ser validador de Ethereum | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-eth-ser-validador.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Ethereum. Tanda 2 (2026-12-06). |
+| 135 | Quién ordena tus operaciones | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-eth-mev.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Ethereum. Tanda 2 (2026-12-06). Voz a vigilar: MEV. |
+| 136 | Las etapas de una capa 2 | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-l2-etapas.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Capas 2. Tanda 2 (2026-12-06). |
+| 137 | Blobs: el lugar barato de Ethereum | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-l2-blobs.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Capas 2. Tanda 2 (2026-12-06). Voz a vigilar: blobs. |
+| 138 | Antes de los rollups: Plasma | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-l2-plasma.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Capas 2. Tanda 2 (2026-12-06). Voz a vigilar: Plasma. |
+| 139 | La foto que Polygon deja en Ethereum | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-pol-checkpoints.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Polygon. Tanda 2 (2026-12-06). Voz a vigilar: checkpoint. |
+| 140 | La falla que se arregló casi a tiempo | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-pol-la-falla-de-2021.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Polygon. Tanda 2 (2026-12-06). |
+| 141 | Una red que se apagó a propósito | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-pol-red-apagada.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Polygon. Tanda 2 (2026-12-06). Voz a vigilar: zkEVM. |
+| 142 | ¿Por qué importa tener dos programas? | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-sol-dos-programas.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Solana. Tanda 2 (2026-12-06). Voz a vigilar: Agave, Firedancer. |
+| 143 | Alpenglow: el nuevo consenso de Solana | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-sol-alpenglow.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Solana. Tanda 2 (2026-12-06). Voz a vigilar: Alpenglow. |
+| 144 | Lo que cuesta ser validador en Solana | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-sol-ser-validador.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Solana. Tanda 2 (2026-12-06). |
+| 145 | Sin SOL no movés nada | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-sol-sin-sol.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Solana. Tanda 2 (2026-12-06). |
+| 146 | Un bloque cada menos de un segundo | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-bnb-medio-segundo.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · BNB Chain. Tanda 2 (2026-12-06). |
+| 147 | Cuando la empresa tiene problemas legales | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-bnb-empresa-y-red.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · BNB Chain. Tanda 2 (2026-12-06). Voz a vigilar: Binance. |
+| 148 | Bitcoin en otra red: el bitcoin envuelto | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-bnb-bitcoin-envuelto.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · BNB Chain. Tanda 2 (2026-12-06). |
+| 149 | Una estable que perdió el dólar | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-trx-usdd.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Tron. Tanda 2 (2026-12-06). Voz a vigilar: USDD. |
+| 150 | Cuando congelan tus dólares digitales | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-trx-congelar-fondos.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Tron. Tanda 2 (2026-12-06). |
+| 151 | La reserva: XRP que no podés gastar | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-xrp-la-reserva.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · XRP Ledger. Tanda 2 (2026-12-06). Voz a vigilar: drops. |
+| 152 | Cincuenta y cinco mil millones bajo llave | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-xrp-bajo-llave.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · XRP Ledger. Tanda 2 (2026-12-06). Voz a vigilar: Ripple. |
+| 153 | En TON tu billetera es un contrato | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-ton-billetera-contrato.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · TON. Tanda 2 (2026-12-06). |
+| 154 | La moneda de TON cambió de nombre | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-ton-gram.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · TON. Tanda 2 (2026-12-06). Voz a vigilar: Toncoin, Gram. |
+| 155 | Las eras de Cardano | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-ada-eras.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Cardano. Tanda 2 (2026-12-06). Voz a vigilar: Byron, Shelley, Alonzo, Vasil, Chang, Plomin, van Rossem. |
+| 156 | Una venta hecha en Japón | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-ada-venta-en-japon.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Cardano. Tanda 2 (2026-12-06). |
+| 157 | Midnight: privacidad en el mundo Cardano | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-ada-midnight.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Cardano. Tanda 2 (2026-12-06). Voz a vigilar: Midnight. |
+| 158 | Polkadot votó ponerse un tope | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-dot-tope.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Polkadot. Tanda 2 (2026-12-06). |
+| 159 | Una red con cientos de votaciones por año | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-dot-gobierno.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Polkadot. Tanda 2 (2026-12-06). Voz a vigilar: OpenGov. |
+| 160 | El día que los DOT se multiplicaron por cien | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-dot-por-cien.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Polkadot. Tanda 2 (2026-12-06). |
+| 161 | Un paper firmado por Team Rocket | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-avax-team-rocket.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Avalanche. Tanda 2 (2026-12-06). Voz a vigilar: Team Rocket, Cornell, Emin Gün Sirer. |
+| 162 | ¿Cuándo un pago es final? | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-avax-finalidad.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Avalanche. Tanda 2 (2026-12-06). |
+| 163 | Se quema, pero se emite más | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-avax-quema-y-emision.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Avalanche. Tanda 2 (2026-12-06). |
+| 164 | Entrar a una red con tu cuenta de Google | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-sui-entrar-con-google.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Sui. Tanda 2 (2026-12-06). Voz a vigilar: zkLogin, Google. |
+| 165 | Usar una red sin tener su moneda | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-sui-te-pagan-la-comision.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Sui. Tanda 2 (2026-12-06). |
+| 166 | Dos redes de un mismo proyecto fallido | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-sui-hermana-aptos.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Sui. Tanda 2 (2026-12-06). Voz a vigilar: Libra, Diem, Aptos. |
+| 167 | La tasa de financiamiento | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-hype-tasa-de-financiamiento.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Hyperliquid. Tanda 2 (2026-12-06). |
+| 168 | HLP: el fondo que hace de contraparte | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-hype-hlp.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Hyperliquid. Tanda 2 (2026-12-06). Voz a vigilar: HLP. |
+| 169 | El día que los validadores cerraron un mercado | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-hype-jelly.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Hyperliquid. Tanda 2 (2026-12-06). Voz a vigilar: JELLY. |
+| 170 | ¿Por qué hay tantas redes? | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-x-por-que-tantas-redes.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Varias redes. Tanda 2 (2026-12-06). |
+| 171 | Puentes entre redes | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-x-puentes.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Varias redes. Tanda 2 (2026-12-06). Voz a vigilar: Ronin, Wormhole. |
+| 172 | ¿Qué significa compatible con Ethereum? | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-x-compatible-con-ethereum.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Varias redes. Tanda 2 (2026-12-06). |
+| 173 | Memo o etiqueta: el dato que no podés olvidar | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-x-memo-o-etiqueta.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Varias redes. Tanda 2 (2026-12-06). |
 
 Leyenda: ✅ listo · ⬜ pendiente · ❌ falló · ⚠️ desactualizado = lo que se ve/escucha en la ficha cambió después del último render (volver a renderizar) · Duración entre paréntesis = estimada (todavía sin render).

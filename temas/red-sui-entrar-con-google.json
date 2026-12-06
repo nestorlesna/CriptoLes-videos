@@ -1,0 +1,173 @@
+{
+  "slug": "red-sui-entrar-con-google",
+  "titulo": "Entrar a una red con tu cuenta de Google",
+  "nivel": "Redes",
+  "descripcion": "Sui permite crear una billetera iniciando sesión con una cuenta conocida, sin anotar una frase. Cómo funciona y qué riesgo cambia.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sui. Tanda 2 (2026-12-06). Voz a vigilar: zkLogin, Google.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Entrar a Sui con tu cuenta de Google 🔑 Qué es zkLogin | Cripto desde cero",
+    "descripcion": "🔑 ENTRAR A UNA RED CON TU CUENTA DE GOOGLE\n\nEn Sui podés tener una billetera entrando con tu cuenta de Google. Sin anotar doce palabras.\n\n📚 EN ESTE VIDEO\n1️⃣ La frase\n2️⃣ Cómo funciona\n3️⃣ Qué cambia\n4️⃣ Como entrar a una app\n\n💡 LA IDEA CLAVE\nUna prueba matemática confirma que sos vos sin mostrar tus datos: más fácil, pero tu cuenta pasa a ser la llave.\n\n📖 GLOSARIO\n• Frase semilla: las palabras que permiten recuperar una billetera.\n• Doble factor: un segundo paso para entrar a tu cuenta.\n\n⚠️ OJO CON\nSi alguien te roba la cuenta, puede llegar a tu billetera: activá el doble factor.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sui #zkLogin #Billeteras #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "zklogin sui",
+      "billetera sin frase semilla",
+      "entrar con google",
+      "sui",
+      "seguridad de billeteras",
+      "sui en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Entrar con",
+        "tu cuenta"
+      ],
+      "sub": "Sin frase semilla",
+      "icono": "persona",
+      "orbita": [
+        "llave",
+        "persona",
+        "celular",
+        "candado"
+      ],
+      "vo": "En Sui podés tener una billetera entrando con tu cuenta de Google. Sin anotar doce palabras."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL PROBLEMA",
+      "head": [
+        "La",
+        "frase"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Doce palabras",
+          "cue": "doce palabras"
+        },
+        {
+          "text": "Si la perdés",
+          "cue": "perdés"
+        }
+      ],
+      "vo": "La frase semilla asusta: doce palabras que, si las perdés, te dejan sin fondos para siempre."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Iniciás sesión",
+          "cue": "sesión"
+        },
+        {
+          "icono": "candado",
+          "label": "Prueba sin mostrar",
+          "cue": "sin mostrar"
+        },
+        {
+          "icono": "billetera",
+          "label": "Tu billetera",
+          "cue": "billetera"
+        }
+      ],
+      "vo": "Iniciás sesión, una prueba matemática confirma que sos vos sin mostrar tus datos, y se abre tu billetera."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Qué",
+        "cambia"
+      ],
+      "a": {
+        "titulo": "Con frase",
+        "icono": "llave",
+        "items": [
+          {
+            "text": "Dependés de vos",
+            "cue": "de vos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Con cuenta",
+        "icono": "persona",
+        "items": [
+          {
+            "text": "Dependés de la cuenta",
+            "cue": "esa cuenta"
+          }
+        ]
+      },
+      "vo": "Con frase, dependés de vos. Con una cuenta conocida, dependés también de que esa cuenta siga siendo tuya."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como entrar",
+        "a una app"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "celular",
+        "label": "Una app común"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "billetera",
+        "label": "Una billetera",
+        "cue": "billetera"
+      },
+      "nota": "Más fácil **para empezar**.",
+      "vo": "Es como entrar a cualquier app: más fácil para empezar y para que llegue gente nueva a una billetera."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Cuidá",
+        "tu cuenta"
+      ],
+      "titulo": "Si te roban la cuenta",
+      "items": [
+        {
+          "text": "Activá el doble factor",
+          "cue": "doble factor"
+        },
+        {
+          "text": "No la compartas",
+          "cue": "compartas"
+        }
+      ],
+      "consejo": "Tu cuenta **es** tu llave.",
+      "vo": "Si alguien te roba la cuenta, puede llegar a tu billetera. Activá el doble factor y no la compartas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Sin frase semilla",
+        "Prueba sin mostrar",
+        "Tu cuenta es la llave"
+      ],
+      "proximo": "Sui: todo es un objeto (video completo)",
+      "vo": "Más fácil, otro riesgo. Mirá el video completo de Sui en el canal."
+    }
+  ]
+}

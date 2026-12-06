@@ -1,0 +1,172 @@
+{
+  "slug": "red-dot-gobierno",
+  "titulo": "Una red con cientos de votaciones por año",
+  "nivel": "Redes",
+  "descripcion": "En Polkadot los cambios se deciden en referéndums en la cadena. En 2025 hubo 474. Cómo funciona y qué problemas tiene.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polkadot. Tanda 2 (2026-12-06). Voz a vigilar: OpenGov.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cientos de votaciones por año 🗳️ El gobierno de Polkadot | Cripto desde cero",
+    "descripcion": "🗳️ UNA RED CON CIENTOS DE VOTACIONES POR AÑO\n\nEn 2025, Polkadot hizo cuatrocientas setenta y cuatro votaciones en su propia cadena. ¿Cómo se decide así?\n\n📚 EN ESTE VIDEO\n1️⃣ Cómo se vota\n2️⃣ Bloquear para pesar\n3️⃣ El año\n4️⃣ Ventajas y problemas\n\n💡 LA IDEA CLAVE\nTodo se vota a la vista, pero los que tienen más monedas pesan más y pocos votan.\n\n📖 GLOSARIO\n• Referéndum: votación en la cadena sobre un cambio.\n• Bloqueo por voto: dejar monedas quietas para que tu voto pese más.\n\n⚠️ OJO CON\nVotar sin leer es decidir a ciegas: leé la propuesta y mirá quién la presenta.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polkadot #Gobernanza #OpenGov #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "opengov polkadot",
+      "gobernanza en cadena",
+      "referéndums",
+      "dot",
+      "votación",
+      "polkadot en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Cientos de",
+        "votaciones"
+      ],
+      "sub": "El gobierno de Polkadot",
+      "icono": "check",
+      "orbita": [
+        "check",
+        "grupo",
+        "libro",
+        "balanza"
+      ],
+      "vo": "En 2025, Polkadot hizo cuatrocientas setenta y cuatro votaciones en su propia cadena. ¿Cómo se decide así?"
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "se vota"
+      ],
+      "nodos": [
+        {
+          "icono": "mensaje",
+          "label": "Alguien propone",
+          "cue": "propone"
+        },
+        {
+          "icono": "grupo",
+          "label": "Votan los poseedores",
+          "cue": "votan"
+        },
+        {
+          "icono": "check",
+          "label": "Si gana, se aplica",
+          "cue": "se aplica"
+        }
+      ],
+      "vo": "Cualquiera propone un cambio, votan los poseedores de DOT y, si gana, el cambio se aplica solo."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL PESO",
+      "head": [
+        "Bloquear",
+        "para pesar"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Voto con monedas",
+          "cue": "monedas"
+        },
+        {
+          "text": "Más tiempo, más peso",
+          "cue": "pesa más"
+        }
+      ],
+      "vo": "El voto se hace con monedas. Si aceptás bloquearlas más tiempo, tu voto pesa más."
+    },
+    {
+      "kind": "claves",
+      "badge": "2025",
+      "head": [
+        "El",
+        "año"
+      ],
+      "items": [
+        {
+          "text": "**474** referéndums",
+          "cue": "cuatrocientos setenta y cuatro"
+        },
+        {
+          "text": "Mucho DOT en juego",
+          "cue": "en juego"
+        }
+      ],
+      "vo": "En 2025 hubo cuatrocientos setenta y cuatro referéndums, con mucho DOT en juego en cada votación."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Ventajas",
+        "y problemas"
+      ],
+      "a": {
+        "titulo": "A favor",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Todo a la vista",
+            "cue": "a la vista"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "En contra",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Pesan los grandes",
+            "cue": "pesan más"
+          }
+        ]
+      },
+      "vo": "A favor: todo queda a la vista. En contra: los que tienen más monedas pesan más, y pocos votan."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Votar",
+        "es trabajo"
+      ],
+      "titulo": "Antes de votar",
+      "items": [
+        {
+          "text": "Leé la propuesta",
+          "cue": "leé"
+        },
+        {
+          "text": "Mirá quién la presenta",
+          "cue": "presenta"
+        }
+      ],
+      "consejo": "Votar **sin leer** es decidir a ciegas.",
+      "vo": "Si votás, leé la propuesta y mirá quién la presenta. Votar sin leer es decidir a ciegas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Propuestas abiertas",
+        "Voto con monedas",
+        "Pesan los grandes"
+      ],
+      "proximo": "Polkadot: muchas cadenas, una seguridad (video completo)",
+      "vo": "Gobernar con votos no es simple. Mirá el video completo de Polkadot en el canal."
+    }
+  ]
+}

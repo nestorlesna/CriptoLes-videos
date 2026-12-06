@@ -1,0 +1,168 @@
+{
+  "slug": "red-sui-te-pagan-la-comision",
+  "titulo": "Usar una red sin tener su moneda",
+  "nivel": "Redes",
+  "descripcion": "En Sui una aplicación puede pagar la comisión por vos. Así alguien nuevo puede probar sin comprar SUI antes.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sui. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Usar Sui sin tener SUI 🎟️ Las operaciones patrocinadas | Cripto desde cero",
+    "descripcion": "🎟️ USAR UNA RED SIN TENER SU MONEDA\n\nEl primer obstáculo en cripto: para hacer algo, primero tenés que comprar la moneda de la red. En Sui, no siempre.\n\n📚 EN ESTE VIDEO\n1️⃣ La app paga\n2️⃣ Antes y ahora\n3️⃣ Todo junto\n4️⃣ Como el envío gratis\n\n💡 LA IDEA CLAVE\nUna app puede pagar tu comisión y juntar varias acciones en una firma: menos barreras, mismo cuidado.\n\n📖 GLOSARIO\n• Operación patrocinada: la comisión la paga otro.\n• Firma: tu aprobación de una operación con tu clave.\n\n⚠️ OJO CON\nGratis tiene motivo: leé siempre qué firmás.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sui #Comisiones #Billeteras #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "transacciones patrocinadas",
+      "sui",
+      "comisiones",
+      "onboarding cripto",
+      "firmar transacciones",
+      "sui en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin",
+        "moneda"
+      ],
+      "sub": "La app paga por vos",
+      "icono": "regalo",
+      "orbita": [
+        "regalo",
+        "moneda",
+        "celular",
+        "check"
+      ],
+      "vo": "El primer obstáculo en cripto: para hacer algo, primero tenés que comprar la moneda de la red. En Sui, no siempre."
+    },
+    {
+      "kind": "concepto",
+      "badge": "PATROCINADAS",
+      "head": [
+        "La app",
+        "paga"
+      ],
+      "icono": "regalo",
+      "etiquetas": [
+        {
+          "text": "Paga la comisión",
+          "cue": "comisión"
+        },
+        {
+          "text": "Vos solo firmás",
+          "cue": "firmás"
+        }
+      ],
+      "vo": "Una aplicación puede pagar la comisión de tu operación. Vos solo firmás lo que querés hacer."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Antes",
+        "y ahora"
+      ],
+      "a": {
+        "titulo": "Lo común",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Comprar primero",
+            "cue": "primero"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Patrocinada",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Probás sin comprar",
+            "cue": "sin comprar"
+          }
+        ]
+      },
+      "vo": "Lo común es comprar moneda primero. Con una operación patrocinada, probás sin comprar nada."
+    },
+    {
+      "kind": "concepto",
+      "badge": "Y ADEMÁS",
+      "head": [
+        "Todo",
+        "junto"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "Varias acciones",
+          "cue": "varias"
+        },
+        {
+          "text": "Una sola firma",
+          "cue": "una sola vez"
+        }
+      ],
+      "vo": "Además, podés juntar varias acciones en una sola operación y firmar una sola vez."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como el",
+        "envío gratis"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "carrito",
+        "label": "Una tienda"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "regalo",
+        "label": "Paga el envío",
+        "cue": "envío"
+      },
+      "nota": "Alguien **lo paga igual**.",
+      "vo": "Es como el envío gratis de una tienda: no lo pagás vos, pero alguien lo paga, y por algo lo hace."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Gratis tiene",
+        "motivo"
+      ],
+      "titulo": "Preguntate por qué",
+      "items": [
+        {
+          "text": "Qué firmás",
+          "cue": "qué firmás"
+        },
+        {
+          "text": "Qué gana la app",
+          "cue": "gana"
+        }
+      ],
+      "consejo": "Leé **qué firmás**, siempre.",
+      "vo": "Gratis tiene motivo. Leé siempre qué firmás y preguntate qué gana la aplicación con tu operación."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "La app paga",
+        "Varias acciones juntas",
+        "Leé qué firmás"
+      ],
+      "proximo": "Sui: todo es un objeto (video completo)",
+      "vo": "Menos barreras, mismo cuidado. Mirá el video completo de Sui en el canal."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+TÍTULO
+Entrar a Sui con tu cuenta de Google 🔑 Qué es zkLogin | Cripto desde cero
+
+DESCRIPCIÓN
+🔑 ENTRAR A UNA RED CON TU CUENTA DE GOOGLE
+
+En Sui podés tener una billetera entrando con tu cuenta de Google. Sin anotar doce palabras.
+
+📚 EN ESTE VIDEO
+1️⃣ La frase
+2️⃣ Cómo funciona
+3️⃣ Qué cambia
+4️⃣ Como entrar a una app
+
+💡 LA IDEA CLAVE
+Una prueba matemática confirma que sos vos sin mostrar tus datos: más fácil, pero tu cuenta pasa a ser la llave.
+
+📖 GLOSARIO
+• Frase semilla: las palabras que permiten recuperar una billetera.
+• Doble factor: un segundo paso para entrar a tu cuenta.
+
+⚠️ OJO CON
+Si alguien te roba la cuenta, puede llegar a tu billetera: activá el doble factor.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Sui: todo es un objeto (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Sui #zkLogin #Billeteras #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+zklogin sui, billetera sin frase semilla, entrar con google, sui, seguridad de billeteras, sui en español, cripto desde cero, las grandes redes

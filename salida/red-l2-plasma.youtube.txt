@@ -1,0 +1,37 @@
+TÍTULO
+Antes de los rollups 🧪 Plasma, la idea de 2017 | Cripto desde cero
+
+DESCRIPCIÓN
+🧪 ANTES DE LOS ROLLUPS: PLASMA
+
+Antes de los rollups hubo otra idea para escalar Ethereum. Se llamó Plasma y casi nadie la recuerda.
+
+📚 EN ESTE VIDEO
+1️⃣ Cadenas hijas
+2️⃣ ¿Y los datos?
+3️⃣ Plasma o rollup
+4️⃣ Como un ticket
+
+💡 LA IDEA CLAVE
+Sin datos a la vista no hay control: por eso los rollups publican sus datos.
+
+📖 GLOSARIO
+• Plasma: cadenas hijas que mandaban resúmenes a Ethereum.
+• Rollup: capa 2 que publica sus datos en Ethereum.
+
+⚠️ OJO CON
+Que una idea sea nueva no la vuelve segura: mirá qué pasa si el operador falla.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Las capas 2 de Ethereum (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #Capas2 #Plasma #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+plasma ethereum, historia de capas 2, rollups, escalabilidad, disponibilidad de datos, capas 2 en español, cripto desde cero, las grandes redes

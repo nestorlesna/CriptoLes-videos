@@ -1,0 +1,37 @@
+TÍTULO
+Etapa 0, 1 o 2 🪜 Qué tan segura es una capa 2 | Cripto desde cero
+
+DESCRIPCIÓN
+🪜 LAS ETAPAS DE UNA CAPA 2
+
+No todas las capas 2 son igual de seguras. Hay una escala pública que las clasifica en etapas.
+
+📚 EN ESTE VIDEO
+1️⃣ Tres etapas
+2️⃣ ¿Quién la cambia?
+3️⃣ Cómo están
+4️⃣ Como un edificio
+
+💡 LA IDEA CLAVE
+Lo que importa es quién puede cambiar las reglas y con cuánto aviso para que puedas salir.
+
+📖 GLOSARIO
+• Capa 2: red que procesa aparte y se apoya en Ethereum.
+• Etapa: nivel de una escala pública de descentralización.
+
+⚠️ OJO CON
+Ninguna etapa es una garantía. Mirá la escala antes de usar una capa 2.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Las capas 2 de Ethereum (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Capas2 #Ethereum #Rollups #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+etapas de capas 2, l2beat, rollups, seguridad de capas 2, ethereum, capas 2 en español, cripto desde cero, las grandes redes

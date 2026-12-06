@@ -1,0 +1,168 @@
+{
+  "slug": "red-avax-finalidad",
+  "titulo": "¿Cuándo un pago es final?",
+  "nivel": "Redes",
+  "descripcion": "Finalidad es el momento en que un pago ya no se puede deshacer. En Avalanche suele llegar en uno o dos segundos. Cómo se compara con Bitcoin.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Avalanche. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Cuándo un pago es final? ✅ La finalidad explicada | Cripto desde cero",
+    "descripcion": "✅ ¿CUÁNDO UN PAGO ES FINAL?\n\nMandaste un pago. ¿En qué momento ya no se puede deshacer? Eso se llama finalidad.\n\n📚 EN ESTE VIDEO\n1️⃣ La finalidad\n2️⃣ Dos redes\n3️⃣ Casi imposible\n4️⃣ Como un cheque\n\n💡 LA IDEA CLAVE\nFinalidad es cuando deshacer un pago se vuelve tan improbable que se considera imposible.\n\n📖 GLOSARIO\n• Finalidad: el momento en que un pago ya no se puede deshacer.\n• Probabilística: no es imposible, es extremadamente improbable.\n\n⚠️ OJO CON\nAl cobrar montos grandes, esperá la finalidad de esa red: cada una tiene su tiempo.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Avalanche #Blockchain #Finalidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "finalidad blockchain",
+      "confirmaciones",
+      "avalanche",
+      "bitcoin seis bloques",
+      "pagos cripto",
+      "avalanche en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Cuándo",
+        "es final?"
+      ],
+      "sub": "La finalidad",
+      "icono": "check",
+      "orbita": [
+        "check",
+        "reloj",
+        "bitcoin",
+        "cohete"
+      ],
+      "vo": "Mandaste un pago. ¿En qué momento ya no se puede deshacer? Eso se llama finalidad."
+    },
+    {
+      "kind": "concepto",
+      "badge": "QUÉ ES",
+      "head": [
+        "La",
+        "finalidad"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "No se deshace",
+          "cue": "deshacer"
+        },
+        {
+          "text": "Lo espera quien cobra",
+          "cue": "cobra"
+        }
+      ],
+      "vo": "Finalidad es el momento en que un pago ya no se puede deshacer. Es lo que espera quien cobra."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "redes"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Cerca de una hora",
+            "cue": "una hora"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Avalanche",
+        "icono": "cohete",
+        "items": [
+          {
+            "text": "Uno o dos segundos",
+            "cue": "segundos"
+          }
+        ]
+      },
+      "vo": "En Bitcoin se suele esperar cerca de una hora. En Avalanche, la finalidad llega en uno o dos segundos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "PROBABILÍSTICA",
+      "head": [
+        "Casi",
+        "imposible"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "No es imposible",
+          "cue": "no es imposible"
+        },
+        {
+          "text": "Es improbable",
+          "cue": "improbable"
+        }
+      ],
+      "vo": "Ojo: en las dos es probabilística. Deshacer no es imposible: es tan improbable que se considera final."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "cheque"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "billete",
+        "label": "Efectivo"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "libro",
+        "label": "Un cheque",
+        "cue": "cheque"
+      },
+      "nota": "Un cheque **puede rebotar**.",
+      "vo": "Es como la diferencia entre efectivo y un cheque: hasta que se acredita, puede rebotar."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Al",
+        "cobrar"
+      ],
+      "titulo": "Esperá lo justo",
+      "items": [
+        {
+          "text": "Montos grandes",
+          "cue": "montos grandes"
+        },
+        {
+          "text": "Cada red, su tiempo",
+          "cue": "su tiempo"
+        }
+      ],
+      "consejo": "Más monto, **más espera**.",
+      "vo": "Al cobrar montos grandes, esperá la finalidad de esa red. Cada red tiene su tiempo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "No se deshace",
+        "Segundos o una hora",
+        "Esperá lo justo"
+      ],
+      "proximo": "Avalanche: una red para cada uno (video completo)",
+      "vo": "Rápido sirve si es final. Mirá el video completo de Avalanche en el canal."
+    }
+  ]
+}

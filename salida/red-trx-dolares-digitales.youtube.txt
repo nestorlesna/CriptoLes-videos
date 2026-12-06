@@ -4,7 +4,7 @@ TÍTULO
 DESCRIPCIÓN
 DÓLARES DIGITALES EN TRON
 
-Más de la mitad de todos los dólares digitales de Tether viven en Tron. No fue casualidad: fue precio, velocidad y una ventaja de arranque.
+Cerca de la mitad de todos los dólares digitales de Tether viven en Tron. No fue casualidad: fue precio, velocidad y una ventaja de arranque.
 
 EN ESTE VIDEO
 1. Por qué Tron se volvió la ruta de las estables
@@ -12,7 +12,7 @@ EN ESTE VIDEO
 3. La dependencia del emisor
 
 LA IDEA CLAVE
-Tron no es la red más grande: es la autopista por donde pasa la mayor parte del dólar digital.
+Tron no es la red más grande: es una de las autopistas principales del dólar digital.
 
 GLOSARIO
 - Stablecoin: una moneda que promete valer siempre un dólar.

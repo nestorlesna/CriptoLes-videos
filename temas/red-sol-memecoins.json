@@ -51,15 +51,15 @@
       ],
       "items": [
         {
-          "text": "455.000 tokens nuevos en un mes",
+          "text": "455.000 tokens nuevos",
           "cue": "cuatrocientas cincuenta mil"
         },
         {
-          "text": "~87 % de los nuevos en DEX",
-          "cue": "ochenta y siete"
+          "text": "En un solo mes",
+          "cue": "un solo mes"
         }
       ],
-      "vo": "En mayo de 2024 se crearon cuatrocientas cincuenta mil monedas en un mes. Casi el ochenta y siete por ciento en exchanges."
+      "vo": "Solo en mayo de 2024 se crearon unas cuatrocientas cincuenta mil monedas nuevas en Solana. En un solo mes."
     },
     {
       "kind": "flujo",
@@ -156,26 +156,26 @@
     },
     {
       "kind": "claves",
-      "badge": "QUÉ MIRAR ANTES",
+      "badge": "QUÉ PREGUNTAR",
       "head": [
-        "Qué mirar",
-        "antes"
+        "Qué",
+        "preguntar"
       ],
       "items": [
         {
-          "text": "Quién lo creó",
-          "cue": "quién lo creó"
+          "text": "Quién la creó",
+          "cue": "quién la creó"
         },
         {
           "text": "Para qué sirve",
           "cue": "para qué sirve"
         },
         {
-          "text": "Si tiene liquidez",
-          "cue": "liquidez"
+          "text": "Si se puede vender",
+          "cue": "se puede vender"
         }
       ],
-      "vo": "Antes de comprar, mirá quién lo creó, para qué sirve y si tiene liquidez real."
+      "vo": "Si alguien te ofrece una, preguntá quién la creó, para qué sirve y si de verdad se puede vender."
     },
     {
       "kind": "cierre",

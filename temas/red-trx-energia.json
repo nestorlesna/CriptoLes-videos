@@ -62,26 +62,26 @@
     {
       "kind": "analogia",
       "head": [
-        "Como una",
-        "garrafa"
+        "Como un",
+        "abono"
       ],
       "conector": "es como",
       "a": {
         "icono": "moneda",
-        "label": "Garrafa llena",
-        "cue": "garrafa llena"
+        "label": "Un abono",
+        "cue": "un abono"
       },
       "simbolo": "→",
       "b": {
         "icono": "reloj",
-        "label": "Se termina",
-        "cue": "se termina"
+        "label": "Se recarga cada día",
+        "cue": "cada día"
       },
       "nota": {
-        "text": "Si se acaba, **pagás** de nuevo.",
-        "cue": "pagás de nuevo"
+        "text": "Si usás más, **pagás** aparte.",
+        "cue": "pagás aparte"
       },
-      "vo": "Es como una garrafa llena: la usás hasta que se termina. Si se acaba, pagás de nuevo."
+      "vo": "Es como un abono que se recarga: cada día volvés a tener energía. Si usás más de la que tenés, pagás aparte."
     },
     {
       "kind": "flujo",

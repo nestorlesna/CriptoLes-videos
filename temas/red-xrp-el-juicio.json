@@ -100,12 +100,12 @@
         "icono": "check",
         "items": [
           {
-            "text": "Ventas institucionales eran contratos",
-            "cue": "ventas institucionales"
+            "text": "Ventas a instituciones",
+            "cue": "ventas a instituciones"
           },
           {
-            "text": "Hubo multa",
-            "cue": "multa"
+            "text": "Contratos de inversión",
+            "cue": "contratos de inversión"
           }
         ]
       },
@@ -115,11 +115,11 @@
         "items": [
           {
             "text": "Que XRP sea valor en todos los casos",
-            "cue": "en todos los casos"
+            "cue": "un valor siempre"
           }
         ]
       },
-      "vo": "El fallo dijo que las ventas institucionales eran contratos y hubo multa. No dijo que XRP fuera un valor en todos los casos."
+      "vo": "El fallo dijo que las ventas a instituciones eran contratos de inversión. No dijo que XRP fuera un valor siempre."
     },
     {
       "kind": "claves",

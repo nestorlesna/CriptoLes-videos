@@ -1,0 +1,37 @@
+TÍTULO
+Tu billetera es un programa 🧰 Cómo funcionan las billeteras de TON | Cripto desde cero
+
+DESCRIPCIÓN
+🧰 EN TON TU BILLETERA ES UN CONTRATO
+
+En TON, tu billetera no es solo una dirección: es un pequeño programa que vive en la red.
+
+📚 EN ESTE VIDEO
+1️⃣ Dos ideas
+2️⃣ Versiones de billetera
+3️⃣ Hay que activarla
+4️⃣ Como una caja
+
+💡 LA IDEA CLAVE
+Cada billetera es un contrato: da más opciones, pero hay versiones y hay que entenderlas.
+
+📖 GLOSARIO
+• Contrato: programa que vive en la cadena.
+• Versión de billetera: el código que usa tu billetera en TON.
+
+⚠️ OJO CON
+Nunca escribas tu frase semilla en un sitio que te la pida, aunque digas que no ves tus fondos.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: TON: la red dentro del chat (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#TON #Billeteras #Telegram #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+billetera ton, contrato de billetera, versiones de billetera, ton, telegram, ton en español, cripto desde cero, las grandes redes

@@ -1,0 +1,37 @@
+TÍTULO
+Los gatitos que trabaron Ethereum 🐱 La historia de CryptoKitties | Cripto desde cero
+
+DESCRIPCIÓN
+🐱 LOS GATITOS QUE TRABARON ETHEREUM
+
+En diciembre de 2017, un juego de gatitos digitales trabó Ethereum. Parece un chiste, pero enseñó mucho.
+
+📚 EN ESTE VIDEO
+1️⃣ Gatos digitales
+2️⃣ Lo que pasó
+3️⃣ Como una autopista
+4️⃣ Lugar limitado
+
+💡 LA IDEA CLAVE
+Cada bloque tiene lugar limitado: si todos quieren entrar a la vez, el lugar se subasta.
+
+📖 GLOSARIO
+• Espacio de bloque: el lugar limitado donde entran las operaciones.
+• Comisión: lo que pagás para que tu operación entre.
+
+⚠️ OJO CON
+En los picos de uso las comisiones suben mucho. Mirá cuánto vas a pagar antes de enviar.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Ethereum: la computadora mundial (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #CryptoKitties #Historia #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+cryptokitties, ethereum 2017, comisiones de ethereum, congestión de la red, historia de ethereum, ethereum en español, cripto desde cero, las grandes redes

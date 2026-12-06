@@ -1,0 +1,37 @@
+TÍTULO
+Sui y Aptos 👯 Dos redes nacidas del proyecto de Facebook | Cripto desde cero
+
+DESCRIPCIÓN
+👯 DOS REDES DE UN MISMO PROYECTO FALLIDO
+
+Facebook quiso crear su propia moneda y fracasó. De ese fracaso nacieron dos blockchains distintas.
+
+📚 EN ESTE VIDEO
+1️⃣ La historia
+2️⃣ Gente y un lenguaje
+3️⃣ Las hermanas
+4️⃣ Como una banda
+
+💡 LA IDEA CLAVE
+Del fracaso de Diem quedaron ingenieros y un lenguaje, Move, que dieron lugar a dos redes distintas.
+
+📖 GLOSARIO
+• Diem: el proyecto de moneda de Facebook, antes llamado Libra.
+• Move: lenguaje de programación pensado para activos.
+
+⚠️ OJO CON
+Que una red venga de una gran empresa no la vuelve segura: mirá cómo funciona hoy.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Sui: todo es un objeto (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Sui #Aptos #Move #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+sui y aptos, diem, libra facebook, lenguaje move, mysten labs, sui en español, cripto desde cero, las grandes redes

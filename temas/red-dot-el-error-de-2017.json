@@ -114,30 +114,6 @@
       "vo": "La venta de 2017 juntó los fondos. Un error en la biblioteca compartida los dejó bloqueados."
     },
     {
-      "kind": "alerta",
-      "head": [
-        "Qué",
-        "quedó"
-      ],
-      "titulo": "Fondos atrapados",
-      "items": [
-        {
-          "text": "El código se podía borrar",
-          "cue": "borrar"
-        },
-        {
-          "text": "Los fondos quedaron congelados",
-          "cue": "congelados"
-        },
-        {
-          "text": "Nadie pudo recuperarlos",
-          "cue": "recuperarlos"
-        }
-      ],
-      "consejo": "La inmutabilidad también atrapa errores.",
-      "vo": "El código se podía borrar, los fondos quedaron congelados y nadie pudo recuperarlos. La inmutabilidad también atrapa errores."
-    },
-    {
       "kind": "concepto",
       "head": [
         "La falla",
@@ -151,7 +127,31 @@
         "billetera",
         "alerta"
       ],
-      "vo": "La biblioteca compartida podía autodestruirse si alguien la inicializaba mal. No hizo falta una llave robada."
+      "vo": "Un usuario se hizo dueño de la biblioteca compartida y la borró. No hizo falta robar ninguna llave."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Qué",
+        "quedó"
+      ],
+      "titulo": "Fondos atrapados",
+      "items": [
+        {
+          "text": "Sin la biblioteca",
+          "cue": "Sin esa biblioteca"
+        },
+        {
+          "text": "Fondos congelados",
+          "cue": "congelados"
+        },
+        {
+          "text": "Nadie pudo recuperarlos",
+          "cue": "recuperarlos"
+        }
+      ],
+      "consejo": "La inmutabilidad también atrapa errores.",
+      "vo": "Sin esa biblioteca, los fondos quedaron congelados y nadie pudo recuperarlos. La inmutabilidad también atrapa errores."
     },
     {
       "kind": "claves",

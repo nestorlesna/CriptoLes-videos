@@ -1,0 +1,37 @@
+TÍTULO
+La comisión que se quema 🔥 Cómo cobra Ethereum desde 2021 | Cripto desde cero
+
+DESCRIPCIÓN
+🔥 LA COMISIÓN QUE SE QUEMA
+
+En Ethereum, parte de lo que pagás de comisión no lo cobra nadie: se destruye. Te explico por qué.
+
+📚 EN ESTE VIDEO
+1️⃣ Otra forma de cobrar
+2️⃣ Cómo se reparte
+3️⃣ Antes y después
+4️⃣ Por qué destruirla
+
+💡 LA IDEA CLAVE
+La tarifa base se destruye y la propina va al validador. El precio se volvió más previsible.
+
+📖 GLOSARIO
+• Tarifa base: la parte de la comisión que se destruye.
+• Propina: lo que se le paga al validador para entrar antes.
+
+⚠️ OJO CON
+Una quema no decide el precio. Nunca tomes decisiones por eso.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Ethereum por dentro: el modo técnico (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Ethereum #Comisiones #EIP1559 #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+tarifa base ethereum, eip 1559, quema de ether, comisiones de ethereum, gas, ethereum en español, cripto desde cero, las grandes redes

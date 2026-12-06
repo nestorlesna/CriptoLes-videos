@@ -53,12 +53,12 @@
       "icono": "grafico",
       "etiquetas": [
         {
-          "text": "Cayó la potencia",
-          "cue": "potencia"
-        },
-        {
           "text": "En semanas",
           "cue": "semanas"
+        },
+        {
+          "text": "Cayó la potencia",
+          "cue": "potencia"
         }
       ],
       "vo": "En unas semanas se perdió cerca de la mitad de la potencia de minado. Fue un golpe enorme."

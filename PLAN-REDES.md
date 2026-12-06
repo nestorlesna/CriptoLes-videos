@@ -27,32 +27,113 @@ videos sin volver a planificar. Cada red tiene un video largo horizontal (o dos)
 | Sui | `sui` | Ficha escrita y validada (CUES OK, ICONOS OK, 12:15, 30 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
 | Hyperliquid | `hyperliquid` | Ficha escrita y validada (CUES OK, ICONOS OK, 11:48, 30 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
 
-Shorts de redes escritos: Bitcoin (17, de ellos 14 sin producir), Ethereum (6), Capas 2 (5), Polygon (3), Solana (5), BNB Chain (4), Tron (4), XRP Ledger (4), TON (4), Cardano (4), Polkadot (4), Avalanche (4), Sui (4) y Hyperliquid (4). Los 3 de Bitcoin se escribieron y renderizaron el 5/12.
+Shorts de redes escritos: **114**. Bitcoin (17: 3 publicados, 14 sin producir), Ethereum (10), Capas 2 (8), Polygon (6), Solana (9),
+BNB Chain (7), Tron (6), XRP Ledger (6), TON (6), Cardano (7), Polkadot (7), Avalanche (7), Sui (7), Hyperliquid (7) y 4 cruzados.
+Publicados o programados: los 3 de Bitcoin y los 14 de Ethereum, Capas 2 y Polygon. Todo lo demás está escrito y sin producir.
+
+## Revisión del 2026-12-06 y entrega a producción
+
+Se revisó todo lo planificado de Solana a Hyperliquid (11 largos y 41 Shorts) antes de producirlo. Quedó **validado y listo para
+generar**: `validar-fichas` da 0 errores y 0 avisos en todos los Shorts nuevos, y `make-largo --info` carga los 11 largos.
+
+**Correcciones hechas:**
+- **Largos:** el `proximo` de XRP, TON, Cardano, Polkadot, Avalanche y Sui decía solo el nombre de la red: ahora usa el título del
+  largo siguiente. Hyperliquid decía «vamos a cerrar la serie», y ahora dice «seguimos con otra red», porque la serie continúa. En Solana 2
+  se cambió «recuerda» por «conviene recordar» y «mebibytes» por «megas».
+- **Datos:** el 87 % de memecoins era de exchanges descentralizados y estaba mal citado (se sacó). Tron tiene «cerca de» la mitad del USDT, no
+  «más de» (en el Q3 de 2026 eran 92,35 B en Tron y 86,69 B en Ethereum). Hamster Kombat: 131 M eran *habilitados*, no los que
+  cobraron. El reloj de Solana ya no es parte del consenso desde Alpenglow. Las ventas institucionales de XRP eran *contratos de
+  inversión*. La quema de BNB se fechó en octubre de 2026. El error de Polkadot de 2017 se explica antes de la alerta.
+- **Voz:** «confías» pasó a «confiás». Se sacaron «spot», «almuerzo gratis» y «una exchange», y se pasaron a palabras las cifras escritas con dígitos.
+  Se cambiaron las analogías que no funcionaban: la garrafa de Tron, porque la energía se recarga; la autopista de TON, que decía «más tráfico»;
+  y «parte de la empresa» en Hyperliquid, porque un token no es una acción.
+- **Pantalla:** los ítems de cada escena aparecen en el orden en que los nombra la voz. `red-sol-en-paralelo` apunta a
+  «Solana por dentro». En Avalanche se dejó de llamar «puente» al registro de una L1.
+- **Pronunciación:** se sumaron 30 términos a `plantilla/pronunciacion.json` (BNB, Binance, Solana, FTX, ETH, L1, UTXO, EVM, MEV,
+  Agave, Firedancer, Alpenglow, Cornell, Wormhole, etc.) y 16 a `plantilla/largos/pronunciacion.json` (SOL, SUI, FTX, BFT, SPL,
+  IOHK, HotStuff, USDT-TRC20, etc.). Whisper confirma la escritura al generar.
+
+**Orden de producción sugerido** (una red por vez, la del largo de esa semana):
+1. Largo(s) de la red: `node plantilla/largos/make-largo.mjs <slug>` → contact sheets y `voz-dudosas.txt` → `--retomar` lo dudoso →
+   `--render` en segundo plano.
+2. Shorts de la red, primero la tabla original y después la «Tanda 2», de a 3 o 4: `node plantilla/make-video.mjs <clave>` → capturas
+   y `voz-dudosas.txt` → reescribir las frases mal oídas → `--render`.
+3. `node plantilla/make-video.mjs --checklist` y `node plantilla/make-informacion.mjs`.
+4. Antes de producir, revisar la columna «Datos a verificar» de cada Short: los que dicen «confirmar al producir» (etapas de
+   capas 2, billetera de TON, Gram, memo y etiqueta, computación cuántica) dependen de datos que cambian.
+
+**Voz a vigilar en la tanda 2:** CryptoKitties, MEV, blobs, checkpoint, zkEVM, Agave, Firedancer, Alpenglow, Binance, USDD, Toncoin,
+Gram, Byron, Shelley, Plomin, van Rossem, Team Rocket, Emin Gün Sirer, zkLogin, Libra, Diem, Aptos, HLP, JELLY, Ronin y Wormhole.
 
 ## Orden de producción y por qué
 
 | # | Red | Largos | Shorts | Por qué en este lugar |
 |---|---|---|---|---|
-| 1 | **Bitcoin** | 2 ✅ | 3 | La red original (hecha) |
-| 2 | **Ethereum** | 2 | 6 | El video 2 de Bitcoin ya termina anunciándola |
-| 3 | **Capas 2 de Ethereum** | 1 | 5 | Sigue directo de Ethereum: cómo escala |
-| 4 | **Polygon** | 1 | 3 | La «capa 2» más conocida, que en su origen no lo era: cierra el bloque Ethereum |
-| 5 | **Solana** | 2 | 5 | La apuesta contraria: escalar en una sola capa |
-| 6 | **BNB Chain** | 1 | 4 | Compatible con Ethereum y ligada a una empresa |
-| 7 | **Tron** | 1 | 4 | Otra red de empresa, famosa por mover dólares digitales |
-| 8 | **XRP Ledger** | 1 | 4 | De las más antiguas, sin minería ni participación |
-| 9 | **TON** | 1 | 4 | Una red nacida dentro de una app de mensajería |
-| 10 | **Cardano** | 1 | 4 | El enfoque académico |
-| 11 | **Polkadot** | 1 | 4 | Muchas cadenas conectadas, del cofundador de Ethereum |
-| 12 | **Avalanche** | 1 | 4 | Otro consenso y redes propias para empresas |
-| 13 | **Sui** | 1 | 4 | Nueva generación: modelo de objetos |
-| 14 | **Hyperliquid** | 1 | 4 | Una red entera hecha para operar derivados (la más riesgosa de explicar, va al final) |
+| 1 | **Bitcoin** | 2 ✅ | 17 | La red original (hecha) |
+| 2 | **Ethereum** | 2 | 10 | El video 2 de Bitcoin ya termina anunciándola |
+| 3 | **Capas 2 de Ethereum** | 1 | 8 | Sigue directo de Ethereum: cómo escala |
+| 4 | **Polygon** | 1 | 6 | La «capa 2» más conocida, que en su origen no lo era: cierra el bloque Ethereum |
+| 5 | **Solana** | 2 | 9 | La apuesta contraria: escalar en una sola capa |
+| 6 | **BNB Chain** | 1 | 7 | Compatible con Ethereum y ligada a una empresa |
+| 7 | **Tron** | 1 | 6 | Otra red de empresa, famosa por mover dólares digitales |
+| 8 | **XRP Ledger** | 1 | 6 | De las más antiguas, sin minería ni participación |
+| 9 | **TON** | 1 | 6 | Una red nacida dentro de una app de mensajería |
+| 10 | **Cardano** | 1 | 7 | El enfoque académico |
+| 11 | **Polkadot** | 1 | 7 | Muchas cadenas conectadas, del cofundador de Ethereum |
+| 12 | **Avalanche** | 1 | 7 | Otro consenso y redes propias para empresas |
+| 13 | **Sui** | 1 | 7 | Nueva generación: modelo de objetos |
+| 14 | **Hyperliquid** | 1 | 7 | Una red entera hecha para operar derivados (la más riesgosa de explicar, va al final) |
 | — | **Shorts cruzados** | — | 4 | Temas que atraviesan varias redes (puentes, EVM, misma moneda en varias redes) |
 
-**Total: 15 largos nuevos + 2 hechos, y 62 Shorts.**
+**Total: 15 largos nuevos + 2 hechos, y 114 Shorts de redes** (17 de Bitcoin, 93 de las otras redes y 4 cruzados). Tanda 2 del
+2026-12-06: 42 Shorts nuevos, ver la tabla «Tanda 2» de cada red.
 
-Quedan como candidatas si la serie sigue: Aptos (hermana de Sui), Stellar (hermana de XRP), Near, Cosmos, Litecoin y Dogecoin
-(estas dos podrían ir en un solo largo: «las copias de Bitcoin»).
+Las redes que siguen después de Hyperliquid están en «Redes nuevas (solo nombres)», más abajo: por ahora solo el nombre.
+
+### Redes nuevas (solo nombres, 2026-12-06)
+
+Agregadas para seguir la serie después de Hyperliquid. **Todavía no se pensaron los videos**: ni largos, ni Shorts, ni datos.
+El orden es una propuesta por grupos; cuando se elija la primera, cambiar el `proximo` y el cierre de `largos/hyperliquid.json`.
+«Plasma» es la red de dólares digitales actual, que no tiene que ver con el Plasma de 2017 (Short `red-l2-plasma`). Antes de planificar cada una, confirmar
+su estado: algunas, como Robinhood Chain, Tempo, Arc o MegaETH, son muy nuevas.
+
+| # | Red | Grupo |
+|---|---|---|
+| 16 | **Base** | Capas 2 y redes de empresas sobre Ethereum |
+| 17 | **Arbitrum** | Capas 2 y redes de empresas sobre Ethereum |
+| 18 | **Optimism** | Capas 2 y redes de empresas sobre Ethereum |
+| 19 | **Robinhood Chain** | Capas 2 y redes de empresas sobre Ethereum |
+| 20 | **zkSync** | Capas 2 y redes de empresas sobre Ethereum |
+| 21 | **Starknet** | Capas 2 y redes de empresas sobre Ethereum |
+| 22 | **Linea** | Capas 2 y redes de empresas sobre Ethereum |
+| 23 | **Unichain** | Capas 2 y redes de empresas sobre Ethereum |
+| 24 | **MegaETH** | Capas 2 y redes de empresas sobre Ethereum |
+| 25 | **Stellar** | Pagos y dólares digitales |
+| 26 | **Tempo** | Pagos y dólares digitales |
+| 27 | **Arc** | Pagos y dólares digitales |
+| 28 | **Plasma** | Pagos y dólares digitales |
+| 29 | **Aptos** | Nueva generación |
+| 30 | **Monad** | Nueva generación |
+| 31 | **Sei** | Nueva generación |
+| 32 | **Near** | Nueva generación |
+| 33 | **Sonic** | Nueva generación |
+| 34 | **Berachain** | Nueva generación |
+| 35 | **Cosmos** | Conexión e infraestructura |
+| 36 | **Celestia** | Conexión e infraestructura |
+| 37 | **Chainlink** | Conexión e infraestructura |
+| 38 | **Litecoin** | Las clásicas |
+| 39 | **Dogecoin** | Las clásicas |
+| 40 | **Bitcoin Cash** | Las clásicas |
+| 41 | **Ethereum Classic** | Las clásicas |
+| 42 | **Monero** | Privacidad |
+| 43 | **Zcash** | Privacidad |
+| 44 | **Hedera** | Otras muy consultadas |
+| 45 | **Algorand** | Otras muy consultadas |
+| 46 | **Kaspa** | Otras muy consultadas |
+| 47 | **Internet Computer** | Otras muy consultadas |
+| 48 | **Bittensor** | Otras muy consultadas |
+| 49 | **World Chain** | Otras muy consultadas |
+| 50 | **Pi Network** | Otras muy consultadas |
 
 ## Calendario propuesto (lo decide el dueño)
 
@@ -177,7 +258,7 @@ guion de los dos largos aprobados. Orden sugerido de publicación: el de la tabl
 de a tres o cuatro (cada uno lleva unos 5 a 10 minutos). **Voz a vigilar:** DigiCash, Hashcash, Hal Finney, Mt. Gox, UTXO,
 mempool, Lightning y «b, c, uno, q». Suelen necesitar reescritura de frases (ver `plantilla/BITACORA.md`).
 
-## 2. Ethereum — 2 largos + 6 Shorts
+## 2. Ethereum — 2 largos + 10 Shorts
 
 **Ángulo:** «¿Y si la cadena, en vez de anotar pagos, pudiera correr cualquier programa?». Una computadora mundial, sus crisis
 y su decisión de escalar por capas.
@@ -258,7 +339,16 @@ Shanghai, blobs, rollup, DAI, USDS, USDC, USDT, AAVE, Uniswap/UNI, Chainlink/LIN
 | `red-eth-cuentas-vs-billetes` | Cuentas contra billetes | Bitcoin guarda billetes con candado; Ethereum guarda saldos en cuentas. Dos formas de llevar la planilla. |
 | `red-eth-firmar-con-cuidado` | El permiso que te puede vaciar la billetera | «Aprobar» a un contrato es darle permiso para mover tus tokens. Cómo funciona y por qué no hay que firmar a ciegas (alerta). |
 
-## 3. Las capas 2 de Ethereum — 1 largo + 5 Shorts
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-eth-cryptokitties` | Los gatitos que trabaron Ethereum | En diciembre de 2017 un juego de gatos digitales llenó la red: operaciones lentas y caras. La primera señal de que había que escalar. | CryptoKitties, diciembre de 2017: 11–12 % de las operaciones y pendientes ×6 (verificado) |
+| `red-eth-tarifa-base` | La comisión que se quema | Desde 2021, cada operación en Ethereum paga una tarifa base que se destruye y una propina para el validador. | London / EIP-1559, 5/8/2021 (verificado). Sin cifras de quema |
+| `red-eth-ser-validador` | Ser validador de Ethereum | Depositás 32 ether, corrés un programa y votás bloques. Si hacés trampa, perdés parte. Y la opción de delegar en otros. | 32 ETH; castigo de slashing desde Pectra; ~860–900 mil validadores; Lido ~21 % (verificado) |
+| `red-eth-mev` | Quién ordena tus operaciones | El orden de las operaciones dentro de un bloque vale dinero. Qué es el MEV y por qué puede afectarte al hacer un cambio. | ~90 % de los bloques vía MEV-Boost y pocos constructores con la mayoría (verificado) |
+
+## 3. Las capas 2 de Ethereum — 1 largo + 8 Shorts
 
 **Ángulo:** «Ethereum decidió no hacerse más rápida: decidió que otros hagan el trabajo y ella solo controle».
 
@@ -305,7 +395,15 @@ lateral; Nomad 2022; Wormhole 2022).
 | `red-l2-secuenciador` | ¿Quién ordena las operaciones en una capa 2? | Hoy casi siempre una sola empresa. Qué puede hacer (demorar, ordenar) y qué no (robar). |
 | `red-l2-demostrar-sin-mostrar` | Demostrar sin mostrar | La prueba de conocimiento cero con un ejemplo cotidiano: probar que sabés la clave sin decirla. |
 
-## 4. Polygon — 1 largo + 3 Shorts
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-l2-etapas` | Las etapas de una capa 2 | Una escala pública mide cuánto depende cada capa 2 de su equipo. A fines de 2026 ninguna de las grandes había llegado a la etapa más alta. | ethbeat.org (ex L2BEAT) al 3/12/2026: Arbitrum One, OP Mainnet, Base y Starknet en 1; ZKsync Era, Linea y Scroll en 0. Revisar al producir |
+| `red-l2-blobs` | Blobs: el lugar barato de Ethereum | En marzo de 2024 Ethereum creó un espacio aparte y temporal para los datos de las capas 2. Las comisiones bajaron mucho. | Dencun 13/3/2024 (verificado). Cuánto duran los blobs (~18 días) sin confirmar: el guion dice «unas semanas» |
+| `red-l2-plasma` | Antes de los rollups: Plasma | En 2017 se propuso Plasma para escalar Ethereum. Dejaba los datos afuera, y de esa lección salieron los rollups. | Plasma: Poon y Buterin, 11/8/2017 (verificado) |
+
+## 4. Polygon — 1 largo + 6 Shorts
 
 **Ángulo:** «La red que todos llamaban capa 2… y que al principio no lo era».
 
@@ -344,7 +442,15 @@ bloques más rápidos) e incidentes de finalidad de 2025; estrategia actual cent
 | `red-pol-de-matic-a-pol` | De MATIC a POL | Por qué una red cambia el nombre y la moneda, y qué pasa con lo que ya tenías (sin precios). |
 | `red-pol-muchas-cadenas-una` | Muchas cadenas que se ven como una | La idea de unir redes distintas para que pasar de una a otra no se note. |
 
-## 5. Solana — 2 largos + 5 Shorts
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-pol-checkpoints` | La foto que Polygon deja en Ethereum | Cada tanto, Polygon publica en Ethereum un resumen firmado de lo que pasó. Qué protege esa foto y qué no. | Checkpoints «cada ~30 min» (fuente secundaria: el guion dice «cada tanto»); hasta 105 validadores (verificado) |
+| `red-pol-la-falla-de-2021` | La falla que se arregló casi a tiempo | En diciembre de 2021 apareció una falla grave en un contrato central de Polygon. Se arregló, pero antes se robaron unos 800 mil MATIC. | Falla de diciembre de 2021, 801.601 MATIC robados (verificado). No dar el monto total en riesgo sin verificarlo |
+| `red-pol-red-apagada` | Una red que se apagó a propósito | Polygon lanzó su zkEVM en 2023, anunció el retiro en 2025 y la apagó en 2026. Qué pasa con tus fondos cuando una red cierra. | zkEVM: beta en marzo de 2023, retiro anunciado el 11/6/2025, apagada en julio de 2026 (verificado) |
+
+## 5. Solana — 2 largos + 9 Shorts
 
 **Ángulo:** «Rápida a costa de exigirle más a cada computadora»: todo en una sola capa.
 
@@ -404,7 +510,16 @@ Agave, Firedancer, Jupiter/JUP, Jito/JTO, Pyth, DePIN, memecoin(s).
 | `red-sol-el-golpe-de-2022` | El golpe de 2022 | Una casa de cambio enorme quiebra y arrastra a la red que más apoyaba. Por qué la red siguió funcionando. |
 | `red-sol-memecoins` | La fiebre de las memecoins | Qué son, por qué explotaron en Solana y por qué la mayoría termina en cero (alerta). |
 
-## 6. BNB Chain — 1 largo + 4 Shorts
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-sol-dos-programas` | ¿Por qué importa tener dos programas? | Si todos los validadores usan el mismo programa, un error los frena a todos. Por eso Solana sumó un segundo cliente, Firedancer. | Firedancer completo el 12/12/2025; ~18,8 % del stake en diciembre de 2026 (verificado) |
+| `red-sol-alpenglow` | Alpenglow: el nuevo consenso de Solana | En octubre de 2026 Solana cambió su consenso. La finalidad pasó de unos 12 segundos a un objetivo de 150 milisegundos. | Alpenglow activado el 21/10/2026; objetivo ~150 ms frente a 12,8 s; retira PoH del consenso (verificado) |
+| `red-sol-ser-validador` | Lo que cuesta ser validador en Solana | Mucha memoria, discos rápidos y mucha conexión: por qué Solana le exige tanto a cada validador y qué se pierde a cambio. | Requisitos de Agave al 29/11/2026: 12 núcleos, 256 GB, NVMe, 2 Gbps; 645 validadores; 18 juntan más de un tercio (verificado) |
+| `red-sol-sin-sol` | Sin SOL no movés nada | Para mover cualquier token en Solana necesitás un poco de SOL: para la comisión y para el depósito de cada cuenta. | Comisión base de 5.000 lamports; depósito de cuenta de token 0,00148844 SOL (verificado; el guion no da cifras) |
+
+## 6. BNB Chain — 1 largo + 7 Shorts
 
 **Ángulo:** «Comodidad contra descentralización»: una red rápida y barata, muy ligada a la casa de cambio más grande.
 
@@ -443,7 +558,15 @@ opBNB, Greenfield.
 | `red-bnb-la-quema` | La quema de BNB | Cada tanto se destruyen monedas a propósito: cómo se hace y qué se busca (sin hablar de precio). |
 | `red-bnb-el-dia-que-frenaron` | El día que frenaron la red | Un robo al puente en 2022 y la red detenida en horas. ¿Es bueno o malo que se pueda? |
 
-## 7. Tron — 1 largo + 4 Shorts
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-bnb-medio-segundo` | Un bloque cada menos de un segundo | En 2025 BNB Chain bajó sus bloques de 3 segundos a 0,75. Qué se gana y qué se exige a cambio. | Lorentz 29/4/2025 (1,5 s) y Maxwell 30/6/2025 (0,75 s); finalidad ~1,875 s (verificado) |
+| `red-bnb-empresa-y-red` | Cuando la empresa tiene problemas legales | En 2023 Binance firmó un acuerdo millonario en Estados Unidos y su fundador fue condenado. Qué le pasa a una red ligada a una empresa. | Acuerdo del 21/11/2023 por 4.300 M USD; condena del 30/4/2024 (4 meses); indulto del 21/10/2025 (verificado) |
+| `red-bnb-bitcoin-envuelto` | Bitcoin en otra red: el bitcoin envuelto | En BNB Chain y otras redes hay bitcoins que en realidad son fichas respaldadas por alguien. Qué es un token envuelto y cuál es su riesgo. | BTCB depende del emisor (verificado como concepto). No nombrar emisores |
+
+## 7. Tron — 1 largo + 6 Shorts
 
 **Ángulo:** «Una red famosa por una sola cosa»: mover dólares digitales barato.
 
@@ -484,7 +607,14 @@ en la oferta de USDT (orden de magnitud, sin cifras que caduquen); USDD (algorí
 | `red-trx-27-elegidos` | Los 27 que producen los bloques | Participación delegada: votás a quién produce bloques. Rápido, pero en pocas manos. |
 | `red-trx-misma-moneda-otra-red` | La misma moneda, otra red | El mismo dólar digital existe en varias redes; mandarlo por la equivocada puede hacer que lo pierdas (alerta). |
 
-## 8. XRP Ledger — 1 largo + 4 Shorts
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-trx-usdd` | Una estable que perdió el dólar | USDD nació en 2022 en Tron como estable algorítmica, perdió su paridad ese mismo año y cambió su respaldo. | USDD 5/5/2022 algorítmica; perdió la paridad en junio de 2022; pasó a sobrecolateralizada (verificado) |
+| `red-trx-congelar-fondos` | Cuando congelan tus dólares digitales | El emisor de un dólar digital puede bloquear direcciones. En Tron se armó un grupo para frenar fondos ilícitos. Qué significa para vos. | T3 FCU con Tether y TRM Labs (septiembre de 2024), verificado; no citar montos |
+
+## 8. XRP Ledger — 1 largo + 6 Shorts
 
 **Ángulo:** «Pagos internacionales sin mineros ni validadores que apuestan», y el juicio más largo con el regulador.
 
@@ -531,7 +661,14 @@ Schwartz, Arthur Britto, Chris Larsen, Analisa Torres, AMM («a eme eme»), UNL.
 | `red-xrp-el-juicio` | El juicio con el regulador | Por qué el regulador de Estados Unidos demandó a la empresa y qué se decidió, sin tecnicismos legales. |
 | `red-xrp-mercado-adentro` | Un mercado de cambio dentro de la red | Cambiar una moneda por otra sin salir de la cadena, desde 2012. |
 
-## 9. TON — 1 largo + 4 Shorts
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-xrp-la-reserva` | La reserva: XRP que no podés gastar | Toda cuenta del XRP Ledger tiene que guardar una reserva mínima. Por qué existe y qué pasa si intentás mandar todo. | 1 XRP base + 0,2 XRP por objeto desde el 2/12/2024; 10 drops por transacción (verificado) |
+| `red-xrp-bajo-llave` | Cincuenta y cinco mil millones bajo llave | En 2017 la empresa ligada a XRP puso 55.000 millones de monedas en depósitos de garantía que se liberan de a 1.000 millones por mes. | 100.000 M creados; 80.000 M a la empresa; 55.000 M en depósitos desde diciembre de 2017, 1.000 M por mes (verificado) |
+
+## 9. TON — 1 largo + 6 Shorts
 
 **Ángulo:** «La blockchain que una app de mensajería abandonó… y después volvió a abrazar».
 
@@ -589,7 +726,14 @@ julio a octubre de 2023 por 36 meses (hasta octubre de 2028); Telegram con ~327 
 | `red-ton-tocar-para-ganar` | Tocar la pantalla para ganar | Qué fueron esos juegos, por qué atrajeron millones y qué conviene saber (alerta). |
 | `red-ton-red-en-pedazos` | Una red partida en pedazos | La fragmentación: dividir el trabajo en cadenas que se reparten la carga según la demanda. |
 
-## 10. Cardano — 1 largo + 4 Shorts
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-ton-billetera-contrato` | En TON tu billetera es un contrato | En TON cada billetera es un pequeño programa en la red. Por eso hay versiones de billetera y se activa la primera vez que enviás. | La billetera es un contrato (verificado). Activación con el primer envío y direcciones distintas por versión: confirmar al producir |
+| `red-ton-gram` | La moneda de TON cambió de nombre | En junio de 2026 Toncoin pasó a llamarse Gram, el nombre que Telegram había elegido en 2018. Qué cambia y qué no. | 15/6/2026 Toncoin → Gram, voto del 81,22 % (verificado). Confirmar al producir que no hizo falta canjear nada |
+
+## 10. Cardano — 1 largo + 7 Shorts
 
 **Ángulo:** «Lento y revisado por pares: ¿virtud o defecto?».
 
@@ -644,7 +788,15 @@ Hydra y Mithril siguen en desarrollo; **Aiken** es el lenguaje alternativo a Plu
 | `red-ada-eutxo` | Billetes con instrucciones | eUTXO: el modelo de Bitcoin con datos extra para contratos. |
 | `red-ada-vota-su-presupuesto` | Una red que vota su presupuesto | Constitución, representantes y un tesoro que se reparte con votos en la cadena. |
 
-## 11. Polkadot — 1 largo + 4 Shorts
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-ada-eras` | Las eras de Cardano | Byron, Shelley, Alonzo, Vasil, Chang: Cardano avanza por eras con nombres de personas. Qué trajo cada una. | Byron sep 2017, Shelley jul 2020, Alonzo 12/9/2021, Vasil 22/9/2022, Chang 1/9/2024, Plomin 29/1/2025, van Rossem 18/7/2026 (verificado) |
+| `red-ada-venta-en-japon` | Una venta hecha en Japón | Entre 2015 y 2017 Cardano vendió cupones canjeables por ADA, casi todos en Japón. Cómo se repartieron las monedas al nacer. | Venta sep 2015–ene 2017, 94,45 % en Japón, ~62,2 M USD netos; génesis 31.112 M ADA; tope 45.000 M (verificado) |
+| `red-ada-midnight` | Midnight: privacidad en el mundo Cardano | En 2026 abrió Midnight, una red ligada a Cardano pensada para usar datos sin mostrarlos. Qué promete y qué preguntas deja. | NIGHT lanzado en diciembre de 2025; génesis 17/3/2026; lanzamiento público 30/3/2026 (verificado) |
+
+## 11. Polkadot — 1 largo + 7 Shorts
 
 **Ángulo:** «Del cofundador de Ethereum: una idea de muchas cadenas que tuvo que cambiar».
 
@@ -704,7 +856,15 @@ validados con **0 errores y 0 avisos**. Sin renderizar ni generar voz.
 | `red-dot-subastas` | Subastas para conseguir un lugar | Cómo se repartían los lugares en la red y por qué cambiaron el modelo. |
 | `red-dot-la-hermana-caotica` | Una red de pruebas con plata de verdad | Kusama: probar primero donde el error cuesta menos. |
 
-## 12. Avalanche — 1 largo + 4 Shorts
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-dot-tope` | Polkadot votó ponerse un tope | En 2026 los poseedores de DOT votaron un límite de 2.100 millones de monedas. Antes la emisión no tenía techo. | Referéndum 1710 (enero de 2026, 81 %), tope de 2.100 M; primer recorte 14/3/2026; baja cada dos años (verificado) |
+| `red-dot-gobierno` | Una red con cientos de votaciones por año | En Polkadot los cambios se deciden en referéndums en la cadena. En 2025 hubo 474. Cómo funciona y qué problemas tiene. | OpenGov: 474 referéndums en 2025; ~319 M DOT bloqueados en votación (verificado) |
+| `red-dot-por-cien` | El día que los DOT se multiplicaron por cien | En agosto de 2020 cada DOT pasó a ser cien. No apareció valor nuevo: cambió la unidad. Por qué se hizo. | Redenominación 100× el 21/8/2020, de 10 M a 1.000 M de DOT (verificado) |
+
+## 12. Avalanche — 1 largo + 7 Shorts
 
 **Ángulo:** «Redes propias para empresas y activos reales».
 
@@ -758,7 +918,15 @@ NYSE («ene uai ese i»).
 | `red-avax-una-red-propia` | Una blockchain propia para tu empresa | Qué gana una empresa con su propia red y qué deja de compartir. |
 | `red-avax-fondos-en-blockchain` | Fondos y bonos en la cadena | La tokenización de activos reales, con un ejemplo concreto y sus límites. |
 
-## 13. Sui — 1 largo + 4 Shorts
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-avax-team-rocket` | Un paper firmado por Team Rocket | El consenso de Avalanche nació en 2018 en un documento firmado con seudónimo. Después un profesor de Cornell lo llevó a una red. | «Snowflake to Avalanche», mayo de 2018, Team Rocket; Emin Gün Sirer, Ava Labs, red el 21/9/2020 (verificado) |
+| `red-avax-finalidad` | ¿Cuándo un pago es final? | Finalidad es el momento en que un pago ya no se puede deshacer. En Avalanche suele llegar en uno o dos segundos. Cómo se compara con Bitcoin. | Finalidad probabilística de 1–2 s en Avalanche (verificado); Bitcoin, costumbre de ~6 bloques |
+| `red-avax-quema-y-emision` | Se quema, pero se emite más | En Avalanche las comisiones se queman, pero la emisión para validadores es mayor. Por qué la cantidad de AVAX sigue creciendo. | Comisiones quemadas; emisión neta ~2,56 M AVAX en el Q3 de 2026; tope 720 M; circulante ~446 M (verificado) |
+
+## 13. Sui — 1 largo + 7 Shorts
 
 **Ángulo:** «Todo es un objeto»: una red nueva, con un lenguaje nacido en un proyecto de dinero digital de una red social.
 
@@ -815,14 +983,23 @@ Bullshark («Bulshark»).
 | `red-sui-el-lenguaje-move` | Un lenguaje nacido en una red social | Move y por qué trata a las monedas como objetos que no se pueden copiar. |
 | `red-sui-congelar-un-robo` | Cuando los validadores congelan un robo | Proteger a los usuarios o no tocar nada nunca: el dilema de 2025. |
 
-## 14. Hyperliquid — 1 largo + 4 Shorts
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-sui-entrar-con-google` | Entrar a una red con tu cuenta de Google | Sui permite crear una billetera iniciando sesión con una cuenta conocida, sin anotar una frase. Cómo funciona y qué riesgo cambia. | zkLogin el 13/9/2023 con Google, Facebook y Twitch (verificado) |
+| `red-sui-te-pagan-la-comision` | Usar una red sin tener su moneda | En Sui una aplicación puede pagar la comisión por vos. Así alguien nuevo puede probar sin comprar SUI antes. | Transacciones patrocinadas (contadas en el largo); PTB de hasta 1.024 operaciones (verificado) |
+| `red-sui-hermana-aptos` | Dos redes de un mismo proyecto fallido | El proyecto de moneda de Facebook se cerró en 2022, pero de su equipo salieron dos redes: Sui y Aptos. | Libra 2019 → Diem; venta de activos en enero de 2022; Mysten Labs 2021; Aptos del mismo tronco (verificado) |
+
+## 14. Hyperliquid — 1 largo + 7 Shorts
 
 **Ángulo:** «Una red entera construida para operar derivados». **Video de alto riesgo**: el derivado perpetuo se explica de
 cero, con el riesgo de liquidación bien claro, y sin ninguna invitación a operar.
 
 ### Largo — `hyperliquid`
 **Ficha:** color `#97FCE4` · ticker `HYPE` · miniatura «Hyperliquid / **una red** / **para derivados**» · sello «Historia y cómo
-funciona» · próximo: «Lo que viene en la serie».
+funciona» · próximo: «La próxima red de la serie» (genérico hasta elegir la red 16; el cierre dice «seguimos con
+otra red»).
 
 1. **Introducción** — gancho + alerta temprana: esto es para entender, no para operar [ideas, alerta].
 2. **Qué es un derivado perpetuo** — apostar a que algo sube o baja sin tenerlo; la tasa de financiamiento; apalancamiento y
@@ -854,17 +1031,167 @@ funding → «tasa de financiamiento».
 | `red-hype-sin-inversores` | Una red lanzada sin inversores | Por qué repartir las monedas a los usuarios llamó tanto la atención. |
 | `red-hype-libro-en-la-cadena` | Un libro de órdenes dentro de la cadena | Compradores y vendedores en una lista pública, en vez de un fondo automático. |
 
+**Tanda 2** (planificada el 2026-12-06; fichas escritas y validadas, sin producir):
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-hype-tasa-de-financiamiento` | La tasa de financiamiento | Los perpetuos no vencen. Para que su precio no se aleje del real, unos les pagan a otros cada tanto. Cómo funciona, con alerta. | Mecanismo general de la tasa de financiamiento; no dar tasas ni frecuencias |
+| `red-hype-hlp` | HLP: el fondo que hace de contraparte | En Hyperliquid, un fondo al que cualquiera puede aportar hace de contraparte y absorbe liquidaciones. Gana y también pierde, con alerta. | HLP desde mayo de 2023; pérdida de ~4 M USD el 12/3/2025 (verificado) |
+| `red-hype-jelly` | El día que los validadores cerraron un mercado | En marzo de 2025 alguien manipuló un token chico en Hyperliquid. Los validadores votaron sacarlo del mercado. ¿Protección o control? | JELLY, 26/3/2025: voto de los validadores para sacarlo y reembolso de la fundación (verificado) |
+
 ## 15. Shorts cruzados — 4 Shorts
 
-Van al final de la serie o intercalados cuando el tema aparezca en un largo.
+Van intercalados cuando el tema aparezca en un largo, o al final de la serie. **Fichas escritas y validadas el
+2026-12-06, sin producir.** El planificado «Elegí bien la red antes de enviar» se reemplazó por el del memo, porque ese tema
+ya lo cubre `red-trx-misma-moneda-otra-red`. Su cierre apunta a la serie completa, no a un largo.
 
-| Clave | Título | Idea |
-|---|---|---|
-| `red-x-por-que-tantas-redes` | ¿Por qué hay tantas redes? | Cada una elige distinto en el trilema: velocidad, seguridad, descentralización, comodidad. |
-| `red-x-puentes` | Puentes entre redes | Cómo pasa una moneda de una red a otra (bloquear y emitir una copia) y por qué los puentes son el blanco favorito de los robos. |
-| `red-x-compatible-con-ethereum` | ¿Qué significa «compatible con Ethereum»? | La misma máquina virtual en muchas redes: mismos programas, mismas direcciones, distintas reglas. |
-| `red-x-elegir-la-red-al-enviar` | Elegí bien la red antes de enviar | El mismo dólar digital vive en varias redes; la dirección puede parecer igual. El error más caro del principiante (alerta). |
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-x-por-que-tantas-redes` | ¿Por qué hay tantas redes? | Cada red elige distinto entre velocidad, seguridad y descentralización. Por eso no hay una sola ganadora. | Sin cifras |
+| `red-x-puentes` | Puentes entre redes | Una moneda no puede viajar de una red a otra: se bloquea en una y se emite una copia en la otra. Por eso los puentes son blanco de robos. | Ronin (mar 2022, más de 600 M), Wormhole (feb 2022, ~320 M), BNB (oct 2022, 2 M BNB) (verificado) |
+| `red-x-compatible-con-ethereum` | ¿Qué significa compatible con Ethereum? | Muchas redes usan la misma máquina virtual que Ethereum: mismos programas y mismas direcciones, pero otras reglas y otra seguridad. | BNB Chain, Polygon, Avalanche C-Chain y capas 2 compatibles con EVM (verificado en cada largo) |
+| `red-x-memo-o-etiqueta` | Memo o etiqueta: el dato que no podés olvidar | Algunas redes, como XRP Ledger o TON, usan un memo o una etiqueta para saber de quién es cada depósito en una casa de cambio. | Etiqueta de destino en XRP y comentario o memo en TON (conocimiento general): confirmar con documentación oficial al producir |
 
+
+## 16. Base — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
+
+## 17. Arbitrum — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
+
+## 18. Optimism — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
+
+## 19. Robinhood Chain — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
+
+## 20. zkSync — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
+
+## 21. Starknet — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
+
+## 22. Linea — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
+
+## 23. Unichain — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
+
+## 24. MegaETH — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
+
+## 25. Stellar — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Pagos y dólares digitales.
+
+## 26. Tempo — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Pagos y dólares digitales.
+
+## 27. Arc — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Pagos y dólares digitales.
+
+## 28. Plasma — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Pagos y dólares digitales.
+
+## 29. Aptos — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Nueva generación.
+
+## 30. Monad — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Nueva generación.
+
+## 31. Sei — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Nueva generación.
+
+## 32. Near — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Nueva generación.
+
+## 33. Sonic — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Nueva generación.
+
+## 34. Berachain — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Nueva generación.
+
+## 35. Cosmos — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Conexión e infraestructura.
+
+## 36. Celestia — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Conexión e infraestructura.
+
+## 37. Chainlink — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Conexión e infraestructura.
+
+## 38. Litecoin — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Las clásicas.
+
+## 39. Dogecoin — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Las clásicas.
+
+## 40. Bitcoin Cash — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Las clásicas.
+
+## 41. Ethereum Classic — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Las clásicas.
+
+## 42. Monero — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Privacidad.
+
+## 43. Zcash — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Privacidad.
+
+## 44. Hedera — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
+
+## 45. Algorand — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
+
+## 46. Kaspa — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
+
+## 47. Internet Computer — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
+
+## 48. Bittensor — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
+
+## 49. World Chain — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
+
+## 50. Pi Network — por planificar
+
+Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
 ---
 
 # Datos verificados

@@ -86,7 +86,7 @@
           "cue": "se ejecuta"
         }
       ],
-      "vo": "Alguien presenta una propuesta. Votan los DRep. El comité revisa la constitución. Y si se aprueba, se ejecuta."
+      "vo": "Alguien presenta una propuesta. Votan los DRep. El comité revisa que respete la constitución. Y si se aprueba, se ejecuta."
     },
     {
       "kind": "claves",
@@ -126,11 +126,11 @@
           "cue": "votos"
         },
         {
-          "text": "Antes lo decidía una empresa",
-          "cue": "una empresa"
+          "text": "Antes pasaba por las fundadoras",
+          "cue": "empresas fundadoras"
         }
       ],
-      "vo": "El tesoro ronda los mil cuatrocientos millones de ADA y se reparte con votos. Antes lo decidía una empresa."
+      "vo": "El tesoro ronda los mil cuatrocientos millones de ADA y se reparte con votos. Antes, eso pasaba por las empresas fundadoras."
     },
     {
       "kind": "alerta",

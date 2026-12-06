@@ -1,0 +1,165 @@
+{
+  "slug": "red-xrp-bajo-llave",
+  "titulo": "Cincuenta y cinco mil millones bajo llave",
+  "nivel": "Redes",
+  "descripcion": "En 2017 la empresa ligada a XRP puso 55.000 millones de monedas en depósitos de garantía que se liberan de a 1.000 millones por mes.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · XRP Ledger. Tanda 2 (2026-12-06). Voz a vigilar: Ripple.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "55 mil millones de XRP bajo llave 🔐 Los depósitos de 2017 | Cripto desde cero",
+    "descripcion": "🔐 CINCUENTA Y CINCO MIL MILLONES BAJO LLAVE\n\nEn 2017, Ripple encerró cincuenta y cinco mil millones de XRP bajo llave. Te cuento por qué.\n\n📚 EN ESTE VIDEO\n1️⃣ Todo de entrada\n2️⃣ ¿Y si vende todo?\n3️⃣ La solución\n4️⃣ Como una alcancía\n\n💡 LA IDEA CLAVE\nEncerrar las monedas en depósitos con fechas fijas evita ventas de golpe y da transparencia.\n\n📖 GLOSARIO\n• Depósito de garantía: monedas bloqueadas que se liberan en fechas fijas.\n• Oferta: cuántas monedas existen o circulan.\n\n⚠️ OJO CON\nSaber cuánto se libera no te dice qué va a pasar con el precio. Información no es consejo.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#XRP #Ripple #XRPLedger #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "xrp escrow",
+      "ripple",
+      "depósitos de garantía",
+      "oferta de xrp",
+      "xrp ledger",
+      "xrp ledger en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Bajo",
+        "llave"
+      ],
+      "sub": "Los depósitos de 2017",
+      "icono": "candado",
+      "orbita": [
+        "candado",
+        "reloj",
+        "moneda",
+        "edificio"
+      ],
+      "vo": "En 2017, Ripple encerró cincuenta y cinco mil millones de XRP bajo llave. Te cuento por qué."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL ORIGEN",
+      "head": [
+        "Todo",
+        "de entrada"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Cien mil millones",
+          "cue": "cien mil millones"
+        },
+        {
+          "text": "Ochenta, a la empresa",
+          "cue": "ochenta"
+        }
+      ],
+      "vo": "Todos los XRP se crearon de entrada: cien mil millones. Ochenta mil millones quedaron en la empresa."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL MIEDO",
+      "head": [
+        "¿Y si",
+        "vende todo?"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "Todo en una mano",
+          "cue": "una sola mano"
+        },
+        {
+          "text": "Venta de golpe",
+          "cue": "de golpe"
+        }
+      ],
+      "vo": "El miedo era obvio: tanta moneda en una sola mano podía venderse de golpe."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "solución"
+      ],
+      "nodos": [
+        {
+          "icono": "candado",
+          "label": "Depósito de garantía",
+          "cue": "garantía"
+        },
+        {
+          "icono": "reloj",
+          "label": "Mil millones por mes",
+          "cue": "por mes"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Lo que sobra vuelve",
+          "cue": "vuelve"
+        }
+      ],
+      "vo": "Se pusieron en depósitos de garantía que liberan mil millones por mes. Lo que no se usa, vuelve a encerrarse."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como una",
+        "alcancía"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "alcancia",
+        "label": "Con fechas fijas"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "reloj",
+        "label": "Se abre de a poco",
+        "cue": "de a poco"
+      },
+      "nota": "Nadie la **rompe** de golpe.",
+      "vo": "Es como una alcancía que se abre sola de a poco, en fechas fijas: nadie puede romperla de golpe."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "la lectura"
+      ],
+      "titulo": "Saber no es predecir",
+      "items": [
+        {
+          "text": "Se sabe cuánto sale",
+          "cue": "cuánto"
+        },
+        {
+          "text": "No qué hará el precio",
+          "cue": "precio"
+        }
+      ],
+      "consejo": "Información **no es** consejo.",
+      "vo": "Saber cuánto se libera no te dice qué va a pasar con el precio. Información no es consejo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Todo creado de entrada",
+        "Bajo llave desde 2017",
+        "Sale de a poco"
+      ],
+      "proximo": "XRP Ledger: pagos sin minería (video completo)",
+      "vo": "Transparencia, no promesa. Mirá el video completo en el canal."
+    }
+  ]
+}

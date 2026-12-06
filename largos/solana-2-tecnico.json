@@ -288,7 +288,7 @@
             { "text": "Depósito para existir", "cue": "depósito" },
             { "text": "Alquiler proporcional al tamaño", "cue": "alquiler" }
           ],
-          "vo": "Dos consecuencias prácticas. Una cuenta puede guardar hasta diez mebibytes de datos, y para existir tiene que mantener un depósito, que hoy es de alrededor de cero coma cero cero uno cuatro SOL por una cuenta de token. Si no lo mantiene, la cuenta puede desaparecer. Ese depósito es como el alquiler de un espacio: cuanto más grande, más caro."
+          "vo": "Dos consecuencias prácticas. Una cuenta puede guardar hasta unos diez megas de datos, y para existir tiene que mantener un depósito, que hoy es de alrededor de cero coma cero cero uno cuatro SOL por una cuenta de token. Si no lo mantiene, la cuenta puede desaparecer. Ese depósito es como el alquiler de un espacio: cuanto más grande, más caro."
         },
         {
           "kind": "alerta",
@@ -547,7 +547,7 @@
             { "text": "Su valor depende del emisor", "cue": "empresas" }
           ],
           "consejo": { "text": "La red es el riel, no el dólar.", "cue": "no del protocolo" },
-          "vo": "Los dólares digitales merecen su propio párrafo. USDC y USDT no son monedas de Solana: son tokens emitidos por empresas, que prometen mantener una reserva por cada dólar. En Solana encuentran un lugar barato y rápido para moverse. Eso explica por qué la red empuja los pagos. Pero también recuerda que su valor depende de esas empresas, no del protocolo de Solana."
+          "vo": "Los dólares digitales merecen su propio párrafo. USDC y USDT no son monedas de Solana: son tokens emitidos por empresas, que prometen mantener una reserva por cada dólar. En Solana encuentran un lugar barato y rápido para moverse. Eso explica por qué la red empuja los pagos. Pero conviene recordar que su valor depende de esas empresas, no del protocolo de Solana."
         }
       ]
     },

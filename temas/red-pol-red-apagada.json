@@ -1,0 +1,165 @@
+{
+  "slug": "red-pol-red-apagada",
+  "titulo": "Una red que se apagó a propósito",
+  "nivel": "Redes",
+  "descripcion": "Polygon lanzó su zkEVM en 2023, anunció el retiro en 2025 y la apagó en 2026. Qué pasa con tus fondos cuando una red cierra.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polygon. Tanda 2 (2026-12-06). Voz a vigilar: zkEVM.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Una red que se apagó 🔌 Qué pasa con tus fondos si una red cierra | Cripto desde cero",
+    "descripcion": "🔌 UNA RED QUE SE APAGÓ A PROPÓSITO\n\nUna red también puede cerrar. Polygon apagó su zkEVM en 2026, después de avisar con un año de tiempo.\n\n📚 EN ESTE VIDEO\n1️⃣ La historia\n2️⃣ Poco uso\n3️⃣ Hay que salir\n4️⃣ Como un local\n\n💡 LA IDEA CLAVE\nLas redes también cierran: hay un plazo para retirar y hacerlo es tu tarea.\n\n📖 GLOSARIO\n• Retirar: sacar tus fondos de una red hacia otra.\n• Plazo de cierre: el tiempo que se da antes de apagar una red.\n\n⚠️ OJO CON\nNo dejes fondos olvidados en redes chicas: seguí sus anuncios.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polygon #zkEVM #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "polygon zkevm",
+      "cierre de una blockchain",
+      "retirar fondos",
+      "capas 2",
+      "polygon",
+      "polygon en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una red",
+        "que se apagó"
+      ],
+      "sub": "A propósito",
+      "icono": "alerta",
+      "orbita": [
+        "reloj",
+        "cruz",
+        "billetera",
+        "red"
+      ],
+      "vo": "Una red también puede cerrar. Polygon apagó su zkEVM en 2026, después de avisar con un año de tiempo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "historia"
+      ],
+      "nodos": [
+        {
+          "icono": "cohete",
+          "label": "2023: lanzamiento",
+          "cue": "se lanzó"
+        },
+        {
+          "icono": "mensaje",
+          "label": "2025: aviso",
+          "cue": "aviso"
+        },
+        {
+          "icono": "cruz",
+          "label": "2026: apagada",
+          "cue": "se apagó"
+        }
+      ],
+      "vo": "Se lanzó en 2023. En junio de 2025 llegó el aviso de cierre. Y en julio de 2026 se apagó."
+    },
+    {
+      "kind": "concepto",
+      "badge": "POR QUÉ",
+      "head": [
+        "Poco",
+        "uso"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Costaba mantenerla",
+          "cue": "costaba"
+        },
+        {
+          "text": "La usaban pocos",
+          "cue": "pocos"
+        }
+      ],
+      "vo": "Mantenerla costaba y la usaban pocos. El equipo prefirió poner el esfuerzo en otros productos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "TUS FONDOS",
+      "head": [
+        "Hay que",
+        "salir"
+      ],
+      "icono": "billetera",
+      "etiquetas": [
+        {
+          "text": "Un plazo para retirar",
+          "cue": "plazo"
+        },
+        {
+          "text": "Es tu tarea",
+          "cue": "tu tarea"
+        }
+      ],
+      "vo": "Cuando una red cierra, hay un plazo para retirar. Retirar a tiempo es tu tarea: nadie lo hace por vos."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "local"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "Un local que cierra"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "reloj",
+        "label": "Avisa antes",
+        "cue": "avisa"
+      },
+      "nota": "Retirá lo tuyo **antes**.",
+      "vo": "Es como un local que cierra: avisa con tiempo, pero si no pasás a retirar lo tuyo, se complica."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Seguí",
+        "las noticias"
+      ],
+      "titulo": "Redes chicas",
+      "items": [
+        {
+          "text": "Pueden cerrar",
+          "cue": "cerrar"
+        },
+        {
+          "text": "Seguí sus anuncios",
+          "cue": "anuncios"
+        }
+      ],
+      "consejo": "No dejes fondos **olvidados**.",
+      "vo": "Las redes chicas pueden cerrar. Si tenés fondos en una, seguí sus anuncios y no los dejes olvidados."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Las redes cierran",
+        "Hay plazo",
+        "Retirar es tu tarea"
+      ],
+      "proximo": "Polygon: de MATIC a POL (video completo)",
+      "vo": "Nada es para siempre. Mirá el video completo de Polygon en el canal."
+    }
+  ]
+}

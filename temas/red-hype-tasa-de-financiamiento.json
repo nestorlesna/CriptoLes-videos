@@ -1,0 +1,173 @@
+{
+  "slug": "red-hype-tasa-de-financiamiento",
+  "titulo": "La tasa de financiamiento",
+  "nivel": "Redes",
+  "descripcion": "Los perpetuos no vencen. Para que su precio no se aleje del real, unos les pagan a otros cada tanto. Cómo funciona, con alerta.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hyperliquid. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La tasa de financiamiento ⚓ El ancla de los perpetuos | Cripto desde cero",
+    "descripcion": "⚓ LA TASA DE FINANCIAMIENTO\n\nUn perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto.\n\n📚 EN ESTE VIDEO\n1️⃣ Se puede despegar\n2️⃣ Cómo funciona\n3️⃣ Según el lado\n4️⃣ Como un alquiler\n\n💡 LA IDEA CLAVE\nUn pago periódico entre los dos lados mantiene al perpetuo cerca del precio real, y se suma al costo.\n\n📖 GLOSARIO\n• Perpetuo: apuesta al precio sin fecha de vencimiento.\n• Tasa de financiamiento: pago periódico entre quienes apuestan a la suba y a la baja.\n\n⚠️ OJO CON\nEsto es para entender, no para operar: la tasa puede comerte el margen, y con apalancamiento más rápido.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hyperliquid #Derivados #Riesgo #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "tasa de financiamiento",
+      "funding rate",
+      "perpetuos",
+      "derivados cripto",
+      "hyperliquid",
+      "hyperliquid en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La",
+        "tasa"
+      ],
+      "sub": "El ancla del perpetuo",
+      "icono": "balanza",
+      "orbita": [
+        "balanza",
+        "reloj",
+        "moneda",
+        "alerta"
+      ],
+      "vo": "Un perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL PROBLEMA",
+      "head": [
+        "Se puede",
+        "despegar"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Sin fecha de cierre",
+          "cue": "fecha"
+        },
+        {
+          "text": "Se puede alejar",
+          "cue": "alejar"
+        }
+      ],
+      "vo": "Como no hay fecha de cierre, el precio del perpetuo se puede alejar del precio real del activo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "grafico",
+          "label": "Perpetuo más caro",
+          "cue": "más caro"
+        },
+        {
+          "icono": "moneda",
+          "label": "La suba paga",
+          "cue": "pagan"
+        },
+        {
+          "icono": "balanza",
+          "label": "Se acerca",
+          "cue": "acercar"
+        }
+      ],
+      "vo": "Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros. Y el precio se vuelve a acercar."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Según",
+        "el lado"
+      ],
+      "a": {
+        "titulo": "Más caro",
+        "icono": "grafico",
+        "items": [
+          {
+            "text": "Paga la suba",
+            "cue": "la suba"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Más barato",
+        "icono": "grafico",
+        "items": [
+          {
+            "text": "Paga la baja",
+            "cue": "la baja"
+          }
+        ]
+      },
+      "vo": "Si está más caro, paga el que apuesta a la suba. Si está más barato, paga el que apuesta a la baja."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "alquiler"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "Posición abierta"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "reloj",
+        "label": "Pago periódico",
+        "cue": "periódico"
+      },
+      "nota": "Mantenerla **cuesta**.",
+      "vo": "Es como un alquiler periódico: mientras la posición está abierta, puede costarte plata todo el tiempo."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Costo",
+        "escondido"
+      ],
+      "titulo": "Se suma al riesgo",
+      "items": [
+        {
+          "text": "Te come el margen",
+          "cue": "margen"
+        },
+        {
+          "text": "Con apalancamiento, más",
+          "cue": "apalancamiento"
+        }
+      ],
+      "consejo": "Esto es para **entender**, no para operar.",
+      "vo": "Esa tasa puede ir comiéndote el margen, y con apalancamiento más rápido. Esto es para entender, no para operar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Ancla al precio real",
+        "Paga un lado",
+        "Costo que se suma"
+      ],
+      "proximo": "Hyperliquid: una red para derivados (video completo)",
+      "vo": "Un costo que muchos no ven. Mirá el video completo de Hyperliquid en el canal."
+    }
+  ]
+}

@@ -162,11 +162,11 @@
           "cue": "más resistencia"
         },
         {
-          "text": "No hay almuerzo gratis",
-          "cue": "no hay almuerzo gratis"
+          "text": "Nada es gratis",
+          "cue": "nada es gratis"
         }
       ],
-      "vo": "Menos validadores, más velocidad. Más validadores, más resistencia a la censura. No hay almuerzo gratis."
+      "vo": "Menos validadores, más velocidad. Más validadores, más resistencia a la censura. Nada es gratis."
     },
     {
       "kind": "cierre",

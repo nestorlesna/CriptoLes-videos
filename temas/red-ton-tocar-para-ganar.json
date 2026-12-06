@@ -71,14 +71,14 @@
         },
         {
           "text": "Hamster Kombat: 300 M",
-          "cue": "trescientos millones"
+          "cue": "Kombat, trescientos"
         },
         {
-          "text": "131 M recibieron tokens",
-          "cue": "ciento treinta y un millones"
+          "text": "131 M habilitados para cobrar",
+          "cue": "quedaron habilitados"
         }
       ],
-      "vo": "Notcoin llegó a cuarenta millones. Hamster dijo trescientos millones. Solo ciento treinta y un millones recibieron tokens."
+      "vo": "Notcoin tuvo cuarenta millones de jugadores y Hamster Kombat, trescientos. Ciento treinta y un millones quedaron habilitados."
     },
     {
       "kind": "flujo",

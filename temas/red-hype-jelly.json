@@ -1,0 +1,173 @@
+{
+  "slug": "red-hype-jelly",
+  "titulo": "El día que los validadores cerraron un mercado",
+  "nivel": "Redes",
+  "descripcion": "En marzo de 2025 alguien manipuló un token chico en Hyperliquid. Los validadores votaron sacarlo del mercado. ¿Protección o control?",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hyperliquid. Tanda 2 (2026-12-06). Voz a vigilar: JELLY.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cuando los validadores cerraron un mercado 🛑 El caso JELLY | Cripto desde cero",
+    "descripcion": "🛑 EL DÍA QUE LOS VALIDADORES CERRARON UN MERCADO\n\nEn marzo de 2025, los validadores de Hyperliquid votaron cerrar un mercado en medio de un ataque.\n\n📚 EN ESTE VIDEO\n1️⃣ Un token chico\n2️⃣ La respuesta\n3️⃣ Dos miradas\n4️⃣ Como un árbitro\n\n💡 LA IDEA CLAVE\nFrenar un ataque protegió a los usuarios, pero mostró que pocos pueden decidir por todos.\n\n📖 GLOSARIO\n• Manipulación: mover el precio a propósito para sacar ventaja.\n• Validador: quien produce y vota bloques en la red.\n\n⚠️ OJO CON\nAntes de usar una red, preguntá quién puede intervenir y cuándo.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hyperliquid #JELLY #Riesgo #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "jelly hyperliquid",
+      "manipulación de mercado",
+      "validadores",
+      "derivados cripto",
+      "hyperliquid",
+      "hyperliquid en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Cerraron",
+        "un mercado"
+      ],
+      "sub": "Marzo de 2025",
+      "icono": "alerta",
+      "orbita": [
+        "alerta",
+        "grupo",
+        "balanza",
+        "cruz"
+      ],
+      "vo": "En marzo de 2025, los validadores de Hyperliquid votaron cerrar un mercado en medio de un ataque."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL ATAQUE",
+      "head": [
+        "Un token",
+        "chico"
+      ],
+      "icono": "anzuelo",
+      "etiquetas": [
+        {
+          "text": "Fácil de mover",
+          "cue": "fácil de mover"
+        },
+        {
+          "text": "Forzar pérdidas",
+          "cue": "forzarle"
+        }
+      ],
+      "vo": "Alguien eligió un token chico, fácil de mover, y armó posiciones para forzarle pérdidas al fondo de la comunidad."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "respuesta"
+      ],
+      "nodos": [
+        {
+          "icono": "grupo",
+          "label": "Votan",
+          "cue": "votaron"
+        },
+        {
+          "icono": "cruz",
+          "label": "Sacan el mercado",
+          "cue": "sacaron"
+        },
+        {
+          "icono": "moneda",
+          "label": "Devuelven",
+          "cue": "devolvió"
+        }
+      ],
+      "vo": "Los validadores votaron, sacaron ese mercado y la fundación les devolvió el dinero a los usuarios afectados."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "miradas"
+      ],
+      "a": {
+        "titulo": "Protección",
+        "icono": "escudo",
+        "items": [
+          {
+            "text": "Frenó el ataque",
+            "cue": "frenó"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Control",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Pocos decidieron",
+            "cue": "pocos"
+          }
+        ]
+      },
+      "vo": "Para unos fue protección: frenó el ataque. Para otros, prueba de que pocos pueden decidir por todos."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "árbitro"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Un árbitro"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "cruz",
+        "label": "Suspende el partido",
+        "cue": "suspende"
+      },
+      "nota": "¿Y si el árbitro **se equivoca**?",
+      "vo": "Es como un árbitro que suspende el partido: puede ser justo, pero las reglas ya no son solo el código."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Sabé",
+        "dónde estás"
+      ],
+      "titulo": "Redes que pueden intervenir",
+      "items": [
+        {
+          "text": "Quién interviene",
+          "cue": "intervenir"
+        },
+        {
+          "text": "Reglas que cambian",
+          "cue": "cambiar"
+        }
+      ],
+      "consejo": "Preguntá **quién puede intervenir**.",
+      "vo": "Antes de usar una red, preguntá quién puede intervenir y cuándo. Las reglas pueden cambiar en plena crisis."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Un token manipulado",
+        "Mercado cerrado",
+        "Protección o control"
+      ],
+      "proximo": "Hyperliquid: una red para derivados (video completo)",
+      "vo": "Velocidad y control vienen juntos. Mirá el video completo de Hyperliquid en el canal."
+    }
+  ]
+}

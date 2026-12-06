@@ -1,0 +1,167 @@
+{
+  "slug": "red-hype-hlp",
+  "titulo": "HLP: el fondo que hace de contraparte",
+  "nivel": "Redes",
+  "descripcion": "En Hyperliquid, un fondo al que cualquiera puede aportar hace de contraparte y absorbe liquidaciones. Gana y también pierde, con alerta.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hyperliquid. Tanda 2 (2026-12-06). Voz a vigilar: HLP.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "HLP 🏦 El fondo de la comunidad en Hyperliquid | Cripto desde cero",
+    "descripcion": "🏦 HLP: EL FONDO QUE HACE DE CONTRAPARTE\n\nEn Hyperliquid hay un fondo al que cualquiera puede aportar. Hace de contraparte de los que operan.\n\n📚 EN ESTE VIDEO\n1️⃣ Pone órdenes\n2️⃣ Gana y pierde\n3️⃣ Un mal día\n4️⃣ Como ser la banca\n\n💡 LA IDEA CLAVE\nEl fondo suele cobrar, pero cuando el mercado salta le toca pagar: no es una cuenta de ahorro.\n\n📖 GLOSARIO\n• Contraparte: quien está del otro lado de tu operación.\n• Liquidación: cierre forzado de una posición que se quedó sin margen.\n\n⚠️ OJO CON\nAportar a un fondo así no es ahorro: podés perder y no hay garantía.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hyperliquid #HLP #Riesgo #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "hlp hyperliquid",
+      "fondo de liquidez",
+      "contraparte",
+      "liquidaciones",
+      "derivados cripto",
+      "hyperliquid en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un fondo",
+        "de todos"
+      ],
+      "sub": "HLP",
+      "icono": "grupo",
+      "orbita": [
+        "grupo",
+        "moneda",
+        "balanza",
+        "alerta"
+      ],
+      "vo": "En Hyperliquid hay un fondo al que cualquiera puede aportar. Hace de contraparte de los que operan."
+    },
+    {
+      "kind": "concepto",
+      "badge": "QUÉ HACE",
+      "head": [
+        "Pone",
+        "órdenes"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Compra y vende",
+          "cue": "compra y vende"
+        },
+        {
+          "text": "Absorbe liquidaciones",
+          "cue": "liquidadas"
+        }
+      ],
+      "vo": "El fondo compra y vende para que siempre haya contraparte, y se queda con las posiciones liquidadas."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Gana",
+        "y pierde"
+      ],
+      "a": {
+        "titulo": "Gana",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Comisiones",
+            "cue": "comisiones"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Pierde",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Si el mercado salta",
+            "cue": "salta"
+          }
+        ]
+      },
+      "vo": "Suele ganar con comisiones y diferencias de precio. Pero si el mercado salta de golpe, pierde."
+    },
+    {
+      "kind": "claves",
+      "badge": "MARZO DE 2025",
+      "head": [
+        "Un mal",
+        "día"
+      ],
+      "items": [
+        {
+          "text": "Una posición gigante",
+          "cue": "gigante"
+        },
+        {
+          "text": "Perdió **4 millones**",
+          "cue": "cuatro millones"
+        }
+      ],
+      "vo": "En marzo de 2025, una posición gigante se liquidó y el fondo perdió unos cuatro millones de dólares en un día."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como ser",
+        "la banca"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "balanza",
+        "label": "La banca"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "moneda",
+        "label": "Pagar premios",
+        "cue": "premios"
+      },
+      "nota": "La banca **también pierde**.",
+      "vo": "Es como ser la banca: casi siempre cobra, pero hay días en que le toca pagar premios grandes."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "No es",
+        "un ahorro"
+      ],
+      "titulo": "Aportar al fondo",
+      "items": [
+        {
+          "text": "Podés perder",
+          "cue": "perder"
+        },
+        {
+          "text": "No hay garantía",
+          "cue": "garantía"
+        }
+      ],
+      "consejo": "Rendimiento pasado **no asegura** nada.",
+      "vo": "Aportar al fondo no es una cuenta de ahorro: podés perder y no hay garantía. Esto es para entender."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Contraparte de todos",
+        "Gana y pierde",
+        "Sin garantía"
+      ],
+      "proximo": "Hyperliquid: una red para derivados (video completo)",
+      "vo": "Alguien siempre está del otro lado. Mirá el video completo de Hyperliquid en el canal."
+    }
+  ]
+}

@@ -174,11 +174,11 @@
           "cue": "velocidad"
         },
         {
-          "text": "Pero no es consenso",
-          "cue": "no es el consenso"
+          "text": "Ya no es consenso",
+          "cue": "ya no es parte"
         }
       ],
-      "vo": "Menos espera y más velocidad para ordenar. Pero el reloj no es el consenso: es una pieza del motor."
+      "vo": "Menos espera y más velocidad para ordenar. Desde 2026, el reloj ya no es parte del consenso: solo ordena y marca el tiempo."
     },
     {
       "kind": "cierre",

@@ -1,0 +1,164 @@
+{
+  "slug": "red-pol-la-falla-de-2021",
+  "titulo": "La falla que se arregló casi a tiempo",
+  "nivel": "Redes",
+  "descripcion": "En diciembre de 2021 apareció una falla grave en un contrato central de Polygon. Se arregló, pero antes se robaron unos 800 mil MATIC.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polygon. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La falla de Polygon en 2021 🚨 Un arreglo contra reloj | Cripto desde cero",
+    "descripcion": "🚨 LA FALLA QUE SE ARREGLÓ CASI A TIEMPO\n\nEn diciembre de 2021 apareció una falla grave en Polygon. Se arregló rápido, pero no tan rápido como hacía falta.\n\n📚 EN ESTE VIDEO\n1️⃣ Un contrato central\n2️⃣ La carrera\n3️⃣ Lo perdido\n4️⃣ Actualizar rápido\n\n💡 LA IDEA CLAVE\nPoder actualizar rápido salvó la red, pero muestra que pocos pueden cambiar el código.\n\n📖 GLOSARIO\n• Contrato: programa que vive en la cadena.\n• Actualización de urgencia: cambio del código sin el aviso habitual.\n\n⚠️ OJO CON\nPreguntá siempre quién puede cambiar el código de una red y con cuánto aviso.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polygon #Seguridad #Historia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "falla polygon 2021",
+      "matic",
+      "seguridad de contratos",
+      "hackeo",
+      "polygon",
+      "polygon en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una falla",
+        "contra reloj"
+      ],
+      "sub": "Diciembre de 2021",
+      "icono": "alerta",
+      "orbita": [
+        "escudo",
+        "candado",
+        "lupa",
+        "moneda"
+      ],
+      "vo": "En diciembre de 2021 apareció una falla grave en Polygon. Se arregló rápido, pero no tan rápido como hacía falta."
+    },
+    {
+      "kind": "concepto",
+      "badge": "QUÉ PASÓ",
+      "head": [
+        "Un contrato",
+        "central"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Contrato central",
+          "cue": "central"
+        },
+        {
+          "text": "Sacar sin derecho",
+          "cue": "sin tener derecho"
+        }
+      ],
+      "vo": "La falla estaba en un contrato central de la red: alguien podía sacar monedas sin tener derecho."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "carrera"
+      ],
+      "nodos": [
+        {
+          "icono": "lupa",
+          "label": "Avisan",
+          "cue": "avisaron"
+        },
+        {
+          "icono": "llave",
+          "label": "Arreglo urgente",
+          "cue": "arreglo"
+        },
+        {
+          "icono": "cruz",
+          "label": "Antes, un robo",
+          "cue": "robo"
+        }
+      ],
+      "vo": "Investigadores avisaron la falla y hubo un arreglo de urgencia. Pero antes, alguien hizo un robo."
+    },
+    {
+      "kind": "claves",
+      "badge": "EL SALDO",
+      "head": [
+        "Lo",
+        "perdido"
+      ],
+      "items": [
+        {
+          "text": "Unos **800.000 MATIC**",
+          "cue": "ochocientos mil"
+        },
+        {
+          "text": "La red siguió",
+          "cue": "siguió"
+        }
+      ],
+      "vo": "Se perdieron unos ochocientos mil MATIC. La red siguió funcionando y el contrato quedó corregido."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA LECCIÓN",
+      "head": [
+        "Actualizar",
+        "rápido"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Arreglar rápido salva",
+          "cue": "rápido"
+        },
+        {
+          "text": "Pocos pueden cambiar",
+          "cue": "pocos"
+        }
+      ],
+      "vo": "Poder actualizar rápido salvó la red. Pero también muestra que pocos pueden cambiar el código."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "Rápido para bien y para mal",
+      "items": [
+        {
+          "text": "Quién decide",
+          "cue": "decide"
+        },
+        {
+          "text": "Con cuánto aviso",
+          "cue": "aviso"
+        }
+      ],
+      "consejo": "Preguntá **quién puede cambiar** el código.",
+      "vo": "La misma rapidez sirve para bien y para mal. Preguntá siempre quién decide los cambios y con cuánto aviso."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Falla en un contrato",
+        "Arreglo urgente",
+        "Pocos deciden"
+      ],
+      "proximo": "Polygon: de MATIC a POL (video completo)",
+      "vo": "Cada red tiene su punto débil. Mirá el video completo de Polygon en el canal."
+    }
+  ]
+}
