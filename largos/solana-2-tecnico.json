@@ -1,0 +1,619 @@
+{
+  "slug": "solana-2-tecnico",
+  "titulo": "Solana por dentro: el modo técnico",
+  "red": "Solana",
+  "parte": "Parte 2 de 2",
+  "color": "#9945FF",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "BNB Chain: comodidad o control",
+  "miniatura": {
+    "ticker": "◎",
+    "titulo": [
+      "Solana",
+      "**por dentro**"
+    ],
+    "sello": "Modo técnico"
+  },
+  "youtube": {
+    "titulo": "Solana por dentro: prueba de historia, Alpenglow, Sealevel y comisiones | Cripto desde cero",
+    "descripcion": "SOLANA POR DENTRO — El modo técnico: cómo ordena, cómo consensúa, cómo ejecuta en paralelo y cuánto cuesta.\n\nSegunda parte de la serie sobre Solana. Si no viste la primera, conviene empezar por ahí.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Prueba de historia: cadena de hashes que demuestra que pasó tiempo.\n• Alpenglow: el consenso nuevo, activo desde octubre de 2026.\n• Sealevel: ejecución en paralelo según las cuentas que toca cada operación.\n• Unidad de cómputo: la medida del trabajo que gasta una operación.\n• MEV: la ventaja que saca quien puede ordenar operaciones.\n\nOJO CON\nNadie legítimo te pide tu frase semilla. Ninguna herramienta técnica ni soporte la necesita. Nunca.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con otro curioso.\n\n{{DESLINDE}}\n\n#Solana #Blockchain #Alpenglow #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "solana técnico",
+      "prueba de historia",
+      "proof of history",
+      "alpenglow",
+      "tower bft",
+      "sealevel",
+      "gulf stream",
+      "turbine",
+      "firedancer",
+      "comisiones solana",
+      "criptomonedas en español",
+      "cripto desde cero"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "nerd": true,
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 5 · MODO TÉCNICO",
+        "titulo": [
+          "Solana",
+          "**por dentro**"
+        ],
+        "sub": "Cómo ordena, consensúa y ejecuta sin sala de espera",
+        "ticker": "◎",
+        "vo": "En el video anterior contamos la historia de Solana: la apuesta por la velocidad, los cortes y el regreso. Hoy abrimos la máquina. Vamos a ver cómo hace para ordenar operaciones sin esperar, cómo se pone de acuerdo, cómo ejecuta en paralelo y cuánto cuesta mantenerla. Este es el video para los que quieren mirar debajo del capó."
+      },
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "El mapa del video",
+          "capas": [
+            { "titulo": "Prueba de historia", "detalle": "El reloj que ordena.", "icono": "reloj", "cue": "prueba de historia" },
+            { "titulo": "Consenso", "detalle": "Tower BFT y Alpenglow.", "icono": "grupo", "cue": "consenso" },
+            { "titulo": "Difusión", "detalle": "Gulf Stream y Turbine.", "icono": "red", "cue": "difusión" },
+            { "titulo": "Ejecución", "detalle": "Sealevel y cuentas.", "icono": "computadora", "cue": "ejecución" },
+            { "titulo": "Costos", "detalle": "Comisiones y validadores.", "icono": "moneda", "cue": "comisiones" }
+          ],
+          "vo": "Vamos de abajo hacia arriba. Primero, la prueba de historia, el reloj que ordena. Después, el consenso: cómo votan los validadores, y el cambio enorme que significó Alpenglow. Luego, la difusión: cómo viajan las operaciones y los bloques. Más arriba, la ejecución en paralelo y el modelo de cuentas. Y al final, las comisiones, el costo de ser validador y los desafíos que quedan."
+        }
+      ]
+    },
+    {
+      "titulo": "Prueba de historia",
+      "sub": "Una cadena de huellas como reloj",
+      "icono": "reloj",
+      "nerd": true,
+      "vo": "Capítulo dos. La prueba de historia.",
+      "escenas": [
+        {
+          "kind": "cadena",
+          "head": "Cada huella depende de la anterior",
+          "bloques": [
+            { "altura": "1", "datos": "Ana paga a Beto", "cue": "cadena de huellas" },
+            { "altura": "2", "datos": "Beto paga a Carla", "cue": "segundo" },
+            { "altura": "3", "datos": "Carla paga a Dani", "cue": "tercero" }
+          ],
+          "rompe": { "i": 1, "datos": "Beto paga a Eva", "cue": "cambia el segundo" },
+          "vo": "La prueba de historia es una cadena de huellas. Cada paso toma la huella anterior y la vuelve a procesar, produciendo una nueva. Como cada una depende de la anterior, para alterar un paso hay que rehacer todos los siguientes. Mirá estos bloques: si alguien cambia el segundo, su huella cambia y rompe el tercero. Eso da un orden que no se puede falsificar sin un trabajo enorme."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cómo se encadena",
+          "nodos": [
+            { "icono": "candado", "label": "Huella 1", "cue": "a partir de la anterior" },
+            { "icono": "candado", "label": "Huella 2", "cue": "en secuencia" },
+            { "icono": "candado", "label": "Huella 3", "cue": "por separado" }
+          ],
+          "token": { "icono": "reloj", "cue": "paso" },
+          "vo": "Cada huella se calcula a partir de la anterior, en secuencia. Eso obliga a hacer el trabajo en orden: no se puede saltar un paso. Pero acá está la gracia: aunque producir la cadena lleva tiempo, verificarla se puede hacer en paralelo, porque cada huella se puede comprobar por separado. Por eso Solana puede ordenar rápido y, a la vez, dejar que cualquiera revise."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué prueba y qué no",
+          "icono": "lupa",
+          "items": [
+            { "text": "Prueba que pasó tiempo", "cue": "pasó tiempo" },
+            { "text": "No prueba que los datos sean verdaderos", "cue": "que los datos sean verdaderos" },
+            { "text": "Permite verificar en paralelo", "cue": "verificar en paralelo" }
+          ],
+          "vo": "Conviene ser preciso. La prueba de historia prueba que pasó tiempo entre un paso y otro: es un reloj, no un juez. No prueba que los datos sean verdaderos ni que las operaciones sean válidas; de eso se encargan otras reglas. Y como se puede verificar en paralelo, no obliga a toda la red a repetir el mismo trabajo para ponerse de acuerdo. Es una pieza, no toda la máquina."
+        },
+        {
+          "kind": "alerta",
+          "head": "Un reloj, no una prueba de trabajo",
+          "titulo": "No gasta electricidad",
+          "items": [
+            { "text": "No compite resolviendo acertijos", "cue": "prueba de trabajo" },
+            { "text": "Encadena huellas para probar tiempo", "cue": "encadenar huellas" },
+            { "text": "Su seguridad viene del stake", "cue": "stake" }
+          ],
+          "consejo": { "text": "El reloj ordena; el consenso decide.", "cue": "del consenso y del stake" },
+          "vo": "La prueba de historia no es una prueba de trabajo. No gasta electricidad compitiendo por resolver un acertijo; lo que hace es encadenar huellas para demostrar que pasó tiempo. Esa diferencia es la que le permite ser rápida y barata. Pero también significa que su seguridad no viene del gasto energético, sino del consenso y del stake. Si eso se debilita, el reloj no alcanza."
+        }
+      ]
+    },
+    {
+      "titulo": "Consenso: de Tower BFT a Alpenglow",
+      "sub": "Cómo votan los validadores",
+      "icono": "grupo",
+      "nerd": true,
+      "vo": "Capítulo tres. El consenso.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Un cambio histórico",
+          "eventos": [
+            { "fecha": "2020", "titulo": "Tower BFT", "detalle": "El consenso original", "cue": "Tower BFT" },
+            { "fecha": "Sep 2025", "titulo": "Aprobación", "detalle": "SIMD-0326", "cue": "aprobó el reemplazo" },
+            { "fecha": "Oct 2026", "titulo": "Activación", "detalle": "Época 1064", "cue": "octubre de 2026" }
+          ],
+          "vo": "El consenso es cómo los validadores se ponen de acuerdo. Desde 2020 usaron Tower BFT: cada validador mandaba sus votos como transacciones dentro de los bloques, y una operación tardaba unos doce segundos en quedar final. En septiembre de 2025 la comunidad aprobó el reemplazo, Alpenglow, con más del noventa y ocho por ciento de los votos. Y el 21 de octubre de 2026, en la época 1064, se activó en la red principal."
+        },
+        {
+          "kind": "flujo",
+          "head": "Votor: dos caminos",
+          "nodos": [
+            { "icono": "rayo", "label": "Ronda rápida", "detalle": "80 % del stake", "cue": "ochenta" },
+            { "icono": "reloj", "label": "Ronda lenta", "detalle": "60 % en dos rondas", "cue": "sesenta" },
+            { "icono": "check", "label": "Final", "detalle": "Ya no se revierte", "cue": "final" }
+          ],
+          "vo": "Alpenglow funciona con un mecanismo llamado Votor. Los validadores ya no meten sus votos en los bloques: los mandan directo entre ellos, firmados, y se agrupan en certificados. Hay dos caminos. Si el ochenta por ciento del stake vota a favor, el bloque queda final en una sola ronda. Si no, hay un segundo camino, con dos rondas del sesenta por ciento. Lo importante es que, en ambos, final significa final."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Antes y después",
+          "cols": [
+            {
+              "titulo": "Antes (Tower BFT)",
+              "icono": "reloj",
+              "items": [
+                { "text": "Finalidad de 12,8 segundos", "cue": "doce segundos" },
+                { "text": "Votos dentro de los bloques", "cue": "en los bloques" }
+              ]
+            },
+            {
+              "titulo": "Ahora (Alpenglow)",
+              "icono": "rayo",
+              "items": [
+                { "text": "Finalidad objetivo de 150 milisegundos", "cue": "ciento cincuenta" },
+                { "text": "Votos fuera de la cadena", "cue": "fuera de la cadena" }
+              ]
+            }
+          ],
+          "vo": "El cambio es enorme. Antes, la finalidad tardaba unos doce segundos y los votos ocupaban espacio en los bloques. Ahora, la finalidad objetivo es de ciento cincuenta milisegundos, y los votos viajan fuera de la cadena, así que ese espacio queda para los usuarios. Además, Alpenglow tolera un veinte por ciento de stake malicioso y otro veinte por ciento desconectado al mismo tiempo."
+        },
+        {
+          "kind": "ideas",
+          "head": "Dos matices",
+          "icono": "alerta",
+          "items": [
+            { "text": "La prueba de historia salió del consenso", "cue": "sacó la prueba de historia del consenso" },
+            { "text": "Sigue en la construcción de bloques", "cue": "construir bloques" },
+            { "text": "Rotor todavía no llegó", "cue": "Rotor" }
+          ],
+          "vo": "Hay dos matices que conviene no mezclar. Primero: Alpenglow sacó la prueba de historia del consenso. Sigue usándose para construir bloques y para las marcas de tiempo, pero ya no es lo que decide el acuerdo. Segundo: solo entró la primera parte, Votor. Rotor, que reemplazaría la forma de difundir bloques, quedó para más adelante, sin fecha. Y ahora confirmed y finalized son el mismo estado."
+        },
+        {
+          "kind": "dato",
+          "head": "La finalidad, en números",
+          "datos": [
+            { "valor": "150 ms", "etiqueta": "objetivo con Alpenglow", "cue": "ciento cincuenta milisegundos" },
+            { "valor": "12,8 s", "etiqueta": "con Tower BFT", "cue": "doce coma ocho" }
+          ],
+          "vo": "Para dimensionarlo: con Tower BFT, una operación tardaba alrededor de doce coma ocho segundos en quedar final. Con Alpenglow, el objetivo es de ciento cincuenta milisegundos. Es casi cien veces más rápido. En la práctica, la red reportó finalidad por debajo de los doscientos milisegundos en la mayoría de los casos. Eso es lo que permite decir que se siente instantánea."
+        }
+      ]
+    },
+    {
+      "titulo": "Sin sala de espera",
+      "sub": "Gulf Stream y Turbine",
+      "icono": "red",
+      "nerd": true,
+      "vo": "Capítulo cuatro. Sin sala de espera.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Despacho directo",
+          "a": { "icono": "reloj", "label": "Sala de espera", "detalle": "Todos aguardan su turno", "cue": "sala de espera" },
+          "simbolo": "→",
+          "b": { "icono": "red", "label": "Despacho directo", "detalle": "Va al próximo líder", "cue": "próximos turnos" },
+          "vo": "En muchas redes, una operación cae en una sala de espera y aguarda a que un bloque la incluya. Solana hace otra cosa, con un mecanismo llamado Gulf Stream: la operación se reenvía directamente a los validadores que vienen en los próximos turnos. Así, cuando les toca producir, ya tienen las operaciones a mano. No hay una fila global esperando."
+        },
+        {
+          "kind": "flujo",
+          "head": "Turbine: repartir el bloque",
+          "nodos": [
+            { "icono": "bloques", "label": "Se parte en pedazos", "cue": "pedazos" },
+            { "icono": "red", "label": "Se reparte en árbol", "cue": "árbol" },
+            { "icono": "check", "label": "Se reconstruye", "cue": "llega a todos" }
+          ],
+          "vo": "Para difundir los bloques usa Turbine. En vez de mandar el bloque entero a cada validador, lo parte en pedazos pequeños, los reparte por un árbol de nodos y cada uno reenvía a otros. Así el bloque llega a todos sin que un solo enlace tenga que cargar con todo el peso. Es la misma idea que usaría una empresa para distribuir un archivo enorme: muchos relevos en paralelo."
+        },
+        {
+          "kind": "ideas",
+          "head": "El trato",
+          "icono": "balanza",
+          "items": [
+            { "text": "Sin fila global", "cue": "llegan antes" },
+            { "text": "Menos latencia", "cue": "menos latencia" },
+            { "text": "Más carga en los líderes", "cue": "exige mucho de los líderes" }
+          ],
+          "vo": "La ventaja es menos latencia: las operaciones llegan antes al lugar donde se van a usar. La contra es que exige mucho de los líderes y de la red de comunicaciones, porque hay que mover datos muy rápido. Es parte del mismo trato de Solana: velocidad a cambio de infraestructura más pesada."
+        },
+        {
+          "kind": "alerta",
+          "head": "La contra de no tener mempool",
+          "titulo": "Sin sala de espera visible",
+          "items": [
+            { "text": "No hay un mempool público", "cue": "mempool" },
+            { "text": "Las pendientes se reparten entre líderes", "cue": "pendientes" },
+            { "text": "Cambia la competencia por el orden", "cue": "se compite" }
+          ],
+          "consejo": { "text": "Menos fila visible, más poder para quien ordena.", "cue": "ventajas de orden" },
+          "vo": "No tener una sala de espera global tiene una contra: no hay un lugar público donde ver todas las operaciones pendientes. Eso cambia cómo se compite por el espacio. En otras redes, el mempool es visible y cualquiera puede ver qué está por entrar. En Solana, esa información se reparte entre los líderes. Para el usuario común no cambia mucho, pero para quien busca ventajas de orden, cambia todo."
+        }
+      ]
+    },
+    {
+      "titulo": "Ejecución en paralelo",
+      "sub": "Sealevel, cuentas y alquiler",
+      "icono": "computadora",
+      "nerd": true,
+      "vo": "Capítulo cinco. La ejecución en paralelo.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Muchas cajas, si no chocan",
+          "a": { "icono": "cruz", "label": "Una caja", "detalle": "Todo de a uno", "cue": "de a uno" },
+          "simbolo": "→",
+          "b": { "icono": "check", "label": "Muchas cajas", "detalle": "Si no comparten cuentas", "cue": "no comparten cuentas" },
+          "vo": "La ejecución en paralelo se llama Sealevel. La idea es la del supermercado: con una sola caja, todo va de a uno; con muchas, si dos operaciones no comparten cuentas, se pueden procesar al mismo tiempo. Para eso, cada operación declara de antemano qué cuentas va a leer y escribir. El sistema reserva esas cuentas, y si dos operaciones chocan, las ordena."
+        },
+        {
+          "kind": "flujo",
+          "head": "El recorrido de una operación",
+          "nodos": [
+            { "icono": "etiqueta", "label": "Declara cuentas", "cue": "declara" },
+            { "icono": "candado", "label": "Reserva", "cue": "reserva" },
+            { "icono": "computadora", "label": "Ejecuta en paralelo", "cue": "a la vez" }
+          ],
+          "vo": "El flujo es así. La operación declara sus cuentas. El sistema las reserva para que nadie más las toque en ese momento. Y si no hay conflicto, ejecuta varias a la vez. Cuando dos quieren la misma cuenta, una espera. Ese detalle es clave: el paralelismo no es magia, depende de que las operaciones estén bien diseñadas para no pelearse por los mismos datos."
+        },
+        {
+          "kind": "tabla",
+          "head": "Los cinco campos de una cuenta",
+          "cols": [
+            "Campo",
+            "Qué guarda"
+          ],
+          "filas": [
+            { "celdas": ["lamports", "El saldo en la moneda"], "cue": "saldo" },
+            { "celdas": ["data", "Los datos del programa"], "cue": "datos" },
+            { "celdas": ["owner", "Quién controla la cuenta"], "cue": "dueño" },
+            { "celdas": ["executable", "Si es un programa"], "cue": "ejecutable" },
+            { "celdas": ["rent_epoch", "Dato de alquiler, en desuso"], "cue": "alquiler" }
+          ],
+          "vo": "Una cuenta en Solana tiene cinco campos. Guarda lamports, que es el saldo; datos, que puede ser cualquier cosa; un dueño, que es el programa que la controla; una marca de si es ejecutable; y un dato de alquiler que quedó en desuso. A diferencia de Ethereum, los programas no guardan estado: son código, y todo lo que cambia vive en las cuentas."
+        },
+        {
+          "kind": "ideas",
+          "head": "El costo de existir",
+          "icono": "moneda",
+          "items": [
+            { "text": "Máximo 10 MiB por cuenta", "cue": "diez mebibytes" },
+            { "text": "Depósito para existir", "cue": "depósito" },
+            { "text": "Alquiler proporcional al tamaño", "cue": "alquiler" }
+          ],
+          "vo": "Dos consecuencias prácticas. Una cuenta puede guardar hasta diez mebibytes de datos, y para existir tiene que mantener un depósito, que hoy es de alrededor de cero coma cero cero uno cuatro SOL por una cuenta de token. Si no lo mantiene, la cuenta puede desaparecer. Ese depósito es como el alquiler de un espacio: cuanto más grande, más caro."
+        },
+        {
+          "kind": "alerta",
+          "head": "No todo va en paralelo",
+          "titulo": "Los cuellos de botella",
+          "items": [
+            { "text": "Si todos tocan la misma cuenta, esperan", "cue": "misma cuenta" },
+            { "text": "El paralelismo depende del diseño", "cue": "diseño" },
+            { "text": "Separar datos en cuentas ayuda", "cue": "cuentas distintas" }
+          ],
+          "consejo": { "text": "La velocidad no es solo hardware.", "cue": "tanto del diseño" },
+          "vo": "Cuidado con una idea equivocada: no todo se ejecuta en paralelo. Si muchas operaciones tocan la misma cuenta, como la de un token muy popular, se forman cuellos de botella y tienen que esperar. El paralelismo funciona cuando las cuentas están repartidas. Por eso los programas bien diseñados separan los datos en cuentas distintas. La velocidad depende tanto del diseño como del hardware."
+        }
+      ]
+    },
+    {
+      "titulo": "Comisiones",
+      "sub": "Base, prioridad y unidades de cómputo",
+      "icono": "moneda",
+      "nerd": true,
+      "vo": "Capítulo seis. Las comisiones.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Qué paga una operación",
+          "nodos": [
+            { "icono": "moneda", "label": "Comisión base", "detalle": "5.000 lamports por firma", "cue": "cinco mil" },
+            { "icono": "rayo", "label": "Comisión de prioridad", "detalle": "Opcional, para adelantar", "cue": "prioridad" },
+            { "icono": "cruz", "label": "Se reparte", "detalle": "Mitad se quema", "cue": "se quema" }
+          ],
+          "vo": "Cada operación paga dos cosas. La comisión base es de cinco mil lamports por firma, una fracción de centavo. La mitad se quema y la otra mitad va al validador. Encima, podés pagar una comisión de prioridad para que tu operación se procese antes. Esa parte va entera al validador desde febrero de 2025."
+        },
+        {
+          "kind": "dato",
+          "head": "Los números",
+          "datos": [
+            { "valor": "5.000", "etiqueta": "lamports por firma", "cue": "cinco mil" },
+            { "valor": "1,4 M", "etiqueta": "unidades de cómputo por operación", "cue": "un millón cuatrocientas mil" }
+          ],
+          "vo": "La comisión de prioridad se calcula con dos números: el precio que ofrecés por unidad de cómputo y el límite de unidades que tu operación puede gastar. Se multiplican y se divide por un millón. Cada operación tiene un tope de un millón cuatrocientas mil unidades de cómputo, y la comisión base sigue siendo de cinco mil lamports por firma. Ese tope existe para que una operación no pueda acaparar la red."
+        },
+        {
+          "kind": "ideas",
+          "head": "Mercados locales",
+          "icono": "balanza",
+          "items": [
+            { "text": "Comisión por cuenta", "cue": "una cuenta está muy pedida" },
+            { "text": "Una cuenta muy usada se encarece", "cue": "prioridad sube" },
+            { "text": "El precio lo pone la demanda", "cue": "demanda" }
+          ],
+          "vo": "Solana tiene algo que casi ninguna otra red tiene: mercados de comisión locales. Si una cuenta está muy pedida, como la de un token popular, las operaciones que la tocan compiten entre sí y su comisión de prioridad sube. Las demás cuentas no se ven afectadas. El precio no lo fija nadie: lo pone la demanda en cada rincón de la red."
+        }
+      ]
+    },
+    {
+      "titulo": "El costo de ser validador",
+      "sub": "Hardware, votos y concentración",
+      "icono": "servidor",
+      "nerd": true,
+      "vo": "Capítulo siete. El costo de ser validador.",
+      "escenas": [
+        {
+          "kind": "tabla",
+          "head": "Hardware recomendado",
+          "cols": [
+            "Requisito",
+            "Agave",
+            "Firedancer"
+          ],
+          "filas": [
+            { "celdas": ["Procesador", "12 núcleos / 24 hilos", "24 núcleos"], "cue": "doce núcleos" },
+            { "celdas": ["Memoria", "256 GB", "256 GB (512 recomendado)"], "cue": "doscientos cincuenta y seis" },
+            { "celdas": ["Discos", "2,5 TB NVMe", "2 TB NVMe"], "cue": "varios discos" },
+            { "celdas": ["Red", "2 Gbps o más", "10 Gbps recomendado"], "cue": "dos gigabits" }
+          ],
+          "vo": "Ser validador no es barato. Para correr Agave, el cliente principal, se recomiendan doce núcleos con veinticuatro hilos, extensiones criptográficas, doscientos cincuenta y seis gigabytes de memoria, varios discos NVMe y una conexión de al menos dos gigabits. Firedancer pide todavía más: veinticuatro núcleos, hasta quinientos doce gigabytes de memoria y diez gigabits recomendados. Es hardware de centro de datos."
+        },
+        {
+          "kind": "dato",
+          "head": "Quiénes validan",
+          "datos": [
+            { "valor": "≈645", "etiqueta": "validadores votando", "cue": "seiscientos cuarenta y cinco" },
+            { "valor": "≈66,5 %", "etiqueta": "del SOL en staking", "cue": "sesenta y seis" },
+            { "valor": "3,97 %", "etiqueta": "el mayor validador", "cue": "casi cuatro" }
+          ],
+          "vo": "Hoy hay alrededor de seiscientos cuarenta y cinco validadores votando, y cerca del sesenta y seis por ciento de todo el SOL está en staking. El mayor tiene casi cuatro por ciento del stake. Suena descentralizado, y en parte lo es, pero el hardware tan exigente hace que no cualquiera pueda entrar. La barrera no es solo económica: es técnica."
+        },
+        {
+          "kind": "ideas",
+          "head": "Votar también cuesta",
+          "icono": "moneda",
+          "items": [
+            { "text": "Votar cuesta", "cue": "votar cuesta" },
+            { "text": "Alpenglow cobra una entrada por época", "cue": "entrada por época" },
+            { "text": "Si no pagás, no producís", "cue": "no vota ni produce" }
+          ],
+          "vo": "Además del hardware, votar cuesta. Con Alpenglow se paga una especie de entrada por época, de alrededor de cero coma ocho SOL, para que un validador sea admitido. Si no la paga, no vota ni produce en la época siguiente. Eso financia parte del sistema y, a la vez, agrega un costo fijo que los validadores chicos tienen que cubrir."
+        },
+        {
+          "kind": "ideas",
+          "head": "Cómo se elige un validador",
+          "icono": "grupo",
+          "items": [
+            { "text": "Podés delegar tu SOL", "cue": "delegar" },
+            { "text": "Mirá comisión e historial", "cue": "comisión" },
+            { "text": "Repartir es más sano que concentrar", "cue": "repartir" }
+          ],
+          "vo": "Si querés respaldar la red, no hace falta correr un validador. Podés delegar tu SOL a uno existente y recibir una parte de las recompensas. La elección importa: conviene mirar su historial, su comisión y cuánto stake ya tiene. Un validador demasiado grande concentra poder; uno chico puede ser más inestable. No hay una respuesta única, pero sí una regla: repartir es más sano que concentrar."
+        }
+      ]
+    },
+    {
+      "titulo": "Clientes",
+      "sub": "Agave, Firedancer y Frankendancer",
+      "icono": "codigo",
+      "nerd": true,
+      "vo": "Capítulo ocho. Los clientes.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos programas para la misma red",
+          "cols": [
+            {
+              "titulo": "Agave",
+              "icono": "computadora",
+              "items": [
+                { "text": "El cliente principal", "cue": "Agave" },
+                { "text": "Desarrollado por Anza", "cue": "Anza" }
+              ]
+            },
+            {
+              "titulo": "Firedancer",
+              "icono": "rayo",
+              "items": [
+                { "text": "Escrito desde cero", "cue": "desde cero" },
+                { "text": "Desarrollado por Jump", "cue": "Jump" }
+              ]
+            }
+          ],
+          "vo": "Un cliente es el programa que corre un validador. Durante años hubo uno solo, Agave, mantenido por Anza, una empresa que salió del equipo original. Eso era un riesgo: si ese programa tenía un error grave, toda la red dependía de él. Por eso se desarrolló Firedancer, un cliente nuevo escrito desde cero por la empresa Jump, con otro lenguaje y otra arquitectura."
+        },
+        {
+          "kind": "linea",
+          "head": "El camino de Firedancer",
+          "eventos": [
+            { "fecha": "Sep 2024", "titulo": "Frankendancer", "detalle": "Versión híbrida", "cue": "Frankendancer" },
+            { "fecha": "Dic 2025", "titulo": "Firedancer completo", "detalle": "En producción", "cue": "diciembre de 2025" },
+            { "fecha": "2026", "titulo": "18,8 % del stake", "detalle": "Clientes basados en Firedancer", "cue": "dieciocho" }
+          ],
+          "vo": "El camino fue gradual. En septiembre de 2024 llegó Frankendancer, una versión híbrida que combinaba partes de los dos clientes. En diciembre de 2025, después de tres años de trabajo, Firedancer completo entró en producción. Para fines de 2026, cerca del dieciocho coma ocho por ciento del stake corría en clientes basados en Firedancer. La red dejó de depender de un solo programa."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué importa",
+          "icono": "escudo",
+          "items": [
+            { "text": "Más de un cliente, menos riesgo", "cue": "reduce el riesgo" },
+            { "text": "Si uno falla, el otro sigue", "cue": "puede seguir produciendo" },
+            { "text": "Pero la mayoría todavía usa Agave", "cue": "mayoría" }
+          ],
+          "vo": "Tener más de un cliente reduce el riesgo: si uno tiene un error, el otro puede seguir produciendo, y los desarrolladores compiten por mejorar. La contra es que cada cliente es un programa enorme, y mantener dos o más al día es carísimo. Por eso la mayoría de los validadores todavía usa Agave, y Firedancer, aunque crece, es una parte menor del total."
+        }
+      ]
+    },
+    {
+      "titulo": "Tokens en Solana",
+      "sub": "SPL Token y Token-2022",
+      "icono": "moneda",
+      "nerd": true,
+      "vo": "Capítulo nueve. Los tokens.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo vive un token",
+          "nodos": [
+            { "icono": "moneda", "label": "Se crea el token", "detalle": "Un programa lo emite", "cue": "se crea" },
+            { "icono": "persona", "label": "Cada usuario tiene su cuenta", "cue": "cuenta separada" },
+            { "icono": "intercambio", "label": "Se transfiere", "cue": "te mandan un token" }
+          ],
+          "vo": "Los tokens en Solana usan un estándar llamado SPL Token. Funciona distinto a Ethereum: el token no vive dentro de un contrato con saldos, sino que cada usuario tiene una cuenta separada para ese token, asociada a su billetera. Cuando te mandan un token, se crea o se actualiza tu cuenta. Por eso a veces la primera transferencia cuesta un poquito más: hay que crear esa cuenta."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Dos versiones",
+          "cols": [
+            {
+              "titulo": "SPL Token",
+              "icono": "moneda",
+              "items": [
+                { "text": "El estándar de siempre", "cue": "estándar de siempre" },
+                { "text": "Simple y liviano", "cue": "simple" }
+              ]
+            },
+            {
+              "titulo": "Token-2022",
+              "icono": "codigo",
+              "items": [
+                { "text": "Extensiones opcionales", "cue": "versión extendida" },
+                { "text": "Metadatos, pausa, congelado", "cue": "metadatos" }
+              ]
+            }
+          ],
+          "vo": "El SPL Token es el estándar de siempre, simple y liviano. Hay una versión extendida, Token-2022, que agrega funciones pensadas para empresas y casos especiales. Permite guardar metadatos dentro del propio token, pausar transferencias, congelar cuentas por defecto, cobrar una comisión en cada movimiento o hacer transferencias confidenciales. Casi todo se decide al crear el token y después no se puede cambiar. Es potente, pero también más complejo."
+        },
+        {
+          "kind": "ideas",
+          "head": "Un detalle de seguridad",
+          "icono": "alerta",
+          "items": [
+            { "text": "El token no guarda saldos", "cue": "cada token tiene su propia cuenta" },
+            { "text": "Cada cuenta es aparte", "cue": "dirección del token" },
+            { "text": "Cuidado con las cuentas falsas", "cue": "tokens falsos" }
+          ],
+          "vo": "Ese modelo tiene una consecuencia de seguridad. Como cada token tiene su propia cuenta, aparecen tokens falsos con nombres parecidos al original. Antes de aceptar un pago, conviene verificar la dirección del token, no solo el nombre. Un token puede llamarse igual que otro y no ser el mismo. Es un detalle técnico con consecuencias muy reales."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por la red",
+      "icono": "moneda",
+      "nerd": true,
+      "vo": "Capítulo diez. Las monedas importantes.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Lo que vas a ver en tu billetera",
+          "monedas": [
+            { "ticker": "SOL", "color": "#9945FF", "nombre": "Solana", "rol": "Comisiones y garantía de validadores", "cue": "SOL" },
+            { "ticker": "USDC", "color": "#2775CA", "nombre": "USD Coin", "rol": "Dólar digital para pagos", "cue": "USDC" },
+            { "ticker": "USDT", "color": "#26A17B", "nombre": "Tether", "rol": "Otro dólar digital muy usado", "cue": "USDT" },
+            { "ticker": "JitoSOL", "color": "#14F195", "nombre": "Jito Staked SOL", "rol": "SOL que sigue generando recompensas", "cue": "JitoSOL" },
+            { "ticker": "JUP", "color": "#C7F284", "nombre": "Jupiter", "rol": "Token de un intercambiador", "cue": "JUP" },
+            { "ticker": "PYTH", "color": "#E6DAFE", "nombre": "Pyth", "rol": "Servicio de precios", "cue": "PYTH" }
+          ],
+          "vo": "Las monedas que más vas a ver. SOL es la moneda de la red: paga comisiones y es la garantía de los validadores. USDC y USDT son dólares digitales, los protagonistas de los pagos. JitoSOL es una versión de SOL que se puede usar mientras sigue generando recompensas. JUP es el token de un intercambiador descentralizado, PYTH el de un servicio de precios. Y después está el mundo de las memecoins."
+        },
+        {
+          "kind": "ideas",
+          "head": "Las memecoins",
+          "icono": "alerta",
+          "items": [
+            { "text": "Son un fenómeno real", "cue": "fenómeno" },
+            { "text": "Muchas no tienen proyecto", "cue": "no tienen proyecto" },
+            { "text": "No las tomes como inversión", "cue": "inversión" }
+          ],
+          "vo": "Sobre las memecoins, una aclaración. Son un fenómeno real de la red: se crean por miles, algunas mueven muchísimo dinero y atraen atención. Pero muchas no tienen proyecto, equipo ni uso, y su valor puede irse a cero en horas. No las tomes como una inversión seria. Que existan y funcionen en Solana no las vuelve seguras."
+        },
+        {
+          "kind": "alerta",
+          "head": "Dólares digitales",
+          "titulo": "No son de Solana",
+          "items": [
+            { "text": "USDC y USDT los emiten empresas", "cue": "USDC" },
+            { "text": "Prometen una reserva por dólar", "cue": "reserva" },
+            { "text": "Su valor depende del emisor", "cue": "empresas" }
+          ],
+          "consejo": { "text": "La red es el riel, no el dólar.", "cue": "no del protocolo" },
+          "vo": "Los dólares digitales merecen su propio párrafo. USDC y USDT no son monedas de Solana: son tokens emitidos por empresas, que prometen mantener una reserva por cada dólar. En Solana encuentran un lugar barato y rápido para moverse. Eso explica por qué la red empuja los pagos. Pero también recuerda que su valor depende de esas empresas, no del protocolo de Solana."
+        }
+      ]
+    },
+    {
+      "titulo": "Desafíos",
+      "sub": "Lo que todavía falta resolver",
+      "icono": "balanza",
+      "nerd": true,
+      "vo": "Capítulo once. Los desafíos.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Tres frentes abiertos",
+          "cols": [
+            { "titulo": "Concentración", "icono": "grupo", "items": [ { "text": "Pocos validadores grandes", "cue": "pocos tienen mucho stake" } ] },
+            { "titulo": "Hardware", "icono": "servidor", "items": [ { "text": "Barrera de entrada alta", "cue": "hardware caro" } ] },
+            { "titulo": "MEV", "icono": "balanza", "items": [ { "text": "Ventaja para quien ordena", "cue": "MEV" } ] }
+          ],
+          "vo": "Los desafíos que quedan son tres. El primero, la concentración: aunque hay cientos de validadores, unos pocos tienen mucho stake y el hardware caro limita quién puede entrar. El segundo, los requisitos: cada mejora de velocidad suele pedir máquinas más potentes, y eso empuja en la misma dirección. El tercero, el MEV: quien ordena las operaciones puede sacar ventaja de ese orden."
+        },
+        {
+          "kind": "alerta",
+          "head": "El orden vale plata",
+          "titulo": "Qué es el MEV",
+          "items": [
+            { "text": "Adelantar una operación", "cue": "adelantar" },
+            { "text": "Sandwich: comprar antes y vender después", "cue": "sandwich" },
+            { "text": "Los usuarios pagan sin saberlo", "cue": "Vos no lo ves" }
+          ],
+          "consejo": { "text": "Usá protectores de MEV en tus operaciones.", "cue": "protección" },
+          "vo": "El MEV merece un aviso. Como el orden de las operaciones vale dinero, hay quien paga por adelantar la suya o por meter una compra justo antes y una venta justo después de la tuya, en lo que se llama un sandwich. Vos no lo ves, pero el precio que pagás empeora. Hay herramientas y validadores que ofrecen protección contra esto. Si operás seguido, vale la pena usarlas."
+        },
+        {
+          "kind": "ideas",
+          "head": "El debate de fondo",
+          "icono": "lupa",
+          "items": [
+            { "text": "La red mejoró mucho", "cue": "mejoró muchísimo" },
+            { "text": "Pero la descentralización es el debate", "cue": "descentralización" },
+            { "text": "Velocidad y apertura tiran para lados distintos", "cue": "tiran para lados distintos" }
+          ],
+          "vo": "El balance técnico es este: Solana mejoró muchísimo en estabilidad y velocidad, y hoy tiene un consenso casi instantáneo y más de un cliente. Pero el debate de fondo sigue siendo la descentralización. Velocidad y apertura tiran para lados distintos, y cada decisión de diseño favorece a una o a la otra. Entender ese trato es entender Solana."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que te llevás",
+      "sub": "Y qué red viene",
+      "icono": "libro",
+      "nerd": true,
+      "vo": "Para cerrar, lo que te llevás.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Solana por dentro en cinco ideas",
+          "resumen": [
+            { "text": "La prueba de historia **ordena sin esperar**", "cue": "sin esperar un bloque" },
+            { "text": "Alpenglow finaliza en **milisegundos**", "cue": "milisegundos" },
+            { "text": "Sealevel ejecuta **en paralelo**", "cue": "paralelo" },
+            { "text": "Las comisiones son **centavos**", "cue": "fracciones de centavo" },
+            { "text": "El costo es **hardware y concentración**", "cue": "hardware caro" }
+          ],
+          "proximoCue": "próximo video",
+          "vo": "En resumen. La prueba de historia ordena las operaciones sin esperar un bloque. Alpenglow finaliza en milisegundos y sacó la prueba de historia del consenso. Sealevel ejecuta en paralelo cuando las cuentas no chocan. Las comisiones son fracciones de centavo. Y el costo de todo esto es hardware caro y más concentración. En el próximo video cambiamos de red: BNB Chain, la comodidad contra el control. Te espero ahí."
+        }
+      ]
+    }
+  ]
+}

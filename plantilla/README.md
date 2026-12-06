@@ -249,3 +249,12 @@ las palabras en inglés hay que seguir revisándolas de oído. Necesita `python 
 ## Skills
 
 `npx skills add heygen-com/hyperframes` (quedan en `.claude/skills/`, fijadas en `skills-lock.json`). Skill de autoría: `faceless-explainer`.
+
+## informacion.html (tablero de avance)
+
+`node plantilla/make-informacion.mjs` regenera `informacion.html` (raíz): avance por red, largos, Shorts, qué subir y qué generar.
+Lee `PLAN-REDES.md`, `temas/`, `largos/`, `videos/` y `salida/`. «Subido» = el .mp4 está en una carpeta `subidos/`, o tiene link en
+`publicacion.csv` (`slug;fecha;hora;youtube;publico`). Con fecha, la página muestra «programado» o «publicado» según el momento en
+que se abre; `publico=si` sirve para los publicados sin hora anotada. **Al programar un video, sumar su fila.**
+Pasos y notas salen de `CHECKLIST.md`: regenerarlo antes (`node plantilla/make-video.mjs --checklist`). El diseño se cambia en
+`plantilla/informacion.template.html`, nunca en `informacion.html` (se pisa).

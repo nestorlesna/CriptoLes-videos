@@ -1,0 +1,37 @@
+TÍTULO
+El reloj de Solana: qué es la prueba de historia | Cripto desde cero
+
+DESCRIPCIÓN
+LA PRUEBA DE HISTORIA DE SOLANA
+
+Solana ordena operaciones sin esperar a que todos voten. La clave es un reloj hecho de matemática.
+
+EN ESTE VIDEO
+1. Cada paso deja una huella
+2. La cadena se calcula en orden
+3. Producir lleva tiempo, verificar va en paralelo
+4. Qué prueba y qué no prueba
+
+LA IDEA CLAVE
+Prueba que pasó tiempo, no que un dato sea verdad.
+
+GLOSARIO
+- Prueba de historia: cadena de hashes que demuestra que pasó tiempo.
+- Hash: huella digital de un dato.
+
+OJO CON
+No es una prueba de trabajo: no gasta electricidad compitiendo por acertijos.
+
+SERIE LAS GRANDES REDES · Video completo: Solana: la apuesta por la velocidad (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Solana #Blockchain #PruebaDeHistoria #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+prueba de historia, proof of history, solana, reloj blockchain, hash, blockchain, criptomonedas en español, cripto desde cero, las grandes redes

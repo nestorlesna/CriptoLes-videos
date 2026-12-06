@@ -1,0 +1,37 @@
+TÍTULO
+¿La computación cuántica rompe Bitcoin? 🧪 Sin alarmismo | Cripto desde cero
+
+DESCRIPCIÓN
+🧪 ¿UNA COMPUTADORA CUÁNTICA ROMPE BITCOIN?
+
+Es una amenaza posible a futuro, no un hecho de hoy.
+
+📚 EN ESTE VIDEO
+1️⃣ Qué podría hacer
+2️⃣ Qué hay hoy
+3️⃣ Quién está más expuesto
+4️⃣ Cómo se prepara
+
+💡 LA IDEA CLAVE
+El riesgo está en las firmas, y hay trabajo en marcha para cambiarlas.
+
+📖 GLOSARIO
+• Computadora cuántica: máquina que calcula de otra manera.
+• Firma: prueba de que tenés la clave privada, sin mostrarla.
+
+⚠️ OJO CON
+Desconfiá de quien te venda protección cuántica urgente.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Bitcoin por dentro: el modo técnico (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Bitcoin #ComputacionCuantica #Seguridad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+computación cuántica bitcoin, amenaza cuántica, firmas digitales, seguridad de bitcoin, clave privada, futuro de bitcoin, bitcoin en español, cripto desde cero, las grandes redes

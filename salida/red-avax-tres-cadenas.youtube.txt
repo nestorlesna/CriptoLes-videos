@@ -1,0 +1,37 @@
+TÍTULO
+Una red, tres cadenas: X, P y C en Avalanche | Cripto desde cero
+
+DESCRIPCIÓN
+UNA RED, TRES CADENAS
+
+Activos, validadores y contratos: por qué Avalanche separa el trabajo en tres cadenas y cómo se conectan.
+
+EN ESTE VIDEO
+1. La X-Chain
+2. La P-Chain
+3. La C-Chain
+
+LA IDEA CLAVE
+Cada cadena hace una tarea y todas comparten el mismo AVAX.
+
+GLOSARIO
+- X-Chain: la cadena para mover activos.
+- P-Chain: validadores, staking y registro de L1.
+- C-Chain: contratos compatibles con Ethereum.
+
+OJO CON
+Mover valor entre cadenas agrega pasos y errores posibles.
+
+SERIE LAS GRANDES REDES · Video completo: Avalanche: una red para cada uno (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Avalanche #AVAX #XChain #PChain #CChain #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+avalanche tres cadenas, x-chain p-chain c-chain, qué es la c-chain, cadenas de avalanche, avalanche explicado, avax, criptomonedas en español, cripto desde cero, las grandes redes

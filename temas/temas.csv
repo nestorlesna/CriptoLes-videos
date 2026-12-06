@@ -72,3 +72,61 @@ red-l2-demostrar-sin-mostrar;Demostrar sin mostrar;Redes;La prueba de conocimien
 red-pol-cadena-lateral;¿Cadena lateral o capa 2?;Redes;"Una tiene validadores propios; la otra se apoya en Ethereum para revisar. Polygon nació como la primera.";propuesto
 red-pol-de-matic-a-pol;De MATIC a POL;Redes;"Por qué una red cambia el nombre y la moneda, y qué pasa con lo que ya tenías (sin precios).";propuesto
 red-pol-muchas-cadenas-una;Muchas cadenas que se ven como una;Redes;"La idea de unir redes distintas para que pasar de una a otra no se note.";propuesto
+red-sol-un-reloj;Un reloj para la blockchain;Redes;La prueba de historia: una cadena de huellas que demuestra que pasó tiempo.;propuesto
+red-sol-en-paralelo;Transacciones en paralelo;Redes;Como las cajas del súper: si dos compras no tocan lo mismo, se cobran a la vez.;propuesto
+red-sol-cuando-se-detuvo;Cuando la red se detuvo;Redes;Qué pasó en los cortes, cómo se reinició y qué enseña sobre el costo de la velocidad.;propuesto
+red-sol-el-golpe-de-2022;El golpe de 2022;Redes;Una casa de cambio enorme quiebra y arrastra a la red que más apoyaba. Por qué la red siguió funcionando.;propuesto
+red-sol-memecoins;La fiebre de las memecoins;Redes;Qué son, por qué explotaron en Solana y por qué la mayoría termina en cero (alerta).;propuesto
+red-bnb-de-ficha-a-red;De ficha de descuento a red;Redes;Cómo un token para pagar menos comisiones terminó siendo la moneda de una blockchain.;propuesto
+red-bnb-pocos-validadores;¿Pocos validadores es malo?;Redes;Menos computadoras deciden más rápido y también pueden frenar todo: el intercambio de BNB Chain.;propuesto
+red-bnb-la-quema;La quema de BNB;Redes;Cada tanto se destruyen monedas a propósito: cómo se hace y qué se busca, sin hablar de precio.;propuesto
+red-bnb-el-dia-que-frenaron;El día que frenaron la red;Redes;Un robo al puente en 2022 y la red detenida en horas. ¿Es bueno o malo que se pueda?;propuesto
+red-trx-dolares-digitales;¿Por qué tantos dólares digitales viajan por Tron?;Redes;Barato, rápido y llegó primero: cómo una red se volvió la ruta preferida de las estables.;propuesto
+red-trx-energia;Energía en lugar de gas;Redes;Congelás monedas y a cambio podés usar la red: otra forma de cobrar comisiones.;propuesto
+red-trx-27-elegidos;Los 27 que producen los bloques;Redes;Participación delegada: votás a quién produce bloques. Rápido, pero en pocas manos.;propuesto
+red-trx-misma-moneda-otra-red;La misma moneda, otra red;Redes;El mismo dólar digital existe en varias redes y mandarlo por la equivocada puede hacer que lo pierdas.;propuesto
+red-xrp-sin-mineros;Una red sin mineros;Redes;Ni minería ni apuestas: el XRP Ledger usa listas de validadores de confianza. Cómo se ponen de acuerdo y dónde está el riesgo.;propuesto
+red-xrp-ripple-no-es-xrp;Ripple no es XRP;Redes;Una empresa, una moneda y una red: tres cosas que se confunden siempre. Qué es cada una y por qué importa.;propuesto
+red-xrp-el-juicio;El juicio con el regulador;Redes;La SEC demandó a Ripple en 2020. Qué se decidió, qué no se decidió y por qué el caso terminó en 2025 sin una victoria total.;propuesto
+red-xrp-mercado-adentro;Un mercado de cambio dentro de la red;Redes;El XRP Ledger trae un exchange incorporado desde 2012: libro de órdenes, líneas de confianza y pools automáticos.;propuesto
+red-ton-la-red-de-telegram;La blockchain que Telegram abandonó;Redes;Venta millonaria, demanda, abandono y una comunidad que siguió adelante: la historia de TON en un minuto.;propuesto
+red-ton-cripto-en-el-chat;Cripto dentro de un chat;Redes;Billetera, mini apps y pagos sin salir de Telegram: la ventaja central de TON y su costo.;propuesto
+red-ton-tocar-para-ganar;Tocar la pantalla para ganar;Redes;Notcoin, Hamster Kombat y el ciclo de los juegos tap-to-earn: millones de jugadores, premios chicos y una caída rápida.;propuesto
+red-ton-red-en-pedazos;Una red partida en pedazos;Redes;Masterchain, basechain y shardchains: cómo TON se divide para escalar y por qué la teoría no siempre es la práctica.;propuesto
+red-ada-revisado-por-pares;Una blockchain revisada por pares;Redes;Cardano publica el paper, lo revisa la comunidad científica y recién después escribe el código: el costo y la ventaja de ir despacio.;propuesto
+red-ada-delegar-sin-entregar;Delegar sin entregar tus monedas;Redes;En Cardano delegás tu voto de participación a un pool, pero tus ADA no se mueven ni se bloquean. Cómo funciona y qué riesgos tiene.;propuesto
+red-ada-eutxo;Billetes con instrucciones;Redes;eUTXO: el modelo de Bitcoin con datos extra para contratos. La ventaja de la previsibilidad y el problema de concurrencia de 2021.;propuesto
+red-ada-vota-su-presupuesto;Una red que vota su presupuesto;Redes;DRep, operadores y comité: cómo Cardano decide sus reglas, su constitución y el uso de un tesoro de más de mil millones de ADA.;propuesto
+red-dot-cadenas-conectadas;Muchas cadenas, una sola seguridad;Redes;Cada cadena hace lo suyo y la cadena central las protege a todas. Seguridad compartida y mensajes entre cadenas.;propuesto
+red-dot-el-error-de-2017;El error que congeló medio millón de ETH;Redes;Un error en una billetera multifirma congeló 513.000 ETH en 2017, incluida buena parte de la venta de Polkadot.;propuesto
+red-dot-subastas;Subastas para conseguir un lugar;Redes;Cómo se repartían los lugares de parachain con préstamos comunitarios y por qué el modelo cambió al alquiler de cómputo.;propuesto
+red-dot-la-hermana-caotica;Una red de pruebas con plata de verdad;Redes;Kusama: probar primero donde el error cuesta menos, con token propio y decisiones más rápidas.;propuesto
+red-btc-guerra-de-los-bloques;La guerra de los bloques;Redes;¿Bloques más grandes o más chicos? Dos visiones, años de pelea y en 2017 la red se partió en dos. Así se decide en una red sin dueño.;propuesto
+red-btc-satoshi-desaparecio;El creador que desapareció;Redes;En 2011 Satoshi deja un último mensaje y nunca más se supo de él. Por qué eso, raro como suena, le hizo bien a Bitcoin.;propuesto
+red-btc-el-error-de-2010;El día que aparecieron 184 mil millones de bitcoins;Redes;Una falla en el código creó monedas de la nada. En horas la comunidad corrigió el programa y la cadena volvió atrás.;propuesto
+red-btc-antes-de-bitcoin;Veinte años intentando dinero digital;Redes;DigiCash, Hashcash, b-money y Bit Gold: las piezas que existían antes y lo que faltaba para unirlas.;propuesto
+red-btc-primera-transaccion;El primer envío de Bitcoin;Redes;El 12 de enero de 2009 Satoshi le manda 10 bitcoins a Hal Finney. La red eran unas pocas computadoras.;propuesto
+red-btc-mt-gox;La quiebra de la casa de cambio más grande;Redes;En 2014 Mt. Gox perdió unos 850.000 bitcoins de sus clientes. No falló Bitcoin: falló quien los guardaba.;propuesto
+red-btc-un-pedacito;No hace falta un bitcoin entero;Redes;Un bitcoin se divide en cien millones de partes. La más chica se llama satoshi.;propuesto
+red-btc-cuando-no-queden;¿Y cuando no queden bitcoins por crear?;Redes;Hoy el minero cobra monedas nuevas y comisiones. Qué pasa cuando queden solo las comisiones: debate abierto.;propuesto
+red-btc-energia;¿Bitcoin gasta demasiada energía?;Redes;Las dos miradas sobre el consumo de energía, sin cifras dudosas: críticos y defensores.;propuesto
+red-btc-lo-pueden-apagar;¿Un gobierno puede apagar Bitcoin?;Redes;En 2021 China prohibió la minería y la red siguió. Qué puede hacer un gobierno y qué no.;propuesto
+red-btc-hackearon-bitcoin;¿Hackearon Bitcoin?;Redes;Cuando un titular dice que hackearon Bitcoin, casi siempre fue otra cosa: una empresa, una billetera o una persona.;propuesto
+red-btc-no-hay-saldo;En Bitcoin no existe tu saldo;Redes;La cadena guarda pedazos sin gastar, como billetes. Tu billetera los suma y te muestra un saldo.;propuesto
+red-btc-sala-de-espera;La sala de espera de Bitcoin;Redes;Antes de entrar en un bloque, cada envío espera en el mempool. Quien paga más comisión suele pasar antes.;propuesto
+red-btc-seis-confirmaciones;¿Por qué se esperan seis confirmaciones?;Redes;Cada bloque encima hace más difícil deshacer un pago. De ahí la costumbre de esperar cerca de una hora.;propuesto
+red-btc-tipos-de-direccion;Las direcciones de Bitcoin;Redes;Empiezan con 1, 3, bc1q o bc1p. Qué indica cada comienzo y por qué hay que mirar bien antes de enviar.;propuesto
+red-btc-lightning;Lightning: pagos al instante;Redes;Dos personas abren un canal, se pagan muchas veces fuera de la cadena y al final anotan el resultado.;propuesto
+red-btc-computacion-cuantica;¿Una computadora cuántica rompe Bitcoin?;Redes;Hoy no existe una capaz. Qué parte sería vulnerable y por qué cambiarlo llevaría años de acuerdo.;propuesto
+red-avax-preguntar-a-pocos;Decidir preguntando a unos pocos;Redes;Avalanche no mina ni elige un líder: cada nodo pregunta a un grupito al azar y repite hasta que la mayoría coincide.;propuesto
+red-avax-tres-cadenas;Una red, tres cadenas;Redes;Activos, validadores y contratos: por qué Avalanche separa el trabajo en tres cadenas y cómo se conectan.;propuesto
+red-avax-una-red-propia;Una blockchain propia para tu empresa;Redes;Qué gana una empresa con su propia L1 en Avalanche y qué deja de compartir: reglas, validadores y seguridad.;propuesto
+red-avax-fondos-en-blockchain;Fondos y bonos en la cadena;Redes;BlackRock, Franklin Templeton y Progmat ya tokenizan activos reales en Avalanche. Qué significa y cuáles son sus límites.;propuesto
+red-sui-todo-es-un-objeto;Todo es un objeto;Redes;Sui no guarda un saldo global: cada moneda, entrada o personaje es un objeto con dueño y versión.;propuesto
+red-sui-sin-consenso;Transacciones que no necesitan consenso;Redes;Si nadie más toca tu objeto, Sui no necesita que toda la red vote el orden: ese es su camino rápido.;propuesto
+red-sui-el-lenguaje-move;Un lenguaje nacido en una red social;Redes;Move nació en el proyecto de dinero de Facebook para tratar a los activos como recursos que no se copian por accidente.;propuesto
+red-sui-congelar-un-robo;Cuando los validadores congelan un robo;Redes;En 2025, los validadores de Sui congelaron 162 millones de dólares de un robo. ¿Protección o falta de descentralización?;propuesto
+red-hype-que-es-un-perpetuo;¿Qué es un derivado perpetuo?;Redes;Apostar a que algo sube o baja, sin fecha de vencimiento. Explicado de cero y con el riesgo de liquidación bien claro.;propuesto
+red-hype-apalancamiento;Apalancamiento y liquidación;Redes;Con poco movimiento podés perder todo: el ejemplo con números redondos y por qué la liquidación no avisa.;propuesto
+red-hype-sin-inversores;Una red lanzada sin inversores;Redes;Por qué repartir las monedas a los usuarios llamó tanto la atención y qué buscaba el equipo con eso.;propuesto
+red-hype-libro-en-la-cadena;Un libro de órdenes dentro de la cadena;Redes;Compradores y vendedores en una lista pública, en vez de un fondo automático. Qué gana y qué arriesga.;propuesto

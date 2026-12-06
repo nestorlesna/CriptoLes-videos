@@ -1,0 +1,36 @@
+TÍTULO
+Una red partida en pedazos: la arquitectura de TON | Cripto desde cero
+
+DESCRIPCIÓN
+UNA RED PARTIDA EN PEDAZOS
+
+Masterchain, basechain y shardchains: cómo TON se divide para escalar y por qué la teoría no siempre es la práctica.
+
+EN ESTE VIDEO
+1. Qué es un shard
+2. Los tres niveles de la red
+3. Los límites de la escala
+
+LA IDEA CLAVE
+TON divide la red en partes que se crean y se unen según la carga.
+
+GLOSARIO
+- Shard: una parte de la red que procesa un grupo de cuentas.
+- Masterchain: la cadena principal que coordina.
+
+OJO CON
+La fragmentación promete escala, pero operarla tiene límites prácticos.
+
+SERIE LAS GRANDES REDES · Video completo: TON: la red dentro del chat (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#TON #Sharding #Blockchain #Escalabilidad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+ton sharding, arquitectura ton, masterchain, shardchains, escalabilidad blockchain, criptomonedas en español, cripto desde cero, las grandes redes

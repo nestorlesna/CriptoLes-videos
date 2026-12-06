@@ -1,0 +1,204 @@
+{
+  "slug": "red-dot-la-hermana-caotica",
+  "titulo": "Una red de pruebas con plata de verdad",
+  "nivel": "Redes",
+  "descripcion": "Kusama: probar primero donde el error cuesta menos, con token propio y decisiones más rápidas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polkadot.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Kusama: una red de pruebas con plata de verdad | Cripto desde cero",
+    "descripcion": "UNA RED DE PRUEBAS CON PLATA DE VERDAD\n\nKusama: probar primero donde el error cuesta menos, con token propio y decisiones más rápidas.\n\nEN ESTE VIDEO\n1. No es una testnet\n2. KSM, su token\n3. El laboratorio de Polkadot\n\nLA IDEA CLAVE\nKusama prueba primero; Polkadot consolida después.\n\nGLOSARIO\n- Kusama: la red hermana de Polkadot, con su propio token.\n- KSM: la moneda nativa de Kusama.\n\nOJO CON\nMenos valor en juego no significa que los errores sean gratis.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polkadot #Kusama #KSM #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "kusama",
+      "qué es kusama",
+      "kusama vs polkadot",
+      "ksm",
+      "red hermana polkadot",
+      "canary network",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La hermana",
+        "caótica"
+      ],
+      "sub": "Kusama",
+      "icono": "manzana",
+      "orbita": [
+        "cohete",
+        "alerta",
+        "red",
+        "moneda"
+      ],
+      "vo": "Kusama es la red hermana de Polkadot. No es una prueba gratis: tiene dinero real."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Dinero real",
+        "y caos"
+      ],
+      "sub": "Decisiones rápidas",
+      "icono": "cohete",
+      "orbita": [
+        "manzana",
+        "red",
+        "reloj",
+        "alerta"
+      ],
+      "vo": "Kusama tiene su propio token, KSM, y su propio valor en juego. Y cambia mucho más rápido."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "ritmos"
+      ],
+      "a": {
+        "titulo": "Polkadot",
+        "icono": "escudo",
+        "items": [
+          {
+            "text": "Producción estable",
+            "cue": "Producción estable"
+          },
+          {
+            "text": "Reglas lentas",
+            "cue": "lentas"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Kusama",
+        "icono": "cohete",
+        "items": [
+          {
+            "text": "Cambios rápidos",
+            "cue": "rápidos"
+          },
+          {
+            "text": "Decisiones en días",
+            "cue": "días"
+          }
+        ]
+      },
+      "vo": "Polkadot es producción estable y reglas lentas. Kusama es cambios rápidos y decisiones en días."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "laboratorio"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "computadora",
+        "label": "Un laboratorio",
+        "cue": "laboratorio"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "edificio",
+        "label": "Una fábrica",
+        "cue": "fábrica"
+      },
+      "nota": {
+        "text": "Probar primero donde el error cuesta menos.",
+        "cue": "cuesta menos"
+      },
+      "vo": "Kusama es el laboratorio y Polkadot la fábrica: probar primero donde el error cuesta menos."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Tres",
+        "claves"
+      ],
+      "items": [
+        {
+          "text": "Red hermana, no testnet",
+          "cue": "testnet"
+        },
+        {
+          "text": "Token propio: KSM",
+          "cue": "KSM"
+        },
+        {
+          "text": "Caos controlado",
+          "cue": "caos"
+        }
+      ],
+      "vo": "Es una red hermana, no una testnet. Tiene token propio, KSM, y un caos controlado que sirve de aviso."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "No es gratis",
+      "items": [
+        {
+          "text": "Menos valor en juego",
+          "cue": "Menos valor"
+        },
+        {
+          "text": "Los errores se pagan",
+          "cue": "se pagan"
+        }
+      ],
+      "consejo": "Barato no significa gratis.",
+      "vo": "Tiene menos valor en juego, pero los errores se pagan. Barato no significa gratis."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "aviso"
+      ],
+      "sub": "Antes de Polkadot",
+      "icono": "alerta",
+      "orbita": [
+        "cohete",
+        "escudo",
+        "red",
+        "reloj"
+      ],
+      "vo": "Lo que se rompe en Kusama se corrige antes de llegar a Polkadot. Por eso existe."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Red hermana, no testnet",
+          "cue": "hermana"
+        },
+        {
+          "text": "Token propio: KSM",
+          "cue": "prueba primero"
+        },
+        {
+          "text": "Probar antes de consolidar",
+          "cue": "consolida"
+        }
+      ],
+      "proximo": "Polkadot: muchas cadenas, una seguridad (video completo)",
+      "vo": "Kusama es la hermana que prueba primero; Polkadot consolida después. Mirá el video completo en el canal."
+    }
+  ]
+}

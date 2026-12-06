@@ -1,0 +1,171 @@
+{
+  "slug": "red-bnb-la-quema",
+  "titulo": "La quema de BNB",
+  "nivel": "Redes",
+  "descripcion": "Cada tanto se destruyen monedas a propósito: cómo se hace y qué se busca, sin hablar de precio.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · BNB Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La quema de BNB explicada: por qué destruyen monedas | Cripto desde cero",
+    "descripcion": "LA QUEMA DE BNB\n\nCada tanto, BNB destruye monedas a propósito. No es un error: es parte del diseño.\n\nEN ESTE VIDEO\n1. La idea: menos oferta\n2. Dos motores: cada bloque y cada trimestre\n3. Los números y la meta\n\nLA IDEA CLAVE\nLa quema reduce la oferta, pero no garantiza el precio.\n\nGLOSARIO\n- Quema: destruir monedas para siempre.\n- Oferta: cuántas monedas existen.\n\nOJO CON\nQue la oferta baje no significa que el precio suba. No decidas por una quema.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#BNB #Quema #BNBChain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "quema de bnb",
+      "bnb burn",
+      "auto burn",
+      "bnb chain",
+      "oferta de bnb",
+      "deflación",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Monedas",
+        "que se destruyen"
+      ],
+      "sub": "La quema de BNB",
+      "icono": "moneda",
+      "orbita": [
+        "moneda",
+        "candado",
+        "reloj",
+        "grafico"
+      ],
+      "vo": "Cada tanto, BNB destruye monedas a propósito. No es un error: es parte del diseño."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA IDEA",
+      "head": [
+        "Menos",
+        "oferta"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Si la oferta baja...",
+          "cue": "oferta baja"
+        },
+        {
+          "text": "...cada moneda escasea",
+          "cue": "cada moneda escasea"
+        }
+      ],
+      "vo": "La idea: si la oferta baja y la demanda se mantiene, cada moneda escasea un poco más."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Dos",
+        "motores"
+      ],
+      "nodos": [
+        {
+          "icono": "bloque",
+          "label": "Cada comisión",
+          "cue": "cada comisión"
+        },
+        {
+          "icono": "reloj",
+          "label": "Cada trimestre",
+          "cue": "cada trimestre"
+        },
+        {
+          "icono": "candado",
+          "label": "Dirección sin salida",
+          "cue": "dirección sin salida"
+        }
+      ],
+      "vo": "Dos motores: uno quema parte de cada comisión. Otro quema cada trimestre. Van a una dirección sin salida."
+    },
+    {
+      "kind": "claves",
+      "badge": "LOS NÚMEROS",
+      "head": [
+        "La",
+        "trayectoria"
+      ],
+      "items": [
+        {
+          "text": "200 millones al inicio",
+          "cue": "doscientos millones"
+        },
+        {
+          "text": "131,5 millones en 2026",
+          "cue": "ciento treinta y uno"
+        },
+        {
+          "text": "Meta: 100 millones",
+          "cue": "cien millones"
+        }
+      ],
+      "vo": "Arrancó con doscientos millones. A fines de 2026 quedaban ciento treinta y uno y medio. La meta es cien millones."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "Quemar no es subir el precio",
+      "items": [
+        {
+          "text": "La oferta baja",
+          "cue": "oferta baje"
+        },
+        {
+          "text": "El precio depende de mucho más",
+          "cue": "precio depende"
+        }
+      ],
+      "consejo": "Nunca decidas por una quema.",
+      "vo": "Ojo: que la oferta baje no significa que el precio suba. El precio depende de muchísimas cosas. Nunca decidas por una quema."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Dos",
+        "palabras"
+      ],
+      "terminos": [
+        {
+          "termino": "Quema",
+          "definicion": "Destruir monedas para siempre.",
+          "icono": "moneda",
+          "cue": "quema"
+        },
+        {
+          "termino": "Oferta",
+          "definicion": "Cuántas monedas existen.",
+          "icono": "grafico",
+          "cue": "oferta"
+        }
+      ],
+      "vo": "Quema es destruir monedas para siempre. Oferta es cuántas monedas existen."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Quema por comisión",
+        "Quema trimestral",
+        "Meta: 100 millones"
+      ],
+      "proximo": "BNB Chain: comodidad o control (video completo)",
+      "vo": "La quema reduce la oferta, no garantiza el precio. Mirá el video completo en el canal."
+    }
+  ]
+}

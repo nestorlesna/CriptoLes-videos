@@ -1,0 +1,36 @@
+TÍTULO
+El error que congeló medio millón de ETH para siempre | Cripto desde cero
+
+DESCRIPCIÓN
+EL ERROR QUE CONGELÓ MEDIO MILLÓN DE ETH
+
+Un error en una billetera multifirma congeló 513.000 ETH en 2017, incluida buena parte de la venta de Polkadot.
+
+EN ESTE VIDEO
+1. La venta de 2017
+2. La billetera compartida
+3. Por qué no se pudo recuperar
+
+LA IDEA CLAVE
+No fue un robo: fue un contrato que quedó atrapado en sí mismo.
+
+GLOSARIO
+- Multifirma: una billetera que necesita varias llaves para mover fondos.
+- Biblioteca compartida: código que usan muchas billeteras a la vez.
+
+OJO CON
+La inmutabilidad también protege errores.
+
+SERIE LAS GRANDES REDES · Video completo: Polkadot: muchas cadenas, una seguridad (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Polkadot #Ethereum #Parity #ETH #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+error parity 2017, polkadot 2017, billetera multifirma, 513000 eth, parity wallet, gavin wood, historia polkadot, criptomonedas en español, las grandes redes

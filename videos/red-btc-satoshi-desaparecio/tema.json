@@ -1,0 +1,166 @@
+{
+  "slug": "red-btc-satoshi-desaparecio",
+  "titulo": "El creador que desapareció",
+  "nivel": "Redes",
+  "descripcion": "En 2011 Satoshi deja un último mensaje y nunca más se supo de él. Por qué eso, raro como suena, le hizo bien a Bitcoin.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: Satoshi Nakamoto.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Satoshi desapareció 👤 El creador de Bitcoin que nunca volvió | Cripto desde cero",
+    "descripcion": "👤 EL CREADOR QUE DESAPARECIÓ\n\nAlguien inventó Bitcoin, lo puso a andar y en 2011 se fue. Todavía no sabemos quién fue.\n\n📚 EN ESTE VIDEO\n1️⃣ Quién es Satoshi Nakamoto\n2️⃣ Sus últimos mensajes\n3️⃣ Por qué la red siguió igual\n4️⃣ Las estafas que usan su nombre\n\n💡 LA IDEA CLAVE\nSin un fundador a quien presionar, los cambios dependen del acuerdo de muchos.\n\n📖 GLOSARIO\n• Seudónimo: un nombre inventado que no revela quién sos.\n• Código abierto: un programa que cualquiera puede leer y mejorar.\n\n⚠️ OJO CON\nQuien diga ser Satoshi y te prometa devolver el doble de lo que mandes, te está estafando.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #SatoshiNakamoto #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "satoshi nakamoto",
+      "quién creó bitcoin",
+      "satoshi desapareció",
+      "historia de bitcoin",
+      "código abierto",
+      "estafas cripto",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "El creador",
+        "se fue"
+      ],
+      "sub": "Satoshi Nakamoto",
+      "icono": "persona",
+      "orbita": [
+        "pregunta",
+        "bitcoin",
+        "mensaje",
+        "reloj"
+      ],
+      "vo": "Imaginá inventar algo que usan millones, desaparecer sin avisar y que nadie sepa quién sos. Pasó con Bitcoin."
+    },
+    {
+      "kind": "concepto",
+      "badge": "QUIÉN ERA",
+      "head": [
+        "Solo un",
+        "seudónimo"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "Una persona o un grupo",
+          "cue": "grupo"
+        },
+        {
+          "text": "Publicó la idea en 2008",
+          "cue": "2008"
+        }
+      ],
+      "vo": "Usaba el nombre Satoshi Nakamoto. Quizás era una persona, quizás un grupo. Presentó la idea en 2008."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "despedida"
+      ],
+      "nodos": [
+        {
+          "icono": "mensaje",
+          "label": "Diciembre de 2010",
+          "detalle": "Último mensaje en el foro",
+          "cue": "diciembre"
+        },
+        {
+          "icono": "reloj",
+          "label": "Abril de 2011",
+          "detalle": "Dice que pasó a otras cosas",
+          "cue": "abril"
+        }
+      ],
+      "vo": "En diciembre de 2010 dejó su último mensaje en el foro. En abril de 2011 escribió que estaba en otras cosas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "Y LA RED...",
+      "head": [
+        "Siguió",
+        "andando"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "El código es abierto",
+          "cue": "código"
+        },
+        {
+          "text": "Miles de computadoras",
+          "cue": "computadoras"
+        }
+      ],
+      "vo": "Y todo continuó funcionando. El código es abierto y lo usan miles de computadoras en el mundo."
+    },
+    {
+      "kind": "claves",
+      "badge": "POR QUÉ AYUDÓ",
+      "head": [
+        "Sin jefe",
+        "a la vista"
+      ],
+      "items": [
+        {
+          "text": "Nadie a quien **presionar**",
+          "cue": "presionar"
+        },
+        {
+          "text": "Nadie manda **solo**",
+          "cue": "solo"
+        },
+        {
+          "text": "Los cambios necesitan **acuerdo**",
+          "cue": "acuerdo"
+        }
+      ],
+      "vo": "Suena raro, pero ayudó: no hay a quién presionar, nadie manda solo y cada cambio necesita acuerdo."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con su",
+        "nombre"
+      ],
+      "titulo": "Falsos Satoshi",
+      "items": [
+        {
+          "text": "Dicen ser el creador",
+          "cue": "creador"
+        },
+        {
+          "text": "Prometen devolver el doble",
+          "cue": "doble"
+        }
+      ],
+      "consejo": "Si te piden que envíes primero, **es estafa**.",
+      "vo": "Cuidado con quien dice ser el creador y promete devolverte el doble. Si pide que envíes primero, es estafa."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Se fue en 2011",
+        "La red siguió sin él",
+        "No tiene un jefe"
+      ],
+      "proximo": "Bitcoin: la historia completa y cómo funciona (video completo)",
+      "vo": "Su creador se fue y Bitcoin siguió. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

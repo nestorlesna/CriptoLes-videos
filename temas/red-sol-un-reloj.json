@@ -1,0 +1,198 @@
+{
+  "slug": "red-sol-un-reloj",
+  "titulo": "Un reloj para la blockchain",
+  "nivel": "Redes",
+  "descripcion": "La prueba de historia de Solana: una cadena de huellas que demuestra que pasó tiempo, sin gastar electricidad.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Solana.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El reloj de Solana: qué es la prueba de historia | Cripto desde cero",
+    "descripcion": "LA PRUEBA DE HISTORIA DE SOLANA\n\nSolana ordena operaciones sin esperar a que todos voten. La clave es un reloj hecho de matemática.\n\nEN ESTE VIDEO\n1. Cada paso deja una huella\n2. La cadena se calcula en orden\n3. Producir lleva tiempo, verificar va en paralelo\n4. Qué prueba y qué no prueba\n\nLA IDEA CLAVE\nPrueba que pasó tiempo, no que un dato sea verdad.\n\nGLOSARIO\n- Prueba de historia: cadena de hashes que demuestra que pasó tiempo.\n- Hash: huella digital de un dato.\n\nOJO CON\nNo es una prueba de trabajo: no gasta electricidad compitiendo por acertijos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Solana #Blockchain #PruebaDeHistoria #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "prueba de historia",
+      "proof of history",
+      "solana",
+      "reloj blockchain",
+      "hash",
+      "blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un reloj",
+        "para la red"
+      ],
+      "sub": "La prueba de historia",
+      "icono": "reloj",
+      "orbita": [
+        "reloj",
+        "cadena",
+        "candado",
+        "cohete"
+      ],
+      "vo": "Solana ordena operaciones sin esperar a que todos voten. La clave es un reloj hecho de matemática."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Cada paso",
+        "deja huella"
+      ],
+      "conector": "lleva a",
+      "a": {
+        "icono": "candado",
+        "label": "Huella",
+        "cue": "huella"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "reloj",
+        "label": "La siguiente",
+        "cue": "la siguiente"
+      },
+      "nota": "Una cadena que **marca el tiempo**.",
+      "vo": "Cada paso toma la huella anterior y produce la siguiente. Así se arma una cadena que marca el tiempo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Se encadena",
+        "en orden"
+      ],
+      "nodos": [
+        {
+          "icono": "candado",
+          "label": "Huella 1",
+          "cue": "en orden"
+        },
+        {
+          "icono": "candado",
+          "label": "Huella 2",
+          "cue": "no se puede saltar"
+        },
+        {
+          "icono": "candado",
+          "label": "Huella 3",
+          "cue": "rehacer todo"
+        }
+      ],
+      "vo": "Se calcula en orden: no se puede saltar un paso. Para cambiar una huella hay que rehacer todo lo que vino después."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Producir",
+        "y verificar"
+      ],
+      "a": {
+        "titulo": "Producir",
+        "icono": "reloj",
+        "items": [
+          {
+            "text": "Lleva tiempo",
+            "cue": "lleva tiempo"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Verificar",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Va en paralelo",
+            "cue": "en paralelo"
+          }
+        ]
+      },
+      "vo": "Producir lleva tiempo, pero verificar va en paralelo. Por eso ordena rápido y cualquiera puede revisar."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA CLAVE",
+      "head": [
+        "¿Qué prueba?",
+        "¿Qué no?"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Que pasó tiempo",
+          "cue": "pasó tiempo"
+        },
+        {
+          "text": "No que sea verdad",
+          "cue": "verdad"
+        }
+      ],
+      "vo": "Prueba que pasó tiempo, no que un dato sea verdad. Es un reloj, no un juez."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "No es",
+        "prueba de trabajo"
+      ],
+      "titulo": "No gasta electricidad",
+      "items": [
+        {
+          "text": "No compite por acertijos",
+          "cue": "acertijos"
+        },
+        {
+          "text": "Su seguridad viene del stake",
+          "cue": "stake"
+        }
+      ],
+      "consejo": "El reloj **ordena**; el consenso decide.",
+      "vo": "No es una prueba de trabajo: no gasta electricidad compitiendo por acertijos. Su seguridad viene del consenso y del stake."
+    },
+    {
+      "kind": "claves",
+      "badge": "POR QUÉ IMPORTA",
+      "head": [
+        "Por qué",
+        "importa"
+      ],
+      "items": [
+        {
+          "text": "Menos espera",
+          "cue": "menos espera"
+        },
+        {
+          "text": "Más velocidad",
+          "cue": "velocidad"
+        },
+        {
+          "text": "Pero no es consenso",
+          "cue": "no es el consenso"
+        }
+      ],
+      "vo": "Menos espera y más velocidad para ordenar. Pero el reloj no es el consenso: es una pieza del motor."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Cadena de huellas",
+        "Prueba tiempo, no verdad",
+        "El consenso decide"
+      ],
+      "proximo": "Solana: la apuesta por la velocidad (video completo)",
+      "vo": "La prueba de historia es un reloj, no un juez. Mirá el video completo de Solana en el canal."
+    }
+  ]
+}

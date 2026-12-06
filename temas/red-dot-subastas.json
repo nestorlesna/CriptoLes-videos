@@ -1,0 +1,218 @@
+{
+  "slug": "red-dot-subastas",
+  "titulo": "Subastas para conseguir un lugar",
+  "nivel": "Redes",
+  "descripcion": "Cómo se repartían los lugares de parachain con préstamos comunitarios y por qué el modelo cambió al alquiler de cómputo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polkadot.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Subastas para conseguir un lugar en Polkadot | Cripto desde cero",
+    "descripcion": "SUBASTAS PARA CONSEGUIR UN LUGAR\n\nCómo se repartían los lugares de parachain con préstamos comunitarios y por qué el modelo cambió al alquiler de cómputo.\n\nEN ESTE VIDEO\n1. El préstamo comunitario\n2. La subasta\n3. El giro al coretime\n\nLA IDEA CLAVE\nLos DOT no se regalaban: se prestaban y quedaban bloqueados.\n\nGLOSARIO\n- Crowdloan: una colecta de DOT prestados para ganar una subasta.\n- Coretime: el derecho a usar cómputo de la red.\n\nOJO CON\nEl costo real era tener el capital quieto durante años.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polkadot #Parachains #Crowdloan #Coretime #DOT #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "subastas polkadot",
+      "crowdloan",
+      "parachain auction",
+      "coretime",
+      "parachains explicado",
+      "polkadot dot",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Subastas",
+        "por un lugar"
+      ],
+      "sub": "Parachains",
+      "icono": "balanza",
+      "orbita": [
+        "moneda",
+        "grupo",
+        "bloques",
+        "reloj"
+      ],
+      "vo": "Para tener una parachain había que ganar una subasta. Te explico cómo funcionaba."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Préstamo",
+        "comunitario"
+      ],
+      "sub": "Crowdloan",
+      "icono": "grupo",
+      "orbita": [
+        "moneda",
+        "billetera",
+        "bloques",
+        "reloj"
+      ],
+      "vo": "Un proyecto pedía DOT prestados a la comunidad. No los regalaba: los bloqueaba por un plazo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "se ganaba"
+      ],
+      "nodos": [
+        {
+          "icono": "cohete",
+          "label": "Proyecto",
+          "cue": "proyecto"
+        },
+        {
+          "icono": "grupo",
+          "label": "Comunidad",
+          "cue": "comunidad"
+        },
+        {
+          "icono": "balanza",
+          "label": "Subasta",
+          "cue": "subasta"
+        },
+        {
+          "icono": "reloj",
+          "label": "Devolución",
+          "cue": "devolución"
+        }
+      ],
+      "vo": "El proyecto abría la colecta, la comunidad prestaba y la subasta la ganaba el que más juntaba. Al final, devolución."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como una",
+        "entrada"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "etiqueta",
+        "label": "Una entrada",
+        "cue": "entrada"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "moneda",
+        "label": "Un préstamo",
+        "cue": "préstamo"
+      },
+      "nota": {
+        "text": "El costo es tener el dinero quieto.",
+        "cue": "quieto"
+      },
+      "vo": "Es como una entrada que se paga con un préstamo: el costo real es tener el dinero quieto."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Antes",
+        "y ahora"
+      ],
+      "a": {
+        "titulo": "Antes",
+        "icono": "balanza",
+        "items": [
+          {
+            "text": "Pocos lugares",
+            "cue": "pocos lugares"
+          },
+          {
+            "text": "Dos años bloqueado",
+            "cue": "dos años"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Ahora",
+        "icono": "reloj",
+        "items": [
+          {
+            "text": "Cómputo alquilado",
+            "cue": "alquila"
+          },
+          {
+            "text": "Por 28 días",
+            "cue": "28 días"
+          }
+        ]
+      },
+      "vo": "Antes había pocos lugares y dos años bloqueado. Ahora se alquila cómputo por 28 días."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Por qué",
+        "cambió"
+      ],
+      "titulo": "El costo escondido",
+      "items": [
+        {
+          "text": "Competir encarecía el lugar",
+          "cue": "encarecía"
+        },
+        {
+          "text": "El capital quedaba quieto",
+          "cue": "quieto"
+        }
+      ],
+      "consejo": "Un mecanismo justo puede ser caro.",
+      "vo": "Competir encarecía el lugar y el capital quedaba quieto. Un mecanismo justo puede ser caro."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "El",
+        "cambio"
+      ],
+      "items": [
+        {
+          "text": "Subasta por un lugar",
+          "cue": "Subasta"
+        },
+        {
+          "text": "Préstamo comunitario",
+          "cue": "Préstamo"
+        },
+        {
+          "text": "Hoy: coretime",
+          "cue": "coretime"
+        }
+      ],
+      "vo": "Antes las parachains se ganaban con subastas y préstamos; hoy el cómputo se alquila como coretime."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Lugares por subasta",
+          "cue": "subasta"
+        },
+        {
+          "text": "DOT prestados y bloqueados",
+          "cue": "Préstamos"
+        },
+        {
+          "text": "Hoy se alquila cómputo",
+          "cue": "alquiler"
+        }
+      ],
+      "proximo": "Polkadot: muchas cadenas, una seguridad (video completo)",
+      "vo": "Préstamos, subastas y un giro al alquiler de cómputo. Mirá el video completo en el canal."
+    }
+  ]
+}

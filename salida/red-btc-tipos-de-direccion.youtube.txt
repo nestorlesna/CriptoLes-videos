@@ -1,0 +1,37 @@
+TÍTULO
+Direcciones de Bitcoin 📫 ¿1, 3 o bc1? | Cripto desde cero
+
+DESCRIPCIÓN
+📫 LAS DIRECCIONES DE BITCOIN
+
+No todas las direcciones empiezan igual.
+
+📚 EN ESTE VIDEO
+1️⃣ Las clásicas
+2️⃣ Las que empiezan con 3
+3️⃣ bc1q y bc1p
+4️⃣ Cómo no equivocarte
+
+💡 LA IDEA CLAVE
+El comienzo te dice el formato, y entre formatos se puede enviar.
+
+📖 GLOSARIO
+• Dirección: dónde se reciben los fondos.
+• Multifirma: hacen falta varias firmas para gastar.
+
+⚠️ OJO CON
+Hay programas que cambian la dirección copiada. Compará el principio y el final.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Bitcoin por dentro: el modo técnico (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Bitcoin #Billetera #Direcciones #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+direcciones de bitcoin, bc1, segwit, taproot, enviar bitcoin, dirección de billetera, bitcoin en español, cripto desde cero, las grandes redes

@@ -1,0 +1,36 @@
+TÍTULO
+Una red que vota su presupuesto: la gobernanza de Cardano | Cripto desde cero
+
+DESCRIPCIÓN
+UNA RED QUE VOTA SU PRESUPUESTO
+
+DRep, operadores y comité: cómo Cardano decide sus reglas, su constitución y el uso de un tesoro de más de mil millones de ADA.
+
+EN ESTE VIDEO
+1. Qué es un DRep
+2. Cómo se decide una propuesta
+3. El tesoro y la constitución
+
+LA IDEA CLAVE
+Cardano no solo ejecuta contratos: también vota sus reglas.
+
+GLOSARIO
+- DRep: el representante al que delegás tu voto.
+- Tesoro: los ADA que la red destina a financiar proyectos.
+
+OJO CON
+Gobernar es lento: hay disputas y muchos representantes no votan.
+
+SERIE LAS GRANDES REDES · Video completo: Cardano: despacio y con papers (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Cardano #Gobernanza #DRep #ADA #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+cardano gobernanza, drep cardano, constitución cardano, tesoro cardano, votación cardano, criptomonedas en español, cripto desde cero, las grandes redes

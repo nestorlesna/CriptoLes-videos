@@ -1,0 +1,200 @@
+{
+  "slug": "red-xrp-sin-mineros",
+  "titulo": "Una red sin mineros",
+  "nivel": "Redes",
+  "descripcion": "Ni minería ni apuestas: el XRP Ledger usa listas de validadores de confianza. Cómo se ponen de acuerdo y dónde está el riesgo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · XRP Ledger.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "XRP sin mineros: cómo se pone de acuerdo la red | Cripto desde cero",
+    "descripcion": "XRP LEDGER SIN MINEROS\n\nNi minería ni apuestas: el XRP Ledger usa listas de validadores de confianza. Cómo se ponen de acuerdo y dónde está el riesgo.\n\nEN ESTE VIDEO\n1. Qué es un validador\n2. Cómo se logra el acuerdo\n3. Qué pasa si falla la lista\n\nLA IDEA CLAVE\nLa velocidad se paga con confianza: no hay mineros, hay listas.\n\nGLOSARIO\n- Validador: nodo que confirma transacciones.\n- UNL: lista de validadores en la que confía un nodo.\n\nOJO CON\nSi más del 20 % de la lista falla, la red se frena. La confianza no es gratis.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#XRP #XRPLedger #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "xrp sin mineros",
+      "consenso xrp",
+      "validadores xrp",
+      "unl xrp",
+      "cómo funciona xrp",
+      "xrp ledger",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin mineros:",
+        "confianza"
+      ],
+      "sub": "Así se pone de acuerdo XRP",
+      "icono": "red",
+      "orbita": [
+        "red",
+        "check",
+        "mundo",
+        "llave"
+      ],
+      "vo": "El XRP Ledger no tiene mineros: se pone de acuerdo con listas de validadores de confianza. Te lo explico en un minuto."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "un validador"
+      ],
+      "sub": "Un nodo que confirma",
+      "icono": "computadora",
+      "orbita": [
+        "computadora",
+        "red",
+        "check",
+        "mundo"
+      ],
+      "vo": "Un validador es un nodo que revisa transacciones y vota por el próximo libro. No compite: compara y confirma."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como una",
+        "mesa de jurados"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grupo",
+        "label": "Jurados",
+        "cue": "jurados"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "check",
+        "label": "Acuerdo",
+        "cue": "acuerdo"
+      },
+      "nota": {
+        "text": "Un acuerdo amplio, no unanimidad.",
+        "cue": "acuerdo amplio"
+      },
+      "vo": "Es como una mesa de jurados: cada uno revisa y compara, y al final necesitan un acuerdo amplio, no unanimidad."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "mensaje",
+          "label": "Propuesta",
+          "cue": "propone"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Rondas",
+          "cue": "rondas"
+        },
+        {
+          "icono": "check",
+          "label": "80 %",
+          "cue": "ochenta por ciento"
+        },
+        {
+          "icono": "bloque",
+          "label": "Libro nuevo",
+          "cue": "libro nuevo"
+        }
+      ],
+      "vo": "Cada validador propone. Comparan en rondas. Cuando más del ochenta por ciento coincide, el libro nuevo queda cerrado."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Con",
+        "Bitcoin"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Mineros",
+            "cue": "mineros"
+          },
+          {
+            "text": "Energía",
+            "cue": "energía"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "XRP",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Listas",
+            "cue": "listas"
+          },
+          {
+            "text": "Casi sin energía",
+            "cue": "casi sin energía"
+          },
+          {
+            "text": "Cierra en segundos",
+            "cue": "segundos"
+          }
+        ]
+      },
+      "vo": "Bitcoin usa mineros y energía. XRP usa listas de validadores, casi sin energía, y cierra en segundos."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "El",
+        "riesgo"
+      ],
+      "titulo": "La lista manda",
+      "items": [
+        {
+          "text": "Con más del 20 % caído, se frena",
+          "cue": "veinte por ciento"
+        },
+        {
+          "text": "La lista concentra la confianza",
+          "cue": "confianza"
+        }
+      ],
+      "consejo": "La confianza no es gratis.",
+      "vo": "El riesgo está en la lista: con más del veinte por ciento caído, la red se frena. La confianza no es gratis."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Sin mineros: listas de confianza",
+          "cue": "listas de confianza"
+        },
+        {
+          "text": "Acuerdo de más del 80 %",
+          "cue": "ochenta por ciento"
+        },
+        {
+          "text": "Mirá el video completo",
+          "cue": "video completo"
+        }
+      ],
+      "proximo": "XRP Ledger: pagos sin minería (video completo)",
+      "vo": "Sin mineros, con listas de confianza y un acuerdo de más del ochenta por ciento. Mirá el video completo en el canal."
+    }
+  ]
+}

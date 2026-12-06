@@ -1,0 +1,185 @@
+{
+  "slug": "red-btc-guerra-de-los-bloques",
+  "titulo": "La guerra de los bloques",
+  "nivel": "Redes",
+  "descripcion": "¿Bloques más grandes o más chicos? Dos visiones, años de pelea y en 2017 la red se partió en dos. Así se decide en una red sin dueño.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: Bitcoin Cash.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La guerra de los bloques ⚔️ Cuando Bitcoin se partió en dos | Cripto desde cero",
+    "descripcion": "⚔️ LA GUERRA DE LOS BLOQUES\n\n¿Quién decide en una red sin dueño? Entre 2015 y 2017 Bitcoin lo descubrió peleando.\n\n📚 EN ESTE VIDEO\n1️⃣ Qué es el tamaño del bloque\n2️⃣ Las dos visiones\n3️⃣ Agosto de 2017: nace Bitcoin Cash\n4️⃣ Quién tiene la última palabra\n\n💡 LA IDEA CLAVE\nSi no hay acuerdo, cada grupo puede seguir su camino. Lo que nadie puede hacer es obligar al resto.\n\n📖 GLOSARIO\n• Bloque: la página donde se anotan las transacciones.\n• Nodo: una computadora que guarda la cadena y controla las reglas.\n• Bifurcación: cuando una red se parte en dos versiones.\n\n⚠️ OJO CON\nQue dos monedas tengan nombres parecidos no significa que sean la misma. Antes de enviar, fijate cuál es y en qué red.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #BitcoinCash #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "guerra de los bloques",
+      "bitcoin cash",
+      "tamaño de bloque",
+      "segwit",
+      "bifurcación",
+      "historia de bitcoin",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La guerra de",
+        "los bloques"
+      ],
+      "sub": "Bitcoin, 2015 a 2017",
+      "icono": "bloques",
+      "orbita": [
+        "bloque",
+        "grupo",
+        "balanza",
+        "bitcoin"
+      ],
+      "vo": "En Bitcoin no hay un jefe. Entonces, cuando hubo una pelea grande por las reglas, ¿quién decidió?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL PROBLEMA",
+      "head": [
+        "Poco lugar",
+        "por bloque"
+      ],
+      "icono": "bloque",
+      "etiquetas": [
+        {
+          "text": "Entran pocas operaciones",
+          "cue": "pocas"
+        },
+        {
+          "text": "Suben las comisiones",
+          "cue": "comisiones"
+        }
+      ],
+      "vo": "Cada bloque tiene un tamaño máximo. Con más gente usándolo, entraban pocas y subían las comisiones."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "visiones"
+      ],
+      "a": {
+        "titulo": "Más grandes",
+        "icono": "bloques",
+        "items": [
+          {
+            "text": "Más operaciones",
+            "cue": "operaciones"
+          },
+          {
+            "text": "Pagos baratos",
+            "cue": "costo"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Chicos",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Cualquiera controla",
+            "cue": "cualquiera"
+          },
+          {
+            "text": "Escalar por capas",
+            "cue": "capas"
+          }
+        ]
+      },
+      "vo": "Un bando quería más lugar: más operaciones y menos costo. El otro, bloques chicos que cualquiera controle, y sumar capas."
+    },
+    {
+      "kind": "claves",
+      "badge": "AÑOS DE PELEA",
+      "head": [
+        "Nadie podía",
+        "imponerse"
+      ],
+      "items": [
+        {
+          "text": "**Programadores:** proponen",
+          "cue": "Programadores"
+        },
+        {
+          "text": "**Mineros:** arman bloques",
+          "cue": "mineros"
+        },
+        {
+          "text": "**Nodos:** eligen qué aceptar",
+          "cue": "nodos"
+        }
+      ],
+      "vo": "Fueron años de pelea. Los programadores proponen, los mineros arman bloques y los nodos eligen qué aceptar."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Agosto",
+        "de 2017"
+      ],
+      "nodos": [
+        {
+          "icono": "cadena",
+          "label": "Una sola cadena",
+          "cue": "cadena"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Se separa Bitcoin Cash",
+          "cue": "Cash"
+        },
+        {
+          "icono": "bitcoin",
+          "label": "Bitcoin sigue su camino",
+          "cue": "resto"
+        }
+      ],
+      "vo": "En agosto de 2017 la cadena se partió. Un grupo se fue con Bitcoin Cash y el resto siguió con Bitcoin."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Dos monedas",
+        "distintas"
+      ],
+      "titulo": "Se parecen en el nombre",
+      "items": [
+        {
+          "text": "Bitcoin y Bitcoin Cash",
+          "cue": "Cash"
+        },
+        {
+          "text": "Direcciones que confunden",
+          "cue": "dirección"
+        }
+      ],
+      "consejo": "Antes de enviar, **fijate qué moneda es**.",
+      "vo": "Ojo: Bitcoin y Bitcoin Cash son monedas distintas. Antes de enviar, fijate bien qué moneda es y a qué dirección va."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "La pelea fue por el espacio",
+        "Hubo dos caminos",
+        "Nadie pudo imponerse"
+      ],
+      "proximo": "Bitcoin: la historia completa y cómo funciona (video completo)",
+      "vo": "Así se decide sin jefes: cada uno elige su camino. La historia completa está en el video largo de Bitcoin."
+    }
+  ]
+}

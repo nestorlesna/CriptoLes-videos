@@ -1,0 +1,37 @@
+TÍTULO
+184 mil millones de bitcoins de la nada 🐞 El error de 2010 | Cripto desde cero
+
+DESCRIPCIÓN
+🐞 EL DÍA QUE APARECIERON 184 MIL MILLONES DE BITCOINS
+
+El máximo es de 21 millones. Un día de 2010, una falla creó miles de veces esa cantidad.
+
+📚 EN ESTE VIDEO
+1️⃣ El límite de 21 millones
+2️⃣ La falla del 15 de agosto de 2010
+3️⃣ La corrección
+4️⃣ Quién hace cumplir las reglas
+
+💡 LA IDEA CLAVE
+Las reglas están escritas en un programa, pero valen porque la gente que corre nodos elige hacerlas cumplir.
+
+📖 GLOSARIO
+• Nodo: una computadora que guarda la cadena y controla las reglas.
+• Falla de desborde: un número tan grande que el programa lo calcula mal.
+
+⚠️ OJO CON
+Ningún programa está libre de errores. Desconfiá de quien te diga que algo es imposible de romper.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Bitcoin: la historia completa y cómo funciona (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Bitcoin #Blockchain #Historia #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+error de bitcoin 2010, 184 mil millones de bitcoins, bug de bitcoin, 21 millones, historia de bitcoin, nodos, bitcoin en español, cripto desde cero, las grandes redes

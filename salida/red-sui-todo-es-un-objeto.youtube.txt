@@ -1,0 +1,36 @@
+TÍTULO
+Todo es un objeto: la idea central de Sui | Cripto desde cero
+
+DESCRIPCIÓN
+TODO ES UN OBJETO
+
+Sui no guarda un saldo global: cada moneda, entrada o personaje es un objeto con dueño y versión.
+
+EN ESTE VIDEO
+1. Una ficha, no un saldo
+2. Dueño, ID y versión
+3. Por qué permite paralelismo
+
+LA IDEA CLAVE
+Cada activo existe por separado y se mueve de dueño en dueño.
+
+GLOSARIO
+- Objeto: la unidad básica de datos en Sui.
+- Versión: el número que cambia cada vez que el objeto se modifica.
+
+OJO CON
+El modelo es más difícil de programar que una simple cuenta con saldo.
+
+SERIE LAS GRANDES REDES · Video completo: Sui: todo es un objeto (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Sui #SUI #Objetos #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+sui objetos, qué es sui, modelo de objetos sui, sui explicado, blockchain sui, move sui, criptomonedas en español, cripto desde cero, las grandes redes

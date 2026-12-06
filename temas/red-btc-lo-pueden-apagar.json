@@ -1,0 +1,176 @@
+{
+  "slug": "red-btc-lo-pueden-apagar",
+  "titulo": "¿Un gobierno puede apagar Bitcoin?",
+  "nivel": "Redes",
+  "descripcion": "En 2021 China prohibió la minería y la red siguió. Qué puede hacer un gobierno y qué no.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Pueden apagar Bitcoin? 🔌 Lo que pasó en China en 2021 | Cripto desde cero",
+    "descripcion": "🔌 ¿UN GOBIERNO PUEDE APAGAR BITCOIN?\n\nEn 2021 hubo una prueba de fuego real.\n\n📚 EN ESTE VIDEO\n1️⃣ La prohibición en China\n2️⃣ Qué le pasó a la red\n3️⃣ Qué puede un gobierno\n4️⃣ Qué no puede\n\n💡 LA IDEA CLAVE\nUna red repartida es difícil de apagar, pero un gobierno sí puede complicar mucho su uso.\n\n📖 GLOSARIO\n• Potencia de minado: cuánto cómputo trabaja para la red.\n• Dificultad: se ajusta sola para mantener el ritmo.\n\n⚠️ OJO CON\nAntes de usar cripto, fijate qué permite y qué exige la ley de tu país.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #Regulacion #China #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "apagar bitcoin",
+      "prohibición de china 2021",
+      "gobiernos y bitcoin",
+      "regulación cripto",
+      "descentralización",
+      "minería en china",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Se puede",
+        "apagar?"
+      ],
+      "sub": "La prueba de 2021",
+      "icono": "mundo",
+      "orbita": [
+        "bitcoin",
+        "edificio",
+        "candado",
+        "red"
+      ],
+      "vo": "En 2021 China, donde estaba gran parte de la minería, la prohibió. ¿Se apagó Bitcoin?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL GOLPE",
+      "head": [
+        "Cerca de la",
+        "mitad"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Cayó la potencia",
+          "cue": "potencia"
+        },
+        {
+          "text": "En semanas",
+          "cue": "semanas"
+        }
+      ],
+      "vo": "En unas semanas se perdió cerca de la mitad de la potencia de minado. Fue un golpe enorme."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Qué pasó",
+        "después"
+      ],
+      "nodos": [
+        {
+          "icono": "reloj",
+          "label": "Bloques más lentos",
+          "cue": "lentos"
+        },
+        {
+          "icono": "balanza",
+          "label": "La dificultad se ajusta",
+          "cue": "dificultad"
+        },
+        {
+          "icono": "mundo",
+          "label": "Máquinas se mudan",
+          "cue": "países"
+        }
+      ],
+      "vo": "Hubo bloques más lentos, la dificultad se ajustó sola y las máquinas se mudaron a otros países."
+    },
+    {
+      "kind": "claves",
+      "badge": "UN GOBIERNO PUEDE",
+      "head": [
+        "Esto sí"
+      ],
+      "items": [
+        {
+          "text": "Regular **casas de cambio**",
+          "cue": "cambio"
+        },
+        {
+          "text": "Prohibir **la minería**",
+          "cue": "minería"
+        },
+        {
+          "text": "Cobrar **impuestos**",
+          "cue": "impuestos"
+        }
+      ],
+      "vo": "Un gobierno puede regular las casas de cambio, prohibir la minería y exigir impuestos."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Apagar o",
+        "complicar"
+      ],
+      "a": {
+        "titulo": "Apagar",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Muy difícil",
+            "cue": "difícil"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Complicar",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Sí puede",
+            "cue": "puede"
+          }
+        ]
+      },
+      "vo": "Apagar algo repartido por el mundo es muy difícil. Complicar su uso cotidiano sí se puede."
+    },
+    {
+      "kind": "concepto",
+      "badge": "OJO",
+      "head": [
+        "No es",
+        "invencible"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Varias potencias juntas",
+          "cue": "potencias"
+        },
+        {
+          "text": "Pegaría fuerte",
+          "cue": "fuerte"
+        }
+      ],
+      "vo": "No es invencible: varias potencias actuando juntas le pegarían muy fuerte al uso diario."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "La red siguió",
+        "Se puede regular",
+        "No es invencible"
+      ],
+      "proximo": "Bitcoin: la historia completa y cómo funciona (video completo)",
+      "vo": "Resistente no es lo mismo que intocable. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "slug": "red-sui-congelar-un-robo",
+  "titulo": "Cuando los validadores congelan un robo",
+  "nivel": "Redes",
+  "descripcion": "En 2025, los validadores de Sui congelaron 162 millones de dólares de un robo. ¿Protección o falta de descentralización?",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sui.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cuando los validadores congelan un robo: el dilema de Sui | Cripto desde cero",
+    "descripcion": "CUANDO LOS VALIDADORES CONGELAN UN ROBO\n\nEn 2025, los validadores de Sui congelaron 162 millones de dólares de un robo. ¿Protección o falta de descentralización?\n\nEN ESTE VIDEO\n1. El ataque a Cetus\n2. La votación y el multisig\n3. Las dos lecturas del rescate\n\nLA IDEA CLAVE\nUna red que puede proteger a los usuarios también puede intervenir sus fondos.\n\nGLOSARIO\n- Cetus: el exchange descentralizado atacado en mayo de 2025.\n- Multisig: una billetera que necesita varias firmas para mover fondos.\n\nOJO CON\nEl rescate fue transparente, pero creó un precedente sobre el poder de los validadores.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sui #Cetus #SUI #Descentralización #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cetus hack",
+      "sui congeló fondos",
+      "sui validadores",
+      "cetus sui",
+      "descentralización sui",
+      "sui 2025",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Congelar",
+        "un robo"
+      ],
+      "sub": "El dilema de Sui",
+      "icono": "alerta",
+      "orbita": [
+        "alerta",
+        "candado",
+        "grupo",
+        "balanza"
+      ],
+      "vo": "En 2025, los validadores de Sui congelaron ciento sesenta y dos millones de dólares de un robo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "pasó"
+      ],
+      "sub": "Cetus, mayo 2025",
+      "icono": "alerta",
+      "orbita": [
+        "alerta",
+        "computadora",
+        "moneda",
+        "reloj"
+      ],
+      "vo": "Un fallo en Cetus permitió robar doscientos veintitrés millones. La red frenó parte del dinero."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como",
+        "un embargo"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "candado",
+        "label": "Cuenta congelada",
+        "cue": "congelar una cuenta"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "balanza",
+        "label": "Alguien decide",
+        "cue": "alguien tiene que decidir"
+      },
+      "nota": {
+        "text": "¿Con qué reglas?",
+        "cue": "con qué reglas"
+      },
+      "vo": "Es como congelar una cuenta bancaria: alguien tiene que decidir quién puede mover el dinero y con qué reglas."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Los",
+        "pasos"
+      ],
+      "nodos": [
+        {
+          "icono": "alerta",
+          "label": "Robo",
+          "cue": "robo"
+        },
+        {
+          "icono": "candado",
+          "label": "Congelan",
+          "cue": "congelamiento"
+        },
+        {
+          "icono": "grupo",
+          "label": "Votan",
+          "cue": "votación"
+        },
+        {
+          "icono": "check",
+          "label": "Devolución",
+          "cue": "devolución"
+        }
+      ],
+      "vo": "Robo, congelamiento, votación y devolución. El noventa coma nueve por ciento del stake aprobó mover los fondos."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "lecturas"
+      ],
+      "a": {
+        "titulo": "Protección",
+        "icono": "escudo",
+        "items": [
+          {
+            "text": "Usuarios recuperan",
+            "cue": "recuperaron"
+          },
+          {
+            "text": "Respuesta rápida",
+            "cue": "rápido"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Riesgo",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Validadores intervienen",
+            "cue": "intervinieron"
+          },
+          {
+            "text": "Precedente abierto",
+            "cue": "precedente"
+          }
+        ]
+      },
+      "vo": "A favor: usuarios recuperaron dinero, rápido. En contra: validadores intervinieron y queda un precedente."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El dilema",
+      "items": [
+        {
+          "text": "Proteger a los usuarios",
+          "cue": "proteger"
+        },
+        {
+          "text": "No tocar nada nunca",
+          "cue": "no tocar"
+        },
+        {
+          "text": "Elegir es el problema",
+          "cue": "elegir"
+        }
+      ],
+      "consejo": "Una red que puede congelar también puede decidir por vos.",
+      "vo": "Proteger a los usuarios o no tocar nada nunca. Elegir es el problema: una red que congela también decide por vos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Cetus fue atacado",
+          "cue": "atacado"
+        },
+        {
+          "text": "162 M congelados",
+          "cue": "congelados"
+        },
+        {
+          "text": "El debate sigue",
+          "cue": "debate"
+        }
+      ],
+      "proximo": "Sui: todo es un objeto (video completo)",
+      "vo": "Cetus fue atacado, 162 millones quedaron congelados y el debate sigue. Mirá el video completo."
+    }
+  ]
+}

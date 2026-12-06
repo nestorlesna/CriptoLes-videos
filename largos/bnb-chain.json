@@ -1,0 +1,1004 @@
+{
+  "slug": "bnb-chain",
+  "titulo": "BNB Chain: comodidad o control",
+  "red": "BNB Chain",
+  "color": "#F3BA2F",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Tron: la ruta del dólar digital",
+  "miniatura": {
+    "ticker": "BNB",
+    "titulo": [
+      "BNB Chain",
+      "**comodidad**",
+      "**o control**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "BNB Chain explicado: la red cómoda que ya se detuvo una vez | Cripto desde cero",
+    "descripcion": "BNB CHAIN — De ficha de descuento a una de las redes más usadas: qué es, cómo funciona y en quién confiás cuando la usás.\n\nSexta entrega de la serie sobre las grandes redes. Con ejemplos cotidianos: el token que nació para pagar menos comisiones, la cadena compatible con Ethereum, los cuarenta y cinco validadores, el robo al puente de 2022, la quema de monedas y los problemas legales de su fundador.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Prueba de autoridad con participación: un sistema donde pocos validadores, elegidos por lo que tienen apostado, producen los bloques por turnos.\n• Puente: el mecanismo para pasar fondos de una red a otra.\n• Quema: destruir monedas a propósito para reducir la oferta.\n• Stablecoin: una moneda que promete valer siempre lo mismo, por ejemplo un dólar.\n• EVM: la máquina virtual de Ethereum, que permite usar los mismos programas en otras redes.\n\nOJO CON\nAntes de enviar, revisá la red y el estándar del token. Ningún canje necesita tu frase semilla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#BNBChain #BNB #Binance #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "bnb chain",
+      "qué es bnb",
+      "bnb chain explicado",
+      "binance smart chain",
+      "bsc",
+      "prueba de autoridad con participación",
+      "validadores bnb",
+      "quema de bnb",
+      "hack bnb 2022",
+      "criptomonedas en español",
+      "cripto desde cero"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 6",
+        "titulo": [
+          "BNB Chain",
+          "**comodidad o control**"
+        ],
+        "sub": "La red que nació como un accesorio",
+        "ticker": "BNB",
+        "vo": "En el video anterior vimos Solana, la red que apostó todo a la velocidad. Hoy toca una red que nació como un accesorio de una casa de cambio y terminó siendo una de las blockchains más usadas del mundo. Se llama BNB Chain. Su historia es la historia de la comodidad: hacer las cosas rápido, barato y sin pensarlo demasiado. Y también es la historia de lo que esa comodidad cuesta. Porque cuando algo es muy cómodo, conviene preguntarse quién lo hace posible, y qué pasaría si esa persona, o esa empresa, decidiera parar."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Cómo un token de descuento se volvió una red?",
+              "cue": "un token de descuento"
+            },
+            {
+              "text": "¿Por qué tiene tan pocos validadores?",
+              "cue": "tan pocos validadores"
+            },
+            {
+              "text": "¿Quién puede detenerla, y por qué pudo hacerlo?",
+              "cue": "quién puede detenerla"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. La primera: cómo un token de descuento terminó siendo la moneda de una blockchain entera. La segunda: por qué tiene tan pocos validadores comparada con Ethereum, y qué se gana y qué se pierde con eso. Y la tercera, la más importante: quién puede detenerla. Porque esta red ya se detuvo una vez, y no fue un apagón accidental. Como siempre, no hablamos de precios ni te decimos qué comprar."
+        }
+      ]
+    },
+    {
+      "titulo": "De ficha de descuento a red",
+      "sub": "El origen: pagar menos en la casa de cambio",
+      "icono": "semilla",
+      "vo": "Capítulo dos. El origen, cuando BNB era apenas una ficha para pagar menos comisiones.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De token a red",
+          "eventos": [
+            {
+              "fecha": "2017",
+              "titulo": "Nace BNB",
+              "detalle": "Token sobre Ethereum",
+              "cue": "en 2017"
+            },
+            {
+              "fecha": "2019",
+              "titulo": "Binance Chain",
+              "detalle": "Su propia cadena",
+              "cue": "en 2019"
+            },
+            {
+              "fecha": "2020",
+              "titulo": "Binance Smart Chain",
+              "detalle": "Compatible con Ethereum",
+              "cue": "en 2020"
+            },
+            {
+              "fecha": "2022",
+              "titulo": "BNB Chain",
+              "detalle": "Nombre nuevo, misma red",
+              "cue": "las dos se unificaron"
+            }
+          ],
+          "vo": "BNB nació en 2017, en plena fiebre de las ventas de tokens. Binance, la casa de cambio que lo creó, lo vendió como una ficha de utilidad: si pagabas las comisiones con BNB, te salían más baratas. Era un token común y corriente, emitido sobre Ethereum. Dos años después, en 2019, Binance lanzó su propia cadena, Binance Chain, pensada sobre todo para un exchange descentralizado. Y en 2020 llegó Binance Smart Chain, una cadena paralela compatible con Ethereum. En 2022 las dos se unificaron bajo un solo nombre: BNB Chain."
+        },
+        {
+          "kind": "dato",
+          "head": "La venta de 2017",
+          "datos": [
+            {
+              "valor": "200 M",
+              "etiqueta": "Monedas creadas",
+              "cue": "doscientos millones"
+            },
+            {
+              "valor": "100 M",
+              "etiqueta": "Vendidas al público",
+              "cue": "cien millones"
+            },
+            {
+              "valor": "15 M USD",
+              "etiqueta": "Recaudado",
+              "cue": "quince millones"
+            }
+          ],
+          "vo": "La venta de 2017 tuvo números simples. Se crearon doscientos millones de monedas y no se podían crear más. La mitad, cien millones, se vendió al público a quince centavos cada una. La operación recaudó unos quince millones de dólares. El resto quedó repartido entre el equipo fundador y los primeros inversores. Con ese dinero se armó la casa de cambio, que en menos de un año ya era una de las más grandes del mundo."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué cambió en cada paso",
+          "icono": "intercambio",
+          "items": [
+            {
+              "text": "2017: un descuento",
+              "detalle": "Servía dentro de Binance",
+              "cue": "un descuento"
+            },
+            {
+              "text": "2019: una cadena propia",
+              "detalle": "Para su exchange descentralizado",
+              "cue": "una cadena propia"
+            },
+            {
+              "text": "2020: contratos inteligentes",
+              "detalle": "Copiando las herramientas de Ethereum",
+              "cue": "contratos inteligentes"
+            },
+            {
+              "text": "2022: una sola marca",
+              "detalle": "BNB Chain",
+              "cue": "una sola marca"
+            }
+          ],
+          "vo": "Fijate el patrón. Primero fue un descuento. Después, una cadena propia. Después, contratos inteligentes iguales a los de Ethereum. Y por último, una sola marca para todo. En cada paso, la red se parecía un poco más a Ethereum y un poco menos a la casa de cambio que la había creado. Pero esa conexión nunca desapareció del todo, y eso va a ser clave para entender lo que viene."
+        },
+        {
+          "kind": "analogia",
+          "head": "La tarjeta de fidelidad",
+          "a": {
+            "icono": "etiqueta",
+            "label": "Ficha de descuento",
+            "cue": "la tarjeta de fidelidad",
+            "detalle": "Sirve en un solo lugar"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "mundo",
+            "label": "Red abierta",
+            "cue": "una tarjeta de ciudad",
+            "detalle": "Sirve en miles de lugares"
+          },
+          "vo": "Pensalo como la tarjeta de fidelidad de un supermercado. Al principio solo servía para pagar menos en esa cadena de supermercados. Nadie la usaba en otro lado. Después, esa misma tarjeta empezó a servir para pagar el estacionamiento, el cine, la farmacia. Se volvió una tarjeta de ciudad. El problema es que la empresa del supermercado siguió siendo la que emitía la tarjeta, la que decidía las reglas y la que podía cancelarla. BNB hizo ese recorrido: de ficha interna a moneda de una red abierta, sin cortar del todo el cordón.",
+          "nota": {
+            "text": "El cordón con la empresa **siguió ahí**.",
+            "cue": "sin cortar del todo"
+          }
+        }
+      ]
+    },
+    {
+      "titulo": "Copiar Ethereum, cambiar el consenso",
+      "sub": "La misma herramienta, otra forma de decidir",
+      "icono": "computadora",
+      "vo": "Capítulo tres. La parte que más importa: qué copió de Ethereum y qué cambió.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Misma herramienta, otra decisión",
+          "cols": [
+            {
+              "titulo": "Ethereum",
+              "icono": "cadena",
+              "items": [
+                {
+                  "text": "Validador con depósito fijo",
+                  "cue": "cantidad fija"
+                },
+                {
+                  "text": "Cientos de miles de validadores",
+                  "cue": "cientos de miles"
+                },
+                {
+                  "text": "Entrada con cola",
+                  "cue": "una cola"
+                }
+              ]
+            },
+            {
+              "titulo": "BNB Chain",
+              "icono": "computadora",
+              "items": [
+                {
+                  "text": "Cuarenta y cinco por día",
+                  "cue": "cuarenta y cinco"
+                },
+                {
+                  "text": "Comité de veintiuno",
+                  "cue": "comité de veintiuno"
+                },
+                {
+                  "text": "Bloques rápidos y baratos",
+                  "cue": "bloques más rápidos"
+                }
+              ]
+            }
+          ],
+          "vo": "Las dos redes usan la misma máquina virtual, así que un programa escrito para Ethereum se puede copiar casi tal cual. Ahí se termina el parecido. En Ethereum, para ser validador hay que depositar una cantidad fija de monedas y entrar a una cola; con el tiempo, la red llegó a tener cientos de miles de validadores. En BNB Chain, la elección es distinta: cada día se eligen cuarenta y cinco validadores según cuánto tiene apostado cada uno, y de ese grupo sale un comité de veintiuno que produce los bloques. Menos gente decidiendo significa bloques más rápidos y comisiones más bajas. También significa que hace falta menos para ponerse de acuerdo y frenar la red."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cómo se elige un validador",
+          "nodos": [
+            {
+              "icono": "moneda",
+              "label": "Apostás BNB",
+              "detalle": "A un validador",
+              "cue": "apostás BNB"
+            },
+            {
+              "icono": "grafico",
+              "label": "Ranking diario",
+              "detalle": "Los 45 con más stake",
+              "cue": "hay un ranking"
+            },
+            {
+              "icono": "grupo",
+              "label": "Comité de 21",
+              "detalle": "18 fijos y 3 rotativos",
+              "cue": "dieciocho del gabinete"
+            },
+            {
+              "icono": "bloque",
+              "label": "Producen bloques",
+              "detalle": "Por turnos",
+              "cue": "producen los bloques"
+            }
+          ],
+          "vo": "El mecanismo se llama prueba de autoridad con participación. Suena complicado, pero es simple. Vos apostás BNB a un validador. Cada día, la red ordena a todos los validadores por la cantidad de BNB apostado y se queda con los cuarenta y cinco primeros. A los veintiuno con más respaldo los llama gabinete, y a los otros veinticuatro, candidatos. En cada ronda se eligen dieciocho del gabinete y tres de los candidatos. Esos veintiuno producen los bloques por turnos. No hay una lotería como en Bitcoin ni una cola de entrada como en Ethereum: hay un ranking y una elección diaria."
+        },
+        {
+          "kind": "red",
+          "head": "Una red chica",
+          "nodos": 22,
+          "semilla": 11,
+          "aparece": {
+            "cue": "Si dibujás los validadores"
+          },
+          "notas": [
+            {
+              "text": "Un grupo chico e identificable",
+              "cue": "un grupo chico"
+            },
+            {
+              "text": "Se coordinan rápido",
+              "cue": "se coordinan rápido"
+            },
+            {
+              "text": "Unos pocos pueden cambiar el rumbo",
+              "cue": "cambiar el rumbo"
+            }
+          ],
+          "vo": "Si dibujás los validadores de BNB Chain, no ves una nube enorme y anónima. Ves un grupo chico, identificable, que se conoce. Eso tiene ventajas claras: se coordinan rápido, actualizan rápido y pueden reaccionar juntos ante un problema. Y tiene un costo igual de claro: si unos pocos se ponen de acuerdo, pueden cambiar el rumbo de la red. No hace falta imaginarlo. Ya pasó."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que estás confiando",
+          "items": [
+            {
+              "text": "Que no censuren tus transacciones",
+              "cue": "censurar tus transacciones"
+            },
+            {
+              "text": "Que la empresa no elija la lista",
+              "cue": "quién entra a la lista"
+            },
+            {
+              "text": "Que las reglas no cambien solas",
+              "cue": "cambiar las reglas"
+            }
+          ],
+          "consejo": "No es que sea insegura: es que confiás en menos personas.",
+          "vo": "Cuando usás BNB Chain, estás confiando en que ese grupo chico no se va a coordinar para censurar tus transacciones, en que la empresa que creó la red no tiene una influencia desproporcionada sobre quién entra a la lista, y en que las actualizaciones que bajan del equipo no van a cambiar las reglas a mitad de camino. No quiere decir que la red sea insegura. Quiere decir que estás confiando en menos personas que en Ethereum, y que esas personas están más cerca de la empresa que la creó."
+        }
+      ]
+    },
+    {
+      "titulo": "El día que frenaron la red",
+      "sub": "Octubre de 2022: la prueba de fuego",
+      "icono": "alerta",
+      "vo": "Capítulo cuatro. La historia que mejor explica esta red: el día que la detuvieron a propósito.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "El robo y la pausa",
+          "eventos": [
+            {
+              "fecha": "6 oct 2022",
+              "titulo": "Robo al puente",
+              "detalle": "Dos millones de BNB",
+              "cue": "dos millones"
+            },
+            {
+              "fecha": "6 oct 2022",
+              "titulo": "Freno total",
+              "detalle": "La cadena se detuvo",
+              "cue": "La cadena se frenó"
+            },
+            {
+              "fecha": "7 oct 2022",
+              "titulo": "Reanudación",
+              "detalle": "Tras horas de coordinación",
+              "cue": "ocho horas"
+            }
+          ],
+          "vo": "El 6 de octubre de 2022, alguien encontró una falla en el puente que conectaba la cadena vieja con la nueva. Con esa falla, logró retirar dos millones de BNB, una fortuna enorme en ese momento. Lo que pasó después es lo interesante. Los responsables de la red no miraron desde afuera: contactaron a los validadores uno por uno y les pidieron que detuvieran la producción de bloques. La cadena se frenó. Quedó congelada durante unas ocho horas, hasta que acordaron cómo seguir."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cómo se frena una red",
+          "nodos": [
+            {
+              "icono": "llave",
+              "label": "Falla en el puente",
+              "detalle": "Se retiran fondos falsos",
+              "cue": "una falla"
+            },
+            {
+              "icono": "alerta",
+              "label": "Alerta al equipo",
+              "detalle": "Los fondos salen",
+              "cue": "una alerta"
+            },
+            {
+              "icono": "celular",
+              "label": "Llamada a validadores",
+              "detalle": "Uno por uno",
+              "cue": "ronda de llamadas"
+            },
+            {
+              "icono": "cruz",
+              "label": "Cadena detenida",
+              "detalle": "Sin bloques nuevos",
+              "cue": "convencer de parar"
+            }
+          ],
+          "vo": "Pensá en el mecanismo. No hubo un botón mágico ni un apagón automático. Hubo una falla, una alerta, y después una ronda de llamadas. Los validadores eran pocos y estaban identificados, así que se los pudo contactar y convencer de parar. En una red con cientos de miles de validadores anónimos, esa coordinación sería casi imposible. En BNB Chain, fue cuestión de horas. La misma característica que la hace rápida y barata es la que permitió frenarla."
+        },
+        {
+          "kind": "red",
+          "head": "La red que se apaga",
+          "nodos": 22,
+          "semilla": 19,
+          "aparece": {
+            "cue": "Ese día la red"
+          },
+          "caida": {
+            "nodos": [0, 2, 3, 5, 6, 8, 9, 11, 12, 14, 15, 17, 18, 20],
+            "cue": "pueden apagar la luz"
+          },
+          "notas": [
+            {
+              "text": "Veintiséis validadores activos",
+              "cue": "veintiséis validadores"
+            },
+            {
+              "text": "La pausa fue coordinada",
+              "cue": "fue coordinada"
+            },
+            {
+              "text": "La mayoría de los fondos quedó bajo control",
+              "cue": "bajo control"
+            }
+          ],
+          "vo": "Ese día la red tenía veintiséis validadores activos, de cuarenta y cuatro en total. Con contactar a una parte alcanzaba para dejar de producir bloques. La pausa fue coordinada por el equipo y aceptada por los validadores. No fue un ataque: fue una decisión. La mayoría de los fondos robados quedó bajo control, y la red volvió a funcionar. Pero quedó una lección difícil de ignorar: en BNB Chain, unos pocos pueden apagar la luz."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Qué enseña",
+          "items": [
+            {
+              "text": "Pausar para evitar un robo",
+              "cue": "para evitar un robo"
+            },
+            {
+              "text": "Pausar por otros motivos",
+              "cue": "por otros motivos"
+            },
+            {
+              "text": "Concentrar la confianza",
+              "cue": "la confianza se concentra"
+            }
+          ],
+          "consejo": "Una red que se puede pausar también se puede censurar.",
+          "vo": "Sacá la conclusión vos. Una red que puede pausarse para evitar un robo es también una red que puede pausarse por otros motivos. La velocidad se compra con coordinación, la coordinación se compra con confianza, y la confianza se concentra en pocas manos. Eso no la vuelve buena ni mala: la vuelve distinta. Y si vas a usarla, conviene saber en qué lado de esa balanza estás parado."
+        }
+      ]
+    },
+    {
+      "titulo": "La quema",
+      "sub": "Menos monedas, a propósito",
+      "icono": "moneda",
+      "vo": "Capítulo cinco. Una rareza de esta red: cada tanto, destruyen monedas a propósito.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "La oferta de BNB",
+          "datos": [
+            {
+              "valor": "200 M",
+              "etiqueta": "Oferta inicial en 2017",
+              "cue": "doscientos millones"
+            },
+            {
+              "valor": "100 M",
+              "etiqueta": "Meta final de la quema",
+              "cue": "a la mitad"
+            },
+            {
+              "valor": "131,5 M",
+              "etiqueta": "Oferta a fines de 2026",
+              "cue": "ciento treinta y un millones"
+            }
+          ],
+          "vo": "BNB nació con doscientos millones de monedas y un compromiso: reducir esa cifra a la mitad. La idea era simple: si la oferta baja y la demanda se mantiene, cada moneda vale más. Durante años, la casa de cambio usó parte de sus ganancias para comprar BNB y destruirlo. Con el tiempo, ese esquema cambió por una fórmula automática, que no depende de las ganancias de la empresa sino de la actividad de la red. A fines de 2026, después de treinta y siete quemas, quedaban unos ciento treinta y un millones de BNB."
+        },
+        {
+          "kind": "flujo",
+          "head": "Dos formas de quemar",
+          "nodos": [
+            {
+              "icono": "bloque",
+              "label": "Cada bloque",
+              "detalle": "10% de las comisiones",
+              "cue": "en cada bloque"
+            },
+            {
+              "icono": "reloj",
+              "label": "Cada trimestre",
+              "detalle": "Quema automática",
+              "cue": "es trimestral"
+            },
+            {
+              "icono": "candado",
+              "label": "Dirección muerta",
+              "detalle": "Nadie puede gastar",
+              "cue": "dirección especial"
+            },
+            {
+              "icono": "grafico",
+              "label": "Menos oferta",
+              "detalle": "Meta: cien millones",
+              "cue": "la oferta baja sola"
+            }
+          ],
+          "vo": "Hoy la quema tiene dos motores. El primero funciona en cada bloque: una parte de las comisiones que pagan los usuarios, hoy el diez por ciento, se destruye en el acto. El segundo es trimestral: una fórmula mira el precio promedio y la cantidad de bloques producidos, y calcula cuántos BNB quemar. Las monedas se mandan a una dirección especial, una especie de caja fuerte sin llave, de la que nadie puede sacarlas. Así, la oferta baja sola, bloque a bloque y trimestre a trimestre."
+        },
+        {
+          "kind": "barras",
+          "head": "La oferta en el tiempo",
+          "barras": [
+            {
+              "texto": "200 M",
+              "valor": 200,
+              "label": "2017",
+              "cue": "doscientos millones"
+            },
+            {
+              "texto": "131,5 M",
+              "valor": 131.5,
+              "label": "2026",
+              "actual": true,
+              "cue": "ciento treinta y uno"
+            },
+            {
+              "texto": "100 M",
+              "valor": 100,
+              "label": "Meta",
+              "futuro": true,
+              "cue": "cien millones"
+            }
+          ],
+          "nota": {
+            "text": "La quema se frena sola al llegar a **cien millones**.",
+            "cue": "se detiene"
+          },
+          "vo": "Mirá la trayectoria. Arrancó en doscientos millones. A fines de 2026 estaba en ciento treinta y uno y medio. La meta es cien millones, y cuando llegue, la quema trimestral se detiene. Ojo con una cosa: que la oferta baje no significa que el precio suba. La quema reduce la cantidad disponible, pero el precio depende de muchísimas otras cosas. Por eso en este canal no mezclamos quema con recomendación."
+        }
+      ]
+    },
+    {
+      "titulo": "La empresa y sus problemas legales",
+      "sub": "El fundador, la justicia y la red",
+      "icono": "banco",
+      "vo": "Capítulo seis. La parte incómoda: la empresa detrás de la red y sus choques con la justicia.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Los años difíciles",
+          "eventos": [
+            {
+              "fecha": "nov 2023",
+              "titulo": "Acuerdo con EE. UU.",
+              "detalle": "Multa histórica",
+              "cue": "noviembre de 2023"
+            },
+            {
+              "fecha": "abr 2024",
+              "titulo": "Condena del fundador",
+              "detalle": "Cuatro meses de prisión",
+              "cue": "cuatro meses"
+            },
+            {
+              "fecha": "oct 2025",
+              "titulo": "Indulto",
+              "detalle": "Perdón total",
+              "cue": "indulto total"
+            }
+          ],
+          "vo": "En noviembre de 2023, Binance cerró un acuerdo con las autoridades de Estados Unidos. La empresa aceptó pagar una multa histórica y su fundador, Changpeng Zhao, conocido como CZ, se declaró culpable de no haber aplicado los controles antilavado que correspondían. Dejó la dirección de la empresa. En abril de 2024 fue condenado a cuatro meses de prisión, que cumplió. Y en octubre de 2025 recibió un indulto total del presidente de Estados Unidos. El indulto borra la condena penal, pero no borra el acuerdo de la empresa ni las reglas que se aplican a la red."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Qué cambia y qué no",
+          "cols": [
+            {
+              "titulo": "El indulto",
+              "icono": "libro",
+              "items": [
+                {
+                  "text": "Borra la condena personal",
+                  "cue": "borra su condena"
+                },
+                {
+                  "text": "No borra el acuerdo de la empresa",
+                  "cue": "No borra el acuerdo"
+                },
+                {
+                  "text": "No la vuelve más descentralizada",
+                  "cue": "no la vuelve más descentralizada"
+                }
+              ]
+            },
+            {
+              "titulo": "La red",
+              "icono": "cadena",
+              "items": [
+                {
+                  "text": "Sigue funcionando",
+                  "cue": "sigue funcionando"
+                },
+                {
+                  "text": "Sigue procesando operaciones",
+                  "cue": "sigue procesando operaciones"
+                },
+                {
+                  "text": "Sigue ligada a Binance",
+                  "cue": "sigue ligada a la empresa"
+                }
+              ]
+            }
+          ],
+          "vo": "Separemos dos cosas. El indulto es sobre una persona: borra su condena. No borra el acuerdo que firmó la empresa, ni las obligaciones que ese acuerdo impone, ni el hecho de que la red nació y creció dentro de Binance. Para el usuario común, lo importante es esto: la red sigue funcionando, sigue procesando operaciones y sigue ligada a la empresa que la creó. Que el fundador haya sido indultado no la vuelve más descentralizada ni menos."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué importa",
+          "icono": "pregunta",
+          "items": [
+            {
+              "text": "Quién manda cuando hay un problema",
+              "cue": "alguien tiene que responder"
+            },
+            {
+              "text": "Quién puede cambiar las reglas",
+              "cue": "alguien tiene que firmar"
+            },
+            {
+              "text": "Quién está identificado",
+              "cue": "bastante identificado"
+            }
+          ],
+          "vo": "¿Por qué dedicarle un capítulo a esto en un video sobre tecnología? Porque una blockchain no flota en el aire. Detrás hay empresas, personas, abogados y decisiones. Cuando algo sale mal, alguien tiene que responder. Y cuando hay que cambiar una regla, alguien tiene que firmar. En BNB Chain, ese alguien está bastante identificado. En otras redes, está más repartido. Ninguna de las dos cosas es gratis."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Rápido, barato y con dos capas extra",
+      "icono": "computadora",
+      "vo": "Capítulo siete. El modo técnico, pero corto: qué hace que esta red sea tan rápida y tan barata.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "El camino de una operación",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Tu billetera",
+              "detalle": "Firma la operación",
+              "cue": "tu billetera la firma"
+            },
+            {
+              "icono": "computadora",
+              "label": "Validador de turno",
+              "detalle": "La incluye en un bloque",
+              "cue": "Un validador de turno"
+            },
+            {
+              "icono": "grupo",
+              "label": "Comité",
+              "detalle": "Confirma el bloque",
+              "cue": "se lo pasa al comité"
+            },
+            {
+              "icono": "check",
+              "label": "Finalidad",
+              "detalle": "En segundos",
+              "cue": "queda finalizada"
+            }
+          ],
+          "vo": "Cuando mandás una operación, tu billetera la firma y la manda a la red. Un validador de turno la toma, la mete en un bloque y se lo pasa al comité. El comité confirma el bloque, y en segundos la operación queda finalizada, es decir, ya no se puede deshacer. Comparado con Ethereum, que puede tardar minutos en dar esa seguridad, es otra velocidad. Esa velocidad es posible porque el comité es chico y se conoce."
+        },
+        {
+          "kind": "dato",
+          "head": "Los números de 2025",
+          "datos": [
+            {
+              "valor": "0,75 s",
+              "etiqueta": "Tiempo entre bloques",
+              "cue": "menos de un segundo"
+            },
+            {
+              "valor": "1,875 s",
+              "etiqueta": "Finalidad",
+              "cue": "dos segundos"
+            },
+            {
+              "valor": "0,01 USD",
+              "etiqueta": "Comisión típica",
+              "cue": "un centavo"
+            }
+          ],
+          "vo": "En 2025, la red hizo dos actualizaciones seguidas para bajar los tiempos. Primero redujo el tiempo entre bloques a un segundo y medio, y después a menos de un segundo. La finalidad, o sea el momento en que una operación ya es irreversible, quedó por debajo de los dos segundos. Y la comisión típica de una transferencia quedó en torno a un centavo de dólar. Son números que explican por qué tantas aplicaciones eligen esta red: para el usuario, usarla se siente casi gratis."
+        },
+        {
+          "kind": "capas",
+          "head": "El ecosistema",
+          "capas": [
+            {
+              "titulo": "BNB Smart Chain",
+              "detalle": "La red principal, donde vive casi todo",
+              "icono": "cadena",
+              "cue": "la red principal"
+            },
+            {
+              "titulo": "opBNB",
+              "detalle": "Una capa 2 para juegos y microtransacciones",
+              "icono": "nube",
+              "cue": "una capa dos"
+            },
+            {
+              "titulo": "BNB Greenfield",
+              "detalle": "Almacenamiento descentralizado",
+              "icono": "libro",
+              "cue": "servicio de almacenamiento"
+            }
+          ],
+          "vo": "Alrededor de la red principal crecieron dos piezas más. opBNB es una capa dos pensada para juegos y operaciones muy chicas, donde cada fracción de centavo cuenta. BNB Greenfield es un servicio de almacenamiento: guardar archivos, no solo transacciones. Y la red principal, BNB Smart Chain, es donde vive casi todo: los intercambios, los préstamos, las stablecoins y las aplicaciones de todos los días. Es un ecosistema, no una sola cadena."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que no te cuentan",
+          "items": [
+            {
+              "text": "Rápido no es descentralizado",
+              "cue": "no significa que sea descentralizada"
+            },
+            {
+              "text": "Barato no es seguro",
+              "cue": "no significa que sea segura"
+            },
+            {
+              "text": "Compatible no es igual",
+              "cue": "no significa que sea igual"
+            }
+          ],
+          "consejo": "Leé siempre qué validadores y qué puentes usa una red.",
+          "vo": "Cuidado con tres confusiones. Que una red sea rápida no significa que sea descentralizada. Que sea barata no significa que sea segura. Y que sea compatible con Ethereum no significa que sea igual de confiable. La compatibilidad te deja usar las mismas herramientas, pero las decisiones, los validadores y los riesgos son otros. Antes de mover fondos, mirá quién valida y por dónde pasás."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a encontrar en esta red.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Las principales",
+          "monedas": [
+            {
+              "ticker": "BNB",
+              "color": "#F3BA2F",
+              "nombre": "BNB",
+              "rol": "Paga comisiones y asegura la red",
+              "cue": "La moneda principal es BNB"
+            },
+            {
+              "ticker": "USDT",
+              "color": "#26A17B",
+              "nombre": "Tether",
+              "rol": "Dólar digital, la más usada",
+              "cue": "USDT, de Tether"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USD Coin",
+              "rol": "Dólar digital regulado",
+              "cue": "USDC, de Circle"
+            },
+            {
+              "ticker": "CAKE",
+              "color": "#D1884F",
+              "nombre": "PancakeSwap",
+              "rol": "El intercambio más conocido",
+              "cue": "CAKE, de PancakeSwap"
+            },
+            {
+              "ticker": "BTCB",
+              "color": "#F7931A",
+              "nombre": "Bitcoin envuelto",
+              "rol": "Bitcoin representado en la red",
+              "cue": "BTCB"
+            }
+          ],
+          "vo": "La moneda principal es BNB: paga las comisiones, se apuesta para asegurar la red y se usa como garantía. Después están las stablecoins. USDT, de Tether, es la más usada en esta red y en casi todas. USDC, de Circle, es la versión más regulada. Hay también monedas envueltas, como BTCB, que representan bitcoin dentro de la red, aunque no son bitcoin de verdad: dependen de quien las emite. Y en las aplicaciones, la más conocida es CAKE, de PancakeSwap, el intercambio descentralizado más grande de la cadena."
+        },
+        {
+          "kind": "ideas",
+          "head": "Cómo leer una moneda",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Quién la emite?",
+              "detalle": "Una empresa, un contrato o nadie",
+              "cue": "Quién la emite"
+            },
+            {
+              "text": "¿Dónde vive?",
+              "detalle": "En qué red y con qué puente",
+              "cue": "Dónde vive"
+            },
+            {
+              "text": "¿Qué la respalda?",
+              "detalle": "Un dólar, bitcoin o una promesa",
+              "cue": "qué la respalda"
+            }
+          ],
+          "vo": "Cuando veas una moneda en esta red, hacete tres preguntas. Quién la emite: puede ser una empresa, un contrato automático o nadie. Dónde vive: en qué red está y por qué puente llegó. Y qué la respalda: un dólar guardado, un bitcoin en custodia o simplemente una promesa. Las stablecoins, por ejemplo, prometen valer un dólar, pero no todas lo garantizan igual. Y las monedas envueltas prometen representar otra moneda, pero dependen de quien las custodia."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras clave",
+          "terminos": [
+            {
+              "termino": "BEP-20",
+              "definicion": "El estándar de tokens de esta red, parecido al ERC-20 de Ethereum.",
+              "cue": "BEP-20"
+            },
+            {
+              "termino": "Stablecoin",
+              "definicion": "Una moneda que promete valer siempre lo mismo, casi siempre un dólar.",
+              "cue": "Stablecoin"
+            },
+            {
+              "termino": "Moneda envuelta",
+              "definicion": "Una representación de otra moneda, respaldada por quien la emite.",
+              "cue": "moneda envuelta"
+            }
+          ],
+          "vo": "Tres palabras que vas a escuchar seguido. BEP-20 es el estándar de tokens de esta red, el equivalente al ERC-20 de Ethereum. Stablecoin es una moneda que promete valer siempre lo mismo, casi siempre un dólar. Y moneda envuelta es una representación de otra moneda dentro de esta red: no es la moneda original, sino una promesa respaldada por quien la emite. Con esas tres palabras ya podés leer casi cualquier ficha de token sin marearte."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "La balanza",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. La balanza: qué gana y qué pierde esta red.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Comisiones casi nulas",
+                  "cue": "comisiones son casi nulas"
+                },
+                {
+                  "text": "Muy rápida",
+                  "cue": "la red es rápida"
+                },
+                {
+                  "text": "Compatible con Ethereum",
+                  "cue": "compatible con las herramientas"
+                },
+                {
+                  "text": "Muchas aplicaciones",
+                  "cue": "muchísimas aplicaciones"
+                },
+                {
+                  "text": "Fácil de usar",
+                  "cue": "fácil de usar"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "Pocos validadores",
+                  "cue": "pocos validadores"
+                },
+                {
+                  "text": "Muy ligada a Binance",
+                  "cue": "muy ligada a Binance"
+                },
+                {
+                  "text": "Ya se detuvo una vez",
+                  "cue": "ya se detuvo una vez"
+                },
+                {
+                  "text": "Más fácil de censurar",
+                  "cue": "más fácil de censurar"
+                },
+                {
+                  "text": "Depende de puentes",
+                  "cue": "depende de puentes"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: las comisiones son casi nulas, la red es rápida, es compatible con las herramientas de Ethereum, tiene muchísimas aplicaciones y para el usuario es fácil de usar. En contra: tiene pocos validadores, está muy ligada a Binance, ya se detuvo una vez, es más fácil de censurar que otras redes y buena parte de su actividad depende de puentes. Ninguna de estas cosas es un defecto oculto: son el mismo diseño visto desde dos lados."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Cuándo tiene sentido",
+          "cols": [
+            {
+              "titulo": "Tiene sentido si...",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Movés montos chicos seguido",
+                  "cue": "montos chicos con frecuencia"
+                },
+                {
+                  "text": "Las apps solo están acá",
+                  "cue": "solo están acá"
+                },
+                {
+                  "text": "La comisión te importa",
+                  "cue": "la comisión te importa"
+                },
+                {
+                  "text": "Aceptás confiar en pocos",
+                  "cue": "confiando en pocos validadores"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces si...",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Movés montos grandes",
+                  "cue": "montos grandes"
+                },
+                {
+                  "text": "Necesitás resistir censura",
+                  "cue": "resistencia a la censura"
+                },
+                {
+                  "text": "No querés depender de una empresa",
+                  "cue": "depender de una empresa"
+                },
+                {
+                  "text": "Vas a usar un puente nuevo",
+                  "cue": "puente recién lanzado"
+                }
+              ]
+            }
+          ],
+          "vo": "Entonces, cuándo tiene sentido usarla. Si movés montos chicos con frecuencia, si las aplicaciones que te interesan solo están acá, si la comisión te importa mucho y si te sentís cómodo confiando en pocos validadores, es una opción razonable. Pensalo dos veces si movés montos grandes, si necesitás la máxima resistencia a la censura, si no querés depender de una empresa o si vas a usar un puente recién lanzado. Ahí la comodidad puede salir cara."
+        },
+        {
+          "kind": "ideas",
+          "head": "Cómo decidir",
+          "icono": "balanza",
+          "items": [
+            {
+              "text": "¿Cuánto movés y con qué frecuencia?",
+              "cue": "Cuánto movés"
+            },
+            {
+              "text": "¿Qué pasa si la red se detiene?",
+              "cue": "si la red se detiene"
+            },
+            {
+              "text": "¿Podés aceptar la dependencia?",
+              "cue": "aceptar la dependencia"
+            }
+          ],
+          "vo": "Para decidir, hacete tres preguntas. Cuánto movés y con qué frecuencia: no es lo mismo una propina que los ahorros de toda una vida. Qué pasa si la red se detiene justo cuando necesitás mover fondos: en 2022 estuvo ocho horas parada. Y si podés aceptar la dependencia de una empresa y de un grupo chico de validadores. Si las tres respuestas te dejan tranquilo, adelante. Si alguna te hace ruido, quizás otra red te convenga más."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Errores comunes",
+          "items": [
+            {
+              "text": "Mandar a la red equivocada",
+              "cue": "red equivocada"
+            },
+            {
+              "text": "Usar un puente sin revisar",
+              "cue": "puente sin revisar"
+            },
+            {
+              "text": "Confundir BEP-20 con ERC-20",
+              "cue": "estándar de tokens"
+            }
+          ],
+          "consejo": "Antes de firmar, revisá red, contrato y comisión.",
+          "vo": "Tres errores que se repiten. Primero, mandar fondos a la red equivocada: BNB Chain tiene su propia red, y una dirección parecida en otra cadena puede hacerte perder todo. Segundo, usar un puente sin revisar quién lo controla: los puentes son el punto más débil de cualquier ecosistema. Tercero, confundir el estándar de tokens de esta red con el de Ethereum: se parecen, pero no son lo mismo. Antes de firmar cualquier operación, revisá red, contrato y comisión."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Resumen",
+          "resumen": [
+            {
+              "text": "De ficha de descuento a red enorme",
+              "cue": "terminó siendo la moneda"
+            },
+            {
+              "text": "Copió Ethereum y cambió el consenso",
+              "cue": "cambió la forma de decidir"
+            },
+            {
+              "text": "Pocos validadores: rápido, pero frenable",
+              "cue": "permitió frenar la red"
+            },
+            {
+              "text": "La quema baja la oferta, no asegura el precio",
+              "cue": "no garantiza el precio"
+            },
+            {
+              "text": "La empresa sigue cerca",
+              "cue": "sigue cerca"
+            }
+          ],
+          "proximoCue": "En el próximo video vemos Tron",
+          "vo": "Repasemos. BNB nació como una ficha para pagar menos comisiones y terminó siendo la moneda de una red enorme. Copió las herramientas de Ethereum y cambió la forma de decidir: pocos validadores, elegidos por participación, que producen bloques rápido y barato. Esa misma característica permitió frenar la red en 2022, cuando un robo al puente obligó a coordinarlos uno por uno. La quema reduce la oferta, pero no garantiza el precio. Y la empresa que la creó sigue cerca, aunque su fundador haya recibido un indulto. En el próximo video vemos Tron: la red famosa por mover dólares digitales barato."
+        }
+      ]
+    }
+  ]
+}

@@ -8,17 +8,26 @@ videos sin volver a planificar. Cada red tiene un video largo horizontal (o dos)
   `temas/<clave>.json` y una fila en `temas/temas.csv`.
 - Estado de los largos: `CHECKLIST-LARGOS.md`. Estado de los Shorts: `CHECKLIST.md`.
 
-## Estado (2026-12-04)
+## Estado (2026-12-06)
 
 | Red | Largo | Estado |
 |---|---|---|
-| Bitcoin | `bitcoin-1-historia`, `bitcoin-2-tecnico` | ✅ Aprobados por el dueño, **subidos a mano y programados: 1/12 y 2/12 a las 12:00** (en `salida/largos/subidos/`) |
+| Bitcoin | `bitcoin-1-historia`, `bitcoin-2-tecnico` | ✅ Aprobados por el dueño, **subidos a mano y programados: 1/12 y 2/12 a las 12:00** (en `salida/largos/subidos/`). 3 Shorts **publicados el 5/12** |
 | Ethereum | `ethereum-1-historia`, `ethereum-2-tecnico` | ✅ En `salida/largos/subidos/`. 6 Shorts renderizados, **voz por revisar** |
 | Capas 2 | `capas2-ethereum` | Largo y 5 Shorts renderizados, **voz y contenido por revisar** |
 | Polygon | `polygon` | Largo y 3 Shorts renderizados, **voz y contenido por revisar** |
-| Solana en adelante | — | Planificado en este archivo, sin fichas todavía |
+| Solana | `solana-1-historia`, `solana-2-tecnico` | Fichas escritas y validadas (cues OK, ~15 min c/u). 5 Shorts escritos y validados. **Sin renderizar** |
+| BNB Chain | `bnb-chain` | Ficha escrita y validada (cues OK, 14:39, 41 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
+| Tron | `tron` | Ficha escrita y validada (cues OK, 13:52, 37 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
+| XRP Ledger | `xrp-ledger` | Ficha escrita y validada (cues OK, 12:29, 27 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
+| TON | `ton` | Ficha escrita y validada (cues OK, 11:58, 26 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
+| Cardano | `cardano` | Ficha escrita y validada (cues OK, 12:02, 27 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
+| Polkadot | `polkadot` | Ficha escrita y validada (cues OK, 11:56, 30 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
+| Avalanche | `avalanche` | Ficha escrita y validada (CUES OK, ICONOS OK, 11:58, 30 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
+| Sui | `sui` | Ficha escrita y validada (CUES OK, ICONOS OK, 12:15, 30 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
+| Hyperliquid | `hyperliquid` | Ficha escrita y validada (CUES OK, ICONOS OK, 11:48, 30 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
 
-Shorts de redes escritos: Ethereum (6), Capas 2 (5) y Polygon (3). Los 3 de Bitcoin siguen pendientes.
+Shorts de redes escritos: Bitcoin (17, de ellos 14 sin producir), Ethereum (6), Capas 2 (5), Polygon (3), Solana (5), BNB Chain (4), Tron (4), XRP Ledger (4), TON (4), Cardano (4), Polkadot (4), Avalanche (4), Sui (4) y Hyperliquid (4). Los 3 de Bitcoin se escribieron y renderizaron el 5/12.
 
 ## Orden de producción y por qué
 
@@ -137,6 +146,36 @@ Los largos están subidos. Ya hay muchos Shorts de Bitcoin; estos tres salen de 
 | `red-btc-guerra-de-los-bloques` | La guerra de los bloques | ¿Bloques más grandes o más chicos? Dos visiones, años de pelea y en 2017 la red se partió en dos. Nadie pudo imponerse: así se decide en una red sin dueño. | SegWit 24/8/2017 y la separación del 1/8/2017 (ya verificados) |
 | `red-btc-satoshi-desaparecio` | El creador que desapareció | En 2011 Satoshi deja un último mensaje y nunca más se supo de él. Por qué eso, raro como suena, le hizo bien a Bitcoin. | Últimos mensajes (dic 2010 / abr 2011) |
 | `red-btc-el-error-de-2010` | El día que aparecieron 184 mil millones de bitcoins | Una falla en el código creó monedas de la nada; en horas la comunidad corrigió el programa y la cadena volvió atrás. Las reglas las hace cumplir la gente que corre nodos. | Fecha 15/8/2010 y cifra |
+
+**Estado (2026-12-05):** publicados el 5/12 (en `salida/subidos/`). Datos verificados: falla del 15/8/2010
+(más de 184 mil millones, corregida en horas), último mensaje de Satoshi en el foro en diciembre de 2010 y correo de abril de
+2011, separación de Bitcoin Cash en agosto de 2017.
+
+### Segunda tanda de Shorts de Bitcoin (planificada el 2026-12-05, sin producir)
+
+Fichas completas en `temas/` (guion de voz, escenas, texto de YouTube y miniatura) y filas en `temas/temas.csv`. Datos tomados del
+guion de los dos largos aprobados. Orden sugerido de publicación: el de la tabla (historia, después mitos, después técnica).
+
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-btc-antes-de-bitcoin` | Veinte años intentando dinero digital | DigiCash, Hashcash, b-money y Bit Gold: las piezas que existían antes y lo que faltaba para unirlas. | DigiCash 1989, Hashcash 1997, b-money y Bit Gold 1998 |
+| `red-btc-primera-transaccion` | El primer envío de Bitcoin | El 12 de enero de 2009 Satoshi le manda 10 bitcoins a Hal Finney. La red eran unas pocas computadoras. | 9/1/2009 programa publicado y 12/1/2009 envío de 10 BTC |
+| `red-btc-mt-gox` | La quiebra de la casa de cambio más grande | En 2014 Mt. Gox perdió unos 850.000 bitcoins de sus clientes. No falló Bitcoin: falló quien los guardaba. | Mt. Gox 2014, unos 850.000 BTC |
+| `red-btc-un-pedacito` | No hace falta un bitcoin entero | Un bitcoin se divide en cien millones de partes. La más chica se llama satoshi. | 1 BTC = 100.000.000 satoshis |
+| `red-btc-cuando-no-queden` | ¿Y cuando no queden bitcoins por crear? | Hoy el minero cobra monedas nuevas y comisiones. Qué pasa cuando queden solo las comisiones: debate abierto. | Premio que se reduce a la mitad cada cuatro años, sin cifras de futuro |
+| `red-btc-energia` | ¿Bitcoin gasta demasiada energía? | Las dos miradas sobre el consumo de energía, sin cifras dudosas: críticos y defensores. | No dar cifras: solo la comparación con un país mediano, como en el largo |
+| `red-btc-lo-pueden-apagar` | ¿Un gobierno puede apagar Bitcoin? | En 2021 China prohibió la minería y la red siguió. Qué puede hacer un gobierno y qué no. | China 2021, la potencia cayó cerca de la mitad en semanas |
+| `red-btc-hackearon-bitcoin` | ¿Hackearon Bitcoin? | Cuando un titular dice que hackearon Bitcoin, casi siempre fue otra cosa: una empresa, una billetera o una persona. | Sin cifras. Mencionar que hubo errores como el de 2010 |
+| `red-btc-no-hay-saldo` | En Bitcoin no existe tu saldo | La cadena guarda pedazos sin gastar, como billetes. Tu billetera los suma y te muestra un saldo. | Modelo UTXO, ejemplo 0,5 y 0,3 del largo técnico |
+| `red-btc-sala-de-espera` | La sala de espera de Bitcoin | Antes de entrar en un bloque, cada envío espera en el mempool. Quien paga más comisión suele pasar antes. | Cada nodo tiene su propio mempool |
+| `red-btc-seis-confirmaciones` | ¿Por qué se esperan seis confirmaciones? | Cada bloque encima hace más difícil deshacer un pago. De ahí la costumbre de esperar cerca de una hora. | Cálculo del documento de Satoshi con atacante al 10 %: 1 conf ≈ 20 %, 6 < 0,03 % |
+| `red-btc-tipos-de-direccion` | Las direcciones de Bitcoin | Empiezan con 1, 3, bc1q o bc1p. Qué indica cada comienzo y por qué hay que mirar bien antes de enviar. | Formatos 1, 3, bc1q (SegWit) y bc1p (Taproot) |
+| `red-btc-lightning` | Lightning: pagos al instante | Dos personas abren un canal, se pagan muchas veces fuera de la cadena y al final anotan el resultado. | Canal con fondos bloqueados, versiones custodiadas |
+| `red-btc-computacion-cuantica` | ¿Una computadora cuántica rompe Bitcoin? | Hoy no existe una capaz. Qué parte sería vulnerable y por qué cambiarlo llevaría años de acuerdo. | Al producirlo, verificar el estado de BIP-360 y de las máquinas cuánticas |
+
+**Para producirlos:** `node plantilla/make-video.mjs <clave>` → mirar las capturas y `voz-dudosas.txt` → `--render`. Conviene
+de a tres o cuatro (cada uno lleva unos 5 a 10 minutos). **Voz a vigilar:** DigiCash, Hashcash, Hal Finney, Mt. Gox, UTXO,
+mempool, Lightning y «b, c, uno, q». Suelen necesitar reescritura de frases (ver `plantilla/BITACORA.md`).
 
 ## 2. Ethereum — 2 largos + 6 Shorts
 
@@ -350,7 +389,7 @@ velocidad**» · sello «Historia y cómo funciona» · próximo: «Solana por d
 
 **Datos a verificar:** Anatoly Yakovenko (ex Qualcomm) y cofundadores; documento noviembre 2017; mainnet beta 16/3/2020; corte
 de septiembre 2021 (~17 h) y otros cortes (2022, febrero 2024); quiebra de FTX (noviembre 2022) y su vínculo con Solana; auge de
-memecoins 2024; Firedancer/Frankendancer (fechas); Alpenglow (aprobación 2025, estado en 2026, finalidad); ranura de ~400 ms;
+memecoins 2024; Firedancer/Frankendancer (fechas); Alpenglow (aprobación 2025, estado en 2026, finalidad); ranura de 200 ms (antes 400);
 cantidad de validadores; requisitos de hardware vigentes.
 
 **Pronunciación:** Solana («Solána»), Anatoly Yakovenko, Proof of History, Tower BFT, Alpenglow, Turbine, Gulf Stream, Sealevel,
@@ -467,14 +506,22 @@ minería**» · sello «Historia y cómo funciona» · próximo: «TON».
    validadores, reserva mínima por cuenta [comparacion ×2].
 9. **Lo que aprendiste** [cierre].
 
-**Datos a verificar:** fundadores (David Schwartz, Jed McCaleb, Arthur Britto) y lanzamiento (junio 2012); OpenCoin → Ripple;
-100.000 M creados y 80.000 M a la empresa; depósito de 55.000 M (diciembre 2017); umbral de acuerdo (80 %); tiempo de cierre de
-libro (3–5 s); quema de comisiones y reserva por cuenta (valor vigente); AMM (2024); demanda de la SEC (diciembre 2020), fallo
-Torres (13/7/2023) y cierre (2025: monto final y retiro de apelaciones); RLUSD (diciembre 2024); cadena lateral compatible con
-Ethereum (2025).
+**Datos verificados (2026-12-04):** fundadores David Schwartz, Jed McCaleb y Arthur Britto; idea de 2011, red en junio de 2012
+y Chris Larsen se suma; NewCoin (septiembre de 2012) → OpenCoin → Ripple Labs (2013). **100.000 M XRP** creados de entrada:
+**80.000 M** a la empresa y **55.000 M** en depósitos de garantía desde diciembre de 2017 (liberación de 1.000 M por mes).
+Consenso: lista única de validadores (UNL) curada por la XRP Ledger Foundation, **35 entidades** y umbral de **más del 80 %**;
+enmiendas que tardan **2 semanas**; cierre de libro en **3–5 s**; sin premio por bloque. Reserva: **1 XRP** base + **0,2 XRP** por
+objeto desde el **2/12/2024**; las dos primeras líneas de confianza son gratis; cada transacción destruye **10 drops**. AMM
+(XLS-30) activado el **22/3/2024**. **RLUSD** lanzado el **17/12/2024** (NYDFS, 1:1; ~2.500 M USD en todas las cadenas y ~1.000 M
+en XRPL hacia el Q3 de 2026). Cadena lateral EVM en la red principal a fines de junio/principios de julio de 2025. Caso SEC:
+demanda el **22/12/2020**; fallo Torres el **13/7/2023**; sentencia el **7/8/2024** con multa de **125.035.150 USD** y orden
+judicial; apelaciones retiradas el **7/8/2025**; el acuerdo de **50 M USD** fue rechazado dos veces y el fallo original quedó
+firme. Estables en la red: RLUSD, USDC, USDB, BBRL, EURCV y AUDD.
 
 **Pronunciación:** XRP («equis erre pe»), Ripple («Rípol»), ledger («léyer»), RLUSD («erre ele u ese de»), Jed McCaleb, David
-Schwartz, AMM.
+Schwartz, Arthur Britto, Chris Larsen, Analisa Torres, AMM («a eme eme»), UNL.
+
+**Estado:** ficha escrita y validada (cues OK, 12:29, 27 escenas); 4 Shorts escritos y validados. Sin renderizar.
 
 ### Shorts de XRP Ledger
 | Clave | Título | Idea |
@@ -516,6 +563,24 @@ febrero 2025); fragmentación dinámica; lenguajes (FunC, Tact, Tolk).
 **Pronunciación:** TON («Ton»), Telegram, Pavel / Nikolai Durov («Dúrov»), jetton(s) («yéton»), mini apps («mini aps»),
 Notcoin, Hamster Kombat, FunC, Tact, Tolk, sharding («shárding»).
 
+**Datos verificados (2026-12-05):** venta privada de **Gram** en 2018 por **1.700 M USD**; demanda de la SEC en **octubre de
+2019**, medida cautelar en **marzo de 2020** y abandono en **mayo de 2020** con devolución de **más de 1.200 M** y multa de
+**18,5 M**. La comunidad tomó el código (NewTON, mayo de 2020; transferencia de `ton.org` y del repositorio en marzo de 2021);
+en **2021** pasó a llamarse The Open Network y en **2022** terminó la minería inicial y quedó en prueba de participación.
+Billetera en Telegram y TON Space en **2023**; **USDT** en TON desde **abril de 2024**; en **enero de 2025** TON quedó como la
+única red para mini apps con cripto (plazo 21/2/2025; Telegram ~950 M de usuarios). En **mayo de 2026**, Telegram figura como el
+mayor validador y la fuerza detrás de la red; el **15/6/2026** Toncoin pasó a llamarse **Gram** (voto del 81,22 %). Los juegos
+tap-to-earn: Notcoin (desde el 1/1/2024, ~40 M de jugadores, 11,5 M reclamaron), Hamster Kombat (~300 M totales, 131 M
+elegibles, ~41 M en noviembre de 2024) y una caída de actividad e interés de ~80 % entre junio y diciembre de 2024.
+Arquitectura: masterchain, basechain y shardchains con fragmentación dinámica; mensajes asíncronos; la billetera es un contrato;
+TVM; FunC y Tact legacy, **Tolk 1.0** recomendado desde julio de 2025; jettons. Catchain 2.0 (9/4/2026) con bloques de ~0,4 s y
+finalidad de ~1 s; corte de ~40 min el 1/6/2025 e incidente de rendimiento el 13/7/2026 (shards limitados a 4). Suministro
+~5,16–5,29 B sin tope; 5 B iniciales en 20 contratos PoW Giver (julio de 2020–junio de 2022); 98,55 % premineado; 1,081 B
+congelados en 171 direcciones por 48 meses (febrero de 2023–febrero de 2027); TON Believers Fund con 1,32 B bloqueados de
+julio a octubre de 2023 por 36 meses (hasta octubre de 2028); Telegram con ~327 M (6 %); alta concentración de ballenas.
+
+**Estado:** ficha escrita y validada (cues OK, 11:58, 26 escenas); 4 Shorts escritos y validados. Sin renderizar.
+
 ### Shorts de TON
 | Clave | Título | Idea |
 |---|---|---|
@@ -555,6 +620,22 @@ participación (orden de magnitud); Hydra; cadena de privacidad Midnight y su to
 **Pronunciación:** Cardano, ADA («Ada»), Charles Hoskinson («Chárls Jóskinson»), Ouroboros («Uroboros»), eUTXO («e iu te equis
 o»), Plutus, Haskell («Jáskel»), Aiken, Hydra («Jaidra»), Midnight, Chang, Plomin.
 
+**Datos verificados (2026-12-05):** idea de 2015; IOHK/Input Output (Charles Hoskinson y Jeremy Wood), Emurgo y Cardano
+Foundation (Suiza). Venta de vouchers en cinco tandas entre **septiembre de 2015 y enero de 2017**: **108.844,5 BTC** y ~**62,2 M
+USD** netos, **25.927.070.538 ADA** vendidas (94,45 % en Japón). Génesis: **31.112.484.646 ADA**, con **5.185.414.108** para las
+tres entidades (IOHK 2.463.071.701; Emurgo 2.074.165.644; Fundación 648.176.761); tope de **45.000 M**. Byron en **septiembre de
+2017**; Shelley en **julio de 2020**; Alonzo el **12/9/2021**; Vasil el **22/9/2022**; Chang el **1/9/2024**; Plomin el
+**29/1/2025**. Constitución ratificada el **18/2/2025**, en vigor el **23/2/2025**, actualizada con **79 %** de los DRep y en vigor
+el **24/1/2026**. **van Rossem** el **18/7/2026** (época 644, protocolo 11; primera actualización aprobada por DRep, operadores y
+comité). **Dijkstra** con **Leios** en pruebas a fines de 2026. Ouroboros: épocas de **5 días**, slots de **1 s**, bloques de
+~**20 s**, saturación de pool ~**78 M ADA** y **k = 500**. En noviembre de 2026: ~**2.654** pools activos (hasta **2.880**
+registrados), **21,5 B ADA** en juego (~**58 %** de la circulación), **1,29 M** delegaciones, tesoro ~**1,43 B ADA** y reservas
+~**5,98 B**. DeFi ~**50–70 M USD** y estables ~**57 M USD** (USDCx, USDM, USDA, DJED, iUSD). Midnight: **NIGHT** lanzado en
+**diciembre de 2025** (Glacier Drop de 4.500 M), génesis de la red principal el **17/3/2026** y lanzamiento público el **30/3/2026**.
+Hydra y Mithril siguen en desarrollo; **Aiken** es el lenguaje alternativo a Plutus/Haskell.
+
+**Estado:** ficha escrita y validada (cues OK, 12:02, 27 escenas); 4 Shorts escritos y validados. Sin renderizar.
+
 ### Shorts de Cardano
 | Clave | Título | Idea |
 |---|---|---|
@@ -592,6 +673,29 @@ su estado; migración a la cadena de activos y contratos (2025–2026); límite 
 **Pronunciación:** Polkadot («Pólcadot»), DOT («dot»), Gavin Wood («Gávin Gud»), Kusama («Cusáma»), parachain(s) («paracheins»),
 relay chain («rilei chein»), Substrate, XCM, JAM («Yam»), coretime («cortáim»), crowdloan.
 
+**Datos verificados (2026-12-05):** **Gavin Wood** cofundó Ethereum y escribió el **paper amarillo** (2014); propuso **Solidity**;
+dejó la Fundación Ethereum en **enero de 2016** y fundó **Parity**. El primer documento de Polkadot es de **octubre de 2016**;
+la **Fundación Web3** se creó en **2017** con **Peter Czaban**; **Robert Habermeier** es cofundador. La venta de **octubre de
+2017** recaudó ~**144,3 M USD** (~**429.000 ETH**). El **6/11/2017** una falla en la biblioteca multifirma de Parity congeló
+~**513.774 ETH** (~**155 M USD** de entonces), incluida buena parte de la venta; nunca se recuperaron. En **2019** hubo una
+venta privada de ~**43 M USD**. **Kusama** se lanzó en **septiembre de 2019**; la red principal, el **26/5/2020** (primero con
+autoridad, **NPoS** desde junio); las transferencias se habilitaron en **agosto de 2020** y la **redenominación 100×** fue el
+**21/8/2020** (de 10 M a 1.000 M de DOT).
+
+**Subastas y giro:** la primera subasta de parachain fue el **11/11/2021** (ganó **Acala**) y las primeras cinco parachains
+quedaron activas el **17/12/2021**; **XCM** se lanzó el **4/5/2022**. El **coretime ágil** reemplazó las subastas el
+**19/9/2024**: se compra cómputo por **28 días** o por bloque y se puede revender. **JAM** (paper de **abril de 2024**) sigue
+sin fecha: en **septiembre de 2026** se publicó el plan de migración y hubo pruebas de estrés con **255 validadores**. La
+**migración a Asset Hub** se completó el **4/11/2025** (saldos, staking y gobernanza; depósito mínimo **0,01 DOT**).
+
+**Token y gobernanza:** el **referéndum 1710** (enero de 2026, **81 %** de apoyo) fijó un tope de **2.100 M DOT**; el primer
+recorte de emisión fue el **14/3/2026** (**53,6 %**) y luego baja **13,14 %** de la brecha cada dos años. Suministro ~**1.600 M
+DOT**, ~**826–908 M** en staking (**51–53 %**), **500 validadores**, desbloqueo de nominadores de **2 eras (~2 días)** desde
+2026 (antes 28 días). **OpenGov**: **474 referéndums** en 2025 y ~**319 M DOT** bloqueados en votación (+58 %).
+
+**Estado:** ficha `largos/polkadot.json` escrita y validada (CUES OK, ICONOS OK, **11:56**, 30 escenas); 4 Shorts `red-dot-*`
+validados con **0 errores y 0 avisos**. Sin renderizar ni generar voz.
+
 ### Shorts de Polkadot
 | Clave | Título | Idea |
 |---|---|---|
@@ -622,12 +726,29 @@ funciona» · próximo: «Sui».
    heredan menos seguridad [comparacion ×2].
 9. **Lo que aprendiste** [cierre].
 
-**Datos a verificar:** documento de Team Rocket (mayo 2018); Emin Gün Sirer y Ava Labs; red principal 21/9/2020; X, P y C;
-finalidad (orden de segundos o menos); actualización Etna / Avalanche9000 (diciembre 2024) y cambios para validadores de L1;
-quema de comisiones; casos de tokenización y empresas (confirmar cada uno antes de nombrarlo).
+**Datos verificados (2026-12-05):** el paper **«Snowflake to Avalanche»** es de **mayo de 2018**, firmado por el seudónimo
+**Team Rocket**; **Emin Gün Sirer** (Cornell) fundó **Ava Labs** con **Kevin Sekniqi** y **Ted Yin**; la red principal llegó el
+**21/9/2020**. El consenso **Snow** muestrea ~**20** nodos al azar y repite rondas; la finalidad es **probabilística** y suele
+llegar en **1–2 s**. La **X-Chain** mueve activos, la **P-Chain** coordina validadores y el registro de L1, y la **C-Chain** es
+compatible con **EVM**. **Etna / Avalanche9000** se activó el **16/12/2024** (ACP-77): eliminó la apuesta de **2.000 AVAX**,
+dejó un costo de L1 de ~**1,33 AVAX/mes**, bajó la base fee de la C-Chain de **25** a **1 nAVAX** y habilitó reglas propias de
+validación (ACP-103/118/125). **Helicon** llegó el **22/9/2026**: ejecución en paralelo y compromiso mínimo de validación de
+**2 semanas a 48 h**.
+
+**Escala y tokenización (Q3 2026):** **594 validadores**, ~**198 M AVAX** en staking (~**42 %**), **75 L1 activas** a fines de
+2025 y **191,9 M** transacciones en la C-Chain en el trimestre; los validadores cayeron desde más de **1.400** en 2025. En
+activos reales, la C-Chain registró ~**1.220 M USD** (4.º lugar entre redes), **BUIDL** de BlackRock ~**486,5 M USD**,
+**BENJI** de Franklin Templeton y **Progmat** con **45 de 89** proyectos de valores tokenizados en Japón; el total distribuido
+en RWA rondaba **1.730 M USD** en octubre de 2026. La **NYSE** eligió Avalanche el **9/11/2026** para su plataforma de valores
+tokenizados. **AVAX** tiene tope de **720 M** y circulante de ~**446 M**; las fees de la C-Chain se queman, pero la emisión por
+staking es mayor: en Q3 la emisión neta fue ~**2,56 M AVAX**.
+
+**Estado:** ficha `largos/avalanche.json` escrita y validada (**CUES OK**, **ICONOS OK**, **11:58**, 30 escenas); 4 Shorts
+`red-avax-*` validados con **0 errores y 0 avisos** (~45, 44, 46 y 54 s). Sin renderizar ni generar voz.
 
 **Pronunciación:** Avalanche («Ávalanch»), AVAX («Ávax»), Emin Gün Sirer («Emín Gun Sirér»), Snowman («Snóuman»), subnet(s)
-(«subred», decirlo en español), Etna.
+(«subred», decirlo en español), Etna («Étna»), Helicon («Hélicon»), BUIDL («búidl»), BENJI («Bényi»), Progmat («Prógmat»),
+NYSE («ene uai ese i»).
 
 ### Shorts de Avalanche
 | Clave | Título | Idea |
@@ -660,12 +781,31 @@ próximo: «Hyperliquid».
 9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
 10. **Lo que aprendiste** [cierre].
 
-**Datos a verificar:** Diem / Novi (2019–2022) y fundadores de Mysten Labs; red principal (3/5/2023); Narwhal y Bullshark →
-Mysticeti (julio 2024); zkLogin; fondo de almacenamiento; robo a Cetus (22/5/2025, cifras) y congelamiento / devolución votada;
-Walrus, DeepBook; relación con Aptos.
+**Datos verificados (2026-12-06):** **Libra** se anunció en **junio de 2019** (luego **Diem**; billetera **Novi**); la
+asociación vendió sus activos en **enero de 2022** y Novi cerró ese año. **Mysten Labs** se fundó en **2021** por **Evan
+Cheng**, **Adeniyi Abiodun**, **Sam Blackshear**, **George Danezis** y **Kostas Chalkias**; de Diem también salió **Aptos**. El
+token **SUI** se desplegó el **12/4/2023** y la red principal abrió el **3/5/2023** con más de **100 validadores** y **400
+nodos**. **DeepBook** se lanzó el **12/7/2023**; **zkLogin** llegó el **13/9/2023** (Google, Facebook y Twitch); **Walrus**
+abrió su red principal el **27/3/2025**.
+
+**Modelo y consenso:** cada objeto tiene ID, dueño y versión; los de un solo dueño usan el camino rápido sin consenso y los
+compartidos pasan por consenso. **Narwhal + Bullshark** fue el primer diseño; **Mysticeti** se activó el **25/7/2024** (DAG sin
+certificados): con **137 validadores** y 5.000 TPS dio **650 ms** de latencia mediana frente a **2,89 s** de Bullshark; en
+condiciones ideales se reportaron **390 ms**. **Mysticeti v2** llegó en **noviembre de 2025** y **PTB** permite hasta **1.024**
+operaciones por transacción. En 2026: **10.000 M** de tope, **~4.140 M** circulantes (**41,4 %**), **123 validadores**, **18**
+de coeficiente Nakamoto, **~7,07 B SUI** en stake y **~293 M USD** de TVL (DefiLlama, 6/12/2026).
+
+**Cetus (2025):** el ataque fue el **22/5/2025** por **223 M USD**; quedaron **162 M** congelados en Sui y **~61 M** cruzaron a
+Ethereum. La votación empezó el **27/5** y cerró con **90,9 %** del stake a favor; los fondos pasaron a un **multisig 4 de 6**
+(dos llaves de Cetus, dos de la Sui Foundation y dos de OtterSec). Cetus reabrió en junio con un préstamo de **30 M USD** de la
+fundación y devolvió los fondos; el episodio dejó abierto el debate sobre la intervención de los validadores.
+
+**Estado:** ficha `largos/sui.json` escrita y validada (**CUES OK**, **ICONOS OK**, **12:15**, 30 escenas); 4 Shorts
+`red-sui-*` validados con **0 errores y 0 avisos** (~43, 43, 42 y 44 s). Sin renderizar ni generar voz.
 
 **Pronunciación:** Sui («Súi»), Move («Muv»), Mysten Labs («Místen Labs»), Mysticeti («Místiseti»), zkLogin («zeta ka loguin»),
-Walrus («Uólrus»), Aptos, Diem («Díem»).
+Walrus («Uólrus»), Aptos, Diem («Díem»), Cetus («Sétus»), OtterSec («Oter Sec»), DeepBook («Díp Buk»), Narwhal («Narual»),
+Bullshark («Bulshark»).
 
 ### Shorts de Sui
 | Clave | Título | Idea |
@@ -682,7 +822,7 @@ cero, con el riesgo de liquidación bien claro, y sin ninguna invitación a oper
 
 ### Largo — `hyperliquid`
 **Ficha:** color `#97FCE4` · ticker `HYPE` · miniatura «Hyperliquid / **una red** / **para derivados**» · sello «Historia y cómo
-funciona» · próximo: «se viene pronto» (o la red candidata que siga).
+funciona» · próximo: «Lo que viene en la serie».
 
 1. **Introducción** — gancho + alerta temprana: esto es para entender, no para operar [ideas, alerta].
 2. **Qué es un derivado perpetuo** — apostar a que algo sube o baja sin tenerlo; la tasa de financiamiento; apalancamiento y
@@ -771,6 +911,306 @@ MATIC→POL 4/9/2024 uno a uno, automático en PoS, emisión 2 % anual por una d
 finalidad sep 2025; hasta 105 validadores con entrada permisionada; ethbeat la clasifica como cadena lateral («Other») y marca
 actualizaciones sin demora; Open Money Stack ene 2026. Sin confirmar con búsqueda (conocimiento general): venta del token en 2019,
 versión puente de los dólares digitales con letra agregada. Checkpoints «cada ~30 min» y retiro «30 min a horas»: fuentes secundarias.
+
+## Solana
+
+Confirmados con búsqueda (2026-12-04): Anatoly Yakovenko, ex Qualcomm (procesadores de señal), tuvo la idea en 2017 y publicó el
+documento en **noviembre de 2017**; cofundadores Raj Gokal, Greg Fitzgerald y Stephen Akridge (y otros); el proyecto se llamó
+primero Loom y pasó a Solana; implementación de código abierto en febrero de 2018 y organización en GitHub el 28/3/2018; red
+principal beta el **16/3/2020**, subasta en CoinList de 1,76 M USD y SOL operable desde abril de 2020. Corte del **14/9/2021,
+~17 horas**: una venta de tokens (Grape Protocol) en Raydium saturó las colas de reenvío, desbordó la memoria y tumbó a los
+validadores; no se perdieron fondos y el informe oficial salió el 20/9/2021. Otros cortes: 30/4–1/5/2022 (~7 h), 1/6/2022
+(~4,5 h), 30/9–1/10/2022 (~6 h 19 min), 25/2/2023 (~19 h) y **6/2/2024 (~5 h)**.
+
+Quiebra de FTX (noviembre de 2022): SOL cayó ~53,8 % entre el 2 y el 15 de noviembre y ~94 % en el año; Alameda tenía 292 M USD en
+SOL desbloqueado y 863 M bloqueado; la Fundación pospuso el desbloqueo de 28,5 M SOL; la quiebra se presentó el 11/11/2022. Auge
+de memecoins: airdrop de BONK el 25/12/2022, WIF en noviembre de 2023, **pump.fun en enero de 2024**; 455.000 tokens nuevos en
+Solana en mayo de 2024 y ~87 % de los tokens nuevos en exchanges descentralizados para octubre de 2024. Clientes:
+**Frankendancer** (Firedancer híbrido) en la red principal en septiembre de 2024 (~19 % del stake a fines de 2024); **Firedancer
+completo el 12/12/2025**, tras tres años de desarrollo; ~18,8 % del stake en clientes basados en Firedancer en diciembre de 2026.
+
+Alpenglow: SIMD-0326 aprobado en septiembre de 2025 (98,27 % de los votos, ~52 % del stake); activado en la **época 1064, el
+21/10/2026 a las ~13:36 UTC**; TowerBFT siguió 5.000 ranuras (~18 min) y el traspaso ocurrió en la ranura 459.653.000, ~13:54 UTC;
+el bloque génesis fue la ranura 459.652.999 y el certificado lo firmaron 446 de 654 validadores. Finalidad objetivo **~150 ms**
+frente a 12,8 s de TowerBFT; tolera 20 % de stake malicioso + 20 % desconectado; **retira Proof of History del consenso** (sigue
+en la construcción de bloques y las marcas de tiempo); `confirmed` y `finalized` pasan a ser el mismo estado. Solo entró Votor;
+Rotor (reemplazo de Turbine) quedó para una propuesta posterior, sin fecha.
+
+Ranuras: de 400 ms a **200 ms** en cuatro pasos durante 2026 (350 ms el 21/8, 300 ms el 28/8, 250 ms el 18/9 y 200 ms el
+9/10/2026, SIMD-0525); medido ~214 ms. La época sigue siendo de **432.000 ranuras**: 24 h nominales a 200 ms, ~25,7 h reales,
+~340 épocas al año. Validadores: **645 votando** (2/12/2026, orden de magnitud 640–700); el mayor con 3,97 % del stake, 8 con
+más de 20 % y 18 con más de un tercio; ~66,5 % del SOL en staking. Oferta ~638,6 M SOL; inflación 3,53 % por año de protocolo
+(~3,34 % calendario).
+
+Hardware vigente (Anza Agave, 29/11/2026): 12 núcleos/24 hilos a ≥2,8 GHz, extensiones SHA y AVX2, 256 GB de RAM (ECC sugerida),
+1 TB+ NVMe para cuentas, 1 TB+ NVMe para el libro, 500 GB+ NVMe para instantáneas, 2 Gbps+ (10 Gbps recomendado), Ubuntu 24.04,
+metal preferido y sin Docker ni máquinas virtuales en la red principal. Firedancer mínimo: 24 núcleos, 256 GB (512 GB ECC
+recomendado), 2 TB NVMe y AVX512 recomendado. Comisiones: base de **5.000 lamports por firma**, 50 % quemado y 50 % al
+validador; la comisión de prioridad va 100 % al validador desde el 12/2/2025 (SIMD-0096) y se calcula como techo(precio de CU ×
+límite de CU ÷ 1.000.000); límite de 1,4 M CU por transacción. Cuentas: cinco campos, máximo 10 MiB de datos; el depósito de una
+cuenta de token es 0,00148844 SOL.
+
+Tokens: SPL Token y su versión extendida **Token-2022** (metadatos, pausa, congelado por defecto, transfer hooks, transferencias
+confidenciales; casi todo se fija al crear la cuenta). Proof of History: cadena secuencial de SHA-256 como sello de tiempo
+criptográfico, descrita en noviembre de 2017, antes del trabajo de VDF de Stanford (junio de 2018). Pagos: **Solana Pay** (URL y
+QR); Visa mueve millones de USDC sobre Solana en pilotos; Stripe acepta USDC en Solana; Shopify vía la app de MoonPay Commerce;
+Western Union lanzó su stablecoin USDPT en Solana en mayo de 2026 (emitida por Anchorage Digital Bank); Worldpay con USDG y
+Fiserv con FIUSD. Comisión de red ~0,0005 USD por transacción (a 100 USD/SOL). DePIN: Helium (~980.700 usuarios diarios y
+311.200 suscriptores de Helium Mobile a fines del Q2 2025), Hivemapper (~13 M millas únicas, 34 % de cobertura global), GEODNET,
+Render, Nosana, NATIX y XNET. Teléfonos: Saga (2023) y **Seeker** (segunda generación, 2025).
+
+**Corrección al plan:** la ranura ya no es de ~400 ms: desde el 9/10/2026 es de 200 ms (medida ~214 ms). Y Alpenglow **sacó
+Proof of History del consenso**; conviene decirlo así, no «Solana usa PoH para el consenso».
+
+## BNB Chain
+
+Confirmados con búsqueda (2026-12-04): BNB se vendió en una ICO del **26/6 al 3/7/2017**; oferta inicial de **200 M**, 100 M
+vendidos al público a ~0,15 USD (unos 15 M USD recaudados) y el resto entre equipo (40 %) e inversores ángel (10 %); emisión
+ERC-20 sobre Ethereum. **Binance Chain en abril de 2019** (BEP-2, pensada para el exchange descentralizado); **BSC (mainnet) el
+1/9/2020**; **renombre a BNB Chain el 15/2/2022** («Build and Build»). Beacon Chain apagada el **3/12/2024** (bloque
+385.251.927) como cierre de **BNB Chain Fusion** (anunciada en dic 2023; primer sunset 15/4/2024, Feynman 18/4/2024, segundo
+14/7/2024 y sunset final 19/11/2024); staking y gobernanza pasaron a BSC (BEP-294/297).
+
+Consenso **PoSA** (prueba de autoridad con participación, híbrido de PoA y DPoS): elección diaria después de las 00:00 UTC; quedan
+los **45 validadores** con más stake, **21 gabinetes** + **24 candidatos**; cada época (200 bloques) elige **18 gabinetes + 3
+candidatos = 21** para producir. En el Q4 de 2025 se mantuvieron los 45 activos; el 45.º tenía ~75.375 BNB en abril de 2025. Sin
+subsidio de bloque: los validadores cobran comisiones (comisión típica 5–10 %). Mayor validador: Fuji, ~1,49 M BNB; top 10 ~46,9 %
+y top 21 ~85,9 % del stake; 7 validadores superan un tercio. (La garantía mínima aparece como 2.000 BNB en los documentos y
+10.000 en Binance Academy: **no se cita cifra** en el guion.)
+
+**Quema:** BEP-95 propuesto el 22/10/2021 e implementado en noviembre de 2021: **10 % de las comisiones de cada bloque** se
+destruye; el Auto-Burn es trimestral y usa una fórmula con precio promedio y bloques producidos. 37.ª quema el **19/10/2026**:
+**1.646.196,44 BNB**; oferta restante **131.512.085 BNB**; meta **100 M**. Tras la Fusión las quemas ocurren en BSC (dirección
+sin salida). La quema no garantiza el precio: el guion lo dice explícitamente.
+
+**Hack del puente:** **6/10/2022**, puente «BSC Token Hub» entre Beacon Chain (BEP-2) y BSC (BEP-20); **2 M BNB** retirados
+(~570 M USD entonces); la cadena se detuvo ~**8 horas** (22:00 UTC del 6/10 a ~06:30 UTC del 7/10) por coordinación con los
+validadores, no por un rollback; había **26 validadores activos de 44**. La mayoría de los fondos quedó bajo control; se movieron
+fuera de la cadena ~100–110 M USD. Sirve como prueba de que pocos validadores pueden pausar la red.
+
+**Legal:** acuerdo con EE. UU. el **21/11/2023** por **4.300 M USD** (1.805 M de multa + 2.510 M de decomiso); CZ se declaró
+culpable por fallas antilavado, dejó la dirección y pagó 50 M USD; condenado el **30/4/2024** a **4 meses** de prisión, que cumplió.
+Indulto total e incondicional firmado el **21/10/2025** y anunciado el 23/10/2025 (Reuters); no borra el acuerdo corporativo ni la
+condena como hecho histórico.
+
+**Rendimiento (H1 2025):** block time de 3 s a **1,5 s** (Lorentz, 29/4/2025) y luego a **0,75 s** (Maxwell, 30/6/2025); finalidad
+de 7,5 s a **1,875 s** (~1,125 s con dos bloques); gas mínimo 0,05 gwei desde octubre de 2025 y comisión mediana ~**0,01 USD**;
+MEV malicioso −95 %. Hoja de ruta 2025-2026: cliente en Rust, super instrucciones, StateDB, objetivo de finalidad sub-150 ms y
+20.000+ TPS. **opBNB** es una capa 2 optimista (OP Stack, 2023; <0,0001 USD y 5.000–10.000 TPS); **Greenfield** es almacenamiento
+descentralizado (2023). Monedas: BNB, USDT, USDC, CAKE (PancakeSwap) y BTCB (bitcoin envuelto, depende del emisor).
+
+## Tron
+
+Confirmados con búsqueda (2026-12-04): proyecto y ICO en **2017** (~**70 M USD**); token **ERC-20** en agosto de 2017; Fundación
+en Singapur en julio de 2017. Oferta inicial de **100.000 M TRX**: **40 %** venta pública (40.000 M), **15,75 %** preventa privada
+(15.750 M), **34,3 %** reserva/fundación y **10.000 M** a una empresa de Justin Sun. (Algunas fuentes fechan la fundación en marzo
+de 2014; el guion dice 2017 para no mezclar proyecto, token y red.)
+
+**Red propia:** mainnet **Odyssey 2.0 el 31/5/2018**; «Día de la Independencia» el **25/6/2018**; migración de tokens el
+**26/6/2018**; primeros **27 superrepresentantes el 23/8/2018**; **TVM** (máquina virtual compatible con EVM) el **30/8/2018**.
+**BitTorrent** anunciado el **18/6/2018** por ~**140 M USD** (Messari dice 120 M), cerrado a fines de julio de 2018. Acusaciones
+de plagio del documento en 2018 (Juan Benet, creador de IPFS/Filecoin); Sun las atribuyó a un error de traducción y el documento
+se reemplazó.
+
+**Consenso DPoS:** **27 SRs** y **127 candidatos**; ciclos de votación de **6 horas**; bloques de **3 s**; solidificación con
+**≥19 de 27** (~1 min); **1 TRX = 1 TP**; **600** unidades de ancho de banda gratis por día; la energía no tiene cuota gratis;
+**100 sun** por unidad de energía; recursos se recuperan en 24 h; **14 días** para descongelar; postulación de SR: **9.999 TRX**
+quemados. En 2025 la energía bajó a la mitad (agosto de 2025); la comisión media de quemado pasó de ~4,38 a ~2 USD.
+
+**USDT:** alianza con Tether el **4/3/2019**; primer **USDT-TRC20** en abril de 2019. Es la mayor cadena de USDT: **más de la
+mitad** del suministro mundial. Messari Q2 2026: **87,9 B USD** en Tron vs **78,7 B** en Ethereum; Q3 2026: **92,35 B** vs
+**86,69 B**; transferencias de USDT en el trimestre: **2,1 T USD**; promedio diario **22,8 B USD**. Otras estables (Q2 2026):
+**USDD ~1,08 B**, **TUSD 168 M**, USDC + USD1 < 40 M. **USDD** se lanzó el **5/5/2022** como algorítmica; perdió el peg en junio
+de 2022 tras la caída de UST y pasó a **sobrecolateralizada** (ratio ~190 % en Q3 2022, con PSM).
+
+**Legal:** demanda de la SEC el **22/3/2023**, ampliada en abril de 2024 y pausada en febrero de 2025. Acuerdo propuesto el
+**5/3/2026**: **Rainberry** (BitTorrent) paga **10 M USD** por una acusación de wash trading; se desestiman con prejuicio los
+demás cargos contra Rainberry y **todos** los cargos contra Justin Sun, Tron Foundation y BitTorrent Foundation; aprobado por el
+juez el **9/3/2026**. El guion lo cuenta como cierre, no como caso abierto.
+
+**Uso ilícito:** el WSJ (2025) dijo que más de la mitad de la actividad ilícita en cripto de 2024 pasó por Tron, y la UNODC la
+señaló como preferida en Asia. El guion lo presenta como «varios informes», sin convertir la acusación en prueba contra todos los
+usuarios. **T3 FCU** (con Tether y TRM Labs, septiembre de 2024) llegó a congelar cientos de millones de dólares; no se cita el
+monto exacto en el guion.
+
+**Oferta y monedas:** TRX nació con 100.000 M y es deflacionaria por quema de comisiones (Messari: ~88.000 M en circulación en
+2024; no se cita cifra actual). Monedas del guion: TRX, USDT, USDD, USDC (Circle dejó de emitir nuevas en Tron; transferencias
+hasta febrero de 2025), BTC envuelto; apps: SunSwap y JustLend. **Corrección al plan:** la demanda de la SEC ya cerró en marzo de
+2026; el capítulo «Las sombras» debe decir «cerró con cargos desestimados», no «caso abierto».
+
+## XRP Ledger
+
+Confirmados con búsqueda (2026-12-04): idea en **2011** por David Schwartz, Jed McCaleb y Arthur Britto; red en **junio de 2012**
+y Chris Larsen se suma ese año; la empresa se llamó **NewCoin** (septiembre de 2012), luego **OpenCoin** y desde **2013 Ripple
+Labs**. Se crearon **100.000 M XRP** de entrada: **80.000 M** quedaron en la empresa y **55.000 M** se pusieron en depósitos de
+garantía en **diciembre de 2017**, con liberación de **1.000 M por mes**. El nombre «Ripple» viene de la idea de un pago que
+salta por varias monedas y redes.
+
+**Consenso:** cada nodo elige una lista de validadores de confianza (UNL); la red acepta lo que apoya **más del 80 %** de la
+lista curada por la **XRP Ledger Foundation**, que reúne **35 entidades**. Las enmiendas necesitan **2 semanas** de apoyo
+sostenido; el libro se cierra en **3–5 s** y no hay premio por bloque. La empresa corre **uno** de los 35 validadores. Si más
+del **20 %** de la lista falla, la red se frena. La UNL no es obligatoria, pero casi todos los operadores usan la recomendada.
+
+**Costos y cuentas:** reserva de **1 XRP** por cuenta + **0,2 XRP** por objeto desde el **2/12/2024**; las dos primeras líneas
+de confianza no pagan reserva; cada transacción destruye **10 drops** (0,00001 XRP). El **AMM** (XLS-30) se activó el
+**22/3/2024** y convive con el libro de órdenes nativo, que existe desde 2012. Las líneas de confianza atan el token a su emisor.
+
+**Estables:** **RLUSD** se lanzó el **17/12/2024** con aprobación del NYDFS, respaldo 1:1 y ~**2.500 M USD** en todas las cadenas
+(~**1.000 M** en XRPL hacia el Q3 de 2026). También hay USDC, USDB, BBRL, EURCV y AUDD. La cadena lateral compatible con EVM
+llegó a la red principal a fines de junio/principios de julio de 2025.
+
+**Caso SEC:** demanda el **22/12/2020**; fallo de la jueza **Analisa Torres** el **13/7/2023** (las ventas programáticas a
+minoristas no eran contratos de inversión; las institucionales sí); sentencia el **7/8/2024** con multa de **125.035.150 USD** y
+una orden judicial; apelaciones retiradas el **7/8/2025**. Un acuerdo de **50 M USD** fue rechazado dos veces y el fallo original
+quedó firme. El guion no lo presenta como absolución general.
+
+## Avalanche
+
+Confirmados con búsqueda (2026-12-05): **«Snowflake to Avalanche»** (mayo de 2018) lo firmó el seudónimo **Team Rocket**;
+**Emin Gün Sirer**, profesor de Cornell, fundó **Ava Labs** con **Kevin Sekniqi** y **Ted Yin**; la red principal se lanzó el
+**21/9/2020**. El consenso **Snow** usa muestreo aleatorio (~**20** nodos) y rondas repetidas; la finalidad es probabilística y
+suele llegar en **1–2 s**. La **X-Chain** mueve activos, la **P-Chain** coordina validadores y L1, y la **C-Chain** ejecuta
+contratos compatibles con **EVM**.
+
+**Etna / Avalanche9000:** activada el **16/12/2024** (ACP-77); eliminó la apuesta de **2.000 AVAX**, dejó el costo de una L1 en
+~**1,33 AVAX/mes**, bajó la base fee de la C-Chain de **25** a **1 nAVAX** y permitió reglas propias de validación
+(ACP-103/118/125). **Helicon** se activó el **22/9/2026**: ejecución en paralelo y compromiso mínimo de validación de
+**2 semanas a 48 h**.
+
+**Escala (Q3 2026):** **594 validadores**, ~**198 M AVAX** en staking (~**42 %**), **75 L1 activas** a fines de 2025 y
+**191,9 M** transacciones en la C-Chain en el trimestre; los validadores cayeron desde más de **1.400** en 2025. En RWA, la
+C-Chain registró ~**1.220 M USD** (4.º lugar), **BUIDL** de BlackRock ~**486,5 M USD**, **BENJI** de Franklin Templeton y
+**Progmat** con **45 de 89** proyectos de valores tokenizados en Japón; el total distribuido rondaba **1.730 M USD** en octubre
+de 2026. La **NYSE** eligió Avalanche el **9/11/2026** para su plataforma de valores tokenizados. **AVAX** tiene tope de
+**720 M** y circulante de ~**446 M**; las fees se queman, pero la emisión por staking es mayor (~**2,56 M AVAX** netos en Q3).
+
+## Sui
+
+Confirmados con búsqueda (2026-12-06): **Libra** se anunció en **junio de 2019**, luego se llamó **Diem** y la billetera
+**Novi**; la asociación vendió sus activos en **enero de 2022** y Novi cerró ese año. **Mysten Labs** se fundó en **2021** por
+**Evan Cheng**, **Adeniyi Abiodun**, **Sam Blackshear**, **George Danezis** y **Kostas Chalkias**, todos con pasado en Diem;
+**Aptos** salió del mismo tronco. El token **SUI** se desplegó el **12/4/2023** y la red principal abrió el **3/5/2023** con
+más de **100 validadores** y **400 nodos**. **DeepBook** llegó el **12/7/2023**; **zkLogin** el **13/9/2023**; **Walrus** abrió
+su red principal el **27/3/2025**.
+
+**Modelo:** cada objeto tiene ID, dueño y versión; los objetos de un solo dueño usan el camino rápido sin consenso y los
+compartidos pasan por consenso. **Narwhal + Bullshark** fue el primer diseño; **Mysticeti** se activó el **25/7/2024** (DAG sin
+certificados): con **137 validadores** y 5.000 TPS dio **650 ms** de latencia mediana frente a **2,89 s** de Bullshark; en
+condiciones ideales se reportaron **390 ms**. **Mysticeti v2** llegó en **noviembre de 2025**; los **PTB** permiten hasta
+**1.024** operaciones por transacción.
+
+**Token y red (2026):** tope de **10.000 M SUI**, **~4.140 M** circulantes (**41,4 %**), **123 validadores activos**, **18** de
+coeficiente Nakamoto, **~7,07 B SUI** en stake y **~293 M USD** de TVL (DefiLlama, 6/12/2026). La distribución inicial fue
+**50 %** Community Reserve, **20 %** early contributors, **14 %** inversores, **10 %** Mysten Labs y **6 %** Community Access.
+No hay quema sistemática: las fees de storage van al **storage fund** y los buybacks de la fundación se reinvierten.
+
+**Cetus (2025):** ataque del **22/5/2025** por **223 M USD**; quedaron **162 M** congelados en Sui y **~61 M** cruzaron a
+Ethereum. La votación empezó el **27/5** y cerró con **90,9 %** del stake a favor; los fondos pasaron a un **multisig 4 de 6**
+(dos llaves de Cetus, dos de la Sui Foundation y dos de OtterSec). Cetus reabrió en junio con un préstamo de **30 M USD** de la
+fundación y devolvió los fondos; el episodio dejó abierto el debate sobre la intervención de los validadores.
+
+## Hyperliquid
+
+Confirmados con búsqueda (2026-12-06): **Jeff Yan**, físico y matemático de Harvard con paso por trading de alta frecuencia,
+fundó **Chameleon Trading**; tras la caída de **FTX** en **noviembre de 2022** orientó al equipo a construir un exchange donde
+el usuario conservara el control. Hyperliquid abrió a fines de **febrero de 2023** y lanzó **HLP** en **mayo de 2023**. En
+**enero de 2024** Yan rechazó una oferta de ~**100 M USD** por una valuación de **1.000 M USD**. No hubo capital de riesgo ni
+market makers pagos.
+
+**Token y arquitectura:** **HYPE** se distribuyó el **29/11/2024**: **31 %** de **1.000 M** a ~**94.000** usuarios tempranos,
+sin bloqueo; fundadores y equipo recibieron **23,8 %** con un año de bloqueo. **HyperBFT** es una variante de **HotStuff**;
+**HyperCore** concentra libro de órdenes, margen y liquidaciones; **HyperEVM** se lanzó el **18/2/2025** y es compatible con
+Ethereum. La documentación reporta ~**200.000 órdenes/s**, latencia mediana de **0,2 s**, p99 de **0,9 s** y finalidad de un
+bloque. En 2026 el suministro era ~**948,6 M HYPE** tras quemas, con **436,1 M** en staking (~**46 %**); la **Assistance
+Fund** compra HYPE con parte de las comisiones y lo quema.
+
+**Validadores e incidentes:** **27 validadores activos**; **5** de la fundación concentraban ~**47,49 %** del stake y los **3**
+mayores superaban **1/3**. La cola de retiro de stake es de **7 días**. El **12/3/2025** una ballena abrió un largo de ETH con
+apalancamiento **50x** y ~**300 M USD**; tras retirar colateral fue liquidada: el usuario ganó ~**1,8 M USD** y **HLP** perdió
+~**4 M USD** en un día. Hyperliquid bajó el apalancamiento máximo de BTC/ETH a **40x/25x**. El **26/3/2025** un operador manipuló
+**JELLY**; los validadores votaron delistarlo, la fundación reembolsó a los usuarios no marcados y HLP terminó con ~**700k
+USDC** de ganancia en 24 h. El episodio mostró que la gobernanza puede intervenir en una crisis.
+
+**Mercados y stablecoin:** **HIP-3** llegó en **octubre de 2025**: crear un mercado de perpetuos requería bloquear **500.000
+HYPE**. **TradeXYZ** superó los **100 mercados** y en **2026** se lanzó un perpetuo licenciado sobre el **S&P 500**. **USDH**
+se lanzó en **septiembre de 2025** por votación de validadores, pero entró en **sunset** el **14/5/2026**: se deshabilitó el
+minting y la redención a **USDC** quedó a cargo de **Native Markets**; **Coinbase** pasó a ser el deployer oficial de USDC/AQA.
+
+## Polkadot
+
+Confirmados con búsqueda (2026-12-05): **Gavin Wood** cofundó Ethereum, escribió el **paper amarillo** y propuso **Solidity**;
+dejó la Fundación Ethereum en **enero de 2016** y fundó **Parity** (antes Ethcore). El primer documento de Polkadot es de
+**octubre de 2016**; la **Fundación Web3** (Zug) se creó en **2017** con **Peter Czaban**, y **Robert Habermeier** es
+cofundador. La venta de **octubre de 2017** vendió el **50 %** del suministro inicial y recaudó ~**144,3 M USD** en ETH
+(~**429.000 ETH**), con una parte privada de ~**83 M USD**; excluyó a estadounidenses y chinos. El **6/11/2017** una falla en
+la biblioteca de las billeteras multifirma de Parity congeló ~**513.774 ETH** (~**155 M USD** de entonces), incluida buena
+parte de la venta; nunca se recuperaron. En **2019** hubo una venta privada de ~**43 M USD**.
+
+**Lanzamiento y arquitectura:** **Kusama** nació en **septiembre de 2019** como red hermana con token **KSM**. La red
+principal se lanzó el **26/5/2020** con autoridad y pasó a **NPoS** en junio; las transferencias llegaron en **agosto de
+2020** y la **redenominación 100×** se aplicó el **21/8/2020** (de 10 M a 1.000 M de DOT, sin cambiar la participación). La
+cadena central (**relay chain**) coordina el consenso y da **seguridad compartida** a las **parachains**; **XCM** es el
+formato de mensajes entre cadenas, no un puente. La primera subasta de parachain fue el **11/11/2021** y la ganó **Acala**;
+las primeras cinco quedaron activas el **17/12/2021**. **XCM** se lanzó el **4/5/2022**. El **coretime ágil** reemplazó las
+subastas el **19/9/2024**: se compra cómputo por **28 días** o por bloque y se puede dividir o revender.
+
+**Estado en 2026:** la **migración a Asset Hub** se completó el **4/11/2025** (saldos, staking y gobernanza; depósito mínimo
+**0,01 DOT**), y la cadena central quedó con seguridad e interoperabilidad. **JAM** (paper de **abril de 2024**) sigue sin
+fecha: en **septiembre de 2026** se publicó el plan de migración y se probaron **255 validadores**. El **referéndum 1710**
+(enero de 2026, **81 %** de apoyo) fijó un tope de **2.100 M DOT**; el primer recorte de emisión fue el **14/3/2026**
+(**53,6 %**) y luego baja **13,14 %** de la brecha cada dos años. Suministro ~**1.600 M DOT**, ~**826–908 M** en staking
+(**51–53 %**), **500 validadores** y desbloqueo de nominadores de **2 eras (~2 días)** desde 2026 (antes 28 días). **OpenGov**
+registró **474 referéndums** en 2025 y ~**319 M DOT** bloqueados en votación (+58 %).
+
+## Cardano
+
+Confirmados con búsqueda (2026-12-05): proyecto de **2015**; IOHK (luego Input Output) de **Charles Hoskinson** y **Jeremy Wood**,
+**Emurgo** y la **Cardano Foundation** en Suiza. La venta de vouchers se hizo en **cinco tandas** entre **septiembre de 2015** y
+**enero de 2017**: **108.844,5 BTC** (~**62,2 M USD** netos), **25.927.070.538 ADA** vendidas y **94,45 %** de los compradores en
+Japón. El génesis tuvo **31.112.484.646 ADA**: **5.185.414.108** para las tres entidades (IOHK 2.463.071.701; Emurgo
+2.074.165.644; Fundación 648.176.761) y el resto en reservas; el tope es **45.000 M**. Eras: **Byron** (septiembre de 2017),
+**Shelley** (julio de 2020), **Alonzo** (12/9/2021), **Vasil** (22/9/2022), **Chang** (1/9/2024), **Plomin** (29/1/2025) y
+**van Rossem** (18/7/2026, época 644, protocolo 11). La **constitución** se ratificó el **18/2/2025**, entró en vigor el
+**23/2/2025** y se actualizó con **79 %** de los DRep el **24/1/2026**. **Dijkstra** y **Leios** están en pruebas a fines de 2026.
+
+**Consenso:** Ouroboros es la primera prueba de participación con paper revisado (Crypto 2017). Épocas de **5 días**, slots de
+**1 s**, bloques de ~**20 s**; saturación ~**78 M ADA** y **k = 500**. Delegar no bloquea las monedas. En noviembre de 2026 había
+~**2.654** pools activos (hasta **2.880** registrados), **21,5 B ADA** delegados (~**58 %** de la circulación), **1,29 M**
+delegaciones, tesoro ~**1,43 B ADA** y reservas ~**5,98 B**. La gobernanza usa **DRep**, operadores de pools y comité
+constitucional; el tesoro se reparte por votos.
+
+**Modelo y ecosistema:** **eUTXO** (billetes con dueño y datos); la concurrencia fue el problema de 2021. Contratos en **Plutus**
+(sobre Haskell), con **Aiken** como alternativa. Estables nativas: **USDCx** (febrero de 2026), **USDM** (marzo de 2024),
+**USDA**, **DJED** (enero de 2023, con **SHEN**) e **iUSD** (Indigo). El total de estables ronda **57 M USD** y el DeFi ~**50–70 M
+USD**. **Midnight**: **NIGHT** lanzado en **diciembre de 2025** (Glacier Drop de 4.500 M), génesis el **17/3/2026** y lanzamiento
+público el **30/3/2026**; **DUST** es el recurso de fees. **Hydra** y **Mithril** siguen en desarrollo.
+
+## TON
+
+Confirmados con búsqueda (2026-12-05): la venta privada de **Gram** en 2018 recaudó **1.700 M USD** para Telegram. La **SEC**
+demandó en **octubre de 2019**; en **marzo de 2020** hubo medida cautelar y en **mayo de 2020** Telegram abandonó el proyecto,
+devolvió **más de 1.200 M** y pagó **18,5 M** de multa. La comunidad continuó el código como **NewTON** (mayo de 2020) y en
+**marzo de 2021** Telegram transfirió `ton.org` y el repositorio. En **2021** tomó el nombre **The Open Network** y en **2022**
+terminó la minería inicial: la red pasó a prueba de participación.
+
+**Adopción:** billetera en Telegram y **TON Space** en **2023**; **USDT** en TON desde **abril de 2024** (más de 1.000 M a fin de
+ese año); en **enero de 2025** TON quedó como única red para mini apps con cripto (plazo 21/2/2025; Telegram ~950 M de usuarios
+mensuales). En **mayo de 2026** Telegram aparece como el mayor validador y la fuerza detrás de la red; el **15/6/2026** Toncoin
+pasó a llamarse **Gram** con el **81,22 %** de los votos.
+
+**Juegos tap-to-earn:** Notcoin desde el **1/1/2024** (~**40 M** de jugadores, **11,5 M** reclamaron); Hamster Kombat con ~**300 M**
+totales, **131 M** elegibles y ~**41 M** en noviembre de 2024; el interés cayó ~**80 %** entre junio y diciembre de 2024 y la
+retención quedó en **5–20 %**. Las billeteras activas de TON pasaron de ~**1,47 M** en septiembre a menos de **500 K** en diciembre.
+
+**Arquitectura:** masterchain, basechain y shardchains con fragmentación dinámica (hasta 2^60); mensajes asíncronos; la billetera
+es un contrato; TVM; FunC y Tact legacy, **Tolk 1.0** recomendado desde julio de 2025; jettons. **Catchain 2.0** (9/4/2026) con
+bloques de ~**0,4 s** y finalidad de ~**1 s**; corte de ~**40 min** el **1/6/2025** e incidente de rendimiento el **13/7/2026**
+(shards limitados a 4). Validadores ~**332–380** con ~**618–680 M TON** en juego.
+
+**Suministro:** ~**5,16–5,29 B** sin tope; **5 B** iniciales en 20 contratos PoW Giver minados entre julio de 2020 y junio de 2022;
+**98,55 %** premineado y **1,45 %** a desarrolladores y testers; **1,081 B** congelados en **171** direcciones por **48 meses**
+(febrero de 2023–febrero de 2027); **TON Believers Fund** con **1,32 B** bloqueados de julio a octubre de 2023 por **36 meses**
+(hasta octubre de 2028); Telegram con ~**327 M** (6 %) y alta concentración de ballenas.
 
 ## Bitcoin
 

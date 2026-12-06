@@ -1,0 +1,36 @@
+TÍTULO
+Cuando BNB Chain apagó la red: el robo de 2022 | Cripto desde cero
+
+DESCRIPCIÓN
+EL DÍA QUE FRENARON LA RED
+
+En 2022 robaron del puente de BNB Chain. La respuesta fue detener la cadena. Sí, detenerla.
+
+EN ESTE VIDEO
+1. Qué pasó con el puente
+2. Cómo se frena una red
+3. Qué enseña sobre velocidad y control
+
+LA IDEA CLAVE
+Una red que se puede pausar para evitar un robo también se puede pausar por otros motivos.
+
+GLOSARIO
+- Puente: el mecanismo para pasar fondos entre redes.
+- Validador: una computadora que produce y confirma bloques.
+
+OJO CON
+Que la red se haya detenido no significa que los fondos se hayan perdido. La mayoría quedó bajo control.
+
+SERIE LAS GRANDES REDES · Video completo: BNB Chain: comodidad o control (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#BNBChain #Hack #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+bnb chain hack, robo puente bnb, bnb 2022, red detenida, validadores bnb, blockchain, criptomonedas en español, cripto desde cero, las grandes redes

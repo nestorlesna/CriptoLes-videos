@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "1e54c2574bdc4d1283617750f3ae10d91e1e0fdb",
+  "esperado": "En Bitcoin no hay un jefe. Entonces, cuando hubo una pelea grande por las reglas, ¿quién decidió?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Bitcoin no hay un jefe. Entonces, ¿cuándo hubo una pelea grande por las reglas? ¿Quién decidió?"
+ },
+ "02": {
+  "sha": "786fab566c479fbdbbc5f7f1f549ed096f36f0a6",
+  "esperado": "Cada bloque tiene un tamaño máximo. Con más gente usándolo, entraban pocas y subían las comisiones.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cada bloque tiene un tamaño máximo. Con más gente usándolo, entraban pocas y subían las comisiones."
+ },
+ "03": {
+  "sha": "bf3073525e76fd4fc59647fbdd8829074e5cdba1",
+  "esperado": "Un bando quería más lugar: más operaciones y menos costo. El otro, bloques chicos que cualquiera controle, y sumar capas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un bando quería más lugar, más operaciones y menos costo. El otro, bloques chicos que cualquiera controle y sumar capas."
+ },
+ "04": {
+  "sha": "f89fff3b07c9535d7de3c86f6b23336e6a929bbf",
+  "esperado": "Fueron años de pelea. Los programadores proponen, los mineros arman bloques y los nodos eligen qué aceptar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Fueron años de pelea, los programadores proponen, los mineros arman bloques y los nodos eligen que aceptar."
+ },
+ "05": {
+  "sha": "1c12d831aecf252363608071849391b2300e7721",
+  "esperado": "En agosto de 2017 la cadena se partió. Un grupo se fue con Bitcoin Cash y el resto siguió con Bitcoin.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En agosto de 2017 la cadena se partió. Un grupo se fue con Bitcoin Cash y el resto siguió con Bitcoin."
+ },
+ "06": {
+  "sha": "2c9b135a82cc7b64936e7be7f5bbd5fb54eb2ff0",
+  "esperado": "Ojo: Bitcoin y Bitcoin Cash son monedas distintas. Antes de enviar, fijate bien qué moneda es y a qué dirección va.",
+  "score": 0.927,
+  "faltan": [],
+  "oido": "Ojo, Bitcoin y Bitcoin Cash son monedas distintas. Antes de enviar, fíjate bien que moneda decida a que dirección va."
+ },
+ "07": {
+  "sha": "9c4ced213a773f4c11dc4951aca7c2b714fee80a",
+  "esperado": "Así se decide sin jefes: cada uno elige su camino. La historia completa está en el video largo de Bitcoin.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así se decide sin jefes. Cada uno elige su camino. La historia completa está en el video largo de Bitcoin."
+ }
+}

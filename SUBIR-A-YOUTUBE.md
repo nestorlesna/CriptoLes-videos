@@ -7,7 +7,66 @@ Resumen práctico del skill `youtube-upload`. La guía completa (configuración 
 
 ---
 
-## ⭐ Flujo recomendado (el que se usa desde el video #7)
+## ⭐ Subir desde el navegador, sin el script (usado el 5/12/2026)
+
+En la PC de `nestor` no está instalado el skill `youtube-upload`. Se subieron y programaron **14 Shorts** solo con Claude in
+Chrome, en una tanda. Pedido a Claude: *"subí y programá los Shorts de <red> desde Studio"*.
+
+**Límite:** la carga directa (`file_upload`) acepta **hasta 10 MB**: alcanza para Shorts (6–8 MB). Para los largos
+(~120 MB) se usa el servidor local de abajo.
+
+### Publicar al momento, sin programar (usado el 5/12/2026 con los Shorts de Bitcoin)
+
+Solo cuando el dueño lo pide. Igual que arriba (`await up(slug)` y la coma), pero en Visibilidad: **esperar «Comprobaciones
+completadas. No se han encontrado problemas»** (5 a 10 min), elegir `[name=PUBLIC]` y Publicar. Si se publica antes, Studio
+advierte que el video puede quedar limitado o retirado. Después confirmar «Público» en la pestaña Shorts y anotar en
+`publicacion.csv` con `publico=si`. Si la captura de pantalla de Chrome no responde, `javascript_tool` sigue funcionando.
+
+### Largos (más de 10 MB): servidor local
+
+Método tomado de VidesoEjercicios; usado el 5/12/2026 con Capas 2 y Polygon.
+
+1. `python plantilla/studio-server.py <slug> [<slug>…]` en segundo plano. Sirve solo esos mp4, miniaturas y textos, en
+   `127.0.0.1:8765`, y solo a `studio.youtube.com`.
+2. En Studio, con `plantilla/studio-helpers.js` pegado: Crear → Subir vídeos → `await up(slug)` → escribir una coma →
+   `vis()` → fecha y hora (`12:00`) → Programar. `up` toma video, miniatura y textos del servidor.
+3. Con el primero subiendo se puede cargar el siguiente desde la misma pestaña.
+4. La subida tarda (unos 45 min los dos juntos el 5/12). **No cerrar ni recargar la pestaña** hasta que termine.
+5. Cortar el servidor.
+
+Si Chrome bloquea el `fetch` a localhost (en VidesoEjercicios pasó algunas veces), el dueño arrastra el archivo a Studio.
+
+**Pasos** (las funciones están en `plantilla/studio-helpers.js`; ahí está el orden de uso):
+1. Cargar en la página los `.youtube.txt` de toda la tanda de una sola vez: título, descripción y etiquetas se copian exactos.
+2. Por video: mp4 → `fill(slug)` → escribir una coma (cierra las etiquetas) → miniatura → `vis()` → fecha y hora → Programar.
+3. `fill` marca «no es para niños». La categoría Educación ya viene por defecto.
+4. Al terminar, revisar **Contenido → Shorts**: todos «Programado», con su fecha, sin huecos ni días repetidos.
+5. Mover mp4 + txt + miniatura a `salida/subidos/`, sumar las filas a `publicacion.csv` (con el id) y correr
+   `node plantilla/make-video.mjs --checklist` y `node plantilla/make-informacion.mjs`.
+
+**Trampas vistas:**
+- **No recargar** la pestaña a mitad de tanda (se pierden las funciones y los textos). Abrir cada subida con Crear → Subir vídeos.
+- **Hora:** clic en el campo, Ctrl+A, `18:00` y clic fuera. Sin eso queda 0:00. Controlarla antes de Programar.
+- **Zona horaria:** si no se toca, queda la local (GMT-0300).
+- Al programar aparece una de tres ventanas: «Se ha programado», «Se está procesando» o «Se está subiendo». Las tres valen,
+  pero con la última **no cerrar la pestaña** hasta que termine.
+- El aviso «Aún estamos comprobando tu contenido» se cierra con «Entendido»; revisar la columna Avisos antes de la fecha.
+
+## Calendario de la serie de redes
+
+Un video por día: **Shorts 18:00, largos 12:00** (Uruguay), como dice `PLAN-REDES.md`. Los ids están en `publicacion.csv`.
+
+| Fecha (2026) | Video | Estado al 5/12 |
+|---|---|---|
+| 6 al 11/12 | 6 Shorts de Ethereum | programados |
+| 12/12 | largo `capas2-ethereum` | programado |
+| 13 al 17/12 | 5 Shorts de Capas 2 | programados |
+| 18/12 | largo `polygon` | programado |
+| 19 al 21/12 | 3 Shorts de Polygon | programados |
+
+---
+
+## Flujo con el script `youtube-upload` (videos #7 a #59)
 
 La miniatura **no se pone bien por la API** (en las subidas anteriores no quedó). Por eso se hace así:
 

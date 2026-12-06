@@ -1,0 +1,37 @@
+TÍTULO
+¿Por qué esperar 6 confirmaciones? ✅ La seguridad en capas | Cripto desde cero
+
+DESCRIPCIÓN
+✅ ¿POR QUÉ SE ESPERAN SEIS CONFIRMACIONES?
+
+Un pago no es definitivo de golpe.
+
+📚 EN ESTE VIDEO
+1️⃣ Qué es una confirmación
+2️⃣ Cómo baja el riesgo
+3️⃣ La hora de espera
+4️⃣ Montos chicos y grandes
+
+💡 LA IDEA CLAVE
+Cada bloque encima es una capa más de seguridad.
+
+📖 GLOSARIO
+• Confirmación: cada bloque que queda encima del que tiene tu envío.
+• Atacante: quien intenta deshacer un pago con su propia cadena.
+
+⚠️ OJO CON
+Una captura de pantalla no confirma un pago: miralo en tu billetera o en un explorador.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Bitcoin por dentro: el modo técnico (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Bitcoin #Confirmaciones #Seguridad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+confirmaciones bitcoin, seis confirmaciones, cuánto tarda bitcoin, doble gasto, seguridad de pagos, bloques, bitcoin en español, cripto desde cero, las grandes redes

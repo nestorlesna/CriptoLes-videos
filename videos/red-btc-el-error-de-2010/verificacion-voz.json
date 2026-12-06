@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "e3ab18af4301f2663b3b373a63860523ccb8fa72",
+  "esperado": "Nunca iba a haber más de 21 millones de bitcoins. Pero un día aparecieron más de 184 mil millones.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Nunca iba a haber más de 21 millones de bitcoins, pero un día aparecieron más de 184 mil millones."
+ },
+ "02": {
+  "sha": "ae96d7d81437ad3dd982512cfa134d37524c4c8f",
+  "esperado": "La regla es clara: como máximo, 21 millones. Está escrita en el programa que usan miles de computadoras.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La regla es clara, como máximo, 21 millones. Está escrita en el programa que usan miles de computadoras."
+ },
+ "03": {
+  "sha": "c35c8c1b6bba56b3d7e00fd6644aaf7bb27e2702",
+  "esperado": "El 15 de agosto de 2010, alguien usó un número tan grande que la cuenta salió mal y el programa lo dejó pasar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El 15 de agosto de 2010, alguien usó un número tan grande que la cuenta salió mal y el programa lo dejó pasar."
+ },
+ "04": {
+  "sha": "21273d0c4335e3f03f51dde7cbe8f1149d6f2e67",
+  "esperado": "Lo vieron enseguida. En pocas horas salió una versión corregida y la cadena volvió atrás, sin esas monedas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Lo vieron enseguida. En pocas horas salió una versión corregida y la cadena volvió atrás, sin esas monedas."
+ },
+ "05": {
+  "sha": "bab49f38cfc3bde48fbeec3870d27e4ac3e6807f",
+  "esperado": "Funcionó porque la gente actualizó sus nodos, las computadoras que controlan, y eligió la cadena corregida.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Funcionó porque la gente actualizó sus nodos, las computadoras que controlan y eligió la cadena corregida."
+ },
+ "06": {
+  "sha": "7c3f7b081083dc8f68c1d81dd98fc98953ab957a",
+  "esperado": "Lecciones: el software puede fallar, importa reaccionar rápido y las condiciones las sostiene la gente.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "lecciones, el software puede fallar, importa reaccionar rápido y las condiciones las sostiene la gente."
+ },
+ "07": {
+  "sha": "d3657e81499e9ddc1f830c5660700c3166c9b22f",
+  "esperado": "Fue una falla muy seria, y se arregló entre todos. La historia completa está en el video largo de Bitcoin.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Fue una falla muy seria y se arregló entre todos. La historia completa está en el video largo de Bitcoin."
+ }
+}

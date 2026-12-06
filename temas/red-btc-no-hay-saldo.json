@@ -1,0 +1,174 @@
+{
+  "slug": "red-btc-no-hay-saldo",
+  "titulo": "En Bitcoin no existe tu saldo",
+  "nivel": "Redes",
+  "descripcion": "La cadena guarda pedazos sin gastar, como billetes. Tu billetera los suma y te muestra un saldo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: UTXO.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "En Bitcoin no existe tu saldo 🧾 Billetes y vuelto | Cripto desde cero",
+    "descripcion": "🧾 EN BITCOIN NO EXISTE TU SALDO\n\nSorprende hasta a gente que usa Bitcoin desde hace años.\n\n📚 EN ESTE VIDEO\n1️⃣ No hay una fila con tu saldo\n2️⃣ Pedazos sin gastar\n3️⃣ El vuelto\n4️⃣ La comisión\n\n💡 LA IDEA CLAVE\nFunciona como los billetes: se gastan enteros y te dan vuelto.\n\n📖 GLOSARIO\n• UTXO: salida de transacción no gastada, un pedazo disponible.\n• Vuelto: lo que vuelve a una dirección tuya.\n\n⚠️ OJO CON\nNo copies a mano direcciones ni montos: revisá todo antes de firmar.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #UTXO #Billetera #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "utxo",
+      "saldo en bitcoin",
+      "vuelto de bitcoin",
+      "cómo funciona una transacción",
+      "comisión de bitcoin",
+      "billetera bitcoin",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "No existe",
+        "tu saldo"
+      ],
+      "sub": "En Bitcoin",
+      "icono": "billetes",
+      "orbita": [
+        "bitcoin",
+        "billetera",
+        "moneda",
+        "lupa"
+      ],
+      "vo": "Tu billetera muestra un saldo. Pero en la cadena de Bitcoin ese número no está anotado."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos formas",
+        "de anotar"
+      ],
+      "a": {
+        "titulo": "Banco",
+        "icono": "banco",
+        "items": [
+          {
+            "text": "Suma y resta",
+            "cue": "suma"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Pedazos sueltos",
+            "cue": "pedazos"
+          }
+        ]
+      },
+      "vo": "Un banco tiene tu fila y suma o resta. Bitcoin guarda pedazos sueltos, cada uno con su candado."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Son como",
+        "billetes"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "billetes",
+        "label": "Tus billetes"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "bitcoin",
+        "label": "Tus pedazos",
+        "cue": "pedazos"
+      },
+      "nota": "La billetera **los suma** y te muestra el total.",
+      "vo": "Es como tener billetes: tus pedazos pueden ser distintos y la billetera suma el total."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Querés pagar",
+        "0,3"
+      ],
+      "nodos": [
+        {
+          "icono": "billete",
+          "label": "Gastás un 0,5",
+          "cue": "entero"
+        },
+        {
+          "icono": "persona",
+          "label": "0,3 al destino",
+          "cue": "destino"
+        },
+        {
+          "icono": "billetera",
+          "label": "El resto vuelve",
+          "cue": "vuelto"
+        }
+      ],
+      "vo": "Si tenés un pedazo de 0,5 se gasta entero: 0,3 va al destino y el resto vuelve como vuelto."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA COMISIÓN",
+      "head": [
+        "Lo que",
+        "falta"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Entra menos que sale",
+          "cue": "sale"
+        },
+        {
+          "text": "La cobra el minero",
+          "cue": "minero"
+        }
+      ],
+      "vo": "La comisión es la diferencia entre lo que entra y lo que sale. La cobra el minero."
+    },
+    {
+      "kind": "concepto",
+      "badge": "CONSECUENCIA",
+      "head": [
+        "Más pedazos,",
+        "más costo"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Muchos pedacitos",
+          "cue": "pedacitos"
+        },
+        {
+          "text": "Envío más pesado",
+          "cue": "pesado"
+        }
+      ],
+      "vo": "Si juntás muchos pedacitos, el envío es más pesado y puede costarte más comisión."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Hay pedazos, no saldo",
+        "Se gastan enteros",
+        "Hay vuelto"
+      ],
+      "proximo": "Bitcoin por dentro: el modo técnico (video completo)",
+      "vo": "Ahora ya sabés qué suma tu billetera. El detalle está en el video completo, Bitcoin por dentro."
+    }
+  ]
+}

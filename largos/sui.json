@@ -1,0 +1,735 @@
+{
+  "slug": "sui",
+  "titulo": "Sui: todo es un objeto",
+  "red": "Sui",
+  "color": "#4DA2FF",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Hyperliquid",
+  "miniatura": {
+    "ticker": "SUI",
+    "titulo": [
+      "Sui",
+      "**todo es**",
+      "**un objeto**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Sui explicado: la red donde todo es un objeto | Cripto desde cero",
+    "descripcion": "Sui — De la moneda de Meta a una blockchain que trata cada activo como un objeto: el lenguaje Move, el camino rápido sin consenso, Mysticeti, zkLogin y el robo de Cetus que abrió un debate sobre el poder de los validadores.\n\nDecimotercera entrega de la serie sobre las grandes redes. Con ejemplos claros: por qué una moneda puede tener dueño y versión, cuándo no hace falta consenso, cómo se entra con Google o Twitch y qué pasó cuando los validadores congelaron ciento sesenta y dos millones de dólares.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• SUI: la moneda nativa de la red, usada para comisiones, staking y seguridad.\n• Objeto: la unidad básica de datos en Sui; tiene identificador, dueño y versión.\n• Move: el lenguaje de contratos creado en el proyecto Diem y adaptado por Sui.\n• Mysticeti: el consenso basado en DAG que Sui usa desde julio de 2024.\n• zkLogin: una forma de entrar con Google, Facebook o Twitch sin guardar una frase semilla.\n• PTB: bloque de transacción programable; varias acciones en una sola firma.\n\nOJO CON\nSui prioriza la velocidad y la comodidad, y eso tiene un costo: los validadores pueden coordinarse para intervenir en casos extremos, como ocurrió tras el robo a Cetus en 2025. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Sui #SUI #Move #Mysticeti #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "sui",
+      "sui explicado",
+      "qué es sui",
+      "sui blockchain",
+      "move sui",
+      "mysticeti",
+      "zklogin",
+      "cetus hack",
+      "objetos sui",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "layer 1"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 13",
+        "titulo": [
+          "Sui",
+          "**todo es**",
+          "**un objeto**"
+        ],
+        "sub": "La red que cambió la unidad básica",
+        "ticker": "SUI",
+        "vo": "Imaginá una blockchain donde no guardás un saldo dentro de una cuenta, sino un montón de objetos que te pertenecen. Tus monedas, tus entradas, tus personajes de un juego: cada cosa existe por separado, con dueño y versión. Esa es la idea central de Sui, una red que nació de los restos del proyecto de dinero digital de Meta y que hoy compite por ser la cadena más cómoda para usar. En este video vamos a ver por qué sus creadores dicen que todo es un objeto, cómo hace para confirmar operaciones en menos de un segundo, qué pasó con el robo de doscientos veintitrés millones de dólares en 2025 y por qué ese episodio abrió un debate enorme. Sin precios y sin recomendaciones: solo la historia y el funcionamiento."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué significa que todo sea un objeto?",
+              "cue": "qué significa que todo sea un objeto"
+            },
+            {
+              "text": "¿Cómo confirma sin preguntar a todos?",
+              "cue": "cómo puede una red confirmar"
+            },
+            {
+              "text": "¿Qué tan descentralizada es?",
+              "cue": "qué tan descentralizada es"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué significa que todo sea un objeto y en qué se diferencia de una cuenta. Segunda: cómo puede una red confirmar una transferencia sin preguntarle a todos los validadores. Tercera: qué tan descentralizada es, si un grupo de validadores puede congelar fondos. Si entendés esas tres, entendés Sui. Y la tercera es la más incómoda, porque toca el corazón del debate sobre quién manda en una blockchain."
+        }
+      ]
+    },
+    {
+      "titulo": "El proyecto que no salió",
+      "sub": "De Libra a Mysten Labs",
+      "icono": "reloj",
+      "vo": "Capítulo dos. Antes de Sui hubo un proyecto gigante que terminó mal: la moneda de Facebook. De esa experiencia salieron un lenguaje y dos redes.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De una red social a dos blockchains",
+          "eventos": [
+            {
+              "fecha": "jun 2019",
+              "titulo": "Nace Libra",
+              "detalle": "La moneda digital de Facebook",
+              "cue": "En junio de 2019"
+            },
+            {
+              "fecha": "2021",
+              "titulo": "Mysten Labs",
+              "detalle": "Cinco ingenieros de Diem",
+              "cue": "Mysten Labs"
+            },
+            {
+              "fecha": "ene 2022",
+              "titulo": "Diem vende sus activos",
+              "detalle": "El proyecto se disuelve",
+              "cue": "enero de 2022"
+            },
+            {
+              "fecha": "may 2023",
+              "titulo": "Red principal",
+              "detalle": "Sui abre al público",
+              "cue": "El 3 de mayo de 2023"
+            }
+          ],
+          "vo": "En junio de 2019, Facebook anunció Libra, una moneda digital para miles de millones de personas. Después se llamó Diem y el proyecto quedó envuelto en regulaciones, bancos centrales y desconfianza política. La asociación vendió sus activos en enero de 2022 y Novi, la billetera, cerró ese mismo año. Pero el trabajo técnico no se perdió. Para mover dinero sin duplicarlo, el equipo creó Move, un lenguaje donde un activo es un recurso que no se puede copiar por accidente. Varios de sus ingenieros fundaron Mysten Labs en 2021 y desde allí construyeron Sui. Otros fundaron Aptos. Dos redes distintas, nacidas de la misma canción. El 3 de mayo de 2023, Sui abrió su red principal con más de cien validadores."
+        },
+        {
+          "kind": "dato",
+          "head": "La red en 2026",
+          "datos": [
+            {
+              "valor": "10.000 M",
+              "etiqueta": "tope de suministro",
+              "cue": "diez mil millones"
+            },
+            {
+              "valor": "4.140 M",
+              "etiqueta": "en circulación",
+              "cue": "cuatro mil ciento cuarenta"
+            },
+            {
+              "valor": "123",
+              "etiqueta": "validadores activos",
+              "cue": "ciento veintitrés validadores"
+            },
+            {
+              "valor": "18",
+              "etiqueta": "coeficiente Nakamoto",
+              "cue": "coeficiente Nakamoto de dieciocho"
+            }
+          ],
+          "vo": "Para ubicarnos: el suministro máximo de SUI es de diez mil millones de monedas; en 2026 circulaban unos cuatro mil ciento cuarenta millones, es decir, poco más del cuarenta por ciento. La red tenía ciento veintitrés validadores activos y un coeficiente Nakamoto de dieciocho, una medida de cuántos actores harían falta para coordinar un ataque. No son números de marketing: muestran una red grande, pero todavía con una parte importante de la oferta bloqueada y con poder repartido entre pocos operadores."
+        }
+      ]
+    },
+    {
+      "titulo": "Objetos en lugar de cuentas",
+      "sub": "La idea que cambia todo",
+      "icono": "moneda",
+      "vo": "Capítulo tres. Acá está la diferencia más profunda. Sui no organiza el mundo en cuentas: lo organiza en objetos.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Una cuenta o una billetera de fichas",
+          "a": {
+            "icono": "billetera",
+            "label": "Una cuenta",
+            "cue": "una cuenta bancaria"
+          },
+          "b": {
+            "icono": "moneda",
+            "label": "Muchos objetos",
+            "cue": "una billetera llena de fichas"
+          },
+          "simbolo": "→",
+          "nota": {
+            "text": "Cada objeto tiene ID, dueño y versión.",
+            "cue": "un identificador, un dueño y una versión"
+          },
+          "vo": "Pensá en la diferencia entre una cuenta bancaria y una billetera llena de fichas. En Ethereum, tu dirección tiene un saldo: una cuenta con un número que sube o baja. En Sui, cada moneda, cada entrada y cada personaje es una ficha separada, con un identificador, un dueño y una versión. Si mandás una ficha, cambia de dueño; no se resta de un saldo global. Esa diferencia parece menor, pero cambia todo lo que viene después."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Bitcoin, Ethereum y Sui",
+          "cols": [
+            {
+              "titulo": "Bitcoin y Ethereum",
+              "icono": "mundo",
+              "items": [
+                {
+                  "text": "El saldo vive en una cuenta",
+                  "cue": "dentro de una cuenta"
+                },
+                {
+                  "text": "Las operaciones compiten por orden",
+                  "cue": "sin pelear por el mismo contador"
+                },
+                {
+                  "text": "El contrato actualiza saldos",
+                  "cue": "actualiza saldos"
+                }
+              ]
+            },
+            {
+              "titulo": "Sui",
+              "icono": "moneda",
+              "items": [
+                {
+                  "text": "Cada activo es un objeto",
+                  "cue": "cada activo es un objeto"
+                },
+                {
+                  "text": "Dos operaciones van en paralelo",
+                  "cue": "se procesen en paralelo"
+                },
+                {
+                  "text": "El objeto tiene identidad propia",
+                  "cue": "identidad propia"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparado con Bitcoin y Ethereum, el cambio es de fondo. En Bitcoin, las monedas son salidas no gastadas que pertenecen a una dirección; en Ethereum, un contrato actualiza saldos dentro de una cuenta. En Sui, cada activo es un objeto con identidad propia. Eso permite que dos operaciones sobre objetos distintos se procesen en paralelo, sin pelear por el mismo contador. La contra es que el modelo es más difícil de programar y de explicar: no todo el mundo piensa en objetos."
+        },
+        {
+          "kind": "tabla",
+          "head": "Tres formas de guardar valor",
+          "cols": [
+            "Modelo",
+            "Cómo guarda",
+            "Ejemplo"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Bitcoin",
+                "Salidas no gastadas",
+                "Una dirección con monedas"
+              ],
+              "cue": "Bitcoin guarda salidas no gastadas"
+            },
+            {
+              "celdas": [
+                "Ethereum",
+                "Cuentas y saldos",
+                "Un contrato actualiza tu saldo"
+              ],
+              "cue": "Ethereum guarda cuentas y saldos"
+            },
+            {
+              "celdas": [
+                "Sui",
+                "Objetos con dueño",
+                "Una moneda con ID y versión"
+              ],
+              "cue": "Sui guarda objetos con dueño"
+            }
+          ],
+          "vo": "La tabla lo resume. Bitcoin guarda salidas no gastadas: como billetes con número de serie. Ethereum guarda cuentas y saldos: como una planilla que un contrato actualiza. Sui guarda objetos con dueño, identificador y versión: como fichas que se mueven de mano en mano. Ninguno es mejor en todo. Bitcoin es simple y resistente; Ethereum tiene el ecosistema más grande; Sui apuesta a la paralelización y a una experiencia más parecida a una aplicación común. Lo importante es entender que la palabra moneda tapa tres modelos distintos."
+        }
+      ]
+    },
+    {
+      "titulo": "El camino rápido",
+      "sub": "Cuando no hace falta consenso",
+      "icono": "cohete",
+      "vo": "Capítulo cuatro. Si cada objeto tiene dueño, hay operaciones que no necesitan que toda la red se ponga de acuerdo. Ahí está la velocidad de Sui.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Transferir un auto",
+          "a": {
+            "icono": "llave",
+            "label": "Tu objeto",
+            "cue": "el único dueño"
+          },
+          "b": {
+            "icono": "grupo",
+            "label": "La red",
+            "cue": "miles de validadores"
+          },
+          "simbolo": "→",
+          "nota": {
+            "text": "Camino rápido: sin consenso general.",
+            "cue": "camino rápido de Sui"
+          },
+          "vo": "Volvé a la imagen de la ficha. Si sos el único dueño y nadie más puede tocarla, no hace falta que miles de validadores voten el orden. Alcanza con que la operación sea válida y que el objeto no se haya usado antes. Es como transferir un auto: si el título está a tu nombre y nadie más lo disputa, no necesitás una asamblea. Ese es el camino rápido de Sui: las transacciones de un solo dueño se ordenan fuera del consenso general."
+        },
+        {
+          "kind": "flujo",
+          "head": "Una transferencia simple",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Tu billetera",
+              "detalle": "Firma la operación",
+              "cue": "firma la operación"
+            },
+            {
+              "icono": "moneda",
+              "label": "El objeto",
+              "detalle": "Se verifica la versión",
+              "cue": "esa versión sea la última"
+            },
+            {
+              "icono": "check",
+              "label": "Los validadores",
+              "detalle": "Verifican y confirman",
+              "cue": "verifican la firma"
+            }
+          ],
+          "vo": "El flujo es corto. Tu billetera firma la operación y presenta el objeto con su versión actual. Los validadores verifican la firma y que esa versión sea la última. Si todo coincide, el objeto cambia de dueño y la transacción queda confirmada. No hay una votación global para decidir el orden, porque el orden no cambia el resultado: solo importa que el objeto no se use dos veces. Por eso una transferencia simple puede tardar menos de medio segundo."
+        }
+      ]
+    },
+    {
+      "titulo": "Consenso",
+      "sub": "De Narwhal a Mysticeti",
+      "icono": "red",
+      "vo": "Capítulo cinco. Cuando el objeto es compartido, la historia cambia: ahí sí hace falta consenso. Sui pasó por dos diseños.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Cómo cambió el consenso",
+          "eventos": [
+            {
+              "fecha": "2021",
+              "titulo": "Narwhal y Bullshark",
+              "detalle": "Separar mempool y orden",
+              "cue": "Narwhal y Bullshark"
+            },
+            {
+              "fecha": "2023",
+              "titulo": "Red principal",
+              "detalle": "El primer consenso en producción",
+              "cue": "primer diseño"
+            },
+            {
+              "fecha": "jul 2024",
+              "titulo": "Mysticeti",
+              "detalle": "DAG sin certificados",
+              "cue": "En julio de 2024"
+            },
+            {
+              "fecha": "nov 2025",
+              "titulo": "Mysticeti v2",
+              "detalle": "Validación integrada",
+              "cue": "noviembre de 2025"
+            }
+          ],
+          "vo": "El primer diseño se llamó Narwhal y Bullshark. Narwhal se ocupaba de difundir los datos y Bullshark de ordenarlos, en dos capas separadas. Funcionaba, pero cada bloque necesitaba certificados y eso agregaba viajes de ida y vuelta entre validadores. En julio de 2024, la red cambió a Mysticeti, un consenso basado en un grafo acíclico dirigido, o DAG, que elimina la certificación previa. En noviembre de 2025 llegó Mysticeti v2, que integra la validación de transacciones dentro del consenso y reduce trabajo redundante. La evolución no fue cosmética: cambió la latencia y el costo de operar un validador."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cómo se confirma un bloque",
+          "nodos": [
+            {
+              "icono": "bloques",
+              "label": "Propuesta",
+              "detalle": "Un validador propone un bloque",
+              "cue": "proponen bloques"
+            },
+            {
+              "icono": "red",
+              "label": "DAG",
+              "detalle": "Los bloques se enlazan sin certificado",
+              "cue": "enlazan en un DAG"
+            },
+            {
+              "icono": "foco",
+              "label": "Ancla",
+              "detalle": "Se elige un bloque de referencia",
+              "cue": "bloques ancla"
+            },
+            {
+              "icono": "check",
+              "label": "Commit",
+              "detalle": "Se confirma el orden",
+              "cue": "se comprometen"
+            }
+          ],
+          "vo": "El flujo de Mysticeti es más directo. Los validadores proponen bloques y los enlazan en un DAG, sin pedir una firma colectiva por cada bloque. Cada ronda elige uno o más bloques ancla, y una regla de confirmación decide cuáles se comprometen. Como el grafo ya contiene la evidencia de lo que pasó antes, no hace falta certificar cada pieza por separado. El resultado, medido por el equipo con ciento treinta y siete validadores, fue una latencia mediana de seiscientos cincuenta milisegundos frente a casi dos coma nueve segundos del diseño anterior. En condiciones ideales, la red dice llegar a trescientos noventa milisegundos."
+        }
+      ]
+    },
+    {
+      "titulo": "Experiencia de usuario",
+      "sub": "Entrar sin saber de cripto",
+      "icono": "celular",
+      "vo": "Capítulo seis. La parte técnica explica la velocidad; la parte de experiencia explica por qué alguien que nunca usó cripto podría entrar sin saber qué es una semilla.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres puertas de entrada",
+          "icono": "llave",
+          "items": [
+            {
+              "text": "Entrar con Google o Twitch",
+              "cue": "Google, Facebook o Twitch"
+            },
+            {
+              "text": "Que otro pague la comisión",
+              "cue": "pague el gas"
+            },
+            {
+              "text": "Varias acciones en una sola firma",
+              "cue": "una sola firma"
+            }
+          ],
+          "vo": "Sui atacó tres fricciones clásicas. La primera: crear una billetera y guardar doce palabras. zkLogin permite entrar con una cuenta de Google, Facebook o Twitch, y genera una dirección de Sui sin mostrar la clave privada. La segunda: pagar la comisión antes de tener fondos. Las transacciones patrocinadas dejan que una aplicación pague el gas. La tercera: firmar cinco veces para hacer una operación. Los bloques de transacción programables permiten encadenar hasta mil veinticuatro acciones y confirmarlas todas juntas, o ninguna. Para el usuario es una sola firma; para el desarrollador, una transacción atómica."
+        },
+        {
+          "kind": "flujo",
+          "head": "De un login a una transacción",
+          "nodos": [
+            {
+              "icono": "celular",
+              "label": "Login",
+              "detalle": "Google o Twitch",
+              "cue": "Entrás con una cuenta"
+            },
+            {
+              "icono": "candado",
+              "label": "Prueba",
+              "detalle": "zkLogin crea la cuenta",
+              "cue": "zkLogin prueba"
+            },
+            {
+              "icono": "billetera",
+              "label": "Patrocinio",
+              "detalle": "La app paga el gas",
+              "cue": "pagar la comisión"
+            },
+            {
+              "icono": "bloques",
+              "label": "PTB",
+              "detalle": "Varias acciones, una firma",
+              "cue": "bloque programable"
+            }
+          ],
+          "vo": "El recorrido se entiende mejor como un embudo. Entrás con una cuenta que ya tenés; zkLogin prueba que esa cuenta te pertenece sin revelar tus datos en la cadena. La aplicación puede pagar la comisión, así que no necesitás comprar SUI antes de probar. Y si la operación requiere varios pasos, como depositar, cambiar y prestar, un bloque programable los ejecuta en orden y de forma atómica. Para el usuario es una sola confirmación; para el desarrollador, una sola transacción. Esa comodidad es real, pero depende de que la aplicación y el proveedor de identidad se comporten bien."
+        }
+      ]
+    },
+    {
+      "titulo": "El robo de 2025",
+      "sub": "Cetus y el dilema de congelar",
+      "icono": "alerta",
+      "vo": "Capítulo siete. La comodidad tiene una contraparte. En mayo de 2025, un robo puso a Sui frente a una decisión que ninguna blockchain quiere tomar.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Cinco días que marcaron la red",
+          "eventos": [
+            {
+              "fecha": "22 may 2025",
+              "titulo": "Ataque a Cetus",
+              "detalle": "Un fallo en código de terceros",
+              "cue": "El veintidós de mayo de 2025"
+            },
+            {
+              "fecha": "27 may 2025",
+              "titulo": "Votación",
+              "detalle": "Los validadores deciden",
+              "cue": "El veintisiete de mayo"
+            },
+            {
+              "fecha": "29 may 2025",
+              "titulo": "90,9 % sí",
+              "detalle": "Los fondos van a un multisig",
+              "cue": "noventa coma nueve por ciento"
+            },
+            {
+              "fecha": "jun 2025",
+              "titulo": "Reapertura",
+              "detalle": "Cetus vuelve con compensación",
+              "cue": "Cetus reabrió en junio"
+            }
+          ],
+          "vo": "El veintidós de mayo de 2025, un atacante explotó un fallo en el código de Cetus, el exchange descentralizado más grande de Sui. Se llevó doscientos veintitrés millones de dólares en activos. Los validadores reaccionaron rápido y congelaron unos ciento sesenta y dos millones que seguían en la red; el resto ya había cruzado a Ethereum. Para devolver el dinero, Cetus pidió una votación comunitaria. El veintisiete de mayo empezó el voto y dos días después, con el noventa coma nueve por ciento del stake a favor, se aprobó una actualización de protocolo. Los fondos pasaron a una billetera con cuatro de seis firmas: dos de Cetus, dos de la Fundación Sui y dos de la auditora OtterSec. Cetus reabrió en junio y cubrió las pérdidas con sus reservas, un préstamo de treinta millones de la fundación y los activos recuperados."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Dos lecturas del mismo rescate",
+          "cols": [
+            {
+              "titulo": "Lo que se ganó",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Usuarios recuperaron fondos",
+                  "cue": "usuarios recuperaron"
+                },
+                {
+                  "text": "La respuesta fue rápida",
+                  "cue": "respuesta fue rápida"
+                },
+                {
+                  "text": "La red coordinó una crisis",
+                  "cue": "coordinar una crisis"
+                }
+              ]
+            },
+            {
+              "titulo": "Lo que se puso en duda",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Los validadores pueden intervenir",
+                  "cue": "puede intervenir una dirección"
+                },
+                {
+                  "text": "No la aprobaron todos los usuarios",
+                  "cue": "no por todos los usuarios"
+                },
+                {
+                  "text": "El poder de decidir quedó en debate",
+                  "cue": "quién tiene el poder"
+                }
+              ]
+            }
+          ],
+          "vo": "La votación tuvo dos lecturas. A favor: los usuarios recuperaron gran parte de su dinero, la respuesta fue rápida y la red demostró que puede coordinar una crisis. En contra: para congelar y mover fondos hizo falta una actualización de protocolo aprobada por validadores que representan el stake, no por todos los usuarios. Una blockchain que puede intervenir una dirección también puede intervenir otra. Los defensores dicen que fue un caso excepcional, con cuentas identificadas y un plan público de devolución. Los críticos dicen que la excepción es justamente el problema: define quién tiene el poder cuando la regla estorba."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "El dilema no se resuelve solo",
+          "items": [
+            {
+              "text": "La intervención fue transparente",
+              "cue": "intervención fue transparente"
+            },
+            {
+              "text": "Pero creó un precedente",
+              "cue": "creó un precedente"
+            },
+            {
+              "text": "La confianza no es neutral",
+              "cue": "confianza no es neutral"
+            }
+          ],
+          "consejo": "Una red puede protegerte y también decidir por vos.",
+          "vo": "Quedate con la pregunta, no con la respuesta fácil. La intervención fue transparente: hubo una votación, un contrato público y una billetera con varios firmantes. Pero creó un precedente. Si mañana el caso es menos claro, ¿quién decide qué es un robo y qué es un error? ¿Los validadores, la fundación, los grandes stakers? Sui no es la única red que puede hacer algo así, pero fue una de las pocas que lo hizo a la vista de todos. Eso no la vuelve centralizada por definición, ni tampoco descentralizada por decreto. La confianza no es neutral: siempre alguien tiene la llave de la excepción."
+        }
+      ]
+    },
+    {
+      "titulo": "Las monedas del ecosistema",
+      "sub": "SUI, USDC y los tokens de servicios",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Sui tiene una moneda principal y un ecosistema que creció alrededor de su libro de órdenes y su capa de almacenamiento.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "SUI",
+              "color": "#4DA2FF",
+              "nombre": "SUI",
+              "rol": "Fees, staking y seguridad; tope de 10.000 millones",
+              "cue": "SUI es la moneda principal"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar nativo de Circle en Sui",
+              "cue": "USDC es el dólar nativo"
+            },
+            {
+              "ticker": "WAL",
+              "color": "#7C5CFF",
+              "nombre": "WAL",
+              "rol": "Token de Walrus, la red de almacenamiento",
+              "cue": "WAL es el token de Walrus"
+            },
+            {
+              "ticker": "DEEP",
+              "color": "#2EBD85",
+              "nombre": "DEEP",
+              "rol": "Token de DeepBook, el libro de órdenes nativo",
+              "cue": "DEEP es el token de DeepBook"
+            }
+          ],
+          "vo": "SUI es la moneda principal: paga comisiones, asegura la red y se usa para staking. Tiene un tope de diez mil millones y en 2026 circulaba poco más del cuarenta por ciento. USDC es el dólar nativo de Circle y la stablecoin más usada en la red. WAL es el token de Walrus, la red de almacenamiento lanzada en marzo de 2025. DEEP es el token de DeepBook, el libro de órdenes nativo que existe desde julio de 2023. No son monedas que compitan entre sí: cada una paga un servicio distinto dentro del mismo ecosistema."
+        },
+        {
+          "kind": "dato",
+          "head": "La foto de 2026",
+          "datos": [
+            {
+              "valor": "10.000 M",
+              "etiqueta": "tope de SUI",
+              "cue": "tope es de diez mil millones"
+            },
+            {
+              "valor": "41,4 %",
+              "etiqueta": "en circulación",
+              "cue": "cuarenta y uno coma cuatro"
+            },
+            {
+              "valor": "123",
+              "etiqueta": "validadores activos",
+              "cue": "ciento veintitrés validadores activos"
+            },
+            {
+              "valor": "18",
+              "etiqueta": "coeficiente Nakamoto",
+              "cue": "coeficiente Nakamoto de dieciocho"
+            }
+          ],
+          "vo": "Los números ayudan a dimensionar. El tope es de diez mil millones de SUI; en 2026 había unos cuatro mil ciento cuarenta millones en circulación, un cuarenta y uno coma cuatro por ciento. La red tenía ciento veintitrés validadores activos y un coeficiente Nakamoto de dieciocho, es decir, harían falta al menos dieciocho actores independientes para reunir un tercio del stake. Es una foto, no una garantía: la cantidad de validadores y el reparto cambian con cada época, y el precio no dice nada sobre la salud de la red."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas y desventajas",
+      "sub": "Cuándo encaja y cuándo no",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. Ninguna arquitectura es gratis. Estas son las ventajas y las desventajas de Sui, sin marketing.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Buena elección si…",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Querés una experiencia simple",
+                  "cue": "experiencia simple"
+                },
+                {
+                  "text": "Tu app toca objetos separados",
+                  "cue": "objetos separados"
+                },
+                {
+                  "text": "Te importa la latencia baja",
+                  "cue": "latencia baja"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces si…",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Necesitás máxima neutralidad",
+                  "cue": "máxima neutralidad"
+                },
+                {
+                  "text": "Dependés de un estado global",
+                  "cue": "estado global"
+                },
+                {
+                  "text": "Querés el ecosistema más grande",
+                  "cue": "ecosistema más grande"
+                }
+              ]
+            }
+          ],
+          "vo": "Sui brilla si querés una experiencia simple, si tu aplicación toca muchos objetos separados o si la latencia baja es central. También si te importa el gaming y los activos digitales, porque el modelo de objetos encaja bien con inventarios y personajes. Pensalo dos veces si necesitás la máxima neutralidad, si tu aplicación depende de un estado global muy compartido o si querés el ecosistema más grande y líquido. En esos casos, Ethereum o Solana pueden ser mejores opciones. No existe la red perfecta: existe la red que encaja con tu problema."
+        },
+        {
+          "kind": "comparacion",
+          "head": "El balance",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Confirmación rápida",
+                  "cue": "confirmación rápida"
+                },
+                {
+                  "text": "Paralelización por objetos",
+                  "cue": "paralelización por objetos"
+                },
+                {
+                  "text": "Entrada con cuentas conocidas",
+                  "cue": "entrada con cuentas conocidas"
+                },
+                {
+                  "text": "Libro de órdenes nativo",
+                  "cue": "libro de órdenes nativo"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "Poder de los validadores",
+                  "cue": "poder de los validadores"
+                },
+                {
+                  "text": "Curva de aprendizaje del modelo",
+                  "cue": "curva de aprendizaje"
+                },
+                {
+                  "text": "Red joven y menos liquidez",
+                  "cue": "la red es más joven"
+                },
+                {
+                  "text": "Dependencia de pocas apps",
+                  "cue": "pocas aplicaciones"
+                }
+              ]
+            }
+          ],
+          "vo": "En la columna positiva: confirmación rápida, paralelización por objetos, entrada con cuentas conocidas y un libro de órdenes nativo. En la negativa: el poder de los validadores quedó expuesto en 2025, el modelo de objetos tiene una curva de aprendizaje, la red es más joven y su liquidez es menor que la de Ethereum. Además, buena parte de la actividad depende de pocas aplicaciones y de incentivos. Sui es prometedora, pero no es una apuesta gratis. La pregunta no es si es la mejor red, sino si su diseño encaja con lo que querés construir o usar."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Cuatro ideas para llevarte",
+      "icono": "libro",
+      "vo": "Capítulo diez. Cerramos con cuatro ideas que resumen la historia y el funcionamiento de Sui.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cuatro ideas",
+          "resumen": [
+            {
+              "text": "Todo es un objeto con dueño y versión",
+              "cue": "objeto con dueño y versión"
+            },
+            {
+              "text": "Lo propio va rápido; lo compartido necesita consenso",
+              "cue": "lo compartido necesita consenso"
+            },
+            {
+              "text": "Mysticeti bajó la latencia",
+              "cue": "Mysticeti bajó la latencia"
+            },
+            {
+              "text": "En 2025, los validadores congelaron un robo",
+              "cue": "validadores congelaron un robo"
+            }
+          ],
+          "proximoCue": "vamos a ver Hyperliquid",
+          "vo": "Recapitulando: en Sui todo es un objeto con dueño y versión; lo que tiene un solo dueño va por el camino rápido y lo compartido necesita consenso; Mysticeti bajó la latencia y redujo el costo de los validadores; y en 2025 los validadores congelaron un robo, lo que abrió un debate que sigue abierto. En el próximo video vamos a ver Hyperliquid, una red entera construida para operar derivados, con sus propios riesgos. Nos vemos ahí. Si te sirvió, compartilo con alguien que quiera entender qué hay debajo de una blockchain. Sui demuestra que cambiar la unidad básica cambia todo lo demás."
+        }
+      ]
+    }
+  ]
+}

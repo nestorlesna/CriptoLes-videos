@@ -1,0 +1,766 @@
+{
+  "slug": "polkadot",
+  "titulo": "Polkadot: muchas cadenas, una seguridad",
+  "red": "Polkadot",
+  "color": "#E6007A",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Avalanche",
+  "miniatura": {
+    "ticker": "DOT",
+    "titulo": [
+      "Polkadot",
+      "**muchas cadenas**",
+      "**una seguridad**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Polkadot explicado: muchas cadenas con una sola seguridad | Cripto desde cero",
+    "descripcion": "Polkadot — Del cofundador de Ethereum a una red de redes: la venta de 2017, el error que congeló medio millón de ETH, Kusama, las subastas de parachains, el giro al alquiler de cómputo y el proyecto JAM.\n\nUndécima entrega de la serie sobre las grandes redes. Con ejemplos claros: la cadena central, la seguridad compartida, los mensajes entre cadenas, las subastas que se volvieron coretime y la migración de 2025 a la cadena de activos.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• DOT: la moneda nativa de Polkadot, usada para seguridad, voto y cómputo.\n• Parachain: una cadena conectada a la cadena central que comparte su seguridad.\n• Relay chain: la cadena central que coordina y protege a las parachains.\n• XCM: el formato de mensajes entre cadenas de Polkadot.\n• Coretime: el derecho a usar cómputo de la red, comprado por bloques o por periodos.\n• JAM: la próxima máquina de cómputo, todavía sin fecha de activación.\n\nOJO CON\nPolkadot es técnicamente ambiciosa y eso tiene un costo: complejidad, liquidez repartida entre cadenas y una hoja de ruta que cambió varias veces. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Polkadot #DOT #Parachains #JAM #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "polkadot",
+      "dot",
+      "qué es polkadot",
+      "polkadot explicado",
+      "gavin wood",
+      "parachains",
+      "kusama",
+      "jam polkadot",
+      "coretime",
+      "seguridad compartida",
+      "criptomonedas en español",
+      "cripto desde cero"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 11",
+        "titulo": [
+          "Polkadot",
+          "**muchas cadenas**",
+          "**una seguridad**"
+        ],
+        "sub": "La red que quiso conectar todas las blockchains",
+        "ticker": "DOT",
+        "vo": "Hay una idea que aparece una y otra vez en el mundo cripto: en lugar de una sola blockchain que haga todo, tener muchas cadenas especializadas que se hablen entre sí. Polkadot es el intento más ambicioso de construir eso. La pensó Gavin Wood, uno de los cofundadores de Ethereum, el hombre que escribió el paper amarillo y propuso el lenguaje Solidity. En 2017 vendió el proyecto por unos ciento cuarenta y cinco millones de dólares. Un mes después, un error en una billetera multifirma congeló medio millón de ethers, incluida buena parte de ese dinero. La red tardó tres años más en lanzarse, pasó por una hermana caótica llamada Kusama, repartió lugares con subastas, cambió de modelo y hoy se prepara para una máquina nueva. En este video vamos a entender cómo funciona, por qué cambió tantas veces y qué estás confiando cuando la usás. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué es una parachain?",
+              "cue": "qué es una parachain"
+            },
+            {
+              "text": "¿Por qué cambió de modelo?",
+              "cue": "por qué cambió de modelo"
+            },
+            {
+              "text": "¿Qué es JAM y qué falta?",
+              "cue": "qué falta"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. La primera: qué es una parachain y por qué no es solo otra blockchain. La segunda: por qué cambió de modelo, de subastas a alquiler de cómputo. Y la tercera: qué es JAM y qué falta para que la red sea otra cosa. Si entendés esas tres, entendés Polkadot y entendés por qué su historia está llena de giros."
+        }
+      ]
+    },
+    {
+      "titulo": "El cofundador que escribió el manual",
+      "sub": "Gavin Wood, de Ethereum a Parity",
+      "icono": "persona",
+      "vo": "Capítulo dos. Antes de Polkadot, Gavin Wood ya había dejado una marca enorme en Ethereum.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De Ethereum a Polkadot",
+          "eventos": [
+            {
+              "fecha": "2014",
+              "titulo": "El paper amarillo",
+              "detalle": "La especificación técnica de Ethereum",
+              "cue": "el paper amarillo"
+            },
+            {
+              "fecha": "2014",
+              "titulo": "Propone Solidity",
+              "detalle": "El lenguaje de los contratos",
+              "cue": "Solidity"
+            },
+            {
+              "fecha": "ene 2016",
+              "titulo": "Se va de Ethereum",
+              "detalle": "Funda Parity",
+              "cue": "En enero de 2016"
+            },
+            {
+              "fecha": "oct 2016",
+              "titulo": "Publica Polkadot",
+              "detalle": "Un documento, no un producto",
+              "cue": "En octubre de 2016"
+            },
+            {
+              "fecha": "2017",
+              "titulo": "Nace la Fundación Web3",
+              "detalle": "Con Peter Czaban",
+              "cue": "Fundación Web3"
+            }
+          ],
+          "vo": "Gavin Wood escribió el paper amarillo, la especificación técnica que describió cómo funcionaba Ethereum, y propuso Solidity, el lenguaje para escribir contratos. En enero de 2016 dejó la Fundación Ethereum por diferencias sobre cómo se gobernaba el proyecto y fundó Parity, una empresa de infraestructura. En octubre de 2016 publicó el primer documento de Polkadot: no era una aplicación, era un plano para conectar blockchains. En 2017 creó la Fundación Web3 con Peter Czaban y Robert Habermeier, que también es cofundador del proyecto. La idea era sencilla de enunciar y difícil de construir: una cadena central que diera seguridad a muchas cadenas conectadas."
+        }
+      ]
+    },
+    {
+      "titulo": "La venta y el error que congeló todo",
+      "sub": "Octubre y noviembre de 2017",
+      "icono": "alerta",
+      "vo": "Capítulo tres. La historia de Polkadot tiene un antes y un después: una venta récord y un error que todavía duele.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Dos meses que lo cambiaron todo",
+          "eventos": [
+            {
+              "fecha": "oct 2017",
+              "titulo": "Venta récord",
+              "detalle": "Unos 145 millones en ETH",
+              "cue": "En octubre de 2017"
+            },
+            {
+              "fecha": "6 nov 2017",
+              "titulo": "La billetera se rompe",
+              "detalle": "Medio millón de ETH congelados",
+              "cue": "El 6 de noviembre"
+            },
+            {
+              "fecha": "2018",
+              "titulo": "Intentos de recuperación",
+              "detalle": "Sin acuerdo en la red",
+              "cue": "En 2018"
+            },
+            {
+              "fecha": "2019",
+              "titulo": "Otra venta",
+              "detalle": "Unos 43 millones",
+              "cue": "En 2019"
+            }
+          ],
+          "vo": "En octubre de 2017, la Fundación Web3 vendió el cincuenta por ciento del suministro inicial y recaudó unos ciento cuarenta y cinco millones de dólares en ethers. Fue una de las ventas más grandes de la época. El 6 de noviembre, un error en la biblioteca de las billeteras multifirma de Parity dejó congelados unos quinientos trece mil ethers, incluida buena parte del dinero de Polkadot. En 2018 hubo intentos de recuperar los fondos con cambios en Ethereum, pero no hubo acuerdo. En 2019 el proyecto hizo otra venta privada por unos cuarenta y tres millones y siguió adelante. El mensaje fue duro: en cripto, un contrato puede fallar para siempre, y nadie puede deshacerlo."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Qué quedó trabado",
+          "items": [
+            {
+              "text": "Buena parte del dinero de la venta",
+              "cue": "buena parte del dinero"
+            },
+            {
+              "text": "Un error en una biblioteca compartida",
+              "cue": "biblioteca compartida"
+            },
+            {
+              "text": "Fondos que nunca se pudieron mover",
+              "cue": "nunca se pudieron mover"
+            }
+          ],
+          "consejo": "La inmutabilidad también protege errores.",
+          "vo": "El problema no fue una clave robada. Fue un error en una biblioteca compartida: alguien inicializó una billetera de una forma que permitió borrar su código y congelar todo lo que tenía adentro. Entre lo trabado había buena parte del dinero de la venta, y esos fondos nunca se pudieron mover. La lección quedó en el diseño de Polkadot: la red se pensó para actualizarse sin fracturarse, pero también para que los errores no se puedan borrar a dedo. La inmutabilidad también protege errores, y eso es tan incómodo como suena."
+        }
+      ]
+    },
+    {
+      "titulo": "Muchas cadenas, una seguridad",
+      "sub": "La cadena central y las parachains",
+      "icono": "red",
+      "vo": "Capítulo cuatro. Acá está el corazón de la idea: una cadena central que coordina y protege a muchas cadenas especializadas.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cómo se organiza",
+          "capas": [
+            {
+              "titulo": "La cadena central",
+              "detalle": "Coordina el consenso y la seguridad",
+              "icono": "escudo",
+              "color": "var(--surface)",
+              "cue": "La cadena central"
+            },
+            {
+              "titulo": "Las parachains",
+              "detalle": "Cada una con sus reglas y su uso",
+              "icono": "bloques",
+              "color": "var(--surface)",
+              "cue": "parachains"
+            },
+            {
+              "titulo": "XCM",
+              "detalle": "El formato para hablar entre cadenas",
+              "icono": "mensaje",
+              "color": "var(--surface)",
+              "cue": "XCM"
+            }
+          ],
+          "vo": "La cadena central, o relay chain, no ejecuta aplicaciones: coordina el consenso, reparte el trabajo y aporta seguridad. Las parachains son cadenas conectadas que sí ejecutan lo suyo: finanzas, juegos, identidad, lo que sea, cada una con sus propias reglas. Y XCM es el formato de mensajes que les permite hablar entre ellas. La gracia es que una parachain no tiene que contratar su propia seguridad: la hereda de la cadena central. Es como un edificio con un sistema de vigilancia compartido: cada oficina tiene su negocio, pero la seguridad es del edificio."
+        },
+        {
+          "kind": "red",
+          "head": "Seguridad compartida",
+          "nodos": 24,
+          "ancho": 1100,
+          "semilla": 11,
+          "origen": 4,
+          "aparece": {
+            "text": "Los nodos de la red",
+            "cue": "Mirá la red"
+          },
+          "onda": {
+            "text": "La seguridad se comparte",
+            "cue": "propia seguridad"
+          },
+          "caida": {
+            "text": "Si una cadena falla, la red sigue",
+            "cue": "una cadena falla",
+            "nodos": [
+              3,
+              8,
+              14
+            ]
+          },
+          "notas": [
+            {
+              "text": "Los validadores aseguran todas las cadenas",
+              "cue": "validadores"
+            },
+            {
+              "text": "Una cadena no necesita su propia seguridad",
+              "cue": "no necesita"
+            },
+            {
+              "text": "El costo se reparte entre todos",
+              "cue": "se reparte"
+            }
+          ],
+          "vo": "Mirá la red. Los validadores no pertenecen a una sola parachain: aseguran el conjunto. Una cadena nueva no necesita construir su propia seguridad desde cero, porque no necesita hacerlo: la toma de la cadena central. El costo se reparte entre todos. Si una cadena falla, la red sigue funcionando. Esa es la promesa y también la dependencia: si la cadena central se detiene, se detiene todo. Por eso Polkadot invierte tanto en su consenso y por eso los cambios de diseño son tan delicados."
+        },
+        {
+          "kind": "flujo",
+          "head": "Un mensaje entre cadenas",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Un usuario",
+              "detalle": "Firma una operación",
+              "cue": "Un usuario"
+            },
+            {
+              "icono": "bloques",
+              "label": "Su parachain",
+              "detalle": "Ejecuta y produce",
+              "cue": "Su parachain"
+            },
+            {
+              "icono": "escudo",
+              "label": "La central",
+              "detalle": "Ordena y valida",
+              "cue": "La central"
+            },
+            {
+              "icono": "mensaje",
+              "label": "Otra cadena",
+              "detalle": "Recibe el mensaje",
+              "cue": "otra cadena"
+            }
+          ],
+          "token": {
+            "icono": "mensaje"
+          },
+          "nota": {
+            "text": "XCM no es un puente: es un idioma común.",
+            "cue": "no es un puente"
+          },
+          "vo": "El recorrido de un mensaje es así. Un usuario firma una operación en su parachain. Su parachain la ejecuta y produce su bloque. La central ordena y valida ese bloque con el resto. Y si la operación tiene que llegar a otra cadena, sale un mensaje XCM que la otra recibe. XCM no es un puente: es un idioma común entre cadenas que ya comparten seguridad. Los puentes de verdad, hacia Ethereum o Bitcoin, son otra cosa y tienen otros riesgos. Esa diferencia importa: compartir seguridad no es lo mismo que confiar en un puente."
+        }
+      ]
+    },
+    {
+      "titulo": "Kusama, la hermana caótica",
+      "sub": "Probar con dinero real",
+      "icono": "manzana",
+      "vo": "Capítulo cinco. Antes de lanzar Polkadot, el equipo puso a prueba todo en una red aparte, con dinero real y reglas más rápidas.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos redes, dos ritmos",
+          "cols": [
+            {
+              "titulo": "Polkadot",
+              "icono": "escudo",
+              "items": [
+                {
+                  "text": "Producción estable",
+                  "cue": "Producción estable"
+                },
+                {
+                  "text": "Gobernanza lenta",
+                  "cue": "Gobernanza lenta"
+                },
+                {
+                  "text": "Más valor en juego",
+                  "cue": "Más valor en juego"
+                },
+                {
+                  "text": "Para reglas finales",
+                  "cue": "reglas finales"
+                }
+              ]
+            },
+            {
+              "titulo": "Kusama",
+              "icono": "cohete",
+              "items": [
+                {
+                  "text": "Cambios rápidos",
+                  "cue": "cambios rápidos"
+                },
+                {
+                  "text": "Decisiones en días",
+                  "cue": "decisiones en días"
+                },
+                {
+                  "text": "Menos valor en juego",
+                  "cue": "menos valor en juego"
+                },
+                {
+                  "text": "Para experimentar",
+                  "cue": "experimentar"
+                }
+              ]
+            }
+          ],
+          "vo": "Kusama nació en 2019 como una red hermana, no como una red de prueba gratis. Tiene su propio token, KSM, y su propio valor en juego. La diferencia es el ritmo: en Kusama los cambios se aprueban más rápido y se espera que haya caos; en Polkadot las reglas son más lentas y más conservadoras. Producción estable contra cambios rápidos. Gobernanza lenta contra decisiones en días. Más valor en juego contra menos valor en juego. Kusama es para experimentar; Polkadot, para reglas finales. Esa separación permitió probar ideas en Kusama antes de llevarlas a la red grande."
+        }
+      ]
+    },
+    {
+      "titulo": "Las subastas de lugares",
+      "sub": "Préstamos comunitarios por un slot",
+      "icono": "balanza",
+      "vo": "Capítulo seis. Durante años, para tener una parachain había que ganar una subasta. Y para ganarla, había que pedir prestado.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo se ganaba un lugar",
+          "nodos": [
+            {
+              "icono": "cohete",
+              "label": "Un proyecto",
+              "detalle": "Quiere una parachain",
+              "cue": "Un proyecto"
+            },
+            {
+              "icono": "grupo",
+              "label": "La comunidad",
+              "detalle": "Presta sus DOT",
+              "cue": "La comunidad"
+            },
+            {
+              "icono": "balanza",
+              "label": "La subasta",
+              "detalle": "Gana el que más junta",
+              "cue": "La subasta"
+            },
+            {
+              "icono": "reloj",
+              "label": "La devolución",
+              "detalle": "Al terminar el plazo",
+              "cue": "se devolvían"
+            }
+          ],
+          "token": {
+            "ticker": "DOT",
+            "color": "#E6007A"
+          },
+          "nota": {
+            "text": "Los DOT prestados quedaban bloqueados, no regalados.",
+            "cue": "quedaban bloqueados"
+          },
+          "vo": "El mecanismo se llamaba crowdloan. Un proyecto quería una parachain y abría una colecta. La comunidad prestaba sus DOT, no los regalaba: quedaban bloqueados durante el plazo del lugar, que podía llegar a dos años. La subasta la ganaba el proyecto que más DOT juntaba. Al terminar el plazo, los DOT se devolvían. En noviembre de 2021 se hizo la primera subasta y Acala ganó el primer lugar; en diciembre ya había cinco parachains funcionando. Fue un éxito de participación y también un experimento económico con un costo escondido: el costo de oportunidad de tener capital quieto tanto tiempo."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Por qué no escaló",
+          "items": [
+            {
+              "text": "Había pocos lugares por ronda",
+              "cue": "pocos lugares"
+            },
+            {
+              "text": "El capital quedaba quieto dos años",
+              "cue": "dos años"
+            },
+            {
+              "text": "Competir encarecía el lugar",
+              "cue": "encarecía"
+            }
+          ],
+          "consejo": "Un mecanismo justo puede ser caro.",
+          "vo": "El modelo no escaló. Había pocos lugares por ronda y muchos proyectos compitiendo. El capital quedaba quieto dos años y eso tenía un costo para quien prestaba. Competir encarecía el lugar y favorecía a los proyectos con más comunidad, no necesariamente a los mejores. Y una parachain que no ganaba podía esperar meses. En 2024 Polkadot reemplazó las subastas por otro sistema: en lugar de prestar DOT para siempre, ahora se alquila tiempo de cómputo. Un mecanismo justo puede ser caro, y cuando el precio es la liquidez, el sistema termina cambiando."
+        }
+      ]
+    },
+    {
+      "titulo": "El giro: alquilar cómputo",
+      "sub": "Coretime, JAM y la cadena de activos",
+      "icono": "cohete",
+      "vo": "Capítulo siete. Entre 2024 y 2026 Polkadot cambió varias piezas a la vez: la forma de comprar cómputo, el lugar donde viven las cuentas y la máquina que quiere ser.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Los cambios recientes",
+          "eventos": [
+            {
+              "fecha": "sep 2024",
+              "titulo": "Coretime ágil",
+              "detalle": "Se compra tiempo de cómputo",
+              "cue": "En septiembre de 2024"
+            },
+            {
+              "fecha": "abr 2024",
+              "titulo": "El paper de JAM",
+              "detalle": "Una máquina nueva",
+              "cue": "En abril de 2024"
+            },
+            {
+              "fecha": "nov 2025",
+              "titulo": "Migración a Asset Hub",
+              "detalle": "Saldos, staking y voto",
+              "cue": "En noviembre de 2025"
+            },
+            {
+              "fecha": "sep 2026",
+              "titulo": "Plan de JAM",
+              "detalle": "Todavía sin fecha de activación",
+              "cue": "en septiembre de 2026"
+            }
+          ],
+          "vo": "En septiembre de 2024 llegó el coretime ágil: en lugar de ganar una subasta por dos años, un proyecto compra tiempo de cómputo por veintiocho días y puede dividirlo o revenderlo, o comprar acceso bloque por bloque. En abril de 2024 Gavin Wood publicó el paper de JAM, una máquina de cómputo que quiere reemplazar la lógica de la cadena central y permitir servicios más generales. En noviembre de 2025 los saldos, el staking y la gobernanza se mudaron a Asset Hub, una cadena de sistema. Y en septiembre de 2026 se publicó un plan para migrar las parachains a JAM, todavía sin fecha de activación. La red no cambió de nombre: cambió de arquitectura por partes."
+        },
+        {
+          "kind": "capas",
+          "head": "Las piezas nuevas",
+          "capas": [
+            {
+              "titulo": "Asset Hub",
+              "detalle": "Saldos, staking y gobernanza",
+              "icono": "billetera",
+              "color": "var(--surface)",
+              "cue": "Asset Hub"
+            },
+            {
+              "titulo": "Coretime",
+              "detalle": "Cómputo comprado por bloques o periodos",
+              "icono": "reloj",
+              "color": "var(--surface)",
+              "cue": "Coretime"
+            },
+            {
+              "titulo": "JAM",
+              "detalle": "Servicios y contratos, todavía en pruebas",
+              "icono": "computadora",
+              "color": "var(--surface)",
+              "cue": "JAM"
+            }
+          ],
+          "vo": "Hoy la red se entiende en tres piezas. Asset Hub guarda los saldos, el staking y la gobernanza, con un depósito mínimo de cero coma cero uno DOT y comisiones más bajas. Coretime es el mercado de cómputo: se compra por bloques o por periodos y se puede revender. Y JAM es la apuesta de largo plazo: una máquina que ejecuta servicios y contratos, con la idea de que la cadena central deje de ser el centro de todo. JAM todavía no está activa: hay prototipos, pruebas de estrés y un plan, pero no una fecha. Es la parte más ambiciosa y la más incierta."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Participación nominada y gobierno",
+      "icono": "llave",
+      "vo": "Capítulo ocho. Para entender Polkadot hay que mirar dos mecanismos: cómo se elige a los validadores y cómo se decide el futuro de la red.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo se asegura la red",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Un tenedor",
+              "detalle": "Delega su DOT",
+              "cue": "Un tenedor"
+            },
+            {
+              "icono": "escudo",
+              "label": "Un validador",
+              "detalle": "Produce bloques",
+              "cue": "Un validador"
+            },
+            {
+              "icono": "reloj",
+              "label": "Una era",
+              "detalle": "Veinticuatro horas",
+              "cue": "cada era"
+            },
+            {
+              "icono": "moneda",
+              "label": "La recompensa",
+              "detalle": "Se reparte",
+              "cue": "La recompensa"
+            }
+          ],
+          "token": {
+            "ticker": "DOT",
+            "color": "#E6007A"
+          },
+          "nota": {
+            "text": "Los nominadores eligen validadores, no producen bloques.",
+            "cue": "no producen bloques"
+          },
+          "vo": "El consenso se llama participación nominada. Un tenedor de DOT no produce bloques: delega su respaldo en un validador. Un validador produce bloques y responde por su trabajo. La red tiene unas quinientas personas o entidades en el conjunto activo y cambia el conjunto cada era, más o menos cada veinticuatro horas. La recompensa se reparte entre validador y nominadores. Si el validador falla, los dos pierden parte de lo apostado. Los nominadores eligen validadores, no producen bloques. Y quien no quiere elegir puede usar un pool de nominación con mucho menos DOT."
+        },
+        {
+          "kind": "dato",
+          "head": "Dos números útiles",
+          "datos": [
+            {
+              "valor": 500,
+              "etiqueta": "validadores en el conjunto activo",
+              "cue": "quinientas"
+            },
+            {
+              "valor": "2 días",
+              "etiqueta": "para desbloquear lo apostado",
+              "cue": "dos días"
+            }
+          ],
+          "nota": {
+            "text": "Antes el desbloqueo tardaba veintiocho días.",
+            "cue": "veintiocho días"
+          },
+          "vo": "Dos números para dimensionar la red. Hay unas quinientas personas o entidades en el conjunto de validadores. Y desde 2026, el desbloqueo de un nominador bajó de veintiocho días a unos dos días, aunque el cambio aplica a las solicitudes nuevas. Ese detalle parece menor y no lo es: cuanto más rápido podés salir, menos miedo tenés a entrar. La seguridad y la liquidez tiran para lados distintos, y Polkadot acaba de aflojar un poco la cuerda."
+        },
+        {
+          "kind": "tabla",
+          "head": "Dónde vive cada cosa",
+          "cols": [
+            "Capa",
+            "Qué hace",
+            "Dónde vive"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "La seguridad",
+                "Validadores y consenso",
+                "Cadena central"
+              ],
+              "cue": "La seguridad"
+            },
+            {
+              "celdas": [
+                "Los saldos",
+                "Cuentas y gobernanza",
+                "Asset Hub"
+              ],
+              "cue": "Los saldos"
+            },
+            {
+              "celdas": [
+                "El cómputo",
+                "Parachains y servicios",
+                "Coretime y JAM"
+              ],
+              "cue": "El cómputo"
+            }
+          ],
+          "vo": "La seguridad la da la cadena central: ahí viven los validadores y el consenso. Los saldos, las cuentas y la gobernanza viven en Asset Hub desde la migración de 2025. El cómputo vive en las parachains y, a futuro, en los servicios de JAM. Y arriba de todo está OpenGov: cualquier tenedor puede proponer y votar, con un peso que depende de cuánto DOT tiene y cuánto tiempo lo bloquea. En 2025 hubo cuatrocientas setenta y cuatro referencias y se bloquearon más de trescientos millones de DOT en votación. Gobernar también cuesta atención."
+        }
+      ]
+    },
+    {
+      "titulo": "Las monedas de un ecosistema",
+      "sub": "DOT y los activos de sus cadenas",
+      "icono": "moneda",
+      "vo": "Capítulo nueve. Polkadot no tiene una sola moneda: tiene un token para la seguridad y un ecosistema de activos arriba.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "DOT",
+              "color": "#E6007A",
+              "nombre": "DOT",
+              "rol": "Seguridad, voto y compra de cómputo",
+              "cue": "DOT"
+            },
+            {
+              "ticker": "USDT",
+              "color": "#26A17B",
+              "nombre": "USDT",
+              "rol": "Dólar de Tether en Asset Hub",
+              "cue": "USDT"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar de Circle en Asset Hub",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "ACA",
+              "color": "#E40C5B",
+              "nombre": "ACA",
+              "rol": "Token de Acala, una parachain DeFi",
+              "cue": "ACA"
+            }
+          ],
+          "vo": "DOT es la moneda principal: sirve para asegurar la red, votar y comprar cómputo. Sobre Asset Hub circulan las estables más usadas, USDT y USDC, que llegaron con la migración y permiten pagar comisiones en dólares. Y cada parachain tiene su token: ACA, de Acala, es el ejemplo de una cadena de finanzas descentralizadas. Hay una regla nueva que cambió el cálculo: en enero de 2026 se aprobó un tope de dos mil ciento millones de DOT, con recortes de emisión cada dos años, y el primero se aplicó en marzo. Hoy hay alrededor de mil seiscientos millones en circulación y más de la mitad está en staking. La escasez ahora es una decisión de gobierno, no una promesa."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas y desventajas",
+      "sub": "Lo que gana y lo que pierde",
+      "icono": "balanza",
+      "vo": "Capítulo diez. Ninguna arquitectura es gratis. Estas son las ventajas y las desventajas de Polkadot, sin marketing.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Seguridad compartida",
+                  "cue": "seguridad compartida"
+                },
+                {
+                  "text": "Cadenas especializadas",
+                  "cue": "cadenas especializadas"
+                },
+                {
+                  "text": "Gobernanza en cadena",
+                  "cue": "gobernanza en cadena"
+                },
+                {
+                  "text": "Actualizaciones sin fractura",
+                  "cue": "sin fractura"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "Complejidad alta",
+                  "cue": "complejidad alta"
+                },
+                {
+                  "text": "Liquidez repartida",
+                  "cue": "liquidez repartida"
+                },
+                {
+                  "text": "Dependencia de la central",
+                  "cue": "dependencia de la cadena central"
+                },
+                {
+                  "text": "Cambios de rumbo",
+                  "cue": "cambios de rumbo"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: seguridad compartida, cadenas especializadas, gobernanza en cadena y actualizaciones sin fractura. En contra: complejidad alta, liquidez repartida entre muchas cadenas, dependencia de la cadena central y cambios de rumbo que obligan a los proyectos a adaptarse. La misma flexibilidad que permite crear una cadena a medida hace que la experiencia del usuario sea más difícil: hay que saber en qué cadena está cada activo y cómo moverlo. Y la misma ambición que empuja a JAM genera incertidumbre sobre cuándo llega y qué reemplaza. Ninguna lista es completa sin la otra."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Elegirla si…",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Querés seguridad compartida",
+                  "cue": "seguridad compartida"
+                },
+                {
+                  "text": "Necesitás una cadena propia",
+                  "cue": "cadena propia"
+                },
+                {
+                  "text": "Te importa votar las reglas",
+                  "cue": "votar las reglas"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensarlo si…",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Buscás toda la liquidez junta",
+                  "cue": "liquidez junta"
+                },
+                {
+                  "text": "Tenés un equipo chico",
+                  "cue": "equipo chico"
+                },
+                {
+                  "text": "Necesitás una hoja de ruta estable",
+                  "cue": "hoja de ruta estable"
+                }
+              ]
+            }
+          ],
+          "vo": "Elegila si querés seguridad compartida, si necesitás una cadena propia o si te importa votar las reglas. Pensalo si buscás toda la liquidez junta, si tenés un equipo chico o si necesitás una hoja de ruta estable. Polkadot no es la red más simple ni la más usada, pero es una de las pocas que intenta resolver la interoperabilidad desde la base y no con puentes. Esa es su promesa y su costo. Si tu prioridad es la simplicidad, hay otras opciones. Si tu prioridad es construir un ecosistema de cadenas que se hablen, Polkadot está hecha para eso."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Cuatro ideas para llevarte",
+      "icono": "libro",
+      "vo": "Capítulo once. Cerramos con cuatro ideas que resumen la historia y el funcionamiento de Polkadot.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cuatro ideas",
+          "resumen": [
+            {
+              "text": "Muchas cadenas con una seguridad",
+              "cue": "una sola seguridad"
+            },
+            {
+              "text": "El error de 2017 congeló ETH",
+              "cue": "error de 2017"
+            },
+            {
+              "text": "Las subastas se volvieron alquiler",
+              "cue": "alquiler"
+            },
+            {
+              "text": "JAM todavía no tiene fecha",
+              "cue": "todavía no tiene fecha"
+            }
+          ],
+          "proximoCue": "vamos a ver Avalanche",
+          "vo": "Recapitulando: Polkadot conecta muchas cadenas con una sola seguridad; el error de 2017 congeló medio millón de ETH y marcó su historia; las subastas de parachains se volvieron un alquiler de cómputo; y JAM, la próxima máquina, todavía no tiene fecha. En el próximo video vamos a ver Avalanche, la red que propone una cadena para cada proyecto. Nos vemos ahí. Si te sirvió, compartilo con alguien que todavía cree que Polkadot es solo una idea vieja. La red cambió varias veces y sigue cambiando. Y a veces, cambiar a tiempo es la única forma de seguir siendo la misma idea."
+        }
+      ]
+    }
+  ]
+}

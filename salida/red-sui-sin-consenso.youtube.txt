@@ -1,0 +1,36 @@
+TÍTULO
+Transacciones sin consenso: el camino rápido de Sui | Cripto desde cero
+
+DESCRIPCIÓN
+TRANSACCIONES SIN CONSENSO
+
+Si nadie más toca tu objeto, Sui no necesita que toda la red vote el orden: ese es su camino rápido.
+
+EN ESTE VIDEO
+1. Un dueño, ninguna votación
+2. La transferencia paso a paso
+3. Cuándo no aplica
+
+LA IDEA CLAVE
+Lo que tiene un solo dueño se ordena fuera del consenso general.
+
+GLOSARIO
+- Camino rápido: procesamiento sin consenso para objetos de un solo dueño.
+- Objeto compartido: un objeto que varios usuarios pueden modificar.
+
+OJO CON
+El camino rápido no aplica a contratos o estados que todos comparten.
+
+SERIE LAS GRANDES REDES · Video completo: Sui: todo es un objeto (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Sui #SUI #Consenso #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+sui consenso, camino rápido sui, transacciones sui, objetos sui, sui explicado, blockchain sui, criptomonedas en español, cripto desde cero, las grandes redes

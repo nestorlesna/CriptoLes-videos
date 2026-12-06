@@ -1,0 +1,697 @@
+{
+  "slug": "xrp-ledger",
+  "titulo": "XRP Ledger: pagos sin minería",
+  "red": "XRP Ledger",
+  "color": "#23292F",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "TON",
+  "miniatura": {
+    "ticker": "XRP",
+    "titulo": [
+      "XRP Ledger",
+      "**pagos**",
+      "**sin minería**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "XRP Ledger explicado: pagos sin minería | Cripto desde cero",
+    "descripcion": "XRP LEDGER — La red que nació en 2012 para mover dinero sin mineros: qué es, cómo se ponen de acuerdo sus validadores, qué pasó con el juicio de la SEC y por qué XRP no es lo mismo que Ripple.\n\nOctava entrega de la serie sobre las grandes redes. Con ejemplos claros: los tres programadores del origen, los cien mil millones de monedas, el depósito en garantía, la lista de validadores, el exchange incorporado, el fallo de la jueza Torres y el cierre del caso.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• XRP Ledger: la red pública donde se mueve XRP y otros tokens.\n• XRP: la moneda nativa de esa red, creada en 2012.\n• Ripple: la empresa que desarrolla software y servicios; no es dueña de la red.\n• UNL: la lista de validadores en la que confía un nodo.\n• Línea de confianza: el permiso que das para recibir un token emitido por otro.\n• AMM: un pool automático que pone precio a los cambios dentro de la red.\n\nOJO CON\nXRP, Ripple y el XRP Ledger son tres cosas distintas. No es lo mismo tener XRP que tener acciones de Ripple, y la red no pertenece a la empresa. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#XRP #XRPLedger #Ripple #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "xrp",
+      "xrp ledger",
+      "qué es xrp",
+      "xrp explicado",
+      "ripple",
+      "ripple xrp",
+      "xrp sec",
+      "juicio ripple",
+      "rlusd",
+      "consenso xrp",
+      "criptomonedas en español",
+      "cripto desde cero"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 8",
+        "titulo": [
+          "XRP Ledger",
+          "**pagos sin minería**"
+        ],
+        "sub": "La red que nació para mover dinero",
+        "ticker": "XRP",
+        "vo": "Hay redes que nacieron para competir con Bitcoin y redes que nacieron para mover dinero. El XRP Ledger pertenece a la segunda. En 2012, tres programadores imaginaron una red sin mineros, con cien mil millones de monedas creadas de entrada y una empresa que se quedó con la mayor parte. Esa decisión la marcó para siempre: le dio velocidad y liquidez, pero también concentración y un juicio que duró casi cinco años. Hoy vamos a entender cómo funciona, por qué no tiene mineros, qué pasó con la demanda de la SEC y qué estás confiando cuando la usás. La red nació antes que la empresa, y esa diferencia explica casi todo lo que viene después. También explica por qué XRP tiene una historia tan particular: velocidad de pago, concentración de monedas y un debate legal que marcó a toda la industria. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Quién creó XRP y por qué?",
+              "cue": "quién creó XRP"
+            },
+            {
+              "text": "¿Cómo se ponen de acuerdo sin mineros?",
+              "cue": "cómo se ponen de acuerdo sin mineros"
+            },
+            {
+              "text": "¿Qué se decidió en el juicio?",
+              "cue": "qué se decidió en el juicio"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. La primera: quién creó XRP y por qué lo hizo sin minería. La segunda: cómo se ponen de acuerdo sin mineros, si no hay una carrera de cómputo. Y la tercera, la más famosa: qué se decidió en el juicio con el regulador de Estados Unidos. Si entendés esas tres cosas, entendés la red."
+        }
+      ]
+    },
+    {
+      "titulo": "El origen de 2012",
+      "sub": "Tres programadores y cien mil millones de monedas",
+      "icono": "semilla",
+      "vo": "Capítulo dos. Antes de la red, la idea: mover valor sin la carrera de la minería.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De una idea a una red",
+          "eventos": [
+            {
+              "fecha": "2011",
+              "titulo": "La idea",
+              "detalle": "Bitcoin sin minería",
+              "cue": "en 2011"
+            },
+            {
+              "fecha": "jun 2012",
+              "titulo": "Nace la red",
+              "detalle": "Schwartz, McCaleb y Britto",
+              "cue": "En junio de 2012"
+            },
+            {
+              "fecha": "sep 2012",
+              "titulo": "Nace la empresa",
+              "detalle": "NewCoin, luego OpenCoin",
+              "cue": "En septiembre de 2012"
+            },
+            {
+              "fecha": "dic 2017",
+              "titulo": "Depósito en garantía",
+              "detalle": "55 mil millones bajo llave",
+              "cue": "en diciembre de 2017"
+            }
+          ],
+          "vo": "La historia empieza en 2011, cuando David Schwartz, Jed McCaleb y Arthur Britto se propusieron hacer un Bitcoin sin minería. En junio de 2012 la red ya estaba funcionando. En septiembre de 2012, con Chris Larsen a bordo, crearon la empresa que después se llamó Ripple. Y en diciembre de 2017 la empresa puso cincuenta y cinco mil millones de XRP en depósitos que liberan poco a poco. La red nació antes que la empresa, y esa diferencia importa más de lo que parece. El nombre Ripple viene de la idea de que un pago puede viajar por varios saltos y monedas hasta llegar a destino. Al principio, la red y la empresa compartían nombre, y eso generó una confusión que todavía existe. Por eso conviene separar desde el inicio: una cosa es el libro contable, otra la moneda y otra la empresa."
+        },
+        {
+          "kind": "dato",
+          "head": "Cien mil millones de entrada",
+          "datos": [
+            {
+              "valor": "100 mil M",
+              "etiqueta": "XRP creados en 2012",
+              "cue": "cien mil millones"
+            },
+            {
+              "valor": "80 mil M",
+              "etiqueta": "recibió la empresa",
+              "cue": "ochenta mil millones"
+            },
+            {
+              "valor": "55 mil M",
+              "etiqueta": "quedaron en depósito",
+              "cue": "cincuenta y cinco mil millones"
+            }
+          ],
+          "vo": "Desde el primer día se crearon cien mil millones de XRP, y no se puede crear ni uno más. De esos, ochenta mil millones quedaron en manos de la empresa para financiar el desarrollo. Y en 2017, cincuenta y cinco mil millones de esos fondos se bloquearon en depósitos que se liberan de a mil millones por mes. Es una de las distribuciones más concentradas de la historia de las criptomonedas, y explica muchas de las críticas que recibió el proyecto. Esa concentración fue clave para financiar el desarrollo, pero también se convirtió en una crítica constante: una sola empresa controlaba la mayor parte de la oferta. Con el tiempo, parte se vendió y parte se liberó, pero la sombra de esa decisión inicial nunca desapareció del todo."
+        }
+      ]
+    },
+    {
+      "titulo": "Ripple no es XRP",
+      "sub": "Una empresa, una moneda y una red",
+      "icono": "edificio",
+      "vo": "Capítulo tres. Tres nombres que se confunden todo el tiempo: Ripple, XRP y XRP Ledger. No son lo mismo.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Tres cosas distintas",
+          "cols": [
+            {
+              "titulo": "Ripple",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Es una empresa",
+                  "cue": "es una empresa"
+                },
+                {
+                  "text": "Vende software y servicios",
+                  "cue": "vende software"
+                },
+                {
+                  "text": "Recibió 80 mil M de XRP",
+                  "cue": "recibió ochenta mil millones"
+                },
+                {
+                  "text": "No controla la red",
+                  "cue": "no controla la red"
+                }
+              ]
+            },
+            {
+              "titulo": "XRP",
+              "icono": "moneda",
+              "items": [
+                {
+                  "text": "Es la moneda nativa",
+                  "cue": "es la moneda nativa"
+                },
+                {
+                  "text": "Nació con 100 mil M",
+                  "cue": "nació con cien mil millones"
+                },
+                {
+                  "text": "Paga las comisiones",
+                  "cue": "paga las comisiones"
+                },
+                {
+                  "text": "No es una acción",
+                  "cue": "no es una acción"
+                }
+              ]
+            },
+            {
+              "titulo": "XRP Ledger",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Es la red pública",
+                  "cue": "es la red pública"
+                },
+                {
+                  "text": "Código abierto",
+                  "cue": "código abierto"
+                },
+                {
+                  "text": "Cualquiera puede correr un nodo",
+                  "cue": "cualquiera puede correr un nodo"
+                },
+                {
+                  "text": "No pertenece a Ripple",
+                  "cue": "no pertenece a Ripple"
+                }
+              ]
+            }
+          ],
+          "vo": "Vamos a separar tres cosas. Ripple es una empresa: vende software y servicios, y recibió ochenta mil millones de XRP cuando nació el proyecto. XRP es la moneda nativa de la red: nació con cien mil millones de unidades, paga las comisiones y no es una acción. Y el XRP Ledger es la red pública, de código abierto, donde cualquiera puede correr un nodo y validar. Ripple no controla la red: la red no pertenece a Ripple. De hecho, la empresa corre solo uno de los treinta y cinco validadores de la lista principal. La confusión es entendible, pero las tres cosas se comportan distinto. La confusión tiene consecuencias prácticas: si creés que XRP es una acción de Ripple, vas a esperar derechos societarios que no existen. Si creés que la red es de la empresa, vas a subestimar el papel de los validadores independientes. Separar los tres nombres es el primer paso para entender cualquier noticia sobre el tema."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo se ponen de acuerdo",
+      "sub": "Validadores de confianza, no mineros",
+      "icono": "red",
+      "vo": "Capítulo cuatro. Acá está la diferencia más importante: en XRP Ledger no hay mineros ni apuestas. Hay listas de confianza.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cuatro pasos",
+          "nodos": [
+            {
+              "icono": "mensaje",
+              "label": "Propuesta",
+              "detalle": "Cada validador arma su lista",
+              "cue": "cada validador"
+            },
+            {
+              "icono": "intercambio",
+              "label": "Rondas",
+              "detalle": "Comparan y ajustan",
+              "cue": "Comparan"
+            },
+            {
+              "icono": "check",
+              "label": "80 %",
+              "detalle": "Supermayoría de acuerdo",
+              "cue": "ochenta por ciento"
+            },
+            {
+              "icono": "bloque",
+              "label": "Libro nuevo",
+              "detalle": "Cada 3 a 5 segundos",
+              "cue": "tres y cinco segundos"
+            }
+          ],
+          "vo": "El proceso es distinto al de Bitcoin. Cada validador mantiene una lista de validadores en los que confía, y no cualquiera entra: la lista principal la cura una fundación y hoy tiene treinta y cinco entidades. En cada ronda, cada validador propone qué transacciones van en el próximo libro. Comparan, ajustan y repiten hasta que una supermayoría, más del ochenta por ciento, coincide. Cuando eso pasa, el libro queda cerrado y es definitivo. Todo el ciclo tarda entre tres y cinco segundos, y nadie recibe un premio por participar. La lista principal no es obligatoria: cada operador puede elegir su propia lista, aunque en la práctica casi todos usan la recomendada para no quedar aislados. Esa costumbre coordina la red, pero también crea un punto de referencia central. La descentralización, acá, depende de cuántos operadores independientes sostengan esa lista."
+        },
+        {
+          "kind": "red",
+          "head": "Una red de confianza",
+          "nodos": 30,
+          "semilla": 11,
+          "origen": 0,
+          "onda": {
+            "cue": "la onda"
+          },
+          "caida": {
+            "nodos": [
+              3,
+              9,
+              17
+            ],
+            "cue": "se cae"
+          },
+          "notas": [
+            {
+              "text": "Cada nodo elige a quién escuchar.",
+              "cue": "elige a quién escuchar"
+            },
+            {
+              "text": "Con más de 20 % caído, la red se frena.",
+              "cue": "se frena"
+            }
+          ],
+          "vo": "Mirá la red como un mapa. Cada punto es un validador, y cada nodo elige a quién escuchar: su lista de confianza. Cuando la onda recorre el mapa, lo que se propaga es el acuerdo, no una recompensa. Y acá viene el detalle incómodo: si más del veinte por ciento de los validadores de tu lista falla o se cae, la red deja de avanzar. No se rompe, pero se frena. Y si más del ochenta por ciento se pusiera de acuerdo para hacer trampa, podría confirmar una transacción inválida. Por eso la lista importa: no es un detalle técnico, es el corazón del sistema. La comparación con Bitcoin no es casual: ambos buscan lo mismo, evitar el doble gasto, pero con supuestos distintos. Bitcoin apuesta a que cualquiera puede participar sin confiar en nadie; XRP Ledger apuesta a que confiar en una lista curada es más rápido y más barato. Ninguno de los dos modelos es gratis: cada uno paga un precio distinto."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Minería vs confianza",
+          "cols": [
+            {
+              "titulo": "Bitcoin",
+              "icono": "pico",
+              "items": [
+                {
+                  "text": "Mineros compiten",
+                  "cue": "compiten"
+                },
+                {
+                  "text": "Gasta energía",
+                  "cue": "gastan energía"
+                },
+                {
+                  "text": "Bloque cada 10 minutos",
+                  "cue": "cada diez minutos"
+                },
+                {
+                  "text": "Premio por bloque",
+                  "cue": "premio por bloque"
+                }
+              ]
+            },
+            {
+              "titulo": "XRP Ledger",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Validadores de confianza",
+                  "cue": "lista de confianza"
+                },
+                {
+                  "text": "Casi sin energía",
+                  "cue": "casi no gastan energía"
+                },
+                {
+                  "text": "Libro cada 3 a 5 segundos",
+                  "cue": "tres y cinco segundos"
+                },
+                {
+                  "text": "Sin premio",
+                  "cue": "no reciben nada"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparemos con Bitcoin. En Bitcoin, los mineros compiten con cómputo, gastan energía y reciben un premio por bloque cada diez minutos. En XRP Ledger, los validadores no compiten: se ponen de acuerdo sobre una lista de confianza, casi no gastan energía y no reciben nada por validar. Un libro cada tres y cinco segundos lo hace rápido y barato, pero también concentra la confianza en esas listas. No hay almuerzo gratis: la velocidad se paga con un modelo de confianza distinto."
+        }
+      ]
+    },
+    {
+      "titulo": "Un mercado de cambio dentro de la red",
+      "sub": "Órdenes, líneas de confianza y pools",
+      "icono": "intercambio",
+      "vo": "Capítulo cinco. Además de pagar, el XRP Ledger trae un mercado de cambio incorporado desde el primer día.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "De la orden al pago",
+          "nodos": [
+            {
+              "icono": "llave",
+              "label": "Línea de confianza",
+              "detalle": "Autorizás un token",
+              "cue": "línea de confianza"
+            },
+            {
+              "icono": "etiqueta",
+              "label": "Orden",
+              "detalle": "Comprás o vendés",
+              "cue": "orden"
+            },
+            {
+              "icono": "libro",
+              "label": "Libro",
+              "detalle": "Se cruzan ofertas",
+              "cue": "libro"
+            },
+            {
+              "icono": "check",
+              "label": "Pago",
+              "detalle": "Se liquida en la red",
+              "cue": "se liquida"
+            }
+          ],
+          "vo": "Pensá en un mercado dentro de la misma red. Para tener un token que no es XRP, primero abrís una línea de confianza con el emisor: es como autorizar a alguien a emitirte una moneda. Después ponés una orden de compra o de venta. Esa orden entra en el libro, donde se cruzan las ofertas de todos. Y cuando hay coincidencia, el pago se liquida en la misma red, sin salir a un exchange externo. Todo eso existe desde 2012, antes de que se hablara de finanzas descentralizadas. La diferencia con un exchange tradicional es que acá el libro y la liquidación viven en la misma base de datos. No hay un intermediario que reciba tu orden, la ejecute y después mueva el dinero: todo pasa en una sola operación. Eso reduce pasos y costos, aunque también te obliga a entender bien qué estás firmando."
+        },
+        {
+          "kind": "tabla",
+          "head": "Tres piezas del mercado",
+          "cols": [
+            "Pieza",
+            "Qué hace",
+            "Desde"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Libro de órdenes",
+                "Cruza compras y ventas",
+                "2012"
+              ],
+              "cue": "libro de órdenes"
+            },
+            {
+              "celdas": [
+                "Línea de confianza",
+                "Permite holdear un token",
+                "2012"
+              ],
+              "cue": "permite holdear"
+            },
+            {
+              "celdas": [
+                "AMM",
+                "Precio automático con pools",
+                "2024"
+              ],
+              "cue": "precio automático"
+            }
+          ],
+          "vo": "Tres piezas explican casi todo. El libro de órdenes cruza compras y ventas y existe desde 2012. La línea de confianza permite holdear un token emitido por otro, y también está desde el inicio. Y en 2024 se sumó el formador de mercado automático, o AMM: pools de liquidez que ponen precio automático y compiten con el libro. No son contratos aparte: son parte del protocolo. El AMM no reemplazó al libro: lo complementa. Si el libro tiene una mejor oferta, la operación pasa por ahí; si el pool tiene mejor precio, pasa por el pool. Esa competencia es la que mejora las tasas para quien cambia. Y todo ocurre dentro del protocolo, sin contratos externos."
+        }
+      ]
+    },
+    {
+      "titulo": "El juicio",
+      "sub": "La demanda, el fallo y el cierre",
+      "icono": "balanza",
+      "vo": "Capítulo seis. La historia de XRP no se entiende sin el juicio más famoso de las criptomonedas.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Cinco años de caso",
+          "eventos": [
+            {
+              "fecha": "dic 2020",
+              "titulo": "Demanda",
+              "detalle": "La SEC acusa a Ripple",
+              "cue": "En diciembre de 2020"
+            },
+            {
+              "fecha": "jul 2023",
+              "titulo": "Fallo dividido",
+              "detalle": "Institucional sí; exchange no",
+              "cue": "En julio de 2023"
+            },
+            {
+              "fecha": "ago 2024",
+              "titulo": "Condena",
+              "detalle": "125 millones y una orden",
+              "cue": "En agosto de 2024"
+            },
+            {
+              "fecha": "ago 2025",
+              "titulo": "Cierre",
+              "detalle": "Se retiran las apelaciones",
+              "cue": "en agosto de 2025"
+            }
+          ],
+          "vo": "En diciembre de 2020, la SEC demandó a Ripple y a dos de sus ejecutivos por vender XRP sin registrarlo como valor. En julio de 2023, la jueza Analisa Torres hizo un fallo dividido: las ventas institucionales sí eran contratos de inversión, pero las ventas en exchanges no. En agosto de 2024, la sentencia fijó una multa de ciento veinticinco millones de dólares y una orden para no repetir esas ventas. Y en agosto de 2025, ambas partes retiraron las apelaciones: el fallo quedó firme, la multa se mantuvo y el caso se cerró. No fue una victoria total ni una derrota total. El caso tuvo un giro extra: en 2025, las partes anunciaron un acuerdo para bajar la multa a cincuenta millones y levantar la orden, pero la jueza lo rechazó dos veces. Dijo que la orden seguía siendo necesaria y que las partes no podían ignorar una sentencia firme. Por eso el fallo original quedó intacto."
+        },
+        {
+          "kind": "cita",
+          "head": "La frase del fallo",
+          "fuente": "Jueza Analisa Torres · 13 de julio de 2023",
+          "texto": "XRP, as a digital token, is not in and of itself a 'contract, transaction, or scheme' that embodies the Howey requirements of an investment contract.",
+          "traduccion": "El XRP, como token digital, no es en sí mismo un contrato, transacción o esquema que cumpla los requisitos de un contrato de inversión.",
+          "vo": "La frase central del fallo fue esta: el XRP, como token digital, no es en sí mismo un contrato, transacción o esquema que cumpla los requisitos de un contrato de inversión. Ojo: eso no significa que todas las ventas estuvieran limpias. La misma jueza dijo que las ventas institucionales sí violaron la ley. La diferencia estaba en cómo se vendía, no en el token. Esa distinción es la clave para leer el fallo sin exagerarlo. No dijo que XRP fuera un valor en todos los casos, ni que todas las ventas fueran legales. Dijo que dependía de cómo se vendía. Por eso el caso terminó con una multa y una orden, no con una absolución general."
+        },
+        {
+          "kind": "dato",
+          "head": "El caso en números",
+          "datos": [
+            {
+              "valor": "125 M USD",
+              "etiqueta": "multa final",
+              "cue": "ciento veinticinco millones"
+            },
+            {
+              "valor": "5 años",
+              "etiqueta": "duró el caso",
+              "cue": "casi cinco años"
+            },
+            {
+              "valor": "2025",
+              "etiqueta": "cierre",
+              "cue": "agosto de 2025"
+            }
+          ],
+          "vo": "El caso dejó números concretos. La multa final fue de ciento veinticinco millones de dólares, mucho menos de los casi dos mil millones que pedía la SEC. El proceso duró casi cinco años, desde diciembre de 2020 hasta agosto de 2025. Y aunque las apelaciones se retiraron, la orden judicial sigue vigente: Ripple no puede repetir las ventas institucionales sin registrarlas. El fallo no fue una victoria total, pero tampoco una derrota total."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo siete. Qué monedas conviven en la red, además de XRP.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "XRP",
+              "color": "#23292F",
+              "nombre": "XRP",
+              "rol": "La moneda nativa y la que paga comisiones",
+              "cue": "la moneda nativa"
+            },
+            {
+              "ticker": "RLUSD",
+              "color": "#00AAE4",
+              "nombre": "RLUSD",
+              "rol": "Dólar digital regulado, lanzado en diciembre de 2024",
+              "cue": "diciembre de 2024"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital de Circle, también está emitido en la red",
+              "cue": "también está emitido"
+            },
+            {
+              "ticker": "Otras",
+              "color": "#1F8A70",
+              "nombre": "Otras estables",
+              "rol": "USDB, BBRL, AUDD y más, para distintos mercados",
+              "cue": "USDB"
+            }
+          ],
+          "vo": "En la red conviven varias monedas. XRP es la moneda nativa: la que paga las comisiones y la que se usa como puente entre otros activos. RLUSD es el dólar digital de Ripple, regulado por el departamento financiero de Nueva York y lanzado en diciembre de 2024. USDC, el dólar de Circle, también está emitido en la red. Y hay otras estables, como USDB, BBRL o AUDD, para distintos mercados y monedas locales. La red no obliga a usar una sola: cada emisor compite con su propia promesa de respaldo. La mayoría de estas estables no nació en la red: se emiten en varias cadenas y eligen XRP Ledger por su velocidad y su exchange integrado. Para el usuario, la diferencia práctica está en el emisor y en el respaldo, no en la red. Cada una tiene sus reglas y sus riesgos."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Stablecoin",
+              "definicion": "Moneda que promete valer siempre lo mismo",
+              "cue": "stablecoin"
+            },
+            {
+              "termino": "Trust line",
+              "definicion": "Permiso para recibir un token",
+              "cue": "trust line"
+            },
+            {
+              "termino": "RLUSD",
+              "definicion": "Dólar digital de Ripple",
+              "cue": "RLUSD"
+            }
+          ],
+          "vo": "Tres palabras para entender las monedas de la red. Una stablecoin es una moneda que promete valer siempre lo mismo, por ejemplo un dólar. Una trust line, o línea de confianza, es el permiso que das para recibir un token emitido por otro. Y RLUSD es el dólar digital de Ripple, respaldado uno a uno y regulado por Nueva York. No son lo mismo que XRP: XRP es la moneda de la red; RLUSD es una promesa de dólar dentro de la red."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo ocho. Lo bueno, lo malo y para quién tiene sentido.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Cierra en 3 a 5 segundos",
+                  "cue": "tres a cinco segundos"
+                },
+                {
+                  "text": "Comisiones mínimas",
+                  "cue": "comisiones mínimas"
+                },
+                {
+                  "text": "Exchange y estables integrados",
+                  "cue": "exchange y estables"
+                },
+                {
+                  "text": "Sin minería",
+                  "cue": "minería"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "Mucho XRP en pocas manos",
+                  "cue": "mucho XRP en pocas manos"
+                },
+                {
+                  "text": "Lista de validadores por defecto",
+                  "cue": "lista de validadores"
+                },
+                {
+                  "text": "Reserva mínima por cuenta",
+                  "cue": "reserva mínima"
+                },
+                {
+                  "text": "Poca programación nativa",
+                  "cue": "programación nativa"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: cierra en tres a cinco segundos, tiene comisiones mínimas, trae exchange y estables integrados y no usa minería. En contra: mucho XRP en pocas manos, la lista de validadores por defecto concentra la confianza, cada cuenta necesita una reserva mínima y la programación nativa es limitada. No es una red para todo. Ninguna de estas ventajas es absoluta: la velocidad depende de que la lista funcione, y las comisiones mínimas no significan cero. La concentración de XRP y la lista por defecto son el precio que paga la red por su modelo. Si ese precio te parece alto, hay otras redes; si te parece razonable, XRP Ledger cumple."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Elegirla si…",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Necesitás pagos rápidos",
+                  "cue": "pagos rápidos"
+                },
+                {
+                  "text": "Querés un exchange nativo",
+                  "cue": "exchange nativo"
+                },
+                {
+                  "text": "Te sirve una red simple",
+                  "cue": "red simple"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensarlo si…",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Buscás contratos complejos",
+                  "cue": "contratos complejos"
+                },
+                {
+                  "text": "No querés depender de una lista",
+                  "cue": "depender de una lista"
+                },
+                {
+                  "text": "Necesitás máxima descentralización",
+                  "cue": "máxima descentralización"
+                }
+              ]
+            }
+          ],
+          "vo": "Elegila si necesitás pagos rápidos, si querés un exchange nativo o si te sirve una red simple y probada. Pensalo dos veces si buscás contratos complejos, si no querés depender de una lista de validadores o si necesitás la máxima descentralización. Para pagos, es una de las redes más maduras; para experimentar con contratos, no es la primera opción."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Tres límites",
+          "items": [
+            {
+              "text": "No es una red para contratos complejos",
+              "cue": "contratos complejos"
+            },
+            {
+              "text": "La lista de validadores concentra la confianza",
+              "cue": "lista de validadores"
+            },
+            {
+              "text": "Cada cuenta necesita una reserva mínima",
+              "cue": "reserva mínima"
+            }
+          ],
+          "consejo": "Si vas a usarla, entendé a quién le estás confiando la red.",
+          "vo": "Antes de cerrar, tres límites. No es una red para contratos complejos: para eso están las cadenas con máquinas virtuales. La lista de validadores concentra la confianza: si esa lista falla, la red se frena. Y cada cuenta necesita una reserva mínima, así que no podés mover el saldo exacto. Si vas a usarla, entendé a quién le estás confiando la red. No es una red para todo, y está bien que no lo sea. Nada de esto es una advertencia para no usarla: es una lista de lo que tenés que saber antes. Si entendés los límites, podés aprovechar lo que hace bien. Si los ignorás, te vas a llevar sorpresas. La red no promete ser todo para todos, y eso también es información."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo nueve. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cuatro ideas",
+          "resumen": [
+            {
+              "text": "XRP Ledger nació en 2012 para pagos",
+              "cue": "nació en 2012"
+            },
+            {
+              "text": "No tiene mineros: validadores de confianza",
+              "cue": "validadores de confianza"
+            },
+            {
+              "text": "XRP, Ripple y la red son tres cosas distintas",
+              "cue": "tres cosas distintas"
+            },
+            {
+              "text": "El juicio terminó con multa y fallo firme",
+              "cue": "fallo firme"
+            }
+          ],
+          "proximoCue": "vamos a ver TON",
+          "vo": "Recapitulando: el XRP Ledger nació en 2012 para mover dinero sin minería. Se pone de acuerdo con validadores de confianza y una supermayoría del ochenta por ciento. XRP, Ripple y la red son tres cosas distintas. Y el juicio con la SEC terminó con una multa de ciento veinticinco millones y un fallo firme. En el próximo video vamos a ver TON, la red que nació dentro de una aplicación de mensajería. Nos vemos ahí. Si te sirvió, compartilo con alguien que todavía confunde Ripple con XRP. Entender esas diferencias es la mejor forma de no caer en promesas exageradas."
+        }
+      ]
+    }
+  ]
+}

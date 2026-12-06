@@ -1,0 +1,36 @@
+TÍTULO
+Kusama: una red de pruebas con plata de verdad | Cripto desde cero
+
+DESCRIPCIÓN
+UNA RED DE PRUEBAS CON PLATA DE VERDAD
+
+Kusama: probar primero donde el error cuesta menos, con token propio y decisiones más rápidas.
+
+EN ESTE VIDEO
+1. No es una testnet
+2. KSM, su token
+3. El laboratorio de Polkadot
+
+LA IDEA CLAVE
+Kusama prueba primero; Polkadot consolida después.
+
+GLOSARIO
+- Kusama: la red hermana de Polkadot, con su propio token.
+- KSM: la moneda nativa de Kusama.
+
+OJO CON
+Menos valor en juego no significa que los errores sean gratis.
+
+SERIE LAS GRANDES REDES · Video completo: Polkadot: muchas cadenas, una seguridad (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Polkadot #Kusama #KSM #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+kusama, qué es kusama, kusama vs polkadot, ksm, red hermana polkadot, canary network, criptomonedas en español, cripto desde cero, las grandes redes

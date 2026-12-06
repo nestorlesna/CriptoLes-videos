@@ -1,0 +1,36 @@
+TÍTULO
+Billetes con instrucciones: el modelo eUTXO de Cardano | Cripto desde cero
+
+DESCRIPCIÓN
+BILLETES CON INSTRUCCIONES
+
+eUTXO: el modelo de Bitcoin con datos extra para contratos. La ventaja de la previsibilidad y el problema de concurrencia de 2021.
+
+EN ESTE VIDEO
+1. Qué es un UTXO
+2. Entradas, salidas y vuelto
+3. El problema de concurrencia
+
+LA IDEA CLAVE
+Cardano no usa saldos: usa billetes que se gastan y se crean.
+
+GLOSARIO
+- UTXO: una moneda con dueño y estado.
+- Concurrencia: dos transacciones que quieren el mismo billete.
+
+OJO CON
+La previsibilidad tiene un costo: dos contratos pueden chocar.
+
+SERIE LAS GRANDES REDES · Video completo: Cardano: despacio y con papers (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Cardano #eUTXO #ADA #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+cardano eutxo, eutxo explicado, utxo cardano, modelo de cuentas, concurrencia cardano, criptomonedas en español, cripto desde cero, las grandes redes

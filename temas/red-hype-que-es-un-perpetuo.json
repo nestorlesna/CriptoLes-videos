@@ -1,0 +1,197 @@
+{
+  "slug": "red-hype-que-es-un-perpetuo",
+  "titulo": "¿Qué es un derivado perpetuo?",
+  "nivel": "Redes",
+  "descripcion": "Apostar a que algo sube o baja, sin fecha de vencimiento. Explicado de cero y con el riesgo de liquidación bien claro.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hyperliquid.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Qué es un derivado perpetuo? Explicado de cero | Cripto desde cero",
+    "descripcion": "SIN VENCIMIENTO\n\nUn perpetuo es una apuesta al precio de algo sin fecha de vencimiento. Podés ganar o perder mientras la posición siga abierta.\n\nEN ESTE VIDEO\n1. Una apuesta, no una compra\n2. La tasa de financiamiento\n3. El riesgo de liquidación\n\nLA IDEA CLAVE\nNo comprás el activo: apostás a si su precio sube o baja.\n\nGLOSARIO\n- Perpetuo: contrato sin fecha de vencimiento que sigue el precio de un activo.\n- Tasa de financiamiento: pago periódico entre longs y shorts para mantener el precio cerca del spot.\n- Liquidación: cierre forzado de una posición cuando el margen no alcanza.\n\nOJO CON\nCon apalancamiento, una caída pequeña puede borrar todo tu margen. Este video explica; no invita a operar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hyperliquid #Perpetuos #Derivados #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "qué es un perpetuo",
+      "derivado perpetuo",
+      "perpetual futures",
+      "hyperliquid",
+      "apalancamiento",
+      "liquidación",
+      "tasa de financiamiento",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin",
+        "vencimiento"
+      ],
+      "sub": "El perpetuo",
+      "icono": "reloj",
+      "orbita": [
+        "reloj",
+        "intercambio",
+        "moneda",
+        "alerta"
+      ],
+      "vo": "Un perpetuo es una apuesta al precio sin fecha de vencimiento. Podés ganar o perder mientras la posición siga abierta."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una",
+        "apuesta"
+      ],
+      "sub": "Al precio, no al activo",
+      "icono": "intercambio",
+      "orbita": [
+        "intercambio",
+        "moneda",
+        "reloj",
+        "balanza"
+      ],
+      "vo": "No comprás el activo: apostás a si su precio sube o baja. La posición queda abierta hasta que la cerrás o te liquidan."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como",
+        "un contrato"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "Un contrato abierto",
+        "cue": "contrato abierto"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "reloj",
+        "label": "Sin vencimiento",
+        "cue": "no vence"
+      },
+      "nota": {
+        "text": "La tasa de financiamiento lo mantiene cerca del spot.",
+        "cue": "tasa de financiamiento"
+      },
+      "vo": "Es como un contrato abierto: no vence, pero se paga una tasa de financiamiento para mantenerlo cerca del spot."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "billetera",
+          "label": "Depósito",
+          "cue": "Depositás"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Posición",
+          "cue": "abrís la posición"
+        },
+        {
+          "icono": "reloj",
+          "label": "Funding",
+          "cue": "tasa"
+        },
+        {
+          "icono": "check",
+          "label": "Cierre",
+          "cue": "Cerrás"
+        }
+      ],
+      "vo": "Depositás colateral, abrís la posición y cada tanto se paga la tasa. Cerrás cuando querés o cuando el mercado te liquida."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Futuro",
+        "o perpetuo"
+      ],
+      "a": {
+        "titulo": "Futuro",
+        "icono": "libro",
+        "items": [
+          {
+            "text": "Vence en una fecha",
+            "cue": "vence"
+          },
+          {
+            "text": "Se liquida ese día",
+            "cue": "se liquida"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Perpetuo",
+        "icono": "reloj",
+        "items": [
+          {
+            "text": "No vence",
+            "cue": "no vence"
+          },
+          {
+            "text": "Sigue abierto con margen",
+            "cue": "sigue abierto"
+          }
+        ]
+      },
+      "vo": "Un futuro vence y se liquida en una fecha. Un perpetuo no vence: sigue abierto mientras tengas margen suficiente."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El riesgo es real",
+      "items": [
+        {
+          "text": "El apalancamiento multiplica",
+          "cue": "apalancamiento"
+        },
+        {
+          "text": "La liquidación no avisa",
+          "cue": "liquidación no avisa"
+        },
+        {
+          "text": "Podés perder todo el margen",
+          "cue": "perder todo"
+        }
+      ],
+      "consejo": "Entender no es operar.",
+      "vo": "Con apalancamiento, una caída pequeña puede borrar tu margen. La liquidación no avisa y podés perder todo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Una apuesta sin vencimiento",
+          "cue": "sin vencimiento"
+        },
+        {
+          "text": "Se mantiene con financiamiento",
+          "cue": "financiamiento"
+        },
+        {
+          "text": "El riesgo de liquidación es real",
+          "cue": "riesgo de liquidación"
+        }
+      ],
+      "proximo": "Hyperliquid: una red para derivados (video completo)",
+      "vo": "Una apuesta sin vencimiento que se mantiene con financiamiento. El riesgo de liquidación es real. Mirá el video completo."
+    }
+  ]
+}

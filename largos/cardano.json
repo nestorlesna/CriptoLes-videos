@@ -1,0 +1,670 @@
+{
+  "slug": "cardano",
+  "titulo": "Cardano: despacio y con papers",
+  "red": "Cardano",
+  "color": "#3468D1",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Polkadot",
+  "miniatura": {
+    "ticker": "₳",
+    "titulo": [
+      "Cardano",
+      "**despacio**",
+      "**y con papers**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Cardano explicado: la blockchain que va despacio a propósito | Cripto desde cero",
+    "descripcion": "Cardano — La red que primero publica el paper, después programa: la salida de Hoskinson de Ethereum, la venta en Japón, Ouroboros, el modelo eUTXO, los contratos de 2021, la constitución de 2025 y el giro hacia Leios.\n\nDécima entrega de la serie sobre las grandes redes. Con ejemplos claros: las eras con nombres de poetas, la delegación sin bloquear monedas, el problema de concurrencia de 2021, el tesoro que se vota en cadena y Midnight.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• ADA: la moneda nativa de Cardano, llamada así por Ada Lovelace.\n• Ouroboros: el protocolo de consenso por participación de Cardano.\n• eUTXO: el modelo de billetes de Bitcoin con datos extra para contratos.\n• DRep: el representante al que delegás tu voto de gobernanza.\n• Leios: la próxima mejora de escalabilidad, todavía en pruebas.\n\nOJO CON\nCardano prioriza el rigor y la estabilidad, y eso tiene un costo: va más despacio y su uso todavía es menor que el de otras redes. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Cardano #ADA #Ouroboros #eUTXO #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "cardano",
+      "ada",
+      "qué es cardano",
+      "cardano explicado",
+      "charles hoskinson",
+      "ouroboros",
+      "eutxo",
+      "plutus",
+      "gobernanza cardano",
+      "midnight",
+      "criptomonedas en español",
+      "cripto desde cero"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 10",
+        "titulo": [
+          "Cardano",
+          "**despacio**",
+          "**y con papers**"
+        ],
+        "sub": "La red que primero investiga y después programa",
+        "ticker": "₳",
+        "vo": "Hay proyectos que lanzan primero y arreglan después. Cardano hace lo contrario: primero publica el paper, lo revisa la comunidad científica y recién entonces escribe el código. Esa decisión lo volvió una de las redes más discutidas del mercado: para unos es rigor; para otros, lentitud. La historia empieza con un cofundador de Ethereum que se fue por diferencias de gobernanza, siguió con una venta enorme en Japón y un lanzamiento en 2017. Después vinieron las eras con nombres de poetas, el consenso Ouroboros, un modelo de cuentas distinto al de Ethereum y una gobernanza que hoy vota hasta el presupuesto. En 2025 la red aprobó su constitución y en 2026 cambió de era otra vez. Hoy vamos a entender cómo funciona, por qué va despacio y qué estás confiando cuando la usás. Como siempre, sin precios y sin recomendaciones. La pregunta de fondo es simple: ¿se puede construir una red financiera como se construye un puente, con planos y pruebas antes de abrir el tráfico? Cardano es el experimento más grande que existe sobre esa idea. Y no es casual: su fundador viene del mundo de las matemáticas y la ingeniería, y diseñó la red como un proyecto de investigación con financiamiento y revisión. Eso explica tanto sus logros como sus demoras. También explica por qué sus defensores y sus críticos casi nunca se ponen de acuerdo. Vamos a mirar los dos lados."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Por qué va tan despacio?",
+              "cue": "por qué va tan despacio"
+            },
+            {
+              "text": "¿Qué la hace distinta de Ethereum?",
+              "cue": "qué la hace distinta"
+            },
+            {
+              "text": "¿Quién decide su futuro?",
+              "cue": "quién decide su futuro"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. La primera: por qué va tan despacio y si eso es una virtud o un problema. La segunda: qué la hace distinta de Ethereum, más allá del precio. Y la tercera: quién decide su futuro, porque Cardano tiene una gobernanza que vota en cadena. Si entendés esas tres cosas, entendés la red y entendés por qué genera tantas opiniones encontradas."
+        }
+      ]
+    },
+    {
+      "titulo": "El cofundador que se fue de Ethereum",
+      "sub": "Hoskinson, una empresa y una venta en Japón",
+      "icono": "persona",
+      "vo": "Capítulo dos. La historia empieza con un hombre que ayudó a crear Ethereum y se fue antes de que Ethereum lanzara su red.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De Ethereum a Cardano",
+          "eventos": [
+            {
+              "fecha": "2014",
+              "titulo": "Se va de Ethereum",
+              "detalle": "Diferencias sobre la gobernanza",
+              "cue": "En 2014"
+            },
+            {
+              "fecha": "2015",
+              "titulo": "Nace IOHK",
+              "detalle": "Con Jeremy Wood",
+              "cue": "En 2015"
+            },
+            {
+              "fecha": "2015-2017",
+              "titulo": "Venta en Asia",
+              "detalle": "Cinco tandas, sobre todo Japón",
+              "cue": "cinco tandas"
+            },
+            {
+              "fecha": "sep 2017",
+              "titulo": "Lanzamiento Byron",
+              "detalle": "La red principal arranca",
+              "cue": "En septiembre de 2017"
+            }
+          ],
+          "vo": "En 2014, Charles Hoskinson dejó Ethereum por diferencias sobre cómo se gobernaba el proyecto. En 2015 fundó IOHK, después Input Output, junto a Jeremy Wood, con una idea: construir una blockchain con método científico. Ese mismo año empezó una venta de vouchers de ADA en Asia, sobre todo en Japón, que se extendió hasta enero de 2017 en cinco tandas. Recaudó unos ciento ocho mil bitcoin, equivalentes a unos sesenta y dos millones de dólares de entonces, y vendió casi veintiséis mil millones de ADA. En septiembre de 2017 arrancó la red principal con la era Byron. Cardano no nació como una app: nació como un proyecto de investigación con una venta masiva y una estructura de tres patas: una fundación en Suiza, una empresa de ingeniería y un brazo comercial en Japón."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Tres entidades, tres roles",
+          "items": [
+            {
+              "text": "La Fundación cuida la marca y el estándar",
+              "cue": "Fundación"
+            },
+            {
+              "text": "IOHK construye el software",
+              "cue": "construye el software"
+            },
+            {
+              "text": "Emurgo busca adopción comercial",
+              "cue": "Emurgo"
+            }
+          ],
+          "consejo": "Una red no es una sola empresa.",
+          "vo": "Cardano se organizó en tres entidades. La Fundación Cardano cuida la marca, el estándar y las relaciones institucionales. IOHK, hoy Input Output, construye el software. Y Emurgo busca adopción comercial y startups. Una red no es una sola empresa: es un reparto de poder. Ese diseño buscaba evitar que un solo dueño controlara la red. También explica por qué las decisiones tardan: hay que coordinar tres culturas distintas. Y explica por qué, cuando la red maduró, el control se repartió todavía más, esta vez entre los tenedores de ADA. Ese reparto no fue inmediato: tardó años y todavía está en ajuste. Pero es parte de la identidad de Cardano: una red que se pensó como institución, no como producto."
+        }
+      ]
+    },
+    {
+      "titulo": "Ciencia primero",
+      "sub": "Papers, revisión y eras con nombres de poetas",
+      "icono": "libro",
+      "vo": "Capítulo tres. Cardano se presenta como una red construida al revés: primero la investigación, después el código.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Las eras",
+          "eventos": [
+            {
+              "fecha": "2017",
+              "titulo": "Byron",
+              "detalle": "La base y las transacciones",
+              "cue": "Byron"
+            },
+            {
+              "fecha": "2020",
+              "titulo": "Shelley",
+              "detalle": "Participación y delegación",
+              "cue": "Shelley"
+            },
+            {
+              "fecha": "2021",
+              "titulo": "Alonzo",
+              "detalle": "Llegan los contratos",
+              "cue": "Alonzo"
+            },
+            {
+              "fecha": "2022",
+              "titulo": "Vasil",
+              "detalle": "Mejoras de eficiencia",
+              "cue": "Vasil"
+            },
+            {
+              "fecha": "2024-2026",
+              "titulo": "Voltaire",
+              "detalle": "Gobernanza y constitución",
+              "cue": "Voltaire"
+            }
+          ],
+          "vo": "Cardano organiza su historia en eras, y cada era lleva el nombre de un poeta o un científico. Byron, la base, en 2017. Shelley, la participación y la delegación, en 2020. Alonzo, los contratos inteligentes, en septiembre de 2021. Vasil, las mejoras de eficiencia, en 2022. Y Voltaire, la gobernanza, que arrancó con Chang en septiembre de 2024, siguió con Plomin en enero de 2025 y sumó una nueva actualización en julio de 2026. Cada era se planifica en papers y se prueba antes de activarse. Esa es la promesa central: no improvisar. El costo es evidente: mientras otras redes lanzan features cada mes, Cardano anuncia un cambio y lo estrena años después. Para sus defensores, eso es madurez. Para sus críticos, es una forma elegante de llegar tarde."
+        },
+        {
+          "kind": "capas",
+          "head": "Cómo se organiza",
+          "capas": [
+            {
+              "titulo": "Capa de liquidación",
+              "detalle": "Mueve ADA y guarda el registro",
+              "icono": "escudo",
+              "color": "var(--surface)",
+              "cue": "capa de liquidación"
+            },
+            {
+              "titulo": "Capa de cómputo",
+              "detalle": "Ejecuta contratos con Plutus",
+              "icono": "codigo",
+              "color": "var(--surface)",
+              "cue": "capa de cómputo"
+            },
+            {
+              "titulo": "Capa de gobernanza",
+              "detalle": "Vota cambios y presupuesto",
+              "icono": "grupo",
+              "color": "var(--surface)",
+              "cue": "capa de gobernanza"
+            }
+          ],
+          "vo": "La arquitectura se piensa en capas. Una capa de liquidación, que mueve ADA y guarda el registro. Una capa de cómputo, que ejecuta los contratos con Plutus. Y una capa de gobernanza, que decide los cambios y el presupuesto. Separar las capas permite cambiar una sin romper las otras. Es la misma lógica de un edificio: primero la estructura, después las instalaciones. Cardano tardó años en habilitar la capa de cómputo porque quería tener primero la base asentada. Esa secuencia explica gran parte de su retraso y también gran parte de su estabilidad."
+        }
+      ]
+    },
+    {
+      "titulo": "Ouroboros",
+      "sub": "Participación con sorteo y delegación",
+      "icono": "reloj",
+      "vo": "Capítulo cuatro. Cómo se ponen de acuerdo miles de participantes sin gastar energía como Bitcoin.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "De la moneda al bloque",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Tenés ADA",
+              "detalle": "Podés delegar",
+              "cue": "Tenés ADA"
+            },
+            {
+              "icono": "grupo",
+              "label": "Elegís un pool",
+              "detalle": "Sin mover tus monedas",
+              "cue": "Elegís un pool"
+            },
+            {
+              "icono": "semilla",
+              "label": "Sorteo",
+              "detalle": "La red elige productores",
+              "cue": "sorteo"
+            },
+            {
+              "icono": "check",
+              "label": "Bloque",
+              "detalle": "Se valida y se paga",
+              "cue": "bloque"
+            }
+          ],
+          "vo": "El recorrido es así. Tenés ADA en tu billetera y podés delegar. Elegís un pool de participación, que es un operador con servidores. Tus monedas no se mueven: quedan en tu billetera, solo se asigna el derecho a votar por ese pool. La red hace un sorteo ponderado por la cantidad de ADA delegada y elige quién produce el próximo bloque. El bloque se valida y el pool reparte las recompensas. Eso es Ouroboros: participación con sorteo por turnos. No hay minería ni gasto de energía. La seguridad viene de que atacar la red requeriría una cantidad enorme de ADA, y esa ADA perdería valor si el ataque tuviera éxito."
+        },
+        {
+          "kind": "analogia",
+          "head": "La analogía",
+          "conector": "es como",
+          "a": {
+            "icono": "grupo",
+            "label": "Una asamblea",
+            "detalle": "Cada voto pesa según lo que aportás",
+            "cue": "asamblea"
+          },
+          "simbolo": "=",
+          "b": {
+            "icono": "reloj",
+            "label": "Un turno rotativo",
+            "detalle": "La red sortea quién habla",
+            "cue": "turno rotativo"
+          },
+          "nota": {
+            "text": "Delegar no es entregar: es dar tu voto.",
+            "cue": "Delegar no es entregar"
+          },
+          "vo": "Pensalo como una asamblea donde cada voto pesa según lo que aportás, y un turno rotativo donde la red sortea quién habla. Delegar no es entregar: es dar tu voto. Tus ADA siguen siendo tuyas, no las bloqueás y no las mandás a nadie. Podés cambiar de pool cuando quieras. Esa diferencia es importante: en otros sistemas, apostar puede significar bloquear monedas por semanas. Acá no. El costo es otro: si delegás mal, perdés recompensas, pero no tus monedas. Y si el pool desaparece, tu ADA sigue en tu billetera."
+        }
+      ]
+    },
+    {
+      "titulo": "eUTXO",
+      "sub": "Billetes con instrucciones",
+      "icono": "bloques",
+      "vo": "Capítulo cinco. El modelo de cuentas de Cardano es distinto al de Ethereum, y eso tiene consecuencias prácticas.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos modelos",
+          "cols": [
+            {
+              "titulo": "Ethereum",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Una cuenta con saldo",
+                  "cue": "una cuenta tiene saldo"
+                },
+                {
+                  "text": "Los contratos comparten estado",
+                  "cue": "comparten un estado"
+                },
+                {
+                  "text": "Las operaciones se ejecutan en orden",
+                  "cue": "se ejecutan en orden"
+                }
+              ]
+            },
+            {
+              "titulo": "Cardano",
+              "icono": "bloques",
+              "items": [
+                {
+                  "text": "Billetes con dueño y datos",
+                  "cue": "billete con dueño"
+                },
+                {
+                  "text": "Cada contrato consume sus billetes",
+                  "cue": "consume los billetes"
+                },
+                {
+                  "text": "Dos transacciones pueden chocar",
+                  "cue": "una de las dos falla"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparemos los dos modelos. En Ethereum, una cuenta tiene saldo y los contratos comparten un estado global. Las operaciones se ejecutan en orden. En Cardano, el modelo se llama eUTXO: cada moneda es un billete con dueño y con datos extra, y cada contrato consume los billetes que le corresponden. Es el modelo de Bitcoin, pero con instrucciones. La ventaja es la previsibilidad: antes de enviar una transacción podés saber si va a funcionar y cuánto va a costar. La desventaja apareció en 2021: si dos personas quieren usar el mismo billete al mismo tiempo, una de las dos falla. Eso se llama concurrencia, y fue el gran dolor de cabeza de los primeros contratos."
+        },
+        {
+          "kind": "utxo",
+          "head": "Una transacción",
+          "entradas": [
+            {
+              "monto": "10 ₳",
+              "label": "Billete A",
+              "cue": "diez ADA"
+            },
+            {
+              "monto": "5 ₳",
+              "label": "Billete B",
+              "cue": "otro de cinco"
+            }
+          ],
+          "caja": {
+            "text": "Contrato",
+            "cue": "contrato"
+          },
+          "cajaTexto": "Contrato",
+          "salidas": [
+            {
+              "monto": "12 ₳",
+              "label": "Al destinatario",
+              "cue": "destinatario"
+            },
+            {
+              "monto": "2,8 ₳",
+              "label": "Vuelto",
+              "cue": "vuelto"
+            },
+            {
+              "monto": "0,2 ₳",
+              "label": "Comisión",
+              "cue": "comisión"
+            }
+          ],
+          "vo": "Mirá una transacción. Entran dos billetes, uno de diez ADA y otro de cinco. El contrato los consume. Salen doce ADA al destinatario, dos con ocho de vuelto y cero con dos de comisión. Los billetes viejos se destruyen y se crean nuevos. No hay un saldo que sube y baja: hay billetes que se gastan. Eso hace que el sistema sea fácil de auditar y difícil de programar como una app tradicional. El vuelto importa: si te olvidás de incluirlo, el resto se pierde como comisión. Y la concurrencia importa: dos contratos no pueden gastar el mismo billete a la vez."
+        }
+      ]
+    },
+    {
+      "titulo": "Contratos y lenguajes",
+      "sub": "Plutus, Haskell y el problema de la adopción",
+      "icono": "codigo",
+      "vo": "Capítulo seis. Los contratos llegaron en 2021, años después del lanzamiento, y con un lenguaje que no es para cualquiera.",
+      "escenas": [
+        {
+          "kind": "codigo",
+          "titulo": "Plutus",
+          "lineas": [
+            {
+              "text": "-- Un contrato en Plutus",
+              "cue": "Plutus",
+              "tono": "muted"
+            },
+            {
+              "text": "validator { datum, redeemer, ctx }",
+              "cue": "validador"
+            },
+            {
+              "text": "  | condicion -> True",
+              "cue": "condición"
+            },
+            {
+              "text": "  | otherwise -> False",
+              "cue": "si no"
+            },
+            {
+              "text": "-- Se compila a la máquina virtual",
+              "cue": "se compila"
+            }
+          ],
+          "nota": {
+            "text": "Plutus se escribe en Haskell o en lenguajes derivados.",
+            "cue": "Haskell"
+          },
+          "vo": "Los contratos de Cardano se escriben en Plutus, que se apoya en Haskell, un lenguaje funcional que se usa en banca y en investigación. Mirá la forma: un validador recibe un dato, una acción y el contexto, y decide si la transacción es válida. Si se cumple la condición, devuelve verdadero; si no, falso. No hay efectos secundarios: el contrato no puede cambiar el mundo por su cuenta. Ese código se compila a la máquina virtual de Cardano. Eso lo hace más seguro y más difícil de aprender. Después aparecieron opciones más amables, como Aiken, y herramientas para no tener que escribir todo a mano. El problema no fue técnico: fue de adopción. Mientras Ethereum ya tenía miles de desarrolladores, Cardano tuvo que enseñar un paradigma nuevo."
+        },
+        {
+          "kind": "linea",
+          "head": "La adopción",
+          "eventos": [
+            {
+              "fecha": "sep 2021",
+              "titulo": "Alonzo",
+              "detalle": "Primeros contratos",
+              "cue": "septiembre de 2021"
+            },
+            {
+              "fecha": "2022",
+              "titulo": "Vasil",
+              "detalle": "Menos costo por transacción",
+              "cue": "Vasil"
+            },
+            {
+              "fecha": "2024",
+              "titulo": "Chang",
+              "detalle": "Gobernanza en cadena",
+              "cue": "Chang"
+            }
+          ],
+          "vo": "La adopción fue lenta. Alonzo llegó en septiembre de 2021 y habilitó los primeros contratos. Vasil, en 2022, bajó costos y mejoró la eficiencia. Chang, en septiembre de 2024, activó la gobernanza en cadena. Cada paso tardó más de lo que el mercado esperaba. Y el mercado castiga la espera: mientras Cardano anunciaba papers, otras redes anunciaban usuarios. Hoy la red tiene contratos, stablecoins y aplicaciones, pero su uso sigue siendo menor que el de las cadenas más grandes. Esa brecha entre calidad técnica y adopción es, quizás, la crítica más justa que se le puede hacer."
+        }
+      ]
+    },
+    {
+      "titulo": "Una red que se gobierna sola",
+      "sub": "Constitución, representantes y tesoro",
+      "icono": "grupo",
+      "vo": "Capítulo siete. Desde 2024, Cardano no solo ejecuta contratos: también vota sus propias reglas y su presupuesto.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo se decide",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Proponen",
+              "detalle": "Cualquiera puede presentar",
+              "cue": "proponer un cambio"
+            },
+            {
+              "icono": "grupo",
+              "label": "Votan los DRep",
+              "detalle": "Representantes electos",
+              "cue": "Votan los DRep"
+            },
+            {
+              "icono": "escudo",
+              "label": "Controla el comité",
+              "detalle": "Revisa la constitución",
+              "cue": "comité constitucional"
+            },
+            {
+              "icono": "moneda",
+              "label": "Se ejecuta",
+              "detalle": "Sale del tesoro",
+              "cue": "sale del tesoro"
+            }
+          ],
+          "vo": "El recorrido de una decisión es así. Cualquiera puede proponer un cambio. Votan los DRep, los representantes a los que delegás tu poder. El comité constitucional revisa que la propuesta respete la constitución. Y si se aprueba, se ejecuta: por ejemplo, sale del tesoro. Hay tres cuerpos: los DRep, los operadores de pools y el comité. Ninguno manda solo. Es una democracia con reglas escritas en un documento y verificadas por un script. La constitución se ratificó en febrero de 2025 y se actualizó en enero de 2026. El tesoro, que ronda los mil cuatrocientos millones de ADA, se reparte con votos. Eso es nuevo: antes lo decidía una empresa."
+        },
+        {
+          "kind": "linea",
+          "head": "Las fechas de la gobernanza",
+          "eventos": [
+            {
+              "fecha": "sep 2024",
+              "titulo": "Chang",
+              "detalle": "Arranca Voltaire",
+              "cue": "Chang"
+            },
+            {
+              "fecha": "ene 2025",
+              "titulo": "Plomin",
+              "detalle": "Gobernanza completa",
+              "cue": "Plomin"
+            },
+            {
+              "fecha": "feb 2025",
+              "titulo": "Constitución",
+              "detalle": "Ratificada en cadena",
+              "cue": "constitución"
+            },
+            {
+              "fecha": "jul 2026",
+              "titulo": "van Rossem",
+              "detalle": "Primera actualización votada por los tres cuerpos",
+              "cue": "van Rossem"
+            }
+          ],
+          "vo": "Las fechas importan. Chang, en septiembre de 2024, arrancó la era Voltaire. Plomin, en enero de 2025, completó la gobernanza. La constitución se ratificó en febrero de 2025 y se actualizó en enero de 2026. Y en julio de 2026 llegó van Rossem, la primera actualización aprobada por los tres cuerpos: DRep, operadores y comité. Ese detalle es histórico: la red ya no depende de una empresa para actualizarse. El siguiente paso es Dijkstra, con Leios, que promete más capacidad. La gobernanza no es perfecta: hay disputas, propuestas que fracasan y representantes que no votan. Pero el mecanismo existe y se usa. Para una red que nació centralizada, es un cambio enorme."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Qué monedas conviven en la red, además de la moneda nativa.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "₳",
+              "color": "#3468D1",
+              "nombre": "ADA",
+              "rol": "La moneda nativa, con un tope de 45.000 millones",
+              "cue": "ADA"
+            },
+            {
+              "ticker": "USDCx",
+              "color": "#2775CA",
+              "nombre": "USDCx",
+              "rol": "Dólar de Circle emitido en Cardano desde febrero de 2026",
+              "cue": "USDCx"
+            },
+            {
+              "ticker": "DJED",
+              "color": "#1F8A70",
+              "nombre": "DJED",
+              "rol": "Estable respaldada por ADA, con el token SHEN",
+              "cue": "DJED"
+            },
+            {
+              "ticker": "iUSD",
+              "color": "#6E4FF6",
+              "nombre": "iUSD",
+              "rol": "Dólar sintético de Indigo, respaldado por ADA",
+              "cue": "iUSD"
+            }
+          ],
+          "vo": "La moneda nativa es ADA, llamada así por Ada Lovelace, con un tope de cuarenta y cinco mil millones. Alrededor conviven varias estables. USDCx, de Circle, llegó en febrero de 2026 y se volvió la más grande. USDM, de Moneta, existe desde 2024 y está respaldada por dólares en custodios regulados. DJED, lanzada en enero de 2023, se respalda con ADA y usa el token SHEN para absorber la volatilidad. E iUSD, de Indigo, es un dólar sintético que se crea bloqueando ADA. Ninguna es neutral: las fiat dependen del emisor y las respaldadas por ADA dependen del precio de ADA. La diferencia práctica está en quién respalda y en qué pasa si el respaldo falla. Y hay una quinta pata que conviene mirar: el total de estables de Cardano ronda los cincuenta y siete millones de dólares, una cifra chica frente al tamaño de la red. Eso limita la liquidez y explica por qué el ecosistema todavía depende de puentes hacia otras cadenas."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. Lo bueno, lo malo y para quién tiene sentido.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Rigor y revisión por pares",
+                  "cue": "revisión por pares"
+                },
+                {
+                  "text": "Delegación sin bloquear monedas",
+                  "cue": "sin bloquear"
+                },
+                {
+                  "text": "Gobernanza en cadena",
+                  "cue": "gobernanza en cadena"
+                },
+                {
+                  "text": "Comisiones predecibles",
+                  "cue": "comisiones predecibles"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "Desarrollo lento",
+                  "cue": "desarrollo lento"
+                },
+                {
+                  "text": "Poco uso comparado",
+                  "cue": "poco uso"
+                },
+                {
+                  "text": "Concurrencia de contratos",
+                  "cue": "concurrencia"
+                },
+                {
+                  "text": "Ecosistema más chico",
+                  "cue": "ecosistema más chico"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: rigor y revisión por pares, delegación sin bloquear monedas, gobernanza en cadena y comisiones predecibles. En contra: desarrollo lento, poco uso comparado con otras redes, el problema de concurrencia de los contratos y un ecosistema más chico. Ninguna lista es completa sin la otra. El mismo método que da seguridad es el que retrasa los lanzamientos. Y la misma estabilidad que protege a los usuarios hace que los desarrolladores elijan redes más rápidas para experimentar. No hay una respuesta única: hay una preferencia."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Elegirla si…",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Valorás la seguridad y la auditoría",
+                  "cue": "seguridad y la auditoría"
+                },
+                {
+                  "text": "Querés delegar sin bloquear",
+                  "cue": "delegar sin bloquear"
+                },
+                {
+                  "text": "Te importa votar las reglas",
+                  "cue": "votar las reglas"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensarlo si…",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Necesitás lanzar rápido",
+                  "cue": "lanzar rápido"
+                },
+                {
+                  "text": "Buscás el ecosistema más grande",
+                  "cue": "ecosistema más grande"
+                },
+                {
+                  "text": "Necesitás contratos muy flexibles",
+                  "cue": "contratos muy flexibles"
+                }
+              ]
+            }
+          ],
+          "vo": "Elegila si valorás la seguridad y la auditoría, si querés delegar sin bloquear o si te importa votar las reglas. Pensalo si necesitás lanzar rápido, si buscás el ecosistema más grande o si necesitás contratos muy flexibles. Cardano no es la red para todo el mundo: es una red para quien prefiere un ritmo lento y verificable. Esa es su promesa y su límite. Si tu prioridad es la velocidad, hay otras opciones. Si tu prioridad es entender cada cambio antes de que ocurra, Cardano está hecha para vos."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cuatro ideas",
+          "resumen": [
+            {
+              "text": "Cardano investiga antes de programar",
+              "cue": "investiga antes de programar"
+            },
+            {
+              "text": "Ouroboros delega sin bloquear monedas",
+              "cue": "delegar sin bloquear"
+            },
+            {
+              "text": "El modelo eUTXO prioriza la previsibilidad",
+              "cue": "eUTXO"
+            },
+            {
+              "text": "La gobernanza vota reglas y presupuesto",
+              "cue": "gobernanza vota"
+            }
+          ],
+          "proximoCue": "vamos a ver Polkadot",
+          "vo": "Recapitulando: Cardano investiga antes de programar, Ouroboros permite delegar sin bloquear monedas, el modelo eUTXO prioriza la previsibilidad y la gobernanza vota reglas y presupuesto. En el próximo video vamos a ver Polkadot, la red que propone muchas cadenas con una seguridad compartida. Nos vemos ahí. Si te sirvió, compartilo con alguien que todavía cree que Cardano es solo una promesa vieja. La red que va despacio también está construyendo. Y a veces, llegar tarde con los deberes hechos es mejor que llegar primero con deudas."
+        }
+      ]
+    }
+  ]
+}

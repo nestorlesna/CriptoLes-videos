@@ -1,0 +1,37 @@
+TÍTULO
+Un mercado de cambio dentro de XRP | Cripto desde cero
+
+DESCRIPCIÓN
+UN MERCADO DENTRO DE XRP
+
+El XRP Ledger trae un exchange incorporado desde 2012: libro de órdenes, líneas de confianza y pools automáticos.
+
+EN ESTE VIDEO
+1. Qué es una línea de confianza
+2. Cómo funciona el libro
+3. Qué agregó el AMM
+
+LA IDEA CLAVE
+No necesitás salir de la red para cambiar una moneda por otra.
+
+GLOSARIO
+- Línea de confianza: permiso para recibir un token.
+- Libro de órdenes: lista de compras y ventas abiertas.
+- AMM: pool automático que pone precio.
+
+OJO CON
+Una línea de confianza te ata al emisor: si el emisor falla, el token puede perder valor.
+
+SERIE LAS GRANDES REDES · Video completo: XRP Ledger: pagos sin minería (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#XRP #XRPLedger #DeFi #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+mercado xrp, exchange xrp, amm xrp, linea de confianza xrp, libro de ordenes xrp, xrp ledger, criptomonedas en español, cripto desde cero, las grandes redes

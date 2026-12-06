@@ -1,0 +1,197 @@
+{
+  "slug": "red-hype-apalancamiento",
+  "titulo": "Apalancamiento y liquidación",
+  "nivel": "Redes",
+  "descripcion": "Con poco movimiento podés perder todo: el ejemplo con números redondos y por qué la liquidación no avisa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hyperliquid.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Apalancamiento y liquidación: el ejemplo con números redondos | Cripto desde cero",
+    "descripcion": "CIEN DÓLARES, MIL DE POSICIÓN\n\nCon apalancamiento, cien dólares pueden mover mil. Una caída del diez por ciento puede borrar todo tu margen.\n\nEN ESTE VIDEO\n1. Qué multiplica el apalancamiento\n2. El ejemplo con 10x\n3. Por qué la liquidación no avisa\n\nLA IDEA CLAVE\nEl apalancamiento multiplica el tamaño de la posición y también la pérdida.\n\nGLOSARIO\n- Apalancamiento: usar una garantía pequeña para abrir una posición más grande.\n- Margen: el colateral que respalda la posición.\n- Liquidación: cierre forzado cuando el margen ya no alcanza.\n\nOJO CON\nUna posición apalancada puede liquidarse en segundos. No arriesgues dinero que no podés perder.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hyperliquid #Apalancamiento #Liquidación #Derivados #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "apalancamiento",
+      "liquidación",
+      "qué es el apalancamiento",
+      "margen",
+      "hyperliquid",
+      "perpetuos",
+      "derivados",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Con",
+        "10x"
+      ],
+      "sub": "Cien dólares, mil de posición",
+      "icono": "alerta",
+      "orbita": [
+        "alerta",
+        "moneda",
+        "grafico",
+        "cruz"
+      ],
+      "vo": "Con apalancamiento, cien dólares pueden mover mil. Una caída del diez por ciento puede borrar todo tu margen."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "multiplica"
+      ],
+      "sub": "El tamaño, no la ganancia",
+      "icono": "grafico",
+      "orbita": [
+        "grafico",
+        "moneda",
+        "alerta",
+        "balanza"
+      ],
+      "vo": "El apalancamiento multiplica el tamaño de la posición y también la pérdida. No cambia la dirección del mercado."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como",
+        "una garantía"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "moneda",
+        "label": "Cien dólares",
+        "cue": "cien dólares"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "lingote",
+        "label": "Mil de posición",
+        "cue": "posición de mil"
+      },
+      "nota": {
+        "text": "Tu riesgo sale de cien.",
+        "cue": "riesgo sale de cien"
+      },
+      "vo": "Cien dólares de garantía mueven una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "termina"
+      ],
+      "nodos": [
+        {
+          "icono": "billetera",
+          "label": "Depósito",
+          "cue": "Depositás"
+        },
+        {
+          "icono": "grafico",
+          "label": "Posición",
+          "cue": "posición"
+        },
+        {
+          "icono": "alerta",
+          "label": "Precio en contra",
+          "cue": "precio se mueve en contra"
+        },
+        {
+          "icono": "cruz",
+          "label": "Liquidación",
+          "cue": "liquida"
+        }
+      ],
+      "vo": "Depositás cien, abrís una posición de mil y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Sin",
+        "apalancamiento"
+      ],
+      "a": {
+        "titulo": "Sin apalancamiento",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "Caída del 10 % = 10",
+            "cue": "diez por ciento"
+          },
+          {
+            "text": "Seguís con 90",
+            "cue": "noventa"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Con 10x",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Caída del 10 % = 100",
+            "cue": "cien"
+          },
+          {
+            "text": "El margen queda en cero",
+            "cue": "borra los cien"
+          }
+        ]
+      },
+      "vo": "Sin apalancamiento, una caída del diez por ciento te deja noventa. Con diez veces, esa misma caída borra los cien."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "La liquidación no avisa",
+      "items": [
+        {
+          "text": "Puede pasar en segundos",
+          "cue": "segundos"
+        },
+        {
+          "text": "Las comisiones también cuentan",
+          "cue": "comisiones"
+        },
+        {
+          "text": "No hay botón de deshacer",
+          "cue": "deshacer"
+        }
+      ],
+      "consejo": "Nunca arriesgues lo que no podés perder.",
+      "vo": "La liquidación puede pasar en segundos. Las comisiones y el margen de mantenimiento cuentan. No hay botón de deshacer."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "El apalancamiento multiplica",
+          "cue": "multiplica"
+        },
+        {
+          "text": "La caída borra el margen",
+          "cue": "borra el margen"
+        },
+        {
+          "text": "La liquidación no avisa",
+          "cue": "no avisa"
+        }
+      ],
+      "proximo": "Hyperliquid: una red para derivados (video completo)",
+      "vo": "El apalancamiento multiplica y una caída borra el margen. La liquidación no avisa. Mirá el video completo."
+    }
+  ]
+}

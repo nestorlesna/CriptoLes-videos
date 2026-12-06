@@ -1,0 +1,36 @@
+TÍTULO
+Muchas cadenas, una sola seguridad: cómo funciona Polkadot | Cripto desde cero
+
+DESCRIPCIÓN
+MUCHAS CADENAS, UNA SOLA SEGURIDAD
+
+Cada cadena hace lo suyo y la cadena central las protege a todas. Seguridad compartida y mensajes entre cadenas.
+
+EN ESTE VIDEO
+1. La cadena central
+2. Las parachains
+3. XCM, el idioma común
+
+LA IDEA CLAVE
+Una parachain no construye su propia seguridad: la hereda.
+
+GLOSARIO
+- Parachain: una cadena conectada que comparte la seguridad de Polkadot.
+- XCM: el formato de mensajes entre cadenas.
+
+OJO CON
+Si la cadena central se detiene, se detiene todo.
+
+SERIE LAS GRANDES REDES · Video completo: Polkadot: muchas cadenas, una seguridad (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Polkadot #DOT #Parachains #XCM #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+polkadot parachains, qué es una parachain, seguridad compartida, xcm polkadot, relay chain, polkadot explicado, criptomonedas en español, cripto desde cero, las grandes redes

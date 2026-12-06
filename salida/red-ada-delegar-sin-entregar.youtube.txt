@@ -1,0 +1,36 @@
+TÍTULO
+Delegar sin entregar tus monedas: el staking de Cardano | Cripto desde cero
+
+DESCRIPCIÓN
+DELEGAR SIN ENTREGAR TUS MONEDAS
+
+En Cardano delegás tu voto de participación a un pool, pero tus ADA no se mueven ni se bloquean. Cómo funciona y qué riesgos tiene.
+
+EN ESTE VIDEO
+1. Qué es delegar
+2. El recorrido de una delegación
+3. Qué riesgos tiene
+
+LA IDEA CLAVE
+Delegar no es entregar: es dar tu voto.
+
+GLOSARIO
+- Pool: un operador que produce bloques por la red.
+- Delegación: asignar tu participación sin mover tus monedas.
+
+OJO CON
+Las recompensas varían y un pool puede fallar o retirarse.
+
+SERIE LAS GRANDES REDES · Video completo: Cardano: despacio y con papers (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Cardano #ADA #Staking #Delegación #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+cardano staking, delegar ada, delegación cardano, stake pools cardano, ouroboros, criptomonedas en español, cripto desde cero, las grandes redes

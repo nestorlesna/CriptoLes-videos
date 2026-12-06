@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Imaginá inventar algo que usan millones, desaparecer sin avisar y que nadie sepa quién sos. Pasó con Bitcóin."
+    },
+    {
+      "id": "02",
+      "text": "Usaba el nombre Satóshi Nakamoto. Quizás era una per sona, quizás un grupo. Presentó la idea en 2008."
+    },
+    {
+      "id": "03",
+      "text": "En diciembre de 2010 dejó su último mensaje en el foro. En abril de 2011 escribió que estaba en otras cosas."
+    },
+    {
+      "id": "04",
+      "text": "Y todo continuó funcionando. El código es abier to y lo usan miles de computadoras en el mundo."
+    },
+    {
+      "id": "05",
+      "text": "Suena raro, pero ayudó: no hay a quién presionar, nadie manda solo y cada cambio necesita acuer do."
+    },
+    {
+      "id": "06",
+      "text": "Cuidado con quien dice ser el creador y promete devolver te el doble. Si pide que envíes primero, es estafa."
+    },
+    {
+      "id": "07",
+      "text": "Su creador se fue y Bitcóin siguió. La historia completa está en el video lar go de Bitcóin, en el canal."
+    }
+  ]
+}

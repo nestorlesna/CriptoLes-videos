@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Nunca iba a haber más de 21 millones de bitcóins. Pero un día aparecieron más de 184 mil millones."
+    },
+    {
+      "id": "02",
+      "text": "La regla es clara: como máximo, 21 millones. Está escrita en el programa que usan miles de computadoras."
+    },
+    {
+      "id": "03",
+      "text": "El 15 de agosto de 2010, alguien usó un número tan grande que la cuenta salió mal y el programa lo dejó pasar."
+    },
+    {
+      "id": "04",
+      "text": "Lo vieron enseguida. En pocas horas salió una ver sión corregida y la cadena volvió atrás, sin esas monedas."
+    },
+    {
+      "id": "05",
+      "text": "Funcionó por que la gente actualizó sus nodos, las computadoras que controlan, y eligió la cadena corregida."
+    },
+    {
+      "id": "06",
+      "text": "Lecciones: el software puede fallar, impor ta reaccionar rápido y las condiciones las sostiene la gente."
+    },
+    {
+      "id": "07",
+      "text": "Fue una falla muy seria, y se arregló entre todos. La historia completa está en el video lar go de Bitcóin."
+    }
+  ]
+}

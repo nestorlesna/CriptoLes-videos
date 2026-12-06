@@ -1,0 +1,198 @@
+{
+  "slug": "red-avax-una-red-propia",
+  "titulo": "Una blockchain propia para tu empresa",
+  "nivel": "Redes",
+  "descripcion": "Qué gana una empresa con su propia L1 en Avalanche y qué deja de compartir: reglas, validadores y seguridad.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Avalanche.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Una blockchain propia para tu empresa: las L1 de Avalanche | Cripto desde cero",
+    "descripcion": "UNA BLOCKCHAIN PROPIA PARA TU EMPRESA\n\nQué gana una empresa con su propia L1 en Avalanche y qué deja de compartir: reglas, validadores y seguridad.\n\nEN ESTE VIDEO\n1. Qué es una L1\n2. Cómo se crea\n3. El costo real\n\nLA IDEA CLAVE\nUna L1 da reglas propias, pero también obliga a sostener la seguridad.\n\nGLOSARIO\n- L1: una red propia conectada a Avalanche.\n- Etna: la actualización de 2024 que abarató crear una L1.\n- Validador: el nodo que asegura la red.\n\nOJO CON\nLa seguridad no se hereda: cada L1 debe conseguir y pagar sus validadores.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Avalanche #AVAX #L1 #Blockchain #Empresas #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "l1 avalanche",
+      "blockchain para empresas",
+      "crear una l1",
+      "avalanche etna",
+      "avalanche9000",
+      "subredes avalanche",
+      "avalanche explicado",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tu propia",
+        "red"
+      ],
+      "sub": "Sin empezar de cero",
+      "icono": "cohete",
+      "orbita": [
+        "edificio",
+        "bloques",
+        "escudo",
+        "llave"
+      ],
+      "vo": "Tu empresa puede tener su propia blockchain en Avalanche, con sus reglas y sus validadores."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una",
+        "L1"
+      ],
+      "sub": "Con tus reglas",
+      "icono": "bloques",
+      "orbita": [
+        "edificio",
+        "llave",
+        "grupo",
+        "red"
+      ],
+      "vo": "Una L1 es una red propia conectada a Avalanche. Define sus reglas, sus fees y quién puede validar."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "local propio"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "Local propio",
+        "cue": "local"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "llave",
+        "label": "Tus reglas",
+        "cue": "tus reglas"
+      },
+      "nota": {
+        "text": "Pero pagás el alquiler.",
+        "cue": "alquiler"
+      },
+      "vo": "Es como un local propio: podés poner tus reglas, pero el alquiler y el mantenimiento corren por tu cuenta."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "se crea"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Proyecto",
+          "cue": "Proyecto"
+        },
+        {
+          "icono": "grupo",
+          "label": "Validadores",
+          "cue": "Validadores"
+        },
+        {
+          "icono": "llave",
+          "label": "Reglas",
+          "cue": "Reglas"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Puente",
+          "cue": "puente"
+        }
+      ],
+      "vo": "Un proyecto define sus reglas, consigue validadores, configura su cadena y la conecta con un puente a Avalanche."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "L1",
+        "o C-Chain"
+      ],
+      "a": {
+        "titulo": "Una L1",
+        "icono": "bloques",
+        "items": [
+          {
+            "text": "Reglas propias",
+            "cue": "reglas"
+          },
+          {
+            "text": "Validadores propios",
+            "cue": "validadores propios"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "La C-Chain",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Seguridad de la red",
+            "cue": "Seguridad de la red"
+          },
+          {
+            "text": "Liquidez junta",
+            "cue": "Liquidez junta"
+          }
+        ]
+      },
+      "vo": "Una L1 te da reglas y validadores propios. La C-Chain te da la seguridad de la red y toda la liquidez junta."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "El costo",
+        "real"
+      ],
+      "items": [
+        {
+          "text": "Etna eliminó la apuesta de 2.000 AVAX",
+          "cue": "Etna"
+        },
+        {
+          "text": "Cuesta alrededor de uno coma treinta y tres AVAX al mes",
+          "cue": "uno coma treinta y tres"
+        },
+        {
+          "text": "La seguridad no se hereda",
+          "cue": "La seguridad no se hereda"
+        }
+      ],
+      "vo": "Etna eliminó la apuesta de dos mil AVAX. Hoy una L1 cuesta uno coma treinta y tres AVAX al mes. La seguridad no se hereda."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Reglas propias",
+          "cue": "Reglas propias"
+        },
+        {
+          "text": "Validadores propios",
+          "cue": "Validadores propios"
+        },
+        {
+          "text": "Un puente a Avalanche",
+          "cue": "puente"
+        }
+      ],
+      "proximo": "Avalanche: una red para cada uno (video completo)",
+      "vo": "Reglas propias, validadores propios y un puente a Avalanche. Esa es la promesa de una L1. Mirá el video completo en el canal."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "slug": "red-bnb-pocos-validadores",
+  "titulo": "¿Pocos validadores es malo?",
+  "nivel": "Redes",
+  "descripcion": "Menos computadoras deciden más rápido, pero también pueden frenar todo. El intercambio de BNB Chain en un minuto.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · BNB Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Pocos validadores en BNB Chain: ¿ventaja o riesgo? | Cripto desde cero",
+    "descripcion": "POCOS VALIDADORES: ¿VENTAJA O RIESGO?\n\nBNB Chain tiene 45 validadores activos. Ethereum tiene cientos de miles. Ese intercambio explica casi todo.\n\nEN ESTE VIDEO\n1. Cómo se eligen los validadores\n2. Qué ganás y qué pagás\n3. El riesgo de que unos pocos se coordinen\n\nLA IDEA CLAVE\nMenos validadores, más velocidad. Más validadores, más resistencia a la censura.\n\nGLOSARIO\n- Validador: una computadora que produce y confirma bloques.\n- Stake: BNB apostado como garantía.\n\nOJO CON\nUna red que se puede pausar para evitar un robo también se puede pausar por otros motivos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#BNBChain #Validadores #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "validadores bnb",
+      "bnb chain validadores",
+      "pocos validadores",
+      "prueba de autoridad",
+      "descentralización",
+      "blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Pocos",
+        "validadores"
+      ],
+      "sub": "Rápido, pero concentrado",
+      "icono": "grupo",
+      "orbita": [
+        "grupo",
+        "computadora",
+        "reloj",
+        "candado"
+      ],
+      "vo": "BNB Chain tiene cuarenta y cinco validadores activos. Ethereum tiene cientos de miles. Eso cambia todo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "se eligen"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "Apostás BNB",
+          "cue": "apostás BNB"
+        },
+        {
+          "icono": "grafico",
+          "label": "Los 45 con más",
+          "cue": "cuarenta y cinco"
+        },
+        {
+          "icono": "grupo",
+          "label": "Comité de 21",
+          "cue": "comité de veintiuno"
+        }
+      ],
+      "vo": "Apostás BNB. Cada día quedan los cuarenta y cinco con más participación. De ahí sale un comité de veintiuno."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Ganás",
+        "y pagás"
+      ],
+      "a": {
+        "titulo": "Ganás",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Bloques rápidos",
+            "cue": "bloques rápidos"
+          },
+          {
+            "text": "Comisiones bajas",
+            "cue": "comisiones bajas"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Pagás",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Menos gente decidiendo",
+            "cue": "menos gente decidiendo"
+          },
+          {
+            "text": "Más facilidad para coordinar",
+            "cue": "más facilidad"
+          }
+        ]
+      },
+      "vo": "Ganás bloques rápidos y comisiones bajas. Pagás con menos gente decidiendo y con más facilidad para coordinarse."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Junta chica",
+        "o asamblea"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grupo",
+        "label": "Junta chica",
+        "cue": "junta chica"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "edificio",
+        "label": "Asamblea enorme",
+        "cue": "asamblea enorme"
+      },
+      "nota": "La junta decide **más rápido**; la asamblea, más lento pero más repartida.",
+      "vo": "Es como una junta chica contra una asamblea enorme. La junta decide rápido; la asamblea tarda, pero está más repartida."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "El",
+        "riesgo"
+      ],
+      "titulo": "Se pueden poner de acuerdo",
+      "items": [
+        {
+          "text": "Para censurar",
+          "cue": "censurar"
+        },
+        {
+          "text": "Para pausar la red",
+          "cue": "pausar la red"
+        }
+      ],
+      "consejo": "En 2022 lo hicieron para frenar un robo.",
+      "vo": "El riesgo: unos pocos pueden ponerse de acuerdo para censurar o para pausar la red. En 2022 lo hicieron para frenar un robo."
+    },
+    {
+      "kind": "claves",
+      "badge": "EL INTERCAMBIO",
+      "head": [
+        "Rápido",
+        "o repartido"
+      ],
+      "items": [
+        {
+          "text": "Menos validadores, más velocidad",
+          "cue": "menos validadores"
+        },
+        {
+          "text": "Más validadores, más resistencia",
+          "cue": "más resistencia"
+        },
+        {
+          "text": "No hay almuerzo gratis",
+          "cue": "no hay almuerzo gratis"
+        }
+      ],
+      "vo": "Menos validadores, más velocidad. Más validadores, más resistencia a la censura. No hay almuerzo gratis."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "45 validadores activos",
+        "Comité de 21",
+        "Velocidad a cambio de concentración"
+      ],
+      "proximo": "BNB Chain: comodidad o control (video completo)",
+      "vo": "BNB eligió velocidad. Vos elegís si te sirve. Mirá el video completo en el canal."
+    }
+  ]
+}

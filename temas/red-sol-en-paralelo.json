@@ -1,0 +1,198 @@
+{
+  "slug": "red-sol-en-paralelo",
+  "titulo": "Transacciones en paralelo",
+  "nivel": "Redes",
+  "descripcion": "Cómo ejecuta Solana varias operaciones a la vez, como las cajas del súper, y cuándo el paralelismo se frena.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Solana.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Transacciones en paralelo: cómo ejecuta Solana | Cripto desde cero",
+    "descripcion": "TRANSACCIONES EN PARALELO EN SOLANA\n\nSolana no procesa todo de a una. Puede ejecutar varias operaciones al mismo tiempo. Así funciona.\n\nEN ESTE VIDEO\n1. Las cajas del supermercado\n2. Declarar cuentas y reservarlas\n3. Con choque y sin choque\n4. Por qué el diseño importa\n\nLA IDEA CLAVE\nEn paralelo solo si las cuentas no chocan.\n\nGLOSARIO\n- Sealevel: el sistema de ejecución en paralelo de Solana.\n- Cuenta: espacio donde vive el estado de un token o programa.\n\nOJO CON\nSi una cuenta es muy usada, se forma un cuello de botella.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Solana #Blockchain #Sealevel #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "solana paralelo",
+      "sealevel",
+      "ejecucion en paralelo",
+      "transacciones solana",
+      "cuentas solana",
+      "blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Todo",
+        "a la vez?"
+      ],
+      "sub": "Las cajas de Solana",
+      "icono": "computadora",
+      "orbita": [
+        "computadora",
+        "persona",
+        "candado",
+        "cohete"
+      ],
+      "vo": "Solana no procesa todo de a una. Puede ejecutar varias operaciones al mismo tiempo. Así funciona."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Las cajas",
+        "del súper"
+      ],
+      "conector": "contra",
+      "a": {
+        "icono": "cruz",
+        "label": "Una caja",
+        "cue": "una caja"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "check",
+        "label": "Muchas cajas",
+        "cue": "con muchas"
+      },
+      "nota": "Solo si no **comparten** cuentas.",
+      "vo": "Pensá en el supermercado: con una caja, todo va de a uno. Con muchas, varios clientes avanzan a la vez."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "etiqueta",
+          "label": "Declara cuentas",
+          "cue": "declara"
+        },
+        {
+          "icono": "candado",
+          "label": "Reserva",
+          "cue": "reserva"
+        },
+        {
+          "icono": "computadora",
+          "label": "Ejecuta",
+          "cue": "al mismo tiempo"
+        }
+      ],
+      "vo": "Cada operación declara qué cuentas va a tocar. El sistema las reserva y, si no hay choque, ejecuta varias al mismo tiempo."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Con choque",
+        "sin choque"
+      ],
+      "a": {
+        "titulo": "Misma cuenta",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Esperan turno",
+            "cue": "esperan"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Cuentas distintas",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Van en paralelo",
+            "cue": "van en paralelo"
+          }
+        ]
+      },
+      "vo": "Si dos operaciones tocan la misma cuenta, esperan. Si tocan cuentas distintas, van en paralelo."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA CLAVE",
+      "head": [
+        "El diseño",
+        "importa"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Separar datos",
+          "cue": "separar"
+        },
+        {
+          "text": "Evitar cuellos de botella",
+          "cue": "cuellos de botella"
+        }
+      ],
+      "vo": "El paralelismo no es magia: depende del diseño. Separar los datos en cuentas distintas evita cuellos de botella."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "No todo",
+        "va a la vez"
+      ],
+      "titulo": "Hay límites",
+      "items": [
+        {
+          "text": "Una cuenta muy usada frena",
+          "cue": "muy usada"
+        },
+        {
+          "text": "La velocidad no es solo hardware",
+          "cue": "hardware"
+        }
+      ],
+      "consejo": "Mirá **qué cuentas** toca tu operación.",
+      "vo": "Cuidado: si una cuenta es muy usada, se forma un cuello de botella. La velocidad no es solo hardware."
+    },
+    {
+      "kind": "claves",
+      "badge": "QUÉ GANA LA RED",
+      "head": [
+        "Qué gana",
+        "la red"
+      ],
+      "items": [
+        {
+          "text": "Más operaciones por segundo",
+          "cue": "más operaciones"
+        },
+        {
+          "text": "Menos espera",
+          "cue": "menos espera"
+        },
+        {
+          "text": "A cambio de más hardware",
+          "cue": "más hardware"
+        }
+      ],
+      "vo": "Gana más operaciones por segundo y menos espera. El precio es más hardware y programas mejor diseñados."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Muchas cajas",
+        "Si no chocan, en paralelo",
+        "El diseño manda"
+      ],
+      "proximo": "Solana por dentro (video completo)",
+      "vo": "En paralelo solo si las cuentas no chocan. Mirá el video completo de Solana por dentro en el canal."
+    }
+  ]
+}

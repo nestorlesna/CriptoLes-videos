@@ -1,0 +1,961 @@
+{
+  "slug": "tron",
+  "titulo": "Tron: la ruta del dólar digital",
+  "red": "Tron",
+  "color": "#FF060A",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "XRP Ledger: pagos sin minería",
+  "miniatura": {
+    "ticker": "TRX",
+    "titulo": [
+      "Tron",
+      "**la ruta**",
+      "**del dólar digital**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Tron explicado: la red por donde viaja el dólar digital | Cripto desde cero",
+    "descripcion": "TRON — La red que casi nadie sabe explicar y por la que pasan millones de dólares digitales todos los días: qué es, cómo funciona y en quién confiás cuando la usás.\n\nSéptima entrega de la serie sobre las grandes redes. Con ejemplos cotidianos: la venta de tokens de 2017, la compra de BitTorrent, los veintisiete superrepresentantes, la energía y el ancho de banda, el acuerdo con Tether, la stablecoin USDD, el uso ilícito y el cierre del caso con la SEC.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Superrepresentante: uno de los veintisiete validadores que producen los bloques en Tron.\n• Energía: el recurso que se paga para ejecutar contratos inteligentes, parecido al gas de Ethereum.\n• Ancho de banda: el recurso que se usa para hacer transferencias simples.\n• TRC-20: el estándar de tokens de Tron, equivalente al ERC-20 de Ethereum.\n• Stablecoin: una moneda que promete valer siempre lo mismo, por ejemplo un dólar.\n\nOJO CON\nAntes de enviar, revisá la red y el estándar del token: la misma moneda existe en varias redes y mandarla por la equivocada puede hacerte perder todo. Ningún canje necesita tu frase semilla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Tron #TRX #USDT #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "tron",
+      "qué es tron",
+      "tron explicado",
+      "trx",
+      "usdt tron",
+      "trc20",
+      "justin sun",
+      "superrepresentantes tron",
+      "energía tron",
+      "usdd",
+      "criptomonedas en español",
+      "cripto desde cero"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 7",
+        "titulo": [
+          "Tron",
+          "**la ruta del dólar digital**"
+        ],
+        "sub": "La red que casi nadie sabe explicar",
+        "ticker": "TRX",
+        "vo": "En Latinoamérica hay un gesto que se repite cada vez más: alguien abre una aplicación, escribe una dirección, envía dólares digitales y paga centavos. Esa operación, millones de veces por día, pasa por una red que casi nadie sabe explicar. Se llama Tron. Es famosa por una sola cosa: mover dólares digitales barato y rápido. Pero detrás de esa fama hay una historia extraña, con un fundador polémico, un documento acusado de plagio y una red que, en la práctica, depende de muy pocas manos. Hoy vamos a entender cómo funciona, por qué se volvió la ruta del dólar digital y qué estás confiando cuando la usás. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Por qué los dólares digitales eligen esta red?",
+              "cue": "por qué los dólares digitales eligen esta red"
+            },
+            {
+              "text": "¿Cómo funciona sin gas, con energía?",
+              "cue": "cómo funciona sin gas"
+            },
+            {
+              "text": "¿Qué tan descentralizada es de verdad?",
+              "cue": "qué tan descentralizada"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. La primera: por qué los dólares digitales eligen esta red y no otra. La segunda: cómo funciona sin gas, con energía y ancho de banda. Y la tercera, la más incómoda: qué tan descentralizada es de verdad, y quién puede congelar tus fondos. Si entendés esas tres cosas, entendés Tron."
+        }
+      ]
+    },
+    {
+      "titulo": "Justin Sun y el origen",
+      "sub": "Un fundador, una venta y un documento polémico",
+      "icono": "semilla",
+      "vo": "Capítulo dos. El origen: un joven fundador, una venta de tokens y un documento que generó ruido.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Del papel a la red",
+          "eventos": [
+            {
+              "fecha": "2017",
+              "titulo": "Nace TRX",
+              "detalle": "Token sobre Ethereum",
+              "cue": "en 2017"
+            },
+            {
+              "fecha": "may 2018",
+              "titulo": "Red propia",
+              "detalle": "Mainnet Odyssey",
+              "cue": "En mayo de 2018"
+            },
+            {
+              "fecha": "jun 2018",
+              "titulo": "Independencia",
+              "detalle": "Migración de tokens",
+              "cue": "En junio"
+            },
+            {
+              "fecha": "2018",
+              "titulo": "Compra BitTorrent",
+              "detalle": "Un programa famoso",
+              "cue": "compró BitTorrent"
+            }
+          ],
+          "vo": "Tron nació en 2017, en plena fiebre de las ventas de tokens. Su creador es Justin Sun, un empresario chino que ya tenía experiencia en el mundo de las aplicaciones de contenido. La venta inicial creó cien mil millones de monedas y recaudó unos setenta millones de dólares. Al principio, TRX era un token común emitido sobre Ethereum. En mayo de 2018, la red propia arrancó con el nombre de Odyssey. En junio, los tokens migraron a la cadena nueva y Tron declaró su independencia de Ethereum. Ese mismo año compró BitTorrent, el programa de descargas más famoso de la época, por unos ciento cuarenta millones de dólares."
+        },
+        {
+          "kind": "dato",
+          "head": "La venta de 2017",
+          "datos": [
+            {
+              "valor": "100 mil M",
+              "etiqueta": "Monedas creadas",
+              "cue": "cien mil millones"
+            },
+            {
+              "valor": "40 mil M",
+              "etiqueta": "Vendidas al público",
+              "cue": "Cuarenta mil millones"
+            },
+            {
+              "valor": "70 M USD",
+              "etiqueta": "Recaudado",
+              "cue": "setenta millones"
+            }
+          ],
+          "vo": "Los números de la venta ayudan a entender el resto. Se crearon cien mil millones de monedas. Cuarenta mil millones se vendieron al público, quince mil setecientos cincuenta millones a inversores privados, y el resto quedó para la fundación y para una empresa del fundador. La operación recaudó alrededor de setenta millones de dólares. Es una concentración alta: buena parte de la oferta nació en pocas manos, y eso va a importar cuando hablemos de quién manda."
+        },
+        {
+          "kind": "ideas",
+          "head": "El documento copiado",
+          "icono": "libro",
+          "items": [
+            {
+              "text": "Acusación de plagio",
+              "detalle": "Partes del documento",
+              "cue": "acusación de plagio"
+            },
+            {
+              "text": "Defensa del fundador",
+              "detalle": "Error de traducción",
+              "cue": "error de traducción"
+            },
+            {
+              "text": "Documento reemplazado",
+              "detalle": "Sin admitir copia",
+              "cue": "documento se reemplazó"
+            }
+          ],
+          "vo": "En 2018, el creador de IPFS y Filecoin señaló que el documento fundacional de Tron copiaba partes de otros proyectos. La acusación de plagio se hizo pública y el documento se reemplazó. Justin Sun respondió que había sido un error de traducción, porque el original estaba en chino y las versiones en inglés las habían hecho colaboradores voluntarios. Nunca admitió una copia deliberada. Más allá de quién tenga razón, el episodio dejó una marca: desde el principio, Tron fue una red que generó desconfianza en parte de la comunidad técnica."
+        },
+        {
+          "kind": "analogia",
+          "head": "El folleto del barrio",
+          "a": {
+            "icono": "libro",
+            "label": "Documento prestado",
+            "detalle": "Texto de otro proyecto",
+            "cue": "el folleto"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "mundo",
+            "label": "Red propia",
+            "detalle": "Mismo texto, otra historia",
+            "cue": "la red funcionaba"
+          },
+          "nota": {
+            "text": "La forma de vender **importa tanto como** la tecnología.",
+            "cue": "importa tanto como"
+          },
+          "vo": "Pensalo como el folleto de un barrio nuevo. El texto y las fotos se parecen demasiado al folleto de otro barrio. El desarrollador dice que fue un error del traductor, cambia algunas palabras y sigue vendiendo. La obra puede ser buena, pero la forma de vender importa tanto como la tecnología. Con Tron pasó algo así: la red funcionaba, crecía, y al mismo tiempo arrastraba la sospecha de haber copiado el manual de otro."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona sin tecnicismos",
+      "sub": "Los 27 elegidos y el precio del uso",
+      "icono": "grupo",
+      "vo": "Capítulo tres. Cómo funciona, sin tecnicismos: quién produce los bloques y cómo se paga el uso.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "La junta de vecinos",
+          "a": {
+            "icono": "grupo",
+            "label": "Vecinos que votan",
+            "detalle": "Eligen a la comisión",
+            "cue": "los vecinos votan"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "edificio",
+            "label": "27 administradores",
+            "detalle": "Deciden por turnos",
+            "cue": "veintisiete administradores"
+          },
+          "nota": {
+            "text": "Votás con monedas **congeladas**, no con personas.",
+            "cue": "congela un vecino"
+          },
+          "vo": "Imaginate un edificio enorme donde los vecinos votan para elegir a la comisión que administra todo. No votan todos por todo: eligen a veintisiete administradores y ellos deciden por turnos. Cuanto más dinero congela un vecino, más peso tiene su voto. Ese es el corazón de Tron. Se llama participación delegada: en vez de que miles de personas validen cada operación, un grupo chico y elegido produce los bloques. Es rápido, es barato, y concentra el poder."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cómo se elige a los 27",
+          "nodos": [
+            {
+              "icono": "moneda",
+              "label": "Congelás TRX",
+              "detalle": "Recibís poder de voto",
+              "cue": "Congelás TRX"
+            },
+            {
+              "icono": "check",
+              "label": "Votás",
+              "detalle": "Por un candidato",
+              "cue": "Votás por un candidato"
+            },
+            {
+              "icono": "grafico",
+              "label": "Ranking",
+              "detalle": "Los 27 más votados",
+              "cue": "los veintisiete más votados"
+            },
+            {
+              "icono": "bloque",
+              "label": "Producen bloques",
+              "detalle": "Por turnos, cada 3 s",
+              "cue": "producen los bloques"
+            }
+          ],
+          "vo": "El mecanismo es simple. Congelás TRX y recibís poder de voto. Votás por un candidato a superrepresentante. Cada seis horas, la red cuenta los votos y se queda con los veintisiete más votados. Esos veintisiete producen los bloques por turnos, cada tres segundos, y cobran una recompensa. Hay ciento veintisiete candidatos compitiendo por esos veintisiete lugares. No es una lotería: es una elección continua, donde el peso del voto depende de cuánto tiene congelado cada votante."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Gas contra energía",
+          "cols": [
+            {
+              "titulo": "Ethereum",
+              "icono": "computadora",
+              "items": [
+                {
+                  "text": "Pagás gas por operación",
+                  "cue": "paga gas"
+                },
+                {
+                  "text": "Precio según demanda",
+                  "cue": "precio varía"
+                },
+                {
+                  "text": "Tarifa directa",
+                  "cue": "tarifa directa"
+                }
+              ]
+            },
+            {
+              "titulo": "Tron",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Congelás TRX y recibís energía",
+                  "cue": "congelás TRX y recibís dos recursos"
+                },
+                {
+                  "text": "Ancho de banda para transferencias",
+                  "cue": "ancho de banda"
+                },
+                {
+                  "text": "Si no alcanza, quemás TRX",
+                  "cue": "Si no alcanza"
+                }
+              ]
+            }
+          ],
+          "vo": "La diferencia más práctica está en cómo se paga. En Ethereum, cada operación paga gas, y el precio varía según la demanda. En Tron, en cambio, congelás TRX y recibís dos recursos: energía, para ejecutar contratos, y ancho de banda, para hacer transferencias. Todos los días tenés una cuota gratis de ancho de banda, y la energía se consigue congelando monedas o alquilándola a otro usuario. Si no alcanza, pagás quemando TRX. Es otra forma de cobrar comisiones: en vez de una tarifa directa, te pide inmovilizar monedas."
+        },
+        {
+          "kind": "dato",
+          "head": "Los números del sistema",
+          "datos": [
+            {
+              "valor": "27",
+              "etiqueta": "Superrepresentantes",
+              "cue": "Veintisiete superrepresentantes"
+            },
+            {
+              "valor": "3 s",
+              "etiqueta": "Entre bloques",
+              "cue": "tres segundos"
+            },
+            {
+              "valor": "6 h",
+              "etiqueta": "Ciclo de votación",
+              "cue": "seis horas"
+            },
+            {
+              "valor": "14 días",
+              "etiqueta": "Para descongelar",
+              "cue": "catorce días"
+            }
+          ],
+          "vo": "Cuatro números para retener. Veintisiete superrepresentantes producen los bloques. El tiempo entre bloques es de tres segundos. La votación se recalcula cada seis horas. Y si congelaste TRX, tardás catorce días en recuperarlos. Ese último dato es clave: la red te pide compromiso. No es dinero que entra y sale cuando querés, sino que queda inmovilizado mientras lo usás para votar o para obtener recursos."
+        }
+      ]
+    },
+    {
+      "titulo": "La autopista de los dólares digitales",
+      "sub": "Por qué el USDT vive acá",
+      "icono": "mundo",
+      "vo": "Capítulo cuatro. La razón por la que Tron es famosa: los dólares digitales.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "El dólar digital vive acá",
+          "datos": [
+            {
+              "valor": "Más de la mitad",
+              "etiqueta": "Del USDT del mundo",
+              "cue": "Más de la mitad"
+            },
+            {
+              "valor": "≈90 mil M",
+              "etiqueta": "USDT en Tron (2026)",
+              "cue": "noventa mil millones"
+            },
+            {
+              "valor": "Segunda",
+              "etiqueta": "USDD en la red",
+              "cue": "segunda stablecoin"
+            }
+          ],
+          "vo": "Acá está el dato que explica la fama. Más de la mitad de todos los dólares digitales de Tether viven en Tron. A fines de 2026, eso era cerca de noventa mil millones de dólares en una sola red. Es más que en Ethereum, que durante años fue la casa natural de las stablecoins. La segunda stablecoin de la red es USDD, con alrededor de mil millones. Y el resto se reparte entre monedas más chicas. Tron no es la red más grande del mundo: es la autopista por donde pasa la mayor parte del dólar digital."
+        },
+        {
+          "kind": "linea",
+          "head": "Cómo llegó el dólar",
+          "eventos": [
+            {
+              "fecha": "mar 2019",
+              "titulo": "Alianza con Tether",
+              "detalle": "USDT en Tron",
+              "cue": "marzo de 2019"
+            },
+            {
+              "fecha": "abr 2019",
+              "titulo": "Primer USDT-TRC20",
+              "detalle": "Empieza la migración",
+              "cue": "primer USDT-TRC20"
+            },
+            {
+              "fecha": "2022",
+              "titulo": "Llega USDD",
+              "detalle": "Stablecoin propia",
+              "cue": "En 2022"
+            },
+            {
+              "fecha": "2026",
+              "titulo": "Más de la mitad",
+              "detalle": "Del USDT mundial",
+              "cue": "más de la mitad"
+            }
+          ],
+          "vo": "La historia empezó en marzo de 2019, cuando Tether anunció una alianza para emitir su dólar digital en Tron. En abril salió el primer USDT-TRC20. La migración fue enorme: las comisiones de Tron eran mucho más bajas que las de Ethereum, y las transferencias, más rápidas. En 2022 llegó USDD, una stablecoin propia de la red. Y para 2026, más de la mitad del USDT del mundo ya estaba en Tron. No fue solo tecnología: fue precio, velocidad y una decisión comercial de Tether."
+        },
+        {
+          "kind": "flujo",
+          "head": "El viaje de un dólar digital",
+          "nodos": [
+            {
+              "icono": "banco",
+              "label": "Tether emite",
+              "detalle": "Un dólar en Tron",
+              "cue": "Tether emite"
+            },
+            {
+              "icono": "billetera",
+              "label": "Tu billetera",
+              "detalle": "Dirección TRC-20",
+              "cue": "tu billetera"
+            },
+            {
+              "icono": "mensaje",
+              "label": "Lo enviás",
+              "detalle": "Pagás ancho de banda",
+              "cue": "lo enviás"
+            },
+            {
+              "icono": "check",
+              "label": "Llega al destino",
+              "detalle": "En segundos",
+              "cue": "en segundos"
+            }
+          ],
+          "vo": "Mirá el viaje completo. Tether emite el dólar digital en Tron y lo manda a una dirección. Esa dirección es tu billetera. Cuando lo enviás a otra persona, la red usa ancho de banda para procesar la transferencia, y en segundos el dinero llega. No hay bancos intermediarios ni horarios de oficina. Por eso se volvió tan popular para cobrar, para mandar remesas y para mover dinero entre países. En Latinoamérica, África y Asia es una herramienta cotidiana. La promesa es simple: dólares que viajan como un mensaje."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué lo eligen",
+          "icono": "mundo",
+          "items": [
+            {
+              "text": "Barato",
+              "detalle": "Centavos por envío",
+              "cue": "barato"
+            },
+            {
+              "text": "Rápido",
+              "detalle": "Segundos, no días",
+              "cue": "rápido"
+            },
+            {
+              "text": "Llegó primero",
+              "detalle": "Ventaja de arranque",
+              "cue": "llegó primero"
+            }
+          ],
+          "vo": "Hay tres razones que se repiten. Es barato: un envío cuesta centavos, sobre todo si tenés ancho de banda gratis. Es rápido: segundos, no días. Y llegó primero: cuando las stablecoins empezaron a crecer, Tron ya tenía la infraestructura y los exchanges ya la aceptaban. En tecnología, llegar primero no garantiza ganar, pero en pagos sí ayuda mucho. Y una vez que una red se vuelve la ruta habitual, cambiarla cuesta."
+        }
+      ]
+    },
+    {
+      "titulo": "Las sombras",
+      "sub": "El poder, el dinero ilícito y la justicia",
+      "icono": "alerta",
+      "vo": "Capítulo cinco. La parte incómoda: el poder, el dinero ilícito y los problemas legales.",
+      "escenas": [
+        {
+          "kind": "alerta",
+          "titulo": "Quién puede congelar",
+          "items": [
+            {
+              "text": "El emisor de la stable",
+              "cue": "el emisor de la stable"
+            },
+            {
+              "text": "Los 27 superrepresentantes",
+              "cue": "los veintisiete superrepresentantes"
+            },
+            {
+              "text": "La fundación y el fundador",
+              "cue": "la fundación y en el fundador"
+            }
+          ],
+          "consejo": "En Tron, la confianza está más concentrada que en otras redes.",
+          "vo": "Cuando usás Tron, no estás confiando solo en la red. Estás confiando en el emisor de la stablecoin, que puede congelar direcciones. Estás confiando en los veintisiete superrepresentantes, que pueden cambiar reglas o censurar operaciones. Y estás confiando en la fundación y en el fundador, que tienen una influencia enorme sobre el ecosistema. No es que la red sea insegura: es que la confianza está más concentrada que en otras redes. Y cuando la confianza se concentra, también se concentra el riesgo."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Tres poderes distintos",
+          "cols": [
+            {
+              "titulo": "Tether",
+              "icono": "banco",
+              "items": [
+                {
+                  "text": "Congela USDT",
+                  "cue": "congelar USDT"
+                },
+                {
+                  "text": "Por orden legal",
+                  "cue": "orden legal"
+                },
+                {
+                  "text": "No toca TRX",
+                  "cue": "no puede tocar"
+                }
+              ]
+            },
+            {
+              "titulo": "Los 27",
+              "icono": "grupo",
+              "items": [
+                {
+                  "text": "Producen bloques",
+                  "cue": "producen los bloques"
+                },
+                {
+                  "text": "Podrían censurar",
+                  "cue": "podrían censurar"
+                },
+                {
+                  "text": "No congelan saldos",
+                  "cue": "no congelan saldos"
+                }
+              ]
+            },
+            {
+              "titulo": "TRON DAO",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Controla USDD",
+                  "cue": "controla las reservas"
+                },
+                {
+                  "text": "Cambia parámetros",
+                  "cue": "cambia parámetros"
+                },
+                {
+                  "text": "Ninguno es neutral",
+                  "cue": "ninguno es neutral"
+                }
+              ]
+            }
+          ],
+          "vo": "Conviene separar tres poderes. Tether puede congelar USDT en una dirección, normalmente por una orden legal, pero no puede tocar tus TRX. Los veintisiete superrepresentantes producen los bloques y podrían censurar una operación, pero no congelan saldos. Y TRON DAO, la organización que maneja USDD, controla las reservas y cambia parámetros de esa stablecoin. Son tres poderes distintos, con alcances distintos. El problema es que ninguno es neutral: todos responden a alguien."
+        },
+        {
+          "kind": "linea",
+          "head": "La demanda de la SEC",
+          "eventos": [
+            {
+              "fecha": "mar 2023",
+              "titulo": "Demanda",
+              "detalle": "Acusaciones de fraude",
+              "cue": "marzo de 2023"
+            },
+            {
+              "fecha": "abr 2024",
+              "titulo": "Enmienda",
+              "detalle": "El caso crece",
+              "cue": "abril de 2024"
+            },
+            {
+              "fecha": "2025",
+              "titulo": "Pausa",
+              "detalle": "Negociaciones",
+              "cue": "se pausó"
+            },
+            {
+              "fecha": "mar 2026",
+              "titulo": "Acuerdo",
+              "detalle": "Cargos desestimados",
+              "cue": "marzo de 2026"
+            }
+          ],
+          "vo": "La historia legal es larga y tiene un final reciente. En marzo de 2023, la Comisión de Bolsa y Valores de Estados Unidos demandó a Justin Sun y a sus empresas por acusaciones de fraude y manipulación. En abril de 2024 amplió la demanda. El caso estuvo abierto durante años y se pausó en 2025 mientras las partes negociaban. En marzo de 2026 llegó un acuerdo: una de las empresas aceptó pagar una multa por una acusación de operaciones simuladas, y todos los demás cargos contra el fundador y las empresas fueron desestimados. El caso cerró, pero la discusión sobre el uso de la red siguió abierta."
+        },
+        {
+          "kind": "ideas",
+          "head": "Dinero ilícito",
+          "icono": "alerta",
+          "items": [
+            {
+              "text": "Red preferida para mover fondos",
+              "detalle": "Sobre todo en Asia",
+              "cue": "redes preferidas"
+            },
+            {
+              "text": "Informes de prensa y de la ONU",
+              "detalle": "No son prueba de todos",
+              "cue": "informes de prensa"
+            },
+            {
+              "text": "La transparencia no es neutralidad",
+              "detalle": "Público no es limpio",
+              "cue": "La transparencia no es neutralidad"
+            }
+          ],
+          "vo": "También hay una sombra que no se puede esquivar: el uso ilícito. Varios informes de prensa y de Naciones Unidas señalaron a Tron como una de las redes preferidas para mover dinero ilícito, sobre todo en Asia. Eso no significa que todos sus usuarios sean delincuentes: la enorme mayoría mueve dinero propio o de su trabajo. Pero significa que la misma eficiencia que la hace útil para cobrar también la hace útil para lavar. La transparencia no es neutralidad: que una red sea pública no significa que todo lo que pasa en ella sea limpio."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Rápido, barato y con 27 validadores",
+      "icono": "computadora",
+      "vo": "Capítulo seis. El modo técnico, pero corto: qué pasa cuando mandás una operación.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "El camino de una operación",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Firmás",
+              "detalle": "Con tu clave privada",
+              "cue": "la firma"
+            },
+            {
+              "icono": "computadora",
+              "label": "Un SR la toma",
+              "detalle": "La mete en un bloque",
+              "cue": "Un superrepresentante"
+            },
+            {
+              "icono": "grupo",
+              "label": "19 confirman",
+              "detalle": "Solidificación",
+              "cue": "diecinueve"
+            },
+            {
+              "icono": "check",
+              "label": "Final",
+              "detalle": "En un minuto",
+              "cue": "un minuto"
+            }
+          ],
+          "vo": "Cuando mandás una operación, tu billetera la firma con tu clave privada y la manda a la red. Un superrepresentante de turno la toma y la incluye en un bloque. Para que la operación quede firme, hace falta que al menos diecinueve de los veintisiete superrepresentantes confirmen ese bloque. Ese proceso se llama solidificación y tarda alrededor de un minuto. Recién ahí la operación es irreversible. Y como su máquina virtual es compatible con Ethereum, muchos contratos se pueden copiar casi tal cual. Es más lento que el tiempo entre bloques, pero sigue siendo mucho más rápido que la finalidad de Bitcoin."
+        },
+        {
+          "kind": "tabla",
+          "head": "Tron en números",
+          "cols": [
+            "Dato",
+            "Valor"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Bloques",
+                "Cada 3 segundos"
+              ],
+              "cue": "cada tres segundos"
+            },
+            {
+              "celdas": [
+                "Solidificación",
+                "19 de 27"
+              ],
+              "cue": "diecinueve de veintisiete"
+            },
+            {
+              "celdas": [
+                "Ciclo de votación",
+                "Cada 6 horas"
+              ],
+              "cue": "cada seis horas"
+            },
+            {
+              "celdas": [
+                "Descongelar TRX",
+                "14 días"
+              ],
+              "cue": "catorce días"
+            },
+            {
+              "celdas": [
+                "Comisión típica",
+                "Centavos"
+              ],
+              "cue": "centavos"
+            }
+          ],
+          "vo": "La tabla resume el ritmo. Un bloque cada tres segundos. La solidificación llega cuando diecinueve de veintisiete superrepresentantes confirman. La votación se recalcula cada seis horas. Descongelar TRX tarda catorce días. Y una transferencia típica cuesta centavos, sobre todo si usás el ancho de banda gratuito. Son números simples, y explican por qué la red se siente tan liviana para el usuario."
+        },
+        {
+          "kind": "dato",
+          "head": "Energía y ancho de banda",
+          "datos": [
+            {
+              "valor": "600",
+              "etiqueta": "Ancho de banda gratis por día",
+              "cue": "seiscientas"
+            },
+            {
+              "valor": "100 sun",
+              "etiqueta": "Precio de una unidad de energía",
+              "cue": "cien sun"
+            },
+            {
+              "valor": "50 %",
+              "etiqueta": "Bajó la energía en 2025",
+              "cue": "la mitad"
+            }
+          ],
+          "vo": "Los recursos tienen reglas concretas. Todos los días recibís seiscientas unidades de ancho de banda gratis, suficiente para unas pocas transferencias. La energía no tiene cuota gratuita: se obtiene congelando TRX o alquilándola. Cada unidad de energía cuesta cien sun, es decir, una diezmilésima de TRX. En 2025, la red bajó el precio de la energía a la mitad para atraer más actividad. Y si te quedás sin recursos, la red quema TRX de tu saldo para cubrir la operación."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que no te cuentan",
+          "items": [
+            {
+              "text": "Rápido no es descentralizado",
+              "cue": "no significa que sea descentralizada"
+            },
+            {
+              "text": "Barato no es gratis",
+              "cue": "no significa que sea gratis"
+            },
+            {
+              "text": "Compatible no es igual",
+              "cue": "no significa que sea igual"
+            }
+          ],
+          "consejo": "Mirá siempre cuántos validadores y qué stablecoin usás.",
+          "vo": "Tres confusiones para evitar. Que Tron sea rápido no significa que sea descentralizada. Que sea barato no significa que sea gratis: alguien paga la energía, sea con monedas congeladas o con TRX quemado. Y que sea compatible con Ethereum no significa que sea igual: los contratos se parecen, pero los validadores, las reglas y los riesgos son otros. Antes de mover fondos, mirá cuántos validadores hay y qué stablecoin estás usando."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo siete. Las monedas que vas a encontrar en esta red.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Las principales",
+          "monedas": [
+            {
+              "ticker": "TRX",
+              "color": "#FF060A",
+              "nombre": "TRX",
+              "rol": "Paga comisiones y asegura la red",
+              "cue": "La moneda principal es TRX"
+            },
+            {
+              "ticker": "USDT",
+              "color": "#26A17B",
+              "nombre": "Tether",
+              "rol": "El dólar digital más usado",
+              "cue": "USDT, de Tether"
+            },
+            {
+              "ticker": "USDD",
+              "color": "#1A1A1A",
+              "nombre": "USDD",
+              "rol": "Stablecoin propia de la red",
+              "cue": "USDD"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USD Coin",
+              "rol": "Dólar digital regulado",
+              "cue": "USDC, de Circle"
+            },
+            {
+              "ticker": "BTC",
+              "color": "#F7931A",
+              "nombre": "Bitcoin envuelto",
+              "rol": "Representación de bitcoin",
+              "cue": "bitcoin envuelto"
+            }
+          ],
+          "vo": "La moneda principal es TRX: paga comisiones, se congela para obtener energía y se usa para votar. Después están las stablecoins. USDT, de Tether, es el dólar digital más usado y el que explica la fama de la red. USDD es la stablecoin propia, manejada por TRON DAO. USDC, de Circle, también circula, aunque Circle dejó de emitir nuevas unidades en Tron. Y hay bitcoin envuelto, que representa bitcoin dentro de la red pero depende de quien lo custodia. En las aplicaciones, los nombres más conocidos son SunSwap y JustLend."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras clave",
+          "terminos": [
+            {
+              "termino": "TRC-20",
+              "definicion": "El estándar de tokens de Tron, parecido al ERC-20 de Ethereum.",
+              "cue": "TRC-20"
+            },
+            {
+              "termino": "Superrepresentante",
+              "definicion": "Uno de los 27 validadores que producen los bloques.",
+              "cue": "Superrepresentante"
+            },
+            {
+              "termino": "Energía",
+              "definicion": "El recurso que se paga para ejecutar contratos inteligentes.",
+              "cue": "energía es el recurso"
+            }
+          ],
+          "vo": "Tres palabras que vas a escuchar seguido. TRC-20 es el estándar de tokens de Tron, el equivalente al ERC-20 de Ethereum: si ves USDT-TRC20, es un dólar digital emitido en esta red. Superrepresentante es cada uno de los veintisiete validadores que producen los bloques. Y energía es el recurso que se paga para ejecutar contratos inteligentes, parecido al gas de Ethereum. Con esas tres palabras ya podés leer casi cualquier operación en Tron."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "La balanza",
+      "icono": "balanza",
+      "vo": "Capítulo ocho. La balanza: qué gana y qué pierde esta red.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Comisiones muy bajas",
+                  "cue": "comisiones son muy bajas"
+                },
+                {
+                  "text": "Transferencias rápidas",
+                  "cue": "transferencias son rápidas"
+                },
+                {
+                  "text": "Mucho dólar digital",
+                  "cue": "muchísimo dólar digital"
+                },
+                {
+                  "text": "Compatible con Ethereum",
+                  "cue": "compatible con las herramientas"
+                },
+                {
+                  "text": "Fácil de usar",
+                  "cue": "fácil de usar"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "Pocos validadores",
+                  "cue": "pocos validadores"
+                },
+                {
+                  "text": "Muy centralizada",
+                  "cue": "muy centralizada"
+                },
+                {
+                  "text": "Depende de Tether",
+                  "cue": "depende de Tether"
+                },
+                {
+                  "text": "Historial de uso ilícito",
+                  "cue": "historial de uso ilícito"
+                },
+                {
+                  "text": "Fundador polémico",
+                  "cue": "fundador es polémico"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: las comisiones son muy bajas, las transferencias son rápidas, hay muchísimo dólar digital circulando, es compatible con las herramientas de Ethereum y para el usuario es fácil de usar. En contra: tiene pocos validadores, es muy centralizada, depende de Tether para su principal caso de uso, arrastra un historial de uso ilícito y su fundador es polémico. Ninguna de estas cosas es un defecto oculto: son el mismo diseño visto desde dos lados."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Cuándo tiene sentido",
+          "cols": [
+            {
+              "titulo": "Tiene sentido si...",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Mandás dólares seguido",
+                  "cue": "mandás dólares seguido"
+                },
+                {
+                  "text": "Necesitás que llegue rápido",
+                  "cue": "necesitás que llegue rápido"
+                },
+                {
+                  "text": "La comisión te importa",
+                  "cue": "la comisión te importa"
+                },
+                {
+                  "text": "Aceptás confiar en pocos",
+                  "cue": "confiando en pocos"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces si...",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Movés montos grandes",
+                  "cue": "montos grandes"
+                },
+                {
+                  "text": "Necesitás resistencia a la censura",
+                  "cue": "resistencia a la censura"
+                },
+                {
+                  "text": "No querés depender de una empresa",
+                  "cue": "depender de una empresa"
+                },
+                {
+                  "text": "Usás una stablecoin congelable",
+                  "cue": "puede congelar"
+                }
+              ]
+            }
+          ],
+          "vo": "Entonces, cuándo tiene sentido usarla. Si mandás dólares seguido, si necesitás que llegue rápido, si la comisión te importa y si te sentís cómodo confiando en pocos validadores, es una opción razonable. Pensalo dos veces si movés montos grandes, si necesitás la máxima resistencia a la censura, si no querés depender de una empresa o si usás una stablecoin que el emisor puede congelar. Ahí la comodidad puede salir cara."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "El error clásico",
+          "items": [
+            {
+              "text": "Misma moneda, red equivocada",
+              "cue": "misma moneda"
+            },
+            {
+              "text": "La dirección no avisa",
+              "cue": "La dirección no avisa"
+            },
+            {
+              "text": "Lo perdido no vuelve",
+              "cue": "lo perdido no vuelve"
+            }
+          ],
+          "consejo": "Antes de enviar, revisá red, estándar y dirección.",
+          "vo": "El error más caro es mandar la misma moneda por la red equivocada. USDT existe en Tron, en Ethereum, en BNB Chain y en muchas otras redes. La dirección puede parecerse, pero cada red tiene su propio formato y su propio estándar. Si mandás USDT-TRC20 a una dirección de Ethereum, o al revés, lo más probable es que lo pierdas. La dirección no avisa, la billetera no siempre te frena y lo perdido no vuelve. Antes de enviar, revisá red, estándar y dirección. Siempre."
+        },
+        {
+          "kind": "ideas",
+          "head": "Cómo decidir",
+          "icono": "balanza",
+          "items": [
+            {
+              "text": "¿Cuánto movés y con qué frecuencia?",
+              "cue": "Cuánto movés"
+            },
+            {
+              "text": "¿Qué pasa si congelan la stable?",
+              "cue": "si congelan la stable"
+            },
+            {
+              "text": "¿Podés aceptar la dependencia?",
+              "cue": "aceptar la dependencia"
+            }
+          ],
+          "vo": "Para decidir, hacete tres preguntas. Cuánto movés y con qué frecuencia: no es lo mismo una propina que los ahorros de toda una vida. Qué pasa si congelan la stablecoin que estás usando: el emisor puede hacerlo por orden legal. Y si podés aceptar la dependencia de Tether, de los veintisiete validadores y de la fundación. Si las tres respuestas te dejan tranquilo, adelante. Si alguna te hace ruido, quizás otra red te convenga más."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo nueve. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Resumen",
+          "resumen": [
+            {
+              "text": "Nació en 2017 y se independizó en 2018",
+              "cue": "se independizó"
+            },
+            {
+              "text": "27 superrepresentantes, bloques de 3 segundos",
+              "cue": "veintisiete superrepresentantes"
+            },
+            {
+              "text": "Más de la mitad del USDT del mundo",
+              "cue": "más de la mitad"
+            },
+            {
+              "text": "Energía y ancho de banda en vez de gas",
+              "cue": "energía y ancho de banda"
+            },
+            {
+              "text": "Rápido y barato, pero centralizado",
+              "cue": "centralizado"
+            }
+          ],
+          "proximoCue": "En el próximo video vemos XRP Ledger",
+          "vo": "Repasemos. Tron nació en 2017 y se independizó de Ethereum en 2018. Funciona con veintisiete superrepresentantes elegidos por votos, que producen bloques cada tres segundos. En vez de gas, usa energía y ancho de banda: congelás TRX y recibís recursos. Se volvió la ruta del dólar digital porque llegó primero, es barato y es rápido: más de la mitad de todo el USDT del mundo vive en esta red. Pero es rápido y barato a cambio de ser centralizado, con pocos validadores, un emisor que puede congelar fondos y un fundador con historia polémica. En el próximo video vemos XRP Ledger: la red de pagos sin minería y el juicio más largo contra el regulador."
+        }
+      ]
+    }
+  ]
+}

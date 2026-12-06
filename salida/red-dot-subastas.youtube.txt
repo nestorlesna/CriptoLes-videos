@@ -1,0 +1,36 @@
+TÍTULO
+Subastas para conseguir un lugar en Polkadot | Cripto desde cero
+
+DESCRIPCIÓN
+SUBASTAS PARA CONSEGUIR UN LUGAR
+
+Cómo se repartían los lugares de parachain con préstamos comunitarios y por qué el modelo cambió al alquiler de cómputo.
+
+EN ESTE VIDEO
+1. El préstamo comunitario
+2. La subasta
+3. El giro al coretime
+
+LA IDEA CLAVE
+Los DOT no se regalaban: se prestaban y quedaban bloqueados.
+
+GLOSARIO
+- Crowdloan: una colecta de DOT prestados para ganar una subasta.
+- Coretime: el derecho a usar cómputo de la red.
+
+OJO CON
+El costo real era tener el capital quieto durante años.
+
+SERIE LAS GRANDES REDES · Video completo: Polkadot: muchas cadenas, una seguridad (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Polkadot #Parachains #Crowdloan #Coretime #DOT #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+subastas polkadot, crowdloan, parachain auction, coretime, parachains explicado, polkadot dot, criptomonedas en español, cripto desde cero, las grandes redes

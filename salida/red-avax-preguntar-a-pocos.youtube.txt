@@ -1,0 +1,36 @@
+TÍTULO
+Decidir preguntando a unos pocos: el consenso de Avalanche | Cripto desde cero
+
+DESCRIPCIÓN
+DECIDIR PREGUNTANDO A UNOS POCOS
+
+Avalanche no mina ni elige un líder: cada nodo pregunta a un grupito al azar y repite hasta que la mayoría coincide.
+
+EN ESTE VIDEO
+1. La encuesta que se repite
+2. La ronda de veinte pares
+3. La finalidad en segundos
+
+LA IDEA CLAVE
+No se pregunta a todos: se pregunta a pocos, muchas veces.
+
+GLOSARIO
+- Muestreo: elegir unos pocos nodos al azar para preguntarles.
+- Finalidad: el momento en que una transacción se considera confirmada.
+
+OJO CON
+La finalidad es probabilística: cuantas más rondas, más difícil de revertir.
+
+SERIE LAS GRANDES REDES · Video completo: Avalanche: una red para cada uno (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Avalanche #AVAX #Consenso #Snow #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+consenso avalanche, cómo decide avalanche, protocolo snow, muestreo aleatorio, finalidad avalanche, avalanche explicado, criptomonedas en español, cripto desde cero, las grandes redes

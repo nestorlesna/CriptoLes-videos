@@ -1,0 +1,169 @@
+{
+  "slug": "red-btc-antes-de-bitcoin",
+  "titulo": "Veinte años intentando dinero digital",
+  "nivel": "Redes",
+  "descripcion": "DigiCash, Hashcash, b-money y Bit Gold: las piezas que existían antes y lo que faltaba para unirlas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: DigiCash, Hashcash, David Chaum.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Antes de Bitcoin 🧩 Veinte años intentando crear dinero digital | Cripto desde cero",
+    "descripcion": "🧩 VEINTE AÑOS INTENTANDO DINERO DIGITAL\n\nBitcoin no salió de la nada: antes hubo muchos intentos.\n\n📚 EN ESTE VIDEO\n1️⃣ Los cypherpunks\n2️⃣ DigiCash\n3️⃣ Las ideas sueltas\n4️⃣ La pieza que faltaba\n\n💡 LA IDEA CLAVE\nCasi todas las piezas ya existían. Faltaba que desconocidos pudieran ponerse de acuerdo.\n\n📖 GLOSARIO\n• Cypherpunk: activista que usa la criptografía para cuidar la privacidad.\n• Criptografía: técnicas para proteger información con matemática.\n\n⚠️ OJO CON\nQue una idea sea antigua o nueva no la vuelve segura. Entendé cómo funciona antes de usarla.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #Historia #Cypherpunks #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "antes de bitcoin",
+      "cypherpunks",
+      "digicash",
+      "hashcash",
+      "bit gold",
+      "dinero digital",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Antes de",
+        "Bitcoin"
+      ],
+      "sub": "Veinte años de intentos",
+      "icono": "reloj",
+      "orbita": [
+        "computadora",
+        "moneda",
+        "candado",
+        "foco"
+      ],
+      "vo": "¿Creés que Bitcoin fue el primer intento de dinero por internet? Antes hubo veinte años de pruebas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "QUIÉNES",
+      "head": [
+        "Los",
+        "cypherpunks"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Privacidad",
+          "cue": "privacidad"
+        },
+        {
+          "text": "Sin pedir permiso",
+          "cue": "permiso"
+        }
+      ],
+      "vo": "Los cypherpunks querían usar la criptografía para cuidar la privacidad y comerciar sin pedir permiso."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Primer",
+        "intento"
+      ],
+      "nodos": [
+        {
+          "icono": "edificio",
+          "label": "1989: DigiCash",
+          "cue": "1989"
+        },
+        {
+          "icono": "candado",
+          "label": "Pagos privados",
+          "cue": "privados"
+        },
+        {
+          "icono": "cruz",
+          "label": "La empresa quiebra",
+          "cue": "quebró"
+        }
+      ],
+      "vo": "En 1989 David Chaum creó DigiCash. Sus pagos eran privados, pero cuando la empresa quebró, murió."
+    },
+    {
+      "kind": "claves",
+      "badge": "LAS PIEZAS",
+      "head": [
+        "Ideas",
+        "sueltas"
+      ],
+      "items": [
+        {
+          "text": "**Hashcash:** trabajo costoso",
+          "cue": "Hashcash"
+        },
+        {
+          "text": "**b-money:** copias para todos",
+          "cue": "copias"
+        },
+        {
+          "text": "**Bit Gold:** escasez digital",
+          "cue": "escasez"
+        }
+      ],
+      "vo": "Luego llegaron Hashcash y su trabajo costoso, b-money con copias para todos y Bit Gold con escasez."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LO QUE FALTABA",
+      "head": [
+        "Ponerse",
+        "de acuerdo"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "Entre desconocidos",
+          "cue": "desconocidos"
+        },
+        {
+          "text": "Con posibles tramposos",
+          "cue": "tramposos"
+        }
+      ],
+      "vo": "Faltaba lo más difícil: que desconocidos, con tramposos en el medio, acordaran una sola lista."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2008",
+      "head": [
+        "Se arma el",
+        "rompecabezas"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Une las piezas",
+          "cue": "unió"
+        },
+        {
+          "text": "Sin empresa al centro",
+          "cue": "empresa"
+        }
+      ],
+      "vo": "En 2008, Satoshi unió esas piezas en una propuesta que no dependía de ninguna empresa."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Hubo intentos previos",
+        "Dependían de alguien",
+        "Bitcoin unió piezas"
+      ],
+      "proximo": "Bitcoin: la historia completa y cómo funciona (video completo)",
+      "vo": "Bitcoin fue el que logró juntar todo. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

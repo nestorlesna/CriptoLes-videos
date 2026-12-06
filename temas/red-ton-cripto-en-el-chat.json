@@ -1,0 +1,182 @@
+{
+  "slug": "red-ton-cripto-en-el-chat",
+  "titulo": "Cripto dentro de un chat",
+  "nivel": "Redes",
+  "descripcion": "Billetera, mini apps y pagos sin salir de Telegram: la ventaja central de TON y su costo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · TON.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cripto dentro de un chat: cómo funciona TON en Telegram | Cripto desde cero",
+    "descripcion": "CRIPTO DENTRO DE UN CHAT\n\nBilletera, mini apps y pagos sin salir de Telegram: la ventaja central de TON y su costo.\n\nEN ESTE VIDEO\n1. Qué es una mini app\n2. Cómo se firma un pago\n3. Qué precio tiene la comodidad\n\nLA IDEA CLAVE\nLa cadena queda detrás de una interfaz que ya usás.\n\nGLOSARIO\n- Mini app: una aplicación dentro de Telegram.\n- TON Connect: el protocolo que conecta la app con la billetera.\n\nOJO CON\nLa simplicidad depende de Telegram: si cambian las reglas, cambia el recorrido.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#TON #Telegram #MiniApps #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "ton telegram",
+      "mini apps telegram",
+      "cripto en telegram",
+      "billetera ton",
+      "ton connect",
+      "pagos con cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Cripto",
+        "en el chat"
+      ],
+      "sub": "Sin salir de Telegram",
+      "icono": "celular",
+      "orbita": [
+        "celular",
+        "billetera",
+        "moneda",
+        "check"
+      ],
+      "vo": "TON lleva la cripto dentro de Telegram: billetera, mini apps y pagos sin salir del chat. Te explico cómo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "una mini app"
+      ],
+      "sub": "Una app dentro del chat",
+      "icono": "celular",
+      "orbita": [
+        "celular",
+        "computadora",
+        "billetera",
+        "mundo"
+      ],
+      "vo": "Una mini app es una aplicación que vive dentro de Telegram. No se instala: se abre como una conversación."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "De la app",
+        "a la red"
+      ],
+      "nodos": [
+        {
+          "icono": "celular",
+          "label": "Mini app",
+          "cue": "mini app"
+        },
+        {
+          "icono": "billetera",
+          "label": "Billetera",
+          "cue": "billetera"
+        },
+        {
+          "icono": "llave",
+          "label": "Firma",
+          "cue": "firmás"
+        },
+        {
+          "icono": "check",
+          "label": "Pago",
+          "cue": "pago"
+        }
+      ],
+      "vo": "Abrís la mini app. Se conecta a tu billetera con TON Connect. Vos firmás. Y el pago se liquida en la red."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como",
+        "una tienda"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "Tienda",
+        "cue": "tienda"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "mensaje",
+        "label": "Mensajes",
+        "cue": "mensajes"
+      },
+      "nota": {
+        "text": "Todo en la misma ventana.",
+        "cue": "misma ventana"
+      },
+      "vo": "Es como una tienda dentro de tu app de mensajes: todo pasa en la misma ventana. No cambiás de aplicación."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Tres",
+        "ventajas"
+      ],
+      "items": [
+        {
+          "text": "No instalar nada",
+          "cue": "no instalar"
+        },
+        {
+          "text": "Billetera integrada",
+          "cue": "billetera integrada"
+        },
+        {
+          "text": "Firma simple",
+          "cue": "firma simple"
+        }
+      ],
+      "vo": "Tres ventajas: no instalar nada, billetera integrada y firma simple. Todo en una interfaz que ya conocés."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "Dependés de la app",
+      "items": [
+        {
+          "text": "Telegram puede cambiar reglas",
+          "cue": "cambiar las reglas"
+        },
+        {
+          "text": "El acceso pasa por tu cuenta",
+          "cue": "tu cuenta"
+        }
+      ],
+      "consejo": "Simple no es lo mismo que neutral.",
+      "vo": "Telegram puede cambiar las reglas y tu acceso pasa por tu cuenta. Simple no es lo mismo que neutral."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Mini apps dentro del chat",
+          "cue": "mini apps"
+        },
+        {
+          "text": "Billetera y TON Connect",
+          "cue": "TON Connect"
+        },
+        {
+          "text": "Pagos sin salir",
+          "cue": "sin salir"
+        }
+      ],
+      "proximo": "TON: la red dentro del chat (video completo)",
+      "vo": "Mini apps dentro del chat, billetera con TON Connect y pagos sin salir. Mirá el video completo en el canal."
+    }
+  ]
+}

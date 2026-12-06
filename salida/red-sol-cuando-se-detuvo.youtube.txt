@@ -1,0 +1,37 @@
+TÍTULO
+Cuando Solana se detuvo: los cortes y sus lecciones | Cripto desde cero
+
+DESCRIPCIÓN
+CUANDO SOLANA SE DETUVO
+
+Solana prometió velocidad, pero más de una vez la red se detuvo. Qué pasó y qué aprendió.
+
+EN ESTE VIDEO
+1. Los cortes más duros
+2. Cómo se reinicia una red
+3. Qué falló y qué no
+4. La lección de la velocidad sin estabilidad
+
+LA IDEA CLAVE
+Los cortes fueron reales y reiniciar cuesta.
+
+GLOSARIO
+- Disponibilidad: que la red esté funcionando.
+- Validador: quien produce y confirma bloques.
+
+OJO CON
+No minimizar el historial: hoy es más estable, pero los cortes existieron.
+
+SERIE LAS GRANDES REDES · Video completo: Solana: la apuesta por la velocidad (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Solana #Blockchain #Cortes #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+solana cortes, solana caida, red detenida, disponibilidad blockchain, validadores solana, blockchain, criptomonedas en español, cripto desde cero, las grandes redes

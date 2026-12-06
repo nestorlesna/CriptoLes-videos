@@ -1,0 +1,744 @@
+{
+  "slug": "avalanche",
+  "titulo": "Avalanche: una red para cada uno",
+  "red": "Avalanche",
+  "color": "#E84142",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Sui",
+  "miniatura": {
+    "ticker": "AVAX",
+    "titulo": [
+      "Avalanche",
+      "**una red**",
+      "**para cada uno**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Avalanche explicado: una red para cada proyecto | Cripto desde cero",
+    "descripcion": "Avalanche — Del paper anónimo de 2018 a una red de redes: el consenso Snow, las tres cadenas, las L1 propias, la actualización Etna y el auge de los activos tokenizados.\n\nDuodécima entrega de la serie sobre las grandes redes. Con ejemplos claros: por qué un nodo pregunta a unos pocos, para qué sirven las cadenas X, P y C, cuánto cuesta hoy abrir una L1 y qué están tokenizando BlackRock, Franklin Templeton y Progmat.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• AVAX: la moneda nativa de Avalanche, usada para fees, staking y seguridad.\n• Snow: la familia de consensos por muestreo aleatorio de Avalanche.\n• X-Chain: la cadena para mover activos.\n• P-Chain: la cadena de validadores, staking y registro de L1s.\n• C-Chain: la cadena compatible con Ethereum para contratos.\n• L1: una red propia con validadores y reglas propias, conectada a Avalanche.\n\nOJO CON\nAvalanche prioriza la velocidad y la personalización, y eso tiene un costo: la liquidez se reparte entre cadenas y cada L1 debe conseguir su propia seguridad. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Avalanche #AVAX #L1 #Tokenización #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "avalanche",
+      "avax",
+      "qué es avalanche",
+      "avalanche explicado",
+      "emin gun sirer",
+      "consenso snow",
+      "subnet",
+      "avalanche l1",
+      "tokenización",
+      "etna avalanche",
+      "criptomonedas en español",
+      "cripto desde cero"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 12",
+        "titulo": [
+          "Avalanche",
+          "**una red**",
+          "**para cada uno**"
+        ],
+        "sub": "La apuesta por la velocidad y las redes a medida",
+        "ticker": "AVAX",
+        "vo": "Imaginate una red que no compite por un solo carril. En lugar de que todos los proyectos usen la misma cadena, cada uno puede tener la suya, con sus propias reglas, y todas conectadas a un mismo sistema. Avalanche es la apuesta más clara por esa idea. Nació de un paper anónimo de 2018, lo adoptó un profesor de Cornell y llegó a la red principal en 2020 con una promesa: finalidad en menos de un segundo. Después vinieron las subastas de validadores, las subredes, una actualización enorme a fines de 2024 y un giro inesperado: los fondos de inversión y los bancos empezaron a tokenizar activos en sus cadenas. En este video vamos a entender cómo decide, para qué sirven sus tres cadenas, cómo se crea una red propia y qué estás confiando cuando usás una. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Cómo decide tan rápido?",
+              "cue": "cómo decide tan rápido"
+            },
+            {
+              "text": "¿Para qué tres cadenas?",
+              "cue": "para qué tres cadenas"
+            },
+            {
+              "text": "¿Qué gana una empresa con su L1?",
+              "cue": "qué gana una empresa"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. La primera: cómo decide tan rápido, porque Avalanche promete finalidad en segundos y sin minería. La segunda: para qué tres cadenas, si parece más simple tener una sola. Y la tercera: qué gana una empresa con su L1, porque ahí está el corazón del modelo. Si entendés esas tres, entendés Avalanche y entendés por qué atrae tanto a juegos como a fondos de inversión."
+        }
+      ]
+    },
+    {
+      "titulo": "El paper anónimo y el profesor",
+      "sub": "De Team Rocket a Ava Labs",
+      "icono": "persona",
+      "vo": "Capítulo dos. La historia empieza con un documento firmado con seudónimo y un profesor que lo leyó con atención.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De un paper a la red",
+          "eventos": [
+            {
+              "fecha": "may 2018",
+              "titulo": "El paper anónimo",
+              "detalle": "Firmado por Team Rocket",
+              "cue": "En mayo de 2018"
+            },
+            {
+              "fecha": "2018",
+              "titulo": "Nace Ava Labs",
+              "detalle": "Emin Gün Sirer y su equipo",
+              "cue": "Ava Labs"
+            },
+            {
+              "fecha": "2020",
+              "titulo": "Red principal",
+              "detalle": "21 de septiembre",
+              "cue": "El 21 de septiembre de 2020"
+            },
+            {
+              "fecha": "2021",
+              "titulo": "Explosión DeFi",
+              "detalle": "Incentivos y adopción",
+              "cue": "En 2021"
+            }
+          ],
+          "vo": "En mayo de 2018, un grupo con el seudónimo Team Rocket publicó un paper llamado Snowflake to Avalanche. En el mundo académico circulaba la idea de un consenso que no eligiera un líder, sino que hiciera que los nodos se preguntaran entre sí hasta coincidir. Emin Gün Sirer, profesor de Cornell y especialista en sistemas distribuidos, se interesó por el trabajo y fundó Ava Labs con Kevin Sekniqi y Ted Yin. El 21 de septiembre de 2020 llegó la red principal. En 2021, con incentivos de liquidez y la fiebre DeFi, Avalanche pasó de ser un proyecto académico a una red con miles de millones en juego. La fama llegó rápido; la pregunta era si el diseño aguantaba la escala."
+        }
+      ]
+    },
+    {
+      "titulo": "Decidir preguntando a unos pocos",
+      "sub": "El consenso Snow",
+      "icono": "red",
+      "vo": "Capítulo tres. Acá está la diferencia técnica: Avalanche no mina ni elige un líder. Decide como una encuesta que se repite hasta que todos coinciden.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Cómo se decide",
+          "a": {
+            "icono": "persona",
+            "label": "Un nodo",
+            "cue": "Un nodo"
+          },
+          "b": {
+            "icono": "grupo",
+            "label": "Pregunta a 20",
+            "cue": "veinte"
+          },
+          "simbolo": "→",
+          "nota": {
+            "text": "Repetir hasta que la mayoría coincida.",
+            "cue": "mayoría"
+          },
+          "vo": "Pensalo como una encuesta. Un nodo no pregunta a toda la red: elige veinte nodos al azar y les pregunta qué bloque prefieren. Después repite la operación con otro grupo. Si la mayoría coincide, el nodo se convence y cambia su preferencia. Repetir hasta que la mayoría coincida es todo el secreto: no hace falta que todos voten, alcanza con que la opinión se vuelva una ola."
+        },
+        {
+          "kind": "red",
+          "head": "La ola de opinión",
+          "nodos": 30,
+          "ancho": 1150,
+          "semilla": 12,
+          "origen": 7,
+          "aparece": {
+            "text": "Los nodos de la red",
+            "cue": "Mirá la red"
+          },
+          "onda": {
+            "text": "La preferencia se propaga",
+            "cue": "ola"
+          },
+          "notas": [
+            {
+              "text": "Cada nodo muestrea unos pocos al azar",
+              "cue": "muestrea"
+            },
+            {
+              "text": "La confianza crece con cada ronda",
+              "cue": "confianza"
+            },
+            {
+              "text": "La decisión se propaga como una ola",
+              "cue": "ola"
+            }
+          ],
+          "vo": "Mirá la red. Cada nodo muestrea unos pocos vecinos al azar, no a todos. La confianza crece con cada ronda: al principio hay dudas, después la mayoría se inclina y la decisión se propaga como una ola. Eso se llama metastabilidad. La seguridad es probabilística: cuantas más rondas, más difícil es revertir una decisión. En la práctica, la finalidad llega en uno o dos segundos. No hay un minero que gane la carrera; hay una multitud que se convence."
+        },
+        {
+          "kind": "flujo",
+          "head": "Una transacción",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Se propone",
+              "detalle": "Un bloque nuevo",
+              "cue": "Se propone"
+            },
+            {
+              "icono": "computadora",
+              "label": "Se muestrea",
+              "detalle": "Veinte al azar",
+              "cue": "muestrean"
+            },
+            {
+              "icono": "intercambio",
+              "label": "Se repite",
+              "detalle": "Hasta coincidir",
+              "cue": "Se repite"
+            },
+            {
+              "icono": "check",
+              "label": "Se confirma",
+              "detalle": "En segundos",
+              "cue": "se confirma"
+            }
+          ],
+          "token": {
+            "icono": "bloque"
+          },
+          "nota": {
+            "text": "No hace falta esperar seis bloques.",
+            "cue": "seis bloques"
+          },
+          "vo": "El recorrido de una transacción es corto. Se propone un bloque. Los validadores muestrean veinte pares al azar. Se repite la ronda hasta que la mayoría coincide. Y se confirma en segundos. No hace falta esperar seis bloques como en Bitcoin: la decisión es rápida porque la red no busca la cadena más larga, busca el consenso más estable. La contra es que la seguridad es probabilística y depende de que la mayoría de los validadores sea honesta."
+        },
+        {
+          "kind": "dato",
+          "head": "Tres datos",
+          "datos": [
+            {
+              "valor": 2018,
+              "etiqueta": "el paper anónimo",
+              "cue": "2018"
+            },
+            {
+              "valor": 2020,
+              "etiqueta": "la red principal",
+              "cue": "2020"
+            },
+            {
+              "valor": "1-2 s",
+              "etiqueta": "la finalidad típica",
+              "cue": "uno o dos segundos"
+            }
+          ],
+          "nota": {
+            "text": "La finalidad es probabilística, no absoluta.",
+            "cue": "probabilística"
+          },
+          "vo": "Tres datos para ubicar la historia. En 2018 se publicó el paper anónimo. En 2020 llegó la red principal. Y la finalidad típica es de uno o dos segundos. Suena a magia, pero la finalidad es probabilística, no absoluta: cuantas más rondas pasan, más improbable es que la decisión se revierta. Esa diferencia con Bitcoin es la clave del diseño: no se espera confirmaciones, se espera consenso. Y el consenso llega rápido porque cada nodo pregunta poco y repite mucho."
+        }
+      ]
+    },
+    {
+      "titulo": "Tres cadenas",
+      "sub": "X, P y C",
+      "icono": "bloques",
+      "vo": "Capítulo cuatro. Avalanche no es una sola cadena: es una red principal con tres cadenas que se reparten el trabajo.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cada una hace lo suyo",
+          "capas": [
+            {
+              "titulo": "X-Chain",
+              "detalle": "Mueve activos y paga",
+              "icono": "intercambio",
+              "color": "var(--surface)",
+              "cue": "X-Chain"
+            },
+            {
+              "titulo": "P-Chain",
+              "detalle": "Valida, apuesta y registra L1s",
+              "icono": "escudo",
+              "color": "var(--surface)",
+              "cue": "P-Chain"
+            },
+            {
+              "titulo": "C-Chain",
+              "detalle": "Ejecuta contratos compatibles con Ethereum",
+              "icono": "computadora",
+              "color": "var(--surface)",
+              "cue": "C-Chain"
+            }
+          ],
+          "vo": "La X-Chain mueve activos y paga: es la cadena de intercambio, con un modelo de billetes parecido al de Bitcoin. La P-Chain es la cadena de plataforma: ahí se apuesta, se eligen validadores y se registran las L1. La C-Chain es la cadena de contratos: es compatible con Ethereum, así que un desarrollador puede traer un contrato escrito en Solidity casi sin cambios. Las tres comparten los mismos validadores y la misma moneda, AVAX. Separarlas evita que una congestión de contratos frene los pagos o el staking."
+        },
+        {
+          "kind": "tabla",
+          "head": "Quién guarda qué",
+          "cols": [
+            "Cadena",
+            "Para qué",
+            "Qué guarda"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "X-Chain",
+                "Mover activos",
+                "Billetes y pagos"
+              ],
+              "cue": "X-Chain"
+            },
+            {
+              "celdas": [
+                "P-Chain",
+                "Validar y registrar",
+                "Validadores y L1s"
+              ],
+              "cue": "P-Chain"
+            },
+            {
+              "celdas": [
+                "C-Chain",
+                "Contratos",
+                "Estado compatible con EVM"
+              ],
+              "cue": "C-Chain"
+            }
+          ],
+          "vo": "La X-Chain guarda billetes y pagos. La P-Chain guarda validadores, apuestas y el registro de las L1. La C-Chain guarda el estado de los contratos compatible con EVM. Esa división explica por qué Avalanche puede ser rápida sin sacrificar la compatibilidad con Ethereum: la C-Chain habla el mismo idioma que los contratos más usados, mientras las otras dos se ocupan de tareas más simples. La contra es que mover valor entre las tres requiere entender cuál estás usando."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "El peaje de tres cadenas",
+          "items": [
+            {
+              "text": "Hay que mover activos entre cadenas",
+              "cue": "mover activos"
+            },
+            {
+              "text": "Cada cadena tiene su saldo",
+              "cue": "su saldo"
+            },
+            {
+              "text": "Más pasos, más errores",
+              "cue": "más errores"
+            }
+          ],
+          "consejo": "La especialización también cobra peaje.",
+          "vo": "La división tiene un costo. Para usar un contrato y después mover el resultado, hay que pasar por más de una cadena: mover activos entre cadenas, recordar que cada cadena tiene su saldo y firmar más de una operación. Más pasos, más errores. Un usuario nuevo puede terminar con fondos en la X-Chain y una aplicación en la C-Chain, sin saber cómo unirlos. La especialización también cobra peaje. No es un defecto fatal: es el precio de tener una cadena para cada tarea. Pero conviene saberlo antes de usar la red."
+        }
+      ]
+    },
+    {
+      "titulo": "Redes propias",
+      "sub": "De subredes a L1",
+      "icono": "cohete",
+      "vo": "Capítulo cinco. La idea más ambiciosa de Avalanche es que cualquiera pueda tener su propia red, con sus reglas, sin construir todo desde cero.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo se crea una L1",
+          "nodos": [
+            {
+              "icono": "cohete",
+              "label": "Un proyecto",
+              "detalle": "Define sus reglas",
+              "cue": "un proyecto"
+            },
+            {
+              "icono": "escudo",
+              "label": "Sus validadores",
+              "detalle": "Consiguen seguridad",
+              "cue": "Sus validadores"
+            },
+            {
+              "icono": "moneda",
+              "label": "Paga la tasa",
+              "detalle": "Unos 1,33 AVAX por mes",
+              "cue": "uno coma treinta y tres AVAX"
+            },
+            {
+              "icono": "red",
+              "label": "La red conectada",
+              "detalle": "Habla con las demás",
+              "cue": "La red conectada"
+            }
+          ],
+          "token": {
+            "ticker": "AVAX",
+            "color": "#E84142"
+          },
+          "nota": {
+            "text": "Antes había que apostar 2.000 AVAX.",
+            "cue": "dos mil AVAX"
+          },
+          "vo": "Para crear una L1, un proyecto define sus reglas y su moneda si quiere. Sus validadores consiguen la seguridad y pagan una tasa continua de unos uno coma treinta y tres AVAX por mes. La red conectada puede hablar con las demás mediante mensajes entre cadenas. Antes de la actualización Etna, un validador de subred tenía que apostar dos mil AVAX y validar también la red principal. Eso era caro y lento. Desde diciembre de 2024, la barrera bajó más del noventa y nueve por ciento: ahora una L1 es un producto que un equipo chico puede lanzar."
+        },
+        {
+          "kind": "linea",
+          "head": "Los cambios del modelo",
+          "eventos": [
+            {
+              "fecha": "2020",
+              "titulo": "Nacen las subredes",
+              "detalle": "Cadenas dentro de Avalanche",
+              "cue": "En 2020"
+            },
+            {
+              "fecha": "dic 2024",
+              "titulo": "Etna",
+              "detalle": "L1 soberanas y baratas",
+              "cue": "En diciembre de 2024"
+            },
+            {
+              "fecha": "sep 2026",
+              "titulo": "Helicon",
+              "detalle": "Ejecución en paralelo",
+              "cue": "En septiembre de 2026"
+            }
+          ],
+          "vo": "El modelo cambió en tres pasos. En 2020 nacieron las subredes: cadenas dentro de Avalanche con validadores propios. En diciembre de 2024 llegó Etna, también llamada Avalanche9000: eliminó la apuesta de dos mil AVAX, bajó la tasa de la C-Chain de veinticinco a un nAVAX y permitió que cada L1 defina sus propias reglas de validación. En septiembre de 2026, Helicon agregó ejecución en paralelo en la C-Chain y bajó el compromiso mínimo de validación de dos semanas a cuarenta y ocho horas. Cada actualización fue menos espectacular que la anterior y más importante para quien construye."
+        },
+        {
+          "kind": "dato",
+          "head": "El ecosistema en números",
+          "datos": [
+            {
+              "valor": 75,
+              "etiqueta": "L1 activas a fines de 2025",
+              "cue": "setenta y cinco"
+            },
+            {
+              "valor": "594",
+              "etiqueta": "validadores de la red principal",
+              "cue": "594"
+            },
+            {
+              "valor": "42 %",
+              "etiqueta": "del suministro en staking",
+              "cue": "42 %"
+            }
+          ],
+          "nota": {
+            "text": "La mayoría de las transacciones ya ocurre en las L1.",
+            "cue": "mayoría de las transacciones"
+          },
+          "vo": "Los números ayudan a ver el tamaño. A fines de 2025 había unas setenta y cinco L1 activas. En el tercer trimestre de 2026, la red principal tenía 594 validadores y alrededor del 42 % del suministro en staking. La mayoría de las transacciones ya ocurre en las L1, no en la C-Chain. Eso confirma la apuesta: Avalanche dejó de ser una sola cadena y se volvió un ecosistema de cadenas. También explica por qué la liquidez se reparte y por qué medir la red solo por la C-Chain ya no alcanza."
+        }
+      ]
+    },
+    {
+      "titulo": "Activos reales y empresas",
+      "sub": "La tokenización llegó en serio",
+      "icono": "edificio",
+      "vo": "Capítulo seis. El giro más inesperado de Avalanche no vino de los juegos ni de las memecoins: vino de los fondos de inversión.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Cuatro ejemplos",
+          "icono": "edificio",
+          "items": [
+            {
+              "text": "BlackRock y su fondo BUIDL",
+              "cue": "BUIDL"
+            },
+            {
+              "text": "Franklin Templeton y BENJI",
+              "cue": "BENJI"
+            },
+            {
+              "text": "Progmat y los valores de Japón",
+              "cue": "Progmat"
+            },
+            {
+              "text": "La NYSE y su plataforma tokenizada",
+              "cue": "NYSE"
+            }
+          ],
+          "vo": "Hay cuatro ejemplos que muestran el cambio. BlackRock tiene su fondo BUIDL en Avalanche, con casi quinientos millones de dólares a fines del tercer trimestre de 2026. Franklin Templeton tiene una clase de su fondo monetario BENJI desde 2024. Progmat, la plataforma de valores de Japón, migró a una L1 propia y allí corren cuarenta y cinco de los ochenta y nueve proyectos de valores tokenizados del país. Y en noviembre de 2026, la NYSE eligió Avalanche para la liquidación de su plataforma de valores tokenizados las veinticuatro horas. No son pruebas de laboratorio: son productos financieros con reglas y permisos."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Nativo o tokenizado",
+          "cols": [
+            {
+              "titulo": "Un cripto nativo",
+              "icono": "moneda",
+              "items": [
+                {
+                  "text": "Vive en su red",
+                  "cue": "vive en su red"
+                },
+                {
+                  "text": "Lo mueve tu llave",
+                  "cue": "tu llave"
+                },
+                {
+                  "text": "Liquidez abierta",
+                  "cue": "liquidez abierta"
+                }
+              ]
+            },
+            {
+              "titulo": "Un activo tokenizado",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Representa algo externo",
+                  "cue": "representa algo externo"
+                },
+                {
+                  "text": "Requiere permiso",
+                  "cue": "requiere permiso"
+                },
+                {
+                  "text": "Liquidez limitada",
+                  "cue": "liquidez limitada"
+                }
+              ]
+            }
+          ],
+          "vo": "Conviene distinguir dos cosas. Un cripto nativo vive en su red, lo mueve tu llave y suele tener liquidez abierta. Un activo tokenizado representa algo externo, como un bono o una acción, requiere permiso del emisor y suele tener liquidez limitada. No es lo mismo comprar AVAX que comprar una participación tokenizada en un fondo. El primero depende de la red; el segundo, del emisor y de su contrato. Y en Avalanche los dos conviven: la C-Chain tiene cripto nativo y las L1 tienen productos financieros con reglas propias. La palabra tokenización no dice nada sobre el riesgo."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que no te cuentan",
+          "items": [
+            {
+              "text": "Muchos activos están en pocas manos",
+              "cue": "pocas manos"
+            },
+            {
+              "text": "Los fondos tienen permisos y restricciones",
+              "cue": "permisos"
+            },
+            {
+              "text": "Tokenizar no garantiza liquidez",
+              "cue": "no garantiza liquidez"
+            }
+          ],
+          "consejo": "Un activo en cadena no es un activo libre.",
+          "vo": "Pero hay letra chica. Muchos de esos activos están en pocas manos: BUIDL tiene un puñado de tenedores y no cualquiera puede comprarlo. Los fondos tienen permisos, restricciones y requisitos de inversor. Y tokenizar no garantiza liquidez: un bono en cadena puede seguir siendo un activo que casi no se mueve. Un activo en cadena no es un activo libre. La tokenización resuelve la emisión y el registro, no la demanda. Y en Avalanche, además, cada emisor puede elegir su propia L1, con lo cual la liquidez se reparte todavía más."
+        }
+      ]
+    },
+    {
+      "titulo": "Las monedas del ecosistema",
+      "sub": "AVAX y los activos que circulan",
+      "icono": "moneda",
+      "vo": "Capítulo siete. Avalanche tiene una moneda principal y un ecosistema de activos que crece con las L1.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "AVAX",
+              "color": "#E84142",
+              "nombre": "AVAX",
+              "rol": "Fees, staking y seguridad; tope de 720 millones",
+              "cue": "AVAX"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar de Circle en la C-Chain",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "USDT",
+              "color": "#26A17B",
+              "nombre": "USDT",
+              "rol": "Dólar de Tether en la C-Chain",
+              "cue": "USDT"
+            },
+            {
+              "ticker": "JOE",
+              "color": "#E84142",
+              "nombre": "JOE",
+              "rol": "Token del exchange Trader Joe",
+              "cue": "JOE"
+            }
+          ],
+          "vo": "AVAX es la moneda principal: paga fees, asegura la red y se usa para el staking. Tiene un tope de setecientos veinte millones y a fines de 2026 circulaban unos cuatrocientos cuarenta y seis millones. Las estables más usadas son USDC y USDT, que viven sobre todo en la C-Chain. Y cada ecosistema tiene sus tokens: JOE, del exchange Trader Joe, es el ejemplo más conocido de una aplicación nacida en Avalanche. Las fees de la C-Chain se queman, pero la emisión por staking es mayor: el resultado neto sigue siendo inflacionario. La escasez no es automática; depende de que el uso crezca más rápido que las recompensas."
+        },
+        {
+          "kind": "dato",
+          "head": "La economía de AVAX",
+          "datos": [
+            {
+              "valor": "720 M",
+              "etiqueta": "tope máximo",
+              "cue": "setecientos veinte"
+            },
+            {
+              "valor": "446 M",
+              "etiqueta": "en circulación",
+              "cue": "cuatrocientos cuarenta y seis"
+            },
+            {
+              "valor": "59.126",
+              "etiqueta": "AVAX quemados en el Q3 de 2026",
+              "cue": "cincuenta y nueve mil"
+            }
+          ],
+          "nota": {
+            "text": "La emisión por staking supera la quema.",
+            "cue": "supera la quema"
+          },
+          "vo": "Tres cifras para entender la economía. El tope es de setecientos veinte millones de AVAX. En circulación hay unos cuatrocientos cuarenta y seis millones. Y en el tercer trimestre de 2026 se quemaron cincuenta y nueve mil ciento veintiséis AVAX en fees. La emisión por staking supera la quema, así que el suministro crece. No hay una escasez fuerte: hay un tope lejano y una inflación moderada. Eso no es bueno ni malo por sí solo; depende de si el uso de la red crece al mismo ritmo que las recompensas."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas y desventajas",
+      "sub": "Lo que gana y lo que pierde",
+      "icono": "balanza",
+      "vo": "Capítulo ocho. Ninguna arquitectura es gratis. Estas son las ventajas y las desventajas de Avalanche, sin marketing.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Finalidad en segundos",
+                  "cue": "finalidad en segundos"
+                },
+                {
+                  "text": "Comisiones bajas",
+                  "cue": "comisiones bajas"
+                },
+                {
+                  "text": "Redes a medida",
+                  "cue": "redes a medida"
+                },
+                {
+                  "text": "Compatible con Ethereum",
+                  "cue": "compatibilidad con Ethereum"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "Liquidez repartida",
+                  "cue": "liquidez repartida"
+                },
+                {
+                  "text": "Cada L1 busca su seguridad",
+                  "cue": "su seguridad"
+                },
+                {
+                  "text": "Complejidad para el usuario",
+                  "cue": "complejidad"
+                },
+                {
+                  "text": "Menos validadores que antes",
+                  "cue": "Menos validadores"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: finalidad en segundos, comisiones bajas, redes a medida y compatibilidad con Ethereum. En contra: liquidez repartida entre muchas cadenas, cada L1 busca su seguridad con sus propios validadores, complejidad para el usuario que tiene que saber en qué cadena está, y menos validadores que antes en la red principal. Ese último punto importa: la red pasó de más de mil cuatrocientos validadores en 2025 a menos de seiscientos en 2026. Menos validadores no es automáticamente menos seguro, pero sí cambia el reparto de poder. La misma personalización que atrae empresas hace que la experiencia sea más difícil."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Tres riesgos de las L1",
+          "items": [
+            {
+              "text": "La seguridad se compra, no se hereda",
+              "cue": "se compra"
+            },
+            {
+              "text": "El equipo controla los validadores",
+              "cue": "controla"
+            },
+            {
+              "text": "Si la L1 se apaga, tus activos quedan lejos",
+              "cue": "se apaga"
+            }
+          ],
+          "consejo": "Soberanía también significa responsabilidad.",
+          "vo": "Una L1 no es gratis en términos de confianza. La seguridad se compra, no se hereda: el proyecto tiene que conseguir validadores y pagarles. En muchos casos, el equipo controla los validadores, al menos al principio. Y si la L1 se apaga, tus activos quedan lejos de la red principal, a la espera de un puente o de una salida. Soberanía también significa responsabilidad. Una L1 da libertad para definir reglas, pero también obliga a sostener la infraestructura. Esa es la cara B del modelo que atrae a las empresas."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Elegirla si…",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Necesitás finalidad rápida",
+                  "cue": "finalidad rápida"
+                },
+                {
+                  "text": "Querés una cadena propia",
+                  "cue": "cadena propia"
+                },
+                {
+                  "text": "Buscás compatibilidad con EVM",
+                  "cue": "compatibilidad con EVM"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensarlo si…",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Necesitás toda la liquidez junta",
+                  "cue": "liquidez junta"
+                },
+                {
+                  "text": "No querés ocuparte de validadores",
+                  "cue": "validadores"
+                },
+                {
+                  "text": "Buscás la red más simple",
+                  "cue": "red más simple"
+                }
+              ]
+            }
+          ],
+          "vo": "Elegila si necesitás finalidad rápida, si querés una cadena propia o si buscás compatibilidad con EVM. Pensalo si necesitás toda la liquidez junta, si no querés ocuparte de validadores o si buscás la red más simple. Avalanche no es la red más grande ni la más barata en todos los casos, pero es una de las pocas que ofrece velocidad y soberanía en el mismo paquete. Esa es su promesa y su costo. Si tu prioridad es la simplicidad, hay otras opciones. Si tu prioridad es tener tu propia cadena sin empezar de cero, Avalanche está hecha para eso."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Cuatro ideas para llevarte",
+      "icono": "libro",
+      "vo": "Capítulo nueve. Cerramos con cuatro ideas que resumen la historia y el funcionamiento de Avalanche.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cuatro ideas",
+          "resumen": [
+            {
+              "text": "Decide muestreando al azar",
+              "cue": "muestreando"
+            },
+            {
+              "text": "Tres cadenas, un solo AVAX",
+              "cue": "tres cadenas"
+            },
+            {
+              "text": "Etna abarató las L1",
+              "cue": "Etna"
+            },
+            {
+              "text": "La tokenización cambió el juego",
+              "cue": "tokenización"
+            }
+          ],
+          "proximoCue": "vamos a ver Sui",
+          "vo": "Recapitulando: Avalanche decide muestreando al azar y repitiendo hasta coincidir; tiene tres cadenas, X, P y C, con un solo AVAX; Etna abarató las L1 y cambió el modelo; y la tokenización de activos reales le dio un uso institucional que nadie esperaba en 2020. En el próximo video vamos a ver Sui, la red que propone que todo sea un objeto. Nos vemos ahí. Si te sirvió, compartilo con alguien que todavía cree que todas las blockchains son iguales. Avalanche demuestra que se puede elegir otra arquitectura. Y que la elección tiene consecuencias."
+        }
+      ]
+    }
+  ]
+}

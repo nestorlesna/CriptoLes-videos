@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "449bb41d7b47b708e4fc01adb17842e517d44c06",
+  "esperado": "Imaginá inventar algo que usan millones, desaparecer sin avisar y que nadie sepa quién sos. Pasó con Bitcoin.",
+  "score": 0.944,
+  "faltan": [],
+  "oido": "Imagina inventar algo que usan misiones, desaparecer sin avisar y que nadie sepa quién sos. Pasó con Bitcoin."
+ },
+ "02": {
+  "sha": "385ea395ae449899e3a59e777e13106b2f2367e4",
+  "esperado": "Usaba el nombre Satoshi Nakamoto. Quizás era una persona, quizás un grupo. Presentó la idea en 2008.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Usaba el nombre Satoshi Nakamoto. Quizás era una persona, quizás un grupo. Presentó la idea en 2008."
+ },
+ "03": {
+  "sha": "ae4bc8a72e0f662ffd4f910b3d96896ac8034c9e",
+  "esperado": "En diciembre de 2010 dejó su último mensaje en el foro. En abril de 2011 escribió que estaba en otras cosas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En diciembre de 2010 dejó su último mensaje en el foro. En abril de 2011 escribió que estaba en otras cosas."
+ },
+ "04": {
+  "sha": "1a538834b48eacb2a0da3059691557606f1915ec",
+  "esperado": "Y todo continuó funcionando. El código es abierto y lo usan miles de computadoras en el mundo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "y todo continuó funcionando. El código es abierto y lo usan miles de computadoras en el mundo."
+ },
+ "05": {
+  "sha": "24ccf43fbbc3d24c5263768c8d4d38a480fc9b30",
+  "esperado": "Suena raro, pero ayudó: no hay a quién presionar, nadie manda solo y cada cambio necesita acuerdo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Suena raro, pero ayudó. No hay a quien presionar, nadie manda solo y cada cambio necesita acuerdo."
+ },
+ "06": {
+  "sha": "ae9cc21dcfb058a8482ae267c20f55c5cbd124c3",
+  "esperado": "Cuidado con quien dice ser el creador y promete devolverte el doble. Si pide que envíes primero, es estafa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cuidado con quien dice ser el creador y promete devolverte el doble. Si pide que envíes primero, es estafa."
+ },
+ "07": {
+  "sha": "bb689eb760aeb7a57fcea8ad31c5bbf4c62c0f84",
+  "esperado": "Su creador se fue y Bitcoin siguió. La historia completa está en el video largo de Bitcoin, en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Su creador se fue y Bitcoin siguió. La historia completa está en el video largo de Bitcoin en el canal."
+ }
+}

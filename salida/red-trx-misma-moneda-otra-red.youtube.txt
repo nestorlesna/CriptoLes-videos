@@ -1,0 +1,36 @@
+TÍTULO
+La misma moneda, otra red: el error que te puede costar todo | Cripto desde cero
+
+DESCRIPCIÓN
+LA MISMA MONEDA, OTRA RED
+
+USDT existe en Tron, en Ethereum y en muchas otras redes. La dirección se parece, pero el formato y el estándar son distintos. Mandarlo por la red equivocada puede hacerte perder todo.
+
+EN ESTE VIDEO
+1. Por qué la misma moneda vive en varias redes
+2. Cómo distinguir TRC-20 de ERC-20
+3. Los tres chequeos antes de enviar
+
+LA IDEA CLAVE
+La dirección no avisa. Antes de enviar, revisá red, estándar y dirección.
+
+GLOSARIO
+- TRC-20: estándar de tokens de Tron.
+- ERC-20: estándar de tokens de Ethereum.
+
+OJO CON
+Lo perdido no vuelve. Ningún canje necesita tu frase semilla.
+
+SERIE LAS GRANDES REDES · Video completo: Tron: la ruta del dólar digital (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Tron #USDT #TRC20 #Seguridad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+misma moneda otra red, usdt trc20, trc20 vs erc20, error al enviar usdt, seguridad cripto, red equivocada, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,194 @@
+{
+  "slug": "red-ton-la-red-de-telegram",
+  "titulo": "La blockchain que Telegram abandonó",
+  "nivel": "Redes",
+  "descripcion": "Venta millonaria, demanda, abandono y una comunidad que siguió adelante: la historia de TON en un minuto.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · TON.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La blockchain que Telegram abandonó y recuperó | Cripto desde cero",
+    "descripcion": "TON: LA RED QUE TELEGRAM ABANDONÓ\n\nVenta millonaria, demanda, abandono y una comunidad que siguió adelante: la historia de TON en un minuto.\n\nEN ESTE VIDEO\n1. La venta de 2018\n2. La demanda y el abandono\n3. El rescate y el regreso\n\nLA IDEA CLAVE\nTON cambió de manos sin cambiar de código.\n\nGLOSARIO\n- Gram: el nombre que tomó la moneda en 2026.\n- Mini app: una aplicación dentro de Telegram.\n\nOJO CON\nLa cercanía con Telegram le da distribución y también un punto único de falla.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#TON #Telegram #Gram #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "ton",
+      "telegram blockchain",
+      "historia de ton",
+      "gram",
+      "ton foundation",
+      "blockchain abandonada",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Telegram",
+        "la abandonó"
+      ],
+      "sub": "Y volvió en 2026",
+      "icono": "edificio",
+      "orbita": [
+        "edificio",
+        "red",
+        "grupo",
+        "check"
+      ],
+      "vo": "Telegram creó TON, la abandonó en 2020 y volvió en 2026. Te cuento esa historia en un minuto."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Nació en",
+        "2018"
+      ],
+      "sub": "Una venta de 1.700 M",
+      "icono": "moneda",
+      "orbita": [
+        "moneda",
+        "edificio",
+        "libro",
+        "alerta"
+      ],
+      "vo": "En 2018, Telegram vendió el token Gram por mil setecientos millones de dólares: una de las mayores ventas de la historia."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "caída"
+      ],
+      "nodos": [
+        {
+          "icono": "balanza",
+          "label": "Demanda",
+          "cue": "demanda"
+        },
+        {
+          "icono": "candado",
+          "label": "Freno",
+          "cue": "freno"
+        },
+        {
+          "icono": "cruz",
+          "label": "Abandono",
+          "cue": "abandono"
+        },
+        {
+          "icono": "grupo",
+          "label": "Rescate",
+          "cue": "rescató"
+        }
+      ],
+      "vo": "En 2019 llegó la demanda de la SEC. En 2020, el freno judicial. Telegram abandonó el proyecto. Y la comunidad lo rescató."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "dueños"
+      ],
+      "a": {
+        "titulo": "Telegram",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Venta privada",
+            "cue": "venta privada"
+          },
+          {
+            "text": "Token Gram",
+            "cue": "Gram"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Comunidad",
+        "icono": "grupo",
+        "items": [
+          {
+            "text": "Código abierto",
+            "cue": "código abierto"
+          },
+          {
+            "text": "Una fundación",
+            "cue": "fundación"
+          }
+        ]
+      },
+      "vo": "Primero fue Telegram: venta privada y token Gram. Después la comunidad: código abierto y una fundación."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "El",
+        "regreso"
+      ],
+      "items": [
+        {
+          "text": "2023: billetera en Telegram",
+          "cue": "2023"
+        },
+        {
+          "text": "2024: USDT en TON",
+          "cue": "2024"
+        },
+        {
+          "text": "2026: Telegram, mayor validador",
+          "cue": "2026"
+        }
+      ],
+      "vo": "En 2023 llegó la billetera. En 2024, USDT. Y en 2026, Telegram volvió como el mayor validador de la red."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "Depende de Telegram",
+      "items": [
+        {
+          "text": "Distribución enorme",
+          "cue": "distribución"
+        },
+        {
+          "text": "Punto único de falla",
+          "cue": "punto único"
+        }
+      ],
+      "consejo": "Cercanía no es lo mismo que control.",
+      "vo": "Esa cercanía le da una distribución enorme y también un punto único de falla. Cercanía no es lo mismo que control."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "2018: venta de 1.700 M",
+          "cue": "mil setecientos millones"
+        },
+        {
+          "text": "2020: abandono",
+          "cue": "abandono"
+        },
+        {
+          "text": "2026: vuelve Telegram",
+          "cue": "2026"
+        }
+      ],
+      "proximo": "TON: la red dentro del chat (video completo)",
+      "vo": "2018: venta de mil setecientos millones. 2020: abandono. 2026: Telegram vuelve. Mirá el video completo en el canal."
+    }
+  ]
+}

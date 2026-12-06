@@ -1,0 +1,37 @@
+TÍTULO
+¿Qué es un derivado perpetuo? Explicado de cero | Cripto desde cero
+
+DESCRIPCIÓN
+SIN VENCIMIENTO
+
+Un perpetuo es una apuesta al precio de algo sin fecha de vencimiento. Podés ganar o perder mientras la posición siga abierta.
+
+EN ESTE VIDEO
+1. Una apuesta, no una compra
+2. La tasa de financiamiento
+3. El riesgo de liquidación
+
+LA IDEA CLAVE
+No comprás el activo: apostás a si su precio sube o baja.
+
+GLOSARIO
+- Perpetuo: contrato sin fecha de vencimiento que sigue el precio de un activo.
+- Tasa de financiamiento: pago periódico entre longs y shorts para mantener el precio cerca del spot.
+- Liquidación: cierre forzado de una posición cuando el margen no alcanza.
+
+OJO CON
+Con apalancamiento, una caída pequeña puede borrar todo tu margen. Este video explica; no invita a operar.
+
+SERIE LAS GRANDES REDES · Video completo: Hyperliquid: una red para derivados (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Hyperliquid #Perpetuos #Derivados #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+qué es un perpetuo, derivado perpetuo, perpetual futures, hyperliquid, apalancamiento, liquidación, tasa de financiamiento, criptomonedas en español, cripto desde cero, las grandes redes

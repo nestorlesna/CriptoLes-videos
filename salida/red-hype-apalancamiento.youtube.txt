@@ -1,0 +1,37 @@
+TÍTULO
+Apalancamiento y liquidación: el ejemplo con números redondos | Cripto desde cero
+
+DESCRIPCIÓN
+CIEN DÓLARES, MIL DE POSICIÓN
+
+Con apalancamiento, cien dólares pueden mover mil. Una caída del diez por ciento puede borrar todo tu margen.
+
+EN ESTE VIDEO
+1. Qué multiplica el apalancamiento
+2. El ejemplo con 10x
+3. Por qué la liquidación no avisa
+
+LA IDEA CLAVE
+El apalancamiento multiplica el tamaño de la posición y también la pérdida.
+
+GLOSARIO
+- Apalancamiento: usar una garantía pequeña para abrir una posición más grande.
+- Margen: el colateral que respalda la posición.
+- Liquidación: cierre forzado cuando el margen ya no alcanza.
+
+OJO CON
+Una posición apalancada puede liquidarse en segundos. No arriesgues dinero que no podés perder.
+
+SERIE LAS GRANDES REDES · Video completo: Hyperliquid: una red para derivados (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Hyperliquid #Apalancamiento #Liquidación #Derivados #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+apalancamiento, liquidación, qué es el apalancamiento, margen, hyperliquid, perpetuos, derivados, criptomonedas en español, cripto desde cero, las grandes redes

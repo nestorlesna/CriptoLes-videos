@@ -1,0 +1,182 @@
+{
+  "slug": "red-bnb-el-dia-que-frenaron",
+  "titulo": "El día que frenaron la red",
+  "nivel": "Redes",
+  "descripcion": "Un robo al puente en 2022 y la red detenida en horas. ¿Es bueno o malo que se pueda?",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · BNB Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cuando BNB Chain apagó la red: el robo de 2022 | Cripto desde cero",
+    "descripcion": "EL DÍA QUE FRENARON LA RED\n\nEn 2022 robaron del puente de BNB Chain. La respuesta fue detener la cadena. Sí, detenerla.\n\nEN ESTE VIDEO\n1. Qué pasó con el puente\n2. Cómo se frena una red\n3. Qué enseña sobre velocidad y control\n\nLA IDEA CLAVE\nUna red que se puede pausar para evitar un robo también se puede pausar por otros motivos.\n\nGLOSARIO\n- Puente: el mecanismo para pasar fondos entre redes.\n- Validador: una computadora que produce y confirma bloques.\n\nOJO CON\nQue la red se haya detenido no significa que los fondos se hayan perdido. La mayoría quedó bajo control.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#BNBChain #Hack #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bnb chain hack",
+      "robo puente bnb",
+      "bnb 2022",
+      "red detenida",
+      "validadores bnb",
+      "blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Frenaron",
+        "la red"
+      ],
+      "sub": "Octubre de 2022",
+      "icono": "alerta",
+      "orbita": [
+        "alerta",
+        "candado",
+        "llave",
+        "reloj"
+      ],
+      "vo": "En 2022 robaron del puente de BNB Chain. La respuesta fue apagar la red. Sí, apagarla."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Qué",
+        "pasó"
+      ],
+      "nodos": [
+        {
+          "icono": "llave",
+          "label": "Falla en el puente",
+          "cue": "falla en el puente"
+        },
+        {
+          "icono": "moneda",
+          "label": "2 millones de BNB",
+          "cue": "dos millones"
+        },
+        {
+          "icono": "celular",
+          "label": "Llaman a validadores",
+          "cue": "a los validadores"
+        },
+        {
+          "icono": "cruz",
+          "label": "Red detenida",
+          "cue": "red quedó detenida"
+        }
+      ],
+      "vo": "Una falla en el puente dejó retirar dos millones de BNB. Llamaron a los validadores uno por uno. La red quedó detenida."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Lo bueno",
+        "y lo incómodo"
+      ],
+      "a": {
+        "titulo": "Lo bueno",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Frenaron el robo",
+            "cue": "frenaron el robo"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Lo incómodo",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Unos pocos pueden apagar",
+            "cue": "pocos pudieron apagar"
+          }
+        ]
+      },
+      "vo": "Lo bueno: frenaron el robo. Lo incómodo: unos pocos pudieron apagar la red."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA LECCIÓN",
+      "head": [
+        "Velocidad",
+        "y control"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "La misma característica",
+          "cue": "misma característica"
+        },
+        {
+          "text": "Que permite frenar",
+          "cue": "permitió frenarla"
+        }
+      ],
+      "vo": "La misma característica que la hace rápida es la que permitió frenarla. Velocidad y control vienen del mismo lado."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Qué",
+        "aprendés"
+      ],
+      "titulo": "Una red pausable es censurable",
+      "items": [
+        {
+          "text": "Puede pausarse por un robo",
+          "cue": "evitar un robo"
+        },
+        {
+          "text": "También por otro motivo",
+          "cue": "otro motivo"
+        }
+      ],
+      "consejo": "Si vas a usarla, sabé en quién confiás.",
+      "vo": "Una red que se puede pausar para evitar un robo también se puede pausar por otro motivo. Sabé en quién confiás."
+    },
+    {
+      "kind": "claves",
+      "badge": "EN RESUMEN",
+      "head": [
+        "Tres",
+        "cosas"
+      ],
+      "items": [
+        {
+          "text": "2022: robo al puente",
+          "cue": "robo al puente"
+        },
+        {
+          "text": "La red se detuvo horas",
+          "cue": "se detuvo horas"
+        },
+        {
+          "text": "Pocos validadores lo permitieron",
+          "cue": "pocos validadores"
+        }
+      ],
+      "vo": "Robo al puente en 2022. La red se detuvo horas. Pocos validadores lo permitieron."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Se puede frenar",
+        "Fue una decisión",
+        "Confiás en pocos"
+      ],
+      "proximo": "BNB Chain: comodidad o control (video completo)",
+      "vo": "BNB Chain se puede frenar. No es un error: es su diseño. Mirá el video completo en el canal."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cripto desde cero — información</title>
+<style>
+:root{--bg:#0f1420;--card:#171e2e;--card2:#1e2740;--tx:#e8ecf4;--mut:#8b96ad;--ln:#2a3550;--ac:#e0a526;--ok:#2fbf71;--warn:#f5b73b;--blue:#5aa2ff;--pur:#b48cff;--no:#6b7690}
+:root[data-theme=light]{--bg:#f3f5f9;--card:#fff;--card2:#eef1f7;--tx:#1b2233;--mut:#5d6780;--ln:#d9deea;--ac:#a87407;--ok:#15864c;--warn:#9a6a00;--blue:#1f6fd6;--pur:#7a45d6;--no:#a6aec0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,Segoe UI,sans-serif}
+header,main{max-width:1300px;margin:auto;padding:0 16px}header{padding-top:20px}main{padding-bottom:40px}
+h1{margin:0;font-size:24px}h1 span{color:var(--ac)}h2{font-size:16px;margin:22px 0 8px}
+.sub{color:var(--mut);font-size:13px;margin-top:2px}code{font-family:ui-monospace,Consolas,monospace;font-size:12px}
+button,input,select{font:inherit}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:14px 0}
+.st{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:10px 14px;cursor:pointer;text-align:left;color:var(--tx)}
+.st b{display:block;font-size:28px;line-height:1.2}.st small{color:var(--mut)}.st.on{border-color:var(--ac);box-shadow:0 0 0 1px var(--ac)}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:10px}
+.box{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:10px 14px}.box h3{margin:0 0 6px;font-size:14px}
+.box ol{margin:0;padding-left:20px}.box li{margin:3px 0;font-size:13px}.box a{color:var(--tx);cursor:pointer;text-decoration:underline dotted}
+.wrap{overflow-x:auto;background:var(--card);border:1px solid var(--ln);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:680px}th,td{padding:7px 10px;border-bottom:1px solid var(--ln);text-align:left;vertical-align:middle}
+tr:last-child td{border-bottom:0}th{color:var(--mut);font-weight:500}tbody tr{cursor:pointer}tbody tr:hover,tr.on{background:var(--card2)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;background:var(--no)}
+.sq{display:inline-block;width:14px;height:14px;border-radius:4px;margin:0 3px 3px 0;vertical-align:middle;border:1px solid transparent}
+.sq.largo{width:26px}
+.e-publicado{background:var(--ok)}.e-programado{background:var(--pur)}.e-subido{background:var(--no)}.e-subir{background:var(--blue)}.e-rehacer{background:var(--warn)}
+.e-generar{background:transparent;border-color:var(--warn)!important}.e-ficha{background:transparent;border:1px dashed var(--no)!important}
+.leg{display:flex;flex-wrap:wrap;gap:14px;font-size:12px;color:var(--mut);margin:8px 0}.leg .sq{margin:0 5px 0 0}
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--ln);display:flex;flex-wrap:wrap;gap:8px}
+input[type=search],select{background:var(--card);color:var(--tx);border:1px solid var(--ln);border-radius:10px;padding:8px 12px}
+input[type=search]{flex:1;min-width:200px}
+.chip{border:1px solid var(--ln);background:var(--card);color:var(--tx);border-radius:999px;padding:4px 12px;font-size:13px;cursor:pointer;text-decoration:none}
+.chip:hover{border-color:var(--ac)}
+.cnt{color:var(--mut);font-size:13px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.top{display:flex;gap:10px;align-items:flex-start}.top img{width:96px;border-radius:6px;flex:none}.top img.v{width:48px}
+.nm{font-weight:600}.sl{color:var(--mut);word-break:break-all}.idea{font-size:12px;color:var(--mut)}
+.bd{display:flex;flex-wrap:wrap;gap:5px}
+.b{font-size:12px;padding:2px 8px;border-radius:7px;background:var(--card2);color:var(--mut)}
+.b.publicado,.b.ok{color:var(--ok)}.b.programado{color:var(--pur)}.b.subir{color:var(--blue)}.b.rehacer,.b.generar,.b.warn{color:var(--warn)}
+.pubs{max-height:360px;overflow:auto}.pubs table{min-width:600px}.pubs th{position:sticky;top:0;background:var(--card)}
+#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ac);color:#111;padding:8px 16px;border-radius:10px;display:none;z-index:9}
+</style></head><body>
+<header><h1>Cripto desde cero — <span>avance</span></h1><div class="sub" id="gen"></div></header>
+<main>
+<div class="stats" id="stats"></div>
+<h2>Lo que sigue</h2>
+<div class="next" id="next"></div>
+<h2>Avance por red <span class="sub">(tocá una fila para ver sus videos)</span></h2>
+<div class="leg"><span><i class="sq e-publicado"></i>publicado</span><span><i class="sq e-programado"></i>programado</span><span><i class="sq e-subido"></i>subido, sin fecha anotada</span><span><i class="sq e-subir"></i>listo para subir</span><span><i class="sq e-rehacer"></i>volver a renderizar</span><span><i class="sq e-generar"></i>ficha escrita, falta generar</span><span><i class="sq e-ficha"></i>sin ficha</span><span>cuadro ancho = largo</span></div>
+<div class="wrap"><table><thead><tr><th>Red</th><th>Largos</th><th>Shorts</th><th>En YouTube</th><th>Para subir</th><th>Por generar</th><th>Sin ficha</th></tr></thead><tbody id="redes"></tbody></table></div>
+<h2>Publicaciones en YouTube <span class="sub" id="pubsub"></span></h2>
+<div class="wrap pubs"><table><thead><tr><th>Fecha (Uruguay)</th><th>Hora</th><th>Video</th><th>Red</th><th>Tipo</th><th>Estado</th></tr></thead><tbody id="pubs"></tbody></table></div>
+<h2>Videos</h2>
+<div class="tools">
+ <input type="search" id="q" placeholder="Buscar por título, slug o idea…">
+ <select id="red"><option value="">Todas las redes</option></select>
+ <select id="tipo"><option value="">Largos y Shorts</option><option value="largo">Solo largos</option><option value="short">Solo Shorts</option></select>
+ <select id="est"><option value="">Todo estado</option><option value="subir">Listo para subir</option><option value="rehacer">Volver a renderizar</option><option value="generar">Por generar</option><option value="ficha">Sin ficha</option><option value="publicado">Publicado</option><option value="programado">Programado</option><option value="subido">Subido sin fecha</option></select>
+ <button class="chip" id="clr">Limpiar</button><button class="chip" id="th">☀/☾</button>
+</div>
+<div class="cnt" id="cnt"></div>
+<div class="grid" id="grid"></div>
+</main>
+<div id="toast">Copiado</div>
+<script>
+const D=/*__DATA__*/null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ESTADO={publicado:"Publicado",programado:"Programado",subido:"Subido sin fecha",subir:"Listo para subir",rehacer:"Volver a renderizar",generar:"Por generar",ficha:"Sin ficha"};
+const all=D.redes.flatMap(r=>r.videos.map(v=>({...v,red:r.id,redNombre:r.nombre})));
+// Publicado o programado se calcula al abrir la página, según la fecha anotada (hora de Uruguay).
+all.forEach(v=>{
+ if(v.estado!=="subido")return;
+ const cuando=v.fecha&&new Date(`${v.fecha}T${v.hora||"00:00"}:00-03:00`);
+ if(cuando&&cuando>new Date())v.estado="programado";else if(cuando||v.publico)v.estado="publicado";
+});
+D.redes.forEach(r=>r.videos=all.filter(v=>v.red===r.id));
+const enYt=v=>["publicado","programado","subido"].includes(v.estado);
+const fecha=f=>f?f.split("-").reverse().join("/"):"";
+const by=(l,e)=>l.filter(v=>v.estado===e).length;
+const path=p=>p.split("/").map(encodeURIComponent).join("/");
+
+$("gen").innerHTML=`Generado el ${esc(D.gen)} · para actualizar: <code>node plantilla/make-informacion.mjs</code>`;
+D.redes.forEach(r=>$("red").add(new Option(r.nombre,r.id)));
+
+function stats(){
+ $("stats").innerHTML=["subir","rehacer","generar","ficha","publicado","programado","subido"].map(e=>{
+  const l=all.filter(v=>v.estado===e),n=l.filter(v=>v.tipo==="largo").length;
+  return `<button class="st${$("est").value===e?" on":""}" data-est="${e}"><small><i class="sq e-${e}"></i> ${ESTADO[e]}</small><b>${l.length}</b><small>${n} largos · ${l.length-n} Shorts</small></button>`}).join("");
+}
+
+// Orden del plan: las redes primero, el curso base al final.
+function next(){
+ const box=(titulo,lista,vacio)=>`<div class="box"><h3>${titulo} (${lista.length})</h3>${lista.length?`<ol>${lista.slice(0,6).map(v=>`<li><a data-slug="${esc(v.slug)}">${esc(v.titulo)}</a> <span class="sub">${esc(v.redNombre)} · ${v.tipo==="largo"?"largo":"Short"}${v.estado==="subir"&&!v.revisado?" · sin revisar":""}</span></li>`).join("")}</ol>`:`<div class="sub">${vacio}</div>`}</div>`;
+ const l=(e,t)=>all.filter(v=>v.estado===e&&v.tipo===t);
+ $("next").innerHTML=box("⬆ Largos para subir",l("subir","largo"),"Nada pendiente.")+box("⬆ Shorts para subir",l("subir","short"),"Nada pendiente.")
+  +box("🎬 Largos por generar",l("generar","largo"),"No hay fichas sin renderizar.")+box("🎬 Shorts por generar",l("generar","short"),"No hay fichas sin renderizar.");
+}
+
+function redes(){
+ $("redes").innerHTML=D.redes.map(r=>{
+  const sq=v=>`<i class="sq ${v.tipo} e-${v.estado}" title="${esc(v.titulo)} — ${ESTADO[v.estado]}"></i>`;
+  const lg=r.videos.filter(v=>v.tipo==="largo"),sh=r.videos.filter(v=>v.tipo==="short");
+  const shorts=r.id==="base"?`${by(sh,"publicado")} de ${sh.length} publicados`:sh.map(sq).join("");
+  return `<tr data-red="${esc(r.id)}" class="${$("red").value===r.id?"on":""}"><td><i class="dot" style="${r.color?`background:${esc(r.color)}`:""}"></i>${esc(r.nombre)}</td><td>${lg.map(sq).join("")||"—"}</td><td>${shorts||"—"}</td><td>${r.videos.filter(enYt).length}/${r.videos.length}</td><td>${by(r.videos,"subir")||"—"}</td><td>${by(r.videos,"generar")+by(r.videos,"rehacer")||"—"}</td><td>${by(r.videos,"ficha")||"—"}</td></tr>`}).join("");
+}
+
+function pubs(){
+ const l=all.filter(enYt).sort((a,b)=>(b.fecha+b.hora).localeCompare(a.fecha+a.hora));
+ $("pubsub").textContent=`(${l.length}: ${by(l,"publicado")} publicados, ${by(l,"programado")} programados, ${by(l,"subido")} sin fecha anotada · lo más nuevo arriba)`;
+ $("pubs").innerHTML=l.map(v=>`<tr data-ver="${esc(v.slug)}"><td>${fecha(v.fecha)||"sin anotar"}</td><td>${esc(v.hora)}</td><td>${esc(v.titulo)}</td><td>${esc(v.redNombre)}</td><td>${v.tipo==="largo"?"Largo":"Short"}</td><td><i class="sq e-${v.estado}"></i>${ESTADO[v.estado]}</td></tr>`).join("");
+}
+
+function card(v){
+ const link=(p,t)=>p?`<a class="chip" href="${path(p)}" target="_blank">${t}</a>`:"";
+ const copy=(k,t)=>`<button class="chip" data-copy="${k}" data-slug="${esc(v.slug)}">${t}</button>`;
+ const badges=[`<span class="b ${v.estado}">${ESTADO[v.estado]}</span>`,`<span class="b">${v.tipo==="largo"?"Largo":"Short"}</span>`,v.dur&&`<span class="b">${v.dur}</span>`,
+  v.mp4&&`<span class="b${v.revisado?" ok":""}">${v.revisado?"Revisado":"Sin revisar"}</span>`,v.dudas?`<span class="b warn">🎧 ${v.dudas} escena(s) para escuchar</span>`:"",
+  v.mp4&&!v.mini?`<span class="b warn">sin miniatura</span>`:"",v.fecha&&`<span class="b">📅 ${fecha(v.fecha)} ${esc(v.hora)}</span>`,v.nivel&&`<span class="b">${esc(v.nivel)}</span>`].filter(Boolean).join("");
+ const acciones=[link(v.mp4,"▶ Video"),link(v.mini,"Miniatura"),link(v.txt,"Texto"),link(v.dudasLargo,"Voz dudosa"),
+  v.url&&`<a class="chip" href="${esc(/^http/.test(v.url)?v.url:"https://youtu.be/"+v.url)}" target="_blank">YouTube</a>`,
+  v.yt&&!enYt(v)?copy("t","Copiar título")+copy("d","Copiar descripción")+copy("g","Copiar tags"):"",
+  v.mp4&&v.estado==="subir"?copy("mp4","Copiar ruta mp4"):"",
+  v.cmd&&(v.estado==="generar"||v.estado==="rehacer")?copy("cmd","Copiar comando"):""].filter(Boolean).join("");
+ return `<div class="card"><div class="top">${v.mini?`<img loading="lazy" class="${v.tipo==="short"?"v":""}" src="${path(v.mini)}" alt="">`:""}<div><div class="nm">${esc(v.titulo)}</div><div class="sl"><code>${esc(v.slug)}</code></div><div class="sub">${esc(v.redNombre)}${v.num?` · #${esc(v.num)}`:""}</div></div></div><div class="bd">${badges}</div>${v.idea?`<div class="idea">${esc(v.idea)}</div>`:""}${!enYt(v)&&v.pasos.length?`<div class="bd">${v.pasos.map(([k,ok])=>`<span class="b${ok?" ok":""}">${ok?"✓":"○"} ${k}</span>`).join("")}</div>`:""}${v.notas?`<div class="idea">📝 ${esc(v.notas)}</div>`:""}<div class="bd">${acciones}</div></div>`;
+}
+
+const norm=s=>s.normalize("NFD").replace(/\p{M}/gu,"").toLowerCase();
+function grid(){
+ const q=norm($("q").value.trim()),red=$("red").value,tipo=$("tipo").value,est=$("est").value;
+ const l=all.filter(v=>(!red||v.red===red)&&(!tipo||v.tipo===tipo)&&(!est||v.estado===est)&&(!q||norm(`${v.titulo} ${v.slug} ${v.idea} ${v.redNombre}`).includes(q)));
+ $("cnt").textContent=`${l.length} de ${all.length} videos`;
+ $("grid").innerHTML=l.map(card).join("");
+}
+function render(){stats();redes();grid()}
+
+function copiar(t){
+ const ok=()=>{$("toast").style.display="block";setTimeout(()=>$("toast").style.display="none",1200)};
+ const viejo=()=>{const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();document.execCommand("copy");a.remove();ok()};
+ navigator.clipboard?navigator.clipboard.writeText(t).then(ok,viejo):viejo();
+}
+document.addEventListener("click",e=>{
+ const c=e.target.closest("[data-copy]");
+ if(c){const v=all.find(x=>x.slug===c.dataset.slug),k=c.dataset.copy;return copiar(k==="cmd"?v.cmd:k==="mp4"?`${D.root}/${v.mp4}`.replace(/\//g,"\\"):v.yt[k])}
+ const s=e.target.closest("[data-est]");
+ if(s){$("est").value=$("est").value===s.dataset.est?"":s.dataset.est;render();return $("grid").scrollIntoView({behavior:"smooth"})}
+ const r=e.target.closest("tr[data-red]");
+ if(r){$("red").value=$("red").value===r.dataset.red?"":r.dataset.red;$("est").value="";$("q").value="";$("tipo").value="";render();return $("cnt").scrollIntoView({behavior:"smooth",block:"center"})}
+ const a=e.target.closest("a[data-slug],[data-ver]");
+ if(a){$("q").value=a.dataset.slug||a.dataset.ver;$("red").value="";$("est").value="";$("tipo").value="";render();$("cnt").scrollIntoView({behavior:"smooth",block:"center"})}
+});
+["q","red","tipo","est"].forEach(id=>$(id).addEventListener("input",render));
+$("clr").onclick=()=>{["q","red","tipo","est"].forEach(id=>$(id).value="");render()};
+const tema=t=>document.documentElement.dataset.theme=t;
+tema(localStorage.getItem("tema")||(matchMedia("(prefers-color-scheme:light)").matches?"light":"dark"));
+$("th").onclick=()=>{const t=document.documentElement.dataset.theme==="light"?"dark":"light";tema(t);localStorage.setItem("tema",t)};
+next();pubs();render();
+</script>
+</body></html>

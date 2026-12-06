@@ -1,0 +1,218 @@
+{
+  "slug": "red-avax-fondos-en-blockchain",
+  "titulo": "Fondos y bonos en la cadena",
+  "nivel": "Redes",
+  "descripcion": "BlackRock, Franklin Templeton y Progmat ya tokenizan activos reales en Avalanche. Qué significa y cuáles son sus límites.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Avalanche.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Fondos y bonos en la cadena: la tokenización en Avalanche | Cripto desde cero",
+    "descripcion": "FONDOS Y BONOS EN LA CADENA\n\nBlackRock, Franklin Templeton y Progmat ya tokenizan activos reales en Avalanche. Qué significa y cuáles son sus límites.\n\nEN ESTE VIDEO\n1. Qué es tokenizar\n2. Los ejemplos reales\n3. La letra chica\n\nLA IDEA CLAVE\nTokenizar resuelve el registro, no la demanda.\n\nGLOSARIO\n- Tokenizar: representar un activo del mundo real con un token en una cadena.\n- BUIDL: el fondo tokenizado de BlackRock.\n- L1: una red propia conectada a Avalanche.\n\nOJO CON\nUn activo tokenizado puede tener pocos tenedores y liquidez limitada.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Avalanche #AVAX #Tokenización #RWA #BlackRock #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "tokenización avalanche",
+      "activos reales blockchain",
+      "buidl blackrock",
+      "franklin templeton benji",
+      "progmat avalanche",
+      "rwa cripto",
+      "avalanche explicado",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Bonos",
+        "en cadena"
+      ],
+      "sub": "Tokenización real",
+      "icono": "edificio",
+      "orbita": [
+        "billete",
+        "bloque",
+        "escudo",
+        "grafico"
+      ],
+      "vo": "Los fondos de inversión llegaron a Avalanche: bonos y fondos tokenizados en una blockchain."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "tokenizar"
+      ],
+      "sub": "Representar algo real",
+      "icono": "etiqueta",
+      "orbita": [
+        "edificio",
+        "billete",
+        "bloque",
+        "llave"
+      ],
+      "vo": "Tokenizar es representar un activo del mundo real con un token en una cadena. El token no es el activo: lo representa."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "recibo"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "billete",
+        "label": "Un bono",
+        "cue": "bono"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "bloque",
+        "label": "Un token",
+        "cue": "token"
+      },
+      "nota": {
+        "text": "El token representa el bono.",
+        "cue": "representa"
+      },
+      "vo": "Es como un recibo digital: el token representa el bono, pero el bono sigue existiendo fuera de la cadena."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "De dónde",
+        "viene"
+      ],
+      "nodos": [
+        {
+          "icono": "edificio",
+          "label": "Emisor",
+          "cue": "Emisor"
+        },
+        {
+          "icono": "billete",
+          "label": "Fondo",
+          "cue": "Fondo"
+        },
+        {
+          "icono": "bloques",
+          "label": "L1",
+          "cue": "L1"
+        },
+        {
+          "icono": "persona",
+          "label": "Inversor",
+          "cue": "Inversor"
+        }
+      ],
+      "vo": "Un emisor crea un fondo, lo tokeniza en una L1 y lo ofrece a inversores que cumplen los requisitos."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Nativo",
+        "o tokenizado"
+      ],
+      "a": {
+        "titulo": "Un tokenizado",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "BUIDL de BlackRock",
+            "cue": "BUIDL"
+          },
+          {
+            "text": "Permisos y restricciones",
+            "cue": "Permisos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Un cripto nativo",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "Vive en su red",
+            "cue": "Vive en su red"
+          },
+          {
+            "text": "Liquidez abierta",
+            "cue": "Liquidez abierta"
+          }
+        ]
+      },
+      "vo": "Un tokenizado como BUIDL tiene permisos y restricciones. Un cripto nativo vive en su red y suele tener liquidez abierta."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Tres",
+        "ejemplos"
+      ],
+      "items": [
+        {
+          "text": "BUIDL, de BlackRock",
+          "cue": "BUIDL"
+        },
+        {
+          "text": "Progmat, en Japón",
+          "cue": "Progmat"
+        },
+        {
+          "text": "La NYSE eligió Avalanche",
+          "cue": "NYSE"
+        }
+      ],
+      "vo": "BUIDL, de BlackRock; Progmat, en Japón; y la NYSE, que eligió Avalanche para su plataforma de valores tokenizados."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que no te cuentan",
+      "items": [
+        {
+          "text": "Puede tener pocos tenedores",
+          "cue": "pocos tenedores"
+        },
+        {
+          "text": "Requiere permiso del emisor",
+          "cue": "requiere permiso"
+        },
+        {
+          "text": "No garantiza liquidez",
+          "cue": "no garantiza liquidez"
+        }
+      ],
+      "consejo": "Un token no es un activo libre.",
+      "vo": "Pero hay letra chica: puede tener pocos tenedores, requiere permiso y no garantiza liquidez. Un token no es un activo libre."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Tokenizar es registrar",
+          "cue": "Tokenizar es registrar"
+        },
+        {
+          "text": "No es lo mismo que nativo",
+          "cue": "No es lo mismo que nativo"
+        },
+        {
+          "text": "Mirá el video completo",
+          "cue": "Mirá el video completo"
+        }
+      ],
+      "proximo": "Avalanche: una red para cada uno (video completo)",
+      "vo": "Tokenizar es registrar, no es lo mismo que nativo y la liquidez no está garantizada. Mirá el video completo en el canal."
+    }
+  ]
+}

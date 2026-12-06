@@ -1,0 +1,36 @@
+TÍTULO
+XRP sin mineros: cómo se pone de acuerdo la red | Cripto desde cero
+
+DESCRIPCIÓN
+XRP LEDGER SIN MINEROS
+
+Ni minería ni apuestas: el XRP Ledger usa listas de validadores de confianza. Cómo se ponen de acuerdo y dónde está el riesgo.
+
+EN ESTE VIDEO
+1. Qué es un validador
+2. Cómo se logra el acuerdo
+3. Qué pasa si falla la lista
+
+LA IDEA CLAVE
+La velocidad se paga con confianza: no hay mineros, hay listas.
+
+GLOSARIO
+- Validador: nodo que confirma transacciones.
+- UNL: lista de validadores en la que confía un nodo.
+
+OJO CON
+Si más del 20 % de la lista falla, la red se frena. La confianza no es gratis.
+
+SERIE LAS GRANDES REDES · Video completo: XRP Ledger: pagos sin minería (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#XRP #XRPLedger #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+xrp sin mineros, consenso xrp, validadores xrp, unl xrp, cómo funciona xrp, xrp ledger, criptomonedas en español, cripto desde cero, las grandes redes

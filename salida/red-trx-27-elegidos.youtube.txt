@@ -1,0 +1,36 @@
+TÍTULO
+Los 27 que producen los bloques en Tron | Cripto desde cero
+
+DESCRIPCIÓN
+LOS 27 ELEGIDOS DE TRON
+
+En Tron no compiten miles de mineros: veintisiete elegidos producen todos los bloques. Es rápido y barato, pero concentra el poder.
+
+EN ESTE VIDEO
+1. Qué es la participación delegada
+2. Cómo se eligen los 27
+3. El riesgo de que pocos decidan
+
+LA IDEA CLAVE
+Menos validadores, más velocidad. Más validadores, más resistencia a la censura.
+
+GLOSARIO
+- Superrepresentante: uno de los 27 validadores de Tron.
+- Participación delegada: votás con monedas congeladas.
+
+OJO CON
+Rápido no es lo mismo que descentralizado: pocos validadores pueden censurar o pausar la red.
+
+SERIE LAS GRANDES REDES · Video completo: Tron: la ruta del dólar digital (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Tron #Validadores #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+validadores tron, superrepresentantes, participación delegada, cómo funciona tron, 27 validadores, dpos, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,698 @@
+{
+  "slug": "hyperliquid",
+  "titulo": "Hyperliquid: una red para derivados",
+  "red": "Hyperliquid",
+  "color": "#97FCE4",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Lo que viene en la serie",
+  "miniatura": {
+    "ticker": "HYPE",
+    "titulo": [
+      "Hyperliquid",
+      "**una red**",
+      "**para derivados**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Hyperliquid explicado: la red construida para derivados | Cripto desde cero",
+    "descripcion": "Hyperliquid — Una red entera construida para operar derivados: el libro de órdenes vive en la cadena, el consenso prioriza la latencia y el fondo comunitario absorbe las liquidaciones. Detrás hay una historia de trading, una caída de FTX y un lanzamiento sin capital de riesgo.\n\nDecimocuarta entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es un perpetuo, cómo funciona el apalancamiento, por qué una caída del diez por ciento puede borrar todo el margen y qué pasó en los incidentes de marzo de 2025. También miramos la crítica más seria: la concentración de validadores.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Perpetuo: contrato para apostar al precio de un activo sin fecha de vencimiento.\n• Tasa de financiamiento: pago periódico entre longs y shorts que mantiene el perpetuo cerca del spot.\n• HyperBFT: el consenso de Hyperliquid, una variante de HotStuff optimizada para baja latencia.\n• HyperCore: el motor financiero con libros de órdenes, margen y liquidaciones.\n• HyperEVM: la capa programable compatible con Ethereum.\n• HLP: vault comunitario que provee liquidez y absorbe posiciones difíciles.\n\nOJO CON\nHyperliquid está hecha para operar derivados apalancados. Una posición puede liquidarse en segundos y podés perder todo el margen. Este video explica el riesgo; no lo minimiza y no invita a operar. Tampoco habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Hyperliquid #HYPE #Perpetuos #Derivados #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "hyperliquid",
+      "hyperliquid explicado",
+      "qué es hyperliquid",
+      "hype token",
+      "hypercore",
+      "hyperevm",
+      "hyperbft",
+      "perpetuos",
+      "derivados",
+      "hlp",
+      "jelly hyperliquid",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "layer 1"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 14",
+        "titulo": [
+          "Hyperliquid",
+          "**una red**",
+          "**para derivados**"
+        ],
+        "sub": "El exchange que se volvió blockchain",
+        "ticker": "HYPE",
+        "vo": "Imaginá un exchange donde cada orden, cada cancelación y cada liquidación queda escrita en una blockchain que nadie controla del todo. Sin banco, sin depositario y sin un libro de órdenes escondido en un servidor privado. Ese es Hyperliquid: una red construida para operar derivados, con velocidad de exchange y transparencia de blockchain. En este video vamos a ver qué es un perpetuo, por qué construyó su propia cadena, cómo funciona su libro de órdenes y qué pasó en los incidentes de 2025. También vamos a mirar la crítica más seria: la concentración de validadores. Sin precios y sin recomendaciones. Esto es para entender, no para operar."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué es un perpetuo?",
+              "cue": "qué es un derivado perpetuo"
+            },
+            {
+              "text": "¿Cómo funciona sin banco?",
+              "cue": "cómo funciona un exchange"
+            },
+            {
+              "text": "¿Quién manda en la red?",
+              "cue": "quién manda en la red"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué es un derivado perpetuo y por qué puede ser tan peligroso. Segunda: cómo funciona un exchange que vive entero dentro de una blockchain. Tercera: quién manda en la red cuando algo sale mal. Si entendés esas tres, entendés Hyperliquid. La tercera es la más incómoda, porque un exchange descentralizado también tiene personas, validadores y reglas que pueden cambiar en una crisis."
+        }
+      ]
+    },
+    {
+      "titulo": "Qué es un perpetuo",
+      "sub": "Una apuesta sin fecha de vencimiento",
+      "icono": "reloj",
+      "vo": "Capítulo dos. Antes de mirar la red, hay que entender qué se opera en ella: un contrato para apostar al precio de algo, sin fecha de vencimiento.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Un contrato abierto",
+          "a": {
+            "icono": "diario",
+            "label": "Un contrato de apuesta",
+            "cue": "contrato de apuesta"
+          },
+          "b": {
+            "icono": "reloj",
+            "label": "Sin fecha de vencimiento",
+            "cue": "sin fecha de vencimiento"
+          },
+          "simbolo": "→",
+          "nota": {
+            "text": "La tasa de financiamiento lo mantiene cerca del spot.",
+            "cue": "tasa de financiamiento"
+          },
+          "vo": "Pensá en un contrato de apuesta sobre el precio del bitcoin, pero sin fecha de vencimiento. En un futuro normal, el contrato vence y se liquida. En un perpetuo, la posición puede quedar abierta para siempre. Para que su precio no se separe del precio real, existe una tasa de financiamiento: cada cierto tiempo, si el perpetuo cotiza por encima del spot, los longs pagan a los shorts; si cotiza por debajo, al revés. Esa tasa empuja las dos cotizaciones a encontrarse. El perpetuo no es una acción ni una moneda: es un acuerdo entre dos partes."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "El riesgo no es abstracto",
+          "items": [
+            {
+              "text": "El apalancamiento multiplica",
+              "cue": "cien dólares pueden mover mil"
+            },
+            {
+              "text": "Una caída del 10 % borra el margen",
+              "cue": "diez por ciento en contra"
+            },
+            {
+              "text": "La liquidación no avisa",
+              "cue": "liquidación no avisa"
+            },
+            {
+              "text": "Podés perder todo lo que pusiste",
+              "cue": "perder todo lo que pusiste"
+            }
+          ],
+          "consejo": "Esto es para entender, no para operar.",
+          "vo": "Y acá viene la advertencia. Con apalancamiento, cien dólares pueden mover mil dólares de mercado. Si el precio se mueve diez por ciento en contra, esa caída de cien dólares borra todo tu margen. La liquidación no avisa: el sistema cierra la posición antes de que la deuda crezca. Podés perder todo lo que pusiste, y a veces en segundos. No hace falta un hackeo ni un error de la red: alcanza con que el mercado se mueva en tu contra. Este video es para entender, no para operar."
+        }
+      ]
+    },
+    {
+      "titulo": "Por qué una red propia",
+      "sub": "El libro necesita velocidad",
+      "icono": "rayo",
+      "vo": "Capítulo tres. Hyperliquid no es una aplicación construida sobre otra red. Es su propia cadena. La razón es simple: un libro de órdenes necesita velocidad.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dónde vive el libro",
+          "cols": [
+            {
+              "titulo": "Exchange central",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Libro privado",
+                  "cue": "libro de órdenes en un servidor privado"
+                },
+                {
+                  "text": "Rápido, pero confiás en la empresa",
+                  "cue": "confiar en la empresa"
+                }
+              ]
+            },
+            {
+              "titulo": "Blockchain general",
+              "icono": "mundo",
+              "items": [
+                {
+                  "text": "Cada orden es una transacción",
+                  "cue": "cada orden como una transacción"
+                },
+                {
+                  "text": "Lenta y cara para operar",
+                  "cue": "lenta y cara"
+                }
+              ]
+            },
+            {
+              "titulo": "Hyperliquid",
+              "icono": "rayo",
+              "items": [
+                {
+                  "text": "El libro vive dentro de la cadena",
+                  "cue": "libro viva dentro de ella"
+                },
+                {
+                  "text": "Optimizado para trading",
+                  "cue": "igual de rápido"
+                }
+              ]
+            }
+          ],
+          "vo": "Un exchange central tiene el libro de órdenes en un servidor privado. Es rapidísimo, pero tenés que confiar en la empresa que lo opera. Una blockchain general ejecuta cada orden como una transacción: es transparente, pero suele ser lenta y cara para un libro que cambia miles de veces por segundo. Hyperliquid eligió un tercer camino: construir una cadena específica para que el libro viva dentro de ella y sea igual de rápido. No es descentralización por ideología: es una decisión de ingeniería para que el producto funcione."
+        },
+        {
+          "kind": "dato",
+          "head": "La máquina",
+          "datos": [
+            {
+              "valor": "200.000",
+              "etiqueta": "órdenes por segundo",
+              "cue": "doscientas mil órdenes"
+            },
+            {
+              "valor": "0,2 s",
+              "etiqueta": "latencia mediana",
+              "cue": "dos décimas"
+            },
+            {
+              "valor": "0,9 s",
+              "etiqueta": "latencia p99",
+              "cue": "nueve décimas"
+            },
+            {
+              "valor": "1 bloque",
+              "etiqueta": "finalidad",
+              "cue": "un solo bloque"
+            }
+          ],
+          "vo": "Los números de la documentación son de otra categoría: unas doscientas mil órdenes por segundo, una latencia mediana de dos décimas de segundo y un percentil noventa y nueve de nueve décimas. La finalidad es de un solo bloque. Eso no significa que sea gratis ni infalible: significa que la arquitectura fue diseñada desde cero para ese trabajo. Una blockchain general puede procesar pagos, juegos o contratos; Hyperliquid se especializó en el caso más exigente: un libro de órdenes que no puede esperar."
+        }
+      ]
+    },
+    {
+      "titulo": "La historia",
+      "sub": "De Chameleon a Hyperliquid",
+      "icono": "reloj",
+      "vo": "Capítulo cuatro. Detrás de Hyperliquid hay una historia poco común: un equipo de trading que decidió construir su propio exchange después de la caída de FTX.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De FTX a HYPE",
+          "eventos": [
+            {
+              "fecha": "nov 2022",
+              "titulo": "Cae FTX",
+              "detalle": "El detonante",
+              "cue": "noviembre de 2022"
+            },
+            {
+              "fecha": "feb 2023",
+              "titulo": "Abre Hyperliquid",
+              "detalle": "Trading al público",
+              "cue": "febrero de 2023"
+            },
+            {
+              "fecha": "may 2023",
+              "titulo": "Nace HLP",
+              "detalle": "Vault comunitario",
+              "cue": "En mayo lanzó HLP"
+            },
+            {
+              "fecha": "nov 2024",
+              "titulo": "Génesis de HYPE",
+              "detalle": "31 % a usuarios",
+              "cue": "29 de noviembre de 2024"
+            }
+          ],
+          "vo": "En noviembre de 2022, FTX colapsó y dejó claro que confiar tus fondos a un intermediario podía terminar muy mal. Jeff Yan, un físico y matemático de Harvard que venía del trading de alta frecuencia, había fundado Chameleon Trading. Cuando FTX cayó, frenó las operaciones y orientó al equipo a construir un exchange donde los usuarios mantuvieran el control. Hyperliquid abrió a fines de febrero de 2023. En mayo lanzó HLP, un vault comunitario que puso liquidez desde el primer día. Y el 29 de noviembre de 2024 distribuyó HYPE entre quienes habían usado la plataforma."
+        },
+        {
+          "kind": "dato",
+          "head": "Un lanzamiento distinto",
+          "datos": [
+            {
+              "valor": "1.000 M",
+              "etiqueta": "tope de HYPE",
+              "cue": "mil millones"
+            },
+            {
+              "valor": "31 %",
+              "etiqueta": "a usuarios",
+              "cue": "treinta y uno por ciento"
+            },
+            {
+              "valor": "94.000",
+              "etiqueta": "primeros usuarios",
+              "cue": "noventa y cuatro mil"
+            },
+            {
+              "valor": "0",
+              "etiqueta": "capital de riesgo",
+              "cue": "capital de riesgo"
+            }
+          ],
+          "vo": "El dato que más se repite es el reparto. Hyperliquid creó mil millones de HYPE y entregó el treinta y uno por ciento a unos noventa y cuatro mil usuarios tempranos, sin bloqueo. Los fundadores y el equipo recibieron el veintitrés coma ocho por ciento, con un año de bloqueo. No hubo capital de riesgo ni market makers pagos. En enero de 2024, Yan rechazó una oferta de unos cien millones de dólares por una valuación de mil millones. Quería una red sin insiders, y eso explica buena parte de su reputación. También explica por qué los fondos tuvieron que comprar HYPE en el mercado abierto."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Consenso, motor y capa programable",
+      "icono": "bloques",
+      "vo": "Capítulo cinco. Para entender cómo funciona, hay que separar tres piezas: el consenso, el motor de trading y la capa programable.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Tres piezas, una máquina",
+          "capas": [
+            {
+              "titulo": "HyperBFT",
+              "detalle": "Consenso que ordena y finaliza las transacciones",
+              "icono": "red",
+              "cue": "HyperBFT"
+            },
+            {
+              "titulo": "HyperCore",
+              "detalle": "Libro de órdenes, margen, liquidaciones y liquidación",
+              "icono": "intercambio",
+              "cue": "HyperCore"
+            },
+            {
+              "titulo": "HyperEVM",
+              "detalle": "Contratos generales compatibles con Ethereum",
+              "icono": "codigo",
+              "cue": "HyperEVM"
+            }
+          ],
+          "vo": "HyperBFT es el consenso: la variante de HotStuff que ordena las transacciones y las finaliza en un bloque. HyperCore es el motor financiero: ahí viven el libro de órdenes, el margen, las liquidaciones y la liquidación de contratos. HyperEVM es la capa programable, compatible con Ethereum, que se lanzó en febrero de 2025. Las tres comparten el mismo estado y la misma seguridad. No son tres blockchains distintas: son tres partes de una sola máquina. Esa separación permite que el trading tenga un camino propio y que los contratos no frenen el libro."
+        },
+        {
+          "kind": "flujo",
+          "head": "La vida de una orden",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Firmás",
+              "cue": "Firmás la orden"
+            },
+            {
+              "icono": "red",
+              "label": "Entra al consenso",
+              "cue": "entra al consenso"
+            },
+            {
+              "icono": "intercambio",
+              "label": "Se cruza",
+              "cue": "la cruza"
+            },
+            {
+              "icono": "check",
+              "label": "Queda final",
+              "cue": "queda final"
+            }
+          ],
+          "nota": {
+            "text": "Todo ocurre en el mismo bloque; no hay un libro escondido.",
+            "cue": "no hay un libro escondido"
+          },
+          "vo": "El recorrido es corto. Firmás la orden desde tu billetera. La orden entra al consenso y se ordena junto con las demás. HyperCore la cruza contra la contraparte que corresponda, actualiza posiciones y margen, y si el riesgo no alcanza, dispara una liquidación. Cuando el bloque queda final, la operación es irreversible. Todo ocurre en el mismo bloque: no hay un libro escondido en un servidor aparte ni una cámara de compensación privada. La velocidad no viene de saltarse pasos, sino de que esos pasos estén integrados en la cadena."
+        }
+      ]
+    },
+    {
+      "titulo": "HLP y los incidentes",
+      "sub": "Cuando el mercado se rompe",
+      "icono": "alerta",
+      "vo": "Capítulo seis. Hyperliquid no es un experimento teórico. En 2025 vivió dos episodios que mostraron sus costuras: una liquidación gigante y un token manipulado.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Marzo de 2025",
+          "eventos": [
+            {
+              "fecha": "12 mar",
+              "titulo": "Ballena de ETH",
+              "detalle": "50x y 300 M de posición",
+              "cue": "posición larga de ETH"
+            },
+            {
+              "fecha": "12 mar",
+              "titulo": "HLP pierde 4 M",
+              "detalle": "Sin exploit",
+              "cue": "perdió unos cuatro millones"
+            },
+            {
+              "fecha": "26 mar",
+              "titulo": "Caso JELLY",
+              "detalle": "Token manipulado",
+              "cue": "manipuló el token JELLY"
+            },
+            {
+              "fecha": "27 mar",
+              "titulo": "Delistaje",
+              "detalle": "Voto de validadores",
+              "cue": "validadores votaron"
+            }
+          ],
+          "vo": "El 12 de marzo de 2025, una ballena abrió una posición larga de ETH con apalancamiento cincuenta y un tamaño enorme. Después retiró colateral, bajó su margen y el sistema la liquidó. No hubo hackeo: el usuario terminó con unos un millón ochocientos mil dólares de ganancia y HLP perdió unos cuatro millones en un día. Dos semanas después, el 26 de marzo, un operador manipuló el token JELLY y dejó a HLP con una posición corta tóxica. Los validadores votaron delistarlo y la fundación reembolsó a los usuarios no marcados. Fue una respuesta rápida, pero también discrecional."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Quién decide cuando el mercado falla",
+          "items": [
+            {
+              "text": "Los validadores pueden delistar",
+              "cue": "pueden reunirse y votar"
+            },
+            {
+              "text": "La respuesta fue rápida",
+              "cue": "reembolsar a los usuarios"
+            },
+            {
+              "text": "También fue discrecional",
+              "cue": "decisión de diseño"
+            },
+            {
+              "text": "La transparencia no elimina el poder",
+              "cue": "transparente"
+            }
+          ],
+          "consejo": "La transparencia no elimina el poder: lo hace visible.",
+          "vo": "El caso JELLY deja una pregunta incómoda. Los validadores pueden reunirse y votar para delistar un mercado, cerrar posiciones y cambiar el precio de liquidación. En este caso lo hicieron para contener un ataque y reembolsar a los usuarios. Pero la misma herramienta podría usarse en una situación menos clara. No es un bug: es una decisión de diseño. Hyperliquid es transparente, pero no es neutral por defecto. Alguien tiene que decidir cuando el mercado se rompe, y ese alguien son los validadores. La transparencia no elimina el poder; solo lo hace visible."
+        }
+      ]
+    },
+    {
+      "titulo": "Pocos validadores",
+      "sub": "La crítica que no es técnica",
+      "icono": "red",
+      "vo": "Capítulo siete. La crítica más seria a Hyperliquid no es técnica: es de concentración de poder.",
+      "escenas": [
+        {
+          "kind": "red",
+          "nodos": 27,
+          "ancho": 1050,
+          "semilla": 19,
+          "origen": 0,
+          "onda": {
+            "cue": "elegidos por stake"
+          },
+          "notas": [
+            {
+              "text": "27 validadores activos",
+              "cue": "veintisiete validadores activos"
+            },
+            {
+              "text": "5 de la fundación con casi la mitad del stake",
+              "cue": "Cinco validadores de la fundación"
+            },
+            {
+              "text": "Los 3 mayores superan un tercio",
+              "cue": "tres mayores"
+            },
+            {
+              "text": "7 días de cola para retirar el stake",
+              "cue": "cola de siete días"
+            }
+          ],
+          "vo": "Hyperliquid tiene veintisiete validadores activos, elegidos por stake. No es un número alto si lo comparás con redes que tienen cientos. Cinco validadores de la fundación concentran cerca de la mitad del stake, y los tres mayores superan un tercio del total. Eso significa que un grupo pequeño puede coordinar decisiones. Hay una cola de siete días para retirar el stake, pensada para dificultar ataques, pero también para dar tiempo a reaccionar. La red es más descentralizada que un exchange central, y menos que una cadena con cientos de validadores independientes. La diferencia importa cuando hay que intervenir."
+        },
+        {
+          "kind": "comparacion",
+          "head": "El debate",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Finalidad rápida",
+                  "cue": "precio de la velocidad"
+                },
+                {
+                  "text": "Equipo chico y enfocado",
+                  "cue": "equipo chico"
+                },
+                {
+                  "text": "Respuesta rápida a incidentes",
+                  "cue": "responder a incidentes en minutos"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "La fundación tiene casi la mitad del stake",
+                  "cue": "casi la mitad del stake"
+                },
+                {
+                  "text": "Los tres mayores superan un tercio",
+                  "cue": "tres mayores superan un tercio"
+                },
+                {
+                  "text": "Decisiones por voto de validadores",
+                  "cue": "voto de validadores"
+                }
+              ]
+            }
+          ],
+          "vo": "Los defensores dicen que un conjunto pequeño de validadores es el precio de la velocidad y la coherencia. Un equipo chico puede actualizar la red rápido y responder a incidentes en minutos, como pasó con JELLY. Los críticos dicen que eso se parece demasiado a un club: la fundación tiene casi la mitad del stake, los tres mayores superan un tercio y las decisiones importantes se toman por voto de validadores, no por todos los usuarios. No es una cadena descentralizada por decreto, ni un exchange central. Es un híbrido con un poder concentrado que conviene mirar de cerca."
+        }
+      ]
+    },
+    {
+      "titulo": "Mercados de terceros",
+      "sub": "HIP-3, USDH y el giro a USDC",
+      "icono": "fabrica",
+      "vo": "Capítulo ocho. Hyperliquid dejó de ser solo un exchange de cripto. En 2025 abrió la puerta a mercados creados por terceros y lanzó su propia stablecoin. Después, esa stablecoin cambió de rumbo.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Un año de cambios",
+          "eventos": [
+            {
+              "fecha": "oct 2025",
+              "titulo": "HIP-3",
+              "detalle": "Mercados de terceros",
+              "cue": "octubre de 2025"
+            },
+            {
+              "fecha": "sep 2025",
+              "titulo": "Nace USDH",
+              "detalle": "Stablecoin nativa",
+              "cue": "septiembre de 2025"
+            },
+            {
+              "fecha": "may 2026",
+              "titulo": "USDH se apaga",
+              "detalle": "USDC toma el lugar",
+              "cue": "mayo de 2026"
+            },
+            {
+              "fecha": "2026",
+              "titulo": "TradeXYZ",
+              "detalle": "Más de 100 mercados",
+              "cue": "más de cien mercados"
+            }
+          ],
+          "vo": "En octubre de 2025 llegó HIP-3: cualquiera que bloqueara quinientos mil HYPE podía crear su propio mercado de perpetuos, con su propio libro, sus propias reglas y su propio oráculo. Eso permitió listar acciones, índices, materias primas y hasta empresas privadas. En septiembre de 2025, Hyperliquid también lanzó USDH, su stablecoin nativa, elegida por votación de validadores. Pero en mayo de 2026 USDH entró en sunset: Coinbase pasó a ser el deployer oficial de USDC y USDH quedó en migración. La stablecoin propia duró menos de un año. En 2026, TradeXYZ ya operaba más de cien mercados y el S&P 500 tenía su primer perpetuo licenciado."
+        }
+      ]
+    },
+    {
+      "titulo": "Las monedas",
+      "sub": "HYPE, USDC y USDH",
+      "icono": "moneda",
+      "vo": "Capítulo nueve. Hyperliquid tiene una moneda principal y un ecosistema que gira alrededor del dólar digital.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "HYPE",
+              "color": "#97FCE4",
+              "nombre": "HYPE",
+              "rol": "Staking, gas, gobernanza y descuentos",
+              "cue": "HYPE es la moneda principal"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Colateral y stablecoin principal",
+              "cue": "USDC es el colateral"
+            },
+            {
+              "ticker": "USDH",
+              "color": "#5B6B9A",
+              "nombre": "USDH",
+              "rol": "Stablecoin nativa, en sunset desde 2026",
+              "cue": "USDH fue la stablecoin nativa"
+            }
+          ],
+          "vo": "HYPE es la moneda principal. Sirve para staking, paga el gas de HyperEVM, da descuentos en comisiones y dirige la gobernanza a través del stake. USDC es el colateral y la stablecoin más usada: en 2026 tenía unos cinco mil millones de dólares en la red. USDH fue la stablecoin nativa, lanzada en 2025 y en sunset desde mayo de 2026. No son tres monedas que compiten por lo mismo: HYPE asegura la red, USDC mueve el dinero y USDH fue un experimento de gobernanza que quedó a mitad de camino. Entender sus roles es entender qué se puede hacer dentro del ecosistema."
+        },
+        {
+          "kind": "dato",
+          "head": "La foto de 2026",
+          "datos": [
+            {
+              "valor": "1.000 M",
+              "etiqueta": "tope de HYPE",
+              "cue": "mil millones"
+            },
+            {
+              "valor": "948,6 M",
+              "etiqueta": "en existencia",
+              "cue": "novecientos cuarenta y ocho coma seis millones"
+            },
+            {
+              "valor": "436,1 M",
+              "etiqueta": "en staking",
+              "cue": "cuatrocientos treinta y seis millones"
+            },
+            {
+              "valor": "46 %",
+              "etiqueta": "del suministro",
+              "cue": "cuarenta y seis por ciento"
+            }
+          ],
+          "nota": {
+            "text": "La Assistance Fund compra HYPE con fees y lo quema.",
+            "cue": "compra HYPE con una parte de las comisiones"
+          },
+          "vo": "El tope de HYPE es de mil millones. En 2026 quedaban unos novecientos cuarenta y ocho coma seis millones después de las quemas, y unos cuatrocientos treinta y seis millones estaban en staking, cerca del cuarenta y seis por ciento. El rendimiento rondaba el dos coma dos por ciento anual. La Assistance Fund compra HYPE con una parte de las comisiones y lo quema, así que la oferta puede bajar con la actividad. Es un mecanismo distinto al de una empresa que reparte dividendos: el valor vuelve a los tenedores por la vía de la escasez. Nada de esto es una promesa de rentabilidad."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas y desventajas",
+      "sub": "Cuándo encaja y cuándo no",
+      "icono": "balanza",
+      "vo": "Capítulo diez. Ninguna arquitectura es gratis. Estas son las ventajas y las desventajas de Hyperliquid, sin marketing y sin recomendar nada.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "¿Para qué sirve?",
+          "cols": [
+            {
+              "titulo": "Buena elección si…",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Querés velocidad de exchange",
+                  "cue": "velocidad de exchange"
+                },
+                {
+                  "text": "Necesitás un libro transparente",
+                  "cue": "libro que cualquiera puede auditar"
+                },
+                {
+                  "text": "Buscás mercados fuera de cripto",
+                  "cue": "mercados que las cadenas generales no ofrecen"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces si…",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "No tolerás el riesgo de liquidación",
+                  "cue": "riesgo de liquidación"
+                },
+                {
+                  "text": "Querés máxima descentralización",
+                  "cue": "máxima descentralización"
+                },
+                {
+                  "text": "Dependés de una stablecoin",
+                  "cue": "stablecoin que puede cambiar"
+                }
+              ]
+            }
+          ],
+          "vo": "Hyperliquid tiene sentido si querés velocidad de exchange con un libro que cualquiera puede auditar, o si necesitás mercados que las cadenas generales no ofrecen, como acciones, índices o materias primas. Pensalo dos veces si no tolerás el riesgo de liquidación, si buscás la máxima descentralización o si tu operación depende de una stablecoin que puede cambiar. No es una herramienta para todos: es una infraestructura para gente que entiende el riesgo. Y como toda infraestructura, su valor depende de para qué la uses."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que no muestran los gráficos",
+          "items": [
+            {
+              "text": "La liquidez puede desaparecer",
+              "cue": "liquidez puede desaparecer"
+            },
+            {
+              "text": "El apalancamiento amplifica",
+              "cue": "apalancamiento amplifica"
+            },
+            {
+              "text": "La gobernanza puede intervenir",
+              "cue": "gobernanza puede intervenir"
+            }
+          ],
+          "consejo": "Entender no es lo mismo que estar listo para operar.",
+          "vo": "Y hay tres cosas que los gráficos no muestran. La liquidez puede desaparecer justo cuando más la necesitás, sobre todo en mercados chicos o creados por terceros. El apalancamiento amplifica cualquier error, y la liquidación puede llegar en segundos. Y la gobernanza puede intervenir: los validadores ya lo hicieron con JELLY y con USDH. Eso no vuelve mala a la red, pero sí deja claro que no es un mercado sin árbitro. Entender cómo funciona no es lo mismo que estar listo para operar. Si algo de esto te suena a oportunidad fácil, volvé a mirar la parte del apalancamiento."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Cinco ideas para llevarte",
+      "icono": "libro",
+      "vo": "Capítulo once. Cerramos con las ideas que resumen Hyperliquid.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Un perpetuo apuesta al precio sin vencimiento",
+              "cue": "apuesta al precio sin fecha de vencimiento"
+            },
+            {
+              "text": "La cadena está hecha para un libro de órdenes",
+              "cue": "libro de órdenes viva dentro de ella"
+            },
+            {
+              "text": "HLP absorbe las liquidaciones y comparte el riesgo",
+              "cue": "HLP absorbe las liquidaciones"
+            },
+            {
+              "text": "Los validadores pueden intervenir en una crisis",
+              "cue": "validadores pueden intervenir"
+            },
+            {
+              "text": "El riesgo de liquidación es real",
+              "cue": "riesgo de liquidación es real"
+            }
+          ],
+          "proximoCue": "En el próximo video",
+          "vo": "Recapitulando: un perpetuo es una apuesta al precio sin fecha de vencimiento; Hyperliquid es una cadena construida para que un libro de órdenes viva dentro de ella; HLP absorbe las liquidaciones y comparte el riesgo con quienes depositan; los validadores pueden intervenir en una crisis, como mostraron JELLY y USDH; y el riesgo de liquidación es real. No es una red para apostar sin entender. Es una de las infraestructuras más ambiciosas de las finanzas onchain, y también una de las más delicadas. En el próximo video vamos a cerrar la serie. Si te sirvió, compartilo con alguien que quiera entender qué hay debajo de un exchange."
+        }
+      ]
+    }
+  ]
+}

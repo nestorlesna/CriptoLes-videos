@@ -1,0 +1,177 @@
+{
+  "slug": "red-btc-energia",
+  "titulo": "¿Bitcoin gasta demasiada energía?",
+  "nivel": "Redes",
+  "descripcion": "Las dos miradas sobre el consumo de energía, sin cifras dudosas: críticos y defensores.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Bitcoin gasta demasiada energía? ⚡ Las dos miradas | Cripto desde cero",
+    "descripcion": "⚡ ¿BITCOIN GASTA DEMASIADA ENERGÍA?\n\nEs una de las discusiones más serias sobre Bitcoin.\n\n📚 EN ESTE VIDEO\n1️⃣ Por qué consume\n2️⃣ Lo que dicen los críticos\n3️⃣ Lo que dicen los defensores\n4️⃣ Cómo pensarlo\n\n💡 LA IDEA CLAVE\nEl gasto es lo que hace caro hacer trampa. La discusión es si vale la pena.\n\n📖 GLOSARIO\n• Minería: competir con cómputo para armar el próximo bloque.\n• Prueba de trabajo: demostrar que se gastó ese cómputo.\n\n⚠️ OJO CON\nLas cifras sueltas sin fuente ni fecha no sirven para opinar.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #Energia #Mineria #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bitcoin consumo de energía",
+      "minería y medio ambiente",
+      "prueba de trabajo",
+      "bitcoin contamina",
+      "minería de bitcoin",
+      "debate bitcoin",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Gasta",
+        "demasiado?"
+      ],
+      "sub": "Bitcoin y la energía",
+      "icono": "pregunta",
+      "orbita": [
+        "bitcoin",
+        "computadora",
+        "mundo",
+        "balanza"
+      ],
+      "vo": "Las estimaciones comparan lo que consume Bitcoin con un país mediano. ¿Por qué gasta tanto?"
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Por qué",
+        "consume"
+      ],
+      "nodos": [
+        {
+          "icono": "computadora",
+          "label": "Máquinas compiten",
+          "cue": "compiten"
+        },
+        {
+          "icono": "reloj",
+          "label": "Gastan electricidad",
+          "cue": "electricidad"
+        },
+        {
+          "icono": "bloque",
+          "label": "Una arma el bloque",
+          "cue": "bloque"
+        }
+      ],
+      "vo": "Miles de máquinas compiten gastando electricidad, y la que acierta arma el próximo bloque."
+    },
+    {
+      "kind": "concepto",
+      "badge": "PARA QUÉ",
+      "head": [
+        "Hace cara",
+        "la trampa"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Atacar cuesta mucho",
+          "cue": "caro"
+        },
+        {
+          "text": "Eso da seguridad",
+          "cue": "seguridad"
+        }
+      ],
+      "vo": "Ese gasto vuelve muy caro reescribir la historia. Por eso se dice que aporta seguridad."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "miradas"
+      ],
+      "a": {
+        "titulo": "Críticos",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "No se justifica",
+            "cue": "justifica"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Defensores",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Es la seguridad",
+            "cue": "seguridad"
+          }
+        ]
+      },
+      "vo": "Los críticos dicen que su uso no justifica el gasto. Los defensores, que ese gasto es la seguridad."
+    },
+    {
+      "kind": "concepto",
+      "badge": "OTRO DATO",
+      "head": [
+        "Energía que",
+        "sobra"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Lugares remotos",
+          "cue": "remotos"
+        },
+        {
+          "text": "No siempre es así",
+          "cue": "siempre"
+        }
+      ],
+      "vo": "Muchos mineros buscan energía sobrante en lugares remotos, aunque no siempre ocurre así."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA PENSARLO",
+      "head": [
+        "Tres",
+        "preguntas"
+      ],
+      "items": [
+        {
+          "text": "¿De dónde sale la energía?",
+          "cue": "dónde"
+        },
+        {
+          "text": "¿Qué se obtiene?",
+          "cue": "obtiene"
+        },
+        {
+          "text": "¿Quién paga el costo?",
+          "cue": "costo"
+        }
+      ],
+      "vo": "Para opinar, preguntate de dónde sale la energía, qué se obtiene a cambio y quién paga el costo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "El gasto da seguridad",
+        "El debate es real",
+        "Hay dos miradas"
+      ],
+      "proximo": "Bitcoin: la historia completa y cómo funciona (video completo)",
+      "vo": "Las dos partes tienen algo de cierto. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

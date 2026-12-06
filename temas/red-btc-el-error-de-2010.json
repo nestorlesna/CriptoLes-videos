@@ -1,0 +1,169 @@
+{
+  "slug": "red-btc-el-error-de-2010",
+  "titulo": "El día que aparecieron 184 mil millones de bitcoins",
+  "nivel": "Redes",
+  "descripcion": "Una falla en el código creó monedas de la nada. En horas la comunidad corrigió el programa y la cadena volvió atrás.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: bitcoins.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "184 mil millones de bitcoins de la nada 🐞 El error de 2010 | Cripto desde cero",
+    "descripcion": "🐞 EL DÍA QUE APARECIERON 184 MIL MILLONES DE BITCOINS\n\nEl máximo es de 21 millones. Un día de 2010, una falla creó miles de veces esa cantidad.\n\n📚 EN ESTE VIDEO\n1️⃣ El límite de 21 millones\n2️⃣ La falla del 15 de agosto de 2010\n3️⃣ La corrección\n4️⃣ Quién hace cumplir las reglas\n\n💡 LA IDEA CLAVE\nLas reglas están escritas en un programa, pero valen porque la gente que corre nodos elige hacerlas cumplir.\n\n📖 GLOSARIO\n• Nodo: una computadora que guarda la cadena y controla las reglas.\n• Falla de desborde: un número tan grande que el programa lo calcula mal.\n\n⚠️ OJO CON\nNingún programa está libre de errores. Desconfiá de quien te diga que algo es imposible de romper.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #Blockchain #Historia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "error de bitcoin 2010",
+      "184 mil millones de bitcoins",
+      "bug de bitcoin",
+      "21 millones",
+      "historia de bitcoin",
+      "nodos",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Monedas de",
+        "la nada"
+      ],
+      "sub": "Agosto de 2010",
+      "icono": "alerta",
+      "orbita": [
+        "bitcoin",
+        "moneda",
+        "computadora",
+        "lupa"
+      ],
+      "vo": "Nunca iba a haber más de 21 millones de bitcoins. Pero un día aparecieron más de 184 mil millones."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA REGLA",
+      "head": [
+        "Un máximo",
+        "fijo"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "21 millones en total",
+          "cue": "21 millones"
+        },
+        {
+          "text": "Está escrito en el programa",
+          "cue": "programa"
+        }
+      ],
+      "vo": "La regla es clara: como máximo, 21 millones. Está escrita en el programa que usan miles de computadoras."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "15 de agosto",
+        "de 2010"
+      ],
+      "titulo": "Una falla en el código",
+      "items": [
+        {
+          "text": "Un número demasiado grande",
+          "cue": "grande"
+        },
+        {
+          "text": "La cuenta salió mal",
+          "cue": "mal"
+        }
+      ],
+      "consejo": "El programa **dejó pasar** lo imposible.",
+      "vo": "El 15 de agosto de 2010, alguien usó un número tan grande que la cuenta salió mal y el programa lo dejó pasar."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "corrección"
+      ],
+      "nodos": [
+        {
+          "icono": "lupa",
+          "label": "Alguien lo ve",
+          "cue": "vieron"
+        },
+        {
+          "icono": "computadora",
+          "label": "Programa corregido",
+          "cue": "versión"
+        },
+        {
+          "icono": "cadena",
+          "label": "La cadena vuelve atrás",
+          "cue": "atrás"
+        }
+      ],
+      "vo": "Lo vieron enseguida. En pocas horas salió una versión corregida y la cadena volvió atrás, sin esas monedas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA CLAVE",
+      "head": [
+        "¿Quién cuida",
+        "las reglas?"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "La gente actualizó sus nodos",
+          "cue": "nodos"
+        },
+        {
+          "text": "Eligió la cadena corregida",
+          "cue": "corregida"
+        }
+      ],
+      "vo": "Funcionó porque la gente actualizó sus nodos, las computadoras que controlan, y eligió la cadena corregida."
+    },
+    {
+      "kind": "claves",
+      "badge": "LO QUE DEJÓ",
+      "head": [
+        "Tres",
+        "lecciones"
+      ],
+      "items": [
+        {
+          "text": "El software **puede fallar**",
+          "cue": "fallar"
+        },
+        {
+          "text": "Importa **reaccionar rápido**",
+          "cue": "rápido"
+        },
+        {
+          "text": "Las reglas las **sostiene la gente**",
+          "cue": "gente"
+        }
+      ],
+      "vo": "Lecciones: el software puede fallar, importa reaccionar rápido y las condiciones las sostiene la gente."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Hubo un error grave",
+        "Se corrigió en horas",
+        "Los nodos eligieron"
+      ],
+      "proximo": "Bitcoin: la historia completa y cómo funciona (video completo)",
+      "vo": "Fue una falla muy seria, y se arregló entre todos. La historia completa está en el video largo de Bitcoin."
+    }
+  ]
+}

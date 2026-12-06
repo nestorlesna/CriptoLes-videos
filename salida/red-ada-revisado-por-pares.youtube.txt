@@ -1,0 +1,36 @@
+TÍTULO
+Una blockchain revisada por pares: por qué Cardano va despacio | Cripto desde cero
+
+DESCRIPCIÓN
+UNA BLOCKCHAIN REVISADA POR PARES
+
+Cardano publica el paper, lo revisa la comunidad científica y recién después escribe el código: el costo y la ventaja de ir despacio.
+
+EN ESTE VIDEO
+1. Qué es la revisión por pares
+2. El método de Cardano
+3. El precio de la paciencia
+
+LA IDEA CLAVE
+Primero el paper, después el código.
+
+GLOSARIO
+- Revisión por pares: otros expertos leen el diseño antes de programarlo.
+- Paper: el documento técnico que describe el protocolo.
+
+OJO CON
+El rigor da estabilidad, pero también retrasa los lanzamientos.
+
+SERIE LAS GRANDES REDES · Video completo: Cardano: despacio y con papers (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Cardano #ADA #RevisiónPorPares #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+cardano revisado por pares, cardano papers, investigación cardano, ouroboros, charles hoskinson, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,652 @@
+{
+  "slug": "ton",
+  "titulo": "TON: la red dentro del chat",
+  "red": "TON",
+  "color": "#0098EA",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Cardano",
+  "miniatura": {
+    "ticker": "TON",
+    "titulo": [
+      "TON",
+      "**la red**",
+      "**dentro del chat**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "TON explicado: la blockchain dentro de Telegram | Cripto desde cero",
+    "descripcion": "TON — La red que Telegram creó, abandonó y volvió a abrazar: la venta de 1.700 millones, la pelea con la SEC, el rescate de la comunidad, los juegos de 2024, la exclusividad de las mini apps y el cambio de 2026.\n\nNovena entrega de la serie sobre las grandes redes. Con ejemplos claros: los hermanos Durov, el Gram, la minería inicial, las cadenas que se dividen, los mensajes asíncronos, Notcoin, Hamster Kombat, USDT y el regreso de Telegram.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• TON: la red pública que nació como Telegram Open Network.\n• Gram: el nombre que tomó la moneda nativa en junio de 2026.\n• Jetton: un token fungible emitido en TON, parecido a un ERC-20.\n• Mini app: una aplicación que funciona dentro de Telegram.\n• Shardchain: una parte de la red que se divide cuando hay mucha carga.\n\nOJO CON\nTON depende en gran medida de Telegram. Esa cercanía le da una distribución enorme y también un punto único de falla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#TON #Telegram #Gram #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "ton",
+      "toncoin",
+      "qué es ton",
+      "ton explicado",
+      "telegram blockchain",
+      "gram",
+      "ton foundation",
+      "notcoin",
+      "hamster kombat",
+      "mini apps telegram",
+      "criptomonedas en español",
+      "cripto desde cero"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 9",
+        "titulo": [
+          "TON",
+          "**la red dentro**",
+          "**del chat**"
+        ],
+        "sub": "La blockchain que Telegram abandonó y recuperó",
+        "ticker": "TON",
+        "vo": "Hay blockchains que nacen en un foro y blockchains que nacen dentro de una aplicación de mensajería. TON es de las segundas. En 2018, los hermanos Durov recaudaron mil setecientos millones de dólares para crear la red de Telegram. Un año después, el regulador de Estados Unidos la frenó. En 2020, Telegram abandonó el proyecto. Parecía el final. Pero un grupo de desarrolladores recogió el código, lo mantuvo vivo y lo devolvió a la aplicación que lo había dejado. En 2024, los juegos de tocar la pantalla trajeron a millones de personas. En 2025, Telegram declaró a TON la única red de sus mini apps. Y en 2026, la empresa pasó a ser el mayor validador y la moneda cambió de nombre. Es una historia de abandono, rescate y regreso. Hoy vamos a entender cómo funciona, por qué depende tanto de Telegram y qué estás confiando cuando la usás. Como siempre, sin precios y sin recomendaciones. La idea es que entiendas por qué una red creada por una empresa de mensajería terminó dependiendo de esa misma empresa, y qué precio paga por eso. Esa tensión entre alcance y control es el hilo de toda la historia."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Por qué Telegram abandonó TON?",
+              "cue": "por qué Telegram abandonó TON"
+            },
+            {
+              "text": "¿Quién la mantuvo viva?",
+              "cue": "quién la mantuvo viva"
+            },
+            {
+              "text": "¿Qué pasó con los juegos de 2024?",
+              "cue": "qué pasó con los juegos"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. La primera: por qué Telegram abandonó TON en 2020. La segunda: quién la mantuvo viva cuando parecía muerta. Y la tercera: qué pasó con los juegos de 2024 que consistían en tocar la pantalla para ganar. Si entendés esas tres cosas, entendés la red y entendés por qué su historia se parece tanto a la de su creador."
+        }
+      ]
+    },
+    {
+      "titulo": "El proyecto de Telegram",
+      "sub": "Dos hermanos, una venta y un regulador",
+      "icono": "edificio",
+      "vo": "Capítulo dos. La historia empieza con dos hermanos y una aplicación de mensajería.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De la idea al abandono",
+          "eventos": [
+            {
+              "fecha": "2018",
+              "titulo": "Venta privada",
+              "detalle": "1.700 M USD en Gram",
+              "cue": "En 2018"
+            },
+            {
+              "fecha": "oct 2019",
+              "titulo": "Demanda",
+              "detalle": "La SEC frena la entrega",
+              "cue": "En octubre de 2019"
+            },
+            {
+              "fecha": "mar 2020",
+              "titulo": "Freno judicial",
+              "detalle": "La corte confirma",
+              "cue": "En marzo de 2020"
+            },
+            {
+              "fecha": "may 2020",
+              "titulo": "Abandono",
+              "detalle": "Telegram se retira",
+              "cue": "en mayo de 2020"
+            }
+          ],
+          "vo": "En 2018, Pavel y Nikolai Durov vendieron el token Gram en una venta privada que recaudó mil setecientos millones de dólares. Fue una de las mayores recaudaciones de la historia de las criptomonedas. En octubre de 2019, la SEC frenó la entrega de tokens y el proyecto entró en el terreno legal. En marzo de 2020, un juez confirmó el freno. Y en mayo de 2020, Telegram abandonó el proyecto. Devolvió más de mil doscientos millones a los inversores y pagó una multa de dieciocho millones y medio. No fue una salida elegante: fue una retirada. La red quedó sin su creador, pero el código siguió abierto. Ese detalle es clave: el código quedó bajo licencia abierta y cualquiera podía continuarlo. La pregunta era si alguien iba a hacerlo. Durante meses, la red pareció un proyecto abandonado más. No había una empresa que pagara el desarrollo, no había un equipo oficial y no había una hoja de ruta clara. Lo que sí había era código, documentación y una comunidad chica dispuesta a intentarlo."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que quedó",
+          "items": [
+            {
+              "text": "Telegram abandonó la red",
+              "cue": "Telegram abandonó el proyecto"
+            },
+            {
+              "text": "Devolvió 1.200 M a inversores",
+              "cue": "mil doscientos millones"
+            },
+            {
+              "text": "Multa de 18,5 M",
+              "cue": "dieciocho millones y medio"
+            }
+          ],
+          "consejo": "Una red puede sobrevivir a su creador.",
+          "vo": "Telegram abandonó el proyecto, pero el código quedó abierto. Devolvió más de mil doscientos millones a los inversores y pagó una multa de dieciocho millones y medio. Una red puede sobrevivir a su creador. Eso es exactamente lo que pasó acá: la red perdió a su empresa fundadora y ganó una comunidad que la siguió. El costo fue alto, pero no fue el final. Para Telegram, el golpe fue doble: perdió el proyecto y tuvo que devolver dinero. Para la red, el golpe fue distinto: perdió a su creador, pero ganó independencia. Esa independencia no fue gratuita: durante un tiempo no hubo nadie que garantizara el desarrollo."
+        }
+      ]
+    },
+    {
+      "titulo": "La comunidad lo rescata",
+      "sub": "El código sigue sin Telegram",
+      "icono": "grupo",
+      "vo": "Capítulo tres. Cuando Telegram se fue, un grupo de desarrolladores recogió el código y siguió.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "El rescate",
+          "eventos": [
+            {
+              "fecha": "may 2020",
+              "titulo": "NewTON",
+              "detalle": "Dos desarrolladores",
+              "cue": "En mayo de 2020"
+            },
+            {
+              "fecha": "mar 2021",
+              "titulo": "El dominio",
+              "detalle": "ton.org pasa a la comunidad",
+              "cue": "En marzo de 2021"
+            },
+            {
+              "fecha": "2021",
+              "titulo": "Nuevo nombre",
+              "detalle": "The Open Network",
+              "cue": "En 2021"
+            },
+            {
+              "fecha": "2022",
+              "titulo": "Prueba de participación",
+              "detalle": "Termina la minería inicial",
+              "cue": "en 2022"
+            }
+          ],
+          "vo": "En mayo de 2020, dos desarrolladores conocidos como Anatoliy Makosov y EmelyanenkoK lanzaron Newton, una comunidad para continuar el proyecto. En marzo de 2021, Telegram les transfirió el dominio ton.org y el repositorio. En 2021, el proyecto adoptó el nombre The Open Network. Y en 2022 terminó la minería inicial y la red pasó a prueba de participación. La comunidad no solo copió el código: lo mantuvo vivo, lo documentó y lo abrió a nuevos validadores. Sin esa decisión, hoy TON no existiría. El rescate no fue un acto heroico de una sola persona: fue un trabajo lento de documentación, pruebas y coordinación. La comunidad tuvo que decidir cómo repartir las monedas, cómo elegir validadores y cómo pagar el desarrollo sin una empresa detrás. Muchas de esas decisiones siguen marcando la red hoy."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Dos etapas",
+          "cols": [
+            {
+              "titulo": "Telegram (2018-2020)",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Venta privada de 1.700 M",
+                  "cue": "mil setecientos millones"
+                },
+                {
+                  "text": "El token se llamaba Gram",
+                  "cue": "Gram"
+                },
+                {
+                  "text": "Pelea con la SEC",
+                  "cue": "la SEC"
+                },
+                {
+                  "text": "Terminó en abandono",
+                  "cue": "abandono"
+                }
+              ]
+            },
+            {
+              "titulo": "Comunidad (2020-hoy)",
+              "icono": "grupo",
+              "items": [
+                {
+                  "text": "Código abierto",
+                  "cue": "código abierto"
+                },
+                {
+                  "text": "Minería inicial para repartir",
+                  "cue": "minería inicial"
+                },
+                {
+                  "text": "Una fundación que coordina",
+                  "cue": "fundación"
+                },
+                {
+                  "text": "Telegram vuelve en 2026",
+                  "cue": "2026"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparemos dos etapas. La de Telegram: una venta privada de mil setecientos millones, el token Gram y una pelea con la SEC que terminó en abandono. La de la comunidad: código abierto, una minería inicial para repartir monedas y una fundación que coordina. La red cambió de dueño sin cambiar de código. Y en 2026, Telegram volvió, pero ya no como dueña: como el mayor validador y la fuerza detrás del proyecto. Esa vuelta cambió el equilibrio: la comunidad había mantenido la red viva, pero la empresa que la había abandonado volvió a tener un papel central. No fue un regreso cualquiera: fue una vuelta al control, esta vez sin ser dueña formal."
+        }
+      ]
+    },
+    {
+      "titulo": "El regreso a Telegram",
+      "sub": "La billetera, las mini apps y la exclusividad",
+      "icono": "celular",
+      "vo": "Capítulo cuatro. La red volvió a la aplicación que la había abandonado, pero esta vez por la puerta de las mini apps.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "El regreso",
+          "eventos": [
+            {
+              "fecha": "2023",
+              "titulo": "Billetera",
+              "detalle": "Wallet dentro de Telegram",
+              "cue": "En 2023"
+            },
+            {
+              "fecha": "abr 2024",
+              "titulo": "USDT",
+              "detalle": "El dólar digital llega a TON",
+              "cue": "En abril de 2024"
+            },
+            {
+              "fecha": "ene 2025",
+              "titulo": "Exclusividad",
+              "detalle": "TON, única red de las mini apps",
+              "cue": "En enero de 2025"
+            },
+            {
+              "fecha": "may 2026",
+              "titulo": "Telegram toma el control",
+              "detalle": "Mayor validador",
+              "cue": "en mayo de 2026"
+            }
+          ],
+          "vo": "En 2023, la billetera de Telegram se integró en la app y TON Space llegó a millones de usuarios. En abril de 2024, USDT desembarcó en TON. En enero de 2025, Telegram declaró a TON la única red para las mini apps con cripto. Y en mayo de 2026, Telegram pasó a ser el mayor validador y la fuerza detrás de la red. El regreso fue completo. La red que había quedado huérfana volvió a estar dentro de la aplicación, pero esta vez con la comunidad y la empresa compartiendo el control. La exclusividad fue el paso más fuerte: las mini apps con cripto tuvieron que migrar a TON o perder la funcionalidad. Para los usuarios, todo quedó más simple; para los competidores, la puerta se cerró. Esa decisión explica gran parte del crecimiento de 2025 y también gran parte de las críticas."
+        },
+        {
+          "kind": "flujo",
+          "head": "De la app a la cadena",
+          "nodos": [
+            {
+              "icono": "celular",
+              "label": "Mini app",
+              "detalle": "Una app dentro del chat",
+              "cue": "mini app"
+            },
+            {
+              "icono": "billetera",
+              "label": "Billetera",
+              "detalle": "TON Connect",
+              "cue": "billetera"
+            },
+            {
+              "icono": "llave",
+              "label": "Firma",
+              "detalle": "El usuario aprueba",
+              "cue": "firmás"
+            },
+            {
+              "icono": "check",
+              "label": "Transacción",
+              "detalle": "Se liquida en TON",
+              "cue": "transacción"
+            }
+          ],
+          "vo": "Mirá el recorrido. Abrís una mini app dentro del chat. La app se conecta a tu billetera con TON Connect. Vos firmás la operación. Y la transacción se liquida en la red. Todo sin salir de Telegram y sin instalar otra aplicación. Esa es la ventaja central: la cadena queda detrás de una interfaz que ya usás. Para el usuario, la experiencia se parece más a mandar un mensaje que a operar una billetera. Y eso, para adoptar cripto, vale mucho. El costo de esa simplicidad es que el usuario depende de la app para casi todo: crear la billetera, firmar, pagar y recuperar el acceso. Si Telegram cambia las reglas, el recorrido cambia con ella."
+        }
+      ]
+    },
+    {
+      "titulo": "El fenómeno de tocar para ganar",
+      "sub": "Millones de jugadores y una resaca",
+      "icono": "manzana",
+      "vo": "Capítulo cinco. En 2024, millones de personas entraron a TON por un juego que consistía en tocar la pantalla.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "El fenómeno en números",
+          "datos": [
+            {
+              "valor": "40 M",
+              "etiqueta": "jugadores de Notcoin",
+              "cue": "cuarenta millones"
+            },
+            {
+              "valor": "300 M",
+              "etiqueta": "jugadores de Hamster Kombat",
+              "cue": "trescientos millones"
+            },
+            {
+              "valor": "131 M",
+              "etiqueta": "recibieron tokens",
+              "cue": "ciento treinta y un millones"
+            }
+          ],
+          "vo": "Notcoin arrancó el 1 de enero de 2024 y llegó a cuarenta millones de jugadores. Hamster Kombat dijo haber tenido trescientos millones. Pero solo ciento treinta y un millones calificaron para el reparto. Y la retención cayó a entre cinco y veinte por ciento. El número grande no era el negocio: era el anzuelo. Los juegos funcionaron para atraer gente, pero no para construir una base de usuarios que se quedara. El patrón se repitió en varios juegos: primero el crecimiento explosivo, después el reparto, después la caída. No fue un fracaso de una app: fue un modelo. La red ganó millones de billeteras nuevas, pero muchas quedaron vacías después del reclamo."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Qué quedó",
+          "items": [
+            {
+              "text": "Muchos jugadores se fueron",
+              "cue": "se fueron"
+            },
+            {
+              "text": "Los premios decepcionaron",
+              "cue": "decepcionaron"
+            },
+            {
+              "text": "La actividad de la red cayó",
+              "cue": "la actividad de la red cayó"
+            }
+          ],
+          "consejo": "Tocar no es lo mismo que usar.",
+          "vo": "¿Qué quedó? Muchos jugadores se fueron después del reparto. Los premios decepcionaron a buena parte de la comunidad. Y la actividad de la red cayó fuerte. Tocar no es lo mismo que usar. Los juegos trajeron gente, pero no necesariamente la retuvieron. La red aprendió que la distribución masiva sirve para empezar, no para sostener. La pregunta que quedó abierta fue qué pasa cuando el anzuelo desaparece. La respuesta llegó rápido: la actividad cayó y los tokens de los juegos perdieron casi todo su valor. Quedó una lección incómoda: atraer usuarios con recompensas es fácil; construir hábitos es difícil. TON sigue buscando esa segunda parte."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Cadenas, mensajes y billeteras",
+      "icono": "bloque",
+      "vo": "Capítulo seis. Cómo funciona por dentro: una red de cadenas, mensajes y billeteras que son contratos.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Una red de cadenas",
+          "capas": [
+            {
+              "titulo": "Masterchain",
+              "detalle": "Configuración y validadores",
+              "icono": "escudo",
+              "color": "var(--surface)",
+              "cue": "masterchain"
+            },
+            {
+              "titulo": "Basechain",
+              "detalle": "Donde vive la mayoría",
+              "icono": "bloque",
+              "color": "var(--surface)",
+              "cue": "basechain"
+            },
+            {
+              "titulo": "Shardchains",
+              "detalle": "Se dividen según la carga",
+              "icono": "bloques",
+              "color": "var(--surface)",
+              "cue": "shardchains"
+            }
+          ],
+          "vo": "TON no es una sola cadena: es un árbol. Arriba está la masterchain, que guarda la configuración y el conjunto de validadores. Abajo está la basechain, donde vive la mayoría de las cuentas. Y esa basechain se divide en shardchains cuando la carga sube, y se vuelve a unir cuando baja. Eso se llama fragmentación dinámica. En teoría permite crecer sin un techo fijo; en la práctica, la red todavía tiene límites y los administra con cuidado. En 2026, la red llegó a operar con varios shards y después los limitó a cuatro tras un incidente de rendimiento. La arquitectura promete escala, pero la operación real todavía está aprendiendo cuánto puede sostener."
+        },
+        {
+          "kind": "flujo",
+          "head": "Mensajes, no llamadas",
+          "nodos": [
+            {
+              "icono": "codigo",
+              "label": "Contrato A",
+              "detalle": "Envía un mensaje",
+              "cue": "contrato A"
+            },
+            {
+              "icono": "mensaje",
+              "label": "Mensaje",
+              "detalle": "Viaja asíncrono",
+              "cue": "mensaje"
+            },
+            {
+              "icono": "bloque",
+              "label": "Contrato B",
+              "detalle": "Lo procesa después",
+              "cue": "contrato B"
+            },
+            {
+              "icono": "intercambio",
+              "label": "Respuesta",
+              "detalle": "Puede volver o no",
+              "cue": "respuesta"
+            }
+          ],
+          "vo": "Los contratos no se llaman directamente: se mandan mensajes. El contrato A envía un mensaje. El mensaje viaja de forma asíncrona. El contrato B lo procesa cuando puede. Y si hace falta, manda una respuesta. Ese modelo es potente, pero también incómodo: no hay una respuesta inmediata garantizada. Si algo falla, el contrato tiene que manejar el rebote. Es una forma distinta de programar, más parecida a mandar cartas que a hacer llamadas telefónicas. Esa asincronía también explica los rebotes: si un contrato no puede procesar el mensaje, devuelve lo que pueda y avisa. El programador tiene que anticipar esos casos. No es un detalle menor: cambia la forma de diseñar aplicaciones."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Ethereum vs TON",
+          "cols": [
+            {
+              "titulo": "Ethereum",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Cuentas y contratos",
+                  "cue": "cuentas"
+                },
+                {
+                  "text": "Llamadas síncronas",
+                  "cue": "síncrona"
+                },
+                {
+                  "text": "La billetera es una cuenta",
+                  "cue": "billetera es una cuenta"
+                }
+              ]
+            },
+            {
+              "titulo": "TON",
+              "icono": "bloque",
+              "items": [
+                {
+                  "text": "Mensajes asíncronos",
+                  "cue": "mensajes"
+                },
+                {
+                  "text": "Contratos con estado propio",
+                  "cue": "estado propio"
+                },
+                {
+                  "text": "La billetera también es un contrato",
+                  "cue": "también es un contrato"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparado con Ethereum, el modelo cambia. En Ethereum, las cuentas llaman contratos de forma síncrona: una transacción puede leer y escribir varios contratos en el mismo paso. La billetera es una cuenta y los contratos viven aparte. En TON, los contratos se mandan mensajes asíncronos, cada uno tiene estado propio y la billetera también es un contrato. Eso permite cosas que en Ethereum no son naturales, pero obliga a pensar distinto. Ninguno de los dos modelos es mejor en abstracto: son decisiones. Ethereum prioriza composición y previsibilidad; TON prioriza paralelismo y mensajes. Cada uno paga un costo distinto."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras técnicas",
+          "terminos": [
+            {
+              "termino": "TVM",
+              "definicion": "La máquina virtual de TON",
+              "cue": "TVM"
+            },
+            {
+              "termino": "Tolk",
+              "definicion": "El lenguaje recomendado desde 2025",
+              "cue": "Tolk"
+            },
+            {
+              "termino": "Jetton",
+              "definicion": "Un token fungible de TON",
+              "cue": "jetton"
+            }
+          ],
+          "vo": "Tres palabras técnicas. TVM es la máquina virtual de TON, donde corren los contratos. Tolk es el lenguaje recomendado desde 2025; antes se usaban FunC y Tact. Y un jetton es un token fungible de TON, parecido a un ERC-20 pero con otro diseño: cada jetton tiene su propio contrato y cada tenedor tiene una billetera de jetton. No es lo mismo que la moneda nativa. Y hay una cuarta palabra que conviene retener: mini app. No es un contrato ni una cadena: es una aplicación que vive dentro de Telegram."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo siete. Qué monedas conviven en la red, además de la moneda nativa.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "TON",
+              "color": "#0098EA",
+              "nombre": "TON / Gram",
+              "rol": "La moneda nativa; desde junio de 2026 se llama Gram",
+              "cue": "Gram"
+            },
+            {
+              "ticker": "USDT",
+              "color": "#26A17B",
+              "nombre": "USDT",
+              "rol": "El dólar digital más usado, llegó en abril de 2024",
+              "cue": "abril de 2024"
+            },
+            {
+              "ticker": "NOT",
+              "color": "#000000",
+              "nombre": "Notcoin",
+              "rol": "El juego que trajo a millones de usuarios",
+              "cue": "Notcoin"
+            },
+            {
+              "ticker": "Otras",
+              "color": "#1F8A70",
+              "nombre": "Jettons y estables",
+              "rol": "Tokens de mini apps y dólares digitales del ecosistema",
+              "cue": "jettons"
+            }
+          ],
+          "vo": "La moneda nativa es TON, que desde junio de 2026 se llama Gram. USDT llegó en abril de 2024 y se volvió el dólar digital más usado de la red. Notcoin fue el token del juego que trajo a millones de usuarios. Y alrededor hay jettons, las estables y los tokens de las mini apps. Cada uno tiene su propio contrato y su propio emisor. La red no obliga a usar una sola moneda: convive con todas, pero la nativa es la que paga las comisiones y asegura la red. Esa convivencia es parte del diseño: TON no compite con las estables, las aloja. Para el usuario, la diferencia práctica está en el emisor y en el respaldo. Para la red, cada stablecoin suma liquidez y uso."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo ocho. Lo bueno, lo malo y para quién tiene sentido.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Mil millones de usuarios potenciales",
+                  "cue": "mil millones"
+                },
+                {
+                  "text": "Comisiones casi cero",
+                  "cue": "casi cero"
+                },
+                {
+                  "text": "Billetera dentro del chat",
+                  "cue": "billetera dentro del chat"
+                },
+                {
+                  "text": "Ecosistema de mini apps",
+                  "cue": "mini apps"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "Dependencia de Telegram",
+                  "cue": "dependencia de Telegram"
+                },
+                {
+                  "text": "Distribución concentrada",
+                  "cue": "distribución concentrada"
+                },
+                {
+                  "text": "Pocos validadores",
+                  "cue": "pocos validadores"
+                },
+                {
+                  "text": "Historial de cortes",
+                  "cue": "cortes"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: acceso a mil millones de usuarios potenciales, comisiones casi cero, una billetera dentro del chat y un ecosistema de mini apps. En contra: dependencia de Telegram, una distribución concentrada, pocos validadores y un historial de cortes. Ninguna de las dos listas es completa sin la otra. La misma empresa que te da distribución es la que puede cambiar las reglas. Y la misma concentración que hace rápida la red es la que despierta dudas. La lista no es neutral: si tu prioridad es llegar a gente, las ventajas pesan más; si tu prioridad es no depender de nadie, las desventajas pesan más. No hay una respuesta única."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Elegirla si…",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Querés llegar a usuarios de Telegram",
+                  "cue": "usuarios de Telegram"
+                },
+                {
+                  "text": "Necesitás pagos chicos",
+                  "cue": "pagos chicos"
+                },
+                {
+                  "text": "Te sirve una app dentro del chat",
+                  "cue": "app dentro del chat"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensarlo si…",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "No querés depender de una empresa",
+                  "cue": "depender de una empresa"
+                },
+                {
+                  "text": "Necesitás máxima descentralización",
+                  "cue": "máxima descentralización"
+                },
+                {
+                  "text": "Buscás contratos complejos",
+                  "cue": "contratos complejos"
+                }
+              ]
+            }
+          ],
+          "vo": "Elegila si querés llegar a usuarios de Telegram, si necesitás pagos chicos o si te sirve una app dentro del chat. Pensalo si no querés depender de una empresa, si necesitás máxima descentralización o si buscás contratos complejos. Para distribución masiva es única; para independencia total, no. Esa es la tensión central de TON: la red que te acerca a la gente es la misma que te ata a una plataforma. Por eso TON no es una red para todo el mundo: es una red para quien quiere estar donde está la gente. Si ese es tu caso, la dependencia es el precio. Si no, hay otras opciones."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo nueve. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cuatro ideas",
+          "resumen": [
+            {
+              "text": "TON nació en Telegram y fue abandonada en 2020",
+              "cue": "nació en Telegram"
+            },
+            {
+              "text": "La comunidad la mantuvo viva",
+              "cue": "comunidad la mantuvo viva"
+            },
+            {
+              "text": "Los juegos de 2024 trajeron millones, pero no retuvieron",
+              "cue": "no los retuvieron"
+            },
+            {
+              "text": "En 2026 Telegram volvió y la moneda pasó a llamarse Gram",
+              "cue": "Gram"
+            }
+          ],
+          "proximoCue": "vamos a ver Cardano",
+          "vo": "Recapitulando: TON nació en Telegram, fue abandonada en 2020 y la comunidad la mantuvo viva. En 2024 los juegos de tocar trajeron millones, pero no los retuvieron. Y en 2026 Telegram volvió como mayor validador y la moneda pasó a llamarse Gram. En el próximo video vamos a ver Cardano, la red que va despacio a propósito y publica papers antes de programar. Nos vemos ahí. Si te sirvió, compartilo con alguien que todavía cree que TON es solo un juego de Telegram. Entender la diferencia entre la red y la app es el primer paso."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "slug": "red-btc-un-pedacito",
+  "titulo": "No hace falta un bitcoin entero",
+  "nivel": "Redes",
+  "descripcion": "Un bitcoin se divide en cien millones de partes. La más chica se llama satoshi.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: satoshi.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Hay que comprar 1 bitcoin entero? 🔬 Qué es un satoshi | Cripto desde cero",
+    "descripcion": "🔬 NO HACE FALTA UN BITCOIN ENTERO\n\nMucha gente cree que Bitcoin se compra de a uno. No es así.\n\n📚 EN ESTE VIDEO\n1️⃣ El mito del entero\n2️⃣ Cien millones de partes\n3️⃣ El satoshi\n4️⃣ La trampa de lo barato\n\n💡 LA IDEA CLAVE\nEs como un peso y sus centavos, pero con ocho decimales.\n\n📖 GLOSARIO\n• Satoshi: la parte más chica de un bitcoin.\n• Decimal: cada cifra después de la coma.\n\n⚠️ OJO CON\nQue una moneda cueste poco por unidad no significa que esté barata.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #Satoshi #Principiantes #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "qué es un satoshi",
+      "fracciones de bitcoin",
+      "comprar bitcoin",
+      "satoshis",
+      "bitcoin para principiantes",
+      "ocho decimales",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Uno",
+        "entero?"
+      ],
+      "sub": "El mito más común",
+      "icono": "pregunta",
+      "orbita": [
+        "bitcoin",
+        "moneda",
+        "billete",
+        "alcancia"
+      ],
+      "vo": "¿Pensás que para tener Bitcoin hace falta uno entero? No es así, y te lo muestro en un minuto."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como el peso",
+        "y centavos"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "billete",
+        "label": "Un peso"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "bitcoin",
+        "label": "Un bitcoin",
+        "cue": "bitcoin"
+      },
+      "nota": "El peso tiene dos decimales. Bitcoin tiene **ocho**.",
+      "vo": "Es como un peso y sus centavos, solo que un bitcoin se puede dividir muchísimo más."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA CUENTA",
+      "head": [
+        "Cien",
+        "millones"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "1 bitcoin",
+          "cue": "bitcoin"
+        },
+        {
+          "text": "100.000.000 de partes",
+          "cue": "partes"
+        }
+      ],
+      "vo": "Un solo bitcoin se divide en cien millones de partes, o sea, hasta ocho cifras después de la coma."
+    },
+    {
+      "kind": "concepto",
+      "badge": "SU NOMBRE",
+      "head": [
+        "El",
+        "satoshi"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "La parte más chica",
+          "cue": "chica"
+        },
+        {
+          "text": "Honra al creador",
+          "cue": "creador"
+        }
+      ],
+      "vo": "La parte más chica se llama satoshi, en homenaje a su creador. Podés tener unos pocos."
+    },
+    {
+      "kind": "claves",
+      "badge": "EN LA PRÁCTICA",
+      "head": [
+        "Tené en",
+        "cuenta"
+      ],
+      "items": [
+        {
+          "text": "Podés tener **una fracción**",
+          "cue": "fracción"
+        },
+        {
+          "text": "Cada envío paga **comisión**",
+          "cue": "comisión"
+        },
+        {
+          "text": "Montos muy chicos pueden **no convenir**",
+          "cue": "convenir"
+        }
+      ],
+      "vo": "Podés tener una fracción, pero cada envío paga comisión, y con montos muy chicos puede no convenir."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "La trampa de",
+        "lo barato"
+      ],
+      "titulo": "Mirar solo el precio por unidad",
+      "items": [
+        {
+          "text": "Una moneda de centavos",
+          "cue": "centavos"
+        },
+        {
+          "text": "Puede haber billones",
+          "cue": "billones"
+        }
+      ],
+      "consejo": "El precio por unidad **no dice nada** solo.",
+      "vo": "Una moneda que vale centavos no es barata por eso: puede existir en cantidades de billones."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Se puede fraccionar",
+        "Satoshi es la mínima",
+        "Ojo con lo barato"
+      ],
+      "proximo": "Bitcoin: la historia completa y cómo funciona (video completo)",
+      "vo": "Ya sabés qué es un satoshi. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "slug": "red-sol-memecoins",
+  "titulo": "La fiebre de las memecoins",
+  "nivel": "Redes",
+  "descripcion": "Qué son las memecoins, por qué explotaron en Solana y por qué la mayoría termina en cero. Una alerta, no una inversión.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Solana.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La fiebre de las memecoins en Solana: ruido, no inversión | Cripto desde cero",
+    "descripcion": "LA FIEBRE DE LAS MEMECOINS\n\nEn Solana se crean miles de memecoins por día. Algunas hicieron ruido. La mayoría terminó en cero.\n\nEN ESTE VIDEO\n1. El volumen de tokens nuevos\n2. Cómo nacen en segundos\n3. Atención no es valor\n4. Qué mirar antes de comprar\n\nLA IDEA CLAVE\nLas memecoins son ruido, no una inversión seria.\n\nGLOSARIO\n- Memecoin: moneda creada por un chiste o una moda, sin proyecto necesariamente.\n- Liquidez: facilidad para comprar y vender sin mover mucho el precio.\n\nOJO CON\nSi te prometen ganar fácil, desconfiá: es el terreno favorito de las estafas.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Solana #Memecoins #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "memecoins",
+      "solana memecoins",
+      "pump fun",
+      "tokens nuevos",
+      "estafas cripto",
+      "blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La fiebre",
+        "de las memecoins"
+      ],
+      "sub": "El ruido de Solana",
+      "icono": "alerta",
+      "orbita": [
+        "moneda",
+        "alerta",
+        "cohete",
+        "persona"
+      ],
+      "vo": "En Solana se crean miles de memecoins por día. Algunas hicieron ruido. La mayoría terminó en cero."
+    },
+    {
+      "kind": "claves",
+      "badge": "EL VOLUMEN",
+      "head": [
+        "El volumen"
+      ],
+      "items": [
+        {
+          "text": "455.000 tokens nuevos en un mes",
+          "cue": "cuatrocientas cincuenta mil"
+        },
+        {
+          "text": "~87 % de los nuevos en DEX",
+          "cue": "ochenta y siete"
+        }
+      ],
+      "vo": "En mayo de 2024 se crearon cuatrocientas cincuenta mil monedas en un mes. Casi el ochenta y siete por ciento en exchanges."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "nacen"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Cualquiera crea",
+          "cue": "cualquiera"
+        },
+        {
+          "icono": "cohete",
+          "label": "En segundos",
+          "cue": "en segundos"
+        },
+        {
+          "icono": "moneda",
+          "label": "Se compra y vende",
+          "cue": "se compra"
+        }
+      ],
+      "vo": "Cualquiera puede crear una en segundos, sin proyecto ni equipo. Después se compra y se vende por pura atención."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Ruido",
+        "y valor"
+      ],
+      "a": {
+        "titulo": "Lo visible",
+        "icono": "cohete",
+        "items": [
+          {
+            "text": "Mucho movimiento",
+            "cue": "mucho movimiento"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Lo real",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Poco proyecto",
+            "cue": "poco proyecto"
+          }
+        ]
+      },
+      "vo": "Hay mucho movimiento, pero poco proyecto detrás. Lo visible no siempre es lo valioso."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA CLAVE",
+      "head": [
+        "Atención",
+        "no es valor"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Se crean por miles",
+          "cue": "miles"
+        },
+        {
+          "text": "La mayoría vale cero",
+          "cue": "valiendo cero"
+        }
+      ],
+      "vo": "Atención no es valor. Se crean por miles y la mayoría termina valiendo cero."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "las promesas"
+      ],
+      "titulo": "Ganar fácil no existe",
+      "items": [
+        {
+          "text": "Promesas de dinero rápido",
+          "cue": "dinero rápido"
+        },
+        {
+          "text": "Riesgo de estafa",
+          "cue": "estafa"
+        }
+      ],
+      "consejo": "Si te prometen **ganar fácil**, desconfiá.",
+      "vo": "Si alguien te promete dinero rápido, desconfiá. Es el terreno favorito de las estafas."
+    },
+    {
+      "kind": "claves",
+      "badge": "QUÉ MIRAR ANTES",
+      "head": [
+        "Qué mirar",
+        "antes"
+      ],
+      "items": [
+        {
+          "text": "Quién lo creó",
+          "cue": "quién lo creó"
+        },
+        {
+          "text": "Para qué sirve",
+          "cue": "para qué sirve"
+        },
+        {
+          "text": "Si tiene liquidez",
+          "cue": "liquidez"
+        }
+      ],
+      "vo": "Antes de comprar, mirá quién lo creó, para qué sirve y si tiene liquidez real."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Miles por día",
+        "Poco proyecto",
+        "No es inversión seria"
+      ],
+      "proximo": "Solana: la apuesta por la velocidad (video completo)",
+      "vo": "Las memecoins son ruido, no una inversión seria. Mirá el video completo de Solana en el canal."
+    }
+  ]
+}

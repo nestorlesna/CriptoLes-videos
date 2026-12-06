@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.909,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Nunca iba a haber más de 21 millones de bitcoins, pero un día aparecieron más de 184 mil millones."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.747,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La regla es clara, como máximo, 21 millones. Está escrita en el programa que usan miles de computadoras."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.712,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El 15 de agosto de 2010, alguien usó un número tan grande que la cuenta salió mal y el programa lo dejó pasar."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.317,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Lo vieron enseguida. En pocas horas salió una versión corregida y la cadena volvió atrás, sin esas monedas."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.224,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Funcionó porque la gente actualizó sus nodos, las computadoras que controlan y eligió la cadena corregida."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.074,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "lecciones, el software puede fallar, importa reaccionar rápido y las condiciones las sostiene la gente."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.19,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Fue una falla muy seria y se arregló entre todos. La historia completa está en el video largo de Bitcoin."
+  }
+]

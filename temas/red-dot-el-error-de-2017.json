@@ -1,0 +1,202 @@
+{
+  "slug": "red-dot-el-error-de-2017",
+  "titulo": "El error que congeló medio millón de ETH",
+  "nivel": "Redes",
+  "descripcion": "Un error en una billetera multifirma congeló 513.000 ETH en 2017, incluida buena parte de la venta de Polkadot.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polkadot.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El error que congeló medio millón de ETH para siempre | Cripto desde cero",
+    "descripcion": "EL ERROR QUE CONGELÓ MEDIO MILLÓN DE ETH\n\nUn error en una billetera multifirma congeló 513.000 ETH en 2017, incluida buena parte de la venta de Polkadot.\n\nEN ESTE VIDEO\n1. La venta de 2017\n2. La billetera compartida\n3. Por qué no se pudo recuperar\n\nLA IDEA CLAVE\nNo fue un robo: fue un contrato que quedó atrapado en sí mismo.\n\nGLOSARIO\n- Multifirma: una billetera que necesita varias llaves para mover fondos.\n- Biblioteca compartida: código que usan muchas billeteras a la vez.\n\nOJO CON\nLa inmutabilidad también protege errores.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polkadot #Ethereum #Parity #ETH #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "error parity 2017",
+      "polkadot 2017",
+      "billetera multifirma",
+      "513000 eth",
+      "parity wallet",
+      "gavin wood",
+      "historia polkadot",
+      "criptomonedas en español",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "El error",
+        "de 2017"
+      ],
+      "sub": "Medio millón de ETH",
+      "icono": "candado",
+      "orbita": [
+        "billetera",
+        "llave",
+        "alerta",
+        "bloques"
+      ],
+      "vo": "En 2017, un error congeló medio millón de ETH. Y no se pudo deshacer."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una billetera",
+        "compartida"
+      ],
+      "sub": "Multifirma",
+      "icono": "billetera",
+      "orbita": [
+        "llave",
+        "candado",
+        "grupo",
+        "bloques"
+      ],
+      "vo": "La billetera era multifirma: varias llaves aprobaban cada salida. Sonaba más seguro."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como una",
+        "caja fuerte"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "candado",
+        "label": "Caja fuerte",
+        "cue": "caja fuerte"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "llave",
+        "label": "Varias llaves",
+        "cue": "varias llaves"
+      },
+      "nota": {
+        "text": "Si se rompe la cerradura, nadie entra.",
+        "cue": "nadie entra"
+      },
+      "vo": "Es como una caja fuerte con varias llaves: si se rompe la cerradura, nadie entra."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Qué",
+        "pasó"
+      ],
+      "nodos": [
+        {
+          "icono": "billetera",
+          "label": "La venta",
+          "cue": "venta"
+        },
+        {
+          "icono": "banco",
+          "label": "Los fondos",
+          "cue": "fondos"
+        },
+        {
+          "icono": "computadora",
+          "label": "La biblioteca",
+          "cue": "biblioteca"
+        },
+        {
+          "icono": "candado",
+          "label": "El bloqueo",
+          "cue": "bloqueados"
+        }
+      ],
+      "vo": "La venta de 2017 juntó los fondos. Un error en la biblioteca compartida los dejó bloqueados."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Qué",
+        "quedó"
+      ],
+      "titulo": "Fondos atrapados",
+      "items": [
+        {
+          "text": "El código se podía borrar",
+          "cue": "borrar"
+        },
+        {
+          "text": "Los fondos quedaron congelados",
+          "cue": "congelados"
+        },
+        {
+          "text": "Nadie pudo recuperarlos",
+          "cue": "recuperarlos"
+        }
+      ],
+      "consejo": "La inmutabilidad también atrapa errores.",
+      "vo": "El código se podía borrar, los fondos quedaron congelados y nadie pudo recuperarlos. La inmutabilidad también atrapa errores."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La falla",
+        "por dentro"
+      ],
+      "sub": "No fue una llave robada",
+      "icono": "llave",
+      "orbita": [
+        "computadora",
+        "candado",
+        "billetera",
+        "alerta"
+      ],
+      "vo": "La biblioteca compartida podía autodestruirse si alguien la inicializaba mal. No hizo falta una llave robada."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Lo",
+        "importante"
+      ],
+      "items": [
+        {
+          "text": "Medio millón de ETH",
+          "cue": "Medio millón"
+        },
+        {
+          "text": "Buena parte de la venta",
+          "cue": "venta"
+        },
+        {
+          "text": "Un error, no un robo",
+          "cue": "no un robo"
+        }
+      ],
+      "vo": "Medio millón de ETH, buena parte de la venta de Polkadot y un error, no un robo. Eso fue lo de 2017."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un error de biblioteca",
+          "cue": "error de biblioteca"
+        },
+        {
+          "text": "Fondos congelados para siempre",
+          "cue": "congelados"
+        },
+        {
+          "text": "Una lección de diseño",
+          "cue": "lección"
+        }
+      ],
+      "proximo": "Polkadot: muchas cadenas, una seguridad (video completo)",
+      "vo": "Un error de biblioteca, fondos congelados para siempre y una lección de diseño. Mirá el video completo en el canal."
+    }
+  ]
+}

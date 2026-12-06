@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.679,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En Bitcoin no hay un jefe. Entonces, ¿cuándo hubo una pelea grande por las reglas? ¿Quién decidió?"
+  },
+  {
+    "id": "02",
+    "duration_s": 4.992,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cada bloque tiene un tamaño máximo. Con más gente usándolo, entraban pocas y subían las comisiones."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.084,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un bando quería más lugar, más operaciones y menos costo. El otro, bloques chicos que cualquiera controle y sumar capas."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.352,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Fueron años de pelea, los programadores proponen, los mineros arman bloques y los nodos eligen que aceptar."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.619,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En agosto de 2017 la cadena se partió. Un grupo se fue con Bitcoin Cash y el resto siguió con Bitcoin."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.538,
+    "score": 0.927,
+    "faltan": [],
+    "oido": "Ojo, Bitcoin y Bitcoin Cash son monedas distintas. Antes de enviar, fíjate bien que moneda decida a que dirección va."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.166,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Así se decide sin jefes. Cada uno elige su camino. La historia completa está en el video largo de Bitcoin."
+  }
+]

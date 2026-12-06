@@ -1,0 +1,36 @@
+TÍTULO
+Move: el lenguaje que nació en el proyecto de Facebook | Cripto desde cero
+
+DESCRIPCIÓN
+MOVE: UN LENGUAJE NACIDO EN UNA RED SOCIAL
+
+Move nació en el proyecto de dinero de Facebook para tratar a los activos como recursos que no se copian por accidente.
+
+EN ESTE VIDEO
+1. Un recurso, no una copia
+2. La diferencia con Solidity
+3. Cómo se mueve un activo
+
+LA IDEA CLAVE
+Un activo se mueve y se destruye, pero no se duplica sin permiso del código.
+
+GLOSARIO
+- Move: el lenguaje de contratos creado en Diem y adaptado por Sui.
+- Recurso: un tipo de dato que no se puede copiar ni descartar por accidente.
+
+OJO CON
+Move reduce errores comunes, pero no elimina los bugs de lógica ni los fallos de terceros.
+
+SERIE LAS GRANDES REDES · Video completo: Sui: todo es un objeto (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Sui #Move #SUI #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+move sui, lenguaje move, qué es move, sui move, move diem, sui explicado, solidity vs move, cripto desde cero, las grandes redes

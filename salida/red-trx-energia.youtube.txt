@@ -1,0 +1,36 @@
+TÍTULO
+Energía en lugar de gas: cómo cobra Tron | Cripto desde cero
+
+DESCRIPCIÓN
+ENERGÍA EN LUGAR DE GAS
+
+En Tron no pagás una tarifa por cada operación como en Ethereum. Congelás TRX, recibís energía y usás la red. Si se acaba, pagás de nuevo.
+
+EN ESTE VIDEO
+1. Los dos recursos de Tron
+2. Cómo se obtiene energía
+3. Qué costo tiene inmovilizar monedas
+
+LA IDEA CLAVE
+Tron cobra con tiempo inmovilizado, no con una tarifa directa.
+
+GLOSARIO
+- Energía: recurso para ejecutar contratos inteligentes.
+- Ancho de banda: recurso para transferencias simples.
+
+OJO CON
+Barato no es lo mismo que gratis: si congelás TRX, tardás catorce días en recuperarlo.
+
+SERIE LAS GRANDES REDES · Video completo: Tron: la ruta del dólar digital (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Tron #TRX #Energía #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+energía tron, tron gas, cómo funciona tron, trx congelado, ancho de banda tron, comisiones tron, criptomonedas en español, cripto desde cero, las grandes redes

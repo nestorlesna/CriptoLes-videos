@@ -1,0 +1,38 @@
+TÍTULO
+La guerra de los bloques ⚔️ Cuando Bitcoin se partió en dos | Cripto desde cero
+
+DESCRIPCIÓN
+⚔️ LA GUERRA DE LOS BLOQUES
+
+¿Quién decide en una red sin dueño? Entre 2015 y 2017 Bitcoin lo descubrió peleando.
+
+📚 EN ESTE VIDEO
+1️⃣ Qué es el tamaño del bloque
+2️⃣ Las dos visiones
+3️⃣ Agosto de 2017: nace Bitcoin Cash
+4️⃣ Quién tiene la última palabra
+
+💡 LA IDEA CLAVE
+Si no hay acuerdo, cada grupo puede seguir su camino. Lo que nadie puede hacer es obligar al resto.
+
+📖 GLOSARIO
+• Bloque: la página donde se anotan las transacciones.
+• Nodo: una computadora que guarda la cadena y controla las reglas.
+• Bifurcación: cuando una red se parte en dos versiones.
+
+⚠️ OJO CON
+Que dos monedas tengan nombres parecidos no significa que sean la misma. Antes de enviar, fijate cuál es y en qué red.
+
+🎓 SERIE LAS GRANDES REDES · Video completo: Bitcoin: la historia completa y cómo funciona (video completo), en el canal.
+
+🙌 Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Bitcoin #BitcoinCash #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+guerra de los bloques, bitcoin cash, tamaño de bloque, segwit, bifurcación, historia de bitcoin, bitcoin en español, cripto desde cero, las grandes redes

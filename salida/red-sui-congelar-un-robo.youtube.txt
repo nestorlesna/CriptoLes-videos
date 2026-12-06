@@ -1,0 +1,36 @@
+TÍTULO
+Cuando los validadores congelan un robo: el dilema de Sui | Cripto desde cero
+
+DESCRIPCIÓN
+CUANDO LOS VALIDADORES CONGELAN UN ROBO
+
+En 2025, los validadores de Sui congelaron 162 millones de dólares de un robo. ¿Protección o falta de descentralización?
+
+EN ESTE VIDEO
+1. El ataque a Cetus
+2. La votación y el multisig
+3. Las dos lecturas del rescate
+
+LA IDEA CLAVE
+Una red que puede proteger a los usuarios también puede intervenir sus fondos.
+
+GLOSARIO
+- Cetus: el exchange descentralizado atacado en mayo de 2025.
+- Multisig: una billetera que necesita varias firmas para mover fondos.
+
+OJO CON
+El rescate fue transparente, pero creó un precedente sobre el poder de los validadores.
+
+SERIE LAS GRANDES REDES · Video completo: Sui: todo es un objeto (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Sui #Cetus #SUI #Descentralización #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+cetus hack, sui congeló fondos, sui validadores, cetus sui, descentralización sui, sui 2025, criptomonedas en español, cripto desde cero, las grandes redes

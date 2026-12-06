@@ -1,0 +1,174 @@
+{
+  "slug": "red-btc-seis-confirmaciones",
+  "titulo": "¿Por qué se esperan seis confirmaciones?",
+  "nivel": "Redes",
+  "descripcion": "Cada bloque encima hace más difícil deshacer un pago. De ahí la costumbre de esperar cerca de una hora.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Por qué esperar 6 confirmaciones? ✅ La seguridad en capas | Cripto desde cero",
+    "descripcion": "✅ ¿POR QUÉ SE ESPERAN SEIS CONFIRMACIONES?\n\nUn pago no es definitivo de golpe.\n\n📚 EN ESTE VIDEO\n1️⃣ Qué es una confirmación\n2️⃣ Cómo baja el riesgo\n3️⃣ La hora de espera\n4️⃣ Montos chicos y grandes\n\n💡 LA IDEA CLAVE\nCada bloque encima es una capa más de seguridad.\n\n📖 GLOSARIO\n• Confirmación: cada bloque que queda encima del que tiene tu envío.\n• Atacante: quien intenta deshacer un pago con su propia cadena.\n\n⚠️ OJO CON\nUna captura de pantalla no confirma un pago: miralo en tu billetera o en un explorador.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #Confirmaciones #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "confirmaciones bitcoin",
+      "seis confirmaciones",
+      "cuánto tarda bitcoin",
+      "doble gasto",
+      "seguridad de pagos",
+      "bloques",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Por qué",
+        "seis?"
+      ],
+      "sub": "Confirmaciones",
+      "icono": "pregunta",
+      "orbita": [
+        "bloques",
+        "reloj",
+        "check",
+        "bitcoin"
+      ],
+      "vo": "Te dicen que esperes seis confirmaciones. ¿Por qué ese número y no una sola?"
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Qué es una",
+        "confirmación"
+      ],
+      "nodos": [
+        {
+          "icono": "bloque",
+          "label": "Tu envío entra",
+          "cue": "entra"
+        },
+        {
+          "icono": "bloques",
+          "label": "Se apila otro",
+          "cue": "encima"
+        },
+        {
+          "icono": "check",
+          "label": "Suma una más",
+          "cue": "confirmación"
+        }
+      ],
+      "vo": "Tu envío entra en un bloque. Cada bloque que se apila encima es una confirmación más."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL RIESGO",
+      "head": [
+        "Baja muy",
+        "rápido"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Con una: 20 %",
+          "cue": "20"
+        },
+        {
+          "text": "Con seis: casi cero",
+          "cue": "seis"
+        }
+      ],
+      "vo": "Contra un atacante con el 10 % de la potencia: con una hay 20 % de riesgo, con seis casi nada."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Capas de",
+        "cemento"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "bloques",
+        "label": "Más bloques"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "candado",
+        "label": "Más difícil",
+        "cue": "difícil"
+      },
+      "nota": "Deshacer exige **rehacer** todo lo de encima.",
+      "vo": "Es como cubrir algo con capas: cuantas más hay encima, más difícil es sacarlo de ahí."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL TIEMPO",
+      "head": [
+        "Cerca de",
+        "una hora"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Un bloque cada 10 min",
+          "cue": "diez"
+        },
+        {
+          "text": "Seis, una hora",
+          "cue": "hora"
+        }
+      ],
+      "vo": "Sale un bloque cada diez minutos en promedio, así que seis llevan alrededor de una hora."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Según el",
+        "monto"
+      ],
+      "a": {
+        "titulo": "Chico",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "Menos espera",
+            "cue": "menos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Grande",
+        "icono": "lingote",
+        "items": [
+          {
+            "text": "Esperar seis",
+            "cue": "seis"
+          }
+        ]
+      },
+      "vo": "Para montos chicos muchos esperan menos. Para montos grandes, la costumbre es esperar seis."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Cada bloque suma",
+        "El riesgo baja",
+        "Según el monto"
+      ],
+      "proximo": "Bitcoin por dentro: el modo técnico (video completo)",
+      "vo": "La paciencia también es seguridad. El detalle está en el video completo, Bitcoin por dentro."
+    }
+  ]
+}

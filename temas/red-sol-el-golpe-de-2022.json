@@ -1,0 +1,204 @@
+{
+  "slug": "red-sol-el-golpe-de-2022",
+  "titulo": "El golpe de 2022",
+  "nivel": "Redes",
+  "descripcion": "La quiebra de FTX arrastró a Solana, pero la red siguió funcionando. Por qué una empresa no es lo mismo que un protocolo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Solana.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El golpe de 2022: FTX y Solana, precio contra salud de la red | Cripto desde cero",
+    "descripcion": "EL GOLPE DE 2022: FTX Y SOLANA\n\nEn 2022 quebró una casa de cambio enorme que había apostado fuerte por Solana. La red sintió el golpe.\n\nEN ESTE VIDEO\n1. Qué pasó con FTX\n2. La empresa quebró, la red no\n3. Por qué resistió\n4. Precio no es salud de la red\n\nLA IDEA CLAVE\nUna empresa y un protocolo no son lo mismo.\n\nGLOSARIO\n- Exchange: casa de cambio donde se compran y venden monedas.\n- Protocolo: las reglas de la red, que no dependen de una empresa.\n\nOJO CON\nNo confundir el precio de la moneda con la salud de la red.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Solana #FTX #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "solana ftx",
+      "quiebra ftx",
+      "solana 2022",
+      "precio solana",
+      "protocolo blockchain",
+      "blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "El golpe",
+        "de 2022"
+      ],
+      "sub": "FTX y Solana",
+      "icono": "alerta",
+      "orbita": [
+        "alerta",
+        "moneda",
+        "red",
+        "grupo"
+      ],
+      "vo": "En 2022 quebró una casa de cambio enorme que había apostado fuerte por Solana. La red sintió el golpe."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Qué pasó"
+      ],
+      "nodos": [
+        {
+          "icono": "alerta",
+          "label": "Nov 2022",
+          "detalle": "Quiebra de FTX",
+          "cue": "FTX"
+        },
+        {
+          "icono": "moneda",
+          "label": "Días",
+          "detalle": "Cae el precio",
+          "cue": "perdió más de la mitad"
+        },
+        {
+          "icono": "check",
+          "label": "2023",
+          "detalle": "La red sigue",
+          "cue": "siguió funcionando"
+        }
+      ],
+      "vo": "FTX quebró en noviembre de 2022. La moneda perdió más de la mitad de su valor. Pero la red siguió funcionando."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos cosas",
+        "distintas"
+      ],
+      "a": {
+        "titulo": "La empresa",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Quebró",
+            "cue": "quebró"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "La red",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Siguió",
+            "cue": "la red no"
+          }
+        ]
+      },
+      "vo": "Conviene separar: la empresa quebró, pero la red no. El código no dependía de esa casa de cambio."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Por qué",
+        "resistió"
+      ],
+      "nodos": [
+        {
+          "icono": "grupo",
+          "label": "Muchos validadores",
+          "cue": "muchos validadores"
+        },
+        {
+          "icono": "llave",
+          "label": "Código abierto",
+          "cue": "código era abierto"
+        },
+        {
+          "icono": "check",
+          "label": "Sin dueño único",
+          "cue": "dueño único"
+        }
+      ],
+      "vo": "Resistió porque había muchos validadores, el código era abierto y no tenía un dueño único que pudiera apagarla."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA CLAVE",
+      "head": [
+        "Empresa",
+        "y protocolo"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "No son lo mismo",
+          "cue": "no son lo mismo"
+        },
+        {
+          "text": "El protocolo sigue",
+          "cue": "protocolo"
+        }
+      ],
+      "vo": "Una empresa y un protocolo no son lo mismo. El protocolo puede seguir aunque la empresa desaparezca."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "las tenencias"
+      ],
+      "titulo": "Concentración de riesgo",
+      "items": [
+        {
+          "text": "Una exchange tenía mucho SOL",
+          "cue": "mucho SOL"
+        },
+        {
+          "text": "Su quiebra afectó el precio",
+          "cue": "afectó el precio"
+        }
+      ],
+      "consejo": "No confundas **precio** con **salud de la red**.",
+      "vo": "Una exchange tenía mucho SOL y su quiebra afectó el precio. Pero precio y salud de la red no son lo mismo."
+    },
+    {
+      "kind": "claves",
+      "badge": "QUÉ ENSEÑA",
+      "head": [
+        "Qué",
+        "enseña"
+      ],
+      "items": [
+        {
+          "text": "La red no es la empresa",
+          "cue": "la red no es la empresa"
+        },
+        {
+          "text": "El código importa",
+          "cue": "el código importa"
+        },
+        {
+          "text": "El precio puede caer igual",
+          "cue": "el precio puede caer"
+        }
+      ],
+      "vo": "Enseña que la red no es la empresa, que el código importa y que el precio puede caer igual."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "FTX quebró",
+        "La red siguió",
+        "Precio no es salud"
+      ],
+      "proximo": "Solana: la apuesta por la velocidad (video completo)",
+      "vo": "FTX quebró, la red siguió y el precio no mide la salud. Mirá el video completo de Solana en el canal."
+    }
+  ]
+}

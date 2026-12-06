@@ -1,0 +1,35 @@
+{
+  "provider": "piper",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En Bitcóin no hay un jefe. Entonces, cuando hubo una pelea grande por las reglas, ¿quién decidió?"
+    },
+    {
+      "id": "02",
+      "text": "Cada bloque tiene un tamaño máximo. Con más gente usándolo, entraban pocas y subían las comisiones."
+    },
+    {
+      "id": "03",
+      "text": "Un bando quería más lugar: más operaciones y menos costo. El otro, bloques chicos que cualquiera controle, y sumar capas."
+    },
+    {
+      "id": "04",
+      "text": "Fueron años de pelea. Los programadores proponen, los mineros ar man bloques y los nodos eligen qué aceptar."
+    },
+    {
+      "id": "05",
+      "text": "En agosto de 2017 la cadena se par tió. Un grupo se fue con Bitcóin Cash y el resto siguió con Bitcóin."
+    },
+    {
+      "id": "06",
+      "text": "Ojo: Bitcóin y Bitcóin Cash son monedas distintas. Antes de enviar, fijate bien qué moneda es y a qué dirección va."
+    },
+    {
+      "id": "07",
+      "text": "Así se decide sin jefes: cada uno elige su camino. La historia completa está en el video lar go de Bitcóin."
+    }
+  ]
+}

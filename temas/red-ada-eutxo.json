@@ -1,0 +1,195 @@
+{
+  "slug": "red-ada-eutxo",
+  "titulo": "Billetes con instrucciones",
+  "nivel": "Redes",
+  "descripcion": "eUTXO: el modelo de Bitcoin con datos extra para contratos. La ventaja de la previsibilidad y el problema de concurrencia de 2021.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cardano.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Billetes con instrucciones: el modelo eUTXO de Cardano | Cripto desde cero",
+    "descripcion": "BILLETES CON INSTRUCCIONES\n\neUTXO: el modelo de Bitcoin con datos extra para contratos. La ventaja de la previsibilidad y el problema de concurrencia de 2021.\n\nEN ESTE VIDEO\n1. Qué es un UTXO\n2. Entradas, salidas y vuelto\n3. El problema de concurrencia\n\nLA IDEA CLAVE\nCardano no usa saldos: usa billetes que se gastan y se crean.\n\nGLOSARIO\n- UTXO: una moneda con dueño y estado.\n- Concurrencia: dos transacciones que quieren el mismo billete.\n\nOJO CON\nLa previsibilidad tiene un costo: dos contratos pueden chocar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Cardano #eUTXO #ADA #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cardano eutxo",
+      "eutxo explicado",
+      "utxo cardano",
+      "modelo de cuentas",
+      "concurrencia cardano",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Billetes",
+        "con datos"
+      ],
+      "sub": "El modelo eUTXO",
+      "icono": "bloques",
+      "orbita": [
+        "bloques",
+        "billetera",
+        "computadora",
+        "check"
+      ],
+      "vo": "Cardano usa un modelo de billetes con datos extra, llamado eUTXO. Te explico cómo funciona."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "un UTXO"
+      ],
+      "sub": "Una moneda con dueño",
+      "icono": "moneda",
+      "orbita": [
+        "moneda",
+        "billetera",
+        "llave",
+        "bloques"
+      ],
+      "vo": "Un UTXO es una moneda con dueño y estado. No es un saldo: son billetes que se gastan y se crean."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "gastás"
+      ],
+      "nodos": [
+        {
+          "icono": "billetes",
+          "label": "Billetes",
+          "cue": "billetes"
+        },
+        {
+          "icono": "computadora",
+          "label": "Contrato",
+          "cue": "contrato"
+        },
+        {
+          "icono": "moneda",
+          "label": "Salidas",
+          "cue": "Salen billetes"
+        },
+        {
+          "icono": "billetera",
+          "label": "Vuelto",
+          "cue": "vuelto"
+        }
+      ],
+      "vo": "Entran billetes. El contrato los consume. Salen billetes nuevos. Y el vuelto vuelve a tu billetera."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como",
+        "efectivo"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "billete",
+        "label": "Pagar",
+        "cue": "pagar"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "moneda",
+        "label": "Entregar billetes",
+        "cue": "entregás billetes"
+      },
+      "nota": {
+        "text": "Si no pedís vuelto, lo perdés.",
+        "cue": "vuelto"
+      },
+      "vo": "Es como pagar en efectivo: entregás billetes y recibís vuelto. Si no lo pedís, lo perdés."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "modelos"
+      ],
+      "a": {
+        "titulo": "Ethereum",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Cuenta con saldo",
+            "cue": "cuentas con saldo"
+          },
+          {
+            "text": "Estado compartido",
+            "cue": "estado compartido"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Cardano",
+        "icono": "bloques",
+        "items": [
+          {
+            "text": "Billetes separados",
+            "cue": "billetes separados"
+          },
+          {
+            "text": "Predecible",
+            "cue": "predecible"
+          }
+        ]
+      },
+      "vo": "Ethereum usa cuentas con saldo y estado compartido. Cardano usa billetes separados y es más predecible antes de firmar."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "La concurrencia",
+      "items": [
+        {
+          "text": "Dos contratos pueden chocar",
+          "cue": "pueden chocar"
+        },
+        {
+          "text": "Una transacción falla",
+          "cue": "falla"
+        }
+      ],
+      "consejo": "Previsible no es lo mismo que paralelo.",
+      "vo": "Si dos contratos quieren el mismo billete, pueden chocar y una transacción falla. Previsible no es lo mismo que paralelo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Billetes con dueño y datos",
+          "cue": "billetes"
+        },
+        {
+          "text": "Entradas, salidas y vuelto",
+          "cue": "vuelto"
+        },
+        {
+          "text": "Cuidado con la concurrencia",
+          "cue": "concurrencia"
+        }
+      ],
+      "proximo": "Cardano: despacio y con papers (video completo)",
+      "vo": "Billetes con dueño y datos, entradas, salidas y vuelto. Cuidado con la concurrencia. Mirá el video completo en el canal."
+    }
+  ]
+}

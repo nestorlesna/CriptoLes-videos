@@ -56,6 +56,7 @@ Problemas encontrados al generar videos, cómo se resolvieron y qué conviene ha
 | 12-03 | red-eth, capas 2 | Con el control automático quedan muchas dudosas (Ethereum 25/43 escenas, largo de Capas 2 53/226, sus Shorts 16/35): repetir tomas no alcanza. «gas» falla casi siempre (se oye «dash», «vas», «edas») y cambiar `noise_scale`/`noise_w_scale`/velocidad no ayuda | Probado: «gás,» con coma sube de 1/8 a 6/8, **sin aplicar** hasta que el dueño la escuche. Para frases que fallan siempre, reescribirlas |
 | 12-04 | polygon | Daniela lee «POL» en mayúsculas como cualquier cosa («prevelia») y a «Polygon» le comía la g | Probadas variantes con Whisper: `POL` → «pol»; `Polygon` → «Poli gon» (8/8; «Póligon», «Pólygon» y «Polígon» casi nunca) |
 | 12-04 | polygon | Errores que cambian el sentido: «Nunca des tu frase semilla» → «Nunca es…», «Jamás compartas» → «¿Qué más compartas?»; «migrar» → «mirar»; «validan» → «valían/salían» | Reescribir la frase y volver a generar. Evitar en la voz «migrar», «validan» y empezar un aviso con «Nunca/Jamás» |
+| 12-05 | Shorts de Bitcoin | 6 escenas dudosas en la primera pasada («dueño», «bloques grandes», «revisá», «firmaba», «red», «error más grave») y otras nuevas al regenerar | Reescribir la frase y volver a generar, hasta 3 pasadas: quedaron los 3 sin dudas. Funcionó: «no hay un jefe», «fijate», «usaba el nombre», «miles de computadoras», «una falla muy seria», «desaparecer» (por «irte»), «quizás» (por «puede ser») |
 
 ## Pendientes / ideas
 

@@ -1,0 +1,37 @@
+TÍTULO
+Transacciones en paralelo: cómo ejecuta Solana | Cripto desde cero
+
+DESCRIPCIÓN
+TRANSACCIONES EN PARALELO EN SOLANA
+
+Solana no procesa todo de a una. Puede ejecutar varias operaciones al mismo tiempo. Así funciona.
+
+EN ESTE VIDEO
+1. Las cajas del supermercado
+2. Declarar cuentas y reservarlas
+3. Con choque y sin choque
+4. Por qué el diseño importa
+
+LA IDEA CLAVE
+En paralelo solo si las cuentas no chocan.
+
+GLOSARIO
+- Sealevel: el sistema de ejecución en paralelo de Solana.
+- Cuenta: espacio donde vive el estado de un token o programa.
+
+OJO CON
+Si una cuenta es muy usada, se forma un cuello de botella.
+
+SERIE LAS GRANDES REDES · Video completo: Solana por dentro (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Solana #Blockchain #Sealevel #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+solana paralelo, sealevel, ejecucion en paralelo, transacciones solana, cuentas solana, blockchain, criptomonedas en español, cripto desde cero, las grandes redes

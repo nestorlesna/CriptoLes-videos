@@ -1,0 +1,36 @@
+TÍTULO
+Cripto dentro de un chat: cómo funciona TON en Telegram | Cripto desde cero
+
+DESCRIPCIÓN
+CRIPTO DENTRO DE UN CHAT
+
+Billetera, mini apps y pagos sin salir de Telegram: la ventaja central de TON y su costo.
+
+EN ESTE VIDEO
+1. Qué es una mini app
+2. Cómo se firma un pago
+3. Qué precio tiene la comodidad
+
+LA IDEA CLAVE
+La cadena queda detrás de una interfaz que ya usás.
+
+GLOSARIO
+- Mini app: una aplicación dentro de Telegram.
+- TON Connect: el protocolo que conecta la app con la billetera.
+
+OJO CON
+La simplicidad depende de Telegram: si cambian las reglas, cambia el recorrido.
+
+SERIE LAS GRANDES REDES · Video completo: TON: la red dentro del chat (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#TON #Telegram #MiniApps #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+ton telegram, mini apps telegram, cripto en telegram, billetera ton, ton connect, pagos con cripto, criptomonedas en español, cripto desde cero, las grandes redes

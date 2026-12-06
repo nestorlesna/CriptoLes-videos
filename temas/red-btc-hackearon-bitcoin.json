@@ -1,0 +1,169 @@
+{
+  "slug": "red-btc-hackearon-bitcoin",
+  "titulo": "¿Hackearon Bitcoin?",
+  "nivel": "Redes",
+  "descripcion": "Cuando un titular dice que hackearon Bitcoin, casi siempre fue otra cosa: una empresa, una billetera o una persona.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: phishing.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Hackearon Bitcoin? 🕵️ Qué se esconde detrás del titular | Cripto desde cero",
+    "descripcion": "🕵️ ¿HACKEARON BITCOIN?\n\nEse titular casi siempre habla de otra cosa.\n\n📚 EN ESTE VIDEO\n1️⃣ Las casas de cambio\n2️⃣ Las billeteras mal cuidadas\n3️⃣ El engaño a personas\n4️⃣ Cómo protegerte\n\n💡 LA IDEA CLAVE\nEl punto débil suele estar alrededor: empresas, dispositivos y personas.\n\n📖 GLOSARIO\n• Hackeo: acceso no autorizado a un sistema.\n• Phishing: mensajes o páginas falsas para robarte datos.\n\n⚠️ OJO CON\nNadie legítimo te va a pedir tu frase semilla.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #Seguridad #Phishing #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "hackearon bitcoin",
+      "seguridad de bitcoin",
+      "phishing cripto",
+      "robo de billeteras",
+      "estafas cripto",
+      "proteger cripto",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Hackearon",
+        "Bitcoin?"
+      ],
+      "sub": "Lo que dice el titular",
+      "icono": "pregunta",
+      "orbita": [
+        "bitcoin",
+        "candado",
+        "computadora",
+        "alerta"
+      ],
+      "vo": "Leés que hackearon Bitcoin y te asustás. Casi siempre hackearon otra cosa. Veamos cuál."
+    },
+    {
+      "kind": "concepto",
+      "badge": "CASO 1",
+      "head": [
+        "Una",
+        "empresa"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Casas de cambio",
+          "cue": "cambio"
+        },
+        {
+          "text": "Guardan monedas ajenas",
+          "cue": "ajenas"
+        }
+      ],
+      "vo": "Primer caso: atacan casas de cambio, que guardan monedas ajenas y por eso son un gran botín."
+    },
+    {
+      "kind": "concepto",
+      "badge": "CASO 2",
+      "head": [
+        "Una",
+        "billetera"
+      ],
+      "icono": "billetera",
+      "etiquetas": [
+        {
+          "text": "Mala seguridad",
+          "cue": "seguridad"
+        },
+        {
+          "text": "Equipos infectados",
+          "cue": "infectados"
+        }
+      ],
+      "vo": "Segundo: billeteras con mala seguridad, o teléfonos y computadoras infectados con programas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "CASO 3",
+      "head": [
+        "Una",
+        "persona"
+      ],
+      "icono": "anzuelo",
+      "etiquetas": [
+        {
+          "text": "La engañan",
+          "cue": "engañan"
+        },
+        {
+          "text": "Entrega sus claves",
+          "cue": "claves"
+        }
+      ],
+      "vo": "Tercero, el más común: engañan a una persona hasta que ella misma entrega sus claves."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "¿Y Bitcoin",
+        "en sí?"
+      ],
+      "a": {
+        "titulo": "Pasado",
+        "icono": "reloj",
+        "items": [
+          {
+            "text": "Tuvo errores",
+            "cue": "errores"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Hoy",
+        "icono": "escudo",
+        "items": [
+          {
+            "text": "Sin truco conocido",
+            "cue": "conocida"
+          }
+        ]
+      },
+      "vo": "La base tuvo errores, como el de 2010, pero hoy no hay una forma práctica conocida de robar sin clave."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Cuidate",
+        "así"
+      ],
+      "titulo": "Pedidos que son trampa",
+      "items": [
+        {
+          "text": "Tu frase semilla",
+          "cue": "semilla"
+        },
+        {
+          "text": "Soporte por privado",
+          "cue": "privado"
+        }
+      ],
+      "consejo": "La frase semilla **no se comparte**.",
+      "vo": "Si alguien te pide la frase semilla o te ofrece soporte por privado, es una trampa. Cortá ahí."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Casi siempre es otro",
+        "El engaño es común",
+        "Cuidá tus claves"
+      ],
+      "proximo": "Bitcoin: la historia completa y cómo funciona (video completo)",
+      "vo": "Mirá qué se rompió antes de asustarte. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

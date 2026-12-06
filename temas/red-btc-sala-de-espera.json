@@ -1,0 +1,169 @@
+{
+  "slug": "red-btc-sala-de-espera",
+  "titulo": "La sala de espera de Bitcoin",
+  "nivel": "Redes",
+  "descripcion": "Antes de entrar en un bloque, cada envío espera en el mempool. Quien paga más comisión suele pasar antes.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: mempool.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Por qué tarda mi envío? ⏳ El mempool explicado | Cripto desde cero",
+    "descripcion": "⏳ LA SALA DE ESPERA DE BITCOIN\n\nTu envío no entra de inmediato: primero espera.\n\n📚 EN ESTE VIDEO\n1️⃣ Qué es el mempool\n2️⃣ Quién elige\n3️⃣ La subasta\n4️⃣ Qué hacer si tarda\n\n💡 LA IDEA CLAVE\nEl lugar en cada bloque es limitado, y por eso la comisión importa.\n\n📖 GLOSARIO\n• Mempool: lugar donde esperan los envíos sin confirmar.\n• Comisión por byte: cuánto pagás por el espacio que ocupa tu envío.\n\n⚠️ OJO CON\nNadie puede acelerarte un envío a cambio de que le mandes monedas o claves.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #Mempool #Comisiones #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "mempool",
+      "transacción pendiente",
+      "comisiones de bitcoin",
+      "envío demorado",
+      "confirmación bitcoin",
+      "cómo funciona bitcoin",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La sala de",
+        "espera"
+      ],
+      "sub": "¿Por qué tarda?",
+      "icono": "reloj",
+      "orbita": [
+        "bitcoin",
+        "mensaje",
+        "bloque",
+        "grupo"
+      ],
+      "vo": "Mandaste Bitcoin y dice pendiente. ¿Dónde está? En una sala de espera llamada mempool."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El camino",
+        "de un envío"
+      ],
+      "nodos": [
+        {
+          "icono": "celular",
+          "label": "Lo emitís",
+          "cue": "emitís"
+        },
+        {
+          "icono": "red",
+          "label": "Pasa de nodo en nodo",
+          "cue": "nodo"
+        },
+        {
+          "icono": "reloj",
+          "label": "Espera en memoria",
+          "cue": "espera"
+        }
+      ],
+      "vo": "Cuando emitís un envío, viaja de nodo en nodo y cada uno lo deja en espera en su memoria."
+    },
+    {
+      "kind": "concepto",
+      "badge": "OJO AL DATO",
+      "head": [
+        "No hay una",
+        "sola sala"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Cada nodo la suya",
+          "cue": "propia"
+        },
+        {
+          "text": "Pueden diferir",
+          "cue": "distintas"
+        }
+      ],
+      "vo": "No hay una sala única: cada nodo tiene su lista propia, y pueden ser un poco distintas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "QUIÉN ELIGE",
+      "head": [
+        "Los",
+        "mineros"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Primero lo que paga más",
+          "cue": "más"
+        },
+        {
+          "text": "El lugar es limitado",
+          "cue": "limitado"
+        }
+      ],
+      "vo": "Los mineros eligen de ahí. El lugar es limitado y suelen tomar antes lo que paga más."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Es una",
+        "subasta"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grupo",
+        "label": "Mucha gente"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "bloque",
+        "label": "Poco lugar",
+        "cue": "lugar"
+      },
+      "nota": "Con más demanda, **sube** la comisión.",
+      "vo": "Cuando hay mucha gente y poco lugar, se arma una subasta y las comisiones suben."
+    },
+    {
+      "kind": "claves",
+      "badge": "SI TARDA",
+      "head": [
+        "Qué",
+        "hacer"
+      ],
+      "items": [
+        {
+          "text": "Mirá el estado en un **explorador**",
+          "cue": "explorador"
+        },
+        {
+          "text": "Elegí bien la **comisión**",
+          "cue": "comisión"
+        },
+        {
+          "text": "**No** reenvíes por impulso",
+          "cue": "impulso"
+        }
+      ],
+      "vo": "Miralo en un explorador, aprendé a elegir la comisión y no reenvíes por impulso."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Primero se espera",
+        "La comisión ordena",
+        "Cada nodo tiene la suya"
+      ],
+      "proximo": "Bitcoin por dentro: el modo técnico (video completo)",
+      "vo": "La espera tiene su lógica. El detalle está en el video completo, Bitcoin por dentro."
+    }
+  ]
+}
