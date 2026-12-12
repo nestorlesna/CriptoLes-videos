@@ -5,7 +5,7 @@ La lista y su orden salen de `temas/temas.csv`; el estado, de `temas/<clave>.jso
 Para aprobar un video: `"revisado": true` en su JSON; las notas salen de `"notas"` (y de la columna estado del CSV si no hay ficha).
 Subido = el .mp4 está en `salida/subidos/` (lo mueve el dueño del canal después de publicarlo). Identidad visual activa: `b-noche-dorada`.
 
-**Renderizados:** 76 / 173 · **Fichas:** 173 · **Descripción YouTube:** 173 · **Subidos:** 76
+**Renderizados:** 77 / 173 · **Fichas:** 173 · **Descripción YouTube:** 173 · **Subidos:** 76
 
 | # | Tema | Nivel | Ficha | Voz | Composición | Check | Render | YouTube | Miniatura | Duración | Archivo | Revisado | Subido | Notas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -114,7 +114,7 @@ Subido = el .mp4 está en `salida/subidos/` (lo mueve el dueño del canal despu�
 | 103 | La guerra de los bloques | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/red-btc-guerra-de-los-bloques.youtube.txt) | [✅](salida/subidos/red-btc-guerra-de-los-bloques.miniatura.png) | 44.4 s | [red-btc-guerra-de-los-bloques.mp4](salida/subidos/red-btc-guerra-de-los-bloques.mp4) | ⬜ | ✅ | Serie Las grandes redes · Bitcoin. Voz: Bitcoin Cash. |
 | 104 | El creador que desapareció | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/red-btc-satoshi-desaparecio.youtube.txt) | [✅](salida/subidos/red-btc-satoshi-desaparecio.miniatura.png) | 44.6 s | [red-btc-satoshi-desaparecio.mp4](salida/subidos/red-btc-satoshi-desaparecio.mp4) | ⬜ | ✅ | Serie Las grandes redes · Bitcoin. Voz: Satoshi Nakamoto. |
 | 105 | El día que aparecieron 184 mil millones de bitcoins | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/red-btc-el-error-de-2010.youtube.txt) | [✅](salida/subidos/red-btc-el-error-de-2010.miniatura.png) | 45.2 s | [red-btc-el-error-de-2010.mp4](salida/subidos/red-btc-el-error-de-2010.mp4) | ⬜ | ✅ | Serie Las grandes redes · Bitcoin. Voz: bitcoins. |
-| 106 | Veinte años intentando dinero digital | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-btc-antes-de-bitcoin.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Bitcoin. Voz: DigiCash, Hashcash, David Chaum. |
+| 106 | Veinte años intentando dinero digital | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-btc-antes-de-bitcoin.youtube.txt) | [✅](salida/red-btc-antes-de-bitcoin.miniatura.png) | 46.9 s | [red-btc-antes-de-bitcoin.mp4](salida/red-btc-antes-de-bitcoin.mp4) | ⬜ | ⬜ | Serie Las grandes redes · Bitcoin. Voz: DigiCash, Hashcash, David Chaum. |
 | 107 | El primer envío de Bitcoin | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-btc-primera-transaccion.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Bitcoin. Voz: Hal Finney. |
 | 108 | La quiebra de la casa de cambio más grande | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-btc-mt-gox.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Bitcoin. Voz: Mt. Gox. |
 | 109 | No hace falta un bitcoin entero | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-btc-un-pedacito.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | Serie Las grandes redes · Bitcoin. Voz: satoshi. |

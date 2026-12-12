@@ -20,7 +20,7 @@ CHECKLIST-LARGOS.md         ← estado (autogenerado)
 | `… <slug> --render` | además renderiza los capítulos que cambiaron y arma el mp4 (**en segundo plano**) |
 | `… --checklist` | regenera `CHECKLIST-LARGOS.md` |
 | `… <slug> --verificar` | transcribe **todas** las oraciones con Whisper y lista las que no se entienden (no cambia nada; ~20 min) |
-| `node plantilla/largos/retomar-dudosas.mjs <slug>` | después de `--verificar`: retoma todas las oraciones con palabras comunes mal oídas (ignora cifras, nombres y voseo) |
+| `node plantilla/largos/retomar-dudosas.mjs <slug>` | después de `--verificar`: retoma todas las oraciones con palabras comunes mal oídas (ignora nombres y voseo; los números sí cuentan) |
 | `… <slug> --retomar "fragmento"` | rehace las oraciones que contienen el fragmento: varias tomas, Whisper elige la buena (se puede repetir; `--tomas N`, por defecto 6) |
 
 Flags: `--no-check`, `--no-snapshot`, `--draft`, `--no-whisper`.
@@ -31,6 +31,7 @@ revisar o insistir a mano. La primera vez sobre un video ya hecho escucha todas 
 
 ## Por qué es distinto a los Shorts
 
+- **Motor de voz:** el de `plantilla/voz.json` (Piper o Chatterbox clonando a Daniela), o `--motor piper|chatterbox`. Ver `plantilla/README.md` → Voz.
 - **Voz por oración:** cambiar una frase regenera solo esa frase. Los `cue` y los subtítulos usan tiempos reales de cada oración.
 - **Un proyecto por capítulo:** si falla un render o cambiás un capítulo, se rehace solo ese. Cada capítulo dura segundos enteros, así los cuadros son exactos.
 - **Audio aparte:** voz colocada por muestra + música en loop con crossfade, y se une al final con el video. No se puede desincronizar.

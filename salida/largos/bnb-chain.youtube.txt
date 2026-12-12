@@ -1,0 +1,43 @@
+TÍTULO
+BNB Chain explicado: la red cómoda que ya se detuvo una vez | Cripto desde cero
+
+DESCRIPCIÓN
+BNB CHAIN — De ficha de descuento a una de las redes más usadas: qué es, cómo funciona y en quién confiás cuando la usás.
+
+Sexta entrega de la serie sobre las grandes redes. Con ejemplos cotidianos: el token que nació para pagar menos comisiones, la cadena compatible con Ethereum, los cuarenta y cinco validadores, el robo al puente de 2022, la quema de monedas y los problemas legales de su fundador.
+
+CAPÍTULOS
+00:00 Introducción
+00:51 De ficha de descuento a red
+02:43 Copiar Ethereum, cambiar el consenso
+04:40 El día que frenaron la red
+06:22 La quema
+07:45 La empresa y sus problemas legales
+09:10 Por dentro
+10:53 Monedas importantes
+12:16 Ventajas, desventajas y cuándo elegirla
+13:56 Lo que aprendiste
+
+GLOSARIO
+• Prueba de autoridad con participación: un sistema donde pocos validadores, elegidos por lo que tienen apostado, producen los bloques por turnos.
+• Puente: el mecanismo para pasar fondos de una red a otra.
+• Quema: destruir monedas a propósito para reducir la oferta.
+• Stablecoin: una moneda que promete valer siempre lo mismo, por ejemplo un dólar.
+• EVM: la máquina virtual de Ethereum, que permite usar los mismos programas en otras redes.
+
+OJO CON
+Antes de enviar, revisá la red y el estándar del token. Ningún canje necesita tu frase semilla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Tron: la ruta del dólar digital
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#BNBChain #BNB #Binance #CriptoDesdeCero #Criptomonedas
+
+TAGS
+bnb chain, qué es bnb, bnb chain explicado, binance smart chain, bsc, prueba de autoridad con participación, validadores bnb, quema de bnb, hack bnb 2022, criptomonedas en español, cripto desde cero

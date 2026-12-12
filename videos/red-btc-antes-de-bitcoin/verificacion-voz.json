@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "5c362f154eb81b2a58bf31118dab6819b1b6c3b3",
+  "esperado": "¿Creés que Bitcoin fue el primer intento de dinero por internet? Antes hubo veinte años de pruebas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "¿Crees que Bitcoin fue el primer intento de dinero por Internet? Antes hubo 20 años de pruebas."
+ },
+ "02": {
+  "sha": "84484feb4b86736d842e3377b87bf3cf50d33e1b",
+  "esperado": "Los cypherpunks querían usar la criptografía para cuidar la privacidad y comerciar sin pedir permiso.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Los cypherpunks querían usar la criptografía para cuidar la privacidad y comerciar sin pedir permiso."
+ },
+ "03": {
+  "sha": "e148a4f6893294e2e86d005fdf73326ab41dc340",
+  "esperado": "En 1989 David Chaum creó DigiCash. Sus pagos eran privados, pero cuando la empresa quebró, murió.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 1989, David Chaum creó DigiCash, sus pagos eran privados, pero cuando la empresa quebró, murió."
+ },
+ "04": {
+  "sha": "c7014c720dc88d44ec906279c0d82a60730e6dbb",
+  "esperado": "Luego llegaron Hashcash y su trabajo costoso, b-money con copias para todos y Bit Gold con escasez.",
+  "score": 0.914,
+  "faltan": [],
+  "oido": "Luego llegaron Hashcash y su trabajo costoso, B-Money con copias para todos y Bitcoin con escasez."
+ },
+ "05": {
+  "sha": "161cdf0f63f981d21ceae686a0a32ebe04adb043",
+  "esperado": "Faltaba lo más difícil: que desconocidos, con tramposos en el medio, acordaran una sola lista.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Faltaba lo más difícil, que desconocidos con tramposos en el medio acordaran una sola lista."
+ },
+ "06": {
+  "sha": "97150b3f0bbebc15372f797b11206be901ac281b",
+  "esperado": "En 2008, Satoshi unió esas piezas en una propuesta que no dependía de ninguna empresa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2008 Satoshi unió esas piezas en una propuesta que no dependía de ninguna empresa."
+ },
+ "07": {
+  "sha": "ffb1ff844b3a8637d2172dcce2f57674580ca598",
+  "esperado": "Bitcoin fue el que logró juntar todo. La historia completa está en el video largo de Bitcoin, en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Bitcoin fue el que logró juntar todo. La historia completa está en el video largo de Bitcoin en el canal."
+ }
+}

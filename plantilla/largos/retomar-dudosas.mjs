@@ -1,4 +1,4 @@
-// Uso (desde la raíz, después de --verificar): node plantilla/largos/retomar-dudosas.mjs <slug>  — rehace con --retomar las oraciones que Whisper oyó mal en palabras comunes
+// Uso (desde la raíz, después de --verificar): node plantilla/largos/retomar-dudosas.mjs <slug>  — rehace con --retomar las oraciones que Whisper oyó mal en palabras comunes o números (desde 2026-12-12 los números cuentan)
 import { readFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 const slug = process.argv[2];
@@ -6,7 +6,7 @@ const dir = `videos/_largos/${slug}`;
 const meta = JSON.parse(readFileSync(`${dir}/tomas_meta.json`, "utf8"));
 const req = JSON.parse(readFileSync(`${dir}/tomas_request.json`, "utf8")).lines;
 const txt = Object.fromEntries(req.map((l) => [l.id, l.esperado]));
-const ign = /^(\d.*|ether|ethereum|vitalik|buterin|gavin|wood|hoskinson|charles|lubin|joseph|cryptokitties|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|diecinueve|treinta|veintiún|veinte|uno|mil|millones|millón|novecientos|ochenta|catorce|ciento|cientos|noventa|coma|por|pensa|queres|revisa|recorda|lee|pagas|elegis|nft|dao|classic|polkadot|cardano|solidity|evm|erc|eip|mev|gwei|dencun|pectra|fusaka|shanghai|glamsterdam|usds|dai|usdt|usdc|tether|usd|coin|uniswap|aave|chainlink|blobs?|rollup|slashing|nonce|require|y|un|de|el|la|es|a|o|en|lo|al|con)$/i;
+const ign = /^(ether|ethereum|vitalik|buterin|gavin|wood|hoskinson|charles|lubin|joseph|cryptokitties|pensa|queres|revisa|recorda|lee|pagas|elegis|nft|dao|classic|polkadot|cardano|solidity|evm|erc|eip|mev|gwei|dencun|pectra|fusaka|shanghai|glamsterdam|usds|dai|usdt|usdc|tether|usd|coin|uniswap|aave|chainlink|blobs?|rollup|slashing|nonce|require|y|un|de|el|la|es|a|o|en|lo|al|con)$/i;
 const frags = [];
 for (const m of meta) {
   if (m.score >= 1) continue;

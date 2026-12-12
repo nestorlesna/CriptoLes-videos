@@ -16,8 +16,8 @@ videos sin volver a planificar. Cada red tiene un video largo horizontal (o dos)
 | Ethereum | `ethereum-1-historia`, `ethereum-2-tecnico` | ✅ En `salida/largos/subidos/`. 6 Shorts renderizados, **voz por revisar** |
 | Capas 2 | `capas2-ethereum` | Largo y 5 Shorts renderizados, **voz y contenido por revisar** |
 | Polygon | `polygon` | Largo y 3 Shorts renderizados, **voz y contenido por revisar** |
-| Solana | `solana-1-historia`, `solana-2-tecnico` | Fichas escritas y validadas (cues OK, ~15 min c/u). 5 Shorts escritos y validados. **Sin renderizar** |
-| BNB Chain | `bnb-chain` | Ficha escrita y validada (cues OK, 14:39, 41 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
+| Solana | `solana-1-historia`, `solana-2-tecnico` | Largos renderizados (14:57 y 14:18), **voz y contenido por revisar** (17 y 31 oraciones dudosas). 5 Shorts escritos y validados, sin renderizar |
+| BNB Chain | `bnb-chain` | Largo renderizado (14:32), **voz y contenido por revisar** (18 oraciones dudosas). 4 Shorts escritos y validados, sin renderizar |
 | Tron | `tron` | Ficha escrita y validada (cues OK, 13:52, 37 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
 | XRP Ledger | `xrp-ledger` | Ficha escrita y validada (cues OK, 12:29, 27 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
 | TON | `ton` | Ficha escrita y validada (cues OK, 11:58, 26 escenas). 4 Shorts escritos y validados. **Sin renderizar** |
@@ -151,7 +151,7 @@ su estado: algunas, como Robinhood Chain, Tempo, Arc o MegaETH, son muy nuevas.
 2. **Escribir la ficha del largo** siguiendo los capítulos de esta guía. Correr `--info` (17,7 caracteres de voz ≈ 1 s).
 3. **Pronunciación:** sumar a `plantilla/largos/pronunciacion.json` los términos de la lista de cada red.
 4. `node plantilla/largos/make-largo.mjs <slug>` → mirar contact sheets y los `⚠` de `cue`.
-5. **Voz:** `--verificar` (Whisper) → `--retomar "fragmento"` en las frases mal oídas de verdad (ignorar cifras, siglas y el
+5. **Voz** (Chatterbox desde 2026-12-12, ver `AGENTS.md`): `--verificar` (Whisper) → `--retomar "fragmento"` en las frases mal oídas de verdad (ahora las cifras sí cuentan; ignorar siglas y el
    voseo que Whisper pasa a «tú»). Palabras que fallan siempre → `pronunciacion.json`, eligiendo la escritura con Whisper.
    Ver «Cuando una palabra suena mal» en `plantilla/largos/README.md`.
 6. `--render` en segundo plano, **con la PC sin suspenderse** (si se corta, volver a correr: retoma).

@@ -1,0 +1,42 @@
+TÍTULO
+Solana explicado: la apuesta por la velocidad, los cortes y el regreso | Cripto desde cero
+
+DESCRIPCIÓN
+SOLANA — La red que quiso ganar por velocidad: de dónde salió, por qué se cayó y cómo volvió.
+
+Quinta entrega de la serie sobre las grandes redes. Contamos la historia y la mecánica con ejemplos cotidianos. La parte técnica viene en la segunda entrega.
+
+CAPÍTULOS
+00:00 Introducción
+00:59 El problema del tiempo
+02:28 Anatoly y el reloj
+04:31 El golpe de 2022
+06:30 El regreso
+08:57 Cómo funciona, sin tecnicismos
+11:13 Mitos y verdades
+12:39 Ventajas y desventajas
+14:24 Lo que aprendiste
+
+GLOSARIO
+• Prueba de historia: una cadena de huellas que demuestra que pasó tiempo.
+• Validador: quien produce bloques y confirma operaciones.
+• Ranura: el turno corto de un validador para producir un bloque.
+• Memecoin: una moneda creada casi como un chiste, sin proyecto detrás.
+• Finalidad: el momento en que una operación ya no se puede revertir.
+
+OJO CON
+Ninguna red seria te promete ganancias ni te pide tu frase semilla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Solana por dentro: el modo técnico
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Solana #SOL #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+solana, qué es solana, solana explicado, historia de solana, prueba de historia, anatoly yakovenko, firedancer, alpenglow, memecoins, criptomonedas en español, cripto desde cero, las grandes redes

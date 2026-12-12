@@ -63,7 +63,7 @@
         {
           "kind": "analogia",
           "head": "La promesa de la tarjeta",
-          "a": { "icono": "tarjeta", "label": "Pagar con tarjeta", "detalle": "Instantáneo y barato", "cue": "tarjeta" },
+          "a": { "icono": "billetera", "label": "Pagar con tarjeta", "detalle": "Instantáneo y barato", "cue": "tarjeta" },
           "simbolo": "→",
           "b": { "icono": "red", "label": "Una blockchain", "detalle": "Lenta y cara", "cue": "esperar" },
           "vo": "La promesa era simple: pagar con una blockchain debería sentirse como pagar con tarjeta. Pasás la tarjeta, en un segundo se aprueba, y casi no pagás por el servicio. Las blockchains de 2017 no se sentían así: había que esperar, a veces minutos, y la comisión podía ser alta. Solana quiso cerrar esa brecha. No era un problema de marketing: era un problema de ingeniería."
@@ -82,7 +82,7 @@
           "a": { "icono": "reloj", "label": "Cada nodo", "detalle": "Tiene su propio reloj", "cue": "su propio reloj" },
           "simbolo": "≠",
           "b": { "icono": "cadena", "label": "La red", "detalle": "Necesita un orden único", "cue": "qué pasó primero" },
-          "vo": "Pensá en una sala con cien personas que tienen que anotar en un cuaderno, en el mismo orden, todo lo que pasa. Cada una tiene su propio reloj y ninguno coincide exactamente con el otro. Si dos personas anotan primero cosas distintas, los cuadernos dejan de coincidir. Una blockchain tiene ese problema, pero con computadoras repartidas por el mundo. Antes de saber qué pasó, hay que ponerse de acuerdo en qué pasó primero."
+          "vo": "Imaginá una sala con cien personas que tienen que anotar en un cuaderno, en el mismo orden, todo lo que pasa. Cada una tiene su propio reloj y ninguno coincide exactamente con el otro. Si dos personas anotan primero cosas distintas, los cuadernos dejan de coincidir. Una blockchain tiene ese problema, pero con computadoras repartidas por el mundo. Antes de saber qué pasó, hay que ponerse de acuerdo en qué pasó primero."
         },
         {
           "kind": "flujo",
@@ -92,7 +92,7 @@
             { "icono": "persona", "label": "Beto recibe", "cue": "Beto le paga" },
             { "icono": "persona", "label": "Beto paga", "cue": "el segundo pago" }
           ],
-          "vo": "El orden no es un detalle. Si Ana le paga a Beto y Beto le paga a Carla, el segundo pago solo es válido si el primero ya ocurrió. Si la red anota al revés, Beto aparece gastando plata que todavía no tenía. Por eso las blockchains gastan tanto esfuerzo en decidir el orden: no alcanza con saber qué operaciones existen, hay que acordar en qué secuencia ocurrieron."
+          "vo": "El orden no es un detalle. Si Ana le paga a Beto y Beto le paga a Carla, el segundo pago solo vale cuando el primero ya pasó. Si la red anota al revés, Beto aparece gastando plata que todavía no tenía. Por eso las blockchains gastan tanto esfuerzo en decidir el orden: no alcanza con saber qué operaciones existen, hay que acordar en qué orden pasaron."
         },
         {
           "kind": "ideas",
@@ -115,7 +115,7 @@
             { "text": "Descentralización", "cue": "descentralizada" }
           ],
           "consejo": { "text": "Ninguna red gana en las tres al mismo tiempo.", "cue": "la tercera" },
-          "vo": "Acá aparece una idea que vas a escuchar seguido: el trilema. Dice que una red no puede ser al mismo tiempo muy rápida, muy segura y muy descentralizada; si empuja dos, la tercera queda corta. No es una ley física, pero ayuda a entender las decisiones. Solana empujó la velocidad y la seguridad, y aceptó pagar con hardware más caro y menos participantes. Bitcoin hizo lo contrario."
+          "vo": "Acá aparece una idea que vas a escuchar seguido: el trilema. Dice que una red no puede ser al mismo tiempo muy rápida, muy segura y muy descentralizada; si mejorás dos, la tercera queda corta. No es una ley física, pero ayuda a entender las decisiones. Solana empujó la velocidad y la seguridad, y aceptó pagar con hardware más caro y menos participantes. Bitcoin hizo lo contrario."
         }
       ]
     },
@@ -144,7 +144,7 @@
             { "text": "Una cadena de huellas que prueba que pasó tiempo", "cue": "cadena de huellas" },
             { "text": "Cualquiera puede comprobarlo", "cue": "comprobar" }
           ],
-          "vo": "La idea central es tan simple que sorprende. En Bitcoin, para saber quién anota primero, las computadoras compiten gastando electricidad. Anatoly propuso medir el tiempo de otra manera: que la propia red llevara un reloj. Una cadena de huellas digitales, calculadas una detrás de otra, que demuestra que pasó tiempo entre un paso y el siguiente. Si cualquiera puede comprobar esa cadena, no hace falta que todos esperen a que llegue un bloque para saber en qué orden ocurrieron las cosas."
+          "vo": "La idea central es tan simple que sorprende. En Bitcoin, para saber quién anota primero, las computadoras compiten gastando electricidad. Anatoly propuso medir el tiempo de otra manera: que la propia cadena llevara un reloj. Una cadena de huellas digitales, calculadas una detrás de otra, que demuestra que pasó tiempo entre un paso y el siguiente. Si cualquiera puede comprobar esa cadena, no hace falta que todos esperen a que llegue un bloque para saber en qué orden ocurrieron las cosas."
         },
         {
           "kind": "analogia",
@@ -152,7 +152,7 @@
           "a": { "icono": "mensaje", "label": "Un sobre", "detalle": "Con la hora puesta", "cue": "sobre" },
           "simbolo": "→",
           "b": { "icono": "candado", "label": "Una huella", "detalle": "Que no se puede falsificar", "cue": "huella" },
-          "vo": "Imaginalo como un sobre que lleva la hora exacta estampada, pero en lugar de tinta usa matemática. Cada huella se calcula a partir de la anterior, así que para producir la siguiente hay que haber hecho el trabajo de la previa. Eso crea un orden que no se puede alterar sin rehacer todo. A ese mecanismo se lo llamó prueba de historia, y es lo que le permitió a Solana ordenar operaciones mucho más rápido que las redes que esperaban un bloque para decidir."
+          "vo": "Imaginalo como un sobre con la hora exacta estampada, pero en lugar de tinta usa matemática. Cada huella se calcula a partir de la anterior, así que para producir la siguiente hay que haber hecho el trabajo de la previa. Eso crea un orden que no se puede alterar sin volver a calcular todo. A ese mecanismo se lo llamó prueba de historia, y es lo que le permitió a Solana ordenar operaciones mucho más rápido que las redes que esperaban un bloque para decidir."
         },
         {
           "kind": "ideas",
@@ -163,7 +163,7 @@
             { "text": "Raj Gokal, Greg Fitzgerald y Stephen Akridge", "cue": "Gokal" },
             { "text": "Primero se llamó Loom", "cue": "Loom" }
           ],
-          "vo": "Detrás no hubo una sola persona. Con Anatoly se sumaron Raj Gokal, Greg Fitzgerald y Stephen Akridge, entre otros. El proyecto se llamó primero Loom y después pasó a Solana. El código se abrió en febrero de 2018, y la comunidad empezó a probarlo antes de que existiera una moneda valiosa. Esa mezcla de ingenieros de sistemas y gente de producto explica mucho de su carácter: obsesión por el rendimiento y poca paciencia para los discursos."
+          "vo": "Detrás no hubo una sola persona. Con Anatoly se sumaron Raj Gokal, Greg Fitzgerald y Stephen Akridge, entre otros. Al principio el proyecto se llamó Loom y después pasó a Solana. El código se abrió en febrero de 2018, y la comunidad empezó a probarlo antes de que existiera una moneda valiosa. Esa mezcla de ingenieros de sistemas y gente de producto explica mucho de su carácter: pasión por el rendimiento y poca paciencia para los discursos."
         },
         {
           "kind": "ideas",
@@ -193,7 +193,7 @@
             { "fecha": "2023", "titulo": "Otro corte", "detalle": "19 horas", "cue": "diecinueve horas" },
             { "fecha": "Feb 2024", "titulo": "Corte de 5 horas", "cue": "uno de cinco" }
           ],
-          "vo": "La historia no fue solo de crecimiento. En septiembre de 2021 la red se detuvo diecisiete horas: una venta de tokens saturó las colas de mensajes y tumbó a los validadores. En noviembre de 2022 llegó el golpe más duro, la quiebra de FTX, una casa de cambio enorme muy ligada a Solana. En 2023 hubo otro corte de diecinueve horas, y en febrero de 2024 uno de cinco. Cada caída era una herida a la promesa de velocidad."
+          "vo": "La historia no fue solo de crecimiento. En septiembre de 2021 la red se detuvo diecisiete horas: una venta de tokens saturó las colas de mensajes y tumbó a los nodos. En noviembre de 2022 llegó el golpe más duro, la quiebra de FTX, una casa de cambio enorme muy ligada a Solana. En 2023 hubo otro corte de diecinueve horas, y en febrero de 2024 uno de cinco. Cada caída era una herida a la promesa de velocidad."
         },
         {
           "kind": "alerta",
@@ -205,7 +205,7 @@
             { "text": "Los validadores se quedaban sin memoria", "cue": "sin memoria" }
           ],
           "consejo": { "text": "Una red rápida también puede atascarse.", "cue": "puede saturarse" },
-          "vo": "Las caídas no eran casualidad. Una red que acepta muchísimas operaciones por segundo puede saturarse si una aplicación genera demasiadas operaciones juntas. En 2021, una venta de tokens lanzó tantas operaciones que las colas de reenvío se desbordaron, los validadores se quedaron sin memoria y se detuvieron. No se perdió dinero, pero la red dejó de producir bloques. Era el costo de haber apostado todo a la velocidad."
+          "vo": "Esos cortes no eran casualidad. Una red que acepta muchísimas operaciones por segundo puede saturarse si una aplicación genera demasiadas operaciones juntas. En 2021, una venta de tokens lanzó tantas operaciones que las colas de reenvío se desbordaron, los validadores se quedaron sin memoria y se detuvieron. No se perdió dinero, pero la red dejó de producir bloques. Era el costo de haber apostado todo a la velocidad."
         },
         {
           "kind": "comparacion",
@@ -275,7 +275,7 @@
             { "text": "Un consenso nuevo, Alpenglow", "cue": "consenso nuevo" },
             { "text": "Pagos y dispositivos conectados", "cue": "dispositivos" }
           ],
-          "vo": "Mientras el público miraba las memecoins, los ingenieros hacían su trabajo. En diciembre de 2025 entró en producción Firedancer, un segundo programa para correr la red, escrito desde cero, que reduce la dependencia de un solo equipo. En octubre de 2026 se activó Alpenglow, un consenso nuevo que baja la finalidad a milisegundos. Y la red encontró otros usos: pagos con dólares digitales, redes de dispositivos como sensores o mapas, y hasta un teléfono propio."
+          "vo": "Mientras el público miraba las memecoins, los ingenieros hacían su trabajo. En diciembre de 2025 entró en producción Firedancer, un segundo programa para correr Solana, escrito desde cero, que reduce la dependencia de un solo equipo. En octubre de 2026 se activó Alpenglow, un consenso nuevo que baja la finalidad a milisegundos. Y la red encontró otros usos: pagos con dólares digitales, redes de dispositivos como sensores o mapas, y hasta un teléfono propio."
         },
         {
           "kind": "flujo",
@@ -285,7 +285,7 @@
             { "icono": "moneda", "label": "Pagan por usarlos", "cue": "pagan" },
             { "icono": "check", "label": "La red lo registra", "cue": "registra" }
           ],
-          "vo": "Uno de los usos menos conocidos es el de las redes de dispositivos, o DePIN. Hay proyectos que reparten sensores o instalan cámaras en autos para mapear calles, y pagan a quien los usa con tokens de la red. Helium, por ejemplo, arma una red de conectividad inalámbrica con equipos de particulares. Hivemapper construye mapas con cámaras montadas en vehículos. La blockchain sirve para registrar quién aportó qué y pagarle."
+          "vo": "Uno de los usos menos conocidos es el de las redes de dispositivos, o DePIN. Hay proyectos que reparten sensores o instalan cámaras en autos para mapear calles, y pagan a quien los usa con tokens de Solana. Helium, por ejemplo, arma una red de conexión sin cables con equipos de particulares. Hivemapper construye mapas con cámaras montadas en vehículos. La blockchain sirve para registrar qué puso cada uno y pagarle."
         },
         {
           "kind": "alerta",
@@ -297,7 +297,7 @@
             { "text": "No son una inversión seria", "cue": "inversión seria" }
           ],
           "consejo": { "text": "Si alguien te promete ganar fácil, desconfiá.", "cue": "ganar fácil" },
-          "vo": "Sobre las memecoins hay que ser claro. Se crean por miles por día, muchas sin ningún proyecto detrás, y la mayoría termina valiendo cero. No son una inversión seria. Algunas personas ganaron mucho, pero muchísimas más perdieron. Que una red tenga éxito no significa que todo lo que circula por ella sea bueno. Si alguien te promete ganar fácil con una moneda nueva, desconfiá: es el terreno favorito de las estafas."
+          "vo": "Sobre las memecoins hay que ser claro. Se crean por miles por día, muchas sin ningún proyecto detrás, y la mayoría termina valiendo cero. No son una inversión seria. Unos pocos ganaron mucho, pero muchísimos más perdieron. Que Solana tenga éxito no significa que todo lo que circula por ella sea bueno. Si alguien te promete ganar fácil con una moneda nueva, desconfiá: es el terreno favorito de las estafas."
         },
         {
           "kind": "ideas",
@@ -319,7 +319,7 @@
             { "text": "Se usa para hacer staking", "cue": "staking" },
             { "text": "Es la unidad de la red", "cue": "unidad" }
           ],
-          "vo": "Hablemos de su moneda, el SOL. Sirve para tres cosas. Primero, paga las comisiones: cada operación cuesta una fracción mínima. Segundo, se usa para hacer staking, es decir, para respaldar a un validador y recibir una parte de las recompensas. Y tercero, es la unidad con la que se mide todo lo que pasa en la red. Sin un poco de SOL, no podés mover nada, aunque tengas otros tokens."
+          "vo": "Hablemos de su moneda, el SOL. Sirve para tres cosas. Primero, paga las comisiones: cada operación cuesta una fracción mínima. En segundo lugar, se usa para hacer staking, es decir, para respaldar a un validador y recibir una parte de las recompensas. Y tercero, es la unidad con la que se mide todo lo que pasa en la red. Sin un poco de SOL, no podés mover nada, aunque tengas otros tokens."
         }
       ]
     },
@@ -334,8 +334,8 @@
           "head": "Un reloj compartido",
           "a": { "icono": "reloj", "label": "Un reloj para todos", "detalle": "Construido con matemática", "cue": "reloj compartido" },
           "simbolo": "→",
-          "b": { "icono": "etiqueta", "label": "Cada operación", "detalle": "Queda fechada", "cue": "fechada" },
-          "vo": "Para entender cómo funciona, volvamos al reloj. Solana tiene una especie de reloj compartido, construido con matemática, que le permite ordenar las operaciones sin esperar a que todos voten cada paso. Cada operación queda fechada en ese reloj. Cuando llega el turno de armar un bloque, el encargado ya sabe en qué orden van las cosas. Eso ahorra una enorme cantidad de idas y vueltas."
+          "b": { "icono": "etiqueta", "label": "Cada operación", "detalle": "Queda con su hora", "cue": "marcada con la hora" },
+          "vo": "Para entender cómo funciona, volvamos al reloj. Solana tiene una especie de reloj compartido, construido con matemática, que le permite ordenar las operaciones sin esperar a que todos voten cada paso. Cada operación queda marcada con la hora de ese reloj. Cuando llega el turno de armar un bloque, el encargado ya sabe en qué orden van las cosas. Eso ahorra muchísimos mensajes entre los nodos."
         },
         {
           "kind": "flujo",
@@ -346,7 +346,7 @@
             { "icono": "computadora", "label": "Se ejecuta", "detalle": "En paralelo", "cue": "en paralelo" },
             { "icono": "check", "label": "Queda confirmada", "detalle": "En segundos", "cue": "confirmada" }
           ],
-          "vo": "Veamos un pago. Primero lo firmás con tu clave, como en cualquier red. Después la operación va directo al próximo encargado de armar el bloque, sin pasar por una sala de espera larga. Ahí se ejecuta, y como muchas operaciones tocan cuentas distintas, se pueden procesar en paralelo. Finalmente queda confirmada, cada vez más rápido. La idea es que se sienta como usar una aplicación común, no como esperar un trámite."
+          "vo": "Veamos un ejemplo de pago. Primero lo firmás con tu clave, como en cualquier red. Después la operación va directo al próximo encargado de armar el bloque, sin pasar por una sala de espera larga. Ahí se ejecuta, y como muchas operaciones tocan cuentas distintas, se pueden procesar en paralelo. Finalmente queda confirmada, cada vez más rápido. La idea es que se sienta como usar una aplicación común, no como esperar un trámite."
         },
         {
           "kind": "comparacion",
@@ -369,7 +369,7 @@
               ]
             }
           ],
-          "vo": "El paralelismo se entiende con un supermercado. Si hay una sola caja, todos hacen fila y la espera crece. Si hay muchas cajas, cada cliente avanza por su lado, pero solo funciona si dos personas no necesitan el mismo producto al mismo tiempo. En Solana, cada operación declara qué cuentas va a tocar. Si dos operaciones no comparten cuentas, se pueden cobrar a la vez. Si comparten, hay que ordenarlas."
+          "vo": "El paralelismo se entiende con un supermercado. Si hay una sola caja, todos hacen fila y la espera crece. Si hay muchas cajas, cada cliente avanza por su lado, pero solo funciona si dos personas no necesitan el mismo producto al mismo tiempo. En Solana, cada operación avisa de antemano qué cuentas usa. Si dos operaciones no comparten cuentas, se pueden cobrar a la vez. Si comparten, hay que ordenarlas."
         },
         {
           "kind": "ideas",
@@ -380,7 +380,7 @@
             { "text": "Turnos cortísimos", "cue": "turnos son cortísimos" },
             { "text": "Si uno falla, sigue el siguiente", "cue": "con el siguiente" }
           ],
-          "vo": "¿Y quién arma los bloques? Los validadores se turnan. Cada uno tiene su momento para producir, y los turnos son cortísimos, de milisegundos. Eso evita que un solo participante controle la red durante mucho tiempo. Si el encargado de un turno falla o se retrasa, la red puede seguir con el siguiente. Es una máquina de relevos, donde cada corredor hace una fracción muy chica del trabajo."
+          "vo": "¿Y quién arma cada bloque? Los validadores se turnan. Cada uno tiene su momento para producir, y los turnos son cortísimos, de milisegundos. Eso evita que un solo participante controle la red durante mucho tiempo. Si el encargado de un turno falla o se retrasa, la red puede seguir con el siguiente. Es una máquina de relevos, donde cada corredor hace una fracción muy chica del trabajo."
         },
         {
           "kind": "ideas",
@@ -403,7 +403,7 @@
             { "text": "No evita que la red se caiga", "cue": "se caiga" }
           ],
           "consejo": { "text": "Es una pieza del motor, no el motor entero.", "cue": "pieza del motor" },
-          "vo": "Conviene no pedirle peras al olmo. La prueba de historia no prueba que un dato sea verdadero: solo prueba que pasó tiempo y que el orden es costoso de alterar. Tampoco reemplaza al consenso, que sigue decidiendo qué bloque vale. Y no evita que la red se caiga si algo sale mal. Es una pieza del motor, no el motor entero. Entender eso evita muchos malentendidos."
+          "vo": "Conviene no exagerar. La prueba de historia no prueba que un dato sea verdadero: solo prueba que pasó tiempo y que el orden es costoso de alterar. Tampoco reemplaza al consenso, que sigue decidiendo qué bloque vale. Y no evita que la red se caiga si algo sale mal. Es una pieza del motor, no el motor entero. Entender eso evita muchos malentendidos."
         }
       ]
     },
@@ -461,11 +461,11 @@
               "marca": "si",
               "items": [
                 { "text": "Pagos y aplicaciones de todo tipo", "cue": "aplicaciones de todo tipo" },
-                { "text": "Las memecoins son la parte más ruidosa", "cue": "parte más ruidosa" }
+                { "text": "Las memecoins son la parte más llamativa", "cue": "parte más llamativa" }
               ]
             }
           ],
-          "vo": "Tercer mito: que Solana es solo memecoins. La verdad es que las memecoins son la parte más ruidosa y visible, pero no la única. Sobre la red funcionan sistemas de pago con dólares digitales, redes de dispositivos como sensores y mapas, y aplicaciones de todo tipo. Que lo más llamativo sea el ruido no significa que no haya trabajo serio debajo."
+          "vo": "Tercer mito: que Solana es solo memecoins. La verdad es que las memecoins son la parte más llamativa, pero no la única. Sobre la red funcionan sistemas de pago con dólares digitales, redes de dispositivos como sensores y mapas, y aplicaciones de todo tipo. Que lo más llamativo sea el ruido no significa que no haya trabajo serio debajo."
         },
         {
           "kind": "comparacion",
@@ -483,7 +483,7 @@
               ]
             }
           ],
-          "vo": "Un cuarto mito: que cualquiera puede ser validador de Solana con una computadora común. La verdad es que pide hardware de centro de datos: muchos núcleos, mucha memoria, discos rápidos y una conexión veloz. Además, con el consenso nuevo hay una entrada que se paga por época. Eso no lo vuelve inaccesible, pero sí lo aleja de la idea de un entusiasta con una máquina en su casa."
+          "vo": "Un cuarto mito: que cualquiera puede ser validador de Solana con una computadora común. La verdad es que pide hardware de centro de datos: procesadores potentes, mucha memoria, discos rápidos y una conexión veloz. Además, con el consenso nuevo hay una entrada que se paga por época. Eso no lo vuelve inaccesible, pero sí lo aleja de la idea de un entusiasta con una máquina en su casa."
         }
       ]
     },
@@ -564,7 +564,7 @@
             { "text": "El costo de tu billetera", "cue": "billetera" }
           ],
           "consejo": { "text": "La comisión base no es el único número.", "cue": "solo una parte" },
-          "vo": "Cuando compares costos, mirá el total. La comisión base es mínima, pero existe la comisión de prioridad, que sube cuando la red está muy pedida. Además, crear una cuenta de token requiere un pequeño depósito que queda guardado. Y tu billetera o el servicio que uses pueden cobrar lo suyo. La comisión de la red es solo una parte de la cuenta. Leé siempre el detalle antes de firmar."
+          "vo": "Cuando compares costos, mirá el total. La comisión base es mínima, pero existe la comisión de prioridad, que sube cuando la red está muy pedida. Además, crear una cuenta de token requiere un pequeño depósito que queda guardado. Y la billetera o la app que uses también puede cobrar algo. La comisión de la red es solo una parte de la cuenta. Leé siempre el detalle antes de firmar."
         },
         {
           "kind": "alerta",
@@ -576,7 +576,7 @@
             { "text": "Probá con un monto chico", "cue": "monto chico" }
           ],
           "consejo": { "text": "La dirección puede verse igual en varias redes.", "cue": "verse igual" },
-          "vo": "Antes de mandar nada, tres controles. Que el destino acepte la red de Solana, porque una dirección puede verse igual en varias redes y el error cuesta caro. Que tengas un poco de SOL para pagar la comisión, aunque sea muy poco. Y si es la primera vez, probá con un monto chico, confirmá que llegó, y recién después mandá el resto."
+          "vo": "Antes de mandar nada, tres controles. Que el destino acepte la red de Solana, porque una dirección puede verse igual en varias cadenas y el error cuesta caro. Que tengas un poco de SOL para pagar la comisión, aunque sea muy poco. Si es la primera vez, mandá primero un monto chico; cuando llegue, recién ahí mandá el resto."
         }
       ]
     },
@@ -597,7 +597,7 @@
             { "text": "Las **memecoins** son ruido, no el todo", "cue": "memecoins" }
           ],
           "proximoCue": "próximo video",
-          "vo": "En resumen. Solana apostó a la velocidad por encima de todo. Para eso usa un reloj matemático que ordena las operaciones sin tanta espera. Tuvo cortes graves, sobre todo entre 2021 y 2024, y los fue superando con trabajo técnico. Hoy tiene más de un programa para correr la red y un consenso nuevo. Y las memecoins, aunque sean lo más ruidoso, no son todo lo que pasa por ella. En el próximo video abrimos la máquina: la prueba de historia, el consenso, las comisiones y el costo de ser validador. Te espero ahí."
+          "vo": "En resumen. Solana apostó a la velocidad por encima de todo. Para eso usa un reloj matemático que ordena las operaciones sin tanta espera. Tuvo cortes graves, sobre todo entre 2021 y 2024, y los fue superando con trabajo técnico. Hoy tiene más de un programa para correr la red y un consenso nuevo. Y las memecoins, aunque sean lo más llamativo, no son todo lo que pasa por ella. En el próximo video abrimos la máquina: la prueba de historia, el consenso, las comisiones y el costo de ser validador. Te espero ahí."
         }
       ]
     }

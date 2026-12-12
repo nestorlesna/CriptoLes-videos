@@ -7,8 +7,10 @@ import { fileURLToPath } from "node:url";
 const PY = join(dirname(fileURLToPath(import.meta.url)), "largos", "tomas-voz.py");
 
 // modo "auto" | "retomar" | "verificar". Los wav están en <dir>/assets/voice/<id>.wav. Devuelve el resultado por línea.
-export function verificarVoz(dir, { lines, voice, speed = 1.0, modo = "auto", tomas = 6 }) {
-  writeFileSync(join(dir, "tomas_request.json"), JSON.stringify({ voice, speed, modo, tomas, lines }));
+// voz = configMotor(motor) de plantilla/voz.mjs: con Chatterbox las tomas nuevas se generan con Chatterbox.
+export function verificarVoz(dir, { lines, voz, speed = 1.0, modo = "auto", tomas = 6 }) {
+  const { motor, voice, ...chatterbox } = voz;
+  writeFileSync(join(dir, "tomas_request.json"), JSON.stringify({ motor, voice, speed, modo, tomas, lines, ...(motor === "chatterbox" ? { chatterbox } : {}) }));
   const r = spawnSync(`python "${PY}" tomas_request.json tomas_meta.json`, { cwd: dir, shell: true, stdio: "inherit" });
   if (r.status !== 0) throw new Error("falló el control de voz con Whisper (para saltearlo: --no-whisper)");
   return JSON.parse(readFileSync(join(dir, "tomas_meta.json"), "utf8"));

@@ -9,7 +9,7 @@
 //   … <slug> --verificar             transcribe TODAS las oraciones con Whisper y lista las que no se entienden (no cambia nada)
 // Siempre que se genera el video, Whisper controla las oraciones nuevas y rehace las que no se entienden (--no-whisper lo saltea).
 //
-// Flags: --no-check · --no-snapshot · --draft (render borrador)
+// Flags: --no-check · --no-snapshot · --draft (render borrador) · --motor piper|chatterbox (por defecto el de plantilla/voz.json)
 // A diferencia de los Shorts: la voz se genera por ORACIÓN (los cue y los subtítulos usan tiempos reales), cada capítulo es un
 // proyecto HyperFrames sin audio, y el audio completo (voz + música) se arma aparte con precisión de muestra.
 import { spawnSync } from "node:child_process";
@@ -19,6 +19,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { identidadActiva } from "../build-index.mjs";
 import { informarDudas, verificarVoz } from "../verificar-voz.mjs";
+import { comandoTTS, configMotor, creditoVoz, mapaChatterbox, motorVoz, textoChatterbox } from "../voz.mjs";
 import { esc, iconoL, kit, norm, plain, rich } from "./kit-largo.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -28,10 +29,11 @@ const HF = "npx --yes hyperframes@0.10.10";
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
 const opt = (f) => (args.includes(f) ? args[args.indexOf(f) + 1] : null);
-const CON_VALOR = ["--cap", "--retomar", "--tomas"];
+const CON_VALOR = ["--cap", "--retomar", "--tomas", "--motor"];
 const slug = args.find((a, i) => !a.startsWith("--") && !CON_VALOR.includes(args[i - 1]));
 const optAll = (f) => args.flatMap((a, i) => (a === f && args[i + 1] ? [args[i + 1]] : []));
-const VOICE = "es_AR-daniela-high";
+const MOTOR = motorVoz(args);
+const VOZ = configMotor(MOTOR);
 const VO_LEAD = 0.35, GAP = 0.3, TAIL = 0.65, CPS = 17.7; // CPS: caracteres por segundo incluyendo pausas (solo para --info)
 const SUB_MAX = 112; // caracteres por subtítulo (2 líneas)
 const MAX_VACIO = 2; // segundos máximos de escenario vacío al abrir una escena
@@ -50,6 +52,8 @@ const clock = (t) => {
 // ── Voz ───────────────────────────────────────────────────────────────────────────────────────────────────────────────
 const pron = () => ({ ...JSON.parse(readFileSync(join(PLANTILLA, "pronunciacion.json"), "utf8")), ...JSON.parse(readFileSync(join(HERE, "pronunciacion.json"), "utf8")) });
 function vozText(s, map) {
+  // Chatterbox: sin los trucos de Piper de abajo y con los números en palabras (plantilla/voz.mjs)
+  if (MOTOR === "chatterbox") return textoChatterbox(plain(s), mapaChatterbox(map));
   let out = plain(s);
   // Claves más largas primero: "Bitcoin Core" antes que "Bitcoin".
   for (const k of Object.keys(map).filter((x) => !x.startsWith("_")).sort((a, b) => b.length - a.length)) {
@@ -115,20 +119,22 @@ function generarVoz(dir, caps) {
   const faltan = new Map();
   for (const c of caps) for (const e of c.escenas) {
     e.oraciones = oraciones(e.vo || "").map((t) => {
-      const say = vozText(t, map), key = hash(say);
+      // con Chatterbox la clave lleva el motor: la misma oración con Piper es otro wav
+      const say = vozText(t, map), key = hash(MOTOR === "piper" ? say : `${MOTOR}|${say}`);
       if (!manifest[key] || !existsSync(join(dir, "assets", "voice", `${key}.wav`))) faltan.set(key, say);
       return { t, key };
     });
   }
   if (faltan.size) {
     console.log(`· voz: ${faltan.size} oraciones nuevas`);
-    writeFileSync(join(dir, "audio_request.json"), JSON.stringify({ provider: "piper", speed: 1.0, voice: VOICE, lines: [...faltan].map(([id, text]) => ({ id, text })) }));
-    const r = spawnSync(`python "${join(PLANTILLA, "piper-tts.py")}" audio_request.json audio_engine_meta.json`, { cwd: dir, shell: true, stdio: "pipe", encoding: "utf8" });
-    if (r.status !== 0) { console.error(r.stderr); throw new Error("piper falló"); }
+    writeFileSync(join(dir, "audio_request.json"), JSON.stringify({ provider: MOTOR, speed: 1.0, voice: VOZ.voice, lines: [...faltan].map(([id, text]) => ({ id, text })) }));
+    const r = spawnSync(comandoTTS(MOTOR), { cwd: dir, shell: true, stdio: ["ignore", "inherit", "pipe"], encoding: "utf8" });
+    if (r.status !== 0) { console.error(r.stderr); throw new Error(`${MOTOR} falló`); }
     const meta = JSON.parse(readFileSync(join(dir, "audio_engine_meta.json"), "utf8"));
     meta.voices.forEach((v) => (manifest[v.id] = v.duration_s));
     writeFileSync(manifestPath, JSON.stringify(manifest, null, 0));
   } else console.log("· voz: sin cambios");
+  writeFileSync(join(dir, "voz-motor.txt"), MOTOR); // para el crédito de la descripción de YouTube
   // Control con Whisper: Piper es aleatorio, así que lo que no se entiende se vuelve a generar (ver tomas-voz.py).
   const todas = new Map();
   for (const c of caps) for (const e of c.escenas) for (const o of e.oraciones)
@@ -139,7 +145,7 @@ function generarVoz(dir, caps) {
     writeFileSync(manifestPath, JSON.stringify(manifest, null, 0));
   };
   if (has("--verificar")) {
-    informarDudas(dir, lines, verificarVoz(dir, { lines, voice: VOICE, modo: "verificar" }));
+    informarDudas(dir, lines, verificarVoz(dir, { lines, voz: VOZ, modo: "verificar" }));
     process.exit(0);
   }
   const frags = optAll("--retomar").map((f) => f.toLowerCase());
@@ -147,12 +153,12 @@ function generarVoz(dir, caps) {
     const pedidas = lines.filter((l) => frags.some((f) => l.esperado.toLowerCase().includes(f)));
     if (!pedidas.length) throw new Error(`ninguna oración contiene: ${frags.join(" / ")}`);
     console.log(`· whisper: retomando ${pedidas.length} oraciones`);
-    actualizar(verificarVoz(dir, { lines: pedidas, voice: VOICE, modo: "retomar", tomas: Number(opt("--tomas") || 6) }));
+    actualizar(verificarVoz(dir, { lines: pedidas, voz: VOZ, modo: "retomar", tomas: Number(opt("--tomas") || 6) }));
   }
   let dudas = [];
   if (!has("--no-whisper")) {
     console.log(`· whisper: controlando ${lines.length} oraciones (solo escucha las nuevas o cambiadas)`);
-    const res = verificarVoz(dir, { lines, voice: VOICE, tomas: Number(opt("--tomas") || 6) });
+    const res = verificarVoz(dir, { lines, voz: VOZ, tomas: Number(opt("--tomas") || 6) });
     actualizar(res);
     dudas = informarDudas(dir, lines, res);
   }
@@ -337,7 +343,8 @@ function exportarYoutube(spec, caps) {
   let desc = yt.descripcion.replace("{{CAPITULOS}}", capsTxt).replace("{{DESLINDE}}", deslinde).replace("{{SIGUIENTE}}", spec.proximo || "se viene pronto");
   if (!desc.includes("Voz: Daniela")) {
     const lines = desc.split("\n"), tags = lines.pop();
-    desc = [...lines, "🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.", "", tags].join("\n");
+    const f = join(ROOT, "videos", "_largos", spec.slug, "voz-motor.txt");
+    desc = [...lines, creditoVoz(existsSync(f) ? readFileSync(f, "utf8").trim() : MOTOR), "", tags].join("\n");
   }
   const tags = yt.tags || [];
   if ([...yt.titulo].length > 100) warns.push(`título de ${[...yt.titulo].length} caracteres`);

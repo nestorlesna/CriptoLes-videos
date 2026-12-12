@@ -11,6 +11,7 @@
 //   node plantilla/make-video.mjs <slug> --identidad <id>  mismo video con otra identidad visual (videos/_identidad-<id>/)
 //
 // Flags: --force-tts (regenera la voz aunque el texto no cambió) · --no-check · --no-snapshot · --no-whisper
+//        --motor piper|chatterbox (motor de voz; por defecto el de plantilla/voz.json)
 // La voz se controla siempre con Whisper: lo que no se entiende se vuelve a generar y lo que sigue dudoso se informa.
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -20,6 +21,7 @@ import { fileURLToPath } from "node:url";
 import { buildIndex, identidadActiva } from "./build-index.mjs";
 import { ICON_NAMES, icono } from "./iconos.mjs";
 import { informarDudas, verificarVoz } from "./verificar-voz.mjs";
+import { comandoTTS, configMotor, creditoVoz, mapaChatterbox, motorVoz, textoChatterbox } from "./voz.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, "..");
@@ -27,7 +29,8 @@ export const HF = "npx --yes hyperframes@0.10.10";
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
 const opt = (f) => (args.includes(f) ? args[args.indexOf(f) + 1] : null);
-const slug = args.find((a, i) => !a.startsWith("--") && args[i - 1] !== "--identidad");
+const slug = args.find((a, i) => !a.startsWith("--") && !["--identidad", "--motor"].includes(args[i - 1]));
+const MOTOR = motorVoz(args);
 
 const sh = (cmd, cwd, inherit = true) => {
   console.log(`$ ${cmd}`);
@@ -81,7 +84,11 @@ const outPath = (file) => subidoPath(file) || join(ROOT, "salida", file);
 const foundPath = (file) => subidoPath(file) || viejoPath(file) || join(ROOT, "salida", file);
 const rel = (f) => f.slice(ROOT.length + 1).replace(/\\/g, "/");
 
-const VOICE_CREDIT = "🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.";
+// Crédito según el motor con el que se generó la voz de ESE video (audio_engine_meta.json), no el motor por defecto.
+const motorDelVideo = (slug) => {
+  const f = join(ROOT, "videos", slug, "audio_engine_meta.json");
+  return existsSync(f) ? JSON.parse(readFileSync(f, "utf8")).tts_provider || "piper" : MOTOR;
+};
 const DESLINDE = () => readFileSync(join(HERE, "youtube-deslinde.txt"), "utf8").trim();
 
 // salida/<slug>.youtube.txt — TÍTULO / DESCRIPCIÓN / TAGS listos para YouTube Studio. Devuelve los avisos de validación.
@@ -97,7 +104,7 @@ export function exportYoutube(spec) {
   // Crédito de la voz (CC BY-SA 4.0): antes de la línea de hashtags (la última).
   if (!desc.includes("Voz: Daniela")) {
     const lines = desc.split("\n"), tags = lines.pop();
-    desc = [...lines, VOICE_CREDIT, "", tags].join("\n");
+    desc = [...lines, creditoVoz(motorDelVideo(spec.slug)), "", tags].join("\n");
   }
   const tags = yt.tags || [];
   if ([...yt.titulo].length > 100) warns.push(`título de ${[...yt.titulo].length} caracteres (máx. 100)`);
@@ -150,7 +157,7 @@ ${frames.map((f, i) => `
 `).join("")}`);
   writeFileSync(join(dir, "SCRIPT.md"), `# SCRIPT — ${spec.slug}
 
-**Voice:** es_AR-daniela-high (piper, español rioplatense)
+**Voice:** ${MOTOR === "piper" ? "es_AR-daniela-high (piper, español rioplatense)" : "Daniela clonada con Chatterbox multilingüe (es)"}
 **Voice direction:** Cercana, clara y tranquila; explica como a un amigo que nunca escuchó del tema.
 
 ---
@@ -161,11 +168,13 @@ ${frames.map((f, i) => `
 `).join("")}`);
 }
 
-// Voz: Piper local con Daniela (es_AR). El subtítulo muestra el texto tal cual; a la voz se le aplica
-// plantilla/pronunciacion.json (palabras en inglés que Daniela lee mal) y se le sacan los ** de acento.
-const PIPER_VOICE = "es_AR-daniela-high";
+// Voz: Daniela, con Piper o con Chatterbox (plantilla/voz.json, voz.mjs). El subtítulo muestra el texto tal cual; a la voz
+// se le aplica plantilla/pronunciacion.json (palabras en inglés que Daniela lee mal) y se le sacan los ** de acento.
+// Con Chatterbox: sin los trucos propios de Piper y con los números en palabras (ver textoChatterbox en voz.mjs).
+const VOZ = configMotor(MOTOR);
 function vozText(s) {
   const map = JSON.parse(readFileSync(join(HERE, "pronunciacion.json"), "utf8"));
+  if (MOTOR === "chatterbox") return textoChatterbox(String(s).replace(/\*\*/g, ""), mapaChatterbox(map));
   let out = String(s).replace(/\*\*/g, "");
   for (const [k, v] of Object.entries(map)) if (!k.startsWith("_")) out = out.replace(new RegExp(`(?<![\\p{L}])${k}(?![\\p{L}])`, "gu"), v);
   // "r" suave antes de consonante (servidor, participar…): Daniela la pierde; un espacio tras la r la devuelve (probado de oído).
@@ -174,7 +183,7 @@ function vozText(s) {
   return out;
 }
 function tts(dir, spec, frames) {
-  const request = { provider: "piper", speed: spec.voiceSpeed ?? 1.0, voice: PIPER_VOICE, lines: frames.map((f) => ({ id: f.id, text: vozText(f.vo) })) };
+  const request = { provider: MOTOR, speed: spec.voiceSpeed ?? 1.0, voice: VOZ.voice, lines: frames.map((f) => ({ id: f.id, text: vozText(f.vo) })) };
   const reqPath = join(dir, "audio_request.json");
   const prev = existsSync(reqPath) ? readFileSync(reqPath, "utf8") : "";
   const next = JSON.stringify(request, null, 2);
@@ -183,7 +192,7 @@ function tts(dir, spec, frames) {
     return true;
   }
   writeFileSync(reqPath, next);
-  return sh(`python "${join(HERE, "piper-tts.py")}" audio_request.json audio_engine_meta.json`, dir).status === 0;
+  return sh(comandoTTS(MOTOR), dir).status === 0;
 }
 
 // Whisper escucha cada escena; si una palabra no se entiende rehace sus oraciones y actualiza las duraciones.
@@ -195,7 +204,7 @@ function controlarVoz(dir, spec, frames) {
     esperado: esperado(f.vo),
     partes: esperado(f.vo).split(/(?<=[.!?…])\s+(?=[¿¡"«A-ZÁÉÍÓÚÑ0-9])/u).map((o) => ({ text: vozText(o), esperado: o })),
   }));
-  const res = verificarVoz(dir, { lines, voice: PIPER_VOICE, speed: spec.voiceSpeed ?? 1.0 });
+  const res = verificarVoz(dir, { lines, voz: VOZ, speed: spec.voiceSpeed ?? 1.0 });
   const metaPath = join(dir, "audio_engine_meta.json");
   const meta = JSON.parse(readFileSync(metaPath, "utf8"));
   const dur = Object.fromEntries(res.map((v) => [v.id, v.duration_s]));
@@ -325,10 +334,11 @@ function pronunciacion() {
   const words = Object.keys(map).filter((k) => !k.startsWith("_") && (!slug || k.toLowerCase() === slug.toLowerCase()));
   const lines = words.flatMap((w, i) => [
     { id: `${String(i).padStart(2, "0")}a`, text: `Tal cual: hoy hablamos de ${w}.` },
-    { id: `${String(i).padStart(2, "0")}b`, text: `Ajustada: hoy hablamos de ${map[w]}.` },
+    // con Chatterbox, "ajustada" es lo que de verdad lee (sin los trucos de Piper y con pronunciacion-chatterbox.json)
+    { id: `${String(i).padStart(2, "0")}b`, text: `Ajustada: hoy hablamos de ${MOTOR === "chatterbox" ? vozText(w) : map[w]}.` },
   ]);
-  writeFileSync(join(dir, "req.json"), JSON.stringify({ voice: PIPER_VOICE, speed: 1.0, lines }));
-  if (sh(`python "${join(HERE, "piper-tts.py")}" req.json meta.json`, dir, false).status !== 0) throw new Error("piper falló");
+  writeFileSync(join(dir, "req.json"), JSON.stringify({ voice: VOZ.voice, speed: 1.0, lines }));
+  if (sh(comandoTTS(MOTOR, "req.json", "meta.json"), dir, false).status !== 0) throw new Error(`${MOTOR} falló`);
   const list = [];
   words.forEach((w, i) => {
     const n = String(i).padStart(2, "0"), out = `${w.replace(/[^\w]/g, "_")}.wav`;
@@ -337,7 +347,7 @@ function pronunciacion() {
   });
   writeFileSync(join(dir, "lista.txt"), list.join("\n"));
   spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", "lista.txt", "todas.wav"], { cwd: dir });
-  console.log(`✓ videos/_pronunciacion/ — ${words.length} palabras (todas.wav + una por palabra: primero tal cual, después ajustada)`);
+  console.log(`✓ videos/_pronunciacion/ (${MOTOR}) — ${words.length} palabras (todas.wav + una por palabra: primero tal cual, después ajustada)`);
 }
 
 function main() {

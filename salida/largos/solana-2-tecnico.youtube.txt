@@ -1,0 +1,45 @@
+TÍTULO
+Solana por dentro: prueba de historia, Alpenglow, Sealevel y comisiones | Cripto desde cero
+
+DESCRIPCIÓN
+SOLANA POR DENTRO — El modo técnico: cómo ordena, cómo consensúa, cómo ejecuta en paralelo y cuánto cuesta.
+
+Segunda parte de la serie sobre Solana. Si no viste la primera, conviene empezar por ahí.
+
+CAPÍTULOS
+00:00 Introducción
+00:40 Prueba de historia
+02:04 Consenso: de Tower BFT a Alpenglow
+03:59 Sin sala de espera
+05:18 Ejecución en paralelo
+07:00 Comisiones
+08:01 El costo de ser validador
+09:26 Clientes
+10:33 Tokens en Solana
+11:41 Monedas importantes
+12:47 Desafíos
+13:51 Lo que te llevás
+
+GLOSARIO
+• Prueba de historia: cadena de hashes que demuestra que pasó tiempo.
+• Alpenglow: el consenso nuevo, activo desde octubre de 2026.
+• Sealevel: ejecución en paralelo según las cuentas que toca cada operación.
+• Unidad de cómputo: la medida del trabajo que gasta una operación.
+• MEV: la ventaja que saca quien puede ordenar operaciones.
+
+OJO CON
+Nadie legítimo te pide tu frase semilla. Ninguna herramienta técnica ni soporte la necesita. Nunca.
+
+SIGUIENTE VIDEO: BNB Chain: comodidad o control
+
+Si te sirvió, dejá tu like, guardalo y compartilo con otro curioso.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.
+
+#Solana #Blockchain #Alpenglow #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+solana técnico, prueba de historia, proof of history, alpenglow, tower bft, sealevel, gulf stream, turbine, firedancer, comisiones solana, criptomonedas en español, cripto desde cero

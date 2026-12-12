@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "¿Creés que Bitcoin fue el primer intento de dinero por internet? Antes hubo veinte años de pruebas."
+    },
+    {
+      "id": "02",
+      "text": "Los cypherpunks querían usar la criptografía para cuidar la privacidad y comerciar sin pedir permiso."
+    },
+    {
+      "id": "03",
+      "text": "En mil novecientos ochenta y nueve David Chaum creó DigiCash. Sus pagos eran privados, pero cuando la empresa quebró, murió."
+    },
+    {
+      "id": "04",
+      "text": "Luego llegaron Hashcash y su trabajo costoso, bi mani con copias para todos y Bit Gold con escasez."
+    },
+    {
+      "id": "05",
+      "text": "Faltaba lo más difícil: que desconocidos, con tramposos en el medio, acordaran una sola lista."
+    },
+    {
+      "id": "06",
+      "text": "En dos mil ocho, Satoshi unió esas piezas en una propuesta que no dependía de ninguna empresa."
+    },
+    {
+      "id": "07",
+      "text": "Bitcoin fue el que logró juntar todo. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.881,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "¿Crees que Bitcoin fue el primer intento de dinero por Internet? Antes hubo 20 años de pruebas."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.09,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Los cypherpunks querían usar la criptografía para cuidar la privacidad y comerciar sin pedir permiso."
+  },
+  {
+    "id": "03",
+    "duration_s": 8.102,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En 1989, David Chaum creó DigiCash, sus pagos eran privados, pero cuando la empresa quebró, murió."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.731,
+    "score": 0.914,
+    "faltan": [],
+    "oido": "Luego llegaron Hashcash y su trabajo costoso, B-Money con copias para todos y Bitcoin con escasez."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.499,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Faltaba lo más difícil, que desconocidos con tramposos en el medio acordaran una sola lista."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.827,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En 2008 Satoshi unió esas piezas en una propuesta que no dependía de ninguna empresa."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.746,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Bitcoin fue el que logró juntar todo. La historia completa está en el video largo de Bitcoin en el canal."
+  }
+]

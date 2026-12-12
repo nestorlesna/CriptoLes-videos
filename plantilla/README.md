@@ -64,7 +64,7 @@ Flags: `--force-tts`, `--no-check`, `--no-snapshot`, `--no-whisper`. HyperFrames
   "nivel": "Básico 0",                 // aparece en la barra superior y en el hook
   "descripcion": "…",                  // la del CSV
   "revisado": false, "notas": "",      // columnas del checklist
-  "voiceSpeed": 1.0,                   // Piper + Daniela es_AR (fijo)
+  "voiceSpeed": 1.0,                   // solo Piper; Chatterbox lo ignora (sin control de velocidad)
   "music": true, "musicVolume": 0.18,  // cama compartida plantilla/musica/bgm-base.wav con fade in/out
   "youtube": { "titulo": "…", "descripcion": "…", "tags": [] },
   "miniatura": { "escena": "hook", "elemento": null, "zoom": 1, "dy": 0, "head": null },
@@ -231,20 +231,62 @@ Formato: vertical 1080×1920 (Shorts). 16:9 todavía no está implementado (est�
 
 ## Voz
 
-**Piper** local con **Daniela (es_AR-daniela-high)**, velocidad normal (aprobada; no proponer otras). `plantilla/piper-tts.py`.
+La voz es siempre **Daniela**. Hay dos motores y se elige en `plantilla/voz.json` (`"motor"`); para una corrida suelta,
+`--motor piper` o `--motor chatterbox` en `make-video.mjs` o `make-largo.mjs`. El código común está en `plantilla/voz.mjs`.
+Los dos dejan el mismo wav (22050 Hz, mono) y el mismo `audio_engine_meta.json`, así que composición, subtítulos, audio de
+los largos y Whisper no cambian. El crédito de la descripción de YouTube sale del motor con el que se generó **ese** video.
+
+### Piper (motor anterior, queda de respaldo con `--motor piper`)
+
+**Daniela (es_AR-daniela-high)**, velocidad normal (aprobada; no proponer otras). `plantilla/piper-tts.py`.
 - PC nueva: `python -m pip install piper-tts` y bajar el modelo (no va a git, 114 MB) a `plantilla/voces-piper/`:
   `https://huggingface.co/rhasspy/piper-voices/resolve/main/es/es_AR/daniela/high/es_AR-daniela-high.onnx` (+ `.onnx.json`).
 - Palabras en inglés (Bitcoin, blockchain, wallet…): `plantilla/pronunciacion.json` cambia cómo se escriben **solo para la voz**.
   Antes de sumar o cambiar una entrada: `--pronunciacion <palabra>` y escucharla.
 - Licencia CC BY-SA 4.0: crédito automático en la descripción. Edge TTS da 403; Kokoro suena robótico (descartados).
 
+### Chatterbox clonando a Daniela (motor por defecto desde 2026-12-12)
+
+Chatterbox multilingüe (Resemble AI, licencia MIT) genera la voz con el timbre de Daniela a partir de
+`plantilla/voces-chatterbox/ref-daniela.wav` (11 s de Piper). Suena más natural que Piper (elegido de oído y aprobado con el Short `red-btc-antes-de-bitcoin` el 2026-12-12).
+`plantilla/chatterbox-tts.py`, con su propio Python: `plantilla/voces-chatterbox/.venv` (torch 2.6 + CUDA 12.4, no va a git).
+- **Números en palabras, solo para la voz:** Chatterbox lee mal las cifras (1989 → «1949»). `numerosEnLetras()` de
+  `voz.mjs` los pasa a palabras al mandar el texto («1989» → «mil novecientos ochenta y nueve», «21 millones» →
+  «veintiún millones», «0,3 %» → «cero coma tres por ciento», «210.000» → «doscientos diez mil»). La ficha y el subtítulo
+  siguen mostrando la cifra: **no hace falta escribir los números con letras en las fichas.** Las cifras pegadas a letras
+  («ERC-20», «L1», «secp256k1») no se tocan: van en los mapas de pronunciación.
+- **Pronunciación:** usa `pronunciacion.json` (y `largos/pronunciacion.json` en los largos) **sin los trucos propios de
+  Piper** (palabras partidas como «pú blica», «cer rada», «sal do», la ñ escrita «ni», la «r» partida y la «s h»): a
+  Chatterbox le meten pausas. Lo que necesite solo Chatterbox va en `plantilla/pronunciacion-chatterbox.json`, que gana.
+  `--pronunciacion <palabra> --motor chatterbox` genera la prueba con Chatterbox.
+- **Reproducible:** cada línea se genera con la semilla de `voz.json`; misma frase = mismo audio. Las tomas nuevas de
+  Whisper usan semillas al azar (si no, saldrían iguales).
+- **Frases largas:** más de ~220 caracteres se generan oración por oración y se unen con una pausa corta.
+- **Tiempo:** unos 10–15 s por línea en la Quadro P3000 (un Short, 2–3 min; un largo de ~250 oraciones, ~1 h la primera
+  vez; después solo las oraciones nuevas). Habla ~15 % más lento que Piper: las escenas se ajustan solas, pero en los
+  Shorts mirar que no pase de 60 s. No tiene control de velocidad (`voiceSpeed` se ignora).
+- Mete una marca de agua inaudible (PerTh, de Resemble AI) en el audio. No afecta a YouTube.
+- **Largos:** las oraciones de Chatterbox tienen otra clave que las de Piper (no se pisan): cambiar de motor regenera todo
+  el largo; volver al anterior reutiliza lo que ya estaba.
+- **PC nueva:** `python -m venv plantilla/voces-chatterbox/.venv`, después con ese python:
+  `pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124` y `pip install chatterbox-tts`.
+  La primera corrida baja el modelo de Hugging Face (~3 GB, queda en la caché del usuario).
+
+**Motor por defecto:** `"motor": "chatterbox"` en `plantilla/voz.json`. Los videos hechos con Piper no cambian hasta que
+se vuelvan a generar (entonces la voz se regenera con Chatterbox, porque cambia el pedido). Para volver a Piper:
+`"motor": "piper"` (o `--motor piper` en una corrida).
+
 ## Control de voz con Whisper (siempre)
 
 Cada vez que se genera un video, Whisper (local) escucha la voz. Si una palabra no se entiende, se generan hasta 6 tomas de
 esas oraciones y queda la mejor (nunca una peor que la actual). Lo que sigue dudoso se lista al final, en
 `videos/<slug>/voz-dudosas.txt` y en las Notas del CHECKLIST: **escucharlo antes de publicar**. Lo ya verificado no se
-vuelve a escuchar. Cifras, voseo y los nombres en inglés de `largos/verificacion.json` no cuentan como error, así que
+vuelve a escuchar. El voseo y los nombres en inglés de `largos/verificacion.json` no cuentan como error, así que
 las palabras en inglés hay que seguir revisándolas de oído. Necesita `python -m pip install faster-whisper`.
+- **Números (desde 2026-12-12):** la ficha y lo que oye Whisper se pasan a palabras con la misma función antes de comparar,
+  así que un número mal dicho (1989 leído «1949») se marca y se rehace como cualquier palabra. Antes las cifras se ignoraban.
+- **Con Chatterbox:** las tomas nuevas se generan con Chatterbox (un solo proceso que carga el modelo una vez), y si
+  Whisper oye bastante más de lo que dice el texto se marca «(audio de más)» (Chatterbox a veces balbucea al final).
 
 ## Skills
 

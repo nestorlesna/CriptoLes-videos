@@ -43,7 +43,7 @@
         ],
         "sub": "La red que nació como un accesorio",
         "ticker": "BNB",
-        "vo": "En el video anterior vimos Solana, la red que apostó todo a la velocidad. Hoy toca una red que nació como un accesorio de una casa de cambio y terminó siendo una de las blockchains más usadas del mundo. Se llama BNB Chain. Su historia es la historia de la comodidad: hacer las cosas rápido, barato y sin pensarlo demasiado. Y también es la historia de lo que esa comodidad cuesta. Porque cuando algo es muy cómodo, conviene preguntarse quién lo hace posible, y qué pasaría si esa persona, o esa empresa, decidiera parar."
+        "vo": "En el video anterior vimos Solana, la red que apostó por la velocidad. Hoy toca una cadena que nació como un accesorio de una casa de cambio y terminó siendo una de las blockchains más usadas del mundo. Se llama BNB Chain. Su historia es la historia de la comodidad: hacer las cosas rápido, barato y sin pensarlo demasiado. Y también es la historia de lo que esa comodidad cuesta. Porque cuando algo es muy cómodo, conviene preguntarse quién lo hace posible, y qué pasaría si esa persona, o esa empresa, decidiera parar."
       },
       "escenas": [
         {
@@ -103,7 +103,7 @@
               "cue": "las dos se unificaron"
             }
           ],
-          "vo": "BNB nació en 2017, en plena fiebre de las ventas de tokens. Binance, la casa de cambio que lo creó, lo vendió como una ficha de utilidad: si pagabas las comisiones con BNB, te salían más baratas. Era un token común y corriente, emitido sobre Ethereum. Dos años después, en 2019, Binance lanzó su propia cadena, Binance Chain, pensada sobre todo para un exchange descentralizado. Y en 2020 llegó Binance Smart Chain, una cadena paralela compatible con Ethereum. En 2022 las dos se unificaron bajo un solo nombre: BNB Chain."
+          "vo": "BNB nació en 2017, en plena fiebre de las ventas de tokens. Binance, la casa de cambio que lo creó, lo vendió como una ficha de utilidad: si pagabas las comisiones con BNB, pagabas menos. Era un token común y corriente, emitido sobre Ethereum. Dos años después, en 2019, Binance lanzó su propia cadena, Binance Chain, pensada sobre todo para un exchange descentralizado. Y en 2020 llegó Binance Smart Chain, una cadena paralela compatible con Ethereum. En 2022 las dos se unificaron bajo un solo nombre: BNB Chain."
         },
         {
           "kind": "dato",
@@ -125,7 +125,7 @@
               "cue": "quince millones"
             }
           ],
-          "vo": "La venta de 2017 tuvo números simples. Se crearon doscientos millones de monedas y no se podían crear más. La mitad, cien millones, se vendió al público a quince centavos cada una. La operación recaudó unos quince millones de dólares. El resto quedó repartido entre el equipo fundador y los primeros inversores. Con ese dinero se armó la casa de cambio, que en menos de un año ya era una de las más grandes del mundo."
+          "vo": "La venta de 2017 tuvo números simples. Se crearon doscientos millones de monedas y no se podían crear más. La mitad, cien millones, se vendió al público a quince centavos cada una. La operación juntó unos quince millones de dólares. El resto quedó repartido entre el equipo fundador y los primeros que pusieron plata. Con ese dinero se armó la casa de cambio, que en menos de un año ya era una de las más grandes del mundo."
         },
         {
           "kind": "ideas",
@@ -254,10 +254,10 @@
               "icono": "bloque",
               "label": "Producen bloques",
               "detalle": "Por turnos",
-              "cue": "producen los bloques"
+              "cue": "arman los bloques"
             }
           ],
-          "vo": "El mecanismo se llama prueba de autoridad con participación. Suena complicado, pero es simple. Vos apostás BNB a un validador. Cada día, la red ordena a todos los validadores por la cantidad de BNB apostado y se queda con los cuarenta y cinco primeros. A los veintiuno con más respaldo los llama gabinete, y a los otros veinticuatro, candidatos. En cada ronda se eligen dieciocho del gabinete y tres de los candidatos. Esos veintiuno producen los bloques por turnos. No hay una lotería como en Bitcoin ni una cola de entrada como en Ethereum: hay un ranking y una elección diaria."
+          "vo": "El mecanismo se llama prueba de autoridad con participación. Suena complicado, pero es simple. Vos apostás BNB a un validador. Cada día, la red ordena a todos los validadores por la cantidad de BNB apostado y se queda con los cuarenta y cinco primeros. Los veintiuno con más respaldo forman el gabinete; los otros veinticuatro son candidatos. En cada ronda se eligen dieciocho del gabinete y tres de los candidatos. Esos veintiuno arman los bloques por turnos. No hay una lotería como en Bitcoin ni una cola de entrada como en Ethereum: hay un ranking y una elección diaria."
         },
         {
           "kind": "red",
@@ -281,7 +281,7 @@
               "cue": "cambiar el rumbo"
             }
           ],
-          "vo": "Si dibujás los validadores de BNB Chain, no ves una nube enorme y anónima. Ves un grupo chico, identificable, que se conoce. Eso tiene ventajas claras: se coordinan rápido, actualizan rápido y pueden reaccionar juntos ante un problema. Y tiene un costo igual de claro: si unos pocos se ponen de acuerdo, pueden cambiar el rumbo de la red. No hace falta imaginarlo. Ya pasó."
+          "vo": "Si dibujás los validadores de BNB Chain, no ves una nube enorme y anónima. Ves un grupo chico, identificable, que se conoce. Eso tiene ventajas claras: se coordinan rápido, actualizan rápido y pueden reaccionar juntos ante un problema. Y tiene un costo igual de claro: si unos pocos se ponen de acuerdo, pueden cambiar el rumbo de toda la cadena. No hace falta imaginarlo. Ya pasó."
         },
         {
           "kind": "alerta",
@@ -365,7 +365,7 @@
               "cue": "convencer de parar"
             }
           ],
-          "vo": "Pensá en el mecanismo. No hubo un botón mágico ni un apagón automático. Hubo una falla, una alerta, y después una ronda de llamadas. Los validadores eran pocos y estaban identificados, así que se los pudo contactar y convencer de parar. En una red con cientos de miles de validadores anónimos, esa coordinación sería casi imposible. En BNB Chain, fue cuestión de horas. La misma característica que la hace rápida y barata es la que permitió frenarla."
+          "vo": "Mirá cómo funcionó. No hubo un botón mágico ni un apagón automático. Hubo una falla, una alerta, y después una ronda de llamadas. Los validadores eran pocos y estaban identificados, así que se los pudo contactar y convencer de parar. En una red con cientos de miles de validadores anónimos, esa coordinación sería casi imposible. En BNB Chain, fue cuestión de horas. La misma característica que la hace rápida y barata es la que permitió frenarla."
         },
         {
           "kind": "red",
@@ -393,7 +393,7 @@
               "cue": "bajo control"
             }
           ],
-          "vo": "Ese día la red tenía veintiséis validadores activos, de cuarenta y cuatro en total. Con contactar a una parte alcanzaba para dejar de producir bloques. La pausa fue coordinada por el equipo y aceptada por los validadores. No fue un ataque: fue una decisión. La mayoría de los fondos robados quedó bajo control, y la red volvió a funcionar. Pero quedó una lección difícil de ignorar: en BNB Chain, unos pocos pueden apagar la luz."
+          "vo": "Ese día la red tenía veintiséis validadores activos, de cuarenta y cuatro en total. Con contactar a una parte era suficiente para dejar de producir bloques. La pausa fue coordinada por el equipo y aceptada por los validadores. No fue un ataque: fue una decisión. La mayoría de los fondos robados quedó bajo control, y la red volvió a funcionar. Pero quedó una lección difícil de ignorar: acá, unos pocos pueden apagar la luz."
         },
         {
           "kind": "alerta",
@@ -421,7 +421,7 @@
       "titulo": "La quema",
       "sub": "Menos monedas, a propósito",
       "icono": "moneda",
-      "vo": "Capítulo cinco. Una rareza de esta red: cada tanto, destruyen monedas a propósito.",
+      "vo": "Capítulo cinco. Algo raro de esta red: cada tanto, destruyen monedas a propósito.",
       "escenas": [
         {
           "kind": "dato",
@@ -443,7 +443,7 @@
               "cue": "ciento treinta y un millones"
             }
           ],
-          "vo": "BNB nació con doscientos millones de monedas y un compromiso: reducir esa cifra a la mitad. La idea era simple: si la oferta baja y la demanda se mantiene, cada moneda vale más. Durante años, la casa de cambio usó parte de sus ganancias para comprar BNB y destruirlo. Con el tiempo, ese esquema cambió por una fórmula automática, que no depende de las ganancias de la empresa sino de la actividad de la red. A fines de 2026, después de treinta y siete quemas, quedaban unos ciento treinta y un millones de BNB."
+          "vo": "BNB nació con doscientos millones de monedas y un compromiso: bajar esa cifra a la mitad. La idea era simple: si la oferta baja y la demanda se mantiene, cada moneda vale más. Durante años, la casa de cambio usó parte de lo que ganaba para comprar BNB y destruirlo. Con el tiempo, ese esquema cambió por una fórmula automática, que no depende de lo que gane la empresa sino de la actividad de la red. A fines de 2026, después de treinta y siete quemas, quedaban unos ciento treinta y un millones de BNB."
         },
         {
           "kind": "flujo",
@@ -538,7 +538,7 @@
               "cue": "indulto total"
             }
           ],
-          "vo": "En noviembre de 2023, Binance cerró un acuerdo con las autoridades de Estados Unidos. La empresa aceptó pagar una multa histórica y su fundador, Changpeng Zhao, conocido como CZ, se declaró culpable de no haber aplicado los controles antilavado que correspondían. Dejó la dirección de la empresa. En abril de 2024 fue condenado a cuatro meses de prisión, que cumplió. Y en octubre de 2025 recibió un indulto total del presidente de Estados Unidos. El indulto borra la condena penal, pero no borra el acuerdo de la empresa ni las reglas que se aplican a la red."
+          "vo": "En noviembre de 2023, Binance cerró un acuerdo con las autoridades de Estados Unidos. La empresa aceptó pagar una multa histórica y su fundador, Changpeng Zhao, conocido como CZ, se declaró culpable de no haber aplicado los controles antilavado que correspondían. Dejó la dirección de la empresa. En abril de 2024 fue condenado a cuatro meses de prisión, que cumplió. Y en octubre de 2025 recibió un indulto total del presidente de Estados Unidos. El indulto borra la condena penal, pero no borra el acuerdo de la empresa ni las normas que se aplican a la red."
         },
         {
           "kind": "comparacion",
@@ -576,12 +576,12 @@
                 },
                 {
                   "text": "Sigue ligada a Binance",
-                  "cue": "sigue ligada a la empresa"
+                  "cue": "sigue muy cerca de la empresa"
                 }
               ]
             }
           ],
-          "vo": "Separemos dos cosas. El indulto es sobre una persona: borra su condena. No borra el acuerdo que firmó la empresa, ni las obligaciones que ese acuerdo impone, ni el hecho de que la red nació y creció dentro de Binance. Para el usuario común, lo importante es esto: la red sigue funcionando, sigue procesando operaciones y sigue ligada a la empresa que la creó. Que el fundador haya sido indultado no la vuelve más descentralizada ni menos."
+          "vo": "Separemos dos cosas. El indulto es sobre una persona: borra su condena. No borra el acuerdo que firmó la empresa, ni las obligaciones que ese acuerdo impone, ni el hecho de que la red nació y creció dentro de Binance. Para el usuario común, lo importante es esto: la red sigue funcionando, sigue procesando operaciones y sigue muy cerca de la empresa que la creó. Que el fundador haya sido indultado no la vuelve más descentralizada ni menos."
         },
         {
           "kind": "ideas",
@@ -601,7 +601,7 @@
               "cue": "bastante identificado"
             }
           ],
-          "vo": "¿Por qué dedicarle un capítulo a esto en un video sobre tecnología? Porque una blockchain no flota en el aire. Detrás hay empresas, personas, abogados y decisiones. Cuando algo sale mal, alguien tiene que responder. Y cuando hay que cambiar una regla, alguien tiene que firmar. En BNB Chain, ese alguien está bastante identificado. En otras redes, está más repartido. Ninguna de las dos cosas es gratis."
+          "vo": "¿Por qué dedicarle un capítulo a esto en un video sobre tecnología? Porque una blockchain no flota en el aire. Detrás hay empresas, personas, abogados y decisiones. Cuando algo sale mal, alguien tiene que responder. Y cuando hay que cambiar una regla, alguien tiene que firmar. En BNB Chain, ese alguien está bastante identificado. En otras cadenas, el poder se reparte más. Ninguna de las dos cosas es gratis."
         }
       ]
     },
@@ -687,7 +687,7 @@
               "cue": "servicio de almacenamiento"
             }
           ],
-          "vo": "Alrededor de la red principal crecieron dos piezas más. opBNB es una capa dos pensada para juegos y operaciones muy chicas, donde cada fracción de centavo cuenta. BNB Greenfield es un servicio de almacenamiento: guardar archivos, no solo transacciones. Y la red principal, BNB Smart Chain, es donde vive casi todo: los intercambios, los préstamos, las stablecoins y las aplicaciones de todos los días. Es un ecosistema, no una sola cadena."
+          "vo": "Alrededor de la red principal crecieron dos piezas más. opBNB es una capa dos hecha para juegos y operaciones muy chicas, donde cada fracción de centavo cuenta. BNB Greenfield es un servicio de almacenamiento: guardar archivos, no solo transacciones. Y la red principal, BNB Smart Chain, es donde vive casi todo: los intercambios, los préstamos, las stablecoins y las aplicaciones de todos los días. Es un ecosistema, no una sola cadena."
         },
         {
           "kind": "alerta",
@@ -707,7 +707,7 @@
             }
           ],
           "consejo": "Leé siempre qué validadores y qué puentes usa una red.",
-          "vo": "Cuidado con tres confusiones. Que una red sea rápida no significa que sea descentralizada. Que sea barata no significa que sea segura. Y que sea compatible con Ethereum no significa que sea igual de confiable. La compatibilidad te deja usar las mismas herramientas, pero las decisiones, los validadores y los riesgos son otros. Antes de mover fondos, mirá quién valida y por dónde pasás."
+          "vo": "Cuidado con tres confusiones. Que una red sea rápida no significa que sea descentralizada. Que sea barata no significa que sea segura. Y que sea compatible con Ethereum no significa que sea igual de confiable. La compatibilidad te deja usar las mismas herramientas, pero las decisiones, los validadores y los riesgos son otros. Antes de mover fondos, mirá quién maneja la red y por dónde pasás."
         }
       ]
     },
@@ -852,7 +852,7 @@
                 },
                 {
                   "text": "Muy ligada a Binance",
-                  "cue": "muy ligada a Binance"
+                  "cue": "depende mucho de Binance"
                 },
                 {
                   "text": "Ya se detuvo una vez",
@@ -869,7 +869,7 @@
               ]
             }
           ],
-          "vo": "A favor: las comisiones son casi nulas, la red es rápida, es compatible con las herramientas de Ethereum, tiene muchísimas aplicaciones y para el usuario es fácil de usar. En contra: tiene pocos validadores, está muy ligada a Binance, ya se detuvo una vez, es más fácil de censurar que otras redes y buena parte de su actividad depende de puentes. Ninguna de estas cosas es un defecto oculto: son el mismo diseño visto desde dos lados."
+          "vo": "A favor: las comisiones son casi nulas, la red es rápida, es compatible con las herramientas de Ethereum, tiene muchísimas aplicaciones y para el usuario es fácil de usar. En contra: tiene pocos validadores, depende mucho de Binance, ya se detuvo una vez, es más fácil de censurar que otras redes y buena parte de lo que pasa en ella depende de puentes. Ninguna de estas cosas es un defecto oculto: son el mismo diseño visto desde dos lados."
         },
         {
           "kind": "comparacion",
@@ -956,11 +956,11 @@
             },
             {
               "text": "Confundir BEP-20 con ERC-20",
-              "cue": "estándar de tokens"
+              "cue": "confundir sus tokens"
             }
           ],
           "consejo": "Antes de firmar, revisá red, contrato y comisión.",
-          "vo": "Tres errores que se repiten. Primero, mandar fondos a la red equivocada: BNB Chain tiene su propia red, y una dirección parecida en otra cadena puede hacerte perder todo. Segundo, usar un puente sin revisar quién lo controla: los puentes son el punto más débil de cualquier ecosistema. Tercero, confundir el estándar de tokens de esta red con el de Ethereum: se parecen, pero no son lo mismo. Antes de firmar cualquier operación, revisá red, contrato y comisión."
+          "vo": "Tres errores que se repiten. Primero, mandar fondos a la red equivocada: BNB Chain tiene su propia red, y una dirección parecida en otra cadena puede hacerte perder todo. Segundo, usar un puente sin revisar quién lo controla: los puentes son el punto más débil de cualquier ecosistema. Tercero, confundir sus tokens con los de Ethereum: se parecen, pero no son lo mismo. Antes de firmar cualquier operación, revisá red, contrato y comisión."
         }
       ]
     },
@@ -996,7 +996,7 @@
             }
           ],
           "proximoCue": "En el próximo video vemos Tron",
-          "vo": "Repasemos. BNB nació como una ficha para pagar menos comisiones y terminó siendo la moneda de una red enorme. Copió las herramientas de Ethereum y cambió la forma de decidir: pocos validadores, elegidos por participación, que producen bloques rápido y barato. Esa misma característica permitió frenar la red en 2022, cuando un robo al puente obligó a coordinarlos uno por uno. La quema reduce la oferta, pero no garantiza el precio. Y la empresa que la creó sigue cerca, aunque su fundador haya recibido un indulto. En el próximo video vemos Tron: la red famosa por mover dólares digitales barato."
+          "vo": "Hagamos un repaso. BNB nació como una ficha para pagar menos comisiones y terminó siendo la moneda de una red enorme. Copió las herramientas de Ethereum y cambió la forma de decidir: pocos validadores, elegidos por participación, que producen bloques rápido y barato. Esa misma característica permitió frenar la red en 2022, cuando un robo al puente obligó a coordinarlos uno por uno. La quema reduce la oferta, pero no garantiza el precio. Y la empresa que la creó sigue cerca, aunque a su creador lo hayan indultado. En el próximo video vemos Tron: la red famosa por mover dólares digitales barato."
         }
       ]
     }

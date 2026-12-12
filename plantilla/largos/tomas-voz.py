@@ -1,8 +1,9 @@
 # Control de voz con Whisper (local, gratis): escucha lo que dijo Daniela y rehace lo que no se entiende.
 # Lo usan make-video.mjs y make-largo.mjs (vía plantilla/verificar-voz.mjs) desde la carpeta del video:
 #   python plantilla/largos/tomas-voz.py tomas_request.json tomas_meta.json
-# Lee { voice, speed, modo, tomas, lines: [{id, text, esperado, partes?}] }:
-#   text      lo que lee Daniela (con pronunciacion.json aplicado)
+# Lee { motor, voice, speed, modo, tomas, lines: [{id, text, esperado, partes?}], chatterbox? }:
+#   motor     "piper" (por defecto) o "chatterbox" (+ "chatterbox": {python, ...} de plantilla/voz.mjs → configMotor)
+#   text      lo que lee Daniela (con pronunciacion.json aplicado; con Chatterbox, además, los números en palabras)
 #   esperado  lo que se tiene que ENTENDER (el texto de la ficha)
 #   partes    opcional: [{text, esperado}] por oración, para rehacer cada una por separado y unirlas
 # modo:
@@ -12,8 +13,13 @@
 #   "verificar" solo transcribe; no escribe wavs ni memoria.
 # La toma que ya existe compite con las nuevas: nunca se cambia por una peor.
 # Por qué: Piper sintetiza con ruido aleatorio, así que la misma frase a veces sale bien y a veces no ("red" → "ped").
-# "faltan" = palabras que no se entendieron, sin contar los falsos avisos típicos de Whisper (cifras, voseo → "tú",
+# "faltan" = palabras que no se entendieron, sin contar los falsos avisos típicos de Whisper (voseo → "tú",
 # nombres en inglés de verificacion.json).
+# Números: Whisper escribe cifras y la ficha también, pero la voz puede decir otro número (Chatterbox leyó 1989 como
+# "1949"). Por eso los dos lados se pasan a palabras con la misma función antes de comparar: un número mal dicho
+# aparece en "faltan" como cualquier otra palabra.
+# Chatterbox a veces agrega audio que no está en el texto (balbuceo al final): si Whisper oye bastante más de lo
+# esperado, se marca "(audio de más)" y se rehace.
 # Whisper: faster-whisper "medium". Se lee el wav a mano porque la versión de PyAV instalada no acepta el
 # decode_audio de faster-whisper.
 import difflib, hashlib, io, json, os, re, sys, unicodedata, wave
@@ -32,15 +38,63 @@ def norm(s):
 
 
 IGNORAR = set(norm(" ".join(json.load(open(os.path.join(HERE, "verificacion.json"), encoding="utf-8"))["ignorar"])))
-# Whisper escribe los números con cifras; las palabras cortas de enlace no cambian lo que se entiende.
-NUMEROS = set(norm(
-    "cero uno una dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete "
-    "dieciocho diecinueve veinte veintiuno veintiún veintiuna veintidós veintitrés veinticuatro veinticinco veintiséis "
-    "veintisiete veintiocho veintinueve treinta cuarenta cincuenta sesenta setenta ochenta noventa cien ciento cientos "
-    "doscientos trescientos cuatrocientos quinientos seiscientos setecientos ochocientos novecientos mil miles millón "
-    "millones coma por"
-))
-ENLACE = set(norm("y un de el la es a o en lo al con"))
+# Las palabras cortas de enlace no cambian lo que se entiende.
+ENLACE = set(norm("y un uno de el la es a o en lo al con"))
+
+# ── Números → palabras (misma lógica que numerosEnLetras de plantilla/voz.mjs) ──
+_U = ("cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciséis diecisiete "
+      "dieciocho diecinueve veinte veintiuno veintidós veintitrés veinticuatro veinticinco veintiséis veintisiete "
+      "veintiocho veintinueve").split()
+_D = ["", "", "", "treinta", "cuarenta", "cincuenta", "sesenta", "setenta", "ochenta", "noventa"]
+_C = ["", "ciento", "doscientos", "trescientos", "cuatrocientos", "quinientos", "seiscientos", "setecientos",
+      "ochocientos", "novecientos"]
+
+
+def _menor_mil(n):
+    if n == 100:
+        return "cien"
+    c, r = divmod(n, 100)
+    t = "" if not r else _U[r] if r < 30 else _D[r // 10] + (" y " + _U[r % 10] if r % 10 else "")
+    return " ".join(x for x in (_C[c], t) if x)
+
+
+def numero_a_letras(n):
+    if n == 0:
+        return "cero"
+    mill, resto = divmod(n, 10**6)
+    miles, resto = divmod(resto, 1000)
+    out = []
+    if mill:
+        out.append("un millón" if mill == 1 else numero_a_letras(mill) + " millones")
+    if miles:
+        out.append("mil" if miles == 1 else _menor_mil(miles) + " mil")
+    if resto:
+        out.append(_menor_mil(resto))
+    return " ".join(out)
+
+
+_NUM = re.compile(r"(?<![^\W\d_])(\d{1,3}(?:\.\d{3})+|\d+)(?:([.,])(\d+))?(\s?%)?(?![^\W_])")
+
+
+def numeros_en_letras(s):
+    def f(m):
+        ent, sep, dec, pct = m.groups()
+        if sep == "." and dec and len(dec) == 3:
+            return m.group(0)
+        out = numero_a_letras(int(ent.replace(".", "")))
+        if dec:
+            out += (" coma " if sep == "," else " punto ") + (
+                numero_a_letras(int(dec)) if len(dec) <= 3 and dec[0] != "0" else " ".join(_U[int(d)] for d in dec))
+        return out + (" por ciento" if pct else "")
+    return _NUM.sub(f, s)
+
+
+# "veintiún millones" / "veintiuno", "0,3" / "0.3": misma palabra para comparar (género, apócope y separador decimal no se controlan)
+CANON_NUM = {"punto": "coma", "veintiun": "veintiuno", "veintiuna": "veintiuno", "un": "uno", "una": "uno"}
+
+
+def norm_cmp(s):
+    return [CANON_NUM.get(w, w) for w in norm(numeros_en_letras(s))]
 
 
 def canon_voseo(w):
@@ -48,8 +102,8 @@ def canon_voseo(w):
     return w.replace("ie", "e").replace("ue", "o")
 
 
-def comparar(esperado, oido):
-    a, b = norm(esperado), norm(oido)
+def comparar(esperado, oido, motor="piper"):
+    a, b = norm_cmp(esperado), norm_cmp(oido)
     voseo = {n for w in re.findall(r"\w+", esperado.lower()) if re.search(r"[áéí]s?$", w) for n in norm(w)}
     sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
     faltan = []
@@ -58,11 +112,13 @@ def comparar(esperado, oido):
             continue
         oidas = {canon_voseo(w) for w in b[j1:j2]}
         for w in a[i1:i2]:
-            if any(c.isdigit() for c in w) or w in NUMEROS or w in ENLACE or w in IGNORAR:
+            if any(c.isdigit() for c in w) or w in ENLACE or w in IGNORAR:
                 continue
             if w in voseo and canon_voseo(w) in oidas:
                 continue
             faltan.append(w)
+    if motor == "chatterbox" and len(b) > len(a) * 1.25 + 3:
+        faltan.append("(audio de más)")
     return round(sm.ratio(), 3), faltan
 
 
@@ -73,7 +129,8 @@ def load16k(p):
     return np.interp(np.linspace(0, len(a) - 1, n), np.arange(len(a)), a).astype(np.float32)
 
 
-_asr = _voice = None
+_asr = _voice = _server = None
+MOTOR = "piper"
 
 
 def oir(p, esperado):
@@ -84,7 +141,7 @@ def oir(p, esperado):
         _asr = WhisperModel("medium", device="cpu", compute_type="int8")
     segs, _ = _asr.transcribe(load16k(p), language="es", beam_size=5, condition_on_previous_text=False)
     oido = " ".join(s.text.strip() for s in segs)
-    score, faltan = comparar(esperado, oido)
+    score, faltan = comparar(esperado, oido, MOTOR)
     return {"score": score, "faltan": faltan, "oido": oido}
 
 
@@ -93,6 +150,8 @@ def peor(r):
 
 
 def sintetizar(texto, path, req):
+    if req.get("motor") == "chatterbox":
+        return sintetizar_chatterbox(texto, path, req["chatterbox"])
     global _voice
     from piper import PiperVoice, SynthesisConfig
 
@@ -100,6 +159,32 @@ def sintetizar(texto, path, req):
         _voice = PiperVoice.load(os.path.join(os.path.dirname(HERE), "voces-piper", req["voice"] + ".onnx"))
     with wave.open(path, "wb") as w:
         _voice.synthesize_wav(texto, w, syn_config=SynthesisConfig(length_scale=1.0 / (req.get("speed") or 1.0)))
+
+
+def sintetizar_chatterbox(texto, path, cfg):
+    # el modelo tarda en cargar: un solo proceso del venv de Chatterbox atiende todas las tomas (chatterbox-tts.py --serve)
+    global _server
+    import subprocess
+
+    if _server is None:
+        print("    (cargando Chatterbox para las tomas nuevas…)")
+        _server = subprocess.Popen([cfg["python"], os.path.join(os.path.dirname(HERE), "chatterbox-tts.py"), "--serve"],
+                                   stdin=subprocess.PIPE, stdout=subprocess.PIPE)
+        esperar_server()
+    _server.stdin.write((json.dumps({"text": texto, "path": os.path.abspath(path)}, ensure_ascii=False) + "\n").encode("utf-8"))
+    _server.stdin.flush()
+    esperar_server()
+
+
+def esperar_server():
+    while True:
+        line = _server.stdout.readline().decode("utf-8", "replace")
+        if not line:
+            raise RuntimeError("chatterbox-tts.py --serve se cerró")
+        if line.startswith("@@error"):
+            raise RuntimeError(line.strip())
+        if line.startswith("@@"):
+            return
 
 
 def mejor_toma(parte, path, n, suficiente, req):
@@ -140,6 +225,8 @@ def duracion(p):
 def main():
     req_path, out_path = sys.argv[1], sys.argv[2]
     req = json.load(open(req_path, encoding="utf-8"))
+    global MOTOR
+    MOTOR = req.get("motor", "piper")
     modo, n = req.get("modo", "auto"), int(req.get("tomas", 6))
     # al rehacer a pedido se busca la toma exacta; en automático alcanza con que no falte ninguna palabra
     suficiente = (lambda r: r["score"] >= 0.999) if modo == "retomar" else (lambda r: not r["faltan"])
@@ -178,6 +265,9 @@ def main():
     if not nuevas:
         print("  ✓ todo estaba verificado")
     json.dump(res, open(out_path, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    if _server is not None:
+        _server.stdin.close()
+        _server.wait(timeout=60)
 
 
 if __name__ == "__main__":

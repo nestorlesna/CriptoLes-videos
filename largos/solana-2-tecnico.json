@@ -89,7 +89,7 @@
             { "icono": "candado", "label": "Huella 3", "cue": "por separado" }
           ],
           "token": { "icono": "reloj", "cue": "paso" },
-          "vo": "Cada huella se calcula a partir de la anterior, en secuencia. Eso obliga a hacer el trabajo en orden: no se puede saltar un paso. Pero acá está la gracia: aunque producir la cadena lleva tiempo, verificarla se puede hacer en paralelo, porque cada huella se puede comprobar por separado. Por eso Solana puede ordenar rápido y, a la vez, dejar que cualquiera revise."
+          "vo": "Cada huella se calcula a partir de la anterior, en secuencia. Eso fuerza a hacer el trabajo en orden: no se puede saltar un paso. Pero acá está la gracia: aunque producir la cadena lleva tiempo, verificarla se puede hacer en paralelo, porque cada huella se puede comprobar por separado. Por eso Solana puede ordenar rápido y, a la vez, dejar que cualquiera revise."
         },
         {
           "kind": "ideas",
@@ -141,7 +141,7 @@
             { "icono": "reloj", "label": "Ronda lenta", "detalle": "60 % en dos rondas", "cue": "sesenta" },
             { "icono": "check", "label": "Final", "detalle": "Ya no se revierte", "cue": "final" }
           ],
-          "vo": "Alpenglow funciona con un mecanismo llamado Votor. Los validadores ya no meten sus votos en los bloques: los mandan directo entre ellos, firmados, y se agrupan en certificados. Hay dos caminos. Si el ochenta por ciento del stake vota a favor, el bloque queda final en una sola ronda. Si no, hay un segundo camino, con dos rondas del sesenta por ciento. Lo importante es que, en ambos, final significa final."
+          "vo": "Alpenglow funciona con un mecanismo llamado Votor. Los validadores ya no meten sus votos en los bloques: los mandan directo entre ellos, firmados, y se agrupan en certificados. Hay dos caminos. Si el ochenta por ciento del stake lo aprueba, el bloque queda final en una sola ronda. Si no, hay un segundo camino, con dos rondas del sesenta por ciento. Lo importante es que, en ambos, final significa final."
         },
         {
           "kind": "comparacion",
@@ -164,7 +164,7 @@
               ]
             }
           ],
-          "vo": "El cambio es enorme. Antes, la finalidad tardaba unos doce segundos y los votos ocupaban espacio en los bloques. Ahora, la finalidad objetivo es de ciento cincuenta milisegundos, y los votos viajan fuera de la cadena, así que ese espacio queda para los usuarios. Además, Alpenglow tolera un veinte por ciento de stake malicioso y otro veinte por ciento desconectado al mismo tiempo."
+          "vo": "El cambio es enorme. Antes, la finalidad tardaba unos doce segundos y los mensajes de voto ocupaban espacio en los bloques. Ahora, la finalidad objetivo es de ciento cincuenta milisegundos, y los votos viajan fuera de la cadena, así que ese espacio queda para los usuarios. Además, Alpenglow tolera un veinte por ciento de stake malicioso y otro veinte por ciento desconectado al mismo tiempo."
         },
         {
           "kind": "ideas",
@@ -184,7 +184,7 @@
             { "valor": "150 ms", "etiqueta": "objetivo con Alpenglow", "cue": "ciento cincuenta milisegundos" },
             { "valor": "12,8 s", "etiqueta": "con Tower BFT", "cue": "doce coma ocho" }
           ],
-          "vo": "Para dimensionarlo: con Tower BFT, una operación tardaba alrededor de doce coma ocho segundos en quedar final. Con Alpenglow, el objetivo es de ciento cincuenta milisegundos. Es casi cien veces más rápido. En la práctica, la red reportó finalidad por debajo de los doscientos milisegundos en la mayoría de los casos. Eso es lo que permite decir que se siente instantánea."
+          "vo": "Para dimensionarlo: con Tower BFT, una operación necesitaba alrededor de doce coma ocho segundos en quedar final. Con Alpenglow, el objetivo es de ciento cincuenta milisegundos. Es casi cien veces más rápido. En la práctica, la red reportó finalidad por debajo de los doscientos milisegundos en la mayoría de los casos. Eso es lo que permite decir que se siente instantánea."
         }
       ]
     },
@@ -201,7 +201,7 @@
           "a": { "icono": "reloj", "label": "Sala de espera", "detalle": "Todos aguardan su turno", "cue": "sala de espera" },
           "simbolo": "→",
           "b": { "icono": "red", "label": "Despacho directo", "detalle": "Va al próximo líder", "cue": "próximos turnos" },
-          "vo": "En muchas redes, una operación cae en una sala de espera y aguarda a que un bloque la incluya. Solana hace otra cosa, con un mecanismo llamado Gulf Stream: la operación se reenvía directamente a los validadores que vienen en los próximos turnos. Así, cuando les toca producir, ya tienen las operaciones a mano. No hay una fila global esperando."
+          "vo": "En otras cadenas, una operación cae en una sala de espera y aguarda a que un bloque la sume. Solana hace otra cosa, con un mecanismo llamado Gulf Stream: la operación se reenvía directamente a los validadores que vienen en los próximos turnos. Así, cuando les toca producir, ya tienen las operaciones a mano. No hay una fila global esperando."
         },
         {
           "kind": "flujo",
@@ -258,10 +258,10 @@
           "head": "El recorrido de una operación",
           "nodos": [
             { "icono": "etiqueta", "label": "Declara cuentas", "cue": "declara" },
-            { "icono": "candado", "label": "Reserva", "cue": "reserva" },
+            { "icono": "candado", "label": "Bloquea", "cue": "bloquea esas cuentas" },
             { "icono": "computadora", "label": "Ejecuta en paralelo", "cue": "a la vez" }
           ],
-          "vo": "El flujo es así. La operación declara sus cuentas. El sistema las reserva para que nadie más las toque en ese momento. Y si no hay conflicto, ejecuta varias a la vez. Cuando dos quieren la misma cuenta, una espera. Ese detalle es clave: el paralelismo no es magia, depende de que las operaciones estén bien diseñadas para no pelearse por los mismos datos."
+          "vo": "El flujo es así. La operación declara sus cuentas. El sistema bloquea esas cuentas para que nadie más las toque en ese momento. Y si no hay conflicto, ejecuta varias a la vez. Cuando dos quieren la misma cuenta, una espera. Ese detalle es clave: el paralelismo no es magia, depende de que las operaciones estén bien diseñadas para no pelearse por los mismos datos."
         },
         {
           "kind": "tabla",
@@ -284,7 +284,7 @@
           "head": "El costo de existir",
           "icono": "moneda",
           "items": [
-            { "text": "Máximo 10 MiB por cuenta", "cue": "diez mebibytes" },
+            { "text": "Hasta unos 10 MB por cuenta", "cue": "diez megas" },
             { "text": "Depósito para existir", "cue": "depósito" },
             { "text": "Alquiler proporcional al tamaño", "cue": "alquiler" }
           ],
@@ -364,7 +364,7 @@
             { "celdas": ["Discos", "2,5 TB NVMe", "2 TB NVMe"], "cue": "varios discos" },
             { "celdas": ["Red", "2 Gbps o más", "10 Gbps recomendado"], "cue": "dos gigabits" }
           ],
-          "vo": "Ser validador no es barato. Para correr Agave, el cliente principal, se recomiendan doce núcleos con veinticuatro hilos, extensiones criptográficas, doscientos cincuenta y seis gigabytes de memoria, varios discos NVMe y una conexión de al menos dos gigabits. Firedancer pide todavía más: veinticuatro núcleos, hasta quinientos doce gigabytes de memoria y diez gigabits recomendados. Es hardware de centro de datos."
+          "vo": "Ser validador cuesta caro. Para usar Agave, el cliente principal, se recomiendan doce núcleos con veinticuatro hilos, extensiones criptográficas, doscientos cincuenta y seis gigabytes de memoria, varios discos NVMe y una conexión de al menos dos gigabits. Firedancer pide todavía más: veinticuatro núcleos, hasta quinientos doce gigabytes de memoria y diez gigabits recomendados. Es hardware de centro de datos."
         },
         {
           "kind": "dato",
@@ -374,7 +374,7 @@
             { "valor": "≈66,5 %", "etiqueta": "del SOL en staking", "cue": "sesenta y seis" },
             { "valor": "3,97 %", "etiqueta": "el mayor validador", "cue": "casi cuatro" }
           ],
-          "vo": "Hoy hay alrededor de seiscientos cuarenta y cinco validadores votando, y cerca del sesenta y seis por ciento de todo el SOL está en staking. El mayor tiene casi cuatro por ciento del stake. Suena descentralizado, y en parte lo es, pero el hardware tan exigente hace que no cualquiera pueda entrar. La barrera no es solo económica: es técnica."
+          "vo": "Hoy hay alrededor de seiscientos cuarenta y cinco validadores activos, y cerca del sesenta y seis por ciento de todo el SOL está en staking. El mayor tiene casi cuatro por ciento del stake. Suena descentralizado, y en parte lo es, pero el hardware tan exigente hace que no cualquiera pueda entrar. La barrera no es solo económica: es técnica."
         },
         {
           "kind": "ideas",
@@ -396,7 +396,7 @@
             { "text": "Mirá comisión e historial", "cue": "comisión" },
             { "text": "Repartir es más sano que concentrar", "cue": "repartir" }
           ],
-          "vo": "Si querés respaldar la red, no hace falta correr un validador. Podés delegar tu SOL a uno existente y recibir una parte de las recompensas. La elección importa: conviene mirar su historial, su comisión y cuánto stake ya tiene. Un validador demasiado grande concentra poder; uno chico puede ser más inestable. No hay una respuesta única, pero sí una regla: repartir es más sano que concentrar."
+          "vo": "Si querés apoyar a Solana, no hace falta correr un validador. Podés delegar tu SOL a uno existente y recibir una parte de las recompensas. La elección importa: conviene mirar su historial, su comisión y cuánto stake ya tiene. Un validador demasiado grande concentra poder; uno chico puede ser más inestable. No hay una respuesta única, pero sí una regla: repartir es más sano que concentrar."
         }
       ]
     },
@@ -428,7 +428,7 @@
               ]
             }
           ],
-          "vo": "Un cliente es el programa que corre un validador. Durante años hubo uno solo, Agave, mantenido por Anza, una empresa que salió del equipo original. Eso era un riesgo: si ese programa tenía un error grave, toda la red dependía de él. Por eso se desarrolló Firedancer, un cliente nuevo escrito desde cero por la empresa Jump, con otro lenguaje y otra arquitectura."
+          "vo": "Un cliente es el programa que usa un validador. Durante años hubo uno solo, Agave, mantenido por Anza, una empresa que salió del equipo original. Eso era un riesgo: si ese programa tenía un error grave, toda la red dependía de él. Por eso se desarrolló Firedancer, un cliente nuevo escrito desde cero por la empresa Jump, con otro lenguaje y otra arquitectura."
         },
         {
           "kind": "linea",
@@ -438,7 +438,7 @@
             { "fecha": "Dic 2025", "titulo": "Firedancer completo", "detalle": "En producción", "cue": "diciembre de 2025" },
             { "fecha": "2026", "titulo": "18,8 % del stake", "detalle": "Clientes basados en Firedancer", "cue": "dieciocho" }
           ],
-          "vo": "El camino fue gradual. En septiembre de 2024 llegó Frankendancer, una versión híbrida que combinaba partes de los dos clientes. En diciembre de 2025, después de tres años de trabajo, Firedancer completo entró en producción. Para fines de 2026, cerca del dieciocho coma ocho por ciento del stake corría en clientes basados en Firedancer. La red dejó de depender de un solo programa."
+          "vo": "El camino fue gradual. En septiembre de 2024 llegó Frankendancer, una versión híbrida que combinaba partes de los dos clientes. En diciembre de 2025, después de tres años de trabajo, Firedancer completo entró en producción. Para fines de 2026, cerca del dieciocho coma ocho por ciento del stake corría en clientes derivados de Firedancer. La red dejó de depender de un solo programa."
         },
         {
           "kind": "ideas",
@@ -491,7 +491,7 @@
               ]
             }
           ],
-          "vo": "El SPL Token es el estándar de siempre, simple y liviano. Hay una versión extendida, Token-2022, que agrega funciones pensadas para empresas y casos especiales. Permite guardar metadatos dentro del propio token, pausar transferencias, congelar cuentas por defecto, cobrar una comisión en cada movimiento o hacer transferencias confidenciales. Casi todo se decide al crear el token y después no se puede cambiar. Es potente, pero también más complejo."
+          "vo": "El SPL Token es el estándar de siempre, simple y liviano. Hay una versión extendida, Token-2022, que agrega funciones extra para empresas y casos especiales. Permite guardar metadatos dentro del propio token, pausar transferencias, congelar cuentas por defecto, cobrar una comisión en cada movimiento o hacer transferencias confidenciales. Casi todo se decide al crear el token y después no se puede cambiar. Es potente, pero también más complejo."
         },
         {
           "kind": "ideas",
@@ -535,7 +535,7 @@
             { "text": "Muchas no tienen proyecto", "cue": "no tienen proyecto" },
             { "text": "No las tomes como inversión", "cue": "inversión" }
           ],
-          "vo": "Sobre las memecoins, una aclaración. Son un fenómeno real de la red: se crean por miles, algunas mueven muchísimo dinero y atraen atención. Pero muchas no tienen proyecto, equipo ni uso, y su valor puede irse a cero en horas. No las tomes como una inversión seria. Que existan y funcionen en Solana no las vuelve seguras."
+          "vo": "Sobre las memecoins, una aclaración. Son un fenómeno real en Solana: se crean por miles, algunas mueven muchísimo dinero y atraen atención. Pero muchas no tienen proyecto, equipo ni uso, y su valor puede irse a cero en horas. No las tomes como una inversión seria. Que existan y funcionen en Solana no las vuelve seguras."
         },
         {
           "kind": "alerta",
@@ -547,7 +547,7 @@
             { "text": "Su valor depende del emisor", "cue": "empresas" }
           ],
           "consejo": { "text": "La red es el riel, no el dólar.", "cue": "no del protocolo" },
-          "vo": "Los dólares digitales merecen su propio párrafo. USDC y USDT no son monedas de Solana: son tokens emitidos por empresas, que prometen mantener una reserva por cada dólar. En Solana encuentran un lugar barato y rápido para moverse. Eso explica por qué la red empuja los pagos. Pero conviene recordar que su valor depende de esas empresas, no del protocolo de Solana."
+          "vo": "Los dólares digitales merecen su propio párrafo. USDC y USDT no son monedas de Solana: son tokens emitidos por empresas, que prometen mantener una reserva por cada dólar. En Solana encuentran un lugar barato y rápido para moverse. Eso explica por qué la red apuesta por los pagos. Pero conviene recordar que su valor depende de esas empresas, no del protocolo de Solana."
         }
       ]
     },
@@ -566,7 +566,7 @@
             { "titulo": "Hardware", "icono": "servidor", "items": [ { "text": "Barrera de entrada alta", "cue": "hardware caro" } ] },
             { "titulo": "MEV", "icono": "balanza", "items": [ { "text": "Ventaja para quien ordena", "cue": "MEV" } ] }
           ],
-          "vo": "Los desafíos que quedan son tres. El primero, la concentración: aunque hay cientos de validadores, unos pocos tienen mucho stake y el hardware caro limita quién puede entrar. El segundo, los requisitos: cada mejora de velocidad suele pedir máquinas más potentes, y eso empuja en la misma dirección. El tercero, el MEV: quien ordena las operaciones puede sacar ventaja de ese orden."
+          "vo": "Los desafíos que quedan son tres. El primero, la concentración: aunque hay cientos de validadores, unos pocos tienen mucho stake y el hardware caro limita quién puede entrar. El segundo, los requisitos: cada mejora de velocidad suele pedir máquinas más potentes, y eso empuja en la misma dirección. El tercero, el MEV: quien decide el orden de las operaciones puede sacar ventaja de ese orden."
         },
         {
           "kind": "alerta",
