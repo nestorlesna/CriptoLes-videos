@@ -295,6 +295,7 @@ Generado automáticamente por \`node plantilla/make-video.mjs --checklist\` (no 
 La lista y su orden salen de \`temas/temas.csv\`; el estado, de \`temas/<clave>.json\`, \`videos/<clave>/.pipeline.json\` y \`salida/\`.
 Para aprobar un video: \`"revisado": true\` en su JSON; las notas salen de \`"notas"\` (y de la columna estado del CSV si no hay ficha).
 Subido = el .mp4 está en \`salida/subidos/\` (lo mueve el dueño del canal después de publicarlo). Identidad visual activa: \`${identidadActiva().id}\`.
+**Listas de reproducción de YouTube:** los Shorts del curso básico (nivel Bienvenida a Básico) van en la lista «Cripto desde cero: el curso básico, en orden», y los de cada red (\`red-…\`) en «<Red> a fondo», después de los largos de esa red. Las listas están en orden manual, igual al de esta tabla: al subir un video nuevo hay que sumarlo a su lista en ese lugar. Ids y reglas: \`SUBIR-A-YOUTUBE.md\` → «Listas de reproducción».
 
 **Renderizados:** ${done} / ${items.length} · **Fichas:** ${fichas} · **Descripción YouTube:** ${yts} · **Subidos:** ${subidos}${next ? ` · **Próximo:** ${next}` : ""}
 

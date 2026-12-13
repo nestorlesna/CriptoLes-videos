@@ -43,6 +43,7 @@ Si Chrome bloquea el `fetch` a localhost (en VidesoEjercicios pasó algunas vece
 4. Al terminar, revisar **Contenido → Shorts**: todos «Programado», con su fecha, sin huecos ni días repetidos.
 5. Mover mp4 + txt + miniatura a `salida/subidos/`, sumar las filas a `publicacion.csv` (con el id) y correr
    `node plantilla/make-video.mjs --checklist` y `node plantilla/make-informacion.mjs`.
+6. Sumar cada video a su **lista de reproducción** en su lugar (ver «Listas de reproducción» más abajo).
 
 **Trampas vistas:**
 - **No recargar** la pestaña a mitad de tanda (se pierden las funciones y los textos). Abrir cada subida con Crear → Subir vídeos.
@@ -52,17 +53,71 @@ Si Chrome bloquea el `fetch` a localhost (en VidesoEjercicios pasó algunas vece
   pero con la última **no cerrar la pestaña** hasta que termine.
 - El aviso «Aún estamos comprobando tu contenido» se cierra con «Entendido»; revisar la columna Avisos antes de la fecha.
 
+**Tanda grande del 13/12/2026 (43 videos: 40 Shorts + 3 largos, todo por el servidor local).** Lo que se aprendió:
+- Con el servidor local también se suben los Shorts: un solo método para todo. Dos videos por cada pedido a Claude
+  (con cuatro se cortó por tiempo).
+- Por video: `abrir()` (cierra la confirmación anterior y abre Crear → Subir vídeos) → `up(slug)` → coma → `vis()` →
+  enfocar la fecha por JS y escribirla con el teclado (`27 dic 2026` + Enter) → enfocar la hora por JS y escribirla
+  (`18:00`) → clic en el título «Visibilidad» → `fin(slug, fecha, hora)`. Poner fecha u hora **solo por JS no funciona**.
+- `fin` controla fecha y hora, toca Programar, cierra «Aún estamos comprobando» con «Entendido» y **espera la confirmación
+  que diga esa fecha** («26 de diciembre de 2026 a las 18:00»). Ojo: las ventanas de confirmación de videos anteriores
+  quedan en la página aunque no se vean; si se busca «Se ha programado» sin mirar la fecha, se toma una vieja y el video
+  queda como **borrador**. Pasó con `red-btc-primera-transaccion`: se arregló con «Editar borrador» → Visibilidad → Programar.
+- Al terminar, **revisar Contenido → Shorts y Contenido → Vídeos** buscando «Borrador» y huecos en las fechas, y sacar de
+  ahí los ids que falten.
+
+## Listas de reproducción (desde el 13/12/2026)
+
+Todo video que se sube **va también a su lista**, en su lugar. Las listas son públicas y están en **orden manual**: el
+orden automático de YouTube («fecha de publicación») no ordena bien los videos programados, así que no sirve.
+
+| Lista | Id | Qué lleva, en este orden |
+|---|---|---|
+| Cripto desde cero: el curso básico, en orden | `PLNzGdDPvo1GU` | los 59 Shorts del curso básico, en el orden de `temas/temas.csv` (de `descripcion_inicial` a `cinco-ideas-para-llevarte`) |
+| Bitcoin a fondo: los videos largos y todos los Shorts | `PLejAeNTL3rQs` | `bitcoin-1-historia`, `bitcoin-2-tecnico` y después los Shorts `red-btc-*` |
+| Ethereum a fondo: los videos largos y todos los Shorts | `PLFsNL80irDi8` | `ethereum-1-historia`, `ethereum-2-tecnico` y los `red-eth-*` |
+| Capas 2 de Ethereum a fondo: el video largo y todos los Shorts | `PLbzQnXNuvixU` | `capas2-ethereum` y los `red-l2-*` |
+| Polygon a fondo: el video largo y todos los Shorts | `PLAcUUj_DP77I` | `polygon` y los `red-pol-*` |
+| Solana a fondo: los videos largos y todos los Shorts | `PLGeeAYXTzoU8` | `solana-1-historia`, `solana-2-tecnico` y los `red-sol-*` |
+| BNB Chain a fondo: el video largo y todos los Shorts | `PLQdx4pZg-3zI` | `bnb-chain` y los `red-bnb-*` |
+
+Link de cada una: `https://www.youtube.com/playlist?list=<Id>`.
+
+**Regla de orden:** primero los largos de la red (parte 1, parte 2), después sus Shorts en el orden de `temas/temas.csv`
+(el mismo de `CHECKLIST.md`). Cuando se suma una red nueva se crea su lista con el mismo nombre («<Red> a fondo: …»).
+
+**Cómo se hizo (y cómo sumar videos):**
+- **Crear** (Studio → Contenido → Listas de reproducción → Nueva): título, descripción, Pública, «Añadir vídeos». El buscador
+  de ese selector muestra 30 resultados y no encuentra todo (no encontró «El primer envío»): buscar por una palabra larga del
+  título y, si no aparece, agregarlo después.
+- **Agregar un video ya subido:** Contenido → Shorts (o Vídeos) → tildar el video → «Añadir a la lista de reproducción» →
+  tildar la lista → Guardar. Queda **al final** de la lista.
+- **Ordenar:** en youtube.com, la página de la lista (`/playlist?list=<Id>`), con «Ordenar: Manual». Menú ⋮ de cada video →
+  «Mover al principio» / «Mover al final». Para dejar un video en el medio: «Mover al final» a los que tienen que ir
+  después, en orden. Al final, revisar la lista entera.
+- Un Short nuevo de una red que se sube al final de su tanda ya queda en su lugar; un largo nuevo hay que subirlo «al principio».
+
 ## Calendario de la serie de redes
 
 Un video por día: **Shorts 18:00, largos 12:00** (Uruguay), como dice `PLAN-REDES.md`. Los ids están en `publicacion.csv`.
 
-| Fecha (2026) | Video | Estado al 5/12 |
+| Fecha (2026) | Video | Estado |
 |---|---|---|
 | 6 al 11/12 | 6 Shorts de Ethereum | programados |
 | 12/12 | largo `capas2-ethereum` | programado |
 | 13 al 17/12 | 5 Shorts de Capas 2 | programados |
 | 18/12 | largo `polygon` | programado |
 | 19 al 21/12 | 3 Shorts de Polygon | programados |
+| 22 al 24/12 | 3 Shorts de Polygon (checkpoints, falla de 2021, red apagada) | programados el 13/12 |
+| 25/12 al 7/1/2027 | 14 Shorts de Bitcoin (de antes-de-bitcoin a computacion-cuantica) | programados el 13/12 |
+| 8 al 11/1/2027 | 4 Shorts de Ethereum (cryptokitties, tarifa base, ser validador, MEV) | programados el 13/12 |
+| 12 al 14/1/2027 | 3 Shorts de Capas 2 (etapas, blobs, plasma) | programados el 13/12 |
+| 15 y 16/1/2027 | largos `solana-1-historia` y `solana-2-tecnico` (12:00) | programados el 13/12 |
+| 17 al 25/1/2027 | 9 Shorts de Solana | programados el 13/12 |
+| 26/1/2027 | largo `bnb-chain` (12:00) | programado el 13/12 |
+| 27/1 al 2/2/2027 | 7 Shorts de BNB Chain | programados el 13/12 |
+
+El próximo video libre es el **3/2/2027**. Los 40 Shorts de esta tanda tienen voz Chatterbox; los 3 largos, Piper.
 
 ---
 

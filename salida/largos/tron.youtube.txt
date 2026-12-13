@@ -1,0 +1,42 @@
+TÍTULO
+Tron explicado: la red por donde viaja el dólar digital | Cripto desde cero
+
+DESCRIPCIÓN
+TRON — La red que casi nadie sabe explicar y por la que pasan millones de dólares digitales todos los días: qué es, cómo funciona y en quién confiás cuando la usás.
+
+Séptima entrega de la serie sobre las grandes redes. Con ejemplos cotidianos: la venta de tokens de 2017, la compra de BitTorrent, los veintisiete superrepresentantes, la energía y el ancho de banda, el acuerdo con Tether, la stablecoin USDD, el uso ilícito y el cierre del caso con la SEC.
+
+CAPÍTULOS
+00:00 Introducción
+01:07 Justin Sun y el origen
+03:25 Cómo funciona sin tecnicismos
+05:39 La autopista de los dólares digitales
+07:58 Las sombras
+10:20 Por dentro
+12:34 Monedas importantes
+13:47 Ventajas, desventajas y cuándo elegirla
+15:43 Lo que aprendiste
+
+GLOSARIO
+• Superrepresentante: uno de los veintisiete validadores que producen los bloques en Tron.
+• Energía: el recurso que se paga para ejecutar contratos inteligentes, parecido al gas de Ethereum.
+• Ancho de banda: el recurso que se usa para hacer transferencias simples.
+• TRC-20: el estándar de tokens de Tron, equivalente al ERC-20 de Ethereum.
+• Stablecoin: una moneda que promete valer siempre lo mismo, por ejemplo un dólar.
+
+OJO CON
+Antes de enviar, revisá la red y el estándar del token: la misma moneda existe en varias redes y mandarla por la equivocada puede hacerte perder todo. Ningún canje necesita tu frase semilla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: XRP Ledger: pagos sin minería
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Tron #TRX #USDT #CriptoDesdeCero #Criptomonedas
+
+TAGS
+tron, qué es tron, tron explicado, trx, usdt tron, trc20, justin sun, superrepresentantes tron, energía tron, usdd, criptomonedas en español, cripto desde cero

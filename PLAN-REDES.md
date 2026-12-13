@@ -158,6 +158,9 @@ su estado: algunas, como Robinhood Chain, Tempo, Arc o MegaETH, son muy nuevas.
 7. Revisión del dueño → `"revisado": true` → subir (el dueño o el skill `youtube-upload`) → mover a `salida/largos/subidos/`.
 8. **Shorts de la red:** escribir las fichas (`temas/`), sumarlas a `temas/temas.csv`, `node plantilla/validar-fichas.mjs`,
    `make-video` de a uno, revisar contact sheets, render. Una red por vez, con revisión del dueño.
+9. **Lista de reproducción de la red** en YouTube: «<Red> a fondo: …», pública y en orden manual: primero el largo (o las
+   partes 1 y 2) y después los Shorts en el orden de `temas/temas.csv`. Cada video que se sube se suma a su lista en su
+   lugar. Ids y pasos: `SUBIR-A-YOUTUBE.md` → «Listas de reproducción».
 9. Sumar a `plantilla/BITACORA.md` lo que haya salido mal.
 
 ## Esqueleto de cada video largo

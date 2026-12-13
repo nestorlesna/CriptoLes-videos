@@ -115,7 +115,12 @@ Lógica: `plantilla/largos/tomas-voz.py`, llamado desde `plantilla/verificar-voz
    - que el Short no pase de 60 s (Chatterbox habla un poco más lento que Piper).
 5. `--render` en segundo plano → `salida/<slug>.mp4`, `.youtube.txt` y `.miniatura.png`.
 6. El dueño lo mira. Cuando lo aprueba: `"revisado": true` en la ficha y `--checklist`.
-7. La descripción de YouTube agrega sola el crédito de la voz según el motor con el que se generó ese video. No sacarlo:
+7. Al subirlo (`SUBIR-A-YOUTUBE.md`): fila en `publicacion.csv` con fecha, hora e id; mp4 + txt + miniatura a
+   `salida/subidos/` (largos: `salida/largos/subidos/`); `--checklist` de los dos scripts. Y **sumarlo a su lista de
+   reproducción de YouTube en su lugar**: curso básico → «Cripto desde cero: el curso básico, en orden»; cada red →
+   «<Red> a fondo», primero los largos y después los Shorts en el orden de `temas/temas.csv`. Las listas están en orden
+   manual; ids y cómo reordenar en `SUBIR-A-YOUTUBE.md` → «Listas de reproducción».
+8. La descripción de YouTube agrega sola el crédito de la voz según el motor con el que se generó ese video. No sacarlo:
    la voz de Daniela es CC BY-SA 4.0.
 
 ## 6. Git
