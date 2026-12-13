@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.96,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "pagar un café y esperar una hora no sirve. Para eso existe Lightning, montada sobre Bitcoin."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.605,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como la cuenta de un bar, se anota cada cosa y se paga una sola vez, eso hace un canal."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.374,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "abren un canal bloqueando fondos, se pagan muchas veces y al cerrar anotan el total en la cadena."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.638,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "ganas pagos en segundos, comisiones muy bajas y la posibilidad de mandar montos muy chicos."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.777,
+    "score": 0.947,
+    "faltan": [],
+    "oido": "Por tu cuenta, tienes que estar atento a tu nodo. Con una empresa es cómodo, pero confías en otro."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.654,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Muchas apps son fáciles porque las claves quedan en manos de la empresa. Tenelo presente."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.634,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cada comodidad tiene su precio. El detalle está en el video completo, Bitcoin por dentro."
+  }
+]

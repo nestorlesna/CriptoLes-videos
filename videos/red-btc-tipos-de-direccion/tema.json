@@ -1,0 +1,180 @@
+{
+  "slug": "red-btc-tipos-de-direccion",
+  "titulo": "Las direcciones de Bitcoin",
+  "nivel": "Redes",
+  "descripcion": "Empiezan con 1, 3, bc1q o bc1p. Qué indica cada comienzo y por qué hay que mirar bien antes de enviar.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: bc1q, bc1p.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Direcciones de Bitcoin 📫 ¿1, 3 o bc1? | Cripto desde cero",
+    "descripcion": "📫 LAS DIRECCIONES DE BITCOIN\n\nNo todas las direcciones empiezan igual.\n\n📚 EN ESTE VIDEO\n1️⃣ Las clásicas\n2️⃣ Las que empiezan con 3\n3️⃣ bc1q y bc1p\n4️⃣ Cómo no equivocarte\n\n💡 LA IDEA CLAVE\nEl comienzo te dice el formato, y entre formatos se puede enviar.\n\n📖 GLOSARIO\n• Dirección: dónde se reciben los fondos.\n• Multifirma: hacen falta varias firmas para gastar.\n\n⚠️ OJO CON\nHay programas que cambian la dirección copiada. Compará el principio y el final.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #Billetera #Direcciones #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "direcciones de bitcoin",
+      "bc1",
+      "segwit",
+      "taproot",
+      "enviar bitcoin",
+      "dirección de billetera",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿1, 3",
+        "o bc1?"
+      ],
+      "sub": "Direcciones",
+      "icono": "etiqueta",
+      "orbita": [
+        "bitcoin",
+        "billetera",
+        "mensaje",
+        "lupa"
+      ],
+      "vo": "¿Viste que algunas direcciones de Bitcoin empiezan distinto? Ese comienzo dice algo."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Las más",
+        "viejas"
+      ],
+      "a": {
+        "titulo": "Con 1",
+        "icono": "etiqueta",
+        "items": [
+          {
+            "text": "Las clásicas",
+            "cue": "clásicas"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Con 3",
+        "icono": "llave",
+        "items": [
+          {
+            "text": "Permiten condiciones",
+            "cue": "condiciones"
+          }
+        ]
+      },
+      "vo": "Las que empiezan con uno son las clásicas. Con tres, permiten condiciones, como varias firmas."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Las más",
+        "nuevas"
+      ],
+      "a": {
+        "titulo": "bc1q",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Menos comisión",
+            "cue": "menos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "bc1p",
+        "icono": "cohete",
+        "items": [
+          {
+            "text": "La más reciente",
+            "cue": "reciente"
+          }
+        ]
+      },
+      "vo": "Las direcciones nuevas pagan menos comisión. Las más recientes usan otro formato."
+    },
+    {
+      "kind": "concepto",
+      "badge": "TRANQUI",
+      "head": [
+        "Conviven",
+        "todas"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "Se envía entre formatos",
+          "cue": "formato"
+        },
+        {
+          "text": "Sin problema",
+          "cue": "problema"
+        }
+      ],
+      "vo": "Todas conviven: se puede enviar de un formato a otro sin problema, si tu billetera lo admite."
+    },
+    {
+      "kind": "claves",
+      "badge": "ANTES DE ENVIAR",
+      "head": [
+        "Mirá",
+        "tres cosas"
+      ],
+      "items": [
+        {
+          "text": "Que sea **Bitcoin**",
+          "cue": "Bitcoin"
+        },
+        {
+          "text": "El **principio**",
+          "cue": "principio"
+        },
+        {
+          "text": "El **final**",
+          "cue": "final"
+        }
+      ],
+      "vo": "Antes de enviar, confirmá que sea de Bitcoin y compará el principio y el final de la dirección."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo al",
+        "copiar"
+      ],
+      "titulo": "Programas que cambian la dirección",
+      "items": [
+        {
+          "text": "Copiás una",
+          "cue": "copiar"
+        },
+        {
+          "text": "Pegás otra",
+          "cue": "otra"
+        }
+      ],
+      "consejo": "**Compará** antes de firmar.",
+      "vo": "Cuidado: hay programas dañinos que te hacen copiar una dirección y pegar otra distinta."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "El comienzo informa",
+        "Los formatos conviven",
+        "Comparar siempre"
+      ],
+      "proximo": "Bitcoin por dentro: el modo técnico (video completo)",
+      "vo": "Un vistazo te puede ahorrar un disgusto. El detalle está en el video completo, Bitcoin por dentro."
+    }
+  ]
+}

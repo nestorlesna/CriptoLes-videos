@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.743,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Tu billetera muestra un saldo, pero en la cadena de Bitcoin ese número no está anotado."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.491,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un banco tiene tu fila y suma o resta. Bitcoin guarda pedazos sueltos, cada uno con su candado."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.908,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como tener billetes, tus pedazos pueden ser distintos y la billetera suma el total."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.255,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Si tenés un pedazo de 0,5 se gasta entero, 0,3 va al destino y el resto vuelve como vuelto."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.155,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La comisión es la diferencia entre lo que entra y lo que sale, la cobra el minero."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.295,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Si juntas muchos pedacitos, el envío es más pesado y puede costarte más comisión."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.391,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Ahora ya sabes que suma tu billetera, el detalle está en el video completo, Bitcoin por dentro."
+  }
+]

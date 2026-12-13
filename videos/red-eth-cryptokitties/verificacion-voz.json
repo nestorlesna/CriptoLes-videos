@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "c9ce650140b3c9d63ade7e5495f7d1b366cc0805",
+  "esperado": "En diciembre de 2017, un juego de gatitos digitales trabó Ethereum. Parece un chiste, pero enseñó mucho.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En diciembre de 2017, un juego de gatitos digitales trabó Ethereum. Parece un chiste, pero enseñó mucho."
+ },
+ "02": {
+  "sha": "2c74e9298ec36f8646721ad93540753edbff5511",
+  "esperado": "Era un juego de gatos digitales únicos: los comprabas y los cruzabas para tener crías nuevas. Todo en la cadena.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Era un juego de gatos digitales únicos. Los comprabas y los cruzabas para tener crías nuevas. Todo en la cadena."
+ },
+ "03": {
+  "sha": "3cc1239cc68dc5640a80e8d6999d76d32d8f2505",
+  "esperado": "Llegó a ser una de cada diez operaciones de la red, y las operaciones pendientes se multiplicaron por seis.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Llegó a ser una de cada diez operaciones de la red, y las operaciones pendientes se multiplicaron por seis."
+ },
+ "04": {
+  "sha": "e35cbbf3bf858b8b92d7b9cc10b3b255d8f7a406",
+  "esperado": "Es como una autopista el día de un recital: todos quieren pasar a la vez y nadie avanza.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una autopista el día de un recital. Todos quieren pasar a la vez y nadie avanza."
+ },
+ "05": {
+  "sha": "b719976b2f584ce09242286d516f8fba444f66fd",
+  "esperado": "Cada bloque tiene un límite. Si muchos quieren entrar, el lugar se subasta y las comisiones suben.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cada bloque tiene un límite. Si muchos quieren entrar, el lugar se subasta y las comisiones suben."
+ },
+ "06": {
+  "sha": "5032c86f2c6a24de45b31e7e844f4db12129ce96",
+  "esperado": "En los picos de uso, las comisiones suben y los envíos se traban. Antes de enviar, mirá la comisión.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En los picos de uso, las comisiones suben y los envíos se traban. Antes de enviar, mira la comisión."
+ },
+ "07": {
+  "sha": "0fa8506eedc2fbf78dcd84c436b8ce3b212c7b60",
+  "esperado": "De ahí salió la urgencia por escalar. Mirá el video completo de Ethereum en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "De ahí salió la urgencia por escalar. Mira el video completo de Ethereum en el canal."
+ }
+}

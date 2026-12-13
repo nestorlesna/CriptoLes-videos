@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Antes de los rólaps hubo otra idea para escalar Etérium. Se llamó Plasma y casi nadie la recuerda."
+    },
+    {
+      "id": "02",
+      "text": "En agosto de dos mil diecisiete se propuso: cadenas hijas que operan aparte y mandan resúmenes a Etérium."
+    },
+    {
+      "id": "03",
+      "text": "El problema: los datos quedaban afuera. Si el operador los escondía, salir con tus fondos era muy difícil."
+    },
+    {
+      "id": "04",
+      "text": "Plasma subía solo el resumen. El rólap publica también los datos, y así cualquiera puede reconstruir todo."
+    },
+    {
+      "id": "05",
+      "text": "Es como tener el ticket con el total pero sin el detalle: si hay un error, no podés demostrar qué te cobraron."
+    },
+    {
+      "id": "06",
+      "text": "La lección: sin datos a la vista no hay control. De ahí nacieron los rólaps que se usan hoy."
+    },
+    {
+      "id": "07",
+      "text": "Las ideas también se equivocan. Mirá el video completo de las capas dos en el canal."
+    }
+  ]
+}

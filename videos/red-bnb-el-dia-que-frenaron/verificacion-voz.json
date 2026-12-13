@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "4ebb423dee7e572795b856f336348e1923e13245",
+  "esperado": "En 2022 robaron del puente de BNB Chain. La respuesta fue apagar la red. Sí, apagarla.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2022, robaron del puente de BNB Chain, la respuesta fue apagar la red, sí, apagarla."
+ },
+ "02": {
+  "sha": "0084f7e87e7a8c9a9a3ac6cbba705ac1243e4d9e",
+  "esperado": "Una falla en el puente dejó retirar dos millones de BNB. Llamaron a los validadores uno por uno. La red quedó detenida.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una falla en el puente dejó retirar 2 millones de BNB. Llamaron a los validadores uno por uno. La red quedó detenida."
+ },
+ "03": {
+  "sha": "71d38de88045995edc8969f6ab934e9999509d29",
+  "esperado": "Lo bueno: frenaron el robo. Lo incómodo: unos pocos pudieron apagar la red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Lo bueno, frenaron el robo. Lo incómodo, unos pocos pudieron apagar la red."
+ },
+ "04": {
+  "sha": "73adcf7ba5d5469454fa27663109e57d4e486993",
+  "esperado": "La misma característica que la hace rápida es la que permitió frenarla. Velocidad y control vienen del mismo lado.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La misma característica que la hace rápida es la que permitió frenarla. Velocidad y control vienen del mismo lado."
+ },
+ "05": {
+  "sha": "56dc3695a5b3165e2132328ed31ee07adc60fdc0",
+  "esperado": "Una red que se puede pausar para evitar un robo también se puede pausar por otro motivo. Sabé en quién confiás.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una red que se puede pausar para evitar un robo, también se puede pausar por otro motivo. Sabe en quién confías."
+ },
+ "06": {
+  "sha": "58baa54c3e738510871fbbf14625bb2b20fe2be5",
+  "esperado": "Robo al puente en 2022. La red se detuvo horas. Pocos validadores lo permitieron.",
+  "score": 0.938,
+  "faltan": [],
+  "oido": "Robó el puente en 2022, la red se detuvo horas, pocos validadores lo permitieron."
+ },
+ "07": {
+  "sha": "83054586ae5a5017d90fe7064ec5d44512dc256f",
+  "esperado": "BNB Chain se puede frenar. No es un error: es su diseño. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "BNB Chain se puede frenar. No es un error, es su diseño. Mira el video completo en el canal."
+ }
+}

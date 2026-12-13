@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.915,
+    "score": 0.914,
+    "faltan": [],
+    "oido": "En BNBchain podes tener Bitcoin, pero no es Bitcoin de verdad, es una ficha que lo representa."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.131,
+    "score": 0.974,
+    "faltan": [],
+    "oido": "Un token envuelto representa una moneda de otra red. Bitcoin no puede viajar, así que se usa un recibo."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.612,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "alguien guarda bitcoins de verdad, emite una ficha por cada uno y esa ficha circula en la otra red."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.031,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como el ticket del guardarropas, vale mientras quien guarda tu abrigo siga ahí y cumpla."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.792,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El bitcoin original no depende de nadie, el envuelto depende de que el emisor tenga lo que promete."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.084,
+    "score": 0.966,
+    "faltan": [],
+    "oido": "Antes de usarlo, pregunta a quien lo emite y si muestra pruebas de sus reservas."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.718,
+    "score": 0.897,
+    "faltan": [],
+    "oido": "No todo bitcoin es bitcoin, el video completo de BNBChain está en el canal."
+  }
+]

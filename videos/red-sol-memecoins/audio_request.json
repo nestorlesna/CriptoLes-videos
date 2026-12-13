@@ -1,0 +1,39 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En Solana se crean miles de memecoins por día. Algunas hicieron ruido. La mayoría terminó en cero."
+    },
+    {
+      "id": "02",
+      "text": "Solo en mayo de dos mil veinticuatro se crearon unos cuatrocientos cincuenta y cinco mil tóquens nuevos en Solana. En un solo mes."
+    },
+    {
+      "id": "03",
+      "text": "Cualquiera puede crear una en segundos, sin proyecto ni equipo. Después se compra y se vende por pura atención."
+    },
+    {
+      "id": "04",
+      "text": "Hay mucho movimiento, pero poco proyecto detrás. Lo visible no siempre es lo valioso."
+    },
+    {
+      "id": "05",
+      "text": "Atención no es valor. Se crean por miles y la mayoría termina valiendo cero."
+    },
+    {
+      "id": "06",
+      "text": "Si alguien te promete dinero rápido, desconfiá. Es el terreno favorito de las estafas."
+    },
+    {
+      "id": "07",
+      "text": "Si alguien te ofrece una, preguntá quién la creó, para qué sirve y si de verdad se puede vender."
+    },
+    {
+      "id": "08",
+      "text": "Las memecoins son ruido, no una inversión seria. Mirá el video completo de Solana en el canal."
+    }
+  ]
+}

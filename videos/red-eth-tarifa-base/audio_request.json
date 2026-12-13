@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En Etérium, parte de lo que pagás de comisión no lo cobra nadie: se destruye. Te explico por qué."
+    },
+    {
+      "id": "02",
+      "text": "En agosto de dos mil veintiuno cambió la forma de cobrar: una tarifa base para todos, más una propina opcional."
+    },
+    {
+      "id": "03",
+      "text": "La tarifa base se destruye y la propina va al validador. Y la base se ajusta según lo lleno que esté el bloque."
+    },
+    {
+      "id": "04",
+      "text": "Antes había que adivinar cuánto ofrecer. Ahora el precio es más previsible y las billeteras lo calculan solas."
+    },
+    {
+      "id": "05",
+      "text": "Quemarla evita que un validador infle la tarifa para cobrarla. De paso, reduce la oferta de íter."
+    },
+    {
+      "id": "06",
+      "text": "Ojo: a veces se emite más íter del que se quema. Y la quema no decide el precio."
+    },
+    {
+      "id": "07",
+      "text": "Así cobra Etérium desde dos mil veintiuno. El detalle está en el video completo, Etérium por dentro."
+    }
+  ]
+}

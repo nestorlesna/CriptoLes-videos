@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.089,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Bitcoin tiene un máximo de 21 millones, entonces, ¿quién va a trabajar cuando no queden nuevos?"
+  },
+  {
+    "id": "02",
+    "duration_s": 4.67,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Hoy el minero cobra dos cosas, las monedas nuevas de cada bloque y lo que pagan los usuarios."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.816,
+    "score": 0.973,
+    "faltan": [],
+    "oido": "Cada cuatro años más o menos el premio baja la mitad, a la larga pesan solo las comisiones."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.36,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "¿Alcanzarán las comisiones para pagar la seguridad? Nadie lo sabe, es un debate abierto."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.002,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Unos creen que habrá más uso y alcanzará, otros creen que es el punto débil de todo el diseño."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.374,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "es algo que se juega en décadas, pero conviene saberlo para entender sus límites."
+  },
+  {
+    "id": "07",
+    "duration_s": 3.696,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "No todo está resuelto, el detalle está en el video completo, Bitcoin por dentro."
+  }
+]

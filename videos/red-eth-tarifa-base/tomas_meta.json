@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.605,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En Ethereum, parte de lo que pagas de comisión, no lo cobra nadie, se destruye. Te explico por qué."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.773,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En agosto de 2021 cambió la forma de cobrar, una tarifa base para todos, más una propina opcional."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.954,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La tarifa base se destruye y la propina va al validador, y la base se ajusta según lo lleno que esté el bloque."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.382,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Antes había que adivinar cuánto ofrecer, ahora el precio es más previsible y las billeteras lo calculan solas."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.158,
+    "score": 0.941,
+    "faltan": [],
+    "oido": "Quemarla evita que un validador infle la tarifa para cobrarla. De paso, reduce la oferta de éter."
+  },
+  {
+    "id": "06",
+    "duration_s": 3.681,
+    "score": 0.944,
+    "faltan": [],
+    "oido": "Ojo, a veces se emite más cítaro del que se quema, y la quema no decide el precio."
+  },
+  {
+    "id": "07",
+    "duration_s": 6.209,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Así cobra Ethereum desde 2021. El detalle está en el video completo Ethereum por dentro."
+  }
+]

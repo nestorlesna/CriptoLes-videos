@@ -1,0 +1,58 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.661,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Solana prometió velocidad, pero más de una vez la red se detuvo. ¿Qué pasó y qué aprendió?"
+  },
+  {
+    "id": "02",
+    "duration_s": 7.551,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El primer corte fue en septiembre de 2021, 17 horas. En 2022 hubo varios y en 2023 uno de 19 horas."
+  },
+  {
+    "id": "03",
+    "duration_s": 8.429,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Una red no se reinicia sola. Los validadores se coordinan, eligen un punto de partida seguro y retoman desde ahí."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.686,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Falló la disponibilidad. La red dejó de funcionar por horas. No falló el registro. Los fondos no desaparecieron."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.587,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La lección, velocidad sin estabilidad, no alcanza, y reiniciar una red exige que mucha gente se ponga de acuerdo."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.083,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Los cortes fueron reales y no conviene minimizarlos, pero la red cambió mucho desde entonces."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.456,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "aprendió a tener más de un cliente, un consenso nuevo y menos dependencia de un solo equipo."
+  },
+  {
+    "id": "08",
+    "duration_s": 5.475,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Los cortes fueron reales y reiniciar cuesta. Mira el video completo de Solana en el canal."
+  }
+]

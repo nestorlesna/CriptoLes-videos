@@ -1,0 +1,166 @@
+{
+  "slug": "red-l2-etapas",
+  "titulo": "Las etapas de una capa 2",
+  "nivel": "Redes",
+  "descripcion": "Una escala pública mide cuánto depende cada capa 2 de su equipo. A fines de 2026 ninguna de las grandes había llegado a la etapa más alta.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Capas 2. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Etapa 0, 1 o 2 🪜 Qué tan segura es una capa 2 | Cripto desde cero",
+    "descripcion": "🪜 LAS ETAPAS DE UNA CAPA 2\n\nNo todas las capas 2 son igual de seguras. Hay una escala pública que las clasifica en etapas.\n\n📚 EN ESTE VIDEO\n1️⃣ Tres etapas\n2️⃣ ¿Quién la cambia?\n3️⃣ Cómo están\n4️⃣ Como un edificio\n\n💡 LA IDEA CLAVE\nLo que importa es quién puede cambiar las reglas y con cuánto aviso para que puedas salir.\n\n📖 GLOSARIO\n• Capa 2: red que procesa aparte y se apoya en Ethereum.\n• Etapa: nivel de una escala pública de descentralización.\n\n⚠️ OJO CON\nNinguna etapa es una garantía. Mirá la escala antes de usar una capa 2.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Capas2 #Ethereum #Rollups #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "etapas de capas 2",
+      "l2beat",
+      "rollups",
+      "seguridad de capas 2",
+      "ethereum",
+      "capas 2 en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Etapa",
+        "0, 1 o 2"
+      ],
+      "sub": "No todas son iguales",
+      "icono": "grafico",
+      "orbita": [
+        "escudo",
+        "candado",
+        "llave",
+        "grupo"
+      ],
+      "vo": "No todas las capas 2 son igual de seguras. Hay una escala pública que las clasifica en etapas."
+    },
+    {
+      "kind": "claves",
+      "badge": "LA ESCALA",
+      "head": [
+        "Tres",
+        "etapas"
+      ],
+      "items": [
+        {
+          "text": "**Etapa 0:** manda el equipo",
+          "cue": "etapa cero"
+        },
+        {
+          "text": "**Etapa 1:** hay frenos",
+          "cue": "etapa uno"
+        },
+        {
+          "text": "**Etapa 2:** manda el código",
+          "cue": "etapa dos"
+        }
+      ],
+      "vo": "En la etapa cero manda el equipo. En la etapa uno hay frenos y controles. En la etapa dos manda el código."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA PREGUNTA",
+      "head": [
+        "¿Quién la",
+        "cambia?"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Quién actualiza",
+          "cue": "cambiar"
+        },
+        {
+          "text": "Con cuánto aviso",
+          "cue": "aviso"
+        }
+      ],
+      "vo": "La pregunta clave es quién puede cambiar las reglas y con cuánto aviso, para salir antes."
+    },
+    {
+      "kind": "claves",
+      "badge": "A FINES DE 2026",
+      "head": [
+        "Cómo",
+        "están"
+      ],
+      "items": [
+        {
+          "text": "**Ninguna grande** en etapa 2",
+          "cue": "ninguna"
+        },
+        {
+          "text": "Varias en etapa 1",
+          "cue": "etapa uno"
+        },
+        {
+          "text": "Otras en etapa 0",
+          "cue": "etapa cero"
+        }
+      ],
+      "vo": "A fines de 2026, ninguna de las grandes estaba en etapa dos. Varias estaban en etapa uno y otras, en etapa cero."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "edificio"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "La puerta"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "llave",
+        "label": "La llave maestra",
+        "cue": "llave maestra"
+      },
+      "nota": "Importa **quién puede entrar**.",
+      "vo": "Es como un edificio: no alcanza con una buena puerta. Importa quién tiene la llave maestra."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Antes de",
+        "usarla"
+      ],
+      "titulo": "Mirá su etapa",
+      "items": [
+        {
+          "text": "Revisá la escala",
+          "cue": "escala"
+        },
+        {
+          "text": "No es garantía",
+          "cue": "garantía"
+        }
+      ],
+      "consejo": "Más etapa = **menos confianza en personas**.",
+      "vo": "Antes de usar una red de segunda capa, fijate en su etapa en la escala pública. Igual, ninguna etapa es una garantía."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Tres etapas",
+        "Quién tiene la llave",
+        "Mirá antes de usar"
+      ],
+      "proximo": "Las capas 2 de Ethereum (video completo)",
+      "vo": "Las capas 2 maduran de a poco. Mirá el video completo de las capas 2 en el canal."
+    }
+  ]
+}

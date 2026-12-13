@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "27ea3101d5b2c6d9902372688c163e571ada3466",
+  "esperado": "En Ethereum, parte de lo que pagás de comisión no lo cobra nadie: se destruye. Te explico por qué.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Ethereum, parte de lo que pagas de comisión, no lo cobra nadie, se destruye. Te explico por qué."
+ },
+ "02": {
+  "sha": "10acfeaa5e2704576890eebe930fe2cfe1cee442",
+  "esperado": "En agosto de 2021 cambió la forma de cobrar: una tarifa base para todos, más una propina opcional.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En agosto de 2021 cambió la forma de cobrar, una tarifa base para todos, más una propina opcional."
+ },
+ "03": {
+  "sha": "1f9941edf2b6a328d151faa7550071e9d3d82cb1",
+  "esperado": "La tarifa base se destruye y la propina va al validador. Y la base se ajusta según lo lleno que esté el bloque.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La tarifa base se destruye y la propina va al validador, y la base se ajusta según lo lleno que esté el bloque."
+ },
+ "04": {
+  "sha": "116f838ab07ea7429cea5505fd5751a3b7757521",
+  "esperado": "Antes había que adivinar cuánto ofrecer. Ahora el precio es más previsible y las billeteras lo calculan solas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Antes había que adivinar cuánto ofrecer, ahora el precio es más previsible y las billeteras lo calculan solas."
+ },
+ "05": {
+  "sha": "3817aa2ef516aea56e81bf1835c1fdd9722fcddf",
+  "esperado": "Quemarla evita que un validador infle la tarifa para cobrarla. De paso, reduce la oferta de ether.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "Quemarla evita que un validador infle la tarifa para cobrarla. De paso, reduce la oferta de éter."
+ },
+ "06": {
+  "sha": "044eb5303113780325b212753aea7eaf0062110a",
+  "esperado": "Ojo: a veces se emite más ether del que se quema. Y la quema no decide el precio.",
+  "score": 0.944,
+  "faltan": [],
+  "oido": "Ojo, a veces se emite más cítaro del que se quema, y la quema no decide el precio."
+ },
+ "07": {
+  "sha": "49560a2ddbf49ccda8860a9d6a81896decac2cc0",
+  "esperado": "Así cobra Ethereum desde 2021. El detalle está en el video completo, Ethereum por dentro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así cobra Ethereum desde 2021. El detalle está en el video completo Ethereum por dentro."
+ }
+}

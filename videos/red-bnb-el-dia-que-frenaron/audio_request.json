@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil veintidós robaron del puente de be ene be Chein. La respuesta fue apagar la red. Sí, apagarla."
+    },
+    {
+      "id": "02",
+      "text": "Una falla en el puente dejó retirar dos millones de be ene be. Llamaron a los validadores uno por uno. La red quedó detenida."
+    },
+    {
+      "id": "03",
+      "text": "Lo bueno: frenaron el robo. Lo incómodo: unos pocos pudieron apagar la red."
+    },
+    {
+      "id": "04",
+      "text": "La misma característica que la hace rápida es la que permitió frenarla. Velocidad y control vienen del mismo lado."
+    },
+    {
+      "id": "05",
+      "text": "Una red que se puede pausar para evitar un robo también se puede pausar por otro motivo. Sabé en quién confiás."
+    },
+    {
+      "id": "06",
+      "text": "Robo al puente en dos mil veintidós. La red se detuvo horas. Pocos validadores lo permitieron."
+    },
+    {
+      "id": "07",
+      "text": "be ene be Chein se puede frenar. No es un error: es su diseño. Mirá el video completo en el canal."
+    }
+  ]
+}

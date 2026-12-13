@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.232,
+    "score": 0.927,
+    "faltan": [],
+    "oido": "el polígon tiene su propia red. Pero cada tanto deja una foto de lo que pasó en Ethereum. Se llama Checkpoint."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.176,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un Checkpoint es un resumen de muchos bloques, firmado por los validadores de Polygon y anotado en Ethereum."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.486,
+    "score": 0.933,
+    "faltan": [],
+    "oido": "Se producen bloques en polígon, los validadores firman el resumen y se anota en Ethereum."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.067,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Deja un registro difícil de borrar, pero Ethereum no revisa cada operación, confía en esas firmas."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.835,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como un escribano que certifica un resumen, da fe de que existe, pero no revisa cada cuenta."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.903,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "por eso se la considera cadena lateral, tiene seguridad propia y no hereda la de Ethereum."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.033,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "una foto no es una auditoria. Mira el video completo de Polygon en el canal."
+  }
+]

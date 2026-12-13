@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "1cce28bfaa2a0f60a4632991f7029b461076916e",
+  "esperado": "Polygon tiene su propia red, pero cada tanto deja una foto de lo que pasó en Ethereum. Se llama checkpoint.",
+  "score": 0.927,
+  "faltan": [],
+  "oido": "el polígon tiene su propia red. Pero cada tanto deja una foto de lo que pasó en Ethereum. Se llama Checkpoint."
+ },
+ "02": {
+  "sha": "d9717eb77d5adc4e460b9d2466c99fc318819a0f",
+  "esperado": "Un checkpoint es un resumen de muchos bloques, firmado por los validadores de Polygon y anotado en Ethereum.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un Checkpoint es un resumen de muchos bloques, firmado por los validadores de Polygon y anotado en Ethereum."
+ },
+ "03": {
+  "sha": "5d9e1724a5f88dff65dd314e11cd5e7a1dc2f6d7",
+  "esperado": "Se producen bloques en Polygon, los validadores firman el resumen y se anota en Ethereum.",
+  "score": 0.933,
+  "faltan": [],
+  "oido": "Se producen bloques en polígon, los validadores firman el resumen y se anota en Ethereum."
+ },
+ "04": {
+  "sha": "a39ac6393782da46e39c22cb1befb513f5ec37fd",
+  "esperado": "Deja un registro difícil de borrar. Pero Ethereum no revisa cada operación: confía en esas firmas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Deja un registro difícil de borrar, pero Ethereum no revisa cada operación, confía en esas firmas."
+ },
+ "05": {
+  "sha": "144fbf2bb6ae0d6713b1a44a7019c7bd6bdc4eeb",
+  "esperado": "Es como un escribano que certifica un resumen: da fe de que existe, pero no revisa cada cuenta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un escribano que certifica un resumen, da fe de que existe, pero no revisa cada cuenta."
+ },
+ "06": {
+  "sha": "d6c5b22643de83513f88d81934d3850acf9710e9",
+  "esperado": "Por eso se la considera cadena lateral: tiene seguridad propia y no hereda la de Ethereum.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "por eso se la considera cadena lateral, tiene seguridad propia y no hereda la de Ethereum."
+ },
+ "07": {
+  "sha": "dd401b074e15ba7bf2d702ff4a56910eb99e8bc4",
+  "esperado": "Una foto no es una auditoría. Mirá el video completo de Polygon en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "una foto no es una auditoria. Mira el video completo de Polygon en el canal."
+ }
+}

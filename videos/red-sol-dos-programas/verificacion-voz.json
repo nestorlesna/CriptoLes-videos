@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "7764e978451d74ce82b3fb11e755481a010e095d",
+  "esperado": "Si todas las computadoras de una red usan el mismo programa, un solo error puede frenarlas a todas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si todas las computadoras de una red usan el mismo programa, un solo error puede frenarlas a todas."
+ },
+ "02": {
+  "sha": "00dd5db92631384bc288066ce0281e8953eeb149",
+  "esperado": "El programa que corre cada validador se llama cliente. Una red sana tiene varios, hechos por equipos distintos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El programa que corre cada validador se llama cliente. Una red sana tiene varios, hechos por equipos distintos."
+ },
+ "03": {
+  "sha": "e8d5fb6b0efb69422418f4b05c5c36644db942c1",
+  "esperado": "Con un solo cliente, un error frena todo. Con varios, el error queda aislado y la red sigue.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Con un solo cliente, un error frena todo. Con varios, el error queda aislado y la red sigue."
+ },
+ "04": {
+  "sha": "aa826e8ddba73f8e761575359fb26f734e003a96",
+  "esperado": "Solana usaba sobre todo Agave. Después llegó Firedancer, de otro equipo, completo desde fines de 2025.",
+  "score": 0.842,
+  "faltan": [],
+  "oido": "Solana usaba, sobre todo, a Gave. Después llegó Fire Dancer, de otro equipo, completo desde fines de 2025."
+ },
+ "05": {
+  "sha": "70c8f88bd800c25ac589c69ad90e92609012b892",
+  "esperado": "A fines de 2026, casi un quinto del stake usaba Firedancer. Todavía falta repartir más.",
+  "score": 0.914,
+  "faltan": [],
+  "oido": "A fines de 2026, casi un quinto del stake usaba Fire Dancer, todavía falta repartir más."
+ },
+ "06": {
+  "sha": "0912652791da4fdccc116018c16b9767dbf80ed5",
+  "esperado": "Es como un avión con dos motores de fábricas distintas: si uno falla, el otro lo sigue llevando.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un avión con dos motores de fábricas distintas, si uno falla el otro lo sigue llevando."
+ },
+ "07": {
+  "sha": "ea2d9f200ca4d92db535137cba62820d568893b2",
+  "esperado": "La diversidad también es seguridad. Mirá el video completo, Solana por dentro.",
+  "score": 0.923,
+  "faltan": [],
+  "oido": "La diversidad también es seguridad. Mira el video completo, solana por dentro. La diversión."
+ }
+}

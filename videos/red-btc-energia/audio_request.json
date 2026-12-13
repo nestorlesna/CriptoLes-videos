@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Las estimaciones comparan lo que consume Bitcoin con un país mediano. ¿Por qué gasta tanto?"
+    },
+    {
+      "id": "02",
+      "text": "Miles de máquinas compiten gastando electricidad, y la que acierta arma el próximo bloque."
+    },
+    {
+      "id": "03",
+      "text": "Ese gasto vuelve muy caro reescribir la historia. Por eso se dice que aporta seguridad."
+    },
+    {
+      "id": "04",
+      "text": "Los críticos dicen que su uso no justifica el gasto. Los defensores, que ese gasto es la seguridad."
+    },
+    {
+      "id": "05",
+      "text": "Muchos mineros buscan energía sobrante en lugares remotos, aunque no siempre ocurre así."
+    },
+    {
+      "id": "06",
+      "text": "Para opinar, preguntate de dónde sale la energía, qué se obtiene a cambio y quién paga el costo."
+    },
+    {
+      "id": "07",
+      "text": "Las dos partes tienen algo de cierto. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

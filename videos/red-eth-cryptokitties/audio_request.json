@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En diciembre de dos mil diecisiete, un juego de gatitos digitales trabó Etérium. Parece un chiste, pero enseñó mucho."
+    },
+    {
+      "id": "02",
+      "text": "Era un juego de gatos digitales únicos: los comprabas y los cruzabas para tener crías nuevas. Todo en la cadena."
+    },
+    {
+      "id": "03",
+      "text": "Llegó a ser una de cada diez operaciones de la red, y las operaciones pendientes se multiplicaron por seis."
+    },
+    {
+      "id": "04",
+      "text": "Es como una autopista el día de un recital: todos quieren pasar a la vez y nadie avanza."
+    },
+    {
+      "id": "05",
+      "text": "Cada bloque tiene un límite. Si muchos quieren entrar, el lugar se subasta y las comisiones suben."
+    },
+    {
+      "id": "06",
+      "text": "En los picos de uso, las comisiones suben y los envíos se traban. Antes de enviar, mirá la comisión."
+    },
+    {
+      "id": "07",
+      "text": "De ahí salió la urgencia por escalar. Mirá el video completo de Etérium en el canal."
+    }
+  ]
+}

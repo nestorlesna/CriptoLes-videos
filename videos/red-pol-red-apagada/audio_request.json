@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Una red también puede cerrar. Polygon apagó su zeta ka e ve eme en dos mil veintiséis, después de avisar con un año de tiempo."
+    },
+    {
+      "id": "02",
+      "text": "Se lanzó en dos mil veintitrés. En junio de dos mil veinticinco llegó el aviso de cierre. Y en julio de dos mil veintiséis se apagó."
+    },
+    {
+      "id": "03",
+      "text": "Mantenerla costaba y la usaban pocos. El equipo prefirió poner el esfuerzo en otros productos."
+    },
+    {
+      "id": "04",
+      "text": "Cuando una red cierra, hay un plazo para retirar. Retirar a tiempo es tu tarea: nadie lo hace por vos."
+    },
+    {
+      "id": "05",
+      "text": "Es como un local que cierra: avisa con tiempo, pero si no pasás a retirar lo tuyo, se complica."
+    },
+    {
+      "id": "06",
+      "text": "Las redes chicas pueden cerrar. Si tenés fondos en una, revisá sus anuncios y no los dejes olvidados."
+    },
+    {
+      "id": "07",
+      "text": "Nada es para siempre. Mirá el video completo de Polygon en el canal."
+    }
+  ]
+}

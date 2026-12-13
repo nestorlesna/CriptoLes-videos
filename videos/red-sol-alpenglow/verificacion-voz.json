@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "0dcf91ab73ae70d48cec7c1f1be4c2de31af67f3",
+  "esperado": "En octubre de 2026, Solana cambió su forma de ponerse de acuerdo. Sin apagar la red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En octubre de 2026, Solana cambió su forma de ponerse de acuerdo, sin apagar la red."
+ },
+ "02": {
+  "sha": "44aa2f627bf979809c77437466629c0ea879b478",
+  "esperado": "Finalidad es el momento en que un pago ya no se puede deshacer. Es lo que espera un comercio para entregar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Finalidad es el momento en que un pago ya no se puede deshacer. Es lo que espera un comercio para entregar."
+ },
+ "03": {
+  "sha": "23d7e808d6513c7a66be9ab2db4186d1426fcf4b",
+  "esperado": "Antes, la finalidad tardaba unos doce segundos. Con Alpenglow, el objetivo es ciento cincuenta milisegundos.",
+  "score": 0.933,
+  "faltan": [],
+  "oido": "antes la finalidad tardaba unos 12 segundos. Con Alpengló el objetivo es 150 milisegundos."
+ },
+ "04": {
+  "sha": "72553ea6b4b278682256518beb90bbefd9d9c85d",
+  "esperado": "Los validadores votan aparte, se juntan los votos en un certificado y el bloque queda final.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Los validadores votan aparte, se juntan los votos en un certificado y el bloque queda final."
+ },
+ "05": {
+  "sha": "b6a673dc75e89b145d181a7557353266d0edfd1c",
+  "esperado": "Otro cambio: el famoso reloj de Solana ya no decide el consenso. Solo sigue marcando el tiempo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Otro cambio, el famoso reloj de Solana ya no decide el consenso, solo sigue marcando el tiempo."
+ },
+ "06": {
+  "sha": "7401cae926fd5d7ec5600a3affcf42c4a0771ed7",
+  "esperado": "Ciento cincuenta milisegundos es un objetivo. Hay que medirlo en la red real, con uso real, durante meses.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "150 milisegundos es un objetivo. Hay que medirlo en la red real con uso real durante meses."
+ },
+ "07": {
+  "sha": "a554831a850dc93ca10cd59cdc98a67195692298",
+  "esperado": "Un cambio grande en pleno vuelo. Mirá el video completo, Solana por dentro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un cambio grande en pleno vuelo. Mira el video completo solana por dentro."
+ }
+}

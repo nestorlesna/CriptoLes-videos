@@ -1,0 +1,58 @@
+{
+ "01": {
+  "sha": "58df9c8ea6e2941d3dfcc17c53542137fd51761f",
+  "esperado": "Solana no procesa todo de a una. Puede ejecutar varias operaciones al mismo tiempo. Así funciona.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Solana no procesa todo de a una, puede ejecutar varias operaciones al mismo tiempo, así funciona."
+ },
+ "02": {
+  "sha": "b247d039f30d0a74879c7267f6d945644e888c42",
+  "esperado": "Pensá en el supermercado: con una caja, todo va de a uno. Con muchas, varios clientes avanzan a la vez.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Pensá en el supermercado, con una caja, todo va de a uno. Con muchas, varios clientes avanzan a la vez."
+ },
+ "03": {
+  "sha": "6761d5e10914dda54e7860e24c79414df0a15fd3",
+  "esperado": "Cada operación declara qué cuentas va a tocar. El sistema las reserva y, si no hay choque, ejecuta varias al mismo tiempo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cada operación declara que cuentas va a tocar, el sistema las reserva y si no hay choque ejecuta varias al mismo tiempo."
+ },
+ "04": {
+  "sha": "5541b4dea5c997271ca4c43a13dd97e850db1240",
+  "esperado": "Si dos operaciones tocan la misma cuenta, esperan. Si tocan cuentas distintas, van en paralelo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si dos operaciones tocan la misma cuenta, esperan. Si tocan cuentas distintas, van en paralelo."
+ },
+ "05": {
+  "sha": "aa43b988bd49dfaab602033191a0bacc6ebe3c29",
+  "esperado": "El paralelismo no es magia: depende del diseño. Separar los datos en cuentas distintas evita cuellos de botella.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El paralelismo no es magia, depende del diseño. Separar los datos en cuentas distintas evita cuellos de botella."
+ },
+ "06": {
+  "sha": "9445fcb6e4328357ee8dc38262801ba60b5255a2",
+  "esperado": "Cuidado: si una cuenta es muy usada, se forma un cuello de botella. La velocidad no es solo hardware.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cuidado, si una cuenta es muy usada, se forma un cuello de botella. La velocidad no es solo hardware."
+ },
+ "07": {
+  "sha": "b1da2966cae456ca591e3b304828c8792a736406",
+  "esperado": "Gana más operaciones por segundo y menos espera. El precio es más hardware y programas mejor diseñados.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Gana más operaciones por segundo y menos espera. El precio es más hardware y programas mejor diseñados."
+ },
+ "08": {
+  "sha": "512a1cc0bf46be458a3ca8124eb579fb074e114a",
+  "esperado": "En paralelo solo si las cuentas no chocan. Mirá el video completo de Solana por dentro en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En paralelo solo si las cuentas no chocan. Mirá el video completo de Solana por dentro en el canal."
+ }
+}

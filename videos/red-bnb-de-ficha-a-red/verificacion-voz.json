@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "e70a34adf4558a4a066bae9e61f15f05996e29fb",
+  "esperado": "BNB nació como ficha para pagar menos comisiones en una casa de cambio. Hoy es la moneda de una blockchain enorme.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "BNB nació como ficha para pagar menos comisiones en una casa de cambio. Hoy es la moneda de una blockchain enorme."
+ },
+ "02": {
+  "sha": "837128cf269c457336dad77f86e037ab7196feb9",
+  "esperado": "Es como la tarjeta de fidelidad del súper: al principio servía en un solo lugar. Después empezó a servir en toda la ciudad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como la tarjeta de fidelidad del super, al principio servía en un solo lugar, después empezó a servir en toda la ciudad."
+ },
+ "03": {
+  "sha": "c0a153130afec7b4df6355c887edb288c28b394f",
+  "esperado": "Fue token en 2017, cadena propia en 2019, compatible con Ethereum en 2020 y BNB Chain en 2022.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "fue token en 2017, cadena propia en 2019, compatible con Ethereum en 2020 y BNB Chain en 2022."
+ },
+ "04": {
+  "sha": "6dc71fdc2be01cca3efbd6924b0e4fc18bf3ee39",
+  "esperado": "Antes servía sobre todo dentro de Binance. Ahora se usa en miles de aplicaciones de la red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Antes servía sobre todo dentro de Binance. Ahora se usa en miles de aplicaciones de la red."
+ },
+ "05": {
+  "sha": "073009cb42b880460349ea4e808288e2ae280bab",
+  "esperado": "La clave: nació en una empresa, pero creció como red abierta. Ese doble origen explica casi todo lo que viene.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La clave nació en una empresa, pero creció como red abierta. Ese doble origen explica casi todo lo que viene."
+ },
+ "06": {
+  "sha": "6a2a1846bfe9adb1b4151a7c52433b93273f53c9",
+  "esperado": "Un token puede volverse red. Cada etapa cambió las reglas. Y la empresa que lo creó nunca se fue del todo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un token puede volverse red, cada etapa cambió las reglas y la empresa que lo creó nunca se fue del todo."
+ },
+ "07": {
+  "sha": "30942de6a451cce8d2f16e6d7713d66213d4fc4f",
+  "esperado": "Eso es BNB: comodidad que se volvió infraestructura. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Eso es BNB, comodidad que se volvió infraestructura. Mira el video completo en el canal."
+ }
+}

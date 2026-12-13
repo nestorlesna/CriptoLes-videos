@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "96eade91a9e762ff8b9c47ad2971ba028e351c25",
+  "esperado": "En marzo de 2024 las comisiones de las capas 2 cayeron de golpe. La causa tiene un nombre raro: blobs.",
+  "score": 0.978,
+  "faltan": [],
+  "oido": "En marzo de 2024 a las comisiones de las capas, dos cayeron de golpe. La causa tiene un nombre raro, Blobs."
+ },
+ "02": {
+  "sha": "4295cb1c2e45c06d3c3fe1a806c36176b7f4aff2",
+  "esperado": "Las capas 2 tienen que publicar sus datos en Ethereum, y ese espacio era caro porque competía con todo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las capas dos tienen que publicar sus datos en Ethereum y ese espacio era caro porque competía con todo."
+ },
+ "03": {
+  "sha": "e6460b3f2fa24d67c1f9329aff3367b0918964df",
+  "esperado": "La solución fue un espacio separado dentro de cada bloque, con su propio precio: los blobs.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La solución fue un espacio separado dentro de cada bloque, con su propio precio, los blobs."
+ },
+ "04": {
+  "sha": "a7ec724aa71f48350e01ff49eda1ff25a4cd4ada",
+  "esperado": "El espacio normal se guarda para siempre. El blob se borra después de unas semanas, y por eso es barato.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El espacio normal se guarda para siempre, el Blob se borra después de unas semanas, y por eso es barato."
+ },
+ "05": {
+  "sha": "94e6f6fe4e6ad5013c994a34838a4e3468068a12",
+  "esperado": "Es como un pizarrón en vez de un libro: alcanza con que esté a la vista el tiempo justo para controlar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un pizarrón, en vez de un libro, alcanza con que esté a la vista el tiempo justo para controlar."
+ },
+ "06": {
+  "sha": "4918bda9ac52e38a5d6e4f57aa8657a53309554f",
+  "esperado": "Resultado: comisiones mucho más bajas y más uso de las capas 2. Barato, mientras no se llene.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Resultado, comisiones mucho más bajas y más uso de las capas 2. Barato, mientras no se llene."
+ },
+ "07": {
+  "sha": "9dc94bc1ce3a156ecb0c09c07b67c70f68ac06ec",
+  "esperado": "Así se abarataron las capas 2. Mirá el video completo de las capas 2 en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así se abarataron las capas 2, mira el video completo de las capas 2 en el canal."
+ }
+}

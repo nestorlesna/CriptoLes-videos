@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "7776c5b11f17690088abad908b01d0c066d37222",
+  "esperado": "¿Pensás que para tener Bitcoin hace falta uno entero? No es así, y te lo muestro en un minuto.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "¿Pensas que para tener Bitcoin hace falta un entero? No es así y te lo muestro en un minuto."
+ },
+ "02": {
+  "sha": "f8849aaeebe21ccc88784286a2ec86d482eae147",
+  "esperado": "Es como un peso y sus centavos, solo que un bitcoin se puede dividir muchísimo más.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "es como un peso y sus centavos, solo que un bitcoin se puede dividir muchísimo más."
+ },
+ "03": {
+  "sha": "aa1dc1994443879a49295029a0490da97c9fb282",
+  "esperado": "Un solo bitcoin se divide en cien millones de partes, o sea, hasta ocho cifras después de la coma.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un solo bitcoin se divide en 100 millones de partes, o sea, hasta 8 cifras después de la coma."
+ },
+ "04": {
+  "sha": "365cbad10d5e4aef535b336a4f88045273e6f102",
+  "esperado": "La parte más chica se llama satoshi, en homenaje a su creador. Podés tener unos pocos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La parte más chica se llama Satoshi en homenaje a su creador, podés tener unos pocos."
+ },
+ "05": {
+  "sha": "8c57e202c3f1976df6adbb1fadad9fbec06e769f",
+  "esperado": "Podés tener una fracción, pero cada envío paga comisión, y con montos muy chicos puede no convenir.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "podés tener una fracción, pero cada envío paga comisión y con montos muy chicos puede no convenir."
+ },
+ "06": {
+  "sha": "39136d3dcf3a28f4e1853c0b37c780f904c8aa39",
+  "esperado": "Una moneda que vale centavos no es barata por eso: puede existir en cantidades de billones.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una moneda que vale centavos no es barata por eso. Puede existir en cantidades de billones."
+ },
+ "07": {
+  "sha": "42a174b2b43935315a6949b789e28f6087572e3f",
+  "esperado": "Ya sabés qué es un satoshi. La historia completa está en el video largo de Bitcoin, en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ya sabes que es un Satoshi, la historia completa está en el video largo de Bitcoin en el canal."
+ }
+}

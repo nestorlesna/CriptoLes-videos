@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Cuando mandás una operación, alguien decide en qué lugar del bloque va. Y ese lugar vale dinero."
+    },
+    {
+      "id": "02",
+      "text": "Se llama eme e ve: la ganancia que se puede sacar eligiendo qué operaciones entran y en qué orden."
+    },
+    {
+      "id": "03",
+      "text": "El ejemplo clásico: alguien ve tu cambio grande, compra justo antes y vende justo después. Vos pagás la diferencia."
+    },
+    {
+      "id": "04",
+      "text": "Hoy casi todos los bloques los arman constructores especializados, y unos pocos arman la mayoría."
+    },
+    {
+      "id": "05",
+      "text": "Es como un cajero que ve tu pedido antes de cobrarlo y se adelanta a comprar lo mismo."
+    },
+    {
+      "id": "06",
+      "text": "Al hacer un cambio, poné una tolerancia de precio baja y, si tu billetera lo ofrece, usá envíos protegidos."
+    },
+    {
+      "id": "07",
+      "text": "El orden también es poder. El detalle está en el video completo, Etérium por dentro."
+    }
+  ]
+}

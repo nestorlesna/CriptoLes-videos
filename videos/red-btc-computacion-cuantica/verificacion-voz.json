@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "c84f71016a81d2b32f8a2c79f6cfa99424caf3ac",
+  "esperado": "¿Una computadora cuántica puede romper Bitcoin? Hoy no existe ninguna capaz de hacerlo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una computadora cuántica puede romper bitcoin, hoy no existe ninguna capaz de hacerlo."
+ },
+ "02": {
+  "sha": "2f01c7aaffb2f91aac29e64e97fb92888e34003b",
+  "esperado": "Una muy potente podría tomar tu clave pública, hacer muchísimos cálculos y deducir la privada. Con eso podría firmar.",
+  "score": 0.919,
+  "faltan": [],
+  "oido": "Una muy potente podría tomar tu clave pública, hacer muchísimos cálculos y deducirla privada. Con eso podría firmar."
+ },
+ "03": {
+  "sha": "9348e15b0f67cad9ccce0c979e8d32eb39f11866",
+  "esperado": "Las más expuestas son las que ya muestran su clave en la cadena, como las primeras monedas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las más expuestas son las que ya muestran su clave en la cadena, como las primeras monedas."
+ },
+ "04": {
+  "sha": "33023d63c999b6d7d378550335c4ebb9475f189b",
+  "esperado": "Las firmas serían las partes débiles. La minería aguanta bastante mejor ese tipo de ataque.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las firmas serían las partes débiles. La minería aguanta bastante mejor ese tipo de ataque."
+ },
+ "05": {
+  "sha": "832a1dd53743e1f4b509672c18fbd4fddbd4dfc8",
+  "esperado": "Hay propuestas para sumar firmas resistentes, pero acordar y aplicar ese cambio llevaría años.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hay propuestas para sumar firmas resistentes, pero acordar y aplicar ese cambio llevaría años."
+ },
+ "06": {
+  "sha": "99a68f3ab18a54228c9b6c5049311a4286270356",
+  "esperado": "Si alguien te mete un apuro urgente para mover tus fondos a su sistema, tomalo como una estafa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si alguien te mete un apuro urgente para mover tus fondos a su sistema, tómalo como una estafa."
+ },
+ "07": {
+  "sha": "1f32f2615e7961fa64be4467b52d077e8f9052ba",
+  "esperado": "Ni pánico ni descuido. El detalle está en el video completo, Bitcoin por dentro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ni pánico ni descuido. El detalle está en el video completo. Bitcoin por dentro."
+ }
+}

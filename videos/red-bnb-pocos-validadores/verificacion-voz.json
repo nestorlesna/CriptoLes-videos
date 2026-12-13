@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "3b77f787850fe459b3f9ae0b3c0aecad3c580dd5",
+  "esperado": "BNB Chain tiene cuarenta y cinco validadores activos. Ethereum tiene cientos de miles. Eso cambia todo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "BNB Chain tiene 45 validadores activos, Ethereum tiene cientos de miles, eso cambia todo."
+ },
+ "02": {
+  "sha": "5a32f164903c826b472364a54af43456def90bb7",
+  "esperado": "Apostás BNB. Cada día quedan los cuarenta y cinco con más participación. De ahí sale un comité de veintiuno.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "apostas BNB. Cada día quedan los 45 con más participación. De ahí sale un comité de 21."
+ },
+ "03": {
+  "sha": "c03195243cacad35382a93b6ee4baa0456bd4de0",
+  "esperado": "Ganás bloques rápidos y comisiones bajas. Pagás con menos gente decidiendo y con más facilidad para coordinarse.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "ganas bloques rápidos y comisiones bajas. Pagas con menos gente decidiendo y con más facilidad para coordinarse."
+ },
+ "04": {
+  "sha": "05ff7d4c9e20ed81ffb763e9c06dc9727702049c",
+  "esperado": "Es como una junta chica contra una asamblea enorme. La junta decide rápido; la asamblea tarda, pero está más repartida.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una junta chica contra una asamblea enorme. La junta decide rápido, la asamblea tarda, pero está más repartida."
+ },
+ "05": {
+  "sha": "ff1c34a07f6bc59f9cfb22ed55b38964b4e6e70e",
+  "esperado": "El riesgo: unos pocos pueden ponerse de acuerdo para censurar o para pausar la red. En 2022 lo hicieron para frenar un robo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El riesgo. Unos pocos pueden ponerse de acuerdo para censurar o para pausar la red. En 2022 lo hicieron para frenar un robo."
+ },
+ "06": {
+  "sha": "3650a0ca222129407782d2405b74fe855db29725",
+  "esperado": "Menos validadores, más velocidad. Más validadores, más resistencia a la censura. Nada es gratis.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Menos validadores, más velocidad. Más validadores, más resistencia a la censura. Nada es gratis."
+ },
+ "07": {
+  "sha": "e440aba664f447564037172d7cd04fcf29b03a51",
+  "esperado": "BNB eligió velocidad. Vos elegís si te sirve. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "BNB eligió velocidad. Vos elegís si te sirve. Mira el video completo en el canal."
+ }
+}

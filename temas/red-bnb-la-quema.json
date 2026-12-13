@@ -120,8 +120,8 @@
       "titulo": "Quemar no es subir el precio",
       "items": [
         {
-          "text": "La oferta baja",
-          "cue": "oferta baje"
+          "text": "Menos oferta",
+          "cue": "menos oferta"
         },
         {
           "text": "El precio depende de mucho más",
@@ -129,7 +129,7 @@
         }
       ],
       "consejo": "Nunca decidas por una quema.",
-      "vo": "Ojo: que la oferta baje no significa que el precio suba. El precio depende de muchísimas cosas. Nunca decidas por una quema."
+      "vo": "Ojo: menos oferta no significa que el precio suba. El precio depende de muchísimas cosas. Nunca decidas por una quema."
     },
     {
       "kind": "glosario",
@@ -151,7 +151,7 @@
           "cue": "oferta"
         }
       ],
-      "vo": "Quema es destruir monedas para siempre. Oferta es cuántas monedas existen."
+      "vo": "Una quema es destruir monedas para siempre. Oferta es cuántas monedas existen."
     },
     {
       "kind": "cierre",

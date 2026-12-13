@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "be ene be Chein tiene cuarenta y cinco validadores activos. Etérium tiene cientos de miles. Eso cambia todo."
+    },
+    {
+      "id": "02",
+      "text": "Apostás be ene be. Cada día quedan los cuarenta y cinco con más participación. De ahí sale un comité de veintiuno."
+    },
+    {
+      "id": "03",
+      "text": "Ganás bloques rápidos y comisiones bajas. Pagás con menos gente decidiendo y con más facilidad para coordinarse."
+    },
+    {
+      "id": "04",
+      "text": "Es como una junta chica contra una asamblea enorme. La junta decide rápido; la asamblea tarda, pero está más repartida."
+    },
+    {
+      "id": "05",
+      "text": "El riesgo: unos pocos pueden ponerse de acuerdo para censurar o para pausar la red. En dos mil veintidós lo hicieron para frenar un robo."
+    },
+    {
+      "id": "06",
+      "text": "Menos validadores, más velocidad. Más validadores, más resistencia a la censura. Nada es gratis."
+    },
+    {
+      "id": "07",
+      "text": "be ene be eligió velocidad. Vos elegís si te sirve. Mirá el video completo en el canal."
+    }
+  ]
+}

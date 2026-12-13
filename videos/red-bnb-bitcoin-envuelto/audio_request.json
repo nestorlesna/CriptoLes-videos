@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En be ene be Chein podés tener bitcoin. Pero no es bitcoin de verdad: es una ficha que lo representa."
+    },
+    {
+      "id": "02",
+      "text": "Un tóquen envuelto representa a una moneda de otra red. Bitcoin no puede viajar, así que se usa un recibo."
+    },
+    {
+      "id": "03",
+      "text": "Alguien guarda bitcoins de verdad, emite una ficha por cada uno y esa ficha circula en la otra red."
+    },
+    {
+      "id": "04",
+      "text": "Es como el ticket del guardarropas: vale mientras quien guarda tu abrigo siga ahí y cumpla."
+    },
+    {
+      "id": "05",
+      "text": "El bitcoin original no depende de nadie. El envuelto depende de que el emisor tenga lo que promete."
+    },
+    {
+      "id": "06",
+      "text": "Antes de usarlo, preguntá quién lo emite y si muestra pruebas de sus reservas."
+    },
+    {
+      "id": "07",
+      "text": "No todo bitcoin es bitcoin. El video completo de be ene be Chein está en el canal."
+    }
+  ]
+}

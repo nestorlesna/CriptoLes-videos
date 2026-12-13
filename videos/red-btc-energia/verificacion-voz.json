@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "01726a34fff2ecf1595dac526ecd0239c489cdc6",
+  "esperado": "Las estimaciones comparan lo que consume Bitcoin con un país mediano. ¿Por qué gasta tanto?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las estimaciones comparan lo que consume Bitcoin con un país mediano. ¿Por qué gasta tanto?"
+ },
+ "02": {
+  "sha": "eccbbf1363a8ee835240505d87b2454df272b8d3",
+  "esperado": "Miles de máquinas compiten gastando electricidad, y la que acierta arma el próximo bloque.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Miles de máquinas compiten gastando electricidad y la que acierta arma el próximo bloque."
+ },
+ "03": {
+  "sha": "0582b8d81ceb88379c5c1c70b3f26c930eec29c8",
+  "esperado": "Ese gasto vuelve muy caro reescribir la historia. Por eso se dice que aporta seguridad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ese gasto vuelve muy caro reescribir la historia, por eso se dice que aporta seguridad."
+ },
+ "04": {
+  "sha": "cf2ca3c8b2492076afaafb3458d996ff30ed2125",
+  "esperado": "Los críticos dicen que su uso no justifica el gasto. Los defensores, que ese gasto es la seguridad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Los críticos dicen que su uso no justifica el gasto, los defensores que ese gasto es la seguridad."
+ },
+ "05": {
+  "sha": "f71a4ecd929516f49021eb7b46735e2d5252caf6",
+  "esperado": "Muchos mineros buscan energía sobrante en lugares remotos, aunque no siempre ocurre así.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Muchos mineros buscan energía sobrante en lugares remotos, aunque no siempre ocurre así."
+ },
+ "06": {
+  "sha": "095e287d14bbd6f2ba8a139b75bde95b7cc5f0f7",
+  "esperado": "Para opinar, preguntate de dónde sale la energía, qué se obtiene a cambio y quién paga el costo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Para opinar, pregúntate de dónde sale la energía, qué se obtiene a cambio y quién paga el costo."
+ },
+ "07": {
+  "sha": "973e4421705ea48c1dcf77c9fb4c3137233aa9a3",
+  "esperado": "Las dos partes tienen algo de cierto. La historia completa está en el video largo de Bitcoin, en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las dos partes tienen algo de cierto. La historia completa está en el video largo de Bitcoin en el canal."
+ }
+}

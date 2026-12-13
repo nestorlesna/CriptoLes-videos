@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil catorce la casa de cambio más grande quebró y se perdieron unos ochocientos cincuenta mil bitcoins de sus clientes."
+    },
+    {
+      "id": "02",
+      "text": "Mt. Gox era una casa de cambio: ahí la gente compraba, vendía y muchas veces dejaba sus monedas."
+    },
+    {
+      "id": "03",
+      "text": "El cliente depositaba, la empresa guardaba las claves y, cuando quebró, se quedó sin acceso."
+    },
+    {
+      "id": "04",
+      "text": "Bitcoin siguió andando como siempre. La que perdió las monedas fue la empresa que las guardaba."
+    },
+    {
+      "id": "05",
+      "text": "La pregunta es quién tiene las claves. Si las guardás vos, tenés el control y también toda la responsabilidad."
+    },
+    {
+      "id": "06",
+      "text": "Señales de alarma: prometen un rendimiento fijo o empiezan a frenar los retiros de sus clientes."
+    },
+    {
+      "id": "07",
+      "text": "El precio puede bajar, pero Bitcoin sigue. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

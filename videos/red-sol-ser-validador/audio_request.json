@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Para ser validador de Solana no alcanza con una computadora común. Te muestro cuánto pide."
+    },
+    {
+      "id": "02",
+      "text": "Doscientos cincuenta y seis gigas de memoria, varios discos rápidos y al menos dos gigabits de conexión."
+    },
+    {
+      "id": "03",
+      "text": "Pide tanto porque procesa muchas operaciones, con bloques muy seguidos. La velocidad se paga con máquina."
+    },
+    {
+      "id": "04",
+      "text": "Un nodo de Bitcoin puede correr en casa. Un validador de Solana suele vivir en un centro de datos."
+    },
+    {
+      "id": "05",
+      "text": "Hoy votan unos seiscientos cuarenta validadores, y dieciocho juntan más de un tercio de la participación."
+    },
+    {
+      "id": "06",
+      "text": "El costo es que menos gente puede validar, y eso trae concentración. Rápido no es lo mismo que repartido."
+    },
+    {
+      "id": "07",
+      "text": "Todo tiene un precio. Mirá el video completo, Solana por dentro."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "4be3f4e720568fa8d02db316b4d8b35ef3ce8bfd",
+  "esperado": "Mandaste Bitcoin y dice pendiente. ¿Dónde está? En una sala de espera llamada mempool.",
+  "score": 0.929,
+  "faltan": [],
+  "oido": "Mandaste bitcoin y dice pendiente. ¿Dónde está? En una sala de espera llamada Mempol."
+ },
+ "02": {
+  "sha": "2814835bd2038f3495dbb53a4870031d19652f1f",
+  "esperado": "Cuando emitís un envío, viaja de nodo en nodo y cada uno lo deja en espera en su memoria.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cuando emitís un envío, viaja de nodo en nodo y cada uno lo deja en espera en su memoria."
+ },
+ "03": {
+  "sha": "4bf7da4aaf527c824c92cc7a993735df5d943020",
+  "esperado": "No hay una sala única: cada nodo tiene su lista propia, y pueden ser un poco distintas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "No hay una sala única, cada nodo tiene su lista propia y pueden ser un poco distintas."
+ },
+ "04": {
+  "sha": "dc0b2f38dc0a64c20ddd201debf5d515254fc944",
+  "esperado": "Los mineros eligen de ahí. El lugar es limitado y suelen tomar antes lo que paga más.",
+  "score": 0.971,
+  "faltan": [],
+  "oido": "Los mineros se eligen de ahí, el lugar es limitado y suelen tomar antes lo que paga más."
+ },
+ "05": {
+  "sha": "3e140ab491d065595a5891c647164c59e8ee15c8",
+  "esperado": "Cuando hay mucha gente y poco lugar, se arma una subasta y las comisiones suben.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "cuando hay mucha gente y poco lugar, se arma una subasta y las comisiones suben."
+ },
+ "06": {
+  "sha": "0bd9c4ffdb258b446e453d0d414961b892cb68a8",
+  "esperado": "Miralo en un explorador, aprendé a elegir la comisión y no reenvíes por impulso.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Miralo en un explorador, aprende a elegir la comisión y no reenvíes por impulso."
+ },
+ "07": {
+  "sha": "6021385b14e76566d99112cc41fc2790cfbac977",
+  "esperado": "La espera tiene su lógica. El detalle está en el video completo, Bitcoin por dentro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La espera tiene su lógica, el detalle está en el video completo, Bitcoin por dentro."
+ }
+}

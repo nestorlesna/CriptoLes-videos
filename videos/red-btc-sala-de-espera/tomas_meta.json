@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 7.112,
+    "score": 0.929,
+    "faltan": [],
+    "oido": "Mandaste bitcoin y dice pendiente. ¿Dónde está? En una sala de espera llamada Mempol."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.446,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cuando emitís un envío, viaja de nodo en nodo y cada uno lo deja en espera en su memoria."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.36,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "No hay una sala única, cada nodo tiene su lista propia y pueden ser un poco distintas."
+  },
+  {
+    "id": "04",
+    "duration_s": 4.757,
+    "score": 0.971,
+    "faltan": [],
+    "oido": "Los mineros se eligen de ahí, el lugar es limitado y suelen tomar antes lo que paga más."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.062,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "cuando hay mucha gente y poco lugar, se arma una subasta y las comisiones suben."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.603,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Miralo en un explorador, aprende a elegir la comisión y no reenvíes por impulso."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.63,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La espera tiene su lógica, el detalle está en el video completo, Bitcoin por dentro."
+  }
+]

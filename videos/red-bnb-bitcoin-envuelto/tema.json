@@ -1,0 +1,173 @@
+{
+  "slug": "red-bnb-bitcoin-envuelto",
+  "titulo": "Bitcoin en otra red: el bitcoin envuelto",
+  "nivel": "Redes",
+  "descripcion": "En BNB Chain y otras redes hay bitcoins que en realidad son fichas respaldadas por alguien. Qué es un token envuelto y cuál es su riesgo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · BNB Chain. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Bitcoin envuelto 🎁 Bitcoin en otra red, ¿es el mismo? | Cripto desde cero",
+    "descripcion": "🎁 BITCOIN EN OTRA RED: EL BITCOIN ENVUELTO\n\nEn BNB Chain podés tener bitcoin. Pero no es bitcoin de verdad: es una ficha que lo representa.\n\n📚 EN ESTE VIDEO\n1️⃣ Un token envuelto\n2️⃣ Cómo se crea\n3️⃣ Como un guardarropas\n4️⃣ Bitcoin o envuelto\n\n💡 LA IDEA CLAVE\nUn token envuelto representa a otra moneda y vale mientras quien la guarda cumpla.\n\n📖 GLOSARIO\n• Token envuelto: ficha que representa una moneda de otra red.\n• Emisor: quien guarda el original y emite la ficha.\n\n⚠️ OJO CON\nEnvuelto es confiar en alguien: preguntá quién lo emite y si muestra sus reservas.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #BNBChain #TokensEnvueltos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bitcoin envuelto",
+      "btcb",
+      "wrapped bitcoin",
+      "tokens envueltos",
+      "bnb chain",
+      "bnb chain en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Bitcoin",
+        "en otra red"
+      ],
+      "sub": "El bitcoin envuelto",
+      "icono": "bitcoin",
+      "orbita": [
+        "bitcoin",
+        "cadena",
+        "candado",
+        "pregunta"
+      ],
+      "vo": "En BNB Chain podés tener bitcoin. Pero no es bitcoin de verdad: es una ficha que lo representa."
+    },
+    {
+      "kind": "concepto",
+      "badge": "QUÉ ES",
+      "head": [
+        "Un token",
+        "envuelto"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Representa",
+          "cue": "representa"
+        },
+        {
+          "text": "Otra red",
+          "cue": "otra red"
+        }
+      ],
+      "vo": "Un token envuelto representa a una moneda de otra red. Bitcoin no puede viajar, así que se usa un recibo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "se crea"
+      ],
+      "nodos": [
+        {
+          "icono": "bitcoin",
+          "label": "Alguien guarda BTC",
+          "cue": "guarda"
+        },
+        {
+          "icono": "etiqueta",
+          "label": "Emite la ficha",
+          "cue": "emite"
+        },
+        {
+          "icono": "billetera",
+          "label": "Circula",
+          "cue": "circula"
+        }
+      ],
+      "vo": "Alguien guarda bitcoins de verdad, emite una ficha por cada uno y esa ficha circula en la otra red."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "guardarropas"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "etiqueta",
+        "label": "El ticket"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "edificio",
+        "label": "Quien lo guarda",
+        "cue": "cumpla"
+      },
+      "nota": "El ticket vale **si el otro cumple**.",
+      "vo": "Es como el ticket del guardarropas: vale mientras quien guarda tu abrigo siga ahí y cumpla."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Bitcoin",
+        "o envuelto"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "No depende de nadie",
+            "cue": "nadie"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Envuelto",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Depende del emisor",
+            "cue": "emisor"
+          }
+        ]
+      },
+      "vo": "El bitcoin original no depende de nadie. El envuelto depende de que el emisor tenga lo que promete."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Antes de",
+        "usarlo"
+      ],
+      "titulo": "Preguntá",
+      "items": [
+        {
+          "text": "¿Quién lo emite?",
+          "cue": "quién lo emite"
+        },
+        {
+          "text": "¿Muestra reservas?",
+          "cue": "reservas"
+        }
+      ],
+      "consejo": "Envuelto = **confiar en alguien**.",
+      "vo": "Antes de usarlo, preguntá quién lo emite y si muestra pruebas de sus reservas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Ficha que representa",
+        "Depende del emisor",
+        "Pedí pruebas"
+      ],
+      "proximo": "BNB Chain: comodidad o control (video completo)",
+      "vo": "No todo bitcoin es bitcoin. El video completo de BNB Chain está en el canal."
+    }
+  ]
+}

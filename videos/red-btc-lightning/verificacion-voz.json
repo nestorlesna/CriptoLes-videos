@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "0b6fab4f7da683693da37e1eba8ccf8c7fd03d01",
+  "esperado": "Pagar un café y esperar una hora no sirve. Para eso existe Lightning, montada sobre Bitcoin.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "pagar un café y esperar una hora no sirve. Para eso existe Lightning, montada sobre Bitcoin."
+ },
+ "02": {
+  "sha": "17df08fc927f0f590492005b1cb730171c301b56",
+  "esperado": "Es como la cuenta de un bar: se anota cada cosa y se paga una sola vez. Eso hace un canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como la cuenta de un bar, se anota cada cosa y se paga una sola vez, eso hace un canal."
+ },
+ "03": {
+  "sha": "127aade2504f5061eeacbfaff62b00a120955da3",
+  "esperado": "Abren un canal bloqueando fondos, se pagan muchas veces y al cerrar anotan el total en la cadena.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "abren un canal bloqueando fondos, se pagan muchas veces y al cerrar anotan el total en la cadena."
+ },
+ "04": {
+  "sha": "69062276963ae141c0b5ebccbaa18f2b4bea8821",
+  "esperado": "Ganás pagos en segundos, comisiones muy bajas y la posibilidad de mandar montos muy chicos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "ganas pagos en segundos, comisiones muy bajas y la posibilidad de mandar montos muy chicos."
+ },
+ "05": {
+  "sha": "e5b91252bc530bdaa1ef8168e2ca75d6622e4cea",
+  "esperado": "Por tu cuenta tenés que estar atento a tu nodo. Con una empresa es cómodo, pero confiás en otro.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "Por tu cuenta, tienes que estar atento a tu nodo. Con una empresa es cómodo, pero confías en otro."
+ },
+ "06": {
+  "sha": "28ea757425fbbb37ec2db4de44aa04e7fcd2d87a",
+  "esperado": "Muchas apps son fáciles porque las claves quedan en manos de la empresa. Tenelo presente.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Muchas apps son fáciles porque las claves quedan en manos de la empresa. Tenelo presente."
+ },
+ "07": {
+  "sha": "84cc4bdca39c97de50d824894ae2da008d0aff63",
+  "esperado": "Cada comodidad tiene su precio. El detalle está en el video completo, Bitcoin por dentro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cada comodidad tiene su precio. El detalle está en el video completo, Bitcoin por dentro."
+ }
+}

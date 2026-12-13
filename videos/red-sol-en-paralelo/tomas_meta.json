@@ -1,0 +1,58 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.16,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Solana no procesa todo de a una, puede ejecutar varias operaciones al mismo tiempo, así funciona."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.751,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Pensá en el supermercado, con una caja, todo va de a uno. Con muchas, varios clientes avanzan a la vez."
+  },
+  {
+    "id": "03",
+    "duration_s": 7.685,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cada operación declara que cuentas va a tocar, el sistema las reserva y si no hay choque ejecuta varias al mismo tiempo."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.123,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Si dos operaciones tocan la misma cuenta, esperan. Si tocan cuentas distintas, van en paralelo."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.209,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El paralelismo no es magia, depende del diseño. Separar los datos en cuentas distintas evita cuellos de botella."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.996,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cuidado, si una cuenta es muy usada, se forma un cuello de botella. La velocidad no es solo hardware."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.639,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Gana más operaciones por segundo y menos espera. El precio es más hardware y programas mejor diseñados."
+  },
+  {
+    "id": "08",
+    "duration_s": 6.69,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En paralelo solo si las cuentas no chocan. Mirá el video completo de Solana por dentro en el canal."
+  }
+]

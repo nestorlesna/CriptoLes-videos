@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "eaaea5a6a5529a273522135cbc9b748aa265e489",
+  "esperado": "Cuando mandás una operación, alguien decide en qué lugar del bloque va. Y ese lugar vale dinero.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cuando mandas una operación, alguien decide en qué lugar del bloque va, y ese lugar vale dinero."
+ },
+ "02": {
+  "sha": "da085214dc3b39732655a4d7bb5354a716c69a38",
+  "esperado": "Se llama MEV: la ganancia que se puede sacar eligiendo qué operaciones entran y en qué orden.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "se llama MEB, la ganancia que se puede sacar eligiendo qué operaciones entran y en qué orden."
+ },
+ "03": {
+  "sha": "6dd0adb2e5a4234dc2515b0fd47cc00f87777813",
+  "esperado": "El ejemplo clásico: alguien ve tu cambio grande, compra justo antes y vende justo después. Vos pagás la diferencia.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El ejemplo clásico, alguien ve tu cambio grande, compra justo antes y vende justo después. Vos pagas la diferencia."
+ },
+ "04": {
+  "sha": "97a4eb4a1f48bfde04c23619ece68864007e3d25",
+  "esperado": "Hoy casi todos los bloques los arman constructores especializados, y unos pocos arman la mayoría.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hoy casi todos los bloques los arman constructores especializados y unos pocos arman la mayoría."
+ },
+ "05": {
+  "sha": "213b674aefb7da0686ac8fefac770e0df79275b7",
+  "esperado": "Es como un cajero que ve tu pedido antes de cobrarlo y se adelanta a comprar lo mismo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un cajero que ve tu pedido antes de cobrarlo y se adelanta a comprar lo mismo."
+ },
+ "06": {
+  "sha": "850572a5d083c1b3581b2646facb8f19016471fa",
+  "esperado": "Al hacer un cambio, poné una tolerancia de precio baja y, si tu billetera lo ofrece, usá envíos protegidos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Al hacer un cambio, pone una tolerancia de precio baja y si tu billetera lo ofrece, usa envíos protegidos."
+ },
+ "07": {
+  "sha": "0f81cb9ba573c1c74d1ec062b73625d1838cf60c",
+  "esperado": "El orden también es poder. El detalle está en el video completo, Ethereum por dentro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El orden también es poder. El detalle está en el video completo, Ethereum por dentro."
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Tenés dólares digitales en Solana, querés mandarlos y no podés. El problema: te falta SOL."
+    },
+    {
+      "id": "02",
+      "text": "Toda operación paga una comisión, y en Solana se paga siempre en SOL, aunque mandes otro tóquen."
+    },
+    {
+      "id": "03",
+      "text": "Además, cada tóquen vive en una cuenta aparte que pide un depósito chico, también en SOL."
+    },
+    {
+      "id": "04",
+      "text": "Es como un auto lleno de valijas y sin nafta: lo que llevás vale, pero el auto no arranca."
+    },
+    {
+      "id": "05",
+      "text": "Dejá siempre un poco de SOL. Y si cerrás una cuenta de tóquen vacía, el depósito vuelve."
+    },
+    {
+      "id": "06",
+      "text": "Ojo: a veces aparecen tóquens que no pediste. No interactúes con ellos: pueden ser una estafa."
+    },
+    {
+      "id": "07",
+      "text": "Un detalle que evita sustos. Mirá el video completo de Solana en el canal."
+    }
+  ]
+}

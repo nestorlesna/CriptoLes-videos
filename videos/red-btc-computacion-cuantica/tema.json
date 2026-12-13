@@ -1,0 +1,174 @@
+{
+  "slug": "red-btc-computacion-cuantica",
+  "titulo": "¿Una computadora cuántica rompe Bitcoin?",
+  "nivel": "Redes",
+  "descripcion": "Hoy no existe una capaz. Qué parte sería vulnerable y por qué cambiarlo llevaría años de acuerdo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿La computación cuántica rompe Bitcoin? 🧪 Sin alarmismo | Cripto desde cero",
+    "descripcion": "🧪 ¿UNA COMPUTADORA CUÁNTICA ROMPE BITCOIN?\n\nEs una amenaza posible a futuro, no un hecho de hoy.\n\n📚 EN ESTE VIDEO\n1️⃣ Qué podría hacer\n2️⃣ Qué hay hoy\n3️⃣ Quién está más expuesto\n4️⃣ Cómo se prepara\n\n💡 LA IDEA CLAVE\nEl riesgo está en las firmas, y hay trabajo en marcha para cambiarlas.\n\n📖 GLOSARIO\n• Computadora cuántica: máquina que calcula de otra manera.\n• Firma: prueba de que tenés la clave privada, sin mostrarla.\n\n⚠️ OJO CON\nDesconfiá de quien te venda protección cuántica urgente.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #ComputacionCuantica #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "computación cuántica bitcoin",
+      "amenaza cuántica",
+      "firmas digitales",
+      "seguridad de bitcoin",
+      "clave privada",
+      "futuro de bitcoin",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Lo puede",
+        "romper?"
+      ],
+      "sub": "La amenaza cuántica",
+      "icono": "pregunta",
+      "orbita": [
+        "computadora",
+        "llave",
+        "candado",
+        "bitcoin"
+      ],
+      "vo": "¿Una computadora cuántica puede romper Bitcoin? Hoy no existe ninguna capaz de hacerlo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El riesgo",
+        "teórico"
+      ],
+      "nodos": [
+        {
+          "icono": "lupa",
+          "label": "Ve la clave pública",
+          "cue": "pública"
+        },
+        {
+          "icono": "computadora",
+          "label": "Calcula mucho",
+          "cue": "cálculos"
+        },
+        {
+          "icono": "llave",
+          "label": "Deduce la privada",
+          "cue": "privada"
+        }
+      ],
+      "vo": "Una muy potente podría tomar tu clave pública, hacer muchísimos cálculos y deducir la privada. Con eso podría firmar."
+    },
+    {
+      "kind": "concepto",
+      "badge": "MÁS EXPUESTAS",
+      "head": [
+        "Claves ya",
+        "visibles"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Claves en la cadena",
+          "cue": "cadena"
+        },
+        {
+          "text": "Las primeras monedas",
+          "cue": "primeras"
+        }
+      ],
+      "vo": "Las más expuestas son las que ya muestran su clave en la cadena, como las primeras monedas."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "No todo por",
+        "igual"
+      ],
+      "a": {
+        "titulo": "Firmas",
+        "icono": "llave",
+        "items": [
+          {
+            "text": "Más débiles",
+            "cue": "débiles"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Minería",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Aguanta mejor",
+            "cue": "aguanta"
+          }
+        ]
+      },
+      "vo": "Las firmas serían las partes débiles. La minería aguanta bastante mejor ese tipo de ataque."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA DEFENSA",
+      "head": [
+        "Cambiar las",
+        "firmas"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Hay propuestas",
+          "cue": "propuestas"
+        },
+        {
+          "text": "Llevaría años",
+          "cue": "años"
+        }
+      ],
+      "vo": "Hay propuestas para sumar firmas resistentes, pero acordar y aplicar ese cambio llevaría años."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con el",
+        "pánico"
+      ],
+      "titulo": "Venden miedo",
+      "items": [
+        {
+          "text": "Protección urgente",
+          "cue": "urgente"
+        },
+        {
+          "text": "Piden mover tus fondos",
+          "cue": "mover"
+        }
+      ],
+      "consejo": "Sin apuro y **sin dar claves**.",
+      "vo": "Si alguien te mete un apuro urgente para mover tus fondos a su sistema, tomalo como una estafa."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Hoy no hay una capaz",
+        "El riesgo son las firmas",
+        "Cambiarlo lleva años"
+      ],
+      "proximo": "Bitcoin por dentro: el modo técnico (video completo)",
+      "vo": "Ni pánico ni descuido. El detalle está en el video completo, Bitcoin por dentro."
+    }
+  ]
+}

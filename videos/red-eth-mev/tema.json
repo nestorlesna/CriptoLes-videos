@@ -1,0 +1,164 @@
+{
+  "slug": "red-eth-mev",
+  "titulo": "Quién ordena tus operaciones",
+  "nivel": "Redes",
+  "descripcion": "El orden de las operaciones dentro de un bloque vale dinero. Qué es el MEV y por qué puede afectarte al hacer un cambio.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum. Tanda 2 (2026-12-06). Voz a vigilar: MEV.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Quién ordena tus operaciones ⚖️ Qué es el MEV en Ethereum | Cripto desde cero",
+    "descripcion": "⚖️ QUIÉN ORDENA TUS OPERACIONES\n\nCuando mandás una operación, alguien decide en qué lugar del bloque va. Y ese lugar vale dinero.\n\n📚 EN ESTE VIDEO\n1️⃣ Valor extraíble\n2️⃣ El sándwich\n3️⃣ Cómo se arma\n4️⃣ Como un cajero\n\n💡 LA IDEA CLAVE\nEl lugar de tu operación dentro del bloque vale dinero, y alguien puede aprovecharlo.\n\n📖 GLOSARIO\n• MEV: la ganancia que se saca eligiendo el orden de las operaciones.\n• Tolerancia de precio: cuánto aceptás que cambie el precio en un cambio.\n\n⚠️ OJO CON\nUna tolerancia de precio alta deja lugar para que otro se lleve la diferencia.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #MEV #DeFi #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "mev ethereum",
+      "ataque sándwich",
+      "orden de transacciones",
+      "constructores de bloques",
+      "tolerancia de precio",
+      "ethereum en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Quién",
+        "ordena?"
+      ],
+      "sub": "El valor del orden",
+      "icono": "balanza",
+      "orbita": [
+        "bloque",
+        "reloj",
+        "moneda",
+        "alerta"
+      ],
+      "vo": "Cuando mandás una operación, alguien decide en qué lugar del bloque va. Y ese lugar vale dinero."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL NOMBRE",
+      "head": [
+        "Valor",
+        "extraíble"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Se llama MEV",
+          "cue": "MEV"
+        },
+        {
+          "text": "Ganancia por ordenar",
+          "cue": "en qué orden"
+        }
+      ],
+      "vo": "Se llama MEV: la ganancia que se puede sacar eligiendo qué operaciones entran y en qué orden."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "sándwich"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Tu cambio grande",
+          "cue": "cambio grande"
+        },
+        {
+          "icono": "cohete",
+          "label": "Compra antes",
+          "cue": "antes"
+        },
+        {
+          "icono": "moneda",
+          "label": "Vende después",
+          "cue": "después"
+        }
+      ],
+      "vo": "El ejemplo clásico: alguien ve tu cambio grande, compra justo antes y vende justo después. Vos pagás la diferencia."
+    },
+    {
+      "kind": "claves",
+      "badge": "HOY",
+      "head": [
+        "Cómo",
+        "se arma"
+      ],
+      "items": [
+        {
+          "text": "Constructores especializados",
+          "cue": "constructores"
+        },
+        {
+          "text": "**Pocos** arman la mayoría",
+          "cue": "pocos"
+        }
+      ],
+      "vo": "Hoy casi todos los bloques los arman constructores especializados, y unos pocos arman la mayoría."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "cajero"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Un cajero"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "lupa",
+        "label": "Ve tu pedido",
+        "cue": "ve tu pedido"
+      },
+      "nota": "Puede **adelantarse** a tu compra.",
+      "vo": "Es como un cajero que ve tu pedido antes de cobrarlo y se adelanta a comprar lo mismo."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Cómo",
+        "cuidarte"
+      ],
+      "titulo": "Al hacer un cambio",
+      "items": [
+        {
+          "text": "Tolerancia baja",
+          "cue": "tolerancia"
+        },
+        {
+          "text": "Envíos protegidos",
+          "cue": "protegidos"
+        }
+      ],
+      "consejo": "Revisá **cuánto aceptás perder**.",
+      "vo": "Al hacer un cambio, poné una tolerancia de precio baja y, si tu billetera lo ofrece, usá envíos protegidos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "El orden vale dinero",
+        "Pocos arman los bloques",
+        "Cuidá la tolerancia"
+      ],
+      "proximo": "Ethereum por dentro: el modo técnico (video completo)",
+      "vo": "El orden también es poder. El detalle está en el video completo, Ethereum por dentro."
+    }
+  ]
+}

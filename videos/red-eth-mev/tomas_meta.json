@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.205,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cuando mandas una operación, alguien decide en qué lugar del bloque va, y ese lugar vale dinero."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.375,
+    "score": 0.941,
+    "faltan": [],
+    "oido": "se llama MEB, la ganancia que se puede sacar eligiendo qué operaciones entran y en qué orden."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.425,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El ejemplo clásico, alguien ve tu cambio grande, compra justo antes y vende justo después. Vos pagas la diferencia."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.559,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Hoy casi todos los bloques los arman constructores especializados y unos pocos arman la mayoría."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.691,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como un cajero que ve tu pedido antes de cobrarlo y se adelanta a comprar lo mismo."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.525,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Al hacer un cambio, pone una tolerancia de precio baja y si tu billetera lo ofrece, usa envíos protegidos."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.443,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El orden también es poder. El detalle está en el video completo, Ethereum por dentro."
+  }
+]

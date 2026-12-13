@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "d777769067bf6309b0d97b8ba37a4c04c539bd33",
+  "esperado": "Para ser validador de Solana no alcanza con una computadora común. Te muestro cuánto pide.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Para ser validador de Solana no alcanza con una computadora común. Te muestro cuanto pide."
+ },
+ "02": {
+  "sha": "530a76870cb1e61353e73800ff915cd77413f9cd",
+  "esperado": "Doscientos cincuenta y seis gigas de memoria, varios discos rápidos y al menos dos gigabits de conexión.",
+  "score": 0.882,
+  "faltan": [],
+  "oido": "256 GB de memoria, varios discos rápidos y al menos 2 GB de conexión."
+ },
+ "03": {
+  "sha": "635b2e5bf51a03def6a4ff72dbbc831c77533c14",
+  "esperado": "Pide tanto porque procesa muchas operaciones, con bloques muy seguidos. La velocidad se paga con máquina.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "pide tanto porque procesa muchas operaciones, con bloques muy seguidos. La velocidad se paga con máquina."
+ },
+ "04": {
+  "sha": "6f321d12b672d4d4de8fb740ccd2a60b7977d307",
+  "esperado": "Un nodo de Bitcoin puede correr en casa. Un validador de Solana suele vivir en un centro de datos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un nodo de bitcoin puede correr en casa. Un validador de solana suele vivir en un centro de datos."
+ },
+ "05": {
+  "sha": "57db257fd88b87fc24120eabbf769830c5fc51d1",
+  "esperado": "Hoy votan unos seiscientos cuarenta validadores, y dieciocho juntan más de un tercio de la participación.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hoy votan unos 640 validadores y 18 juntan más de un tercio de la participación."
+ },
+ "06": {
+  "sha": "afbe1cd0400c2e44649d038c52c804b0dfb0f13e",
+  "esperado": "El costo es que menos gente puede validar, y eso trae concentración. Rápido no es lo mismo que repartido.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El costo es que menos gente puede validar, y eso trae concentración, rápido no es lo mismo que repartido."
+ },
+ "07": {
+  "sha": "8271c15dbee2a1dbdf67428eeb58e8ce79e717fb",
+  "esperado": "Todo tiene un precio. Mirá el video completo, Solana por dentro.",
+  "score": 0.909,
+  "faltan": [],
+  "oido": "Todo tiene un precio. Mira el video completo. Suelana por dentro."
+ }
+}

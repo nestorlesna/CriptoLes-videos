@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.197,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Viste que algunas direcciones de Bitcoin empiezan distinto, ese comienzo dice algo."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.111,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Las que empiezan con 1 son las clásicas, con 3 permiten condiciones como varias firmas."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.054,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Las direcciones nuevas pagan menos comisión. Las más recientes usan otro formato."
+  },
+  {
+    "id": "04",
+    "duration_s": 4.287,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Todas conviven, se puede enviar de un formato a otro sin problema, si tu billetera lo admite."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.616,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Antes de enviar, confirma que sea de Bitcoin y compara el principio y el final de la dirección."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.169,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cuidado, hay programas dañinos que te hacen copiar una dirección y pegar otra distinta."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.5,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un vistazo te puede ahorrar un disgusto. El detalle está en el video completo, Bitcoin por dentro."
+  }
+]

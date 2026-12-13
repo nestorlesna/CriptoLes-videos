@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "d76f4ca75dcf54e77ea5f75770879b6fcd9b3486",
+  "esperado": "No todas las capas 2 son igual de seguras. Hay una escala pública que las clasifica en etapas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "No todas las capas dos son igual de seguras, hay una escala pública que las clasifica en etapas."
+ },
+ "02": {
+  "sha": "1f9773f9f04eb0005f4a2dc45ad2eb9533f652dd",
+  "esperado": "En la etapa cero manda el equipo. En la etapa uno hay frenos y controles. En la etapa dos manda el código.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En la etapa 0 manda el equipo, en la etapa 1 hay frenos y controles, en la etapa 2 manda el código."
+ },
+ "03": {
+  "sha": "7a849fda451e03161a36a98bcae4c6edcb535121",
+  "esperado": "La pregunta clave es quién puede cambiar las reglas y con cuánto aviso, para salir antes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La pregunta clave es quién puede cambiar las reglas y con cuánto aviso para salir antes."
+ },
+ "04": {
+  "sha": "a10ffbe1293b39d81c2dcb1e1b4b3884a017f1bb",
+  "esperado": "A fines de 2026, ninguna de las grandes estaba en etapa dos. Varias estaban en etapa uno y otras, en etapa cero.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "A fines de 2026, ninguna de las grandes estaba en etapa dos, varias estaban en etapa uno y otras en etapa cero."
+ },
+ "05": {
+  "sha": "ea3ea0223a2855195336d73c5269509ad7f85b95",
+  "esperado": "Es como un edificio: no alcanza con una buena puerta. Importa quién tiene la llave maestra.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un edificio, no alcanza con una buena puerta, importa quien tiene la llave maestra."
+ },
+ "06": {
+  "sha": "70380e16e3cffe9463757306fd1bfaf1e7efc32e",
+  "esperado": "Antes de usar una red de segunda capa, fijate en su etapa en la escala pública. Igual, ninguna etapa es una garantía.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Antes de usar una red de segunda capa, fíjate en su etapa en la escala pública. Igual, ninguna etapa es una garantía."
+ },
+ "07": {
+  "sha": "5b4922b9cd64df411ed46edc9070b5c90c317e13",
+  "esperado": "Las capas 2 maduran de a poco. Mirá el video completo de las capas 2 en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las capas 2 maduran de a poco, mira el video completo de las capas 2 en el canal."
+ }
+}

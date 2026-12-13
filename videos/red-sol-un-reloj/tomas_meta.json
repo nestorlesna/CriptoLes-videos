@@ -1,0 +1,58 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.146,
+    "score": 0.941,
+    "faltan": [],
+    "oido": "Solano ordena operaciones sin esperar a que todos voten. La clave es un reloj hecho de matemática."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.996,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cada paso toma la huella anterior y produce la siguiente, así se arma una cadena que marca el tiempo."
+  },
+  {
+    "id": "03",
+    "duration_s": 7.688,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Se calcula en orden, no se puede saltar un paso. Para cambiar una huella hay que rehacer todo lo que vino después."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.287,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Producir lleva tiempo, pero verificar va en paralelo. Por eso el orden es rápido y cualquiera puede revisar."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.359,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "prueba que pasó tiempo. No que un dato sea verdad, es un reloj, no un juez."
+  },
+  {
+    "id": "06",
+    "duration_s": 7.121,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "No es una prueba de trabajo, no gasta electricidad compitiendo por acertijos, su seguridad viene del consenso y del stake."
+  },
+  {
+    "id": "07",
+    "duration_s": 7.34,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "menos espera y más velocidad para ordenar. Desde 2026, el reloj ya no es parte del consenso, solo ordena y marca el tiempo."
+  },
+  {
+    "id": "08",
+    "duration_s": 4.96,
+    "score": 0.947,
+    "faltan": [],
+    "oido": "La prueba de historia es un reloj, no un juez. Mira el video completo de Solán en el canal."
+  }
+]

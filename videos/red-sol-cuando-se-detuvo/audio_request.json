@@ -1,0 +1,39 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Solana prometió velocidad, pero más de una vez la red se detuvo. Qué pasó y qué aprendió."
+    },
+    {
+      "id": "02",
+      "text": "El primer corte fue en septiembre de dos mil veintiuno: diecisiete horas. En dos mil veintidós hubo varios y en dos mil veintitrés uno de diecinueve horas."
+    },
+    {
+      "id": "03",
+      "text": "Una red no se reinicia sola. Los validadores se coordinan, eligen un punto de partida seguro y retoman desde ahí."
+    },
+    {
+      "id": "04",
+      "text": "Falló la disponibilidad: la red dejó de funcionar por horas. No falló el registro: los fondos no desaparecieron."
+    },
+    {
+      "id": "05",
+      "text": "La lección: velocidad sin estabilidad no alcanza. Y reiniciar una red exige que mucha gente se ponga de acuerdo."
+    },
+    {
+      "id": "06",
+      "text": "Los cortes fueron reales y no conviene minimizarlos. Pero la red cambió mucho desde entonces."
+    },
+    {
+      "id": "07",
+      "text": "Aprendió a tener más de un cliente, un consenso nuevo y menos dependencia de un solo equipo."
+    },
+    {
+      "id": "08",
+      "text": "Los cortes fueron reales y reiniciar cuesta. Mirá el video completo de Solana en el canal."
+    }
+  ]
+}

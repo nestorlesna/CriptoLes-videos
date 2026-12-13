@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 7.015,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En 2022, robaron del puente de BNB Chain, la respuesta fue apagar la red, sí, apagarla."
+  },
+  {
+    "id": "02",
+    "duration_s": 8.455,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Una falla en el puente dejó retirar 2 millones de BNB. Llamaron a los validadores uno por uno. La red quedó detenida."
+  },
+  {
+    "id": "03",
+    "duration_s": 7.323,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Lo bueno, frenaron el robo. Lo incómodo, unos pocos pudieron apagar la red."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.358,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La misma característica que la hace rápida es la que permitió frenarla. Velocidad y control vienen del mismo lado."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.369,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Una red que se puede pausar para evitar un robo, también se puede pausar por otro motivo. Sabe en quién confías."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.469,
+    "score": 0.938,
+    "faltan": [],
+    "oido": "Robó el puente en 2022, la red se detuvo horas, pocos validadores lo permitieron."
+  },
+  {
+    "id": "07",
+    "duration_s": 6.432,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "BNB Chain se puede frenar. No es un error, es su diseño. Mira el video completo en el canal."
+  }
+]

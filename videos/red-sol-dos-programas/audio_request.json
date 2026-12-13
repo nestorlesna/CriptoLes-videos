@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Si todas las computadoras de una red usan el mismo programa, un solo error puede frenarlas a todas."
+    },
+    {
+      "id": "02",
+      "text": "El programa que corre cada validador se llama cliente. Una red sana tiene varios, hechos por equipos distintos."
+    },
+    {
+      "id": "03",
+      "text": "Con un solo cliente, un error frena todo. Con varios, el error queda aislado y la red sigue."
+    },
+    {
+      "id": "04",
+      "text": "Solana usaba sobre todo Agave. Después llegó Fáierdancer, de otro equipo, completo desde fines de dos mil veinticinco."
+    },
+    {
+      "id": "05",
+      "text": "A fines de dos mil veintiséis, casi un quinto del steik usaba Fáierdancer. Todavía falta repartir más."
+    },
+    {
+      "id": "06",
+      "text": "Es como un avión con dos motores de fábricas distintas: si uno falla, el otro lo sigue llevando."
+    },
+    {
+      "id": "07",
+      "text": "La diversidad también es seguridad. Mirá el video completo, Solana por dentro."
+    }
+  ]
+}

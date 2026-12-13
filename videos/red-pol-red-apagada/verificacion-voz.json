@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "76d742a49d7b7cbfb8211938dd4db9dee8521d46",
+  "esperado": "Una red también puede cerrar. Polygon apagó su zkEVM en 2026, después de avisar con un año de tiempo.",
+  "score": 0.93,
+  "faltan": [],
+  "oido": "Una red también puede cerrar. Polygon apagó su ZK-EVM en 2026, después de avisar con un año de tiempo."
+ },
+ "02": {
+  "sha": "25b68a1849b2d4c67952bb2ffc6760f5e288e0ef",
+  "esperado": "Se lanzó en 2023. En junio de 2025 llegó el aviso de cierre. Y en julio de 2026 se apagó.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Se lanzó en 2023, en junio de 2025 llegó el aviso de cierre y en julio de 2026 se apagó."
+ },
+ "03": {
+  "sha": "bdb4be57d00a5802c4b5060183ff21594f3b31c7",
+  "esperado": "Mantenerla costaba y la usaban pocos. El equipo prefirió poner el esfuerzo en otros productos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Mantenerla costaba y la usaban pocos, el equipo prefirió poner el esfuerzo en otros productos."
+ },
+ "04": {
+  "sha": "e18e3a707cfe5bea9ae56b5283c0330182da2c59",
+  "esperado": "Cuando una red cierra, hay un plazo para retirar. Retirar a tiempo es tu tarea: nadie lo hace por vos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cuando una red cierra, hay un plazo para retirar. Retirar a tiempo es tu tarea, nadie lo hace por vos."
+ },
+ "05": {
+  "sha": "a4ea6c66c745642f5daf7b9dee2229605660c819",
+  "esperado": "Es como un local que cierra: avisa con tiempo, pero si no pasás a retirar lo tuyo, se complica.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un local que cierra, avisa con tiempo, pero si no pasas a retirar lo tuyo, se complica."
+ },
+ "06": {
+  "sha": "e1b8814dbbf7ebbdcf190b6430ddb7f05bd4d21f",
+  "esperado": "Las redes chicas pueden cerrar. Si tenés fondos en una, revisá sus anuncios y no los dejes olvidados.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las redes chicas pueden cerrar, si tenes fondos en una, revisa sus anuncios y no los dejes olvidados."
+ },
+ "07": {
+  "sha": "732e6aad74a368ed9e8c88f57945203484e74f70",
+  "esperado": "Nada es para siempre. Mirá el video completo de Polygon en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Nada es para siempre, mira el video completo de Polygon en el canal."
+ }
+}

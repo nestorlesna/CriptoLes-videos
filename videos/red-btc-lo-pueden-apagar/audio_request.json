@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil veintiuno China, donde estaba gran parte de la minería, la prohibió. ¿Se apagó Bitcoin?"
+    },
+    {
+      "id": "02",
+      "text": "En unas semanas se perdió cerca de la mitad de la potencia de minado. Fue un golpe enorme."
+    },
+    {
+      "id": "03",
+      "text": "Hubo bloques más lentos, la dificultad se ajustó sola y las máquinas se mudaron a otros países."
+    },
+    {
+      "id": "04",
+      "text": "Un gobierno puede regular las casas de cambio, prohibir la minería y exigir impuestos."
+    },
+    {
+      "id": "05",
+      "text": "Apagar algo repartido por el mundo es muy difícil. Complicar su uso cotidiano sí se puede."
+    },
+    {
+      "id": "06",
+      "text": "No es invencible: varias potencias actuando juntas le pegarían muy fuerte al uso diario."
+    },
+    {
+      "id": "07",
+      "text": "Resistente no es lo mismo que intocable. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "slug": "red-btc-lightning",
+  "titulo": "Lightning: pagos al instante",
+  "nivel": "Redes",
+  "descripcion": "Dos personas abren un canal, se pagan muchas veces fuera de la cadena y al final anotan el resultado.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: Lightning.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Lightning ⚡ Pagos al instante sobre Bitcoin | Cripto desde cero",
+    "descripcion": "⚡ LIGHTNING: PAGOS AL INSTANTE\n\nPara un café no conviene esperar un bloque.\n\n📚 EN ESTE VIDEO\n1️⃣ El problema\n2️⃣ El canal de pago\n3️⃣ Lo que ganás\n4️⃣ Lo que cedés\n\n💡 LA IDEA CLAVE\nEs como abrir una cuenta en el bar y pagar el total al final.\n\n📖 GLOSARIO\n• Canal: fondos bloqueados entre dos para pagarse muchas veces.\n• Custodia: una empresa guarda y maneja por vos.\n\n⚠️ OJO CON\nUna app cómoda puede ser custodiada: ahí las claves no son tuyas.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #Lightning #Pagos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "lightning network",
+      "pagos con bitcoin",
+      "canal de pago",
+      "segunda capa bitcoin",
+      "comisiones bajas",
+      "billetera lightning",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Pagos al",
+        "instante"
+      ],
+      "sub": "La capa Lightning",
+      "icono": "cohete",
+      "orbita": [
+        "bitcoin",
+        "celular",
+        "intercambio",
+        "reloj"
+      ],
+      "vo": "Pagar un café y esperar una hora no sirve. Para eso existe Lightning, montada sobre Bitcoin."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "La cuenta",
+        "del bar"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "Pagar al final"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "intercambio",
+        "label": "Un canal",
+        "cue": "canal"
+      },
+      "nota": "Se anota mucho y se paga **una vez**.",
+      "vo": "Es como la cuenta de un bar: se anota cada cosa y se paga una sola vez. Eso hace un canal."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "candado",
+          "label": "Abren el canal",
+          "cue": "Abren"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Se pagan muchas veces",
+          "cue": "veces"
+        },
+        {
+          "icono": "cadena",
+          "label": "Cierran en la cadena",
+          "cue": "cadena"
+        }
+      ],
+      "vo": "Abren un canal bloqueando fondos, se pagan muchas veces y al cerrar anotan el total en la cadena."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LO QUE GANÁS",
+      "head": [
+        "Rápido y",
+        "barato"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "En segundos",
+          "cue": "segundos"
+        },
+        {
+          "text": "Montos muy chicos",
+          "cue": "chicos"
+        }
+      ],
+      "vo": "Ganás pagos en segundos, comisiones muy bajas y la posibilidad de mandar montos muy chicos."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Lo que",
+        "cedés"
+      ],
+      "a": {
+        "titulo": "Por tu cuenta",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Hay que estar atento",
+            "cue": "atento"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Con empresa",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Confiás en otro",
+            "cue": "confiás"
+          }
+        ]
+      },
+      "vo": "Por tu cuenta tenés que estar atento a tu nodo. Con una empresa es cómodo, pero confiás en otro."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Mirá quién",
+        "guarda"
+      ],
+      "titulo": "Apps custodiadas",
+      "items": [
+        {
+          "text": "Fáciles de usar",
+          "cue": "fáciles"
+        },
+        {
+          "text": "La clave es de la empresa",
+          "cue": "empresa"
+        }
+      ],
+      "consejo": "Preguntate **quién tiene las claves**.",
+      "vo": "Muchas apps son fáciles porque las claves quedan en manos de la empresa. Tenelo presente."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Canal entre dos",
+        "Rápido y barato",
+        "Mirá quién guarda"
+      ],
+      "proximo": "Bitcoin por dentro: el modo técnico (video completo)",
+      "vo": "Cada comodidad tiene su precio. El detalle está en el video completo, Bitcoin por dentro."
+    }
+  ]
+}

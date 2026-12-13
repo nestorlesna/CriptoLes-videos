@@ -1,0 +1,173 @@
+{
+  "slug": "red-bnb-medio-segundo",
+  "titulo": "Un bloque cada menos de un segundo",
+  "nivel": "Redes",
+  "descripcion": "En 2025 BNB Chain bajó sus bloques de 3 segundos a 0,75. Qué se gana y qué se exige a cambio.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · BNB Chain. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "BNB Chain en menos de un segundo ⏱️ Qué cambió en 2025 | Cripto desde cero",
+    "descripcion": "⏱️ UN BLOQUE CADA MENOS DE UN SEGUNDO\n\nEn 2025, BNB Chain pasó de un bloque cada tres segundos a uno cada menos de un segundo.\n\n📚 EN ESTE VIDEO\n1️⃣ En dos pasos\n2️⃣ Final en dos segundos\n3️⃣ Pocos y coordinados\n4️⃣ Lo que cambia\n\n💡 LA IDEA CLAVE\nBloques más rápidos gracias a un grupo chico y bien conectado: rapidez y apertura tiran para lados distintos.\n\n📖 GLOSARIO\n• Tiempo de bloque: cada cuánto se agrega un bloque.\n• Finalidad: cuando una operación ya no se puede deshacer.\n\n⚠️ OJO CON\nRápido no es lo mismo que repartido: mirá cuántos deciden.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#BNBChain #Blockchain #Velocidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bnb chain 2025",
+      "tiempo de bloque",
+      "finalidad",
+      "maxwell",
+      "lorentz",
+      "bnb chain en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Menos de",
+        "un segundo"
+      ],
+      "sub": "Bloques en 2025",
+      "icono": "reloj",
+      "orbita": [
+        "reloj",
+        "bloque",
+        "cohete",
+        "grupo"
+      ],
+      "vo": "En 2025, BNB Chain pasó de un bloque cada tres segundos a uno cada menos de un segundo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "En dos",
+        "pasos"
+      ],
+      "nodos": [
+        {
+          "icono": "reloj",
+          "label": "Tres segundos",
+          "cue": "tres segundos"
+        },
+        {
+          "icono": "cohete",
+          "label": "Abril: 1,5",
+          "cue": "uno y medio"
+        },
+        {
+          "icono": "check",
+          "label": "Junio: 0,75",
+          "cue": "tres cuartos"
+        }
+      ],
+      "vo": "Arrancó en tres segundos. En abril bajó a uno y medio. Y en junio, a tres cuartos de segundo."
+    },
+    {
+      "kind": "concepto",
+      "badge": "FINALIDAD",
+      "head": [
+        "Final en",
+        "dos segundos"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Ya no se deshace",
+          "cue": "deshace"
+        },
+        {
+          "text": "Unos dos segundos",
+          "cue": "dos segundos"
+        }
+      ],
+      "vo": "Y la finalidad, el momento en que una operación ya no se deshace, quedó en unos dos segundos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "CÓMO",
+      "head": [
+        "Pocos y",
+        "coordinados"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Veintiún productores",
+          "cue": "veintiún"
+        },
+        {
+          "text": "Bien conectados",
+          "cue": "conectados"
+        }
+      ],
+      "vo": "Se puede porque los bloques los producen veintiún validadores bien conectados que se coordinan rápido."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Lo que",
+        "cambia"
+      ],
+      "a": {
+        "titulo": "Gana",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Respuesta rápida",
+            "cue": "respuesta"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Exige",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Máquinas y conexión",
+            "cue": "máquinas"
+          }
+        ]
+      },
+      "vo": "Gana una respuesta más rápida para las aplicaciones. Exige más máquinas y más conexión a quien valida."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Rápido no",
+        "es todo"
+      ],
+      "titulo": "La otra cara",
+      "items": [
+        {
+          "text": "Deciden pocos",
+          "cue": "pocos"
+        },
+        {
+          "text": "Difícil sumarse",
+          "cue": "sumarse"
+        }
+      ],
+      "consejo": "Rapidez y apertura **tiran para lados distintos**.",
+      "vo": "La otra cara: deciden pocos y es difícil sumarse. Rapidez y apertura tiran para lados distintos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Bloques de 0,75 s",
+        "Final en unos 2 s",
+        "Decide un grupo chico"
+      ],
+      "proximo": "BNB Chain: comodidad o control (video completo)",
+      "vo": "Una red pensada para la comodidad. Mirá el video completo en el canal."
+    }
+  ]
+}

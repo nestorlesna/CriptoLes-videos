@@ -1,0 +1,166 @@
+{
+  "slug": "red-l2-blobs",
+  "titulo": "Blobs: el lugar barato de Ethereum",
+  "nivel": "Redes",
+  "descripcion": "En marzo de 2024 Ethereum creó un espacio aparte y temporal para los datos de las capas 2. Las comisiones bajaron mucho.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Capas 2. Tanda 2 (2026-12-06). Voz a vigilar: blobs.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Blobs 🫧 Por qué bajaron las comisiones de las capas 2 | Cripto desde cero",
+    "descripcion": "🫧 BLOBS: EL LUGAR BARATO DE ETHEREUM\n\nEn marzo de 2024 las comisiones de las capas 2 cayeron de golpe. La causa tiene un nombre raro: blobs.\n\n📚 EN ESTE VIDEO\n1️⃣ Datos caros\n2️⃣ Un lugar aparte\n3️⃣ Normal o blob\n4️⃣ Como un pizarrón\n\n💡 LA IDEA CLAVE\nUn espacio aparte, barato y temporal para que las capas 2 publiquen sus datos.\n\n📖 GLOSARIO\n• Blob: espacio de datos temporal dentro de cada bloque.\n• Capa 2: red que procesa aparte y publica sus datos en Ethereum.\n\n⚠️ OJO CON\nBarato mientras no se llene: si la demanda crece, el precio de los blobs también sube.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #Capas2 #Blobs #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "blobs ethereum",
+      "dencun",
+      "comisiones de capas 2",
+      "rollups",
+      "proto danksharding",
+      "capas 2 en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Blobs"
+      ],
+      "sub": "El lugar barato",
+      "icono": "bloque",
+      "orbita": [
+        "bloques",
+        "moneda",
+        "reloj",
+        "cohete"
+      ],
+      "vo": "En marzo de 2024 las comisiones de las capas 2 cayeron de golpe. La causa tiene un nombre raro: blobs."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL PROBLEMA",
+      "head": [
+        "Datos",
+        "caros"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Publicar datos",
+          "cue": "publicar"
+        },
+        {
+          "text": "Espacio caro",
+          "cue": "caro"
+        }
+      ],
+      "vo": "Las capas 2 tienen que publicar sus datos en Ethereum, y ese espacio era caro porque competía con todo."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA SOLUCIÓN",
+      "head": [
+        "Un lugar",
+        "aparte"
+      ],
+      "icono": "bloque",
+      "etiquetas": [
+        {
+          "text": "Espacio separado",
+          "cue": "separado"
+        },
+        {
+          "text": "Precio propio",
+          "cue": "precio"
+        }
+      ],
+      "vo": "La solución fue un espacio separado dentro de cada bloque, con su propio precio: los blobs."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Normal",
+        "o blob"
+      ],
+      "a": {
+        "titulo": "Espacio normal",
+        "icono": "libro",
+        "items": [
+          {
+            "text": "Para siempre",
+            "cue": "siempre"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Blob",
+        "icono": "reloj",
+        "items": [
+          {
+            "text": "Se borra en semanas",
+            "cue": "semanas"
+          }
+        ]
+      },
+      "vo": "El espacio normal se guarda para siempre. El blob se borra después de unas semanas, y por eso es barato."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "pizarrón"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "Un libro"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "foco",
+        "label": "Un pizarrón",
+        "cue": "pizarrón"
+      },
+      "nota": "Se borra cuando **ya cumplió**.",
+      "vo": "Es como un pizarrón en vez de un libro: alcanza con que esté a la vista el tiempo justo para controlar."
+    },
+    {
+      "kind": "claves",
+      "badge": "RESULTADO",
+      "head": [
+        "Qué",
+        "cambió"
+      ],
+      "items": [
+        {
+          "text": "Comisiones más bajas",
+          "cue": "bajas"
+        },
+        {
+          "text": "Más uso de capas 2",
+          "cue": "uso"
+        }
+      ],
+      "vo": "Resultado: comisiones mucho más bajas y más uso de las capas 2. Barato, mientras no se llene."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Espacio aparte",
+        "Se borra en semanas",
+        "Comisiones bajas"
+      ],
+      "proximo": "Las capas 2 de Ethereum (video completo)",
+      "vo": "Así se abarataron las capas 2. Mirá el video completo de las capas 2 en el canal."
+    }
+  ]
+}

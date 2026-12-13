@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En marzo de dos mil veinticuatro las comisiones de las capas dos cayeron de golpe. La causa tiene un nombre raro: blobs."
+    },
+    {
+      "id": "02",
+      "text": "Las capas dos tienen que publicar sus datos en Etérium, y ese espacio era caro porque competía con todo."
+    },
+    {
+      "id": "03",
+      "text": "La solución fue un espacio separado dentro de cada bloque, con su propio precio: los blobs."
+    },
+    {
+      "id": "04",
+      "text": "El espacio normal se guarda para siempre. El blob se borra después de unas semanas, y por eso es barato."
+    },
+    {
+      "id": "05",
+      "text": "Es como un pizarrón en vez de un libro: alcanza con que esté a la vista el tiempo justo para controlar."
+    },
+    {
+      "id": "06",
+      "text": "Resultado: comisiones mucho más bajas y más uso de las capas dos. Barato, mientras no se llene."
+    },
+    {
+      "id": "07",
+      "text": "Así se abarataron las capas dos. Mirá el video completo de las capas dos en el canal."
+    }
+  ]
+}

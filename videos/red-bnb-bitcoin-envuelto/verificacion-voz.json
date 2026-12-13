@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "45a2f8c03cd1da0a64b86356bd75e32c368d6b2e",
+  "esperado": "En BNB Chain podés tener bitcoin. Pero no es bitcoin de verdad: es una ficha que lo representa.",
+  "score": 0.914,
+  "faltan": [],
+  "oido": "En BNBchain podes tener Bitcoin, pero no es Bitcoin de verdad, es una ficha que lo representa."
+ },
+ "02": {
+  "sha": "89ed6c3910ec86b8634139ea18846b8c75a1a292",
+  "esperado": "Un token envuelto representa a una moneda de otra red. Bitcoin no puede viajar, así que se usa un recibo.",
+  "score": 0.974,
+  "faltan": [],
+  "oido": "Un token envuelto representa una moneda de otra red. Bitcoin no puede viajar, así que se usa un recibo."
+ },
+ "03": {
+  "sha": "c4ff8311e68dfdf9d6e2096a8c524c93ff94b5f7",
+  "esperado": "Alguien guarda bitcoins de verdad, emite una ficha por cada uno y esa ficha circula en la otra red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "alguien guarda bitcoins de verdad, emite una ficha por cada uno y esa ficha circula en la otra red."
+ },
+ "04": {
+  "sha": "19b39bd7b7968dc19c5fba24954015a4c2282318",
+  "esperado": "Es como el ticket del guardarropas: vale mientras quien guarda tu abrigo siga ahí y cumpla.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como el ticket del guardarropas, vale mientras quien guarda tu abrigo siga ahí y cumpla."
+ },
+ "05": {
+  "sha": "86bfe098fdcb7003c4f459068859717750064458",
+  "esperado": "El bitcoin original no depende de nadie. El envuelto depende de que el emisor tenga lo que promete.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El bitcoin original no depende de nadie, el envuelto depende de que el emisor tenga lo que promete."
+ },
+ "06": {
+  "sha": "e8c137e6c9ad4f55c7da58119a5b3015116f6aac",
+  "esperado": "Antes de usarlo, preguntá quién lo emite y si muestra pruebas de sus reservas.",
+  "score": 0.966,
+  "faltan": [],
+  "oido": "Antes de usarlo, pregunta a quien lo emite y si muestra pruebas de sus reservas."
+ },
+ "07": {
+  "sha": "46030d03065c96ad1ef073cd3c4ced0e1e6358f2",
+  "esperado": "No todo bitcoin es bitcoin. El video completo de BNB Chain está en el canal.",
+  "score": 0.897,
+  "faltan": [],
+  "oido": "No todo bitcoin es bitcoin, el video completo de BNBChain está en el canal."
+ }
+}

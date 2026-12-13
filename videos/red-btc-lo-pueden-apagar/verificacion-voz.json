@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "2d3889d93db3cf24160215d3c62bb854641124f2",
+  "esperado": "En 2021 China, donde estaba gran parte de la minería, la prohibió. ¿Se apagó Bitcoin?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2021, China, donde estaba gran parte de la minería, la prohibió. ¿Se apagó Bitcoin?"
+ },
+ "02": {
+  "sha": "c0a514b3e36660fe62f642aa16cfc0a99be7eb13",
+  "esperado": "En unas semanas se perdió cerca de la mitad de la potencia de minado. Fue un golpe enorme.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En unas semanas se perdió cerca de la mitad de la potencia de minado. Fue un golpe enorme."
+ },
+ "03": {
+  "sha": "b135192773a5dbbf46c3158eac5ff882239ab879",
+  "esperado": "Hubo bloques más lentos, la dificultad se ajustó sola y las máquinas se mudaron a otros países.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "hubo bloques más lentos, la dificultad se ajustó sola y las máquinas se mudaron a otros países."
+ },
+ "04": {
+  "sha": "48f7562b055501ecf8c67b1a49a7f4576e3cd1bd",
+  "esperado": "Un gobierno puede regular las casas de cambio, prohibir la minería y exigir impuestos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un gobierno puede regular las casas de cambio, prohibir la minería y exigir impuestos."
+ },
+ "05": {
+  "sha": "b8c634f8dfd608f882c9ebc88592d1a518cc49ec",
+  "esperado": "Apagar algo repartido por el mundo es muy difícil. Complicar su uso cotidiano sí se puede.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Apagar algo repartido por el mundo es muy difícil, complicar su uso cotidiano si se puede."
+ },
+ "06": {
+  "sha": "d5dbd2013a3bfa6945930e89598a7224c554d6dd",
+  "esperado": "No es invencible: varias potencias actuando juntas le pegarían muy fuerte al uso diario.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "No es invencible, varias potencias actuando juntas le pegarían muy fuerte al uso diario."
+ },
+ "07": {
+  "sha": "2396707cf9fe23f65fbf2cd3197977141b66ebd3",
+  "esperado": "Resistente no es lo mismo que intocable. La historia completa está en el video largo de Bitcoin, en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Resistente no es lo mismo que intocable, la historia completa está en el video largo de Bitcoin en el canal."
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Mandaste Bitcoin y dice pendiente. ¿Dónde está? En una sala de espera llamada mempool."
+    },
+    {
+      "id": "02",
+      "text": "Cuando emitís un envío, viaja de nodo en nodo y cada uno lo deja en espera en su memoria."
+    },
+    {
+      "id": "03",
+      "text": "No hay una sala única: cada nodo tiene su lista propia, y pueden ser un poco distintas."
+    },
+    {
+      "id": "04",
+      "text": "Los mineros eligen de ahí. El lugar es limitado y suelen tomar antes lo que paga más."
+    },
+    {
+      "id": "05",
+      "text": "Cuando hay mucha gente y poco lugar, se arma una subasta y las comisiones suben."
+    },
+    {
+      "id": "06",
+      "text": "Miralo en un explorador, aprendé a elegir la comisión y no reenvíes por impulso."
+    },
+    {
+      "id": "07",
+      "text": "La espera tiene su lógica. El detalle está en el video completo, Bitcoin por dentro."
+    }
+  ]
+}

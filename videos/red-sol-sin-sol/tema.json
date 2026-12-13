@@ -1,0 +1,159 @@
+{
+  "slug": "red-sol-sin-sol",
+  "titulo": "Sin SOL no movés nada",
+  "nivel": "Redes",
+  "descripcion": "Para mover cualquier token en Solana necesitás un poco de SOL: para la comisión y para el depósito de cada cuenta.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Solana. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Sin SOL no movés nada ⛽ El error más común en Solana | Cripto desde cero",
+    "descripcion": "⛽ SIN SOL NO MOVÉS NADA\n\nTenés dólares digitales en Solana, querés mandarlos y no podés. El problema: te falta SOL.\n\n📚 EN ESTE VIDEO\n1️⃣ Se paga en SOL\n2️⃣ Cuentas con depósito\n3️⃣ Como la nafta\n4️⃣ Tené en cuenta\n\n💡 LA IDEA CLAVE\nToda operación paga en SOL y cada token vive en una cuenta con depósito: dejá siempre un resto.\n\n📖 GLOSARIO\n• Comisión: lo que se paga por cada operación.\n• Cuenta de token: el lugar donde vive cada token en Solana.\n\n⚠️ OJO CON\nNo toques tokens que aparecen solos en tu billetera: pueden ser una estafa.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Solana #Billeteras #Principiantes #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "comisiones en solana",
+      "sol para gas",
+      "cuentas de token",
+      "usdc en solana",
+      "billetera solana",
+      "solana en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin SOL",
+        "no se mueve"
+      ],
+      "sub": "El error más común",
+      "icono": "billetera",
+      "orbita": [
+        "moneda",
+        "billetera",
+        "alerta",
+        "llave"
+      ],
+      "vo": "Tenés dólares digitales en Solana, querés mandarlos y no podés. El problema: te falta SOL."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA COMISIÓN",
+      "head": [
+        "Se paga",
+        "en SOL"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Toda operación paga",
+          "cue": "toda operación"
+        },
+        {
+          "text": "Siempre en SOL",
+          "cue": "siempre"
+        }
+      ],
+      "vo": "Toda operación paga una comisión, y en Solana se paga siempre en SOL, aunque mandes otro token."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL DEPÓSITO",
+      "head": [
+        "Cuentas con",
+        "depósito"
+      ],
+      "icono": "alcancia",
+      "etiquetas": [
+        {
+          "text": "Una cuenta por token",
+          "cue": "cuenta aparte"
+        },
+        {
+          "text": "Depósito chico",
+          "cue": "depósito"
+        }
+      ],
+      "vo": "Además, cada token vive en una cuenta aparte que pide un depósito chico, también en SOL."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como la",
+        "nafta"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "cohete",
+        "label": "El auto"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "moneda",
+        "label": "La nafta",
+        "cue": "nafta"
+      },
+      "nota": "Sin nafta, **no arranca**.",
+      "vo": "Es como un auto lleno de valijas y sin nafta: lo que llevás vale, pero el auto no arranca."
+    },
+    {
+      "kind": "claves",
+      "badge": "EN LA PRÁCTICA",
+      "head": [
+        "Tené en",
+        "cuenta"
+      ],
+      "items": [
+        {
+          "text": "Dejá un poco de SOL",
+          "cue": "dejá"
+        },
+        {
+          "text": "Cerrar devuelve el depósito",
+          "cue": "vuelve"
+        }
+      ],
+      "vo": "Dejá siempre un poco de SOL. Y si cerrás una cuenta de token vacía, el depósito vuelve."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "los regalos"
+      ],
+      "titulo": "Tokens que aparecen solos",
+      "items": [
+        {
+          "text": "No interactúes",
+          "cue": "interactúes"
+        },
+        {
+          "text": "Pueden ser estafa",
+          "cue": "estafa"
+        }
+      ],
+      "consejo": "Lo que **no pediste**, no lo toques.",
+      "vo": "Ojo: a veces aparecen tokens que no pediste. No interactúes con ellos: pueden ser una estafa."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Comisión en SOL",
+        "Depósito por cuenta",
+        "Dejá un resto"
+      ],
+      "proximo": "Solana: la apuesta por la velocidad (video completo)",
+      "vo": "Un detalle que evita sustos. Mirá el video completo de Solana en el canal."
+    }
+  ]
+}

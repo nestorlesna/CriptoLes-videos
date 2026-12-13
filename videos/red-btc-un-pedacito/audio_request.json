@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "¿Pensás que para tener Bitcoin hace falta uno entero? No es así, y te lo muestro en un minuto."
+    },
+    {
+      "id": "02",
+      "text": "Es como un peso y sus centavos, solo que un bitcoin se puede dividir muchísimo más."
+    },
+    {
+      "id": "03",
+      "text": "Un solo bitcoin se divide en cien millones de partes, o sea, hasta ocho cifras después de la coma."
+    },
+    {
+      "id": "04",
+      "text": "La parte más chica se llama satoshi, en homenaje a su creador. Podés tener unos pocos."
+    },
+    {
+      "id": "05",
+      "text": "Podés tener una fracción, pero cada envío paga comisión, y con montos muy chicos puede no convenir."
+    },
+    {
+      "id": "06",
+      "text": "Una moneda que vale centavos no es barata por eso: puede existir en cantidades de billones."
+    },
+    {
+      "id": "07",
+      "text": "Ya sabés qué es un satoshi. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

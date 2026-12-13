@@ -1,0 +1,58 @@
+{
+ "01": {
+  "sha": "7193bc2bdb22b6de8e04abc0fe1a1beb05c717aa",
+  "esperado": "En Solana se crean miles de memecoins por día. Algunas hicieron ruido. La mayoría terminó en cero.",
+  "score": 0.914,
+  "faltan": [],
+  "oido": "En Solana se crean miles de meme coins por día, algunas hicieron ruido, la mayoría terminó en cero."
+ },
+ "02": {
+  "sha": "6d4510a7efcfd8b1ed55aa9022a5988ba82ac5e5",
+  "esperado": "Solo en mayo de 2024 se crearon unos 455.000 tokens nuevos en Solana. En un solo mes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Solo en mayo de 2024 se crearon unos 455 mil tokens nuevos en Solana, en un solo mes."
+ },
+ "03": {
+  "sha": "4a734d805ca29c7f753378f04ce3cbcb6a4ba2f6",
+  "esperado": "Cualquiera puede crear una en segundos, sin proyecto ni equipo. Después se compra y se vende por pura atención.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cualquiera puede crear una en segundos sin proyecto ni equipo. Después se compra y se vende por pura atención."
+ },
+ "04": {
+  "sha": "f57802d545e321513b99c8901884e175ea7d7c8b",
+  "esperado": "Hay mucho movimiento, pero poco proyecto detrás. Lo visible no siempre es lo valioso.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hay mucho movimiento, pero poco proyecto detrás, lo visible no siempre es lo valioso."
+ },
+ "05": {
+  "sha": "71474b981662fd894817e5e884fb0b04dcd40ee3",
+  "esperado": "Atención no es valor. Se crean por miles y la mayoría termina valiendo cero.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Atención, no es valor, se crean por miles y la mayoría termina valiendo cero."
+ },
+ "06": {
+  "sha": "d0571afe1c092eef1791c8e697897067769f9c89",
+  "esperado": "Si alguien te promete dinero rápido, desconfiá. Es el terreno favorito de las estafas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si alguien te promete dinero rápido, desconfía. Es el terreno favorito de las estafas."
+ },
+ "07": {
+  "sha": "8b4e474d18a4ff180aca9a2f959f497971eab8a9",
+  "esperado": "Si alguien te ofrece una, preguntá quién la creó, para qué sirve y si de verdad se puede vender.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si alguien te ofrece una, pregunta quién la creó, para qué sirve y si de verdad se puede vender."
+ },
+ "08": {
+  "sha": "288ccaddfe8b2db80c887898ea8fe377f3ec4cc6",
+  "esperado": "Las memecoins son ruido, no una inversión seria. Mirá el video completo de Solana en el canal.",
+  "score": 0.914,
+  "faltan": [],
+  "oido": "Las meme coins son ruido, no una inversión seria. Mira el video completo de Solana en el canal."
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "01": {
+  "sha": "ccae85d866662733c0839e7530412a56e7d1f899",
+  "esperado": "Solana prometió velocidad, pero más de una vez la red se detuvo. Qué pasó y qué aprendió.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Solana prometió velocidad, pero más de una vez la red se detuvo. ¿Qué pasó y qué aprendió?"
+ },
+ "02": {
+  "sha": "2b5bb47cfd9c02e2bb820b7618233bb07d3e9b11",
+  "esperado": "El primer corte fue en septiembre de 2021: diecisiete horas. En 2022 hubo varios y en 2023 uno de diecinueve horas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El primer corte fue en septiembre de 2021, 17 horas. En 2022 hubo varios y en 2023 uno de 19 horas."
+ },
+ "03": {
+  "sha": "077c580b077007101214337860ecee271da7a347",
+  "esperado": "Una red no se reinicia sola. Los validadores se coordinan, eligen un punto de partida seguro y retoman desde ahí.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una red no se reinicia sola. Los validadores se coordinan, eligen un punto de partida seguro y retoman desde ahí."
+ },
+ "04": {
+  "sha": "f9ac7210e8b2b8c5fda43130e3c3a106ad571f7f",
+  "esperado": "Falló la disponibilidad: la red dejó de funcionar por horas. No falló el registro: los fondos no desaparecieron.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Falló la disponibilidad. La red dejó de funcionar por horas. No falló el registro. Los fondos no desaparecieron."
+ },
+ "05": {
+  "sha": "620da29d8945a3c6ec66a995b8cb76a83f0231e0",
+  "esperado": "La lección: velocidad sin estabilidad no alcanza. Y reiniciar una red exige que mucha gente se ponga de acuerdo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La lección, velocidad sin estabilidad, no alcanza, y reiniciar una red exige que mucha gente se ponga de acuerdo."
+ },
+ "06": {
+  "sha": "9b671264bac0955e351c039409f5abca26e5a17f",
+  "esperado": "Los cortes fueron reales y no conviene minimizarlos. Pero la red cambió mucho desde entonces.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Los cortes fueron reales y no conviene minimizarlos, pero la red cambió mucho desde entonces."
+ },
+ "07": {
+  "sha": "6316a71beae670d1fe9a17ffa77e1e5fd59c8f73",
+  "esperado": "Aprendió a tener más de un cliente, un consenso nuevo y menos dependencia de un solo equipo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "aprendió a tener más de un cliente, un consenso nuevo y menos dependencia de un solo equipo."
+ },
+ "08": {
+  "sha": "5fcfb75e2dceba0ac6c855a3238dad4346a1810b",
+  "esperado": "Los cortes fueron reales y reiniciar cuesta. Mirá el video completo de Solana en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Los cortes fueron reales y reiniciar cuesta. Mira el video completo de Solana en el canal."
+ }
+}

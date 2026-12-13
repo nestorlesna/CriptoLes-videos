@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.508,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Lees un titular que dice que robaron bitcoin y te asustas. Casi siempre robaron otra cosa, veamos cual."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.083,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Primer caso, atacan casas de cambio que guardan monedas ajenas y por eso son un gran botín."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.496,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "segundo, billeteras con mala seguridad o teléfonos y computadoras infectados con programas."
+  },
+  {
+    "id": "04",
+    "duration_s": 4.849,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Tercero, el más común, engañan a una persona hasta que ella misma entrega sus claves."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.691,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La base tuvo errores, como el de 2010, pero hoy no hay una forma práctica conocida de robar sin clave."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.485,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Si alguien te pide la frase semilla o te ofrece soporte por privado, es una trampa, cortá ahí."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.868,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Mira que se rompió antes de asustarte. La historia completa está en el video largo de Bitcoin en el canal."
+  }
+]

@@ -52,14 +52,14 @@
       "items": [
         {
           "text": "455.000 tokens nuevos",
-          "cue": "cuatrocientas cincuenta mil"
+          "cue": "455.000"
         },
         {
           "text": "En un solo mes",
           "cue": "un solo mes"
         }
       ],
-      "vo": "Solo en mayo de 2024 se crearon unas cuatrocientas cincuenta mil monedas nuevas en Solana. En un solo mes."
+      "vo": "Solo en mayo de 2024 se crearon unos 455.000 tokens nuevos en Solana. En un solo mes."
     },
     {
       "kind": "flujo",

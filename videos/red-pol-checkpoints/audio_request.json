@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Polygon tiene su propia red, pero cada tanto deja una foto de lo que pasó en Etérium. Se llama chécpoint."
+    },
+    {
+      "id": "02",
+      "text": "Un chécpoint es un resumen de muchos bloques, firmado por los validadores de Polygon y anotado en Etérium."
+    },
+    {
+      "id": "03",
+      "text": "Se producen bloques en Polygon, los validadores firman el resumen y se anota en Etérium."
+    },
+    {
+      "id": "04",
+      "text": "Deja un registro difícil de borrar. Pero Etérium no revisa cada operación: confía en esas firmas."
+    },
+    {
+      "id": "05",
+      "text": "Es como un escribano que certifica un resumen: da fe de que existe, pero no revisa cada cuenta."
+    },
+    {
+      "id": "06",
+      "text": "Por eso se la considera cadena lateral: tiene seguridad propia y no hereda la de Etérium."
+    },
+    {
+      "id": "07",
+      "text": "Una foto no es una auditoría. Mirá el video completo de Polygon en el canal."
+    }
+  ]
+}

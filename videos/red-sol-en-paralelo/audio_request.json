@@ -1,0 +1,39 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Solana no procesa todo de a una. Puede ejecutar varias operaciones al mismo tiempo. Así funciona."
+    },
+    {
+      "id": "02",
+      "text": "Pensá en el supermercado: con una caja, todo va de a uno. Con muchas, varios clientes avanzan a la vez."
+    },
+    {
+      "id": "03",
+      "text": "Cada operación declara qué cuentas va a tocar. El sistema las reserva y, si no hay choque, ejecuta varias al mismo tiempo."
+    },
+    {
+      "id": "04",
+      "text": "Si dos operaciones tocan la misma cuenta, esperan. Si tocan cuentas distintas, van en paralelo."
+    },
+    {
+      "id": "05",
+      "text": "El paralelismo no es magia: depende del diseño. Separar los datos en cuentas distintas evita cuellos de botella."
+    },
+    {
+      "id": "06",
+      "text": "Cuidado: si una cuenta es muy usada, se forma un cuello de botella. La velocidad no es solo hardware."
+    },
+    {
+      "id": "07",
+      "text": "Gana más operaciones por segundo y menos espera. El precio es más hardware y programas mejor diseñados."
+    },
+    {
+      "id": "08",
+      "text": "En paralelo solo si las cuentas no chocan. Mirá el video completo de Solana por dentro en el canal."
+    }
+  ]
+}

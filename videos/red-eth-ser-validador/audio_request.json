@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Etérium ya no tiene mineros: la cuidan cientos de miles de validadores. ¿Qué hace falta para ser validador?"
+    },
+    {
+      "id": "02",
+      "text": "Hay que depositar treinta y dos íter. Quedan en garantía mientras validás."
+    },
+    {
+      "id": "03",
+      "text": "Corre un programa todo el día: a veces propone un bloque y casi siempre vota los bloques de los demás."
+    },
+    {
+      "id": "04",
+      "text": "Si cumple, cobra recompensas. Si hace trampa, como firmar dos bloques distintos, pierde parte de su garantía."
+    },
+    {
+      "id": "05",
+      "text": "Quien no tiene treinta y dos íter usa servicios que juntan depósitos. El riesgo: mucho poder en pocos."
+    },
+    {
+      "id": "06",
+      "text": "Delegar no es plata quieta: hay riesgo técnico y dependés del servicio. Preguntá quién tiene las claves."
+    },
+    {
+      "id": "07",
+      "text": "La seguridad se paga con garantía. El detalle está en el video completo, Etérium por dentro."
+    }
+  ]
+}

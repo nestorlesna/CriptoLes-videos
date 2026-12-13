@@ -3,7 +3,7 @@
   "titulo": "El primer envío de Bitcoin",
   "nivel": "Redes",
   "descripcion": "El 12 de enero de 2009 Satoshi le manda 10 bitcoins a Hal Finney. La red eran unas pocas computadoras.",
-  "revisado": false,
+  "revisado": true,
   "notas": "Serie Las grandes redes · Bitcoin. Voz: Hal Finney.",
   "voiceSpeed": 1,
   "music": true,
@@ -145,7 +145,7 @@
           "cue": "apuro"
         }
       ],
-      "consejo": "Desconfiá de quien **te apura** con eso.",
+      "consejo": { "text": "Desconfiá de quien **te apura** con eso.", "cue": "apuro" },
       "vo": "Cuidado: muchas estafas prometen ser el próximo Bitcoin y te meten apuro para que no pienses."
     },
     {

@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "d8128a62e28e75dfbc7a10af70394dcc7b369b91",
+  "esperado": "Bitcoin tiene un máximo de 21 millones. Entonces, ¿quién va a trabajar cuando no queden nuevos?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Bitcoin tiene un máximo de 21 millones, entonces, ¿quién va a trabajar cuando no queden nuevos?"
+ },
+ "02": {
+  "sha": "d06e3bec49bd88b099141c8e85cf74a6f31fff97",
+  "esperado": "Hoy el minero cobra dos cosas: las monedas nuevas de cada bloque y lo que pagan los usuarios.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hoy el minero cobra dos cosas, las monedas nuevas de cada bloque y lo que pagan los usuarios."
+ },
+ "03": {
+  "sha": "c51df94cdbf886e9405e37ea517d613ee63664d2",
+  "esperado": "Cada cuatro años, más o menos, el premio baja a la mitad. A la larga pesan solo las comisiones.",
+  "score": 0.973,
+  "faltan": [],
+  "oido": "Cada cuatro años más o menos el premio baja la mitad, a la larga pesan solo las comisiones."
+ },
+ "04": {
+  "sha": "d0d8a9dd1d851b60a895eecdca1069277f98a4b7",
+  "esperado": "¿Alcanzarán las comisiones para pagar la seguridad? Nadie lo sabe: es un debate abierto.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "¿Alcanzarán las comisiones para pagar la seguridad? Nadie lo sabe, es un debate abierto."
+ },
+ "05": {
+  "sha": "ee24e259f5e8d8a358216ebc978ceddd88946ec3",
+  "esperado": "Unos creen que habrá más uso y alcanzará. Otros creen que es el punto débil de todo el diseño.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Unos creen que habrá más uso y alcanzará, otros creen que es el punto débil de todo el diseño."
+ },
+ "06": {
+  "sha": "2e8c5dac42e3724a57ee258c29d48254722cc8eb",
+  "esperado": "Es algo que se juega en décadas, pero conviene saberlo para entender sus límites.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "es algo que se juega en décadas, pero conviene saberlo para entender sus límites."
+ },
+ "07": {
+  "sha": "bf029164c02f4c834066f8377b645bb949adcc58",
+  "esperado": "No todo está resuelto. El detalle está en el video completo, Bitcoin por dentro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "No todo está resuelto, el detalle está en el video completo, Bitcoin por dentro."
+ }
+}

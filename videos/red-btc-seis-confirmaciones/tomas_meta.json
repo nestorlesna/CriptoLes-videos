@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.672,
+    "score": 0.889,
+    "faltan": [],
+    "oido": "te dicen que esperes seis confirmaciones, porque ese número y no una sola."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.629,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Tu envío entra en un bloque. Cada bloque que se apila encima es una confirmación más."
+  },
+  {
+    "id": "03",
+    "duration_s": 7.083,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "contra un atacante con el 10% de la potencia, una confirmación deja 20% de riesgo y 6, casi nada."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.721,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como cubrir algo con capas. Cuantas más hay encima, más difícil es sacarlo de ahí."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.37,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Sale un bloque cada diez minutos en promedio, así que seis llevan alrededor de una hora."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.152,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Para montos chicos muchos esperan menos, para montos grandes la costumbre es esperar 6."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.355,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La paciencia también es seguridad, el detalle está en el video completo Bitcoin por dentro."
+  }
+]

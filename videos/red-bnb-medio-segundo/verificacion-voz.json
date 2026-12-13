@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "da867b0b1545f1136ee39bba9915d72a15046e19",
+  "esperado": "En 2025, BNB Chain pasó de un bloque cada tres segundos a uno cada menos de un segundo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2025, BNB Chain pasó de un bloque cada tres segundos a uno cada menos de un segundo."
+ },
+ "02": {
+  "sha": "8f2b02994e125d278f9234b1e517aa80979d9463",
+  "esperado": "Arrancó en tres segundos. En abril bajó a uno y medio. Y en junio, a tres cuartos de segundo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Arrancó en 3 segundos, en abril bajó a 1 y medio y en junio a 3 cuartos de segundo."
+ },
+ "03": {
+  "sha": "6360c9f65d345867adf65cb53a726b9032f466d7",
+  "esperado": "Y la finalidad, el momento en que una operación ya no se deshace, quedó en unos dos segundos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Y la finalidad, el momento en que una operación ya no se deshace, quedó en unos dos segundos."
+ },
+ "04": {
+  "sha": "e1884a30041109b7fb1af66b2cbf72873e90aa43",
+  "esperado": "Se puede porque los bloques los producen veintiún validadores bien conectados que se coordinan rápido.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Se puede porque los bloques los producen 21 validadores bien conectados que se coordinan rápido."
+ },
+ "05": {
+  "sha": "47c7898c76260e3f0a5338d8b94382f350b9e3ba",
+  "esperado": "Gana una respuesta más rápida para las aplicaciones. Exige más máquinas y más conexión a quien valida.",
+  "score": 0.882,
+  "faltan": [],
+  "oido": "Gana una respuesta más rápida para las aplicaciones. Exige más máquinas y más conexión aquí en Valida."
+ },
+ "06": {
+  "sha": "eccd9346dcabb573f2ff7a18a4f909c642a885a4",
+  "esperado": "La otra cara: deciden pocos y es difícil sumarse. Rapidez y apertura tiran para lados distintos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La otra cara, deciden pocos y es difícil sumarse, rapidez y apertura tiran para lados distintos."
+ },
+ "07": {
+  "sha": "4be59653132662d7ce3cfe4c5b9c0e8c4becfa02",
+  "esperado": "Una red pensada para la comodidad. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una red pensada para la comodidad. Mira el video completo en el canal."
+ }
+}

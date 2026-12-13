@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "895aeb3db68b552aa17e22e20e54d41193144c03",
+  "esperado": "En diciembre de 2021 apareció una falla grave en Polygon. Se arregló rápido, pero no tan rápido como hacía falta.",
+  "score": 0.955,
+  "faltan": [],
+  "oido": "En diciembre de 2021 apareció una falla grave en Polígon, se arregló rápido pero no tan rápido como hacía falta."
+ },
+ "02": {
+  "sha": "e6a0841dee0d3988d4e262a5ce4030b3abcb8cee",
+  "esperado": "La falla estaba en un contrato central de la red: alguien podía sacar monedas sin tener derecho.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La falla estaba en un contrato central de la red. Alguien podía sacar monedas sin tener derecho."
+ },
+ "03": {
+  "sha": "f3c7bda091c8ab663ce1fbc4b0b805a235fa68e3",
+  "esperado": "Investigadores avisaron la falla y hubo un arreglo de urgencia. Pero antes, alguien hizo un robo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Investigadores avisaron la falla y hubo un arreglo de urgencia, pero antes alguien hizo un robo."
+ },
+ "04": {
+  "sha": "efe2d32ef8f4c4203cf6745093bc1d1dd67f7bd7",
+  "esperado": "Se perdieron unos ochocientos mil MATIC. La red siguió funcionando y el contrato quedó corregido.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Se perdieron unos 800 mil Matic, la red siguió funcionando y el contrato quedó corregido."
+ },
+ "05": {
+  "sha": "6acd3293d489b45d13458d64e71598dce26a6ae2",
+  "esperado": "Poder actualizar rápido salvó la red. Pero también muestra que pocos pueden cambiar el código.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "poder actualizar rápido salvo la red, pero también muestra que pocos pueden cambiar el código."
+ },
+ "06": {
+  "sha": "2bc4f09d45932c72a2b921982af861b8961e8064",
+  "esperado": "La misma rapidez sirve para bien y para mal. Preguntá siempre quién decide los cambios y con cuánto aviso.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La misma rapidez sirve para bien y para mal. Pregunta siempre quién decide los cambios y con cuánto aviso."
+ },
+ "07": {
+  "sha": "392da6b52ac4bdf74d15af32438061109fad570e",
+  "esperado": "Cada red tiene su punto débil. Mirá el video completo de Polygon en el canal.",
+  "score": 0.933,
+  "faltan": [],
+  "oido": "Cada red tiene su punto débil. Mira el video completo de polígon en el canal."
+ }
+}

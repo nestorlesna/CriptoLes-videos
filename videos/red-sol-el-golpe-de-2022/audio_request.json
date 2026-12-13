@@ -1,0 +1,39 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil veintidós quebró una casa de cambio enorme que había apostado fuerte por Solana. La red sintió el golpe."
+    },
+    {
+      "id": "02",
+      "text": "efe te equis quebró en noviembre de dos mil veintidós. La moneda perdió más de la mitad de su valor. Pero la red siguió funcionando."
+    },
+    {
+      "id": "03",
+      "text": "Conviene separar: la empresa quebró, pero la red no. El código no dependía de esa casa de cambio."
+    },
+    {
+      "id": "04",
+      "text": "Resistió porque había muchos validadores, el código era abierto y ningún dueño único podía detenerla."
+    },
+    {
+      "id": "05",
+      "text": "Una empresa y un protocolo no son lo mismo. El protocolo puede seguir aunque la empresa desaparezca."
+    },
+    {
+      "id": "06",
+      "text": "Esa casa de cambio tenía mucho SOL y su quiebra afectó el precio. Pero precio y salud de la red no son lo mismo."
+    },
+    {
+      "id": "07",
+      "text": "Enseña que la red no es la empresa, que el código importa y que el precio puede caer igual."
+    },
+    {
+      "id": "08",
+      "text": "efe te equis quebró, la red siguió y el precio no mide la salud. Mirá el video completo de Solana en el canal."
+    }
+  ]
+}

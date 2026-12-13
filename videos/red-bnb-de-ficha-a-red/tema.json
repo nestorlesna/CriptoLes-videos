@@ -1,0 +1,182 @@
+{
+  "slug": "red-bnb-de-ficha-a-red",
+  "titulo": "De ficha de descuento a red",
+  "nivel": "Redes",
+  "descripcion": "Cómo un token para pagar menos comisiones terminó siendo la moneda de una blockchain entera.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · BNB Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cómo BNB pasó de descuento a blockchain | Cripto desde cero",
+    "descripcion": "DE FICHA DE DESCUENTO A RED\n\nBNB nació para pagar menos comisiones dentro de una casa de cambio. Hoy es la moneda de una red enorme.\n\nEN ESTE VIDEO\n1. Una tarjeta que sirve en un solo lugar\n2. Tres etapas: token, cadena propia y red compatible\n3. El doble origen: empresa y red abierta\n\nLA IDEA CLAVE\nUn token puede volverse red, pero el cordón con la empresa no desaparece.\n\nGLOSARIO\n- Token: una moneda emitida dentro de otra red.\n- EVM: la máquina virtual de Ethereum, que permite copiar programas.\n\nOJO CON\nQue una red sea compatible con Ethereum no significa que sea igual de confiable.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#BNB #BNBChain #Binance #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bnb",
+      "bnb chain",
+      "historia de bnb",
+      "binance",
+      "token a red",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "De ficha",
+        "a red"
+      ],
+      "sub": "La historia de BNB",
+      "icono": "etiqueta",
+      "orbita": [
+        "etiqueta",
+        "moneda",
+        "cadena",
+        "mundo"
+      ],
+      "vo": "BNB nació como ficha para pagar menos comisiones en una casa de cambio. Hoy es la moneda de una blockchain enorme."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Una tarjeta",
+        "que crece"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "etiqueta",
+        "label": "Tarjeta del súper",
+        "cue": "tarjeta de fidelidad del súper"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "mundo",
+        "label": "Tarjeta de ciudad",
+        "cue": "toda la ciudad"
+      },
+      "nota": "Al principio servía en **un solo lugar**.",
+      "vo": "Es como la tarjeta de fidelidad del súper: al principio servía en un solo lugar. Después empezó a servir en toda la ciudad."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Tres",
+        "etapas"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "2017: token",
+          "cue": "en 2017"
+        },
+        {
+          "icono": "cadena",
+          "label": "2019: su cadena",
+          "cue": "en 2019"
+        },
+        {
+          "icono": "computadora",
+          "label": "2020: contratos",
+          "cue": "en 2020"
+        },
+        {
+          "icono": "mundo",
+          "label": "2022: BNB Chain",
+          "cue": "en 2022"
+        }
+      ],
+      "vo": "Fue token en 2017, cadena propia en 2019, compatible con Ethereum en 2020 y BNB Chain en 2022."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Antes",
+        "y ahora"
+      ],
+      "a": {
+        "titulo": "Antes",
+        "icono": "etiqueta",
+        "items": [
+          {
+            "text": "Servía dentro de Binance",
+            "cue": "dentro de Binance"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Ahora",
+        "icono": "mundo",
+        "items": [
+          {
+            "text": "Se usa en miles de apps",
+            "cue": "miles de aplicaciones"
+          }
+        ]
+      },
+      "vo": "Antes servía sobre todo dentro de Binance. Ahora se usa en miles de aplicaciones de la red."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA CLAVE",
+      "head": [
+        "El cordón",
+        "sigue"
+      ],
+      "icono": "cadena",
+      "etiquetas": [
+        {
+          "text": "Nació en una empresa",
+          "cue": "nació en una empresa"
+        },
+        {
+          "text": "Creció como red abierta",
+          "cue": "red abierta"
+        }
+      ],
+      "vo": "La clave: nació en una empresa, pero creció como red abierta. Ese doble origen explica casi todo lo que viene."
+    },
+    {
+      "kind": "claves",
+      "badge": "LO QUE APRENDISTE",
+      "head": [
+        "Tres",
+        "ideas"
+      ],
+      "items": [
+        {
+          "text": "Un token puede volverse red",
+          "cue": "token puede volverse red"
+        },
+        {
+          "text": "Cada etapa cambió las reglas",
+          "cue": "cambió las reglas"
+        },
+        {
+          "text": "La empresa nunca se fue del todo",
+          "cue": "nunca se fue"
+        }
+      ],
+      "vo": "Un token puede volverse red. Cada etapa cambió las reglas. Y la empresa que lo creó nunca se fue del todo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "De descuento a red",
+        "Tres etapas",
+        "La empresa sigue cerca"
+      ],
+      "proximo": "BNB Chain: comodidad o control (video completo)",
+      "vo": "Eso es BNB: comodidad que se volvió infraestructura. Mirá el video completo en el canal."
+    }
+  ]
+}

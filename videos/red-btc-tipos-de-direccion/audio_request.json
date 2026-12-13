@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "¿Viste que algunas direcciones de Bitcoin empiezan distinto? Ese comienzo dice algo."
+    },
+    {
+      "id": "02",
+      "text": "Las que empiezan con uno son las clásicas. Con tres, permiten condiciones, como varias firmas."
+    },
+    {
+      "id": "03",
+      "text": "Las direcciones nuevas pagan menos comisión. Las más recientes usan otro formato."
+    },
+    {
+      "id": "04",
+      "text": "Todas conviven: se puede enviar de un formato a otro sin problema, si tu billetera lo admite."
+    },
+    {
+      "id": "05",
+      "text": "Antes de enviar, confirmá que sea de Bitcoin y compará el principio y el final de la dirección."
+    },
+    {
+      "id": "06",
+      "text": "Cuidado: hay programas dañinos que te hacen copiar una dirección y pegar otra distinta."
+    },
+    {
+      "id": "07",
+      "text": "Un vistazo te puede ahorrar un disgusto. El detalle está en el video completo, Bitcoin por dentro."
+    }
+  ]
+}

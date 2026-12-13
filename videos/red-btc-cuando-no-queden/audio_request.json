@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Bitcoin tiene un máximo de veintiún millones. Entonces, ¿quién va a trabajar cuando no queden nuevos?"
+    },
+    {
+      "id": "02",
+      "text": "Hoy el minero cobra dos cosas: las monedas nuevas de cada bloque y lo que pagan los usuarios."
+    },
+    {
+      "id": "03",
+      "text": "Cada cuatro años, más o menos, el premio baja a la mitad. A la larga pesan solo las comisiones."
+    },
+    {
+      "id": "04",
+      "text": "¿Alcanzarán las comisiones para pagar la seguridad? Nadie lo sabe: es un debate abierto."
+    },
+    {
+      "id": "05",
+      "text": "Unos creen que habrá más uso y alcanzará. Otros creen que es el punto débil de todo el diseño."
+    },
+    {
+      "id": "06",
+      "text": "Es algo que se juega en décadas, pero conviene saberlo para entender sus límites."
+    },
+    {
+      "id": "07",
+      "text": "No todo está resuelto. El detalle está en el video completo, Bitcoin por dentro."
+    }
+  ]
+}

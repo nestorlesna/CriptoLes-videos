@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Tu billetera muestra un saldo. Pero en la cadena de Bitcoin ese número no está anotado."
+    },
+    {
+      "id": "02",
+      "text": "Un banco tiene tu fila y suma o resta. Bitcoin guarda pedazos sueltos, cada uno con su candado."
+    },
+    {
+      "id": "03",
+      "text": "Es como tener billetes: tus pedazos pueden ser distintos y la billetera suma el total."
+    },
+    {
+      "id": "04",
+      "text": "Si tenés un pedazo de cero coma cinco se gasta entero: cero coma tres va al destino y el resto vuelve como vuelto."
+    },
+    {
+      "id": "05",
+      "text": "La comisión es la diferencia entre lo que entra y lo que sale. La cobra el minero."
+    },
+    {
+      "id": "06",
+      "text": "Si juntás muchos pedacitos, el envío es más pesado y puede costarte más comisión."
+    },
+    {
+      "id": "07",
+      "text": "Ahora ya sabés qué suma tu billetera. El detalle está en el video completo, Bitcoin por dentro."
+    }
+  ]
+}

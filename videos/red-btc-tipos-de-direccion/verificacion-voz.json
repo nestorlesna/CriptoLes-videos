@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "c9b3b3570ffb1f7653667f4888eda4b21b2804da",
+  "esperado": "¿Viste que algunas direcciones de Bitcoin empiezan distinto? Ese comienzo dice algo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Viste que algunas direcciones de Bitcoin empiezan distinto, ese comienzo dice algo."
+ },
+ "02": {
+  "sha": "d86a4dc9e04ce0386f2598c5b562b7e730f50006",
+  "esperado": "Las que empiezan con uno son las clásicas. Con tres, permiten condiciones, como varias firmas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las que empiezan con 1 son las clásicas, con 3 permiten condiciones como varias firmas."
+ },
+ "03": {
+  "sha": "1efd02fd723ad5d106b2f6d1f0088366cf47bfbe",
+  "esperado": "Las direcciones nuevas pagan menos comisión. Las más recientes usan otro formato.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las direcciones nuevas pagan menos comisión. Las más recientes usan otro formato."
+ },
+ "04": {
+  "sha": "ef7b336d9fa63e0333f42ac85082a3aece77f754",
+  "esperado": "Todas conviven: se puede enviar de un formato a otro sin problema, si tu billetera lo admite.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Todas conviven, se puede enviar de un formato a otro sin problema, si tu billetera lo admite."
+ },
+ "05": {
+  "sha": "7f2666a8f2d46bdf3ec00b877e5797608bd357b2",
+  "esperado": "Antes de enviar, confirmá que sea de Bitcoin y compará el principio y el final de la dirección.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Antes de enviar, confirma que sea de Bitcoin y compara el principio y el final de la dirección."
+ },
+ "06": {
+  "sha": "2f2fd694f4ff55652206f5984252b5ebc3c5dcc4",
+  "esperado": "Cuidado: hay programas dañinos que te hacen copiar una dirección y pegar otra distinta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cuidado, hay programas dañinos que te hacen copiar una dirección y pegar otra distinta."
+ },
+ "07": {
+  "sha": "08b64047a1e1cadaeeadbf4c26ab81def66b4da3",
+  "esperado": "Un vistazo te puede ahorrar un disgusto. El detalle está en el video completo, Bitcoin por dentro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un vistazo te puede ahorrar un disgusto. El detalle está en el video completo, Bitcoin por dentro."
+ }
+}

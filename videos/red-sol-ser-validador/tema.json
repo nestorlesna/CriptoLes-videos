@@ -1,0 +1,169 @@
+{
+  "slug": "red-sol-ser-validador",
+  "titulo": "Lo que cuesta ser validador en Solana",
+  "nivel": "Redes",
+  "descripcion": "Mucha memoria, discos rápidos y mucha conexión: por qué Solana le exige tanto a cada validador y qué se pierde a cambio.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Solana. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Ser validador de Solana 🖥️ La máquina que pide la velocidad | Cripto desde cero",
+    "descripcion": "🖥️ LO QUE CUESTA SER VALIDADOR EN SOLANA\n\nPara ser validador de Solana no alcanza con una computadora común. Te muestro cuánto pide.\n\n📚 EN ESTE VIDEO\n1️⃣ La máquina\n2️⃣ Tanto trabajo\n3️⃣ Más o menos\n4️⃣ Hoy\n\n💡 LA IDEA CLAVE\nLa velocidad se paga con máquina: menos gente puede validar y eso concentra la red.\n\n📖 GLOSARIO\n• Validador: computadora que produce y vota bloques.\n• Concentración: cuando pocos juntan gran parte del poder.\n\n⚠️ OJO CON\nRápido no es lo mismo que repartido: mirá cuántos deciden.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Solana #Validadores #Hardware #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "validador de solana",
+      "requisitos de hardware",
+      "descentralización",
+      "solana",
+      "nodos",
+      "solana en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Ser",
+        "validador"
+      ],
+      "sub": "El precio de la velocidad",
+      "icono": "computadora",
+      "orbita": [
+        "computadora",
+        "red",
+        "moneda",
+        "balanza"
+      ],
+      "vo": "Para ser validador de Solana no alcanza con una computadora común. Te muestro cuánto pide."
+    },
+    {
+      "kind": "claves",
+      "badge": "LO QUE PIDE",
+      "head": [
+        "La",
+        "máquina"
+      ],
+      "items": [
+        {
+          "text": "**256 GB** de memoria",
+          "cue": "doscientos cincuenta y seis"
+        },
+        {
+          "text": "Discos rápidos",
+          "cue": "discos"
+        },
+        {
+          "text": "**2 gigabits** de conexión",
+          "cue": "dos gigabits"
+        }
+      ],
+      "vo": "Doscientos cincuenta y seis gigas de memoria, varios discos rápidos y al menos dos gigabits de conexión."
+    },
+    {
+      "kind": "concepto",
+      "badge": "POR QUÉ",
+      "head": [
+        "Tanto",
+        "trabajo"
+      ],
+      "icono": "cohete",
+      "etiquetas": [
+        {
+          "text": "Muchas operaciones",
+          "cue": "muchas"
+        },
+        {
+          "text": "Bloques seguidos",
+          "cue": "seguidos"
+        }
+      ],
+      "vo": "Pide tanto porque procesa muchas operaciones, con bloques muy seguidos. La velocidad se paga con máquina."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Más o",
+        "menos"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Un nodo en casa",
+            "cue": "casa"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Solana",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Centro de datos",
+            "cue": "centro de datos"
+          }
+        ]
+      },
+      "vo": "Un nodo de Bitcoin puede correr en casa. Un validador de Solana suele vivir en un centro de datos."
+    },
+    {
+      "kind": "claves",
+      "badge": "CUÁNTOS",
+      "head": [
+        "Hoy"
+      ],
+      "items": [
+        {
+          "text": "Unos **640** validadores",
+          "cue": "seiscientos cuarenta"
+        },
+        {
+          "text": "**18** juntan un tercio",
+          "cue": "dieciocho"
+        }
+      ],
+      "vo": "Hoy votan unos seiscientos cuarenta validadores, y dieciocho juntan más de un tercio de la participación."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "El",
+        "intercambio"
+      ],
+      "titulo": "Velocidad contra apertura",
+      "items": [
+        {
+          "text": "Menos gente valida",
+          "cue": "menos gente"
+        },
+        {
+          "text": "Más concentración",
+          "cue": "concentración"
+        }
+      ],
+      "consejo": "Rápido **no es** repartido.",
+      "vo": "El costo es que menos gente puede validar, y eso trae concentración. Rápido no es lo mismo que repartido."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Máquinas caras",
+        "Unos 640 validadores",
+        "Velocidad contra apertura"
+      ],
+      "proximo": "Solana por dentro: el modo técnico (video completo)",
+      "vo": "Todo tiene un precio. Mirá el video completo, Solana por dentro."
+    }
+  ]
+}

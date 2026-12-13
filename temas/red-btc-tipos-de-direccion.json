@@ -97,7 +97,7 @@
           }
         ]
       },
-      "vo": "Las que empiezan con b, c, uno, q, pagan menos comisión. Las de b, c, uno, p son las más recientes."
+      "vo": "Las direcciones nuevas pagan menos comisión. Las más recientes usan otro formato."
     },
     {
       "kind": "concepto",
@@ -152,7 +152,7 @@
       "items": [
         {
           "text": "Copiás una",
-          "cue": "copies"
+          "cue": "copiar"
         },
         {
           "text": "Pegás otra",
@@ -160,7 +160,7 @@
         }
       ],
       "consejo": "**Compará** antes de firmar.",
-      "vo": "Cuidado: hay programas dañinos que hacen que copies una dirección y pegues otra distinta."
+      "vo": "Cuidado: hay programas dañinos que te hacen copiar una dirección y pegar otra distinta."
     },
     {
       "kind": "cierre",

@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "9593fabe5ea594b79a956658e8761532be3a3648",
+  "esperado": "Leés un titular que dice que robaron Bitcoin y te asustás. Casi siempre robaron otra cosa. Veamos cuál.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Lees un titular que dice que robaron bitcoin y te asustas. Casi siempre robaron otra cosa, veamos cual."
+ },
+ "02": {
+  "sha": "e80705e48a38f73dd5e1805edd85fb92c4d6fb32",
+  "esperado": "Primer caso: atacan casas de cambio, que guardan monedas ajenas y por eso son un gran botín.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Primer caso, atacan casas de cambio que guardan monedas ajenas y por eso son un gran botín."
+ },
+ "03": {
+  "sha": "9193ad8e53ab8d893321f0794564ba9744242469",
+  "esperado": "Segundo: billeteras con mala seguridad, o teléfonos y computadoras infectados con programas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "segundo, billeteras con mala seguridad o teléfonos y computadoras infectados con programas."
+ },
+ "04": {
+  "sha": "3302fd898f965b6785531e7684617d1ed921813d",
+  "esperado": "Tercero, el más común: engañan a una persona hasta que ella misma entrega sus claves.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tercero, el más común, engañan a una persona hasta que ella misma entrega sus claves."
+ },
+ "05": {
+  "sha": "a1f4feb25f231cf6902a9616a55e2a02bff90678",
+  "esperado": "La base tuvo errores, como el de 2010, pero hoy no hay una forma práctica conocida de robar sin clave.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La base tuvo errores, como el de 2010, pero hoy no hay una forma práctica conocida de robar sin clave."
+ },
+ "06": {
+  "sha": "84dbfc175ec93accecd7b7b84aece5c51ee3e48a",
+  "esperado": "Si alguien te pide la frase semilla o te ofrece soporte por privado, es una trampa. Cortá ahí.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si alguien te pide la frase semilla o te ofrece soporte por privado, es una trampa, cortá ahí."
+ },
+ "07": {
+  "sha": "bde400a3b20691b25eed56546629ec2f9b9ba7a3",
+  "esperado": "Mirá qué se rompió antes de asustarte. La historia completa está en el video largo de Bitcoin, en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Mira que se rompió antes de asustarte. La historia completa está en el video largo de Bitcoin en el canal."
+ }
+}

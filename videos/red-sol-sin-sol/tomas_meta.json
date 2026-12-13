@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 7.267,
+    "score": 0.933,
+    "faltan": [],
+    "oido": "Tenés dólares digitales en Solana. Quieres mandarlos y no podés. El problema te falta Sol."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.595,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Toda operación paga una comisión y en Solana se paga siempre en Sol, aunque mandes otro token."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.211,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Además, cada token vive en una cuenta aparte que pide un depósito chico, también en Sol."
+  },
+  {
+    "id": "04",
+    "duration_s": 4.791,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como un auto lleno de valijas y sin nafta, lo que llevas vale pero el auto no arranca."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.593,
+    "score": 0.914,
+    "faltan": [],
+    "oido": "Deja siempre un poco de sol y si cerras una cuenta de toque en vacía, el depósito vuelve."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.998,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Ojo, a veces aparecen tokens que no pediste, no interactúes con ellos, pueden ser una estafa."
+  },
+  {
+    "id": "07",
+    "duration_s": 3.757,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "un detalle que evita sustos. Mirá el video completo de Solana en el canal."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Te dicen que esperes seis confirmaciones. ¿Por qué ese número y no una sola?"
+    },
+    {
+      "id": "02",
+      "text": "Tu envío entra en un bloque. Cada bloque que se apila encima es una confirmación más."
+    },
+    {
+      "id": "03",
+      "text": "Contra un atacante con el diez por ciento de la potencia, una confirmación deja veinte por ciento de riesgo y seis, casi nada."
+    },
+    {
+      "id": "04",
+      "text": "Es como cubrir algo con capas: cuantas más hay encima, más difícil es sacarlo de ahí."
+    },
+    {
+      "id": "05",
+      "text": "Sale un bloque cada diez minutos en promedio, así que seis llevan alrededor de una hora."
+    },
+    {
+      "id": "06",
+      "text": "Para montos chicos muchos esperan menos. Para montos grandes, la costumbre es esperar seis."
+    },
+    {
+      "id": "07",
+      "text": "La paciencia también es seguridad. El detalle está en el video completo, Bitcoin por dentro."
+    }
+  ]
+}

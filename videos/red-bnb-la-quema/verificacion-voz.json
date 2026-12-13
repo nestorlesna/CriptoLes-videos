@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "dbb6634746a017ca6848f137e40733ee71d2736b",
+  "esperado": "Cada tanto, BNB destruye monedas a propósito. No es un error: es parte del diseño.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cada tanto, BNB destruye monedas a propósito, no es un error, es parte del diseño."
+ },
+ "02": {
+  "sha": "cca54f6db91162bc8621c51e58a41541a06cdd63",
+  "esperado": "La idea: si la oferta baja y la demanda se mantiene, cada moneda escasea un poco más.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La idea, si la oferta baja y la demanda se mantiene, cada moneda escasea un poco más."
+ },
+ "03": {
+  "sha": "fec8447e82aafe38b17f4eaac2fde3cf070a725e",
+  "esperado": "Dos motores: uno quema parte de cada comisión. Otro quema cada trimestre. Van a una dirección sin salida.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Dos motores, uno quema parte de cada comisión, otro quema cada trimestre, van a una dirección sin salida."
+ },
+ "04": {
+  "sha": "a8bed2a2398a24594f140047f0a447d46c2b2a6b",
+  "esperado": "Arrancó con doscientos millones. En octubre de 2026 quedaban ciento treinta y uno y medio. La meta es cien millones.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Arrancó con 200 millones. En octubre de 2026 quedaban 131 y medio. La meta es 100 millones."
+ },
+ "05": {
+  "sha": "7349cc66ec1e3f5fd24659d05f24e03e11d4d7c9",
+  "esperado": "Ojo: menos oferta no significa que el precio suba. El precio depende de muchísimas cosas. Nunca decidas por una quema.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ojo, menos oferta no significa que el precio suba. El precio depende de muchísimas cosas. Nunca decidas por una quema."
+ },
+ "06": {
+  "sha": "c9c20ddced4901ee433f848d1544855e9868c844",
+  "esperado": "Una quema es destruir monedas para siempre. Oferta es cuántas monedas existen.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una quema es destruir monedas para siempre, oferta es cuántas monedas existen."
+ },
+ "07": {
+  "sha": "5bfe80a7ffbf024d4c067640f6123c60f4bc9d99",
+  "esperado": "La quema reduce la oferta, no garantiza el precio. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La quema reduce la oferta, no garantiza el precio. Mira el video completo en el canal."
+ }
+}

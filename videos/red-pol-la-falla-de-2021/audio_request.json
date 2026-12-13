@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En diciembre de dos mil veintiuno apareció una falla grave en Polygon. Se arregló rápido, pero no tan rápido como hacía falta."
+    },
+    {
+      "id": "02",
+      "text": "La falla estaba en un contrato central de la red: alguien podía sacar monedas sin tener derecho."
+    },
+    {
+      "id": "03",
+      "text": "Investigadores avisaron la falla y hubo un arreglo de urgencia. Pero antes, alguien hizo un robo."
+    },
+    {
+      "id": "04",
+      "text": "Se perdieron unos ochocientos mil MATIC. La red siguió funcionando y el contrato quedó corregido."
+    },
+    {
+      "id": "05",
+      "text": "Poder actualizar rápido salvó la red. Pero también muestra que pocos pueden cambiar el código."
+    },
+    {
+      "id": "06",
+      "text": "La misma rapidez sirve para bien y para mal. Preguntá siempre quién decide los cambios y con cuánto aviso."
+    },
+    {
+      "id": "07",
+      "text": "Cada red tiene su punto débil. Mirá el video completo de Polygon en el canal."
+    }
+  ]
+}

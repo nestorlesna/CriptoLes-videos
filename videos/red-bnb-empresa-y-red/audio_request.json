@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "¿Qué le pasa a una blocchéin cuando la empresa que la impulsó tiene problemas con la justicia?"
+    },
+    {
+      "id": "02",
+      "text": "En dos mil veintitrés, Báinans firmó un acuerdo en Estados Unidos. En dos mil veinticuatro, su fundador recibió una condena. En dos mil veinticinco, un indulto."
+    },
+    {
+      "id": "03",
+      "text": "El acuerdo fue por cuatro mil trescientos millones de dólares, por fallas en los controles contra el lavado."
+    },
+    {
+      "id": "04",
+      "text": "La empresa pagó y cambió de director. La red siguió funcionando, porque técnicamente es otra cosa."
+    },
+    {
+      "id": "05",
+      "text": "Pero los lazos son fuertes: muchos usuarios llegan por la empresa, y la reputación de una toca a la otra."
+    },
+    {
+      "id": "06",
+      "text": "Antes de usar una red, mirá quién la impulsa y preguntate qué pasaría si esa empresa cae."
+    },
+    {
+      "id": "07",
+      "text": "Red y empresa no son lo mismo, pero se tocan. Mirá el video completo en el canal."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "5db331646bac23d5ebd032d01e9d2a94df99c699",
+  "esperado": "Antes de los rollups hubo otra idea para escalar Ethereum. Se llamó Plasma y casi nadie la recuerda.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Antes de los rollups hubo otra idea para escalar Ethereum, se llamó Plasma y casi nadie la recuerda."
+ },
+ "02": {
+  "sha": "4865e49b758f2316a3c069260a0cfbf61533a2b4",
+  "esperado": "En agosto de 2017 se propuso: cadenas hijas que operan aparte y mandan resúmenes a Ethereum.",
+  "score": 0.973,
+  "faltan": [],
+  "oido": "En agosto de 2017 se propuso, cadenas y hijas que operan aparte y mandan resumenes a Ethereum."
+ },
+ "03": {
+  "sha": "49b6fb6d83d1a61147d592750431f22e68cfb195",
+  "esperado": "El problema: los datos quedaban afuera. Si el operador los escondía, salir con tus fondos era muy difícil.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El problema, los datos quedaban afuera. Si el operador los escondía, salir con tus fondos era muy difícil."
+ },
+ "04": {
+  "sha": "03abc9c87d2135a8f4399ffd42e212d2cb8d423d",
+  "esperado": "Plasma subía solo el resumen. El rollup publica también los datos, y así cualquiera puede reconstruir todo.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "Plasma subía solo el resumen, el rola pública también los datos, y así cualquiera puede reconstruir todo."
+ },
+ "05": {
+  "sha": "c882c728165c7e5f99800c2fe72585a215af96ac",
+  "esperado": "Es como tener el ticket con el total pero sin el detalle: si hay un error, no podés demostrar qué te cobraron.",
+  "score": 0.955,
+  "faltan": [],
+  "oido": "Es como tener el ticket con el total pero sin el detalle, si hay un error no puedes demostrar que te cobraron."
+ },
+ "06": {
+  "sha": "fa1d90acf76c6e86d91a2bee591377ea06247037",
+  "esperado": "La lección: sin datos a la vista no hay control. De ahí nacieron los rollups que se usan hoy.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La lección, sin datos a la vista, no hay control. De ahí nacieron los rollups que se usan hoy."
+ },
+ "07": {
+  "sha": "c51f9ffa4e9fb94faf27b865dd41a8a1aa1ed1ec",
+  "esperado": "Las ideas también se equivocan. Mirá el video completo de las capas 2 en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las ideas también se equivocan. Mirá el video completo de las capas 2 en el canal."
+ }
+}

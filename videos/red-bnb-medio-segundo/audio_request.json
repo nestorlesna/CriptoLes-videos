@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil veinticinco, be ene be Chein pasó de un bloque cada tres segundos a uno cada menos de un segundo."
+    },
+    {
+      "id": "02",
+      "text": "Arrancó en tres segundos. En abril bajó a uno y medio. Y en junio, a tres cuartos de segundo."
+    },
+    {
+      "id": "03",
+      "text": "Y la finalidad, el momento en que una operación ya no se deshace, quedó en unos dos segundos."
+    },
+    {
+      "id": "04",
+      "text": "Se puede porque los bloques los producen veintiún validadores bien conectados que se coordinan rápido."
+    },
+    {
+      "id": "05",
+      "text": "Gana una respuesta más rápida para las aplicaciones. Exige más máquinas y más conexión a quien valida."
+    },
+    {
+      "id": "06",
+      "text": "La otra cara: deciden pocos y es difícil sumarse. Rapidez y apertura tiran para lados distintos."
+    },
+    {
+      "id": "07",
+      "text": "Una red pensada para la comodidad. Mirá el video completo en el canal."
+    }
+  ]
+}

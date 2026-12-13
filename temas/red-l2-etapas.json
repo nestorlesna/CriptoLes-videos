@@ -83,7 +83,7 @@
           "cue": "aviso"
         }
       ],
-      "vo": "La pregunta clave es quién puede cambiar las reglas y con cuánto aviso, para que puedas salir antes."
+      "vo": "La pregunta clave es quién puede cambiar las reglas y con cuánto aviso, para salir antes."
     },
     {
       "kind": "claves",
@@ -146,7 +146,7 @@
         }
       ],
       "consejo": "Más etapa = **menos confianza en personas**.",
-      "vo": "Antes de usar una capa 2, mirá su etapa en la escala pública. Igual, ninguna etapa es una garantía."
+      "vo": "Antes de usar una red de segunda capa, fijate en su etapa en la escala pública. Igual, ninguna etapa es una garantía."
     },
     {
       "kind": "cierre",

@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "c3ffcbaf448ceb90fed5e4a2381c5cb117485e62",
+  "esperado": "Ethereum ya no tiene mineros: la cuidan cientos de miles de validadores. ¿Qué hace falta para ser validador?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ethereum ya no tiene mineros, la cuidan cientos de miles de validadores. ¿Qué hace falta para ser validador?"
+ },
+ "02": {
+  "sha": "023f83d3ee04517350b4b7ff46b2cc6e36a5c25f",
+  "esperado": "Hay que depositar treinta y dos ether. Quedan en garantía mientras validás.",
+  "score": 0.917,
+  "faltan": [],
+  "oido": "hay que depositar 32 citares. Quedan en garantía mientras validas."
+ },
+ "03": {
+  "sha": "8de0650f18343ba502667ec60a25290621fa392b",
+  "esperado": "Corre un programa todo el día: a veces propone un bloque y casi siempre vota los bloques de los demás.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "corre un programa todo el día. A veces propone un bloque y casi siempre vota los bloques de los demás."
+ },
+ "04": {
+  "sha": "0b661b74b92fab571ff2e1dd801ab69b2bc6071d",
+  "esperado": "Si cumple, cobra recompensas. Si hace trampa, como firmar dos bloques distintos, pierde parte de su garantía.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si cumple, cobra recompensas, si hace trampa, como firmar dos bloques distintos, pierde parte de su garantía."
+ },
+ "05": {
+  "sha": "0de132cc1d7df891c37abcfff597be53800b7354",
+  "esperado": "Quien no tiene treinta y dos ether usa servicios que juntan depósitos. El riesgo: mucho poder en pocos.",
+  "score": 0.944,
+  "faltan": [],
+  "oido": "Quien no tiene 32 siters usa servicios que juntan depósitos. El riesgo mucho poder en pocos."
+ },
+ "06": {
+  "sha": "f4765de88c9afa9f19bc85fc8ef0250565f31d8a",
+  "esperado": "Delegar no es plata quieta: hay riesgo técnico y dependés del servicio. Preguntá quién tiene las claves.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Delegar no es plata quieta, hay riesgo técnico y dependes del servicio. Pregunta quién tiene las claves."
+ },
+ "07": {
+  "sha": "0073ca1262bf7037769f7010f6243b83afebf8e0",
+  "esperado": "La seguridad se paga con garantía. El detalle está en el video completo, Ethereum por dentro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La seguridad se paga con garantía. El detalle está en el video completo, Ethereum por dentro."
+ }
+}

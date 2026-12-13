@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "1881d223ec7572971bc0013e798b3d1cdc6be1c7",
+  "esperado": "Tenés dólares digitales en Solana, querés mandarlos y no podés. El problema: te falta SOL.",
+  "score": 0.933,
+  "faltan": [],
+  "oido": "Tenés dólares digitales en Solana. Quieres mandarlos y no podés. El problema te falta Sol."
+ },
+ "02": {
+  "sha": "df47669effd481b3c74b695a558e8ed6fc28768c",
+  "esperado": "Toda operación paga una comisión, y en Solana se paga siempre en SOL, aunque mandes otro token.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Toda operación paga una comisión y en Solana se paga siempre en Sol, aunque mandes otro token."
+ },
+ "03": {
+  "sha": "e0ac53c043bf441ceeaa4db2fa73d65dd0c147ae",
+  "esperado": "Además, cada token vive en una cuenta aparte que pide un depósito chico, también en SOL.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Además, cada token vive en una cuenta aparte que pide un depósito chico, también en Sol."
+ },
+ "04": {
+  "sha": "8cf41f6d85bb45c5801c992d434327299a84f528",
+  "esperado": "Es como un auto lleno de valijas y sin nafta: lo que llevás vale, pero el auto no arranca.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un auto lleno de valijas y sin nafta, lo que llevas vale pero el auto no arranca."
+ },
+ "05": {
+  "sha": "0273d11a6198a04c92ace0e607ec72c4fc1028d7",
+  "esperado": "Dejá siempre un poco de SOL. Y si cerrás una cuenta de token vacía, el depósito vuelve.",
+  "score": 0.914,
+  "faltan": [],
+  "oido": "Deja siempre un poco de sol y si cerras una cuenta de toque en vacía, el depósito vuelve."
+ },
+ "06": {
+  "sha": "dee19161910dd8e54dddbdab255edd419227f56a",
+  "esperado": "Ojo: a veces aparecen tokens que no pediste. No interactúes con ellos: pueden ser una estafa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ojo, a veces aparecen tokens que no pediste, no interactúes con ellos, pueden ser una estafa."
+ },
+ "07": {
+  "sha": "76e1a0a5c6b322eb2b2d7c93b85cd112726ddb33",
+  "esperado": "Un detalle que evita sustos. Mirá el video completo de Solana en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "un detalle que evita sustos. Mirá el video completo de Solana en el canal."
+ }
+}

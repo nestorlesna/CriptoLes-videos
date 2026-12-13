@@ -1,0 +1,173 @@
+{
+  "slug": "red-pol-checkpoints",
+  "titulo": "La foto que Polygon deja en Ethereum",
+  "nivel": "Redes",
+  "descripcion": "Cada tanto, Polygon publica en Ethereum un resumen firmado de lo que pasó. Qué protege esa foto y qué no.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polygon. Tanda 2 (2026-12-06). Voz a vigilar: checkpoint.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Checkpoints 📸 La foto que Polygon deja en Ethereum | Cripto desde cero",
+    "descripcion": "📸 LA FOTO QUE POLYGON DEJA EN ETHEREUM\n\nPolygon tiene su propia red, pero cada tanto deja una foto de lo que pasó en Ethereum. Se llama checkpoint.\n\n📚 EN ESTE VIDEO\n1️⃣ Un checkpoint\n2️⃣ Cómo funciona\n3️⃣ Qué protege\n4️⃣ Como un escribano\n\n💡 LA IDEA CLAVE\nUn resumen firmado deja registro, pero no hace que Ethereum revise cada operación.\n\n📖 GLOSARIO\n• Checkpoint: resumen de muchos bloques anotado en otra red.\n• Cadena lateral: red con seguridad propia, conectada a otra.\n\n⚠️ OJO CON\nUna foto no es una auditoría: la seguridad depende de los validadores de Polygon.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polygon #Ethereum #Checkpoints #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "checkpoints polygon",
+      "cadena lateral",
+      "polygon pos",
+      "validadores",
+      "ethereum",
+      "polygon en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una foto",
+        "en Ethereum"
+      ],
+      "sub": "Los checkpoints",
+      "icono": "libro",
+      "orbita": [
+        "cadena",
+        "bloque",
+        "check",
+        "reloj"
+      ],
+      "vo": "Polygon tiene su propia red, pero cada tanto deja una foto de lo que pasó en Ethereum. Se llama checkpoint."
+    },
+    {
+      "kind": "concepto",
+      "badge": "QUÉ ES",
+      "head": [
+        "Un",
+        "checkpoint"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Resumen de bloques",
+          "cue": "resumen"
+        },
+        {
+          "text": "Firmado",
+          "cue": "firmado"
+        }
+      ],
+      "vo": "Un checkpoint es un resumen de muchos bloques, firmado por los validadores de Polygon y anotado en Ethereum."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "bloques",
+          "label": "Bloques en Polygon",
+          "cue": "bloques"
+        },
+        {
+          "icono": "grupo",
+          "label": "Firman",
+          "cue": "firman"
+        },
+        {
+          "icono": "cadena",
+          "label": "Se anota",
+          "cue": "anota"
+        }
+      ],
+      "vo": "Se producen bloques en Polygon, los validadores firman el resumen y se anota en Ethereum."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Qué",
+        "protege"
+      ],
+      "a": {
+        "titulo": "Sí",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Deja registro",
+            "cue": "registro"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "No",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "No revisa todo",
+            "cue": "cada operación"
+          }
+        ]
+      },
+      "vo": "Deja un registro difícil de borrar. Pero Ethereum no revisa cada operación: confía en esas firmas."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "escribano"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Un escribano"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "libro",
+        "label": "Firma un resumen",
+        "cue": "resumen"
+      },
+      "nota": "Certifica, **no audita**.",
+      "vo": "Es como un escribano que certifica un resumen: da fe de que existe, pero no revisa cada cuenta."
+    },
+    {
+      "kind": "concepto",
+      "badge": "POR ESO",
+      "head": [
+        "Cadena",
+        "lateral"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Seguridad propia",
+          "cue": "propia"
+        },
+        {
+          "text": "No la hereda",
+          "cue": "hereda"
+        }
+      ],
+      "vo": "Por eso se la considera cadena lateral: tiene seguridad propia y no hereda la de Ethereum."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Un resumen firmado",
+        "Anotado en Ethereum",
+        "Seguridad propia"
+      ],
+      "proximo": "Polygon: de MATIC a POL (video completo)",
+      "vo": "Una foto no es una auditoría. Mirá el video completo de Polygon en el canal."
+    }
+  ]
+}

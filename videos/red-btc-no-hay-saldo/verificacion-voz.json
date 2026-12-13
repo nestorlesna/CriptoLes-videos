@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "4baa2a9f5c4b9b04044d5d47a599bad9e60ddecf",
+  "esperado": "Tu billetera muestra un saldo. Pero en la cadena de Bitcoin ese número no está anotado.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tu billetera muestra un saldo, pero en la cadena de Bitcoin ese número no está anotado."
+ },
+ "02": {
+  "sha": "4d71f7dfd6866df8e96307d2c5df1ac5574d0517",
+  "esperado": "Un banco tiene tu fila y suma o resta. Bitcoin guarda pedazos sueltos, cada uno con su candado.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un banco tiene tu fila y suma o resta. Bitcoin guarda pedazos sueltos, cada uno con su candado."
+ },
+ "03": {
+  "sha": "93ffa160708b99a5605a1b3312700a06baa47433",
+  "esperado": "Es como tener billetes: tus pedazos pueden ser distintos y la billetera suma el total.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como tener billetes, tus pedazos pueden ser distintos y la billetera suma el total."
+ },
+ "04": {
+  "sha": "41960276afdd029ae07ed4b2140978c3330daf78",
+  "esperado": "Si tenés un pedazo de 0,5 se gasta entero: 0,3 va al destino y el resto vuelve como vuelto.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si tenés un pedazo de 0,5 se gasta entero, 0,3 va al destino y el resto vuelve como vuelto."
+ },
+ "05": {
+  "sha": "69d8dc3ac0cb0eedb56924a6b26c3fa2cbae491e",
+  "esperado": "La comisión es la diferencia entre lo que entra y lo que sale. La cobra el minero.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La comisión es la diferencia entre lo que entra y lo que sale, la cobra el minero."
+ },
+ "06": {
+  "sha": "0432b35e459bfc1bb527a6e4b83892dd09acfe88",
+  "esperado": "Si juntás muchos pedacitos, el envío es más pesado y puede costarte más comisión.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si juntas muchos pedacitos, el envío es más pesado y puede costarte más comisión."
+ },
+ "07": {
+  "sha": "d1ef12f09d395f33642dce9d5f6f43e5aebbccc3",
+  "esperado": "Ahora ya sabés qué suma tu billetera. El detalle está en el video completo, Bitcoin por dentro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ahora ya sabes que suma tu billetera, el detalle está en el video completo, Bitcoin por dentro."
+ }
+}

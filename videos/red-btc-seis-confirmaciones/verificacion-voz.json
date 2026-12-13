@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "7108e1828eff4827f79d59fd348aa64e835eed34",
+  "esperado": "Te dicen que esperes seis confirmaciones. ¿Por qué ese número y no una sola?",
+  "score": 0.889,
+  "faltan": [],
+  "oido": "te dicen que esperes seis confirmaciones, porque ese número y no una sola."
+ },
+ "02": {
+  "sha": "e4303ba599bb973880e0a7f1e597631959d578f0",
+  "esperado": "Tu envío entra en un bloque. Cada bloque que se apila encima es una confirmación más.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tu envío entra en un bloque. Cada bloque que se apila encima es una confirmación más."
+ },
+ "03": {
+  "sha": "07cab7a64de57638049ab0d95b4ff0377f88cbee",
+  "esperado": "Contra un atacante con el 10 % de la potencia, una confirmación deja 20 % de riesgo y seis, casi nada.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "contra un atacante con el 10% de la potencia, una confirmación deja 20% de riesgo y 6, casi nada."
+ },
+ "04": {
+  "sha": "98d6782b3344eb3e9f9e76c16876b4f65bf37e87",
+  "esperado": "Es como cubrir algo con capas: cuantas más hay encima, más difícil es sacarlo de ahí.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como cubrir algo con capas. Cuantas más hay encima, más difícil es sacarlo de ahí."
+ },
+ "05": {
+  "sha": "efdbba49c5cfab809234d1c31069c0b9d10e62dd",
+  "esperado": "Sale un bloque cada diez minutos en promedio, así que seis llevan alrededor de una hora.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Sale un bloque cada diez minutos en promedio, así que seis llevan alrededor de una hora."
+ },
+ "06": {
+  "sha": "296b12c457b2bd26067d56f64a0cfeb393765b31",
+  "esperado": "Para montos chicos muchos esperan menos. Para montos grandes, la costumbre es esperar seis.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Para montos chicos muchos esperan menos, para montos grandes la costumbre es esperar 6."
+ },
+ "07": {
+  "sha": "29ae9af2e780c85b6fbffb166cc76aaf19132bdf",
+  "esperado": "La paciencia también es seguridad. El detalle está en el video completo, Bitcoin por dentro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La paciencia también es seguridad, el detalle está en el video completo Bitcoin por dentro."
+ }
+}

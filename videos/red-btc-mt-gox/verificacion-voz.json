@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "3c7accd48a49dd600b2f204b2cc4f3295d27de38",
+  "esperado": "En 2014 la casa de cambio más grande quebró y se perdieron unos 850.000 bitcoins de sus clientes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2014, la casa de cambio más grande quebró y se perdieron unos 850.000 bitcoins de sus clientes."
+ },
+ "02": {
+  "sha": "1aa91d96ba02de60ac8fc184b28d4b8fb11f1981",
+  "esperado": "Mt. Gox era una casa de cambio: ahí la gente compraba, vendía y muchas veces dejaba sus monedas.",
+  "score": 0.914,
+  "faltan": [],
+  "oido": "Teigoks era una casa de cambio, ahí la gente compraba, vendía y muchas veces dejaba sus monedas."
+ },
+ "03": {
+  "sha": "92f355d573f57036f3f7664c0500f936ad302bfa",
+  "esperado": "El cliente depositaba, la empresa guardaba las claves y, cuando quebró, se quedó sin acceso.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El cliente depositaba, la empresa guardaba las claves y cuando quebró se quedó sin acceso."
+ },
+ "04": {
+  "sha": "26282d9c64e019337c5a63cab74b8ca65548e2ca",
+  "esperado": "Bitcoin siguió andando como siempre. La que perdió las monedas fue la empresa que las guardaba.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Bitcoin siguió andando como siempre, la que perdió las monedas fue la empresa que las guardaba."
+ },
+ "05": {
+  "sha": "8ea182628302c0f49f88f3f5674bffa20e551c62",
+  "esperado": "La pregunta es quién tiene las claves. Si las guardás vos, tenés el control y también toda la responsabilidad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La pregunta es quién tiene las claves. Si las guardas vos, tenés el control y también toda la responsabilidad."
+ },
+ "06": {
+  "sha": "b716c46093b081821fa084067bba0ae4e4aeddca",
+  "esperado": "Señales de alarma: prometen un rendimiento fijo o empiezan a frenar los retiros de sus clientes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Señales de alarma. Prometen un rendimiento fijo o empiezan a frenar los retiros de sus clientes."
+ },
+ "07": {
+  "sha": "40e19c098c93b0ad97f910e9cb7af37463ab65e5",
+  "esperado": "El precio puede bajar, pero Bitcoin sigue. La historia completa está en el video largo de Bitcoin, en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El precio puede bajar, pero Bitcoin sigue. La historia completa está en el video largo de Bitcoin en el canal."
+ }
+}

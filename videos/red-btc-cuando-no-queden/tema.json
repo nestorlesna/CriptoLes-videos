@@ -1,0 +1,182 @@
+{
+  "slug": "red-btc-cuando-no-queden",
+  "titulo": "¿Y cuando no queden bitcoins por crear?",
+  "nivel": "Redes",
+  "descripcion": "Hoy el minero cobra monedas nuevas y comisiones. Qué pasa cuando queden solo las comisiones: debate abierto.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: halving.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Y cuando no queden más bitcoins? ⛏️ El gran debate | Cripto desde cero",
+    "descripcion": "⛏️ ¿Y CUANDO NO QUEDEN BITCOINS POR CREAR?\n\nLos bitcoins nuevos se van a terminar. Los mineros igual tienen que cobrar.\n\n📚 EN ESTE VIDEO\n1️⃣ Cómo cobra un minero\n2️⃣ El premio que baja\n3️⃣ Solo comisiones\n4️⃣ Dos opiniones\n\n💡 LA IDEA CLAVE\nLo que cobran los mineros es lo que paga la seguridad.\n\n📖 GLOSARIO\n• Minero: quien arma bloques gastando cómputo.\n• Halving: el premio de monedas nuevas se reduce a la mitad.\n\n⚠️ OJO CON\nQuien te asegure cómo va a terminar este debate, está adivinando.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #Mineria #Halving #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cuando se acaben los bitcoins",
+      "comisiones de mineros",
+      "halving",
+      "minería de bitcoin",
+      "seguridad de bitcoin",
+      "21 millones",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Y cuando",
+        "se acaben?"
+      ],
+      "sub": "Los 21 millones",
+      "icono": "pregunta",
+      "orbita": [
+        "bitcoin",
+        "computadora",
+        "moneda",
+        "reloj"
+      ],
+      "vo": "Bitcoin tiene un máximo de 21 millones. Entonces, ¿quién va a trabajar cuando no queden nuevos?"
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "El minero",
+        "cobra dos"
+      ],
+      "a": {
+        "titulo": "Premio",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Monedas nuevas",
+            "cue": "nuevas"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Comisiones",
+        "icono": "billete",
+        "items": [
+          {
+            "text": "Las pagan usuarios",
+            "cue": "usuarios"
+          }
+        ]
+      },
+      "vo": "Hoy el minero cobra dos cosas: las monedas nuevas de cada bloque y lo que pagan los usuarios."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El premio",
+        "se achica"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "Cada cuatro años",
+          "cue": "cuatro"
+        },
+        {
+          "icono": "grafico",
+          "label": "Se reduce a la mitad",
+          "cue": "mitad"
+        },
+        {
+          "icono": "billete",
+          "label": "Quedan comisiones",
+          "cue": "comisiones"
+        }
+      ],
+      "vo": "Cada cuatro años, más o menos, el premio baja a la mitad. A la larga pesan solo las comisiones."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA PREGUNTA",
+      "head": [
+        "¿Van a",
+        "alcanzar?"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Pagan la seguridad",
+          "cue": "seguridad"
+        },
+        {
+          "text": "Nadie lo sabe",
+          "cue": "Nadie"
+        }
+      ],
+      "vo": "¿Alcanzarán las comisiones para pagar la seguridad? Nadie lo sabe: es un debate abierto."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "opiniones"
+      ],
+      "a": {
+        "titulo": "Optimistas",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Habrá más uso",
+            "cue": "uso"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Críticos",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Es el punto débil",
+            "cue": "débil"
+          }
+        ]
+      },
+      "vo": "Unos creen que habrá más uso y alcanzará. Otros creen que es el punto débil de todo el diseño."
+    },
+    {
+      "kind": "concepto",
+      "badge": "PARA QUIÉN",
+      "head": [
+        "Falta mucho,",
+        "pero importa"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Se juega en décadas",
+          "cue": "décadas"
+        },
+        {
+          "text": "Conviene saberlo",
+          "cue": "saberlo"
+        }
+      ],
+      "vo": "Es algo que se juega en décadas, pero conviene saberlo para entender sus límites."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Hoy cobran dos cosas",
+        "El premio baja",
+        "Final abierto"
+      ],
+      "proximo": "Bitcoin por dentro: el modo técnico (video completo)",
+      "vo": "No todo está resuelto. El detalle está en el video completo, Bitcoin por dentro."
+    }
+  ]
+}

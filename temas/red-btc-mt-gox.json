@@ -132,7 +132,7 @@
           "cue": "responsabilidad"
         }
       ],
-      "vo": "La pregunta es quién tiene las claves. Guardarlas vos da control, y también toda la responsabilidad."
+      "vo": "La pregunta es quién tiene las claves. Si las guardás vos, tenés el control y también toda la responsabilidad."
     },
     {
       "kind": "alerta",
@@ -166,7 +166,7 @@
         "Bitcoin siguió"
       ],
       "proximo": "Bitcoin: la historia completa y cómo funciona (video completo)",
-      "vo": "No toda caída es de Bitcoin. La historia completa está en el video largo de Bitcoin, en el canal."
+      "vo": "El precio puede bajar, pero Bitcoin sigue. La historia completa está en el video largo de Bitcoin, en el canal."
     }
   ]
 }

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.228,
+    "score": 0.978,
+    "faltan": [],
+    "oido": "En marzo de 2024 a las comisiones de las capas, dos cayeron de golpe. La causa tiene un nombre raro, Blobs."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.559,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Las capas dos tienen que publicar sus datos en Ethereum y ese espacio era caro porque competía con todo."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.67,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La solución fue un espacio separado dentro de cada bloque, con su propio precio, los blobs."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.159,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El espacio normal se guarda para siempre, el Blob se borra después de unas semanas, y por eso es barato."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.602,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como un pizarrón, en vez de un libro, alcanza con que esté a la vista el tiempo justo para controlar."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.277,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Resultado, comisiones mucho más bajas y más uso de las capas 2. Barato, mientras no se llene."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.636,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Así se abarataron las capas 2, mira el video completo de las capas 2 en el canal."
+  }
+]

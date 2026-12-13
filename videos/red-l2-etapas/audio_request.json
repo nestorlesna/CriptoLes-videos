@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "No todas las capas dos son igual de seguras. Hay una escala pública que las clasifica en etapas."
+    },
+    {
+      "id": "02",
+      "text": "En la etapa cero manda el equipo. En la etapa uno hay frenos y controles. En la etapa dos manda el código."
+    },
+    {
+      "id": "03",
+      "text": "La pregunta clave es quién puede cambiar las reglas y con cuánto aviso, para salir antes."
+    },
+    {
+      "id": "04",
+      "text": "A fines de dos mil veintiséis, ninguna de las grandes estaba en etapa dos. Varias estaban en etapa uno y otras, en etapa cero."
+    },
+    {
+      "id": "05",
+      "text": "Es como un edificio: no alcanza con una buena puerta. Importa quién tiene la llave maestra."
+    },
+    {
+      "id": "06",
+      "text": "Antes de usar una red de segunda capa, fijate en su etapa en la escala pública. Igual, ninguna etapa es una garantía."
+    },
+    {
+      "id": "07",
+      "text": "Las capas dos maduran de a poco. Mirá el video completo de las capas dos en el canal."
+    }
+  ]
+}

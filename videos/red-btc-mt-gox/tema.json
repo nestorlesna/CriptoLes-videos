@@ -1,0 +1,172 @@
+{
+  "slug": "red-btc-mt-gox",
+  "titulo": "La quiebra de la casa de cambio más grande",
+  "nivel": "Redes",
+  "descripcion": "En 2014 Mt. Gox perdió unos 850.000 bitcoins de sus clientes. No falló Bitcoin: falló quien los guardaba.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: Mt. Gox.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Mt. Gox 💥 Cuando se perdieron 850.000 bitcoins | Cripto desde cero",
+    "descripcion": "💥 LA QUIEBRA DE LA CASA DE CAMBIO MÁS GRANDE\n\nEn 2014 miles de personas descubrieron que sus monedas no estaban donde creían.\n\n📚 EN ESTE VIDEO\n1️⃣ Qué era Mt. Gox\n2️⃣ La quiebra\n3️⃣ Falló la empresa, no Bitcoin\n4️⃣ Quién tiene las claves\n\n💡 LA IDEA CLAVE\nSi otro guarda tus claves, dependés de que ese otro no falle.\n\n📖 GLOSARIO\n• Casa de cambio: empresa donde se compran y venden criptomonedas.\n• Custodia: quién guarda las claves.\n\n⚠️ OJO CON\nNadie puede garantizarte que una empresa no va a quebrar. Preguntate quién tiene las claves.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #MtGox #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "mt gox",
+      "quiebra de mt gox",
+      "exchange",
+      "custodia de claves",
+      "historia de bitcoin",
+      "seguridad cripto",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Se perdieron",
+        "850.000"
+      ],
+      "sub": "Bitcoins, año 2014",
+      "icono": "alerta",
+      "orbita": [
+        "bitcoin",
+        "edificio",
+        "candado",
+        "billetera"
+      ],
+      "vo": "En 2014 la casa de cambio más grande quebró y se perdieron unos 850.000 bitcoins de sus clientes."
+    },
+    {
+      "kind": "concepto",
+      "badge": "QUÉ ERA",
+      "head": [
+        "Mt. Gox"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "Casa de cambio",
+          "cue": "cambio"
+        },
+        {
+          "text": "Guardaba las monedas",
+          "cue": "dejaba"
+        }
+      ],
+      "vo": "Mt. Gox era una casa de cambio: ahí la gente compraba, vendía y muchas veces dejaba sus monedas."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "quedaron"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "El cliente deposita",
+          "cue": "depositaba"
+        },
+        {
+          "icono": "edificio",
+          "label": "La empresa guarda",
+          "cue": "guardaba"
+        },
+        {
+          "icono": "cruz",
+          "label": "La empresa quiebra",
+          "cue": "quebró"
+        }
+      ],
+      "vo": "El cliente depositaba, la empresa guardaba las claves y, cuando quebró, se quedó sin acceso."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "¿Qué falló?"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Siguió andando",
+            "cue": "andando"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "La empresa",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Perdió las monedas",
+            "cue": "perdió"
+          }
+        ]
+      },
+      "vo": "Bitcoin siguió andando como siempre. La que perdió las monedas fue la empresa que las guardaba."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA LECCIÓN",
+      "head": [
+        "¿Quién tiene",
+        "la llave?"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Tus claves",
+          "cue": "claves"
+        },
+        {
+          "text": "Tu responsabilidad",
+          "cue": "responsabilidad"
+        }
+      ],
+      "vo": "La pregunta es quién tiene las claves. Si las guardás vos, tenés el control y también toda la responsabilidad."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo al",
+        "elegir"
+      ],
+      "titulo": "Dejar todo en un solo lugar",
+      "items": [
+        {
+          "text": "Rendimientos prometidos",
+          "cue": "rendimiento"
+        },
+        {
+          "text": "Retiros frenados",
+          "cue": "retiros"
+        }
+      ],
+      "consejo": "Retiros frenados = **señal de alarma**.",
+      "vo": "Señales de alarma: prometen un rendimiento fijo o empiezan a frenar los retiros de sus clientes."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Falló una empresa",
+        "Las claves mandan",
+        "Bitcoin siguió"
+      ],
+      "proximo": "Bitcoin: la historia completa y cómo funciona (video completo)",
+      "vo": "El precio puede bajar, pero Bitcoin sigue. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

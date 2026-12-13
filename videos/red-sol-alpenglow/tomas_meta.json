@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.39,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En octubre de 2026, Solana cambió su forma de ponerse de acuerdo, sin apagar la red."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.365,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Finalidad es el momento en que un pago ya no se puede deshacer. Es lo que espera un comercio para entregar."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.968,
+    "score": 0.933,
+    "faltan": [],
+    "oido": "antes la finalidad tardaba unos 12 segundos. Con Alpengló el objetivo es 150 milisegundos."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.99,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Los validadores votan aparte, se juntan los votos en un certificado y el bloque queda final."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.482,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Otro cambio, el famoso reloj de Solana ya no decide el consenso, solo sigue marcando el tiempo."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.146,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "150 milisegundos es un objetivo. Hay que medirlo en la red real con uso real durante meses."
+  },
+  {
+    "id": "07",
+    "duration_s": 6.284,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un cambio grande en pleno vuelo. Mira el video completo solana por dentro."
+  }
+]

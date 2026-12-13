@@ -1,0 +1,205 @@
+{
+  "slug": "red-sol-cuando-se-detuvo",
+  "titulo": "Cuando la red se detuvo",
+  "nivel": "Redes",
+  "descripcion": "Los cortes de Solana: qué pasó, cómo se reinició la red y qué enseña sobre el costo de la velocidad.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Solana.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cuando Solana se detuvo: los cortes y sus lecciones | Cripto desde cero",
+    "descripcion": "CUANDO SOLANA SE DETUVO\n\nSolana prometió velocidad, pero más de una vez la red se detuvo. Qué pasó y qué aprendió.\n\nEN ESTE VIDEO\n1. Los cortes más duros\n2. Cómo se reinicia una red\n3. Qué falló y qué no\n4. La lección de la velocidad sin estabilidad\n\nLA IDEA CLAVE\nLos cortes fueron reales y reiniciar cuesta.\n\nGLOSARIO\n- Disponibilidad: que la red esté funcionando.\n- Validador: quien produce y confirma bloques.\n\nOJO CON\nNo minimizar el historial: hoy es más estable, pero los cortes existieron.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Solana #Blockchain #Cortes #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "solana cortes",
+      "solana caida",
+      "red detenida",
+      "disponibilidad blockchain",
+      "validadores solana",
+      "blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La red",
+        "se detuvo"
+      ],
+      "sub": "Los cortes de Solana",
+      "icono": "alerta",
+      "orbita": [
+        "alerta",
+        "reloj",
+        "grupo",
+        "cohete"
+      ],
+      "vo": "Solana prometió velocidad, pero más de una vez la red se detuvo. Qué pasó y qué aprendió."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Los cortes",
+        "más duros"
+      ],
+      "nodos": [
+        {
+          "icono": "reloj",
+          "label": "2021",
+          "detalle": "~17 horas",
+          "cue": "septiembre de 2021"
+        },
+        {
+          "icono": "reloj",
+          "label": "2022",
+          "detalle": "Varios cortes",
+          "cue": "2022"
+        },
+        {
+          "icono": "alerta",
+          "label": "2023",
+          "detalle": "~19 horas",
+          "cue": "diecinueve horas"
+        }
+      ],
+      "vo": "El primer corte fue en septiembre de 2021: diecisiete horas. En 2022 hubo varios y en 2023 uno de diecinueve horas."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo se",
+        "reinicia"
+      ],
+      "nodos": [
+        {
+          "icono": "grupo",
+          "label": "Se coordinan",
+          "cue": "se coordinan"
+        },
+        {
+          "icono": "reloj",
+          "label": "Eligen un punto",
+          "cue": "punto de partida"
+        },
+        {
+          "icono": "check",
+          "label": "Retoman",
+          "cue": "retoman"
+        }
+      ],
+      "vo": "Una red no se reinicia sola. Los validadores se coordinan, eligen un punto de partida seguro y retoman desde ahí."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Qué falló",
+        "qué no"
+      ],
+      "a": {
+        "titulo": "Falló",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "La disponibilidad",
+            "cue": "disponibilidad"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Siguió",
+        "icono": "check",
+        "items": [
+          {
+            "text": "El registro de fondos",
+            "cue": "registro"
+          }
+        ]
+      },
+      "vo": "Falló la disponibilidad: la red dejó de funcionar por horas. No falló el registro: los fondos no desaparecieron."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA LECCIÓN",
+      "head": [
+        "Velocidad",
+        "sin estabilidad"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "No alcanza",
+          "cue": "no alcanza"
+        },
+        {
+          "text": "Hay que poder reiniciar",
+          "cue": "reiniciar"
+        }
+      ],
+      "vo": "La lección: velocidad sin estabilidad no alcanza. Y reiniciar una red exige que mucha gente se ponga de acuerdo."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "el historial"
+      ],
+      "titulo": "No lo minimices",
+      "items": [
+        {
+          "text": "Los cortes fueron reales",
+          "cue": "fueron reales"
+        },
+        {
+          "text": "Pero la red cambió",
+          "cue": "cambió"
+        }
+      ],
+      "consejo": "Hoy es más estable, pero **el historial cuenta**.",
+      "vo": "Los cortes fueron reales y no conviene minimizarlos. Pero la red cambió mucho desde entonces."
+    },
+    {
+      "kind": "claves",
+      "badge": "QUÉ APRENDIÓ",
+      "head": [
+        "Qué",
+        "aprendió"
+      ],
+      "items": [
+        {
+          "text": "Más de un cliente",
+          "cue": "más de un cliente"
+        },
+        {
+          "text": "Consenso nuevo",
+          "cue": "consenso nuevo"
+        },
+        {
+          "text": "Menos dependencia",
+          "cue": "menos dependencia"
+        }
+      ],
+      "vo": "Aprendió a tener más de un cliente, un consenso nuevo y menos dependencia de un solo equipo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Los cortes fueron reales",
+        "Reiniciar cuesta",
+        "La red cambió"
+      ],
+      "proximo": "Solana: la apuesta por la velocidad (video completo)",
+      "vo": "Los cortes fueron reales y reiniciar cuesta. Mirá el video completo de Solana en el canal."
+    }
+  ]
+}

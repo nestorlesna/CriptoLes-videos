@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Cada tanto, be ene be destruye monedas a propósito. No es un error: es parte del diseño."
+    },
+    {
+      "id": "02",
+      "text": "La idea: si la oferta baja y la demanda se mantiene, cada moneda escasea un poco más."
+    },
+    {
+      "id": "03",
+      "text": "Dos motores: uno quema parte de cada comisión. Otro quema cada trimestre. Van a una dirección sin salida."
+    },
+    {
+      "id": "04",
+      "text": "Arrancó con doscientos millones. En octubre de dos mil veintiséis quedaban ciento treinta y uno y medio. La meta es cien millones."
+    },
+    {
+      "id": "05",
+      "text": "Ojo: menos oferta no significa que el precio suba. El precio depende de muchísimas cosas. Nunca decidas por una quema."
+    },
+    {
+      "id": "06",
+      "text": "Una quema es destruir monedas para siempre. Oferta es cuántas monedas existen."
+    },
+    {
+      "id": "07",
+      "text": "La quema reduce la oferta, no garantiza el precio. Mirá el video completo en el canal."
+    }
+  ]
+}

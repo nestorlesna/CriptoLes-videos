@@ -1,0 +1,58 @@
+{
+ "01": {
+  "sha": "716d68f32f52f9e8245aaa5def1cf8134c726d10",
+  "esperado": "Solana ordena operaciones sin esperar a que todos voten. La clave es un reloj hecho de matemática.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "Solano ordena operaciones sin esperar a que todos voten. La clave es un reloj hecho de matemática."
+ },
+ "02": {
+  "sha": "beb6d389dcc5ad04e31551636b2cf7d316ca1957",
+  "esperado": "Cada paso toma la huella anterior y produce la siguiente. Así se arma una cadena que marca el tiempo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cada paso toma la huella anterior y produce la siguiente, así se arma una cadena que marca el tiempo."
+ },
+ "03": {
+  "sha": "a6171e6e447203d5871a15795d2017b7c4dfa19b",
+  "esperado": "Se calcula en orden: no se puede saltar un paso. Para cambiar una huella hay que rehacer todo lo que vino después.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Se calcula en orden, no se puede saltar un paso. Para cambiar una huella hay que rehacer todo lo que vino después."
+ },
+ "04": {
+  "sha": "e5a0643f22c710259c8ab8154ad7865c69488260",
+  "esperado": "Producir lleva tiempo, pero verificar va en paralelo. Por eso el orden es rápido y cualquiera puede revisar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Producir lleva tiempo, pero verificar va en paralelo. Por eso el orden es rápido y cualquiera puede revisar."
+ },
+ "05": {
+  "sha": "5bddf9af26325242371df701811d4b28e339a12c",
+  "esperado": "Prueba que pasó tiempo, no que un dato sea verdad. Es un reloj, no un juez.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "prueba que pasó tiempo. No que un dato sea verdad, es un reloj, no un juez."
+ },
+ "06": {
+  "sha": "1a3f184f077878fbf614f4c9caf82f1bf596a5d6",
+  "esperado": "No es una prueba de trabajo: no gasta electricidad compitiendo por acertijos. Su seguridad viene del consenso y del stake.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "No es una prueba de trabajo, no gasta electricidad compitiendo por acertijos, su seguridad viene del consenso y del stake."
+ },
+ "07": {
+  "sha": "0809c124c1a89bd1013f19c2c6d2a046f1ed0866",
+  "esperado": "Menos espera y más velocidad para ordenar. Desde 2026, el reloj ya no es parte del consenso: solo ordena y marca el tiempo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "menos espera y más velocidad para ordenar. Desde 2026, el reloj ya no es parte del consenso, solo ordena y marca el tiempo."
+ },
+ "08": {
+  "sha": "0db5f38c5a76ef3272fcfa3612208f9aea433f62",
+  "esperado": "La prueba de historia es un reloj, no un juez. Mirá el video completo de Solana en el canal.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "La prueba de historia es un reloj, no un juez. Mira el video completo de Solán en el canal."
+ }
+}

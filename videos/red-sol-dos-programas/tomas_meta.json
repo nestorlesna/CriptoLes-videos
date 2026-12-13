@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.764,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Si todas las computadoras de una red usan el mismo programa, un solo error puede frenarlas a todas."
+  },
+  {
+    "id": "02",
+    "duration_s": 8.394,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El programa que corre cada validador se llama cliente. Una red sana tiene varios, hechos por equipos distintos."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.161,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Con un solo cliente, un error frena todo. Con varios, el error queda aislado y la red sigue."
+  },
+  {
+    "id": "04",
+    "duration_s": 8.87,
+    "score": 0.842,
+    "faltan": [],
+    "oido": "Solana usaba, sobre todo, a Gave. Después llegó Fire Dancer, de otro equipo, completo desde fines de 2025."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.646,
+    "score": 0.914,
+    "faltan": [],
+    "oido": "A fines de 2026, casi un quinto del stake usaba Fire Dancer, todavía falta repartir más."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.446,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como un avión con dos motores de fábricas distintas, si uno falla el otro lo sigue llevando."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.511,
+    "score": 0.923,
+    "faltan": [],
+    "oido": "La diversidad también es seguridad. Mira el video completo, solana por dentro. La diversión."
+  }
+]
