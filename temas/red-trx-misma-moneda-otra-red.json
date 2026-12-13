@@ -101,7 +101,7 @@
         "items": [
           {
             "text": "Dirección TRC-20",
-            "cue": "dirección es TRC-20"
+            "cue": "TRC-20"
           },
           {
             "text": "Comisiones bajas",
@@ -115,7 +115,7 @@
         "items": [
           {
             "text": "Dirección ERC-20",
-            "cue": "es ERC-20"
+            "cue": "ERC-20"
           },
           {
             "text": "Otra red",
@@ -123,7 +123,7 @@
           }
         ]
       },
-      "vo": "En Tron la dirección es TRC-20, con comisiones bajas. En Ethereum es ERC-20, otra red y otro formato."
+      "vo": "La red Tron usa direcciones TRC-20, con comisiones bajas. Ethereum usa ERC-20, otra red y otro formato."
     },
     {
       "kind": "alerta",

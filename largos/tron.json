@@ -149,7 +149,7 @@
               "cue": "documento se reemplazó"
             }
           ],
-          "vo": "En 2018, el creador de IPFS y Filecoin señaló que el documento fundacional de Tron copiaba partes de otros proyectos. La acusación de plagio se hizo pública y el documento se reemplazó. Justin Sun respondió que había sido un error de traducción, porque el original estaba en chino y las versiones en inglés las habían hecho colaboradores voluntarios. Nunca admitió una copia deliberada. Más allá de quién tenga razón, el episodio dejó una marca: desde el principio, Tron fue una red que generó desconfianza en parte de la comunidad técnica."
+          "vo": "En 2018, el creador de IPFS y Filecoin señaló que el documento fundacional de Tron copiaba partes de otros proyectos. La acusación de plagio se hizo pública y el documento se reemplazó. Justin Sun respondió que había sido un error de traducción, porque el original estaba en chino y las versiones en inglés las habían hecho colaboradores voluntarios. Nunca admitió una copia deliberada. Más allá de quién tenga razón, el episodio dejó una marca: desde el principio, la red generó desconfianza en parte de la comunidad técnica."
         },
         {
           "kind": "analogia",
@@ -417,7 +417,7 @@
               "cue": "llegó primero"
             }
           ],
-          "vo": "Hay tres razones que se repiten. Es barato: un envío cuesta centavos, sobre todo si tenés ancho de banda gratis. Es rápido: segundos, no días. Y llegó primero: cuando las stablecoins empezaron a crecer, Tron ya tenía la infraestructura y los exchanges ya la aceptaban. En tecnología, llegar primero no garantiza ganar, pero en pagos sí ayuda mucho. Y una vez que una red se vuelve la ruta habitual, cambiarla cuesta."
+          "vo": "Hay tres razones que se repiten. Es barato: un envío cuesta centavos, sobre todo si tenés ancho de banda gratis. Es rápido: segundos, no días. Y llegó primero: cuando las stablecoins empezaron a crecer, Tron ya tenía la infraestructura y los exchanges ya la aceptaban. En tecnología, llegar primero no garantiza ganar, pero cuando se trata de pagos, ayuda mucho. Y una vez que una red se vuelve la ruta habitual, cambiarla cuesta."
         }
       ]
     },
@@ -737,7 +737,7 @@
               "cue": "bitcoin envuelto"
             }
           ],
-          "vo": "La moneda principal es TRX: paga comisiones, se congela para obtener energía y se usa para votar. Después están las stablecoins. USDT, de Tether, es el dólar digital más usado y el que explica la fama de la red. USDD es la stablecoin propia, manejada por TRON DAO. USDC, de Circle, también circula, aunque Circle dejó de emitir nuevas unidades en Tron. Y hay bitcoin envuelto, que representa bitcoin dentro de la red pero depende de quien lo custodia. En las aplicaciones, los nombres más conocidos son SunSwap y JustLend."
+          "vo": "La moneda principal es TRX: paga comisiones, se congela para obtener energía y se usa para votar. Después están las stablecoins. USDT, de Tether, es el dólar digital más usado y el que explica la fama de la red. USDD es la stablecoin propia, manejada por la DAO de Tron. USDC, de Circle, también circula, aunque Circle dejó de emitir nuevas unidades en Tron. Y hay bitcoin envuelto, que representa bitcoin dentro de la red pero depende de quien lo custodia. En las aplicaciones, los nombres más conocidos son SunSwap y JustLend."
         },
         {
           "kind": "glosario",
@@ -897,7 +897,7 @@
             }
           ],
           "consejo": "Antes de enviar, revisá red, estándar y dirección.",
-          "vo": "El error más caro es mandar la misma moneda por la red equivocada. USDT existe en Tron, en Ethereum, en BNB Chain y en muchas otras redes. La dirección puede parecerse, pero cada red tiene su propio formato y su propio estándar. Si mandás USDT-TRC20 a una dirección de Ethereum, o al revés, lo más probable es que lo pierdas. La dirección no avisa, la billetera no siempre te frena y lo perdido no vuelve. Antes de enviar, revisá red, estándar y dirección. Siempre."
+          "vo": "El error más caro es mandar la misma moneda por la red equivocada. USDT existe en Tron, en Ethereum, en BNB Chain y en muchas otras redes. La dirección puede parecerse, pero cada red tiene su propio formato y su propio estándar. Si mandás USDT-TRC20 a una dirección de Ethereum, o al revés, lo más probable es que lo pierdas. La dirección no avisa, la billetera no siempre te frena y lo perdido no vuelve. Antes de enviar, conviene revisar red, estándar y dirección. Siempre."
         },
         {
           "kind": "ideas",

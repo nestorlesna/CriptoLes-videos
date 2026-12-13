@@ -92,26 +92,26 @@
       "nodos": [
         {
           "icono": "moneda",
-          "label": "Congelás TRX",
-          "cue": "Congelás TRX"
+          "label": "Se congela TRX",
+          "cue": "congela TRX"
         },
         {
           "icono": "red",
-          "label": "Recibís energía",
-          "cue": "Recibís energía"
+          "label": "Se recibe energía",
+          "cue": "recibe energía"
         },
         {
           "icono": "check",
-          "label": "Usás la red",
-          "cue": "Usás la red"
+          "label": "Usar la red",
+          "cue": "usar la red"
         },
         {
           "icono": "alerta",
-          "label": "Si falta, quemás",
+          "label": "Si falta, se quema",
           "cue": "Si falta"
         }
       ],
-      "vo": "Congelás TRX. Recibís energía. Usás la red. Si falta, quemás TRX de tu saldo."
+      "vo": "Se congela TRX y se recibe energía para usar la red. Si falta, se quema TRX de tu saldo."
     },
     {
       "kind": "comparacion",

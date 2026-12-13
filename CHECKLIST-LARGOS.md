@@ -21,5 +21,5 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | Solana | Solana por dentro: el modo técnico | Parte 2 de 2 | 14:18 | ✅ | ⬜ | ✅ |
 | Sui | Sui: todo es un objeto |  | — | ⬜ | ⬜ | ⬜ |
 | TON | TON: la red dentro del chat |  | — | ⬜ | ⬜ | ⬜ |
-| Tron | Tron: la ruta del dólar digital |  | — | ⬜ | ⬜ | ⬜ |
+| Tron | Tron: la ruta del dólar digital |  | 16:34 | ✅ | ⬜ | ⬜ |
 | XRP Ledger | XRP Ledger: pagos sin minería |  | — | ⬜ | ⬜ | ⬜ |

@@ -11,11 +11,11 @@ CAPÍTULOS
 01:07 Justin Sun y el origen
 03:25 Cómo funciona sin tecnicismos
 05:39 La autopista de los dólares digitales
-07:58 Las sombras
-10:20 Por dentro
-12:34 Monedas importantes
-13:47 Ventajas, desventajas y cuándo elegirla
-15:43 Lo que aprendiste
+08:00 Las sombras
+10:22 Por dentro
+12:36 Monedas importantes
+13:48 Ventajas, desventajas y cuándo elegirla
+15:46 Lo que aprendiste
 
 GLOSARIO
 • Superrepresentante: uno de los veintisiete validadores que producen los bloques en Tron.

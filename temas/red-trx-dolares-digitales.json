@@ -123,7 +123,7 @@
           }
         ]
       },
-      "vo": "En otras redes las comisiones son más altas y las transferencias, más lentas. En Tron, centavos y segundos."
+      "vo": "En otras cadenas las comisiones son más altas y las transferencias, más lentas. En Tron, centavos y segundos."
     },
     {
       "kind": "claves",
@@ -135,7 +135,7 @@
       "items": [
         {
           "text": "Cerca de la mitad del USDT",
-          "cue": "cerca de la mitad"
+          "cue": "la mitad"
         },
         {
           "text": "Llegó primero",
@@ -146,7 +146,7 @@
           "cue": "exchanges"
         }
       ],
-      "vo": "La ventaja se retroalimenta: cerca de la mitad del USDT está en Tron, llegó primero y los exchanges ya la aceptaban."
+      "vo": "La ventaja se retroalimenta: la mitad de los dólares de Tether vive en Tron, llegó primero y los exchanges ya la aceptaban."
     },
     {
       "kind": "alerta",
