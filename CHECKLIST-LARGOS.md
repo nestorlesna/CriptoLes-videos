@@ -22,6 +22,6 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | Solana | Solana: la apuesta por la velocidad | Parte 1 de 2 | 14:57 | ✅ | ⬜ | ✅ | 2027-01-15 12:00 · [JOKR_mwkwtg](https://www.youtube.com/watch?v=JOKR_mwkwtg) |
 | Solana | Solana por dentro: el modo técnico | Parte 2 de 2 | 14:18 | ✅ | ⬜ | ✅ | 2027-01-16 12:00 · [a2z--rhZMkI](https://www.youtube.com/watch?v=a2z--rhZMkI) |
 | Sui | Sui: todo es un objeto |  | — | ⬜ | ⬜ | ⬜ | — |
-| TON | TON: la red dentro del chat |  | — | ⬜ | ⬜ | ⬜ | — |
+| TON | TON: la red dentro del chat |  | 14:51 | ✅ | ⬜ | ⬜ | — |
 | Tron | Tron: la ruta del dólar digital |  | 16:34 | ✅ | ⬜ | ⬜ | — |
 | XRP Ledger | XRP Ledger: pagos sin minería |  | 14:41 | ✅ | ⬜ | ⬜ | — |

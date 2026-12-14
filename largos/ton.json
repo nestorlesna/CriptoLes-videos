@@ -164,7 +164,7 @@
               "cue": "en 2022"
             }
           ],
-          "vo": "En mayo de 2020, dos desarrolladores conocidos como Anatoliy Makosov y EmelyanenkoK lanzaron Newton, una comunidad para continuar el proyecto. En marzo de 2021, Telegram les transfirió el dominio ton.org y el repositorio. En 2021, el proyecto adoptó el nombre The Open Network. Y en 2022 terminó la minería inicial y la red pasó a prueba de participación. La comunidad no solo copió el código: lo mantuvo vivo, lo documentó y lo abrió a nuevos validadores. Sin esa decisión, hoy TON no existiría. El rescate no fue un acto heroico de una sola persona: fue un trabajo lento de documentación, pruebas y coordinación. La comunidad tuvo que decidir cómo repartir las monedas, cómo elegir validadores y cómo pagar el desarrollo sin una empresa detrás. Muchas de esas decisiones siguen marcando la red hoy."
+          "vo": "En mayo de 2020, dos desarrolladores conocidos como Anatoliy Makosov y Emelyanenko lanzaron Newton, una comunidad para continuar el proyecto. En marzo de 2021, Telegram les transfirió el dominio oficial y el repositorio. En 2021, el proyecto adoptó el nombre Open Network. Y en 2022 terminó la minería inicial y la red pasó a prueba de participación. La comunidad no solo copió el código: lo mantuvo vivo, lo documentó y lo abrió a nuevos validadores. Sin esa decisión, hoy TON no existiría. El rescate no fue un acto heroico de una sola persona: fue un trabajo lento de documentación, pruebas y coordinación. La comunidad tuvo que decidir cómo repartir las monedas, cómo elegir validadores y cómo pagar el desarrollo sin una empresa detrás. Muchas de esas decisiones siguen marcando la red hoy."
         },
         {
           "kind": "comparacion",
@@ -254,7 +254,7 @@
               "cue": "en mayo de 2026"
             }
           ],
-          "vo": "En 2023, la billetera de Telegram se integró en la app y TON Space llegó a millones de usuarios. En abril de 2024, USDT desembarcó en TON. En enero de 2025, Telegram declaró a TON la única red para las mini apps con cripto. Y en mayo de 2026, Telegram pasó a ser el mayor validador y la fuerza detrás de la red. El regreso fue completo. La red que había quedado huérfana volvió a estar dentro de la aplicación, pero esta vez con la comunidad y la empresa compartiendo el control. La exclusividad fue el paso más fuerte: las mini apps con cripto tuvieron que migrar a TON o perder la funcionalidad. Para los usuarios, todo quedó más simple; para los competidores, la puerta se cerró. Esa decisión explica gran parte del crecimiento de 2025 y también gran parte de las críticas."
+          "vo": "En 2023, la billetera de Telegram se integró en la app y TON Space llegó a millones de usuarios. En abril de 2024, USDT desembarcó en TON. En enero de 2025, Telegram declaró a TON la única red para las mini apps con criptomonedas. Y en mayo de 2026, Telegram pasó a ser el mayor validador y la fuerza detrás de la red. El regreso fue completo. La red que había quedado huérfana volvió a estar dentro de la aplicación, pero esta vez con la comunidad y la empresa compartiendo el control. La exclusividad fue el paso más fuerte: las mini apps con criptomonedas tuvieron que migrar a TON o perder la funcionalidad. Para los usuarios, todo quedó más simple; para los competidores, la puerta se cerró. Esa decisión explica gran parte del crecimiento de 2025 y también gran parte de las críticas."
         },
         {
           "kind": "flujo",
@@ -335,7 +335,7 @@
             }
           ],
           "consejo": "Tocar no es lo mismo que usar.",
-          "vo": "¿Qué quedó? Muchos jugadores se fueron después del reparto. Los premios decepcionaron a buena parte de la comunidad. Y la actividad de la red cayó fuerte. Tocar no es lo mismo que usar. Los juegos trajeron gente, pero no necesariamente la retuvieron. La red aprendió que la distribución masiva sirve para empezar, no para sostener. La pregunta que quedó abierta fue qué pasa cuando el anzuelo desaparece. La respuesta llegó rápido: la actividad cayó y los tokens de los juegos perdieron casi todo su valor. Quedó una lección incómoda: atraer usuarios con recompensas es fácil; construir hábitos es difícil. TON sigue buscando esa segunda parte."
+          "vo": "¿Qué quedó? Muchos jugadores se fueron después del reparto. Los premios decepcionaron a buena parte de la comunidad. Y la actividad de la red cayó fuerte. Tocar no es lo mismo que usar. Los juegos trajeron gente, pero no necesariamente la retuvieron. La red aprendió que la distribución masiva sirve para empezar, no para sostener. La pregunta que quedó abierta fue qué pasa cuando el anzuelo desaparece. La respuesta llegó rápido: la actividad cayó y los tokens de los juegos perdieron casi todo su valor. Quedó una lección incómoda: atraer usuarios con recompensas es fácil; construir hábitos es difícil. La red sigue buscando esa segunda parte."
         }
       ]
     },
@@ -402,7 +402,7 @@
               "cue": "respuesta"
             }
           ],
-          "vo": "Los contratos no se llaman directamente: se mandan mensajes. El contrato A envía un mensaje. El mensaje viaja de forma asíncrona. El contrato B lo procesa cuando puede. Y si hace falta, manda una respuesta. Ese modelo es potente, pero también incómodo: no hay una respuesta inmediata garantizada. Si algo falla, el contrato tiene que manejar el rebote. Es una forma distinta de programar, más parecida a mandar cartas que a hacer llamadas telefónicas. Esa asincronía también explica los rebotes: si un contrato no puede procesar el mensaje, devuelve lo que pueda y avisa. El programador tiene que anticipar esos casos. No es un detalle menor: cambia la forma de diseñar aplicaciones."
+          "vo": "Los contratos no se llaman directamente: se mandan mensajes. El contrato A envía un mensaje. El mensaje viaja sin esperar respuesta. El contrato B lo procesa cuando puede. Y si hace falta, manda una respuesta. Ese modelo es potente, pero también incómodo: no hay una respuesta inmediata garantizada. Si algo falla, el contrato tiene que manejar el rebote. Es una forma distinta de programar, más parecida a mandar cartas que a hacer llamadas telefónicas. Ese modelo sin espera también explica los rebotes: si un contrato no puede procesar el mensaje, devuelve lo que pueda y avisa. El programador tiene que anticipar esos casos. No es un detalle menor: cambia la forma de diseñar aplicaciones."
         },
         {
           "kind": "comparacion",

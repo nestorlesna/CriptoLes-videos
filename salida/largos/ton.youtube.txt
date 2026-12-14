@@ -1,0 +1,42 @@
+TÍTULO
+TON explicado: la blockchain dentro de Telegram | Cripto desde cero
+
+DESCRIPCIÓN
+TON — La red que Telegram creó, abandonó y volvió a abrazar: la venta de 1.700 millones, la pelea con la SEC, el rescate de la comunidad, los juegos de 2024, la exclusividad de las mini apps y el cambio de 2026.
+
+Novena entrega de la serie sobre las grandes redes. Con ejemplos claros: los hermanos Durov, el Gram, la minería inicial, las cadenas que se dividen, los mensajes asíncronos, Notcoin, Hamster Kombat, USDT y el regreso de Telegram.
+
+CAPÍTULOS
+00:00 Introducción
+01:45 El proyecto de Telegram
+03:37 La comunidad lo rescata
+05:19 El regreso a Telegram
+07:10 El fenómeno de tocar para ganar
+08:55 Por dentro
+11:48 Monedas importantes
+12:40 Ventajas, desventajas y cuándo elegirla
+14:08 Lo que aprendiste
+
+GLOSARIO
+• TON: la red pública que nació como Telegram Open Network.
+• Gram: el nombre que tomó la moneda nativa en junio de 2026.
+• Jetton: un token fungible emitido en TON, parecido a un ERC-20.
+• Mini app: una aplicación que funciona dentro de Telegram.
+• Shardchain: una parte de la red que se divide cuando hay mucha carga.
+
+OJO CON
+TON depende en gran medida de Telegram. Esa cercanía le da una distribución enorme y también un punto único de falla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Cardano: despacio y con papers
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#TON #Telegram #Gram #CriptoDesdeCero #Criptomonedas
+
+TAGS
+ton, toncoin, qué es ton, ton explicado, telegram blockchain, gram, ton foundation, notcoin, hamster kombat, mini apps telegram, criptomonedas en español, cripto desde cero
