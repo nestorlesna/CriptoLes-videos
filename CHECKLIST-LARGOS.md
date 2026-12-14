@@ -13,7 +13,7 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | Bitcoin | Bitcoin por dentro: el modo técnico | Parte 2 de 2 | 18:23 | ✅ | ✅ | ✅ | 2026-12-02 12:00 · [XkLE_wcPVRo](https://www.youtube.com/watch?v=XkLE_wcPVRo) |
 | BNB Chain | BNB Chain: comodidad o control |  | 14:32 | ✅ | ⬜ | ✅ | 2027-01-26 12:00 · [k9PHGonFf0k](https://www.youtube.com/watch?v=k9PHGonFf0k) |
 | Capas 2 | Las capas 2 de Ethereum: cómo escala la red |  | 14:55 | ✅ | ⬜ | ✅ | 2026-12-12 12:00 · [qoO6ettm-EY](https://www.youtube.com/watch?v=qoO6ettm-EY) |
-| Cardano | Cardano: despacio y con papers |  | — | ⬜ | ⬜ | ⬜ | — |
+| Cardano | Cardano: despacio y con papers |  | 14:41 | ✅ | ⬜ | ⬜ | — |
 | Ethereum | Ethereum: la computadora mundial, su historia y cómo funciona | Parte 1 de 2 | 15:24 | ✅ | ⬜ | ✅ | 2026-12-03 · [giucIU_tX0Y](https://www.youtube.com/watch?v=giucIU_tX0Y) |
 | Ethereum | Ethereum por dentro: el modo técnico | Parte 2 de 2 | 15:55 | ✅ | ⬜ | ✅ | 2026-12-04 · [KtPRrv4dsXs](https://www.youtube.com/watch?v=KtPRrv4dsXs) |
 | Hyperliquid | Hyperliquid: una red para derivados |  | — | ⬜ | ⬜ | ⬜ | — |

@@ -1,0 +1,43 @@
+TÍTULO
+Cardano explicado: la blockchain que va despacio a propósito | Cripto desde cero
+
+DESCRIPCIÓN
+Cardano — La red que primero publica el paper, después programa: la salida de Hoskinson de Ethereum, la venta en Japón, Ouroboros, el modelo eUTXO, los contratos de 2021, la constitución de 2025 y el giro hacia Leios.
+
+Décima entrega de la serie sobre las grandes redes. Con ejemplos claros: las eras con nombres de poetas, la delegación sin bloquear monedas, el problema de concurrencia de 2021, el tesoro que se vota en cadena y Midnight.
+
+CAPÍTULOS
+00:00 Introducción
+01:51 El cofundador que se fue de Ethereum
+03:36 Ciencia primero
+05:18 Ouroboros
+06:42 eUTXO
+08:11 Contratos y lenguajes
+09:44 Una red que se gobierna sola
+11:39 Monedas importantes
+12:48 Ventajas, desventajas y cuándo elegirla
+13:59 Lo que aprendiste
+
+GLOSARIO
+• ADA: la moneda nativa de Cardano, llamada así por Ada Lovelace.
+• Ouroboros: el protocolo de consenso por participación de Cardano.
+• eUTXO: el modelo de billetes de Bitcoin con datos extra para contratos.
+• DRep: el representante al que delegás tu voto de gobernanza.
+• Leios: la próxima mejora de escalabilidad, todavía en pruebas.
+
+OJO CON
+Cardano prioriza el rigor y la estabilidad, y eso tiene un costo: va más despacio y su uso todavía es menor que el de otras redes. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Polkadot: muchas cadenas, una seguridad
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Cardano #ADA #Ouroboros #eUTXO #CriptoDesdeCero #Criptomonedas
+
+TAGS
+cardano, ada, qué es cardano, cardano explicado, charles hoskinson, ouroboros, eutxo, plutus, gobernanza cardano, midnight, criptomonedas en español, cripto desde cero

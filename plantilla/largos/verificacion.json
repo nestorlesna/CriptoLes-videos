@@ -16,6 +16,9 @@
     "secp256k1", "DigiCash", "org",
     "Arbitrum", "One", "OP", "Mainnet", "Optimism", "Stack", "Coinbase", "zkSync", "Starknet", "Linea", "Scroll", "Plasma", "Poon", "ARB", "ZK", "STRK", "Wormhole", "Ronin", "Nomad", "Polygon", "MATIC", "POL", "Matic", "PoS", "Bor", "Heimdall", "Hermez", "Mir", "zkEVM", "AggLayer", "Starbucks", "Reddit", "Jaynti", "Kanani", "Sandeep", "Nailwal", "Anurag", "Arjun", "Mihailo", "Bjelic", "Open", "Money", "ethbeat", "Solana", "Alpenglow", "GB", "gigas", "gigabits", "IPFS", "Sun", "Ledger", "seiscientas", "TRX", "TRC-20", "ERC-20", "Arthur", "Britto", "USDB", "BBRL", "AUDD", "XRP", "XRPL",
     "TON", "Tom", "Tonespace", "TON Space", "Space", "Kombat", "Combat", "Tolk", "TOLC",
-    "jetton", "jettons", "Yetón", "jetón", "Etons", "Emelyanenko", "Emelianenko"
+    "jetton", "jettons", "Yetón", "jetón", "Etons", "Emelyanenko", "Emelianenko",
+    "ADA", "Ouroboros", "eUTXO", "Plutus", "Haskell", "Aiken", "Byron", "Shelley", "Alonzo", "Vasil",
+    "Voltaire", "Chang", "Plomin", "Rossem", "Dijkstra", "Leios", "IOHK", "Emurgo", "Lovelace",
+    "DRep", "DReps", "USDCx", "USDM", "DJED", "SHEN", "iUSD", "Midnight", "NIGHT"
   ]
 }
