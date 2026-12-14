@@ -169,7 +169,7 @@
           "cue": "precio automático"
         }
       ],
-      "vo": "Línea de confianza es permiso, libro son órdenes abiertas y AMM es precio automático. Tres piezas, un solo mercado."
+      "vo": "Línea de confianza es permiso, libro de órdenes abiertas y AMM es precio automático. Tres piezas, un solo mercado."
     },
     {
       "kind": "cierre",

@@ -1,0 +1,43 @@
+TÍTULO
+XRP Ledger explicado: pagos sin minería | Cripto desde cero
+
+DESCRIPCIÓN
+XRP LEDGER — La red que nació en 2012 para mover dinero sin mineros: qué es, cómo se ponen de acuerdo sus validadores, qué pasó con el juicio de la SEC y por qué XRP no es lo mismo que Ripple.
+
+Octava entrega de la serie sobre las grandes redes. Con ejemplos claros: los tres programadores del origen, los cien mil millones de monedas, el depósito en garantía, la lista de validadores, el exchange incorporado, el fallo de la jueza Torres y el cierre del caso.
+
+CAPÍTULOS
+00:00 Introducción
+01:16 El origen de 2012
+02:51 Ripple no es XRP
+03:55 Cómo se ponen de acuerdo
+06:22 Un mercado de cambio dentro de la red
+08:14 El juicio
+10:27 Monedas importantes
+11:55 Ventajas, desventajas y cuándo elegirla
+13:54 Lo que aprendiste
+
+GLOSARIO
+• XRP Ledger: la red pública donde se mueve XRP y otros tokens.
+• XRP: la moneda nativa de esa red, creada en 2012.
+• Ripple: la empresa que desarrolla software y servicios; no es dueña de la red.
+• UNL: la lista de validadores en la que confía un nodo.
+• Línea de confianza: el permiso que das para recibir un token emitido por otro.
+• AMM: un pool automático que pone precio a los cambios dentro de la red.
+
+OJO CON
+XRP, Ripple y el XRP Ledger son tres cosas distintas. No es lo mismo tener XRP que tener acciones de Ripple, y la red no pertenece a la empresa. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: TON: la red dentro del chat
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#XRP #XRPLedger #Ripple #CriptoDesdeCero #Criptomonedas
+
+TAGS
+xrp, xrp ledger, qué es xrp, xrp explicado, ripple, ripple xrp, xrp sec, juicio ripple, rlusd, consenso xrp, criptomonedas en español, cripto desde cero

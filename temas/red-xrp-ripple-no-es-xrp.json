@@ -41,7 +41,7 @@
         "red",
         "balanza"
       ],
-      "vo": "Ripple, XRP y XRP Ledger se confunden todo el tiempo. Son tres cosas distintas: una empresa, una moneda y una red."
+      "vo": "La empresa Ripple, la moneda XRP y la red se confunden. Son tres cosas distintas."
     },
     {
       "kind": "concepto",
@@ -57,7 +57,7 @@
         "red",
         "lupa"
       ],
-      "vo": "Ripple es la empresa. XRP es la moneda. XRP Ledger es la red pública. Tres nombres, tres funciones."
+      "vo": "La empresa es Ripple. La moneda es XRP. La red es XRP Ledger. Tres nombres, tres funciones."
     },
     {
       "kind": "comparacion",
@@ -121,7 +121,7 @@
         "text": "El banco no es el billete.",
         "cue": "banco no es el billete"
       },
-      "vo": "Es como un banco y el dinero que guarda: el banco no es el billete. Ripple no es XRP."
+      "vo": "Es como un banco y el dinero que guarda: el banco no es el billete. La empresa Ripple no es la moneda XRP."
     },
     {
       "kind": "claves",
@@ -186,7 +186,7 @@
         }
       ],
       "proximo": "XRP Ledger: pagos sin minería (video completo)",
-      "vo": "Ripple es la empresa, XRP es la moneda y XRP Ledger es la red. Mirá el video completo en el canal."
+      "vo": "La empresa es Ripple, la moneda es XRP y la red no es de la empresa. Mirá el video de XRP Ledger en el canal."
     }
   ]
 }
