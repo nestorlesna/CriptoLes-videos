@@ -1,0 +1,36 @@
+TÍTULO
+Starknet: comisiones con su propia moneda | Cripto desde cero
+
+DESCRIPCIÓN
+PAGAR CON STRK
+
+Casi todas las capas 2 de Ethereum cobran en ether. Starknet también acepta su propia moneda.
+
+EN ESTE VIDEO
+1. Quién cobra en ether
+2. Qué hace STRK
+3. La participación
+
+LA IDEA CLAVE
+Una moneda que se usa para pagar tiene una función más que una que solo vota.
+
+GLOSARIO
+- Comisión: lo que pagás para operar.
+- Participación: bloquear monedas para apoyar a la red a cambio de recompensas.
+
+OJO CON
+Las recompensas se pagan en STRK y su valor cambia: no es un plazo fijo.
+
+SERIE LAS GRANDES REDES · Video completo: Starknet: la red de las pruebas STARK (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Starknet #STRK #Comisiones #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+strk, starknet comisiones, staking strk, starknet token, capa 2, ethereum, criptomonedas en español, cripto desde cero, las grandes redes

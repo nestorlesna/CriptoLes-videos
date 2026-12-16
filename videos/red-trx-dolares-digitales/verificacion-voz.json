@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "d1aa315b27fcbe8ef85675762e9a91050c37a3a3",
+  "esperado": "Cerca de la mitad de los dólares digitales de Tether viven en Tron. No fue casualidad.",
+  "score": 0.938,
+  "faltan": [],
+  "oido": "Cerca de la mitad de los dólares digitales de Teder viven en Tron. No fue casualidad."
+ },
+ "02": {
+  "sha": "b4b38fbe8482a9f416e5c431b6c037b3e1fdbfff",
+  "esperado": "Tron es una red de pagos barata y rápida. Y llegó antes que las demás a los dólares digitales.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tron es una red de pagos barata y rápida, y llegó antes que las demás a los dólares digitales."
+ },
+ "03": {
+  "sha": "fbdea19f718f63863321c5fc6ae79b71db2da41a",
+  "esperado": "Tether emite el dólar en Tron. Entra a la red, llega a tu billetera y lo enviás a otra persona en segundos.",
+  "score": 0.955,
+  "faltan": [],
+  "oido": "Teder emite el dólar en Tron. Entra a la red, llega a tu billetera y lo envías a otra persona en segundos."
+ },
+ "04": {
+  "sha": "aeb2bf7eff82710fa6e75bd1932f8fccdbdde805",
+  "esperado": "En otras cadenas las comisiones son más altas y las transferencias, más lentas. En Tron, centavos y segundos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En otras cadenas las comisiones son más altas y las transferencias, más lentas, en tron, centavos y segundos."
+ },
+ "05": {
+  "sha": "f76dd68398c9234d78dd0f3c0151f48d9694bc74",
+  "esperado": "La ventaja se retroalimenta: la mitad de los dólares de Tether vive en Tron, llegó primero y los exchanges ya la aceptaban.",
+  "score": 0.955,
+  "faltan": [],
+  "oido": "La ventaja se retroalimenta, la mitad de los dólares de Teder vive en Tron, llegó primero y los exchanges ya la aceptaban."
+ },
+ "06": {
+  "sha": "384b7114f02f9d01968e70f47a7278b4d1d76d57",
+  "esperado": "Pero la fama depende de Tether, y el emisor puede congelar fondos por orden legal. Barato no significa sin riesgo.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "pero la fama depende de Teder y el emisor puede congelar fondos por orden legal. Barato no significa sin riesgo."
+ },
+ "07": {
+  "sha": "2f9c93f9057dd050dadb2823d06ae6cc2e7daf51",
+  "esperado": "Tron mueve dólares porque es barato, rápido y llegó primero. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tron mueve dólares porque es barato, rápido y llegó primero. Mira el video completo en el canal."
+ }
+}

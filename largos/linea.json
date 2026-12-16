@@ -1,0 +1,741 @@
+{
+  "slug": "linea",
+  "titulo": "Linea: la capa 2 de los creadores de MetaMask",
+  "red": "Linea",
+  "color": "#61DFFF",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Unichain: la red de un exchange descentralizado",
+  "miniatura": {
+    "ticker": "LINEA",
+    "titulo": [
+      "Linea",
+      "**la capa 2 de los**",
+      "**creadores de MetaMask**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Linea explicada: la capa 2 de los creadores de MetaMask | Cripto desde cero",
+    "descripcion": "Linea — La empresa que hace una de las billeteras más usadas del mundo armó su propia capa 2 de conocimiento cero. Puntos antes que moneda, una doble quema y un secuenciador que una vez frenó la red para detener un robo.\n\nVigésima primera entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es Consensys, cómo funciona un rollup de pruebas compatible con Ethereum, qué son los puntos y por qué no son dinero, cómo funciona la doble quema y qué dice de una red que pueda detenerse a voluntad.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Rollup de conocimiento cero: capa 2 que demuestra con matemática que sus cuentas están bien.\n• Quema: enviar monedas a una dirección de la que nadie puede sacarlas.\n• Puntos: registro de uso que no es una moneda ni promete nada.\n• Secuenciador: quien ordena las operaciones.\n\nOJO CON\nUna red que puede frenarse para detener a un ladrón también puede frenarse por otros motivos. Linea sigue en la etapa cero. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Linea #LINEA #MetaMask #CapasDos #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "linea",
+      "linea explicada",
+      "qué es linea",
+      "linea token",
+      "consensys",
+      "metamask",
+      "rollup zk",
+      "quema de tokens",
+      "capa 2 ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 21",
+        "titulo": [
+          "Linea",
+          "**la capa 2 de los**",
+          "**creadores de MetaMask**"
+        ],
+        "sub": "La red de la billetera del zorro",
+        "ticker": "LINEA",
+        "vo": "Si alguna vez usaste una billetera de Ethereum en la computadora, probablemente viste un zorro naranja. Esa billetera, MetaMask, la hace una empresa llamada Consensys, una de las más antiguas del mundo cripto. En 2023, esa misma empresa abrió su propia capa 2: Linea. Es una red de pruebas matemáticas, como zkSync y Starknet, pero compatible con las aplicaciones de Ethereum. Durante dos años repartió puntos en vez de monedas, y cuando lanzó su token, inventó una doble quema. También es la red que, en 2024, frenó su secuenciador para detener a un ladrón. En este video vamos a ver todo eso. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué gana una empresa de billeteras con una red?",
+              "cue": "qué gana una empresa"
+            },
+            {
+              "text": "¿Qué es la doble quema?",
+              "cue": "doble quema"
+            },
+            {
+              "text": "¿Está bien frenar una red?",
+              "cue": "frenar una red"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué gana una empresa de billeteras con tener su propia red, si su billetera ya funciona en todas. Segunda: qué es la doble quema, y qué cambia para quien usa la red. Tercera: está bien frenar una red para detener a un ladrón, o eso es una puerta peligrosa. Esa última pregunta no tiene una respuesta única, y vale para muchas redes que vimos en esta serie. Vamos por partes."
+        }
+      ]
+    },
+    {
+      "titulo": "Consensys, la empresa detrás",
+      "sub": "Billetera, infraestructura y red",
+      "icono": "edificio",
+      "vo": "Capítulo dos. Para entender Linea, hay que conocer a Consensys.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Una empresa de Ethereum",
+          "eventos": [
+            {
+              "fecha": "2014",
+              "titulo": "Consensys",
+              "detalle": "Fundada por Joseph Lubin",
+              "cue": "En 2014"
+            },
+            {
+              "fecha": "2016",
+              "titulo": "MetaMask",
+              "detalle": "La billetera del zorro",
+              "cue": "MetaMask"
+            },
+            {
+              "fecha": "2023",
+              "titulo": "Linea",
+              "detalle": "Su propia capa 2",
+              "cue": "En 2023"
+            },
+            {
+              "fecha": "sep 2025",
+              "titulo": "Token LINEA",
+              "detalle": "Después de dos años de puntos",
+              "cue": "En septiembre de 2025"
+            }
+          ],
+          "vo": "Consensys nació en 2014, fundada por Joseph Lubin, uno de los cofundadores de Ethereum. Se dedicó a construir herramientas para esa red. Su producto más conocido es MetaMask, la billetera del zorro, que se volvió la puerta de entrada a Ethereum para millones de personas. También creó Infura, un servicio al que muchas aplicaciones le preguntan qué pasa en la red. En 2023 abrió Linea, su propia capa 2. Y en septiembre de 2025, después de dos años de puntos, lanzó el token LINEA."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Una empresa en todas partes",
+          "cols": [
+            {
+              "titulo": "Lo que ya tenía",
+              "icono": "billetera",
+              "items": [
+                {
+                  "text": "La billetera",
+                  "cue": "la billetera"
+                },
+                {
+                  "text": "El acceso a la red",
+                  "cue": "acceso a la red"
+                }
+              ]
+            },
+            {
+              "titulo": "Lo que sumó",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "La red propia",
+                  "cue": "red propia"
+                },
+                {
+                  "text": "Las comisiones",
+                  "cue": "las comisiones"
+                }
+              ]
+            }
+          ],
+          "vo": "La jugada se entiende mirando lo que ya tenía y lo que sumó. Ya tenía la billetera, por donde entra mucha gente, y el acceso a la red, por donde pasan muchas aplicaciones. Le faltaba la red propia, donde se cobran las comisiones. Con Linea completó el circuito: puede recomendar su red dentro de su billetera. Eso le da una ventaja enorme para atraer usuarios, y también es una concentración de poder que conviene tener presente."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona",
+      "sub": "Pruebas y compatibilidad",
+      "icono": "balanza",
+      "vo": "Capítulo tres. Linea es un rollup de conocimiento cero que copia a Ethereum.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "La vida de un envío",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Firmás",
+              "detalle": "Con la billetera de siempre",
+              "cue": "Firmás"
+            },
+            {
+              "icono": "servidor",
+              "label": "Secuenciador",
+              "detalle": "Ordena",
+              "cue": "secuenciador"
+            },
+            {
+              "icono": "chip",
+              "label": "Probador",
+              "detalle": "Genera la prueba",
+              "cue": "probador"
+            },
+            {
+              "icono": "diario",
+              "label": "Ethereum",
+              "detalle": "Verifica",
+              "cue": "Ethereum la verifica"
+            }
+          ],
+          "token": {
+            "ticker": "ETH",
+            "until": "end"
+          },
+          "vo": "Firmás un envío con la billetera de siempre, porque Linea usa las mismas direcciones que Ethereum. Lo recibe el secuenciador, que lo ordena y te confirma en segundos. Después, el probador toma un lote de operaciones y genera una prueba matemática de que todo siguió las reglas. Ethereum la verifica, y el lote queda final. Como en zkSync, no hace falta esperar una semana por posibles reclamos: alcanza con que la prueba sea válida. Retirar a Ethereum lleva horas."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Compatible con Ethereum",
+              "definicion": "Mismas aplicaciones, mismas direcciones",
+              "cue": "Compatible con Ethereum"
+            },
+            {
+              "termino": "Rollup de pruebas",
+              "definicion": "Demuestra que las cuentas están bien",
+              "cue": "Rollup de pruebas"
+            },
+            {
+              "termino": "Finalidad",
+              "definicion": "Cuando una operación ya no se puede deshacer",
+              "cue": "Finalidad"
+            }
+          ],
+          "vo": "Tres palabras. Compatible con Ethereum: mismas aplicaciones y mismas direcciones, sin reescribir nada; es lo contrario de lo que eligió Starknet. Rollup de pruebas: una capa 2 que, en vez de confiar y dejar tiempo para reclamar, demuestra que las cuentas están bien. Finalidad: el momento en que una operación ya no se puede deshacer. En Linea llega cuando Ethereum verifica la prueba del lote donde está tu operación."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Linea entre sus pares",
+          "cols": [
+            {
+              "titulo": "zkSync",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Cuentas inteligentes de fábrica",
+                  "cue": "cuentas inteligentes"
+                },
+                {
+                  "text": "Token para votar",
+                  "cue": "para votar"
+                }
+              ]
+            },
+            {
+              "titulo": "Linea",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "La billetera más usada detrás",
+                  "cue": "billetera más usada"
+                },
+                {
+                  "text": "Token que se quema",
+                  "cue": "quema"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparada con zkSync, las dos son rollups de pruebas compatibles con Ethereum. zkSync puso el foco en las cuentas inteligentes de fábrica y en un token para votar. Linea tiene detrás la billetera más usada de Ethereum y un token pensado para quemarse con el uso. Las dos, a fines de 2026, estaban en la etapa cero: la empresa todavía puede cambiar el código sin dar mucho tiempo para salir."
+        }
+      ]
+    },
+    {
+      "titulo": "Puntos antes que moneda",
+      "sub": "Dos años de espera",
+      "icono": "regalo",
+      "vo": "Capítulo cuatro. Antes de tener moneda, Linea repartió puntos.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De los puntos al token",
+          "eventos": [
+            {
+              "fecha": "2023",
+              "titulo": "Campaña de puntos",
+              "detalle": "Tareas a cambio de puntos",
+              "cue": "En 2023"
+            },
+            {
+              "fecha": "2024",
+              "titulo": "Más campañas",
+              "detalle": "Puntos por depositar",
+              "cue": "En 2024"
+            },
+            {
+              "fecha": "sep 2025",
+              "titulo": "Llega LINEA",
+              "detalle": "Reparto según puntos",
+              "cue": "En septiembre de 2025"
+            }
+          ],
+          "vo": "En 2023, Linea lanzó una campaña de puntos: completabas tareas en la red, como usar aplicaciones o hacer cambios, y sumabas puntos. En 2024 siguieron más campañas, con puntos por depositar dinero en la red. Los puntos no eran una moneda ni prometían nada, pero todo el mundo suponía que algún día valdrían algo. Esa espera duró dos años. Recién en septiembre de 2025 llegó el token LINEA, y una parte se repartió según los puntos acumulados."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Los puntos no son dinero",
+          "items": [
+            {
+              "text": "No prometen nada",
+              "cue": "no prometen nada"
+            },
+            {
+              "text": "Las reglas cambian",
+              "cue": "reglas"
+            },
+            {
+              "text": "Atraen cuentas falsas",
+              "cue": "cuentas falsas"
+            }
+          ],
+          "consejo": {
+            "text": "Usar una red por puntos es apostar tu tiempo y tus comisiones.",
+            "cue": "apostar tu tiempo"
+          },
+          "vo": "Conviene ser claros: los puntos no son dinero. No prometen nada, las reglas pueden cambiar en cualquier momento y atraen a gente que crea cuentas falsas para sumar más. Muchas personas pagaron comisiones durante meses esperando un premio que fue más chico de lo esperado. Usar una red por puntos es apostar tu tiempo y tus comisiones. Si la usás porque te sirve, los puntos son un extra; si es solo por los puntos, es una apuesta."
+        }
+      ]
+    },
+    {
+      "titulo": "La doble quema",
+      "sub": "Cada uso destruye monedas",
+      "icono": "moneda",
+      "vo": "Capítulo cinco. El token LINEA llegó con una idea original: la doble quema.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Qué pasa con cada comisión",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Pagás en ether",
+              "cue": "Pagás la comisión en ether"
+            },
+            {
+              "icono": "moneda",
+              "label": "20 % del ether",
+              "detalle": "Se quema",
+              "cue": "20 %"
+            },
+            {
+              "icono": "intercambio",
+              "label": "80 % compra LINEA",
+              "detalle": "Y lo quema",
+              "cue": "80 %"
+            }
+          ],
+          "vo": "Así funciona. Pagás la comisión en ether, como en casi todas las capas 2. De lo que queda después de pagar los costos, el 20 % del ether se quema, es decir, se envía a una dirección de la que nadie puede sacarlo. El otro 80 % se usa para comprar LINEA en el mercado, y esas monedas también se queman. Por eso se llama doble quema: cada uso de la red destruye un poco de ether y un poco de LINEA. La idea es atar el token al uso real."
+        },
+        {
+          "kind": "dato",
+          "head": "El reparto del token",
+          "datos": [
+            {
+              "valor": "85 %",
+              "etiqueta": "para el ecosistema y usuarios",
+              "cue": "85 %"
+            },
+            {
+              "valor": "15 %",
+              "etiqueta": "Consensys, bloqueado 5 años",
+              "cue": "15 %"
+            },
+            {
+              "valor": "0 %",
+              "etiqueta": "a fondos de inversión",
+              "cue": "fondos de inversión"
+            }
+          ],
+          "vo": "El reparto del token también fue distinto. Alrededor del 85 % quedó para el ecosistema, los usuarios y los programadores, administrado por un consorcio. El 15 % es de Consensys, bloqueado durante cinco años. Y no hubo parte para fondos de inversión, algo poco común. Ojo: que no haya fondos no significa que no haya concentración. Una empresa con el 15 % y un consorcio que administra el resto tienen mucho poder sobre la red."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Quema no es valor garantizado",
+          "items": [
+            {
+              "text": "Depende del uso de la red",
+              "cue": "depende del uso"
+            },
+            {
+              "text": "Pueden liberarse otras monedas",
+              "cue": "liberarse"
+            },
+            {
+              "text": "La regla puede cambiar",
+              "cue": "puede cambiar"
+            }
+          ],
+          "consejo": {
+            "text": "Ninguna quema hace segura a una moneda.",
+            "cue": "ninguna quema"
+          },
+          "vo": "Una aclaración necesaria. La quema depende del uso de la red: si hay poco uso, se quema poco. Al mismo tiempo pueden liberarse otras monedas, como las del ecosistema, y sumar más oferta que la que se quema. Y la regla puede cambiar por decisión de quienes administran. Como con las recompras de Optimism, ninguna quema hace segura a una moneda. Es un mecanismo, no una promesa."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Consorcio",
+              "definicion": "Grupo de organizaciones que administra fondos en común",
+              "cue": "Consorcio"
+            },
+            {
+              "termino": "Rendimiento nativo",
+              "definicion": "El ether depositado en la red se pone a participar en Ethereum",
+              "cue": "Rendimiento nativo"
+            },
+            {
+              "termino": "Comisión neta",
+              "definicion": "Lo que queda después de pagarle a Ethereum por los datos",
+              "cue": "Comisión neta"
+            }
+          ],
+          "vo": "Tres palabras de este capítulo. Consorcio: un grupo de organizaciones que administra fondos en común; en Linea, decide cómo se usa la parte del ecosistema. Rendimiento nativo: la red propuso que el ether depositado en ella se ponga a participar en Ethereum, y que esa ganancia vuelva a la red. Comisión neta: lo que queda de las comisiones después de pagarle a Ethereum por guardar los datos y a las computadoras que generan las pruebas. Sobre esa comisión neta se calcula la doble quema."
+        }
+      ]
+    },
+    {
+      "titulo": "El día que frenó la red",
+      "sub": "Junio de 2024",
+      "icono": "alerta",
+      "vo": "Capítulo seis. Un episodio que dice mucho sobre quién manda en una capa 2.",
+      "escenas": [
+        {
+          "kind": "alerta",
+          "titulo": "Frenar la red para frenar un robo",
+          "items": [
+            {
+              "text": "Roban un intercambio en Linea",
+              "cue": "intercambio"
+            },
+            {
+              "text": "El secuenciador se detiene",
+              "cue": "secuenciador"
+            },
+            {
+              "text": "Se bloquea al atacante",
+              "cue": "atacante"
+            }
+          ],
+          "consejo": {
+            "text": "Si pueden frenar a un ladrón, pueden frenar a cualquiera.",
+            "cue": "frenar a cualquiera"
+          },
+          "vo": "En junio de 2024, alguien robó varios millones de dólares de un intercambio que funcionaba en Linea. Para que el atacante no pudiera sacar el dinero de la red, el equipo detuvo el secuenciador: durante un rato, Linea dejó de producir bloques. Después, la red volvió a funcionar, con las direcciones del atacante bloqueadas. Muchos lo aplaudieron: frenaron a un ladrón. Otros se preocuparon, con una frase que resume el problema: si pueden frenar a un ladrón, pueden frenar a cualquiera."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Protección o censura",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "escudo",
+              "items": [
+                {
+                  "text": "Se evitó que el dinero saliera",
+                  "cue": "evitó"
+                },
+                {
+                  "text": "Una red joven necesita protección",
+                  "cue": "red joven"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Una empresa decide quién opera",
+                  "cue": "decide"
+                },
+                {
+                  "text": "Ethereum no haría algo así",
+                  "cue": "algo"
+                }
+              ]
+            }
+          ],
+          "vo": "Hay buenos argumentos de los dos lados. A favor: se evitó que el dinero robado saliera de la red, y una red joven, con poca historia, necesita formas de protegerse. En contra: una empresa decide quién puede operar, algo que en Ethereum no pasaría, porque nadie puede detener la red ni elegir a quién deja afuera. Es la misma discusión que vimos en Sui y en Hyperliquid. La respuesta depende de qué valorás más: protección o neutralidad."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Secuenciador, probador y etapa cero",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo siete, modo técnico. Qué protege a tus fondos en Linea.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cuatro piezas",
+          "capas": [
+            {
+              "titulo": "Secuenciador",
+              "detalle": "Uno solo, del equipo",
+              "icono": "servidor",
+              "cue": "secuenciador"
+            },
+            {
+              "titulo": "Probador",
+              "detalle": "Pruebas compatibles con Ethereum",
+              "icono": "chip",
+              "cue": "probador"
+            },
+            {
+              "titulo": "Verificador",
+              "detalle": "Contrato en Ethereum",
+              "icono": "diario",
+              "cue": "verificador"
+            },
+            {
+              "titulo": "Consejo y actualizaciones",
+              "detalle": "Pueden cambiar el código",
+              "icono": "llave",
+              "cue": "consejo"
+            }
+          ],
+          "vo": "Por dentro hay cuatro piezas. Un secuenciador, uno solo, operado por el equipo: es el que se detuvo en 2024. Un probador, que genera pruebas de que la ejecución fue igual a la de Ethereum, algo muy difícil de lograr. Un verificador, el contrato en Ethereum que acepta o rechaza esas pruebas. Y un consejo con llaves para actualizar el código. Esa última pieza, como en zkSync, es la que la deja en la etapa cero."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que todavía depende del equipo",
+          "items": [
+            {
+              "text": "Puede frenar la red",
+              "cue": "frenar la red"
+            },
+            {
+              "text": "Puede cambiar el código rápido",
+              "cue": "cambiar el código"
+            },
+            {
+              "text": "Puede bloquear direcciones",
+              "cue": "bloquear direcciones"
+            }
+          ],
+          "consejo": {
+            "text": "Etapa cero: confiás en el equipo.",
+            "cue": "equipo"
+          },
+          "vo": "Lo que todavía depende del equipo: puede frenar la red, como ya hizo; puede cambiar el código rápido, sin darte tiempo para salir; y puede bloquear direcciones en el secuenciador. Nada de eso pasa todos los días, y el equipo dice que quiere ir soltando esos poderes. Pero hoy, usar Linea es confiar en el equipo. Etapa cero significa exactamente eso."
+        },
+        {
+          "kind": "ideas",
+          "head": "Lo que promete para adelante",
+          "icono": "cohete",
+          "items": [
+            {
+              "text": "Más pruebas, más rápido",
+              "detalle": "Bajar costos y tiempos",
+              "cue": "pruebas más rápidas"
+            },
+            {
+              "text": "Repartir el secuenciador",
+              "detalle": "Que no dependa de uno",
+              "cue": "repartir el secuenciador"
+            },
+            {
+              "text": "Más tiempo para salir",
+              "detalle": "Subir de etapa",
+              "cue": "subir de etapa"
+            }
+          ],
+          "vo": "¿Qué promete para adelante? Pruebas más rápidas y más baratas, que bajen el tiempo hasta la finalidad. Repartir el secuenciador entre varios participantes, para que la red no dependa de una sola computadora ni de una sola empresa. Y dar más tiempo para salir antes de cada cambio, para subir de etapa. Son promesas razonables, pero conviene evaluar la red por lo que es hoy, no por lo que promete."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en Linea.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "Paga las comisiones",
+              "cue": "ether"
+            },
+            {
+              "ticker": "LINEA",
+              "color": "#61DFFF",
+              "nombre": "LINEA",
+              "rol": "Se compra y se quema con el uso",
+              "cue": "LINEA"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital",
+              "cue": "USDC"
+            }
+          ],
+          "vo": "El ether paga todas las comisiones, y además la red ofrece que el ether depositado genere un rendimiento, porque una parte se pone a participar en Ethereum. LINEA es el token que se compra y se quema con el uso; no se usa para votar, algo raro entre las capas 2. Y USDC es el dólar digital principal. La conexión con MetaMask hace que muchas personas lleguen a Linea casi sin darse cuenta, desde un menú de la billetera."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué se hace en Linea",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Cambios y préstamos",
+              "detalle": "Las aplicaciones de siempre",
+              "cue": "préstamos"
+            },
+            {
+              "text": "Pagos desde la billetera",
+              "detalle": "Con tarjeta conectada",
+              "cue": "pagos"
+            },
+            {
+              "text": "Campañas y juegos",
+              "detalle": "Mucho movimiento por incentivos",
+              "cue": "campañas"
+            }
+          ],
+          "vo": "¿Qué se hace en Linea? Lo mismo que en las otras capas 2 compatibles con Ethereum: cambios de monedas y préstamos, con las aplicaciones de siempre. También pagos: la empresa lanzó una tarjeta conectada a la billetera, que usa la red para mover los fondos. Y mucho movimiento por campañas y juegos, que suben la actividad mientras hay premios y la bajan cuando terminan. Por eso, mirar cuánta gente usa una red durante una campaña dice poco de cuánta la va a usar después."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Pruebas y compatibilidad",
+                  "cue": "compatibilidad"
+                },
+                {
+                  "text": "Muy fácil desde la billetera",
+                  "cue": "fácil desde la billetera"
+                },
+                {
+                  "text": "Retiros en horas",
+                  "cue": "retiros"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Etapa cero",
+                  "cue": "etapa cero"
+                },
+                {
+                  "text": "Ya frenó la red una vez",
+                  "cue": "frenó la red"
+                },
+                {
+                  "text": "Mucho poder en una empresa",
+                  "cue": "mucho poder"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: pruebas matemáticas y compatibilidad con Ethereum al mismo tiempo, un acceso muy fácil desde la billetera más usada y retiros a Ethereum en horas. En contra: etapa cero, con un equipo que puede cambiar el código rápido; ya frenó la red una vez y puede volver a hacerlo; y mucho poder concentrado en una empresa que tiene la billetera, el acceso y la red."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Aplicaciones de Ethereum, más barato",
+                  "cue": "más barato"
+                },
+                {
+                  "text": "Retirar rápido a Ethereum",
+                  "cue": "retirar rápido"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si buscás neutralidad",
+                  "cue": "neutralidad"
+                },
+                {
+                  "text": "Si la usás solo por puntos",
+                  "cue": "solo por puntos"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para usar aplicaciones de Ethereum más barato y para retirar rápido a Ethereum cuando lo necesitás. Pensalo dos veces si buscás neutralidad, porque una empresa puede frenar la red y bloquear direcciones, o si la usás solo por puntos o por un reparto futuro: eso es una apuesta, no un uso."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Es la red de los creadores de MetaMask",
+              "cue": "creadores de MetaMask"
+            },
+            {
+              "text": "Pruebas y compatibilidad con Ethereum",
+              "cue": "compatibilidad"
+            },
+            {
+              "text": "Los puntos no son dinero",
+              "cue": "no son dinero"
+            },
+            {
+              "text": "Cada uso quema ether y LINEA",
+              "cue": "quema ether y LINEA"
+            },
+            {
+              "text": "En 2024 frenó la red para frenar un robo",
+              "cue": "frenó la red"
+            }
+          ],
+          "proximoCue": "Unichain",
+          "vo": "Recapitulando: Linea es la red de los creadores de MetaMask, una empresa con billetera, acceso y red. Combina pruebas matemáticas con compatibilidad con Ethereum. Repartió puntos durante dos años, y los puntos no son dinero. Cada uso quema ether y LINEA, aunque eso no garantiza nada. Y en 2024 frenó la red para frenar un robo, mostrando cuánto depende todavía de su equipo. En el próximo video vamos a ver Unichain, la red que armó el intercambio descentralizado más grande de Ethereum. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

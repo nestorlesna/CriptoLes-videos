@@ -1,0 +1,36 @@
+TÍTULO
+Tokens falsos en intercambios descentralizados | Cripto desde cero
+
+DESCRIPCIÓN
+COPIAS CON NOMBRE CONOCIDO
+
+En un intercambio descentralizado, cualquiera puede crear un token que se llame igual que uno famoso.
+
+EN ESTE VIDEO
+1. Por qué hay copias
+2. Cómo detectarlas
+3. Qué hacer
+
+LA IDEA CLAVE
+El nombre se copia; la dirección del contrato, no.
+
+GLOSARIO
+- Dirección del contrato: el identificador único de un token.
+- Token: moneda creada sobre una red.
+
+OJO CON
+Comprobá la dirección del contrato en la fuente oficial antes de cambiar.
+
+SERIE LAS GRANDES REDES · Video completo: Unichain: la red de un exchange descentralizado (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Estafas #Unichain #DeFi #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+token falso, estafa token, dirección de contrato, uniswap, defi seguridad, unichain, criptomonedas en español, cripto desde cero, las grandes redes

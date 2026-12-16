@@ -1,0 +1,768 @@
+{
+  "slug": "celestia",
+  "titulo": "Celestia: una red que solo guarda datos",
+  "red": "Celestia",
+  "color": "#7B2BF9",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Chainlink: el puente entre las blockchains y el mundo",
+  "miniatura": {
+    "ticker": "TIA",
+    "titulo": [
+      "Celestia",
+      "**una red que**",
+      "**solo guarda datos**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Celestia explicada: la red que solo guarda datos | Cripto desde cero",
+    "descripcion": "Celestia — Una blockchain que no ejecuta contratos ni aplicaciones: solo ordena y guarda datos para que otras redes los usen. La idea de las blockchains modulares.\n\nTrigésima quinta entrega de la serie sobre las grandes redes. Con ejemplos claros: las cuatro tareas de una blockchain, qué es la disponibilidad de datos, cómo se verifica sin descargar todo, quién usa Celestia, cómo fue el reparto de TIA y en qué compite con Ethereum.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Disponibilidad de datos: garantía de que los datos de un bloque se publicaron y cualquiera puede verlos.\n• Blockchain modular: red que separa sus tareas en varias capas o redes.\n• Muestreo: revisar pedacitos al azar en vez de todo.\n• Blob: paquete de datos que una red publica en otra.\n\nOJO CON\nQue una red guarde los datos no quiere decir que respalde las aplicaciones que los publican: cada rollup tiene sus propios riesgos. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Celestia #TIA #Modular #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "celestia",
+      "celestia explicada",
+      "qué es celestia",
+      "tia",
+      "disponibilidad de datos",
+      "blockchain modular",
+      "data availability",
+      "rollups",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 35",
+        "titulo": [
+          "Celestia",
+          "**una red que**",
+          "**solo guarda datos**"
+        ],
+        "sub": "Una blockchain con una sola tarea",
+        "ticker": "TIA",
+        "vo": "Casi todas las redes de esta serie hacen muchas cosas a la vez: reciben operaciones, las ejecutan, las ordenan y guardan todo. Celestia decidió hacer una sola: ordenar y guardar datos, para que otras redes los usen. No tiene contratos inteligentes ni aplicaciones propias. Parece poco, pero resuelve uno de los problemas más difíciles de las capas 2. Nació de un trabajo académico, abrió en 2023 con un reparto masivo de su moneda, TIA, y hoy compite con el propio Ethereum. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué tareas tiene una blockchain?",
+              "cue": "qué tareas"
+            },
+            {
+              "text": "¿Qué es la disponibilidad de datos?",
+              "cue": "disponibilidad de datos"
+            },
+            {
+              "text": "¿Quién usa Celestia?",
+              "cue": "quién usa"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué tareas tiene una blockchain, y por qué separarlas. Segunda: qué es la disponibilidad de datos, el nombre técnico de lo que hace Celestia, y por qué importa tanto. Tercera: quién usa Celestia y con quién compite. Al final vas a entender una palabra que se escucha mucho: modular."
+        }
+      ]
+    },
+    {
+      "titulo": "De LazyLedger a Celestia",
+      "sub": "Una idea académica",
+      "icono": "libro",
+      "vo": "Capítulo dos. Celestia empezó como un trabajo de investigación con otro nombre.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De un paper a una red",
+          "eventos": [
+            {
+              "fecha": "2019",
+              "titulo": "LazyLedger",
+              "detalle": "Un paper académico",
+              "cue": "En 2019"
+            },
+            {
+              "fecha": "2021",
+              "titulo": "Celestia",
+              "detalle": "Nuevo nombre, empresa",
+              "cue": "En 2021"
+            },
+            {
+              "fecha": "oct 2023",
+              "titulo": "Red principal y TIA",
+              "detalle": "Con un gran reparto",
+              "cue": "En octubre de 2023"
+            },
+            {
+              "fecha": "oct 2024",
+              "titulo": "Desbloqueo",
+              "detalle": "Monedas de inversores y equipo",
+              "cue": "En octubre de 2024"
+            }
+          ],
+          "vo": "En 2019, Mustafa Al-Bassam, entonces investigador en Londres, publicó junto a otros autores un paper llamado LazyLedger: una blockchain perezosa, que no ejecuta nada y solo ordena datos. En 2021 el proyecto pasó a llamarse Celestia y se armó una empresa. En octubre de 2023 abrió la red principal con su moneda, TIA, y un reparto gratuito a cientos de miles de direcciones. En octubre de 2024 se liberó una parte grande de las monedas de inversores y equipo."
+        },
+        {
+          "kind": "cita",
+          "head": "La idea en una frase",
+          "estilo": "oscura",
+          "fuente": "La propuesta de LazyLedger",
+          "texto": "Una blockchain que **solo ordena y publica** datos",
+          "vo": "La idea en una frase: una blockchain que solo ordena y publica datos. No le importa qué significan; eso lo deciden las redes que los usan. Es como un archivo público donde cualquiera puede dejar una carpeta: el archivo garantiza que la carpeta está y en qué orden llegó, pero no la lee."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Paper",
+              "definicion": "Trabajo de investigación publicado",
+              "cue": "Paper"
+            },
+            {
+              "termino": "Reparto gratuito",
+              "definicion": "Monedas que se regalan a ciertos usuarios",
+              "cue": "Reparto gratuito"
+            }
+          ],
+          "vo": "Dos palabras. Paper: un trabajo de investigación publicado, que otros pueden revisar y criticar; muchas redes, como Bitcoin, empezaron así. Reparto gratuito: monedas que se regalan a ciertos usuarios, por ejemplo a quienes habían usado otras redes. En inglés se dice airdrop, y es también una de las excusas favoritas de los estafadores."
+        }
+      ]
+    },
+    {
+      "titulo": "Las cuatro tareas de una blockchain",
+      "sub": "Monolítica o modular",
+      "icono": "bloques",
+      "vo": "Capítulo tres. Para entender Celestia hay que separar lo que hace una blockchain.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cuatro tareas",
+          "capas": [
+            {
+              "titulo": "Ejecutar",
+              "detalle": "Calcular el resultado de cada operación",
+              "icono": "chip",
+              "cue": "Ejecutar"
+            },
+            {
+              "titulo": "Ordenar",
+              "detalle": "Decidir qué va primero",
+              "icono": "reloj",
+              "cue": "Ordenar"
+            },
+            {
+              "titulo": "Guardar datos",
+              "detalle": "Publicarlos para que todos los vean",
+              "icono": "diario",
+              "cue": "Guardar"
+            },
+            {
+              "titulo": "Resolver",
+              "detalle": "Ser el juez final si hay disputa",
+              "icono": "balanza",
+              "cue": "Resolver"
+            }
+          ],
+          "vo": "Toda blockchain hace cuatro tareas. Ejecutar: calcular el resultado de cada operación, por ejemplo cuánto queda en cada cuenta. Ordenar: decidir qué operación va primero, que es lo que hace el consenso. Guardar datos: publicarlos para que cualquiera pueda revisarlos. Y resolver: ser el juez final si hay una disputa. Bitcoin, Ethereum o Solana hacen las cuatro en la misma red."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Dos formas de armar redes",
+          "cols": [
+            {
+              "titulo": "Monolítica",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Todo en una red",
+                  "cue": "todo en una red"
+                },
+                {
+                  "text": "Más simple de entender",
+                  "cue": "más simple"
+                }
+              ]
+            },
+            {
+              "titulo": "Modular",
+              "icono": "bloques",
+              "items": [
+                {
+                  "text": "Cada tarea en una capa",
+                  "cue": "cada tarea"
+                },
+                {
+                  "text": "Más piezas que pueden fallar",
+                  "cue": "más piezas"
+                }
+              ]
+            }
+          ],
+          "vo": "Hay dos formas de armar redes. Monolítica: todo en una red, como Solana; es más simple de entender y todo comparte la misma seguridad. Modular: cada tarea en una capa distinta, por ejemplo un rollup que ejecuta, Celestia que guarda los datos y Ethereum que resuelve. Escala mejor, pero hay más piezas que pueden fallar, y cada una con sus propias reglas."
+        },
+        {
+          "kind": "analogia",
+          "head": "Una cocina de restaurante",
+          "a": {
+            "icono": "persona",
+            "label": "Un cocinero hace todo",
+            "detalle": "Corta, cocina y sirve",
+            "cue": "un cocinero"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "grupo",
+            "label": "Una cocina por puestos",
+            "detalle": "Cada uno, una tarea",
+            "cue": "por puestos"
+          },
+          "nota": {
+            "text": "Celestia es el puesto que guarda las comandas.",
+            "cue": "comandas"
+          },
+          "vo": "Pensalo como una cocina. En un restaurante chico, un cocinero hace todo: corta, cocina y sirve. En uno grande, la cocina se arma por puestos, y cada persona hace una tarea. Celestia es el puesto que guarda las comandas: no cocina nada, pero garantiza que cada pedido quedó anotado y que cualquiera puede leerlo."
+        }
+      ]
+    },
+    {
+      "titulo": "Qué es la disponibilidad de datos",
+      "sub": "El problema que resuelve",
+      "icono": "lupa",
+      "vo": "Capítulo cuatro. La disponibilidad de datos suena técnica, pero la idea es simple.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Por qué importan los datos",
+          "nodos": [
+            {
+              "icono": "servidor",
+              "label": "Un rollup ejecuta",
+              "detalle": "Fuera de la red principal",
+              "cue": "un rollup"
+            },
+            {
+              "icono": "diario",
+              "label": "Publica los datos",
+              "detalle": "Para que se puedan revisar",
+              "cue": "publica"
+            },
+            {
+              "icono": "lupa",
+              "label": "Cualquiera verifica",
+              "detalle": "O reclama si hay un error",
+              "cue": "cualquiera"
+            }
+          ],
+          "vo": "Recordá cómo funciona un rollup, que vimos en capas 2. Un rollup ejecuta las operaciones fuera de la red principal. Después publica los datos de lo que hizo, para que cualquiera pueda revisarlos y, si hay un error o una trampa, reclamar. Si los datos no se publican, nadie puede verificar nada: tenés que confiar en el operador. Por eso la disponibilidad de datos es la pieza que hace seguro a un rollup."
+        },
+        {
+          "kind": "analogia",
+          "head": "Un acta que nadie puede ver",
+          "a": {
+            "icono": "diario",
+            "label": "Acta escondida",
+            "detalle": "Dicen que está bien",
+            "cue": "acta está escondida"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "lupa",
+            "label": "Acta pública",
+            "detalle": "La podés leer",
+            "cue": "acta pública"
+          },
+          "nota": {
+            "text": "Si no podés leerla, no podés reclamar.",
+            "cue": "no podés reclamar"
+          },
+          "vo": "Imaginá una votación donde te dicen el resultado, pero el acta está escondida: te aseguran que está todo bien. Con un acta pública, la podés leer y contar vos. Disponibilidad de datos es eso: que el acta esté a la vista. Si no podés leerla, no podés reclamar, aunque el resultado esté mal."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Datos fuera de la red principal",
+          "items": [
+            {
+              "text": "Más baratos",
+              "cue": "más barato"
+            },
+            {
+              "text": "Otra seguridad",
+              "cue": "otra seguridad"
+            },
+            {
+              "text": "Hay que saber dónde están",
+              "cue": "dónde están"
+            }
+          ],
+          "consejo": {
+            "text": "Cuando uses un rollup, preguntá dónde publica sus datos.",
+            "cue": "dónde publica"
+          },
+          "vo": "Publicar datos en Celestia en vez de Ethereum es más barato, pero no es gratis en seguridad. Es otra seguridad: la de los validadores de Celestia y su moneda, no la de Ethereum. No es mejor ni peor por sí mismo, pero hay que saber dónde están los datos. Cuando uses un rollup, preguntá dónde publica sus datos."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Verificar sin descargar todo",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. El truco que hace posible a Celestia.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Muestreo de datos",
+          "nodos": [
+            {
+              "icono": "bloques",
+              "label": "Bloque extendido",
+              "detalle": "Con datos de sobra",
+              "cue": "se extiende"
+            },
+            {
+              "icono": "celular",
+              "label": "Nodo liviano",
+              "detalle": "Pide pedacitos al azar",
+              "cue": "pedacitos al azar"
+            },
+            {
+              "icono": "check",
+              "label": "Si todos llegan",
+              "detalle": "El bloque está disponible",
+              "cue": "si todos llegan"
+            }
+          ],
+          "vo": "El truco se llama muestreo de disponibilidad de datos. Cada bloque se extiende con datos de sobra, calculados con una técnica matemática. Un nodo liviano, por ejemplo en un celular, no descarga el bloque entero: pide pedacitos al azar. Si todos llegan, es casi seguro que el bloque está disponible completo. Cuantos más nodos livianos muestrean, más grandes pueden ser los bloques sin perder seguridad."
+        },
+        {
+          "kind": "dato",
+          "head": "Por qué alcanza con pedacitos",
+          "datos": [
+            {
+              "valor": "×2",
+              "etiqueta": "los datos se duplican con redundancia",
+              "cue": "se duplican"
+            },
+            {
+              "valor": "mitad",
+              "etiqueta": "alcanza para reconstruir todo",
+              "cue": "la mitad"
+            },
+            {
+              "valor": "pocas",
+              "etiqueta": "muestras para estar casi seguro",
+              "cue": "pocas muestras"
+            }
+          ],
+          "vo": "¿Por qué alcanza con pedacitos? Porque los datos se duplican con redundancia: con la mitad se puede reconstruir el todo. Entonces, para esconder algo, quien produce el bloque tendría que esconder más de la mitad, y con pocas muestras al azar eso se nota casi siempre. Es la misma idea que permite leer un código QR rayado."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Codificación de borrado",
+              "definicion": "Agregar datos de sobra para reconstruir lo que falte",
+              "cue": "Codificación de borrado"
+            },
+            {
+              "termino": "Nodo liviano",
+              "definicion": "Verifica sin guardar todo",
+              "cue": "Nodo liviano"
+            },
+            {
+              "termino": "Blob",
+              "definicion": "Paquete de datos que una red publica",
+              "cue": "Blob"
+            }
+          ],
+          "vo": "Tres palabras. Codificación de borrado: agregar datos de sobra para poder reconstruir lo que falte, como en el código QR. Nodo liviano: un programa que verifica sin guardar todo, y que en Celestia ayuda a la seguridad. Blob: un paquete de datos que una red publica en Celestia, pagando una comisión en TIA según su tamaño."
+        },
+        {
+          "kind": "capas",
+          "head": "Cómo está armada",
+          "capas": [
+            {
+              "titulo": "Cosmos SDK",
+              "detalle": "La base de la red",
+              "icono": "codigo",
+              "cue": "Cosmos SDK"
+            },
+            {
+              "titulo": "Validadores con TIA",
+              "detalle": "Ordenan y firman",
+              "icono": "grupo",
+              "cue": "validadores"
+            },
+            {
+              "titulo": "Nodos livianos",
+              "detalle": "Muestrean",
+              "icono": "celular",
+              "cue": "nodos livianos"
+            }
+          ],
+          "vo": "Celestia está armada con el Cosmos SDK, que vimos en el video anterior, así que tiene finalidad rápida y se conecta por IBC. Los validadores, que participan con TIA, ordenan y firman los bloques. Y los nodos livianos muestrean, para que cualquiera pueda comprobar que los datos están, sin confiar en los validadores."
+        }
+      ]
+    },
+    {
+      "titulo": "Quién la usa y con quién compite",
+      "sub": "Rollups y blobs de Ethereum",
+      "icono": "red",
+      "vo": "Capítulo seis. ¿Quién publica datos en Celestia?",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Quién publica en Celestia",
+          "icono": "red",
+          "items": [
+            {
+              "text": "Rollups que ejecutan aparte",
+              "detalle": "Y resuelven en Ethereum",
+              "cue": "resuelven en Ethereum"
+            },
+            {
+              "text": "Rollups soberanos",
+              "detalle": "Que se resuelven solos",
+              "cue": "soberanos"
+            },
+            {
+              "text": "Aplicaciones con su propia cadena",
+              "detalle": "Que quieren datos baratos",
+              "cue": "datos baratos"
+            }
+          ],
+          "vo": "Tres tipos de usuarios. Rollups que ejecutan aparte y resuelven en Ethereum, pero publican sus datos en Celestia porque es más barato. Rollups soberanos, que no tienen juez externo y se resuelven solos, usando Celestia solo para ordenar y publicar. Y aplicaciones con su propia cadena que quieren datos baratos. La lista cambia mucho; lo importante es saber qué combinación usa la red que te interesa."
+        },
+        {
+          "kind": "comparacion",
+          "head": "La competencia",
+          "cols": [
+            {
+              "titulo": "Blobs de Ethereum",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Desde marzo de 2024",
+                  "cue": "marzo de 2024"
+                },
+                {
+                  "text": "La seguridad de Ethereum",
+                  "cue": "la seguridad de Ethereum"
+                }
+              ]
+            },
+            {
+              "titulo": "Celestia",
+              "icono": "diario",
+              "items": [
+                {
+                  "text": "Más espacio por bloque",
+                  "cue": "más espacio"
+                },
+                {
+                  "text": "Su propia seguridad",
+                  "cue": "su propia seguridad"
+                }
+              ]
+            }
+          ],
+          "vo": "La competencia más fuerte es el propio Ethereum. Desde marzo de 2024, Ethereum tiene sus propios blobs, un espacio barato para datos de rollups, con la seguridad de Ethereum. Celestia responde con más espacio por bloque y comisiones más bajas, pero con su propia seguridad. Para muchos rollups, la elección es entre más barato o más ligado a Ethereum."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que todavía se discute",
+          "items": [
+            {
+              "text": "¿Cuánto vale guardar datos?",
+              "cue": "cuánto vale"
+            },
+            {
+              "text": "Comisiones muy bajas",
+              "cue": "muy bajas"
+            },
+            {
+              "text": "La seguridad depende de TIA",
+              "cue": "depende de TIA"
+            }
+          ],
+          "consejo": {
+            "text": "Una red barata de usar no garantiza que su moneda gane algo.",
+            "cue": "no garantiza"
+          },
+          "vo": "Hay un debate abierto. ¿Cuánto vale guardar datos? Si las comisiones son muy bajas, la red cobra poco, y los validadores dependen sobre todo de la emisión de monedas nuevas. Y la seguridad depende de TIA: si su valor cae, atacar la red cuesta menos. En 2026 hubo propuestas para cobrar por capacidad reservada y que esos ingresos reemplacen parte de la emisión. Una red barata de usar no garantiza que su moneda gane algo."
+        }
+      ]
+    },
+    {
+      "titulo": "TIA y su reparto",
+      "sub": "Una moneda repartida a muchos",
+      "icono": "regalo",
+      "vo": "Capítulo siete. La moneda de Celestia y cómo llegó a manos de la gente.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Para qué sirve TIA",
+          "icono": "moneda",
+          "items": [
+            {
+              "text": "Pagar los blobs",
+              "detalle": "Según su tamaño",
+              "cue": "pagar los blobs"
+            },
+            {
+              "text": "Participar",
+              "detalle": "Asegura la red",
+              "cue": "participar"
+            },
+            {
+              "text": "Votar cambios",
+              "detalle": "En la gobernanza",
+              "cue": "votar"
+            }
+          ],
+          "vo": "TIA tiene tres usos. Pagar los blobs: cada red que publica datos paga en TIA según su tamaño. Participar: los validadores y quienes les delegan bloquean TIA para asegurar la red y reciben premios. Y votar cambios en la gobernanza, como en las cadenas de Cosmos."
+        },
+        {
+          "kind": "linea",
+          "head": "El reparto y los desbloqueos",
+          "eventos": [
+            {
+              "fecha": "oct 2023",
+              "titulo": "Reparto gratuito",
+              "detalle": "A usuarios de otras redes",
+              "cue": "reparto"
+            },
+            {
+              "fecha": "oct 2024",
+              "titulo": "Primer desbloqueo grande",
+              "detalle": "Inversores y equipo",
+              "cue": "un año después"
+            },
+            {
+              "fecha": "después",
+              "titulo": "Desbloqueos mensuales",
+              "detalle": "Durante años",
+              "cue": "cada mes"
+            }
+          ],
+          "vo": "Al abrir, en octubre de 2023, Celestia hizo un reparto gratuito a usuarios de otras redes y a investigadores. Fue uno de los repartos más comentados del año. Un año después, en octubre de 2024, se liberó un primer tramo grande de monedas de inversores y del equipo, que hasta ahí estaban bloqueadas. Y desde entonces se liberan más cada mes, durante años."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Desbloqueos y emisión",
+          "items": [
+            {
+              "text": "Más monedas en circulación",
+              "cue": "más monedas"
+            },
+            {
+              "text": "Muchos inversores tempranos",
+              "cue": "inversores tempranos"
+            },
+            {
+              "text": "Repartos falsos",
+              "cue": "repartos falsos"
+            }
+          ],
+          "consejo": {
+            "text": "Antes de leer el valor de una moneda, mirá su calendario de desbloqueos.",
+            "cue": "calendario de desbloqueos"
+          },
+          "vo": "Dos cosas a tener en cuenta. Con cada desbloqueo hay más monedas en circulación, y muchas pertenecen a inversores tempranos que las consiguieron muy barato. Y la fama de los repartos gratuitos atrae repartos falsos, que te piden conectar la billetera. Antes de leer el valor de una moneda, mirá su calendario de desbloqueos."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver alrededor de Celestia.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "TIA",
+              "color": "#7B2BF9",
+              "nombre": "TIA",
+              "rol": "Blobs, participación y votos",
+              "cue": "TIA"
+            },
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "La de muchos rollups que publican acá",
+              "cue": "ether"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital que llega por IBC",
+              "cue": "USDC"
+            }
+          ],
+          "vo": "TIA paga los blobs, se usa para participar y para votar. El ether es la moneda de muchos rollups que publican sus datos en Celestia pero resuelven en Ethereum: usás ether en el rollup y el rollup paga TIA por vos. Y USDC, el dólar digital, llega a Celestia por IBC, como en el resto del mundo Cosmos."
+        },
+        {
+          "kind": "ideas",
+          "head": "Cómo la usás sin saberlo",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Usás un rollup",
+              "detalle": "Que publica acá",
+              "cue": "usás un rollup"
+            },
+            {
+              "text": "Pagás en otra moneda",
+              "detalle": "El rollup paga TIA",
+              "cue": "pagás en otra moneda"
+            },
+            {
+              "text": "Verificás desde el celular",
+              "detalle": "Con un nodo liviano",
+              "cue": "desde el celular"
+            }
+          ],
+          "vo": "Lo curioso es que podés usar Celestia sin saberlo. Usás un rollup que publica sus datos acá. Pagás en otra moneda, la del rollup, y el rollup paga TIA por vos. Y si querés, podés verificar desde el celular, con un nodo liviano: es una de las pocas redes donde un usuario común aporta a la seguridad."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Datos baratos",
+                  "cue": "datos baratos"
+                },
+                {
+                  "text": "Verificable desde un celular",
+                  "cue": "celular"
+                },
+                {
+                  "text": "Una idea nueva y probada",
+                  "cue": "idea nueva"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Seguridad distinta de Ethereum",
+                  "cue": "distinta de Ethereum"
+                },
+                {
+                  "text": "Compite con los blobs",
+                  "cue": "compite"
+                },
+                {
+                  "text": "Muchos desbloqueos",
+                  "cue": "desbloqueos"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: datos baratos para rollups, verificación posible desde un celular, y una idea nueva y probada en la práctica que cambió cómo se piensan las redes. En contra: una seguridad distinta de Ethereum, que no todos los usuarios entienden; compite con los blobs del propio Ethereum; y una moneda con muchos desbloqueos en el calendario."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo importa?",
+          "cols": [
+            {
+              "titulo": "Te conviene saberlo",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Si usás rollups nuevos",
+                  "cue": "rollups nuevos"
+                },
+                {
+                  "text": "Si te interesa cómo escalan las redes",
+                  "cue": "cómo escalan"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si confundís dónde están tus datos",
+                  "cue": "dónde están tus datos"
+                },
+                {
+                  "text": "Si te ofrecen repartos por mensaje",
+                  "cue": "repartos por mensaje"
+                }
+              ]
+            }
+          ],
+          "vo": "Te conviene saberlo si usás rollups nuevos, porque muchos publican acá, o si te interesa cómo escalan las redes. Pensalo dos veces si confundís dónde están tus datos y dónde está la seguridad de lo que usás, o si te ofrecen repartos por mensaje: los oficiales no llegan así."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Una red que solo guarda datos",
+              "cue": "solo guarda datos"
+            },
+            {
+              "text": "Cuatro tareas que se pueden separar",
+              "cue": "cuatro tareas"
+            },
+            {
+              "text": "Datos a la vista para poder reclamar",
+              "cue": "reclamar"
+            },
+            {
+              "text": "Se verifica con pedacitos al azar",
+              "cue": "pedacitos"
+            },
+            {
+              "text": "Compite con los blobs de Ethereum",
+              "cue": "blobs"
+            }
+          ],
+          "proximoCue": "Chainlink",
+          "vo": "Recapitulando: Celestia es una red que solo guarda datos para otras. Separa una de las cuatro tareas de una blockchain, la de publicar datos. Garantiza que estén a la vista para poder reclamar. Se verifica pidiendo pedacitos al azar, sin descargar todo. Y compite con los blobs de Ethereum. En el próximo video vamos a ver Chainlink, que no es una blockchain como las demás: es el puente entre las blockchains y los datos del mundo real. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

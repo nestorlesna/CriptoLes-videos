@@ -1,0 +1,165 @@
+{
+  "slug": "red-atom-para-que-sirve-atom",
+  "titulo": "¿Para qué sirve ATOM?",
+  "nivel": "Redes",
+  "descripcion": "Las herramientas de Cosmos son gratis y las cadenas no le pagan al Hub. Entonces, ¿qué hace ATOM? Una pregunta que la red discute desde hace años.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cosmos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Para qué sirve ATOM si Cosmos es gratis? | Cripto desde cero",
+    "descripcion": "¿PARA QUÉ SIRVE ATOM?\n\nLas cadenas hechas con Cosmos no le pagan nada al Hub. Por eso la red discute hace años qué papel tiene su moneda.\n\nEN ESTE VIDEO\n1. Qué hace el Hub\n2. Por qué ATOM no cobra peaje\n3. Qué cambió en 2026\n\nLA IDEA CLAVE\nQue una tecnología se use mucho no quiere decir que su moneda capture ese uso.\n\nGLOSARIO\n- Cosmos Hub: la primera cadena de Cosmos.\n- Inflación: emisión de monedas nuevas cada año.\n\nOJO CON\nSi no participás, la inflación achica tu parte del total.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Cosmos #ATOM #CosmosHub #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "atom",
+      "cosmos hub",
+      "para qué sirve atom",
+      "inflación atom",
+      "cosmos",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Para qué",
+        "sirve ATOM?"
+      ],
+      "sub": "La pregunta de Cosmos",
+      "icono": "pregunta",
+      "orbita": [
+        "moneda",
+        "red",
+        "grupo",
+        "balanza"
+      ],
+      "vo": "Las herramientas de Cosmos son gratis y nadie le paga al Hub por usarlas. ¿Para qué sirve ATOM, entonces?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "Hub"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "La primera cadena",
+          "cue": "primera cadena"
+        },
+        {
+          "text": "Iba a ser el centro",
+          "cue": "centro"
+        }
+      ],
+      "vo": "El Hub es la primera cadena de Cosmos. La idea original era que fuera el centro de todas las demás."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin",
+        "peaje"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "Las cadenas se conectan directo",
+          "cue": "directo"
+        },
+        {
+          "text": "Código abierto",
+          "cue": "código es abierto"
+        }
+      ],
+      "vo": "Pero las cadenas se conectan directo entre sí, y el código es abierto. Nadie está obligado a pasar por el Hub."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Qué hace",
+        "ATOM"
+      ],
+      "items": [
+        {
+          "text": "Paga comisiones del Hub",
+          "cue": "comisiones"
+        },
+        {
+          "text": "Asegura con participación",
+          "cue": "participación"
+        },
+        {
+          "text": "Vota cambios",
+          "cue": "vota"
+        }
+      ],
+      "vo": "Hoy ATOM paga las comisiones del Hub, lo asegura con participación y sirve para votar sus cambios."
+    },
+    {
+      "kind": "concepto",
+      "badge": "DIC 2026",
+      "head": [
+        "Menos",
+        "emisión"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Recorte de 22 %",
+          "cue": "22 %"
+        },
+        {
+          "text": "Tope de 10 % anual",
+          "cue": "10 %"
+        }
+      ],
+      "vo": "En diciembre de 2026 se votó recortar la emisión cerca de 22 %, para volver al tope de 10 % anual."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Ojo con la inflación",
+      "items": [
+        {
+          "text": "Se emite todo el tiempo",
+          "cue": "se emite"
+        },
+        {
+          "text": "Sin participar, tu parte se achica",
+          "cue": "se achica"
+        }
+      ],
+      "consejo": "Las reglas se votan y cambian.",
+      "vo": "ATOM se emite todo el tiempo: sin participar, tu parte del total se achica. Y las reglas se votan y cambian."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "El Hub no cobra peaje",
+          "cue": "peaje"
+        },
+        {
+          "text": "ATOM asegura y vota",
+          "cue": "asegura"
+        },
+        {
+          "text": "Su papel sigue en debate",
+          "cue": "debate"
+        }
+      ],
+      "vo": "El Hub no cobra peaje, ATOM asegura y vota, y su papel sigue en debate. El video completo de Cosmos está en el canal.",
+      "proximo": "Cosmos: el internet de las blockchains (video completo)"
+    }
+  ]
+}

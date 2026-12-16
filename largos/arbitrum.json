@@ -1,0 +1,800 @@
+{
+  "slug": "arbitrum",
+  "titulo": "Arbitrum: el rollup que nació en Princeton",
+  "red": "Arbitrum",
+  "color": "#28A0F0",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Optimism: el código que comparten muchas redes",
+  "miniatura": {
+    "ticker": "ARB",
+    "titulo": [
+      "Arbitrum",
+      "**el rollup que nació**",
+      "**en Princeton**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Arbitrum explicado: el rollup que nació en Princeton | Cripto desde cero",
+    "descripcion": "Arbitrum — Un trabajo de universidad sobre cómo resolver discusiones se convirtió en la capa 2 que más valor guarda sobre Ethereum. Historia, funcionamiento, la DAO y la red de redes.\n\nDecimosexta entrega de la serie sobre las grandes redes. Con ejemplos claros: cómo se resuelve una impugnación partiendo la cuenta en pedazos, qué vota la DAO con ARB, qué cambió con BoLD, qué es Timeboost y por qué hasta una casa de bolsa armó su propia cadena con este código.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Rollup optimista: capa 2 que supone que todo está bien y deja un plazo para impugnar.\n• DAO: organización que decide con votos de los poseedores de un token.\n• BoLD: sistema que permite a cualquiera defender el resultado correcto.\n• Orbit: cadenas propias construidas con el código de Arbitrum.\n\nOJO CON\nARB sirve para votar, no para pagar comisiones. Y un consejo de doce personas todavía puede actuar en una emergencia. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Arbitrum #ARB #CapasDos #Ethereum #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "arbitrum",
+      "arbitrum explicado",
+      "qué es arbitrum",
+      "arb token",
+      "arbitrum one",
+      "rollup optimista",
+      "arbitrum dao",
+      "bold arbitrum",
+      "robinhood chain",
+      "capa 2 ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 16",
+        "titulo": [
+          "Arbitrum",
+          "**el rollup que nació**",
+          "**en Princeton**"
+        ],
+        "sub": "Un árbitro que solo aparece si hay pelea",
+        "ticker": "ARB",
+        "vo": "Imaginá un árbitro de fútbol que no corre detrás de cada jugada. Se queda sentado, y solo baja a la cancha si un jugador levanta la mano y dice: eso estuvo mal. Entonces mira la jugada, cuadro por cuadro, hasta encontrar el momento exacto de la falta. Esa idea, nacida en una universidad de Estados Unidos, es la base de Arbitrum, la capa 2 que más valor guarda sobre Ethereum. En este video vamos a ver quiénes la crearon, cómo resuelve una discusión partiendo la cuenta en pedazos, qué se vota con su moneda, ARB, y por qué hoy hasta una casa de bolsa armó su propia cadena con este código. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Cómo se resuelve una pelea?",
+              "cue": "cómo se resuelve una pelea"
+            },
+            {
+              "text": "¿Qué se vota con ARB?",
+              "cue": "qué se vota"
+            },
+            {
+              "text": "¿Por qué tantas redes la copian?",
+              "cue": "por qué tantas redes"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: cómo se resuelve una pelea entre dos partes que no se conocen, sin un juez humano. Segunda: qué se vota con ARB, si las comisiones se pagan con otra moneda. Tercera: por qué tantas redes usan este mismo código para armar las suyas. Si entendés las tres, entendés Arbitrum. Y vas a ver que detrás de una red con nombre de árbitro hay mucho más que velocidad y comisiones bajas."
+        }
+      ]
+    },
+    {
+      "titulo": "De Princeton a una empresa",
+      "sub": "Una idea académica que salió a la calle",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia empieza lejos de las casas de cambio: en un aula.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De la investigación a la red",
+          "eventos": [
+            {
+              "fecha": "2015",
+              "titulo": "La idea",
+              "detalle": "Investigación en Princeton",
+              "cue": "en la Universidad de Princeton"
+            },
+            {
+              "fecha": "2018",
+              "titulo": "Offchain Labs",
+              "detalle": "La empresa",
+              "cue": "En 2018"
+            },
+            {
+              "fecha": "ago 2021",
+              "titulo": "Red principal",
+              "detalle": "Arbitrum One abre",
+              "cue": "En agosto de 2021"
+            },
+            {
+              "fecha": "ago 2022",
+              "titulo": "Nitro",
+              "detalle": "Más rápida y barata",
+              "cue": "Nitro"
+            },
+            {
+              "fecha": "mar 2023",
+              "titulo": "Llega ARB",
+              "detalle": "Y la DAO",
+              "cue": "En marzo de 2023"
+            }
+          ],
+          "vo": "Hacia 2015, un grupo de investigadores en la Universidad de Princeton estudiaba cómo ejecutar contratos sin que todos tengan que repetir cada cálculo. Entre ellos estaban Ed Felten, profesor que había sido asesor de tecnología en la Casa Blanca, y sus estudiantes Steven Goldfeder y Harry Kalodner. En 2018 publicaron el trabajo y fundaron Offchain Labs para llevarlo a la práctica. En agosto de 2021 abrió Arbitrum One, su red principal. Al año siguiente llegó Nitro, una actualización que la hizo más rápida y barata. En marzo de 2023 apareció la moneda ARB, junto con una organización para votar."
+        },
+        {
+          "kind": "analogia",
+          "head": "El nombre lo dice",
+          "a": {
+            "icono": "balanza",
+            "label": "Arbitraje",
+            "detalle": "Resolver una disputa",
+            "cue": "arbitraje"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "red",
+            "label": "Arbitrum",
+            "detalle": "Resolver cuentas en disputa",
+            "cue": "Arbitrum resuelve"
+          },
+          "nota": {
+            "text": "La red no evita las peleas: las resuelve barato.",
+            "cue": "resuelve barato"
+          },
+          "vo": "El nombre lo dice. Arbitraje es resolver una disputa entre dos partes con un tercero que decide. Arbitrum resuelve cuentas en disputa, y el tercero que decide es Ethereum. La red no evita las peleas: las resuelve barato. Mientras nadie discuta, todo corre rápido y sin costo extra. Solo cuando alguien dice que un resultado está mal, se arma el arbitraje. Y como hacer trampa sale caro, casi nunca hace falta."
+        },
+        {
+          "kind": "comparacion",
+          "head": "De la universidad al mercado",
+          "cols": [
+            {
+              "titulo": "La idea académica",
+              "icono": "libro",
+              "items": [
+                {
+                  "text": "Un paper revisado",
+                  "cue": "paper"
+                },
+                {
+                  "text": "Sin moneda ni negocio",
+                  "cue": "sin moneda"
+                }
+              ]
+            },
+            {
+              "titulo": "La empresa",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Inversores y equipo",
+                  "cue": "inversores"
+                },
+                {
+                  "text": "Una red que tiene que funcionar",
+                  "cue": "tiene que funcionar"
+                }
+              ]
+            }
+          ],
+          "vo": "Pasar de la universidad al mercado cambió las reglas. La idea académica era un paper revisado por otros investigadores, sin moneda ni negocio. La empresa necesitó inversores y un equipo, y una red que tiene que funcionar todos los días, con dinero real adentro. Esa tensión entre rigor y apuro se ve en toda la historia de Arbitrum: lanzaron la red con muchas protecciones a cargo del equipo, y las fueron soltando de a poco."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona",
+      "sub": "La discusión por partes",
+      "icono": "balanza",
+      "vo": "Capítulo tres. El corazón de Arbitrum es cómo resuelve una discusión.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Una operación normal",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Firmás",
+              "cue": "Firmás una operación"
+            },
+            {
+              "icono": "servidor",
+              "label": "Secuenciador",
+              "detalle": "La ordena",
+              "cue": "secuenciador"
+            },
+            {
+              "icono": "diario",
+              "label": "Ethereum",
+              "detalle": "Guarda los datos",
+              "cue": "Ethereum guarda"
+            },
+            {
+              "icono": "reloj",
+              "label": "Plazo",
+              "detalle": "Alrededor de una semana",
+              "cue": "plazo"
+            }
+          ],
+          "token": {
+            "ticker": "ETH",
+            "until": "end"
+          },
+          "vo": "Una operación normal se ve así. Firmás una operación y la recibe el secuenciador, que la ordena y te confirma en menos de un segundo. Después, Ethereum guarda los datos de todas las operaciones, comprimidos. Alguien publica el resultado: así quedaron los saldos. Y empieza un plazo de alrededor de una semana. Si nadie lo impugna, el resultado queda firme. Es el mismo esquema optimista que vimos en Base: se confía, pero se deja una ventana para reclamar."
+        },
+        {
+          "kind": "analogia",
+          "head": "Buscar el error a la mitad",
+          "a": {
+            "icono": "libro",
+            "label": "Una cuenta de un millón de pasos",
+            "cue": "un millón de pasos"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "lupa",
+            "label": "Un solo paso en disputa",
+            "cue": "un solo paso"
+          },
+          "nota": {
+            "text": "Ethereum solo rehace ese paso, no toda la cuenta.",
+            "cue": "solo rehace ese paso"
+          },
+          "vo": "Lo interesante es qué pasa si alguien impugna. Imaginá una cuenta de un millón de pasos, y dos personas que no coinciden en el resultado. En vez de pedirle a Ethereum que rehaga todo, que sería carísimo, se parte la cuenta a la mitad: ¿coinciden hasta el paso quinientos mil? Si sí, el error está después. Se vuelve a partir, y otra vez, hasta llegar a un solo paso en disputa. Ethereum solo rehace ese paso, no toda la cuenta. Quien mintió, pierde su depósito."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Impugnación interactiva",
+              "definicion": "Las dos partes van partiendo la cuenta hasta aislar el error",
+              "cue": "impugnación interactiva"
+            },
+            {
+              "termino": "Depósito",
+              "definicion": "Dinero que pone quien publica un resultado; lo pierde si miente",
+              "cue": "depósito"
+            },
+            {
+              "termino": "Validador",
+              "definicion": "Quien revisa los resultados y puede impugnar",
+              "cue": "validador"
+            }
+          ],
+          "vo": "Tres palabras para fijar. Impugnación interactiva: las dos partes van partiendo la cuenta, turno por turno, hasta aislar el error. Depósito: dinero que pone quien publica un resultado, y que pierde si mintió. Validador, en Arbitrum: cualquiera que corre un programa para revisar los resultados y puede impugnar. Alcanza con una sola persona honesta que mire, para que la trampa no prospere."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué casi nunca hay disputas",
+          "icono": "escudo",
+          "items": [
+            {
+              "text": "Mentir cuesta un depósito",
+              "detalle": "Y se pierde entero",
+              "cue": "Mentir cuesta"
+            },
+            {
+              "text": "Todo queda a la vista",
+              "detalle": "Los datos están en Ethereum",
+              "cue": "Todo queda a la vista"
+            },
+            {
+              "text": "Basta un solo vigilante",
+              "detalle": "No hace falta una mayoría",
+              "cue": "Basta un solo vigilante"
+            }
+          ],
+          "vo": "Si el sistema es tan ingenioso, ¿por qué casi nunca se usa? Justamente por eso. Mentir cuesta un depósito, y quien miente lo pierde entero. Todo queda a la vista, porque los datos de cada operación están guardados en Ethereum y cualquiera puede rehacer las cuentas en su computadora. Y basta un solo vigilante honesto: no hace falta que la mayoría sea buena, como en otras redes. Un sistema de seguridad que casi nunca se activa es una buena señal: significa que la amenaza alcanza."
+        }
+      ]
+    },
+    {
+      "titulo": "ARB y la DAO",
+      "sub": "Una moneda para votar",
+      "icono": "grupo",
+      "vo": "Capítulo cuatro. En Arbitrum las comisiones se pagan en ether. Entonces, ¿para qué existe ARB?",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "La moneda de la DAO",
+          "datos": [
+            {
+              "valor": "10.000 M",
+              "etiqueta": "ARB en total",
+              "cue": "10.000 millones"
+            },
+            {
+              "valor": "mar 2023",
+              "etiqueta": "reparto inicial",
+              "cue": "marzo de 2023"
+            },
+            {
+              "valor": "ETH",
+              "etiqueta": "paga las comisiones",
+              "cue": "se siguen pagando en ether"
+            }
+          ],
+          "vo": "ARB se creó con un total de 10.000 millones de unidades, y en marzo de 2023 una parte se repartió entre personas que habían usado la red. Las comisiones se siguen pagando en ether, así que ARB no es la nafta de la red. Su función principal es votar: quienes tienen ARB, o quienes reciben votos delegados, deciden cambios en las reglas y cómo se gasta la tesorería. Esa organización se llama DAO, organización autónoma descentralizada."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "La primera votación salió mal",
+          "items": [
+            {
+              "text": "Se pidieron 750 millones de ARB",
+              "cue": "750 millones"
+            },
+            {
+              "text": "Parte ya se había movido",
+              "cue": "ya se había movido"
+            },
+            {
+              "text": "La comunidad reaccionó",
+              "cue": "reaccionó"
+            }
+          ],
+          "consejo": {
+            "text": "Votar solo sirve si el voto decide de verdad.",
+            "cue": "decide de verdad"
+          },
+          "vo": "A las pocas semanas llegó la primera crisis. En abril de 2023, una propuesta pedía 750 millones de ARB para la fundación que administra la red. El problema: parte de esas monedas ya se había movido antes del voto. La comunidad reaccionó con enojo, y la fundación terminó partiendo la propuesta y aceptando más controles. Fue una lección temprana. Votar solo sirve si el voto decide de verdad."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Qué hace y qué no hace ARB",
+          "cols": [
+            {
+              "titulo": "Sí",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Vota cambios en la red",
+                  "cue": "vota cambios"
+                },
+                {
+                  "text": "Decide la tesorería",
+                  "cue": "decide la tesorería"
+                }
+              ]
+            },
+            {
+              "titulo": "No",
+              "icono": "cruz",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "No paga comisiones",
+                  "cue": "no paga comisiones"
+                },
+                {
+                  "text": "No es una acción",
+                  "cue": "no es una acción"
+                }
+              ]
+            }
+          ],
+          "vo": "En resumen, ARB sí vota cambios en la red y sí decide la tesorería, que guarda miles de millones de monedas propias y otros activos. ARB no paga comisiones, y no es una acción: no te da parte de la empresa Offchain Labs ni un derecho a sus ganancias. Algunas votaciones mueven mucho dinero, como programas de incentivos para atraer aplicaciones. Y como en toda DAO, pocos votan y muchos delegan."
+        }
+      ]
+    },
+    {
+      "titulo": "BoLD y el consejo de seguridad",
+      "sub": "Quién defiende la cadena",
+      "icono": "escudo",
+      "vo": "Capítulo cinco. Una red optimista es tan segura como su sistema de impugnación. Y eso cambió en 2025.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Tres protecciones",
+          "capas": [
+            {
+              "titulo": "BoLD",
+              "detalle": "Cualquiera puede defender el resultado correcto",
+              "icono": "balanza",
+              "cue": "BoLD"
+            },
+            {
+              "titulo": "Consejo de seguridad",
+              "detalle": "Doce miembros, actúa con nueve firmas",
+              "icono": "escudo",
+              "cue": "consejo de seguridad"
+            },
+            {
+              "titulo": "Salida forzada",
+              "detalle": "Mandar tu operación directo por Ethereum",
+              "icono": "diario",
+              "cue": "salida forzada"
+            }
+          ],
+          "vo": "Hay tres protecciones. La primera es BoLD, que llegó en febrero de 2025: antes, solo una lista de validadores aprobados podía participar en las disputas. Con BoLD, cualquiera puede defender el resultado correcto, sin pedir permiso, y las disputas tienen un tiempo máximo. La segunda es el consejo de seguridad: doce miembros elegidos por la DAO, que pueden actuar en una emergencia con nueve firmas. La tercera es la salida forzada: si el secuenciador te ignora, podés mandar tu operación directo por Ethereum."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Todavía hay rueditas",
+          "items": [
+            {
+              "text": "El consejo puede cambiar el código",
+              "cue": "cambiar el código"
+            },
+            {
+              "text": "Un solo secuenciador",
+              "cue": "un solo secuenciador"
+            },
+            {
+              "text": "Retiros de una semana",
+              "cue": "una semana"
+            }
+          ],
+          "consejo": {
+            "text": "Etapa uno: más segura, todavía no autónoma.",
+            "cue": "todavía no autónoma"
+          },
+          "vo": "Igual, todavía hay rueditas. El consejo de seguridad puede cambiar el código en una emergencia, sin esperar el voto. Hay un solo secuenciador, operado por la fundación. Y los retiros directos a Ethereum tardan alrededor de una semana. Por eso la escala pública de capas 2 la pone en la etapa uno: más segura que al principio, pero todavía no autónoma. Llegar a la etapa dos exigiría limitar mucho más al consejo."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Nitro, Stylus y Timeboost",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo seis, modo técnico. Tres piezas que hacen distinta a Arbitrum.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Tres piezas",
+          "capas": [
+            {
+              "titulo": "Nitro",
+              "detalle": "El motor: usa el mismo código de Ethereum",
+              "icono": "rayo",
+              "cue": "Nitro"
+            },
+            {
+              "titulo": "Stylus",
+              "detalle": "Programas en otros lenguajes, como Rust",
+              "icono": "codigo",
+              "cue": "Stylus"
+            },
+            {
+              "titulo": "Timeboost",
+              "detalle": "Una fila rápida que se subasta",
+              "icono": "reloj",
+              "cue": "Timeboost"
+            }
+          ],
+          "vo": "Primero, Nitro, el motor desde 2022: en vez de imitar a Ethereum, usa directamente el mismo software que corren sus nodos, adaptado. Eso hace que las aplicaciones de Ethereum funcionen casi sin cambios. Segundo, Stylus, desde 2024: permite escribir contratos en otros lenguajes, como Rust, que se traducen a WebAssembly, un formato muy eficiente. Tercero, Timeboost, desde 2025: una subasta en la que alguien paga para que sus operaciones entren un poquito antes que las demás."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Timeboost: ¿justo o no?",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "La DAO cobra esa ventaja",
+                  "cue": "cobra esa ventaja"
+                },
+                {
+                  "text": "Las reglas son públicas",
+                  "cue": "reglas son públicas"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Los que pagan van primero",
+                  "cue": "los que pagan"
+                },
+                {
+                  "text": "Favorece a profesionales",
+                  "cue": "profesionales"
+                }
+              ]
+            }
+          ],
+          "vo": "Timeboost generó debate. A favor: la ventaja de ir primero siempre existió, y ahora la DAO cobra esa ventaja en vez de que se la queden unos pocos en secreto; en 2025 le devolvió más de seis millones de dólares. Además, las reglas son públicas. En contra: los que pagan van primero, y eso favorece a operadores profesionales sobre la gente común. Para un usuario que hace un envío, la diferencia es de fracciones de segundo."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres términos",
+          "terminos": [
+            {
+              "termino": "WebAssembly",
+              "definicion": "Formato de programas rápido, usado también en navegadores",
+              "cue": "formato de programas"
+            },
+            {
+              "termino": "Subasta",
+              "definicion": "Gana quien más paga por un lugar",
+              "cue": "Gana quien más paga"
+            },
+            {
+              "termino": "Compatible con Ethereum",
+              "definicion": "Mismas aplicaciones y mismas direcciones",
+              "cue": "mismas direcciones"
+            }
+          ],
+          "vo": "Tres términos. WebAssembly es un formato de programas rápido, el mismo que usan los navegadores para correr aplicaciones pesadas. Una subasta, en Timeboost, funciona como cualquier subasta: gana quien más paga por un lugar adelante. Y compatible con Ethereum significa que usa las mismas aplicaciones y las mismas direcciones: tu billetera de Ethereum funciona en Arbitrum sin cambiar nada."
+        }
+      ]
+    },
+    {
+      "titulo": "Una red de redes",
+      "sub": "Nova, Orbit y una casa de bolsa",
+      "icono": "red",
+      "vo": "Capítulo siete. Arbitrum no es una sola red: es un código que otros usan para armar las suyas.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cadenas sobre cadenas",
+          "nodos": [
+            {
+              "icono": "mundo",
+              "label": "Ethereum",
+              "cue": "Ethereum"
+            },
+            {
+              "icono": "red",
+              "label": "Arbitrum One",
+              "cue": "Arbitrum One"
+            },
+            {
+              "icono": "bloques",
+              "label": "Cadenas Orbit",
+              "detalle": "De empresas y proyectos",
+              "cue": "cadena Orbit"
+            }
+          ],
+          "vo": "Arriba de todo está Ethereum. Sobre Ethereum funciona Arbitrum One, la red principal. Y con el mismo código, cualquier empresa o proyecto puede armar su propia cadena, llamada cadena Orbit. Algunas publican sus resultados en Ethereum, y otras en Arbitrum One, como una capa 3. Desde 2022 existe también Nova, una versión más barata pensada para juegos, que no guarda todos los datos en Ethereum sino que confía en un comité. Más barata, pero con un riesgo distinto."
+        },
+        {
+          "kind": "tabla",
+          "head": "Algunas cadenas del código Arbitrum",
+          "cols": [
+            "Red",
+            "Para qué",
+            "Detalle"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Arbitrum One",
+                "Uso general",
+                "La principal"
+              ],
+              "cue": "Arbitrum One es la de uso general"
+            },
+            {
+              "celdas": [
+                "Nova",
+                "Juegos y redes sociales",
+                "Datos en un comité"
+              ],
+              "cue": "Nova, para juegos"
+            },
+            {
+              "celdas": [
+                "Robinhood Chain",
+                "Acciones tokenizadas",
+                "Abierta en julio de 2026"
+              ],
+              "cue": "Robinhood Chain"
+            }
+          ],
+          "vo": "Tres ejemplos. Arbitrum One es la de uso general. Nova, para juegos y redes sociales, con los datos en un comité. Y la más llamativa: Robinhood Chain, la cadena de una casa de bolsa de Estados Unidos, que abrió al público en julio de 2026 para operar acciones tokenizadas. La DAO cobra una licencia a varias de estas cadenas, y en pocos meses Robinhood pasó a ser una fuente importante de sus ingresos. Le dedicamos un video propio más adelante."
+        },
+        {
+          "kind": "dato",
+          "head": "La DAO también cobra",
+          "datos": [
+            {
+              "valor": "+6 M USD",
+              "etiqueta": "de Timeboost en 2025",
+              "cue": "más de 6 millones"
+            },
+            {
+              "valor": "6,19 M USD",
+              "etiqueta": "ingresos del primer semestre de 2026",
+              "cue": "6,19 millones"
+            },
+            {
+              "valor": "4 fuentes",
+              "etiqueta": "comisiones, subasta, licencias y tesorería",
+              "cue": "cuatro fuentes"
+            }
+          ],
+          "vo": "Todo esto le da ingresos a la DAO. Timeboost le dejó más de 6 millones de dólares en 2025. En el primer semestre de 2026, sus ingresos fueron de 6,19 millones de dólares, sumando cuatro fuentes: comisiones de Arbitrum One, la subasta de Timeboost, licencias de cadenas como la de la casa de bolsa y lo que rinde su tesorería. No es mucho para una red de este tamaño, y la DAO gasta más de lo que gana. Por eso las licencias pasaron a ser tan importantes."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en Arbitrum.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "Paga las comisiones",
+              "cue": "ether"
+            },
+            {
+              "ticker": "ARB",
+              "color": "#28A0F0",
+              "nombre": "ARB",
+              "rol": "Votos de la DAO",
+              "cue": "ARB"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital principal",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "GMX",
+              "color": "#4B7BEC",
+              "nombre": "GMX",
+              "rol": "Intercambio de derivados, alto riesgo",
+              "cue": "GMX"
+            }
+          ],
+          "vo": "El ether paga todas las comisiones. ARB sirve para votar en la DAO. USDC es el dólar digital más usado, emitido directamente en la red, sin puente de por medio. Y GMX es la moneda de una de las primeras aplicaciones grandes de Arbitrum: un intercambio de derivados, donde se apuesta al precio con apalancamiento. Ojo con esto último: como vimos en el video de Hyperliquid, en los derivados podés perder todo lo que pusiste en minutos."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Mucho uso y mucha liquidez",
+                  "cue": "mucha liquidez"
+                },
+                {
+                  "text": "Impugnación abierta a todos",
+                  "cue": "abierta a todos"
+                },
+                {
+                  "text": "Las aplicaciones de Ethereum",
+                  "cue": "aplicaciones de Ethereum"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Un solo secuenciador",
+                  "cue": "un solo secuenciador"
+                },
+                {
+                  "text": "Un consejo con mucho poder",
+                  "cue": "mucho poder"
+                },
+                {
+                  "text": "Retiros de una semana",
+                  "cue": "retiros"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: mucho uso y mucha liquidez, una impugnación abierta a todos desde BoLD y casi todas las aplicaciones de Ethereum funcionando igual. En contra: un solo secuenciador, un consejo de seguridad con mucho poder en emergencias y retiros directos de una semana. Y una DAO donde, como en casi todas, unos pocos votantes grandes pesan mucho."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Usar aplicaciones de Ethereum barato",
+                  "cue": "barato"
+                },
+                {
+                  "text": "Mover dólares digitales",
+                  "cue": "dólares digitales"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si necesitás el dinero ya en Ethereum",
+                  "cue": "ya en Ethereum"
+                },
+                {
+                  "text": "Derivados con apalancamiento",
+                  "cue": "apalancamiento"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para usar aplicaciones de Ethereum más barato y para mover dólares digitales. Pensalo dos veces si necesitás el dinero ya en Ethereum, porque el retiro directo tarda, o si te tientan los derivados con apalancamiento, que abundan en la red. Elegir Arbitrum es confiar en Ethereum como juez y en que al menos una persona honesta esté mirando."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Dos errores comunes",
+          "items": [
+            {
+              "text": "Mandar a la red equivocada",
+              "cue": "red equivocada"
+            },
+            {
+              "text": "Creer que ARB paga comisiones",
+              "cue": "paga comisiones"
+            }
+          ],
+          "consejo": {
+            "text": "Probá con poco antes de mover mucho.",
+            "cue": "Probá con poco"
+          },
+          "vo": "Dos errores comunes. El primero: mandar fondos a la red equivocada desde una casa de cambio, porque Arbitrum y Ethereum usan la misma dirección. El segundo: creer que ARB paga comisiones y quedarse sin ether para mover nada. Probá con poco antes de mover mucho."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Nació como investigación en Princeton",
+              "cue": "investigación en Princeton"
+            },
+            {
+              "text": "Resuelve disputas partiendo la cuenta",
+              "cue": "partiendo la cuenta"
+            },
+            {
+              "text": "ARB vota, no paga comisiones",
+              "cue": "ARB vota"
+            },
+            {
+              "text": "Desde 2025 cualquiera puede defenderla",
+              "cue": "cualquiera puede defenderla"
+            },
+            {
+              "text": "Su código sostiene muchas otras redes",
+              "cue": "muchas otras redes"
+            }
+          ],
+          "proximoCue": "Optimism",
+          "vo": "Recapitulando: Arbitrum nació como investigación en Princeton y hoy es la capa 2 que más valor guarda sobre Ethereum. Resuelve disputas partiendo la cuenta hasta encontrar un solo paso. ARB vota, no paga comisiones. Desde 2025, con BoLD, cualquiera puede defenderla. Y su código sostiene muchas otras redes, hasta una de una casa de bolsa. En el próximo video vamos a ver Optimism, la capa 2 que regaló su código y armó una familia de redes. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

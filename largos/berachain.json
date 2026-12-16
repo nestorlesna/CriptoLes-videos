@@ -1,0 +1,741 @@
+{
+  "slug": "berachain",
+  "titulo": "Berachain: liquidez como garantía",
+  "red": "Berachain",
+  "color": "#C8742B",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Cosmos: el internet de las blockchains",
+  "miniatura": {
+    "ticker": "BERA",
+    "titulo": [
+      "Berachain",
+      "**liquidez**",
+      "**como garantía**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Berachain explicada: liquidez como garantía | Cripto desde cero",
+    "descripcion": "Berachain — Una red que nació de una colección de dibujos de osos e inventó un sistema para premiar a quien aporta liquidez. En 2026 lo cambió de raíz. Una lección sobre diseños ingeniosos y reglas que cambian.\n\nTrigésima tercera entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es la liquidez y por qué una red la necesita, cómo funcionaba el sistema de dos monedas, qué es el mercado de votos, por qué la red se frenó en 2025 y qué cambió en julio de 2026.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Liquidez: dinero disponible para comprar y vender sin mover mucho el precio.\n• Prueba de liquidez: sistema donde los validadores reparten premios a quienes aportan liquidez.\n• Moneda intransferible: moneda que no se puede vender ni enviar.\n• Bifurcación: cambio de reglas de una red.\n\nOJO CON\nLas reglas de una red pueden cambiar de raíz: lo que funcionaba de una forma puede funcionar de otra un año después. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Berachain #BERA #DeFi #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "berachain",
+      "berachain explicada",
+      "qué es berachain",
+      "bera",
+      "bgt",
+      "proof of liquidity",
+      "prueba de liquidez",
+      "pol next",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 33",
+        "titulo": [
+          "Berachain",
+          "**liquidez**",
+          "**como garantía**"
+        ],
+        "sub": "De dibujos de osos a una red",
+        "ticker": "BERA",
+        "vo": "Algunas redes nacen en universidades o en empresas grandes. Berachain nació de una colección de dibujos de osos, de esas que se vendían en cripto en 2021. Lo que empezó como una broma se convirtió en una red con su propia idea: en vez de premiar solo a quien bloquea monedas, premiar a quien aporta liquidez, el dinero que hace funcionar los intercambios. Abrió en febrero de 2025, con un sistema de dos monedas muy ingenioso. En 2025 frenó la red para recuperar fondos robados. Y en julio de 2026 cambió de raíz su sistema de premios. En este video vamos a ver todo eso. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué es la liquidez?",
+              "cue": "qué es la liquidez"
+            },
+            {
+              "text": "¿Cómo funcionaban las dos monedas?",
+              "cue": "dos monedas"
+            },
+            {
+              "text": "¿Qué cambió en 2026?",
+              "cue": "qué cambió"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué es la liquidez y por qué una red querría premiarla. Segunda: cómo funcionaba el sistema de dos monedas, una que se podía vender y otra que no. Tercera: qué cambió en 2026, cuando la red decidió terminar con una de esas monedas. Al final vas a entender una lección que sirve para cualquier red: los diseños ingeniosos también se cambian."
+        }
+      ]
+    },
+    {
+      "titulo": "De una colección de osos a una red",
+      "sub": "Una broma que se puso seria",
+      "icono": "libro",
+      "vo": "Capítulo dos. El origen de Berachain es poco común.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De los osos a la red",
+          "eventos": [
+            {
+              "fecha": "2021",
+              "titulo": "Colección de osos",
+              "detalle": "Dibujos que se vendían en cripto",
+              "cue": "En 2021"
+            },
+            {
+              "fecha": "2024",
+              "titulo": "Gran ronda",
+              "detalle": "100 millones de dólares",
+              "cue": "En 2024"
+            },
+            {
+              "fecha": "feb 2025",
+              "titulo": "Red principal y BERA",
+              "detalle": "Con un reparto",
+              "cue": "En febrero de 2025"
+            },
+            {
+              "fecha": "nov 2025",
+              "titulo": "La red se frena",
+              "detalle": "Para recuperar fondos",
+              "cue": "En noviembre de 2025"
+            },
+            {
+              "fecha": "jul 2026",
+              "titulo": "Cambio de reglas",
+              "detalle": "Fin de una moneda",
+              "cue": "En julio de 2026"
+            }
+          ],
+          "vo": "En 2021 se vendió una colección de dibujos de osos, como tantas de esa época. Sus creadores, que usan seudónimos, empezaron a bromear con una red para osos, y la broma se volvió un proyecto. En 2024 consiguieron una ronda de 100 millones de dólares. En febrero de 2025 abrió la red principal, con su moneda, BERA, y un reparto. En noviembre de 2025 la red se frenó para recuperar fondos. Y en julio de 2026 cambió sus reglas de premios."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Fundadores con seudónimo",
+          "items": [
+            {
+              "text": "No sabés quiénes son",
+              "cue": "quiénes son"
+            },
+            {
+              "text": "Es común en cripto",
+              "cue": "común en cripto"
+            },
+            {
+              "text": "Pesa más el código",
+              "cue": "Pesa"
+            }
+          ],
+          "consejo": {
+            "text": "Con fundadores anónimos, confiás en el sistema y en quienes lo controlan, sin caras.",
+            "cue": "sin caras"
+          },
+          "vo": "Un detalle a tener en cuenta: los fundadores usan seudónimos. No sabés, públicamente, quiénes son. Es común en cripto: el propio creador de Bitcoin es anónimo. Pero en una red joven, donde el equipo todavía controla mucho, pesa. Con fundadores anónimos, confiás en el sistema y en quienes lo controlan, sin caras. No es una prueba de nada malo, pero es un dato."
+        }
+      ]
+    },
+    {
+      "titulo": "Qué es la liquidez",
+      "sub": "El dinero que hace funcionar los intercambios",
+      "icono": "intercambio",
+      "vo": "Capítulo tres. Para entender Berachain, primero hay que entender la liquidez.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Una feria con poco o mucho",
+          "a": {
+            "icono": "carrito",
+            "label": "Feria con dos puestos",
+            "detalle": "Los precios saltan",
+            "cue": "dos puestos"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "grupo",
+            "label": "Feria llena",
+            "detalle": "Precios estables",
+            "cue": "feria llena"
+          },
+          "nota": {
+            "text": "Con poca liquidez, una compra grande mueve mucho el precio.",
+            "cue": "mueve mucho el precio"
+          },
+          "vo": "Imaginá una feria con solo dos puestos de tomates: si alguien compra muchos, los precios saltan, porque no hay de dónde sacar más. En una feria llena, aunque alguien compre mucho, los precios casi no se mueven. Eso es la liquidez: cuánto dinero y cuántas monedas hay disponibles para comprar y vender. Con poca liquidez, una compra grande mueve mucho el precio. Una red sin liquidez es una feria vacía: nadie quiere ir."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Liquidez",
+              "definicion": "Dinero disponible para comprar y vender",
+              "cue": "Liquidez"
+            },
+            {
+              "termino": "Proveedor de liquidez",
+              "definicion": "Quien pone monedas en un pozo de un intercambio",
+              "cue": "Proveedor de liquidez"
+            },
+            {
+              "termino": "Liquidez mercenaria",
+              "definicion": "Dinero que se va apenas aparece un premio mejor",
+              "cue": "Liquidez mercenaria"
+            }
+          ],
+          "vo": "Tres palabras. Liquidez: dinero y monedas disponibles para comprar y vender. Proveedor de liquidez: quien pone monedas en un pozo de un intercambio, como vimos en Unichain, a cambio de comisiones. Liquidez mercenaria: dinero que llega atraído por un premio y se va apenas aparece un premio mejor en otro lado. Ese es el gran problema que Berachain quiso resolver: atraer liquidez que se quede."
+        }
+      ]
+    },
+    {
+      "titulo": "Prueba de liquidez: dos monedas",
+      "sub": "El diseño original",
+      "icono": "moneda",
+      "nerd": true,
+      "vo": "Capítulo cuatro, modo técnico. Cómo funcionaba el sistema original.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Las piezas originales",
+          "capas": [
+            {
+              "titulo": "BERA",
+              "detalle": "Comisiones y participación",
+              "icono": "moneda",
+              "cue": "BERA"
+            },
+            {
+              "titulo": "BGT",
+              "detalle": "Premio intransferible, para votar",
+              "icono": "candado",
+              "cue": "BGT"
+            },
+            {
+              "titulo": "Validadores",
+              "detalle": "Deciden a qué pozos van los premios",
+              "icono": "grupo",
+              "cue": "validadores"
+            },
+            {
+              "titulo": "Bóvedas de premios",
+              "detalle": "Donde se deposita la liquidez",
+              "icono": "alcancia",
+              "cue": "bóvedas"
+            }
+          ],
+          "vo": "El sistema original tenía cuatro piezas. BERA, la moneda para comisiones y para que los validadores participen. BGT, una moneda de premio intransferible: no se podía vender ni enviar, solo usar para votar o quemar a cambio de BERA. Los validadores, que en cada bloque decidían a qué pozos de liquidez iban los premios en BGT. Y las bóvedas de premios, donde los usuarios depositaban su liquidez para recibir esos premios."
+        },
+        {
+          "kind": "flujo",
+          "head": "El círculo de premios",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Aportás liquidez",
+              "detalle": "En una bóveda",
+              "cue": "aportás liquidez"
+            },
+            {
+              "icono": "candado",
+              "label": "Recibís BGT",
+              "detalle": "Que no se vende",
+              "cue": "recibís BGT"
+            },
+            {
+              "icono": "grupo",
+              "label": "Delegás BGT a un validador",
+              "detalle": "Que dirige más premios",
+              "cue": "validador"
+            }
+          ],
+          "vo": "El círculo funcionaba así. Aportás liquidez en una bóveda y recibís BGT. Como no se puede vender, la usás para delegarla a un validador. Ese validador, con más BGT delegado, recibe más premios para repartir, y los dirige a ciertos pozos. Así, la seguridad de la red y la liquidez quedaban atadas: los validadores necesitaban que la gente aportara liquidez, y la gente necesitaba validadores que la premiaran. La moneda intransferible era la pieza clave para que nadie vendiera el premio enseguida."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Moneda intransferible",
+              "definicion": "No se puede vender ni enviar",
+              "cue": "Moneda intransferible"
+            },
+            {
+              "termino": "Bóveda de premios",
+              "definicion": "Contrato donde depositás liquidez para recibir premios",
+              "cue": "Bóveda de premios"
+            }
+          ],
+          "vo": "Dos palabras. Moneda intransferible: una moneda que queda atada a tu cuenta, sin poder venderla ni enviarla; en Berachain, la idea era que el premio se usara para votar y no para vender. Bóveda de premios: un contrato donde depositás liquidez para recibir premios, como una alcancía que te da puntos mientras tu dinero está adentro. Las dos ideas eran ingeniosas, pero tenían efectos que no todos esperaban."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Participación y liquidez",
+          "cols": [
+            {
+              "titulo": "Prueba de participación",
+              "icono": "candado",
+              "items": [
+                {
+                  "text": "Bloqueás monedas",
+                  "cue": "bloqueás monedas"
+                },
+                {
+                  "text": "Te premian por asegurar",
+                  "cue": "asegurar"
+                }
+              ]
+            },
+            {
+              "titulo": "Prueba de liquidez",
+              "icono": "intercambio",
+              "items": [
+                {
+                  "text": "Aportás a un pozo",
+                  "cue": "aportás a un pozo"
+                },
+                {
+                  "text": "Te premian por mover la economía",
+                  "cue": "mover la economía"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparemos con lo que ya conocés. En la prueba de participación, la de Ethereum o Solana, bloqueás monedas y te premian por ayudar a asegurar la red; esas monedas quedan quietas. En la prueba de liquidez de Berachain, la idea era distinta: aportás a un pozo de intercambio y te premian por mover la economía de la red. El dinero trabaja dos veces: da liquidez a las aplicaciones y, a la vez, influye en la seguridad. Así lo planteaban sus creadores."
+        }
+      ]
+    },
+    {
+      "titulo": "El mercado de votos",
+      "sub": "Pagar para que te premien",
+      "icono": "balanza",
+      "vo": "Capítulo cinco. El sistema creó algo curioso: un mercado de votos.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo se compraban premios",
+          "nodos": [
+            {
+              "icono": "edificio",
+              "label": "Una aplicación quiere liquidez",
+              "cue": "una aplicación"
+            },
+            {
+              "icono": "moneda",
+              "label": "Ofrece un incentivo al validador",
+              "cue": "incentivo"
+            },
+            {
+              "icono": "grupo",
+              "label": "El validador dirige premios ahí",
+              "cue": "premios"
+            }
+          ],
+          "vo": "Las aplicaciones querían que los premios fueran a sus pozos, para atraer liquidez. Entonces, una aplicación ofrecía un incentivo al validador: le pagaba, en sus propias monedas, para que dirigiera los premios a su pozo. El validador elegía a quién premiar según quién pagaba más, y compartía parte con quienes le habían delegado. Es un mercado de votos, legal y abierto, que existe en otros sistemas cripto con el mismo nombre en inglés: bribes, sobornos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que generó",
+          "items": [
+            {
+              "text": "Premios para quien más paga",
+              "cue": "quien más paga"
+            },
+            {
+              "text": "Monedas de premio que se venden",
+              "cue": "Monedas"
+            },
+            {
+              "text": "Un sistema difícil de entender",
+              "cue": "difícil de entender"
+            }
+          ],
+          "consejo": {
+            "text": "Si para entender cómo ganás hace falta un diagrama, desconfiá del rendimiento.",
+            "cue": "un diagrama"
+          },
+          "vo": "Esto generó efectos mixtos. Los premios iban a quien más pagaba, no siempre a lo más útil. Muchas aplicaciones pagaban con sus propias monedas, que la gente vendía apenas las recibía. Y el sistema era muy difícil de entender para un usuario común. Si para entender cómo ganás hace falta un diagrama, desconfiá del rendimiento: probablemente alguien entiende el sistema mejor que vos."
+        }
+      ]
+    },
+    {
+      "titulo": "Noviembre de 2025: frenar la red",
+      "sub": "Un robo y una decisión",
+      "icono": "alerta",
+      "vo": "Capítulo seis. En noviembre de 2025, un robo en otro lado llegó a Berachain.",
+      "escenas": [
+        {
+          "kind": "alerta",
+          "titulo": "Frenar la red para recuperar fondos",
+          "items": [
+            {
+              "text": "Un robo afecta al intercambio de la red",
+              "cue": "robo"
+            },
+            {
+              "text": "Los validadores frenan la red",
+              "cue": "validadores"
+            },
+            {
+              "text": "Se cambian las reglas para recuperar",
+              "cue": "recuperar"
+            }
+          ],
+          "consejo": {
+            "text": "Una red que puede frenarse para recuperar, también puede frenarse por otros motivos.",
+            "cue": "otros motivos"
+          },
+          "vo": "En noviembre de 2025 hubo un robo grande en un programa de intercambios usado por muchas redes. El intercambio nativo de Berachain usaba ese mismo código, y quedó expuesto. Los validadores frenaron la red y aplicaron una bifurcación de emergencia: un cambio de reglas para recuperar los fondos antes de que el atacante los sacara. Funcionó. Pero dejó una pregunta conocida: una red que puede frenarse para recuperar, también puede frenarse por otros motivos."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Berachain y Linea",
+          "cols": [
+            {
+              "titulo": "Linea, 2024",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Frenó el secuenciador",
+                  "cue": "secuenciador"
+                },
+                {
+                  "text": "Una empresa decidió",
+                  "cue": "empresa"
+                }
+              ]
+            },
+            {
+              "titulo": "Berachain, 2025",
+              "icono": "grupo",
+              "items": [
+                {
+                  "text": "Frenaron los validadores",
+                  "cue": "frenaron los validadores"
+                },
+                {
+                  "text": "Bifurcación de emergencia",
+                  "cue": "bifurcación"
+                }
+              ]
+            }
+          ],
+          "vo": "Ya vimos algo parecido en Linea. En 2024, Linea frenó su secuenciador para detener a un ladrón: lo decidió una empresa. En 2025, en Berachain, frenaron los validadores, que se coordinaron para aplicar una bifurcación de emergencia. Son mecanismos distintos, pero la conclusión es la misma: en redes jóvenes, un grupo chico puede tomar decisiones grandes rápido. Para recuperar fondos robados, es bueno. Para la neutralidad, es una señal."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué aprender de esto",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "El código se comparte",
+              "detalle": "Un error ajeno te puede tocar",
+              "cue": "el código se comparte"
+            },
+            {
+              "text": "Los frenos existen",
+              "detalle": "Aunque no se vean",
+              "cue": "los frenos existen"
+            },
+            {
+              "text": "Seguí las noticias",
+              "detalle": "De las apps que usás",
+              "cue": "seguí las noticias"
+            }
+          ],
+          "vo": "Tres lecciones de este episodio. El código se comparte: muchas aplicaciones copian o reutilizan programas de otras, así que un error descubierto en un lado puede tocarte en una red que ni siquiera mirabas. Los frenos existen, aunque no se vean: casi todas las redes jóvenes tienen alguna forma de pararse. Y seguí las noticias de las aplicaciones que usás: muchas veces, la diferencia entre perder y no perder es enterarse a tiempo."
+        }
+      ]
+    },
+    {
+      "titulo": "2026: el cambio de reglas",
+      "sub": "Adiós al sistema de dos monedas",
+      "icono": "intercambio",
+      "vo": "Capítulo siete. En 2026, Berachain cambió su diseño central.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Los cambios de 2026",
+          "eventos": [
+            {
+              "fecha": "ene 2026",
+              "titulo": "Propuesta",
+              "detalle": "Bajar la inflación de BGT",
+              "cue": "En enero de 2026"
+            },
+            {
+              "fecha": "jul 2026",
+              "titulo": "Bifurcación",
+              "detalle": "Fin de la emisión de BGT",
+              "cue": "En julio de 2026"
+            },
+            {
+              "fecha": "jul 2026",
+              "titulo": "Premios en BERA",
+              "detalle": "En su versión envuelta",
+              "cue": "versión envuelta"
+            }
+          ],
+          "vo": "En enero de 2026 se propuso bajar la inflación de BGT, del ocho al cinco por ciento anual. Pero el cambio grande llegó en julio de 2026: una bifurcación terminó con la emisión de BGT, y los premios pasaron a pagarse en BERA, en su versión envuelta. Quienes tenían BGT tuvieron que pasarlo a mano a la nueva versión, con las herramientas oficiales. El sistema de dos monedas, la idea más original de Berachain, quedó atrás."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que dejó el cambio",
+          "items": [
+            {
+              "text": "Había que pasar los fondos a mano",
+              "cue": "a mano"
+            },
+            {
+              "text": "Menos poder de voto repartido",
+              "cue": "poder"
+            },
+            {
+              "text": "La documentación quedó desfasada",
+              "cue": "desfasada"
+            }
+          ],
+          "consejo": {
+            "text": "Cuando una red cambia sus reglas, revisá qué tenés que hacer vos.",
+            "cue": "qué tenés que hacer"
+          },
+          "vo": "El cambio dejó varias cosas. Había que pasar los fondos a mano: nada era automático, y quien no se enteraba podía quedar con monedas que ya no rendían. Hubo críticas, porque quitarle a BGT su función de voto concentra el poder en menos manos, justo lo que el diseño original quería evitar. Y parte de la documentación quedó desfasada. Cuando una red cambia sus reglas, revisá qué tenés que hacer vos."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Bifurcación",
+              "definicion": "Cambio de reglas que todos los nodos tienen que adoptar",
+              "cue": "Bifurcación"
+            },
+            {
+              "termino": "Moneda envuelta",
+              "definicion": "Versión de una moneda adaptada para usarse en contratos",
+              "cue": "Moneda envuelta"
+            }
+          ],
+          "vo": "Dos palabras de este capítulo. Bifurcación: un cambio de reglas que todos los nodos tienen que adoptar; si alguno no actualiza, queda en una cadena aparte. Moneda envuelta: una versión de una moneda adaptada para usarse en contratos, que se cambia uno a uno por la original. En Ethereum pasa lo mismo con el ether envuelto: es la misma moneda, con otro formato, como un billete guardado dentro de un sobre con un nombre."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué cambiar",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Simplificar",
+              "detalle": "Un sistema más fácil de entender",
+              "cue": "simplificar"
+            },
+            {
+              "text": "Menos venta de premios",
+              "detalle": "Ajustar los incentivos",
+              "cue": "venta"
+            },
+            {
+              "text": "Más rendimiento para BERA",
+              "detalle": "Atraer a quien tiene la moneda",
+              "cue": "más rendimiento"
+            }
+          ],
+          "vo": "¿Por qué cambiar? Para simplificar: el sistema de dos monedas era difícil de entender y de explicar. Para ajustar los incentivos, que en la práctica terminaban en mucha venta de premios. Y para darle más rendimiento a quien tiene BERA, que antes quedaba en segundo plano. Es una lección importante: los diseños ingeniosos se prueban en la realidad, y a veces la realidad obliga a cambiarlos."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en Berachain.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "BERA",
+              "color": "#C8742B",
+              "nombre": "BERA",
+              "rol": "Comisiones, participación y premios",
+              "cue": "BERA"
+            },
+            {
+              "ticker": "WBERA",
+              "color": "#A85E22",
+              "nombre": "BERA envuelto",
+              "rol": "La forma de los premios desde 2026",
+              "cue": "envuelto"
+            },
+            {
+              "ticker": "HONEY",
+              "color": "#F5C542",
+              "nombre": "HONEY",
+              "rol": "Dólar digital de la red",
+              "cue": "HONEY"
+            },
+            {
+              "ticker": "BGT",
+              "color": "#6B4A2B",
+              "nombre": "BGT",
+              "rol": "La moneda de premio, retirada",
+              "cue": "BGT"
+            }
+          ],
+          "vo": "BERA paga comisiones y sostiene la participación. El BERA envuelto es la forma en que se pagan los premios desde 2026: es la misma moneda, adaptada para usarse en contratos. HONEY es el dólar digital propio de la red, respaldado por otras monedas estables. Y BGT, la moneda de premio original, ya no se emite. Si tenés BGT o alguno de sus derivados, revisá las herramientas oficiales para pasarlo."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué se hace en Berachain",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Intercambios y préstamos",
+              "detalle": "Con premios de la red",
+              "cue": "intercambios"
+            },
+            {
+              "text": "Bóvedas de premios",
+              "detalle": "Ahora en BERA",
+              "cue": "bóvedas"
+            },
+            {
+              "text": "Una comunidad muy activa",
+              "detalle": "Con mucho humor",
+              "cue": "comunidad"
+            }
+          ],
+          "vo": "¿Qué se hace en Berachain? Intercambios y préstamos, que reciben premios de la red para atraer liquidez. Bóvedas de premios, que ahora pagan en BERA. Y una comunidad muy activa, con mucho humor y mucha cultura de internet, heredada de la colección de osos. Es una red compatible con Ethereum, así que se usa con las billeteras de siempre, agregando la red."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Ideas originales",
+                  "cue": "ideas originales"
+                },
+                {
+                  "text": "Compatible con Ethereum",
+                  "cue": "Ethereum"
+                },
+                {
+                  "text": "Comunidad activa",
+                  "cue": "comunidad"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Reglas que cambian de raíz",
+                  "cue": "cambian de raíz"
+                },
+                {
+                  "text": "Fundadores con seudónimo",
+                  "cue": "seudónimo"
+                },
+                {
+                  "text": "Frenó la red una vez",
+                  "cue": "frenó"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: ideas originales sobre cómo atraer liquidez, compatibilidad con Ethereum y una comunidad muy activa. En contra: reglas que cambian de raíz en poco tiempo; fundadores con seudónimo; y una red que ya se frenó una vez por decisión de sus validadores. Es una red que experimenta mucho, y eso tiene un precio para quien la usa: estar atento a cada cambio."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Si entendés los premios",
+                  "cue": "entendés"
+                },
+                {
+                  "text": "Con montos que podés seguir",
+                  "cue": "podés seguir"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si no vas a seguir los cambios",
+                  "cue": "seguir los cambios"
+                },
+                {
+                  "text": "Si te prometen rendimientos fijos",
+                  "cue": "rendimientos fijos"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido si entendés cómo funcionan los premios, y con montos que podés seguir de cerca. Pensalo dos veces si no vas a seguir los cambios de reglas, porque en esta red pasaron cosas importantes en meses, o si alguien te promete rendimientos fijos: acá todo depende de incentivos que cambian."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Nació de una colección de osos",
+              "cue": "colección"
+            },
+            {
+              "text": "La liquidez hace funcionar los intercambios",
+              "cue": "liquidez"
+            },
+            {
+              "text": "Dos monedas: una se vendía y otra no",
+              "cue": "dos monedas"
+            },
+            {
+              "text": "Frenó la red para recuperar fondos",
+              "cue": "recuperar fondos"
+            },
+            {
+              "text": "En 2026 cambió sus reglas de raíz",
+              "cue": "de raíz"
+            }
+          ],
+          "proximoCue": "Cosmos",
+          "vo": "Recapitulando: Berachain nació de una colección de dibujos de osos. Quiso premiar la liquidez, el dinero que hace funcionar los intercambios. Su diseño original usaba dos monedas: una que se vendía y otra que no, para votar. En 2025 frenó la red para recuperar fondos de un robo. Y en 2026 cambió sus reglas de raíz, terminando con la moneda de premio. En el próximo video vamos a ver Cosmos, la idea de un internet de blockchains que se hablan entre sí, de donde salieron varias redes de esta serie. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "slug": "red-sei-giga",
+  "titulo": "200.000 operaciones por segundo: meta o realidad",
+  "nivel": "Redes",
+  "descripcion": "Sei presentó Giga, un plan para llegar a 200.000 operaciones por segundo. Cómo leer este tipo de promesas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sei.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Sei Giga: cómo leer una promesa de velocidad | Cripto desde cero",
+    "descripcion": "METAS DE VELOCIDAD\n\nUna red promete 200.000 operaciones por segundo. ¿Qué significa ese número?\n\nEN ESTE VIDEO\n1. Qué promete Giga\n2. Laboratorio contra uso real\n3. Qué mirar\n\nLA IDEA CLAVE\nMetas no son resultados.\n\nGLOSARIO\n- Operaciones por segundo: cuántas puede procesar una red.\n- Finalidad: cuándo una operación ya no se deshace.\n\nOJO CON\nEvaluá una red por lo que hace hoy, no por su plan.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sei #Giga #Velocidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "sei giga",
+      "tps",
+      "velocidad blockchain",
+      "sei",
+      "promesas cripto",
+      "roadmap",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "200.000",
+        "por segundo"
+      ],
+      "sub": "El plan Giga de Sei",
+      "icono": "cohete",
+      "orbita": [
+        "grafico",
+        "reloj",
+        "pregunta",
+        "lupa"
+      ],
+      "vo": "Una red anuncia que va a procesar 200.000 operaciones por segundo. ¿Hay que creerle?"
+    },
+    {
+      "kind": "claves",
+      "badge": "MAYO 2026",
+      "head": [
+        "Las",
+        "metas"
+      ],
+      "items": [
+        {
+          "text": "200.000 por segundo",
+          "cue": "200.000"
+        },
+        {
+          "text": "Finalidad de 400 ms",
+          "cue": "400"
+        }
+      ],
+      "vo": "En 2026, Sei presentó Giga: 200.000 operaciones por segundo y finalidad en 400 milisegundos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cómo",
+        "piensa lograrlo"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Tres piezas nuevas",
+          "cue": "piezas"
+        }
+      ],
+      "vo": "Para lograrlo, cambia tres piezas: cómo ejecuta, cómo guarda los datos y cómo se ponen de acuerdo."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Laboratorio o",
+        "uso real"
+      ],
+      "a": {
+        "titulo": "Laboratorio",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Condiciones ideales",
+            "cue": "ideales"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Uso real",
+        "icono": "grupo",
+        "items": [
+          {
+            "text": "Millones operando",
+            "cue": "Millones"
+          }
+        ]
+      },
+      "vo": "Un número de laboratorio sale en condiciones ideales. El uso real, con millones operando, es otra cosa."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Los planes",
+        "se atrasan"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Fechas que cambian"
+        }
+      ],
+      "vo": "Además, los planes se atrasan. Hasta la transición a Ethereum de Sei tenía una fecha que se estiró."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Qué mirar",
+      "items": [
+        {
+          "text": "Uso real de hoy",
+          "cue": "hoy"
+        },
+        {
+          "text": "Si se frena",
+          "cue": "frena"
+        }
+      ],
+      "consejo": {
+        "text": "Metas no son resultados.",
+        "cue": "resultados"
+      },
+      "vo": "Mirá el uso real de hoy y si la red se frena seguido. Las metas no son resultados."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Metas enormes",
+          "cue": "enormes"
+        },
+        {
+          "text": "Laboratorio no es uso",
+          "cue": "Laboratorio"
+        },
+        {
+          "text": "Mirá el hoy",
+          "cue": "hoy"
+        }
+      ],
+      "vo": "Metas enormes, laboratorio no es uso y conviene mirar el hoy. El video completo de Sei está en el canal.",
+      "proximo": "Sei: de red de trading a red compatible con Ethereum (video completo)"
+    }
+  ]
+}

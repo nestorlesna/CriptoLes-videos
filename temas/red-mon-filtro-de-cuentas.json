@@ -1,0 +1,149 @@
+{
+  "slug": "red-mon-filtro-de-cuentas",
+  "titulo": "El reparto que dejó afuera a miles",
+  "nivel": "Redes",
+  "descripcion": "Monad repartió parte de su token a más de 200.000 personas, con un filtro duro de cuentas falsas. Qué es y por qué molestó.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Monad.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El reparto de Monad y el filtro de cuentas falsas | Cripto desde cero",
+    "descripcion": "EL FILTRO\n\nUn reparto para más de 200.000 personas. Y muchas que esperaban recibir, afuera.\n\nEN ESTE VIDEO\n1. Qué es una cuenta falsa\n2. Cómo se filtra\n3. Por qué molestó\n\nLA IDEA CLAVE\nLos repartos no son derechos: las reglas las pone quien reparte.\n\nGLOSARIO\n- Cuenta falsa: una de muchas billeteras de una misma persona.\n- Reparto: entrega gratuita de tokens.\n\nOJO CON\nUsar una red meses solo por un posible premio es apostar tu tiempo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monad #Airdrop #MON #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "monad airdrop",
+      "sybil",
+      "cuentas falsas",
+      "mon token",
+      "airdrop",
+      "monad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Afuera",
+        "del reparto"
+      ],
+      "sub": "MON, 2025",
+      "icono": "regalo",
+      "orbita": [
+        "persona",
+        "cruz",
+        "grupo",
+        "alerta"
+      ],
+      "vo": "Una red repartió su token a más de 200.000 personas. Y muchas que esperaban recibir quedaron afuera."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Cuenta",
+        "falsa"
+      ],
+      "terminos": [
+        {
+          "termino": "Cuenta falsa",
+          "definicion": "Una de **muchas billeteras** de la misma persona.",
+          "icono": "persona"
+        }
+      ],
+      "vo": "Una cuenta falsa es una de muchas billeteras creadas por una misma persona para cobrar varias veces."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "filtro"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Descartar duplicados",
+          "cue": "Descartar"
+        }
+      ],
+      "vo": "Monad aplicó un filtro duro para descartarlas, mirando cómo se movían esas billeteras."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "problema"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Usuarios reales afuera",
+          "cue": "reales"
+        }
+      ],
+      "vo": "El problema: también quedaron afuera usuarios reales, con reglas que nadie conocía de antemano."
+    },
+    {
+      "kind": "concepto",
+      "badge": "3 %",
+      "head": [
+        "Una parte",
+        "chica"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Del total de MON",
+          "cue": "total"
+        }
+      ],
+      "vo": "Y lo repartido fue cerca del 3 % del total. La mayor parte quedó para equipo, inversores y fundación."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No es un derecho",
+      "items": [
+        {
+          "text": "Las reglas las pone quien reparte",
+          "cue": "reglas"
+        },
+        {
+          "text": "Pueden cambiar"
+        }
+      ],
+      "consejo": {
+        "text": "Usá una red si te sirve.",
+        "cue": "sirve"
+      },
+      "vo": "Un reparto no es un derecho: las reglas las pone quien reparte. Usá una red si te sirve, no por el premio."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Filtro duro",
+          "cue": "Filtro"
+        },
+        {
+          "text": "Muchos afuera",
+          "cue": "afuera"
+        },
+        {
+          "text": "No es un derecho",
+          "cue": "derecho"
+        }
+      ],
+      "vo": "Un filtro duro, muchos afuera y ningún derecho garantizado. El video completo de Monad está en el canal.",
+      "proximo": "Monad: Ethereum en paralelo (video completo)"
+    }
+  ]
+}

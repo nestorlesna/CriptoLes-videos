@@ -1,0 +1,154 @@
+{
+  "slug": "red-xlm-circulos",
+  "titulo": "Una red que se pone de acuerdo por confianza",
+  "nivel": "Redes",
+  "descripcion": "Stellar no usa minería ni sorteos: cada servidor elige en quién confiar. Cómo funciona y qué pasa cuando fallan varios.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Stellar.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El consenso de Stellar: círculos de confianza | Cripto desde cero",
+    "descripcion": "CÍRCULOS DE CONFIANZA\n\nEn Stellar no hay mineros ni sorteos. Cada servidor elige en quién confiar.\n\nEN ESTE VIDEO\n1. Qué es un quórum\n2. Cómo se llega a un acuerdo\n3. Qué pasa si fallan\n\nLA IDEA CLAVE\nSi los círculos se superponen, todos terminan de acuerdo.\n\nGLOSARIO\n- Quórum: grupo de servidores en los que uno confía.\n- Validador: servidor que participa en el acuerdo.\n\nOJO CON\nSin premio para validar, hay pocos validadores y la red depende de ellos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Stellar #Consenso #XLM #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "consenso stellar",
+      "scp",
+      "quórum",
+      "validadores",
+      "stellar",
+      "xlm",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Acuerdo por",
+        "confianza"
+      ],
+      "sub": "El consenso de Stellar",
+      "icono": "grupo",
+      "orbita": [
+        "persona",
+        "apreton",
+        "red",
+        "pregunta"
+      ],
+      "vo": "Bitcoin usa minería. Ethereum, participación. Stellar usa otra cosa: confianza elegida."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Quórum"
+      ],
+      "terminos": [
+        {
+          "termino": "Quórum",
+          "definicion": "Los servidores **en los que confiás**.",
+          "icono": "grupo"
+        }
+      ],
+      "vo": "Cada servidor elige un quórum: un grupo de otros servidores en los que confía."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Círculos de",
+        "amigos"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Preguntás a tus amigos",
+        "cue": "amigos"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "grupo",
+        "label": "Ellos a los suyos",
+        "cue": "suyos"
+      },
+      "vo": "Es como preguntarles a tus amigos, que les preguntan a los suyos. Si los grupos se cruzan, todos acuerdan."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin",
+        "premio"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Empresas que usan la red",
+          "cue": "empresas"
+        }
+      ],
+      "vo": "Validar no da premio. Por eso los validadores suelen ser empresas y organizaciones que usan la red."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2019",
+      "head": [
+        "Prefiere",
+        "frenarse"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Una hora detenida",
+          "cue": "hora"
+        }
+      ],
+      "vo": "Ante un problema, prefiere frenarse: en 2019 se detuvo una hora cuando varios validadores se desconectaron."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El punto débil",
+      "items": [
+        {
+          "text": "Pocos validadores",
+          "cue": "Pocos"
+        },
+        {
+          "text": "Mucho peso de la fundación",
+          "cue": "fundación"
+        }
+      ],
+      "consejo": {
+        "text": "Rápida, pero apoyada en pocos.",
+        "cue": "pocos"
+      },
+      "vo": "El punto débil: pocos validadores y mucho peso de la fundación. Rápida, pero apoyada en pocos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Confianza elegida",
+          "cue": "elegida"
+        },
+        {
+          "text": "Sin premio",
+          "cue": "premio"
+        },
+        {
+          "text": "Prefiere frenarse",
+          "cue": "frenarse"
+        }
+      ],
+      "vo": "Confianza elegida, sin premio y con una red que prefiere frenarse. El video completo de Stellar está en el canal.",
+      "proximo": "Stellar: pagos baratos entre países (video completo)"
+    }
+  ]
+}

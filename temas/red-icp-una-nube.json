@@ -1,0 +1,149 @@
+{
+  "slug": "red-icp-una-nube",
+  "titulo": "Una página web dentro de la blockchain",
+  "nivel": "Redes",
+  "descripcion": "En casi todas las redes, la página de una app está en un servidor común. En Internet Computer, la página vive en la red. Qué es un canister.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Internet Computer.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Internet Computer: páginas web dentro de la blockchain | Cripto desde cero",
+    "descripcion": "UNA PÁGINA WEB DENTRO DE LA BLOCKCHAIN\n\nInternet Computer guarda la lógica, los datos y la página web de una aplicación en la propia red.\n\nEN ESTE VIDEO\n1. El problema de las apps cripto\n2. Qué es un canister\n3. Qué cambia\n\nLA IDEA CLAVE\nSi no hay servidor aparte, no hay servidor que se caiga.\n\nGLOSARIO\n- Canister: programa con código, datos y página.\n- Servidor: computadora que entrega una página web.\n\nOJO CON\nQue una página esté en la red no la hace segura: el código puede tener errores igual.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#InternetComputer #ICP #Web3 #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "internet computer",
+      "canisters",
+      "icp",
+      "web descentralizada",
+      "dfinity",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La página",
+        "en la red"
+      ],
+      "sub": "Internet Computer",
+      "icono": "mundo",
+      "orbita": [
+        "computadora",
+        "red",
+        "nube",
+        "candado"
+      ],
+      "vo": "Casi todas las apps cripto tienen su página en un servidor común. ¿Y si se cae? Internet Computer propone otra cosa."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "problema"
+      ],
+      "icono": "nube",
+      "etiquetas": [
+        {
+          "text": "Contrato en la red",
+          "cue": "contrato"
+        },
+        {
+          "text": "Página afuera",
+          "cue": "afuera"
+        }
+      ],
+      "vo": "El contrato vive en la red, pero la página está afuera, en servidores de empresas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Si se",
+        "cae"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "La app no se ve",
+          "cue": "no se ve"
+        }
+      ],
+      "vo": "Si ese servidor se cae o lo bloquean, la app no se ve, aunque el contrato siga funcionando."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Un",
+        "canister"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Código",
+          "cue": "código"
+        },
+        {
+          "text": "Datos y página",
+          "cue": "página"
+        }
+      ],
+      "vo": "En Internet Computer, un canister guarda el código, los datos y la página, todo en la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Como una",
+        "nube"
+      ],
+      "icono": "nube",
+      "etiquetas": [
+        {
+          "text": "Repartida",
+          "cue": "repartida"
+        }
+      ],
+      "vo": "Se parece a una nube de las grandes empresas, pero repartida entre muchos nodos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No es magia",
+      "items": [
+        {
+          "text": "Errores de código",
+          "cue": "errores"
+        }
+      ],
+      "consejo": "En la red no es igual a seguro.",
+      "vo": "No es magia: el código puede tener errores igual. Estar en la red no es lo mismo que ser seguro."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Página adentro",
+          "cue": "adentro"
+        },
+        {
+          "text": "Canisters",
+          "cue": "canisters"
+        },
+        {
+          "text": "Puede tener errores",
+          "cue": "errores"
+        }
+      ],
+      "vo": "La página adentro, en canisters, que igual pueden tener errores. El video completo de Internet Computer está en el canal.",
+      "proximo": "Internet Computer: una nube en la blockchain (video completo)"
+    }
+  ]
+}

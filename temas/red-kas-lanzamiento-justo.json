@@ -1,0 +1,150 @@
+{
+  "slug": "red-kas-lanzamiento-justo",
+  "titulo": "Una red sin venta previa",
+  "nivel": "Redes",
+  "descripcion": "Kaspa salió en 2021 sin venta previa ni monedas reservadas: todas se crearon por minería. Qué es un lanzamiento justo y qué no garantiza.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Kaspa.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Kaspa: qué es un lanzamiento justo | Cripto desde cero",
+    "descripcion": "UNA RED SIN VENTA PREVIA\n\nKaspa nació en noviembre de 2021 sin venta previa ni monedas para el equipo o inversores.\n\nEN ESTE VIDEO\n1. Qué es un lanzamiento justo\n2. Cómo se financió\n3. Qué no garantiza\n\nLA IDEA CLAVE\nTodas las monedas salieron de la minería.\n\nGLOSARIO\n- Venta previa: venta de monedas antes de lanzar la red.\n- Lanzamiento justo: sin venta previa ni reservas.\n\nOJO CON\nUn lanzamiento justo no impide que pocos mineros tempranos tengan mucho.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Kaspa #FairLaunch #KAS #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "kaspa",
+      "fair launch",
+      "lanzamiento justo",
+      "kas",
+      "venta previa",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin venta",
+        "previa"
+      ],
+      "sub": "Kaspa, 2021",
+      "icono": "apreton",
+      "orbita": [
+        "moneda",
+        "computadora",
+        "grupo",
+        "check"
+      ],
+      "vo": "Casi todas las redes nuevas reservan monedas para su equipo e inversores. Kaspa no. Te cuento."
+    },
+    {
+      "kind": "concepto",
+      "badge": "NOV 2021",
+      "head": [
+        "Nace",
+        "Kaspa"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Sin venta previa",
+          "cue": "sin venta previa"
+        }
+      ],
+      "vo": "Kaspa nació en noviembre de 2021 sin venta previa: nadie compró monedas antes."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin",
+        "reservas"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Ni equipo",
+          "cue": "equipo"
+        },
+        {
+          "text": "Ni inversores",
+          "cue": "inversores"
+        }
+      ],
+      "vo": "Tampoco hubo monedas reservadas para el equipo ni para inversores."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Todo por",
+        "minería"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Como Bitcoin",
+          "cue": "como en Bitcoin"
+        }
+      ],
+      "vo": "Todas salieron de la minería, desde el primer bloque, como en Bitcoin."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cómo se",
+        "financió"
+      ],
+      "icono": "corazon",
+      "etiquetas": [
+        {
+          "text": "Donaciones",
+          "cue": "donaciones"
+        },
+        {
+          "text": "Voluntarios",
+          "cue": "voluntarios"
+        }
+      ],
+      "vo": "El desarrollo se financió con donaciones y con trabajo de voluntarios."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No es reparto perfecto",
+      "items": [
+        {
+          "text": "Mineros tempranos",
+          "cue": "tempranos"
+        }
+      ],
+      "consejo": "Justo no es parejo.",
+      "vo": "Pero no es un reparto perfecto: los mineros tempranos juntaron mucho. Justo no es lo mismo que parejo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Sin venta previa",
+          "cue": "venta"
+        },
+        {
+          "text": "Todo por minería",
+          "cue": "minería"
+        },
+        {
+          "text": "Justo no es parejo",
+          "cue": "parejo"
+        }
+      ],
+      "vo": "Sin venta previa, todo por minería, y justo no es parejo. El video completo de Kaspa está en el canal.",
+      "proximo": "Kaspa: muchos bloques a la vez (video completo)"
+    }
+  ]
+}

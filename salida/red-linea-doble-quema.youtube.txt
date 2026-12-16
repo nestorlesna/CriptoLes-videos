@@ -1,0 +1,36 @@
+TÍTULO
+La doble quema de Linea explicada | Cripto desde cero
+
+DESCRIPCIÓN
+DOBLE QUEMA
+
+En Linea, cada comisión destruye un poco de ether y un poco de LINEA.
+
+EN ESTE VIDEO
+1. Qué es quemar
+2. Cómo se reparte la comisión
+3. Qué no garantiza
+
+LA IDEA CLAVE
+La quema ata el token al uso, pero no fija ningún valor.
+
+GLOSARIO
+- Quemar: mandar monedas a una dirección de la que nadie puede sacarlas.
+- Comisión neta: lo que queda después de pagar los costos.
+
+OJO CON
+Si hay poco uso, se quema poco. Y pueden liberarse otras monedas al mismo tiempo.
+
+SERIE LAS GRANDES REDES · Video completo: Linea: la capa 2 de los creadores de MetaMask (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Linea #Quema #LINEA #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+linea quema, doble quema, linea token, quemar cripto, burn, capa 2, criptomonedas en español, cripto desde cero, las grandes redes

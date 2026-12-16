@@ -1,0 +1,728 @@
+{
+  "slug": "chainlink",
+  "titulo": "Chainlink: el puente entre las blockchains y el mundo",
+  "red": "Chainlink",
+  "color": "#375BD2",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Litecoin: la plata digital",
+  "miniatura": {
+    "ticker": "LINK",
+    "titulo": [
+      "Chainlink",
+      "**el puente**",
+      "**con el mundo**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Chainlink explicado: los oráculos que conectan las blockchains con el mundo | Cripto desde cero",
+    "descripcion": "Chainlink — Una blockchain no sabe cuánto vale el dólar ni quién ganó un partido. Chainlink es la red de oráculos que le lleva esos datos, y de la que dependen miles de millones en aplicaciones.\n\nTrigésima sexta entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es el problema del oráculo, cómo muchos nodos se ponen de acuerdo en un precio, qué pasa cuando un oráculo miente, qué más hace Chainlink además de precios y para qué sirve LINK.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Oráculo: servicio que lleva datos de afuera a una blockchain.\n• Feed de precios: precio publicado en la red por un grupo de nodos.\n• Mediana: el valor del medio, que no se mueve por un dato extremo.\n• Prueba de reservas: verificación automática de que un respaldo existe.\n\nOJO CON\nUna aplicación es tan confiable como los datos que usa: un oráculo débil puede hacer que pierdas aunque el contrato esté bien escrito. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Chainlink #LINK #Oraculos #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "chainlink",
+      "chainlink explicado",
+      "qué es chainlink",
+      "link",
+      "oráculos",
+      "oracle",
+      "ccip",
+      "proof of reserve",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 36",
+        "titulo": [
+          "Chainlink",
+          "**el puente**",
+          "**con el mundo**"
+        ],
+        "sub": "Una blockchain no ve el mundo",
+        "ticker": "LINK",
+        "vo": "Una blockchain es muy buena para una cosa: llevar un registro que nadie puede cambiar. Pero es ciega. No sabe cuánto vale el dólar, si llovió en Montevideo o quién ganó un partido. Y muchas aplicaciones necesitan justo eso: un préstamo necesita el precio de la garantía; un seguro, el clima. Chainlink es la red que lleva esos datos de afuera hacia adentro. No es una blockchain como las otras de esta serie: es una red de oráculos, y muchas redes dependen de ella. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Por qué una blockchain es ciega?",
+              "cue": "es ciega"
+            },
+            {
+              "text": "¿Cómo se confía en un dato de afuera?",
+              "cue": "dato de afuera"
+            },
+            {
+              "text": "¿Para qué sirve LINK?",
+              "cue": "para qué sirve"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: por qué una blockchain es ciega, y por qué no puede simplemente mirar internet. Segunda: cómo se confía en un dato de afuera, si quien lo trae podría mentir. Tercera: para qué sirve LINK, la moneda de Chainlink. Al final vas a entender por qué se dice que un contrato es tan bueno como sus datos."
+        }
+      ]
+    },
+    {
+      "titulo": "El problema del oráculo",
+      "sub": "Por qué no puede mirar internet",
+      "icono": "pregunta",
+      "vo": "Capítulo dos. El problema que Chainlink quiere resolver tiene nombre: el problema del oráculo.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Un árbitro encerrado",
+          "a": {
+            "icono": "persona",
+            "label": "Árbitro sin ventana",
+            "detalle": "No ve la cancha",
+            "cue": "sin ventana"
+          },
+          "simbolo": "+",
+          "b": {
+            "icono": "mensaje",
+            "label": "Alguien le cuenta",
+            "detalle": "¿Y si miente?",
+            "cue": "le cuenta"
+          },
+          "nota": {
+            "text": "El árbitro es perfecto; el problema es quién le cuenta.",
+            "cue": "quién le cuenta"
+          },
+          "vo": "Imaginá un árbitro perfecto, que nunca se equivoca, pero encerrado en una sala sin ventana. No ve la cancha. Para saber si fue gol, alguien le cuenta. Si ese alguien miente, el árbitro perfecto cobra mal. Una blockchain es ese árbitro: ejecuta sin errores, pero depende de quién le cuenta lo que pasa afuera. El árbitro es perfecto; el problema es quién le cuenta."
+        },
+        {
+          "kind": "flujo",
+          "head": "Por qué no mira internet",
+          "nodos": [
+            {
+              "icono": "computadora",
+              "label": "Miles de nodos",
+              "detalle": "Repiten cada cálculo",
+              "cue": "miles de nodos"
+            },
+            {
+              "icono": "mundo",
+              "label": "Si consultaran una web",
+              "detalle": "Cada uno vería algo distinto",
+              "cue": "algo distinto"
+            },
+            {
+              "icono": "cruz",
+              "label": "No habría acuerdo",
+              "detalle": "La red se rompe",
+              "cue": "no habría acuerdo"
+            }
+          ],
+          "vo": "¿Por qué la blockchain no consulta una página web? Porque miles de nodos repiten cada cálculo y tienen que llegar al mismo resultado. Si cada uno consultara una web, en momentos distintos, cada uno vería algo distinto: un precio un poco más alto, una página caída. No habría acuerdo y la red se rompería. Por eso los datos de afuera tienen que entrar como una operación más, firmada por alguien."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Oráculo",
+              "definicion": "Servicio que lleva datos de afuera a una blockchain",
+              "cue": "Oráculo"
+            },
+            {
+              "termino": "Problema del oráculo",
+              "definicion": "Cómo confiar en ese dato sin volver a confiar en una sola persona",
+              "cue": "Problema del oráculo"
+            }
+          ],
+          "vo": "Dos palabras. Oráculo: un servicio que lleva datos de afuera a una blockchain. No adivina el futuro, aunque el nombre lo sugiera. Problema del oráculo: cómo confiar en ese dato sin volver a depender de una sola persona o empresa, que es justo lo que las blockchains querían evitar."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale Chainlink",
+      "sub": "De 2014 a la red de hoy",
+      "icono": "libro",
+      "vo": "Capítulo tres. La historia de Chainlink.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia",
+          "eventos": [
+            {
+              "fecha": "2014",
+              "titulo": "SmartContract",
+              "detalle": "La empresa original",
+              "cue": "En 2014"
+            },
+            {
+              "fecha": "2017",
+              "titulo": "Documento y venta",
+              "detalle": "LINK sale a la luz",
+              "cue": "En 2017"
+            },
+            {
+              "fecha": "2019",
+              "titulo": "Red principal",
+              "detalle": "Precios para préstamos",
+              "cue": "En 2019"
+            },
+            {
+              "fecha": "2023",
+              "titulo": "CCIP",
+              "detalle": "Mensajes entre redes",
+              "cue": "En 2023"
+            },
+            {
+              "fecha": "2025",
+              "titulo": "La Reserva",
+              "detalle": "LINK comprado con ingresos",
+              "cue": "En 2025"
+            }
+          ],
+          "vo": "En 2014, Sergey Nazarov y Steve Ellis fundaron SmartContract, una empresa para conectar contratos con datos reales. En 2017 publicaron el documento de Chainlink, con la participación de un profesor de la universidad de Cornell, e hicieron una venta de LINK. En 2019 abrió la red principal, y sus precios empezaron a usarse en préstamos. En 2023 lanzó CCIP, para mandar mensajes y monedas entre redes. Y en 2025 creó una reserva que compra LINK con lo que cobra."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué creció",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Los préstamos necesitaban precios",
+              "detalle": "Para liquidar a tiempo",
+              "cue": "préstamos"
+            },
+            {
+              "text": "Muchas redes, un mismo proveedor",
+              "detalle": "Ethereum, Solana y más",
+              "cue": "un mismo proveedor"
+            },
+            {
+              "text": "Llegó primero",
+              "detalle": "Y se volvió costumbre",
+              "cue": "llegó primero"
+            }
+          ],
+          "vo": "¿Por qué creció tanto? Porque los préstamos necesitaban precios: para saber si una garantía alcanza, el contrato tiene que conocer su valor en todo momento. Porque muchas redes terminaron usando un mismo proveedor, de Ethereum a Solana. Y porque llegó primero: cuando una aplicación grande lo usa, las demás la imitan, y se volvió costumbre."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona una red de oráculos",
+      "sub": "Muchos nodos, un solo precio",
+      "icono": "red",
+      "vo": "Capítulo cuatro. Cómo se consigue un precio confiable sin confiar en uno solo.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo se arma un precio",
+          "nodos": [
+            {
+              "icono": "mundo",
+              "label": "Muchas fuentes",
+              "detalle": "Casas de cambio, agregadores",
+              "cue": "muchas fuentes"
+            },
+            {
+              "icono": "grupo",
+              "label": "Muchos nodos",
+              "detalle": "Cada uno consulta",
+              "cue": "muchos nodos"
+            },
+            {
+              "icono": "balanza",
+              "label": "La mediana",
+              "detalle": "El valor del medio",
+              "cue": "mediana"
+            },
+            {
+              "icono": "red",
+              "label": "Se publica",
+              "detalle": "Lo leen los contratos",
+              "cue": "se publica"
+            }
+          ],
+          "vo": "Un precio se arma en cuatro pasos. Hay muchas fuentes: casas de cambio y agregadores de datos. Muchos nodos independientes consultan esas fuentes, cada uno por su cuenta. Se toma la mediana, el valor del medio, para que un dato extremo no mueva el resultado. Y el precio final se publica en la blockchain, donde lo leen los contratos."
+        },
+        {
+          "kind": "analogia",
+          "head": "Preguntar a varios",
+          "a": {
+            "icono": "persona",
+            "label": "Un solo testigo",
+            "detalle": "Si miente, perdiste",
+            "cue": "un solo testigo"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "grupo",
+            "label": "Muchos testigos",
+            "detalle": "Uno que miente no cambia nada",
+            "cue": "muchos testigos"
+          },
+          "nota": {
+            "text": "La mediana ignora al que exagera.",
+            "cue": "ignora"
+          },
+          "vo": "Es como preguntar por un accidente. Con un solo testigo, si miente, perdiste. Con muchos testigos, uno que miente no cambia nada: la versión del medio se mantiene. La mediana ignora al que exagera, para arriba o para abajo. Para mover el precio, habría que corromper a la mayoría de los nodos a la vez."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Cuando un oráculo es débil",
+          "items": [
+            {
+              "text": "Una sola fuente",
+              "cue": "una sola fuente"
+            },
+            {
+              "text": "Precios fáciles de mover",
+              "cue": "fáciles de mover"
+            },
+            {
+              "text": "Préstamos liquidados por error",
+              "cue": "hacía liquidar"
+            }
+          ],
+          "consejo": {
+            "text": "Antes de usar una aplicación de préstamos, fijate de dónde saca sus precios.",
+            "cue": "de dónde saca"
+          },
+          "vo": "Por qué importa: en 2020 y en 2022 hubo robos grandes contra aplicaciones que usaban oráculos débiles. Tomaban el precio de una sola fuente, un intercambio chico, con precios fáciles de mover. El atacante movía ese precio un momento, pedía prestado de más o hacía liquidar a otros, y se iba. El contrato funcionaba bien: el dato estaba mal. Antes de usar una aplicación de préstamos, fijate de dónde saca sus precios."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Redes de nodos y actualizaciones",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Cómo está armada la red.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Las piezas",
+          "capas": [
+            {
+              "titulo": "Operadores de nodos",
+              "detalle": "Empresas que corren el software",
+              "icono": "servidor",
+              "cue": "operadores"
+            },
+            {
+              "titulo": "Red de oráculos",
+              "detalle": "Un grupo por cada dato",
+              "icono": "grupo",
+              "cue": "red de oráculos"
+            },
+            {
+              "titulo": "Contrato agregador",
+              "detalle": "Junta las respuestas",
+              "icono": "codigo",
+              "cue": "agregador"
+            },
+            {
+              "titulo": "Tu aplicación",
+              "detalle": "Lee el precio",
+              "icono": "celular",
+              "cue": "tu aplicación"
+            }
+          ],
+          "vo": "Abajo están los operadores de nodos: empresas conocidas que corren el software de Chainlink. Para cada dato, por ejemplo el precio del ether en dólares, se arma una red de oráculos, un grupo de esos operadores. Sus respuestas se juntan en un contrato agregador, que guarda el resultado. Y tu aplicación lee ese precio, como quien consulta una cartelera."
+        },
+        {
+          "kind": "dato",
+          "head": "Cuándo se actualiza un precio",
+          "datos": [
+            {
+              "valor": "desvío",
+              "etiqueta": "si el precio se mueve más que un umbral",
+              "cue": "umbral"
+            },
+            {
+              "valor": "latido",
+              "etiqueta": "si pasó cierto tiempo sin cambios",
+              "cue": "latido"
+            },
+            {
+              "valor": "a pedido",
+              "etiqueta": "en algunos servicios nuevos",
+              "cue": "a pedido"
+            }
+          ],
+          "vo": "Publicar un precio cuesta comisiones, así que no se actualiza a cada segundo. Se actualiza cuando el precio se mueve más que un umbral, por ejemplo medio por ciento. O por latido: si pasó cierto tiempo sin cambios, se publica igual, para que nadie use un precio viejo. Y en algunos servicios nuevos, a pedido: la aplicación trae el dato firmado justo cuando lo necesita."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Dónde está la confianza",
+          "items": [
+            {
+              "text": "Operadores elegidos",
+              "cue": "elegidos"
+            },
+            {
+              "text": "Contratos que se pueden actualizar",
+              "cue": "se pueden actualizar"
+            },
+            {
+              "text": "Una firma de varios",
+              "cue": "firma de varios"
+            }
+          ],
+          "consejo": {
+            "text": "Descentralizado no es lo mismo que sin nadie a cargo: preguntá quién puede cambiar qué.",
+            "cue": "quién puede cambiar"
+          },
+          "vo": "¿Dónde está la confianza? Los operadores son elegidos, no cualquiera puede sumarse a un grupo de precios. Los contratos se pueden actualizar, para arreglar errores rápido. Y esas actualizaciones dependen de una firma de varios responsables. Es más confiable que un solo servidor, pero no es lo mismo que Bitcoin. Descentralizado no es lo mismo que sin nadie a cargo: preguntá quién puede cambiar qué."
+        }
+      ]
+    },
+    {
+      "titulo": "Más que precios",
+      "sub": "Azar, reservas y mensajes entre redes",
+      "icono": "bloques",
+      "vo": "Capítulo seis. Chainlink empezó con precios, pero hoy hace bastante más.",
+      "escenas": [
+        {
+          "kind": "tabla",
+          "head": "Otros servicios",
+          "cols": [
+            "Servicio",
+            "Qué resuelve",
+            "Ejemplo"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Azar verificable",
+                "Números al azar que nadie elige",
+                "Sorteos y juegos"
+              ],
+              "cue": "azar verificable"
+            },
+            {
+              "celdas": [
+                "Prueba de reservas",
+                "Que el respaldo exista",
+                "Dólares digitales"
+              ],
+              "cue": "prueba de reservas"
+            },
+            {
+              "celdas": [
+                "CCIP",
+                "Mensajes entre redes",
+                "Mover monedas"
+              ],
+              "cue": "CCIP"
+            }
+          ],
+          "vo": "Tres servicios más. Azar verificable: números al azar que nadie puede elegir ni adivinar, para sorteos y juegos, con una prueba de que no hubo trampa. Prueba de reservas: comprobar de forma automática que el respaldo de una moneda existe, por ejemplo los dólares detrás de un dólar digital. Y CCIP, un protocolo para mandar mensajes y monedas entre redes, como un puente."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Azar verificable",
+              "definicion": "Un número al azar con prueba de que no se manipuló",
+              "cue": "Azar verificable"
+            },
+            {
+              "termino": "Interoperabilidad",
+              "definicion": "Que redes distintas se hablen",
+              "cue": "Interoperabilidad"
+            }
+          ],
+          "vo": "Dos palabras. Azar verificable: en una blockchain todo es predecible, así que sacar un número al azar es difícil; Chainlink lo genera afuera y entrega una prueba de que no se manipuló. Interoperabilidad: que redes distintas se hablen. Ya la vimos en Cosmos con IBC; CCIP es la versión de Chainlink, que funciona con su propia red de nodos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que cambió en 2026",
+          "items": [
+            {
+              "text": "CCIP dejó 11 redes",
+              "cue": "11 redes"
+            },
+            {
+              "text": "Una comisión nueva",
+              "cue": "cambio en las comisiones"
+            },
+            {
+              "text": "Aplicaciones que tuvieron que pausar",
+              "cue": "pausar"
+            }
+          ],
+          "consejo": {
+            "text": "Si una aplicación depende de un servicio externo, sus reglas también pueden cambiar.",
+            "cue": "servicio externo"
+          },
+          "vo": "Una muestra de la dependencia. A fines de noviembre de 2026, CCIP dejó de funcionar en 11 redes chicas, por decisión de Chainlink. Y un cambio en las comisiones obligó a algunas aplicaciones a pausar servicios mientras se adaptaban. Nadie perdió fondos por esto, pero muestra algo: si una aplicación depende de un servicio externo, sus reglas también pueden cambiar."
+        }
+      ]
+    },
+    {
+      "titulo": "LINK y la Reserva",
+      "sub": "Para qué sirve la moneda",
+      "icono": "moneda",
+      "vo": "Capítulo siete. LINK, la moneda de Chainlink.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Para qué sirve LINK",
+          "icono": "moneda",
+          "items": [
+            {
+              "text": "Pagar a los nodos",
+              "detalle": "Por sus servicios",
+              "cue": "pagar a los nodos"
+            },
+            {
+              "text": "Garantía de los operadores",
+              "detalle": "Bloqueada como respaldo",
+              "cue": "garantía"
+            },
+            {
+              "text": "La Reserva",
+              "detalle": "Que compra con ingresos",
+              "cue": "la reserva"
+            }
+          ],
+          "vo": "LINK tiene tres usos. Pagar a los nodos por sus servicios, aunque muchas aplicaciones pagan en otras monedas y se convierten después. Servir de garantía: operadores y usuarios bloquean LINK como respaldo, y si un operador falla, puede perder parte. Y la reserva: desde 2025, una parte de lo que cobra Chainlink, incluso de empresas, se usa para comprar LINK y guardarlo en un contrato."
+        },
+        {
+          "kind": "dato",
+          "head": "La Reserva",
+          "datos": [
+            {
+              "valor": "2025",
+              "etiqueta": "año de creación",
+              "cue": "agosto de 2025"
+            },
+            {
+              "valor": "7 M",
+              "etiqueta": "de LINK acumulados a fines de 2026",
+              "cue": "7 millones"
+            },
+            {
+              "valor": "0",
+              "etiqueta": "LINK sacados hasta ahora",
+              "cue": "nunca sacó"
+            }
+          ],
+          "vo": "La reserva se creó en agosto de 2025. A fines de 2026 tenía más de 7 millones de LINK acumulados, comprados con ingresos y no con monedas nuevas. Y según los datos de la red, el contrato nunca sacó LINK. Es una forma de unir el uso de la red con la moneda, algo que, como vimos con ATOM, no todas las redes logran."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "LINK no es una red propia",
+          "items": [
+            {
+              "text": "Es una moneda en Ethereum",
+              "cue": "moneda en Ethereum"
+            },
+            {
+              "text": "Hay copias en otras redes",
+              "cue": "copias"
+            },
+            {
+              "text": "Mil millones en total",
+              "cue": "mil millones"
+            }
+          ],
+          "consejo": {
+            "text": "Si mandás LINK, fijate en qué red está: la misma moneda vive en varias.",
+            "cue": "en qué red"
+          },
+          "vo": "Un detalle importante: LINK no tiene una blockchain propia. Es una moneda en Ethereum, con copias en otras redes que se mueven con puentes. El total está fijado en mil millones, muchas en manos de la empresa, que las libera de a poco. Si mandás LINK, fijate en qué red está: la misma moneda vive en varias."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula alrededor de Chainlink",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver alrededor de Chainlink.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "LINK",
+              "color": "#375BD2",
+              "nombre": "LINK",
+              "rol": "Pagos a nodos, garantía y reserva",
+              "cue": "LINK"
+            },
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "Paga las comisiones de publicar en Ethereum",
+              "cue": "ether"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "Dólares digitales",
+              "rol": "Usan prueba de reservas y precios",
+              "cue": "dólares digitales"
+            }
+          ],
+          "vo": "LINK paga a los nodos, sirve de garantía y se acumula en la reserva. El ether paga las comisiones cada vez que un precio se publica en Ethereum: actualizar precios cuesta. Y los dólares digitales son de los grandes usuarios: necesitan precios y, algunos, prueba de reservas para mostrar su respaldo."
+        },
+        {
+          "kind": "ideas",
+          "head": "Cómo lo usás sin saberlo",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Pedís un préstamo",
+              "detalle": "El precio viene de un oráculo",
+              "cue": "pedís un préstamo"
+            },
+            {
+              "text": "Participás en un sorteo",
+              "detalle": "El azar también",
+              "cue": "sorteo"
+            },
+            {
+              "text": "Movés monedas entre redes",
+              "detalle": "A veces con CCIP",
+              "cue": "entre redes"
+            }
+          ],
+          "vo": "Lo usás sin saberlo. Si pedís un préstamo en una aplicación cripto, el precio de tu garantía viene casi siempre de un oráculo. Si participás en un sorteo de un juego, el azar también. Y si movés monedas entre redes, a veces el mensaje viaja por CCIP. No necesitás tener LINK para nada de eso."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo importa",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Muchas fuentes y nodos",
+                  "cue": "muchas fuentes"
+                },
+                {
+                  "text": "Años funcionando",
+                  "cue": "años funcionando"
+                },
+                {
+                  "text": "Usado en muchas redes",
+                  "cue": "muchas redes"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Operadores elegidos",
+                  "cue": "operadores elegidos"
+                },
+                {
+                  "text": "Contratos actualizables",
+                  "cue": "actualizables"
+                },
+                {
+                  "text": "Mucha dependencia de un proveedor",
+                  "cue": "un proveedor"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: precios armados con muchas fuentes y nodos, años funcionando en mercados de todo tipo, y presencia en muchas redes. En contra: operadores elegidos y contratos actualizables, que no son lo mismo que una red abierta; y mucha dependencia de un proveedor: si Chainlink falla o cambia sus reglas, buena parte del mundo cripto lo siente."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo importa?",
+          "cols": [
+            {
+              "titulo": "Mirá el oráculo",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Si pedís préstamos",
+                  "cue": "préstamos"
+                },
+                {
+                  "text": "Si usás derivados",
+                  "cue": "derivados"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si la app usa una sola fuente",
+                  "cue": "una sola fuente"
+                },
+                {
+                  "text": "Si no dice de dónde salen sus precios",
+                  "cue": "no dice"
+                }
+              ]
+            }
+          ],
+          "vo": "Mirá el oráculo si pedís préstamos o usás derivados, porque ahí un precio mal tomado te puede liquidar. Pensalo dos veces si la aplicación usa una sola fuente de precios, o si no dice de dónde salen sus precios: es una señal de que el riesgo está escondido."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Una blockchain es ciega",
+              "cue": "ciega"
+            },
+            {
+              "text": "Un oráculo le cuenta lo de afuera",
+              "cue": "le cuenta"
+            },
+            {
+              "text": "Muchos nodos y la mediana",
+              "cue": "la mediana"
+            },
+            {
+              "text": "Azar, reservas y mensajes",
+              "cue": "azar"
+            },
+            {
+              "text": "Un contrato vale lo que sus datos",
+              "cue": "sus datos"
+            }
+          ],
+          "proximoCue": "Litecoin",
+          "vo": "Recapitulando: una blockchain es ciega a lo que pasa afuera. Un oráculo le cuenta lo de afuera, y ahí está el riesgo. Chainlink usa muchos nodos y la mediana para que nadie pueda mentir solo. Además de precios, ofrece azar, prueba de reservas y mensajes entre redes. Y la lección general: un contrato vale lo que valen sus datos. En el próximo video volvemos a las clásicas, con Litecoin, una de las primeras copias de Bitcoin, que sigue funcionando. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

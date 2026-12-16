@@ -1,0 +1,160 @@
+{
+  "slug": "red-xpl-token-gratis",
+  "titulo": "Si lo principal es gratis, ¿para qué el token?",
+  "nivel": "Redes",
+  "descripcion": "En Plasma, mandar USDT es gratis. Entonces, ¿quién necesita XPL? El desafío de un token en una red subsidiada.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Plasma.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "XPL: el token de una red donde lo principal es gratis | Cripto desde cero",
+    "descripcion": "¿PARA QUÉ EL TOKEN?\n\nLa función estrella de Plasma es gratis. Entonces, ¿para qué sirve XPL?\n\nEN ESTE VIDEO\n1. Para qué sirve XPL\n2. Qué lo presiona\n3. Qué intenta la empresa\n\nLA IDEA CLAVE\nSi el producto es gratis, el token necesita otro motivo de uso.\n\nGLOSARIO\n- Liberación: momento en que monedas bloqueadas se pueden vender.\n- Recompra: comprar el propio token en el mercado.\n\nOJO CON\nLiberaciones mensuales suman oferta de forma constante.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Plasma #XPL #Tokenomics #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "xpl",
+      "plasma token",
+      "tokenomics",
+      "unlock",
+      "liberación tokens",
+      "plasma",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Para qué",
+        "el token?"
+      ],
+      "sub": "XPL en Plasma",
+      "icono": "moneda",
+      "orbita": [
+        "regalo",
+        "pregunta",
+        "grafico",
+        "reloj"
+      ],
+      "vo": "En Plasma, mandar dólares es gratis. Entonces, ¿para qué existe su token, XPL?"
+    },
+    {
+      "kind": "claves",
+      "badge": "XPL SIRVE",
+      "head": [
+        "Sus",
+        "usos"
+      ],
+      "items": [
+        {
+          "text": "Comisiones de lo no gratis",
+          "cue": "comisiones"
+        },
+        {
+          "text": "Seguridad",
+          "cue": "Seguridad"
+        },
+        {
+          "text": "Recompensas",
+          "cue": "Recompensas"
+        }
+      ],
+      "vo": "XPL paga las comisiones de lo que no es gratis, sostiene la seguridad y se usa en recompensas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "problema"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "La mayoría no lo necesita",
+          "cue": "necesita"
+        }
+      ],
+      "vo": "El problema: si solo mandás dólares, nunca necesitás XPL. La función estrella no lo usa."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Liberaciones"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Todos los meses",
+          "cue": "meses"
+        }
+      ],
+      "vo": "Además, desde 2026 se liberan monedas todos los meses, y eso suma oferta de forma constante."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que",
+        "intenta"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Recompras",
+          "cue": "Recompras"
+        },
+        {
+          "text": "Menos recompensas",
+          "cue": "recompensas"
+        }
+      ],
+      "vo": "La empresa intenta compensar con recompras y planea terminar las recompensas en XPL en 2027."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Un desafío abierto",
+      "items": [
+        {
+          "text": "Uso propio escaso",
+          "cue": "propio"
+        },
+        {
+          "text": "Mucha oferta",
+          "cue": "oferta"
+        }
+      ],
+      "consejo": {
+        "text": "No es una recomendación.",
+        "cue": "recomendación"
+      },
+      "vo": "Es un desafío abierto: poco uso propio y mucha oferta. Esto no es una recomendación, es cómo está armado."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Lo principal es gratis",
+          "cue": "gratis"
+        },
+        {
+          "text": "El token busca uso",
+          "cue": "uso"
+        },
+        {
+          "text": "Mucha oferta",
+          "cue": "oferta"
+        }
+      ],
+      "vo": "Lo principal es gratis, el token busca uso y hay mucha oferta. El video completo de Plasma está en el canal.",
+      "proximo": "Plasma: una red hecha para dólares digitales (video completo)"
+    }
+  ]
+}

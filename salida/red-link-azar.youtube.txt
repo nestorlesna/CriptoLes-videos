@@ -1,0 +1,36 @@
+TÍTULO
+Cómo se hace un sorteo justo en una blockchain | Cripto desde cero
+
+DESCRIPCIÓN
+UN NÚMERO AL AZAR EN UNA BLOCKCHAIN
+
+En una blockchain todo se puede predecir. Para un sorteo justo hace falta azar verificable.
+
+EN ESTE VIDEO
+1. Por qué es difícil
+2. Cómo se genera afuera
+3. La prueba
+
+LA IDEA CLAVE
+No alcanza con que sea al azar: hay que poder probarlo.
+
+GLOSARIO
+- Azar verificable: número al azar con prueba de que no se manipuló.
+- Predecible: que se puede saber antes.
+
+OJO CON
+Un sorteo cripto sin forma de verificar el azar es un sorteo en el que confiás a ciegas.
+
+SERIE LAS GRANDES REDES · Video completo: Chainlink: el puente entre las blockchains y el mundo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Chainlink #VRF #Azar #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+chainlink vrf, azar verificable, sorteos cripto, nft, juegos blockchain, criptomonedas en español, cripto desde cero, las grandes redes

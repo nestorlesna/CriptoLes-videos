@@ -1,0 +1,161 @@
+{
+  "slug": "red-linea-la-red-de-metamask",
+  "titulo": "La red de la billetera del zorro",
+  "nivel": "Redes",
+  "descripcion": "La empresa que hace MetaMask también tiene su capa 2: Linea. Qué gana una empresa que tiene la billetera, el acceso y la red.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Linea.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Linea: la red de los creadores de MetaMask | Cripto desde cero",
+    "descripcion": "BILLETERA, ACCESO Y RED\n\nLa empresa del zorro naranja también tiene una red propia. Se llama Linea.\n\nEN ESTE VIDEO\n1. Quién es Consensys\n2. Qué es Linea\n3. Por qué importa\n\nLA IDEA CLAVE\nTener la puerta, el pasillo y la habitación da mucho poder.\n\nGLOSARIO\n- Capa 2: red que procesa afuera de Ethereum y le entrega resultados.\n- Billetera: aplicación que guarda tus claves.\n\nOJO CON\nQue una red aparezca recomendada en tu billetera no la hace mejor ni más segura.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Linea #MetaMask #Consensys #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "linea",
+      "metamask",
+      "consensys",
+      "linea red",
+      "capa 2",
+      "ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La red del",
+        "zorro"
+      ],
+      "sub": "Linea y MetaMask",
+      "icono": "billetera",
+      "orbita": [
+        "red",
+        "edificio",
+        "llave",
+        "computadora"
+      ],
+      "vo": "Si usaste una billetera de Ethereum con un zorro naranja, conocés a esta empresa. Y también tiene su propia red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Consensys"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Hace MetaMask",
+          "cue": "MetaMask"
+        },
+        {
+          "text": "Fundada en 2014",
+          "cue": "2014"
+        }
+      ],
+      "vo": "La empresa se llama Consensys. Hace MetaMask desde hace años y fue fundada en 2014 por un cofundador de Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2023",
+      "head": [
+        "Su propia",
+        "red"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Linea",
+          "cue": "Linea"
+        },
+        {
+          "text": "Capa 2 de pruebas",
+          "cue": "pruebas"
+        }
+      ],
+      "vo": "En 2023 abrió Linea, su propia capa 2, que usa pruebas matemáticas y funciona con las aplicaciones de Ethereum."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Puerta, pasillo",
+        "y habitación"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "billetera",
+        "label": "La puerta",
+        "cue": "puerta"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "red",
+        "label": "La habitación",
+        "cue": "habitación"
+      },
+      "vo": "Es como tener la puerta de entrada, el pasillo y también la habitación: controlás todo el recorrido."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una gran",
+        "ventaja"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Millones de usuarios",
+          "cue": "millones"
+        }
+      ],
+      "vo": "Eso le da una gran ventaja: puede mostrar su red a millones de usuarios dentro de la billetera."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Recomendado no es mejor",
+      "items": [
+        {
+          "text": "La empresa elige qué mostrar"
+        },
+        {
+          "text": "Compará antes",
+          "cue": "Compará"
+        }
+      ],
+      "consejo": {
+        "text": "Elegí la red por lo que necesitás.",
+        "cue": "necesitás"
+      },
+      "vo": "Que una red aparezca recomendada no la hace mejor. Compará antes y elegí la red por lo que necesitás."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Consensys hace MetaMask",
+          "cue": "MetaMask"
+        },
+        {
+          "text": "Y tiene Linea",
+          "cue": "Linea"
+        },
+        {
+          "text": "Mucho poder junto",
+          "cue": "poder"
+        }
+      ],
+      "vo": "Consensys hace MetaMask, tiene Linea y junta mucho poder. El video completo de Linea está en el canal.",
+      "proximo": "Linea: la capa 2 de los creadores de MetaMask (video completo)"
+    }
+  ]
+}

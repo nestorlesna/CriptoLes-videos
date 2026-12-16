@@ -1,0 +1,154 @@
+{
+  "slug": "red-icp-subredes",
+  "titulo": "Quién corre Internet Computer",
+  "nivel": "Redes",
+  "descripcion": "Internet Computer no se corre desde una computadora de casa: sus nodos están en centros de datos, aprobados por votación. Qué significa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Internet Computer.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Internet Computer: nodos en centros de datos y subredes | Cripto desde cero",
+    "descripcion": "QUIÉN CORRE INTERNET COMPUTER\n\nLos nodos de Internet Computer están en centros de datos, con equipos definidos y aprobados por la gobernanza.\n\nEN ESTE VIDEO\n1. Centros de datos\n2. Subredes\n3. Qué cambia\n\nLA IDEA CLAVE\nRendimiento a cambio de apertura.\n\nGLOSARIO\n- Subred: grupo de nodos que corre una parte de la red.\n- Proveedor de nodos: quien pone equipos para la red.\n\nOJO CON\nUna red donde los validadores se aprueban por votación es menos abierta que Bitcoin.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#InternetComputer #ICP #Nodos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "internet computer nodos",
+      "subnets",
+      "icp",
+      "centros de datos",
+      "descentralización",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Quién la",
+        "corre?"
+      ],
+      "sub": "Nodos de Internet Computer",
+      "icono": "computadora",
+      "orbita": [
+        "edificio",
+        "grupo",
+        "red",
+        "check"
+      ],
+      "vo": "A Bitcoin lo podés validar desde tu casa. A Internet Computer, no. ¿Quién la corre, entonces?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Centros",
+        "de datos"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Equipos definidos",
+          "cue": "equipos definidos"
+        }
+      ],
+      "vo": "Sus nodos están en centros de datos de distintos países, con equipos definidos por la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Aprobados",
+        "por voto"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "La gobernanza decide",
+          "cue": "gobernanza"
+        }
+      ],
+      "vo": "Los proveedores de nodos son aprobados por la gobernanza, y se les paga con ICP."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sub",
+        "redes"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Grupos de nodos",
+          "cue": "se agrupan"
+        }
+      ],
+      "vo": "Los nodos se agrupan en subredes, cada una como una blockchain chica que se habla con las demás."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "modelos"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "persona",
+        "items": [
+          {
+            "text": "Cualquiera valida",
+            "cue": "cualquiera"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Internet Computer",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Aprobados",
+            "cue": "aprobados"
+          }
+        ]
+      },
+      "vo": "En Bitcoin cualquiera valida. En Internet Computer, nodos aprobados, más rápidos y potentes."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Menos abierta",
+      "items": [
+        {
+          "text": "Validadores elegidos",
+          "cue": "elegidos"
+        }
+      ],
+      "consejo": "Más rendimiento, menos apertura.",
+      "vo": "Validadores elegidos: más rendimiento, pero menos apertura que Bitcoin."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Centros de datos",
+          "cue": "centros"
+        },
+        {
+          "text": "Subredes",
+          "cue": "subredes"
+        },
+        {
+          "text": "Menos apertura",
+          "cue": "apertura"
+        }
+      ],
+      "vo": "Centros de datos, subredes, y menos apertura. El video completo de Internet Computer está en el canal.",
+      "proximo": "Internet Computer: una nube en la blockchain (video completo)"
+    }
+  ]
+}

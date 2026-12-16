@@ -1,0 +1,166 @@
+{
+  "slug": "red-bch-la-pelea",
+  "titulo": "La pelea que partió Bitcoin",
+  "nivel": "Redes",
+  "descripcion": "En 2017, la comunidad de Bitcoin se dividió por el tamaño de los bloques. Un lado quería bloques grandes; el otro, chicos. Así nació Bitcoin Cash.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin Cash.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La pelea que partió Bitcoin en 2017 | Cripto desde cero",
+    "descripcion": "LA PELEA QUE PARTIÓ BITCOIN\n\nLa guerra del tamaño del bloque enfrentó dos visiones de Bitcoin y terminó con la red partida en agosto de 2017.\n\nEN ESTE VIDEO\n1. Qué se discutía\n2. Las dos visiones\n3. Cómo terminó\n\nLA IDEA CLAVE\nNo era un detalle técnico: era qué debía ser Bitcoin.\n\nGLOSARIO\n- Tamaño del bloque: cuántos datos entran en cada bloque.\n- Nodo: computadora que guarda y revisa la cadena.\n\nOJO CON\nBitcoin Cash no es Bitcoin: son dos redes con monedas distintas.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#BitcoinCash #Bitcoin #BCH #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bitcoin cash",
+      "guerra del tamaño del bloque",
+      "blocksize war",
+      "bitcoin 2017",
+      "bch",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La",
+        "pelea"
+      ],
+      "sub": "Bitcoin, 2017",
+      "icono": "balanza",
+      "orbita": [
+        "bitcoin",
+        "bloques",
+        "grupo",
+        "cruz"
+      ],
+      "vo": "En 2017, la comunidad de Bitcoin se peleó por algo que parece un detalle: el tamaño de los bloques."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "problema"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "Bloques llenos",
+          "cue": "se llenaban"
+        },
+        {
+          "text": "Comisiones altas",
+          "cue": "comisiones"
+        }
+      ],
+      "vo": "Los bloques se llenaban y las comisiones subían. Había que hacer algo, pero no había acuerdo en qué."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "visiones"
+      ],
+      "a": {
+        "titulo": "Bloques grandes",
+        "icono": "billetes",
+        "items": [
+          {
+            "text": "Efectivo digital",
+            "cue": "efectivo"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Bloques chicos",
+        "icono": "lingote",
+        "items": [
+          {
+            "text": "Reserva de valor",
+            "cue": "reserva"
+          }
+        ]
+      },
+      "vo": "Unos querían bloques grandes, para usarlo como efectivo. Otros, chicos, como reserva de valor."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Lo que",
+        "pesaba"
+      ],
+      "items": [
+        {
+          "text": "Comisiones bajas",
+          "cue": "comisiones bajas"
+        },
+        {
+          "text": "Nodos baratos",
+          "cue": "nodos baratos"
+        }
+      ],
+      "vo": "Lo que pesaba: comisiones bajas de un lado, y del otro, nodos baratos que cualquiera pueda correr."
+    },
+    {
+      "kind": "concepto",
+      "badge": "1 AGO 2017",
+      "head": [
+        "La red",
+        "se parte"
+      ],
+      "icono": "cadena",
+      "etiquetas": [
+        {
+          "text": "Nace Bitcoin Cash",
+          "cue": "nace"
+        },
+        {
+          "text": "Bloques de 8 MB",
+          "cue": "8"
+        }
+      ],
+      "vo": "El 1 de agosto de 2017 la red se partió: nace Bitcoin Cash, con bloques de 8 megabytes."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Dos redes",
+      "items": [
+        {
+          "text": "Monedas distintas",
+          "cue": "distintas"
+        }
+      ],
+      "consejo": "Bitcoin Cash no es Bitcoin.",
+      "vo": "Desde ahí son dos redes con monedas distintas. Bitcoin Cash no es Bitcoin."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Bloques llenos",
+          "cue": "llenos"
+        },
+        {
+          "text": "Dos visiones",
+          "cue": "visiones"
+        },
+        {
+          "text": "Una red partida",
+          "cue": "partida"
+        }
+      ],
+      "vo": "Bloques llenos, dos visiones y una red partida en dos. El video completo de Bitcoin Cash está en el canal.",
+      "proximo": "Bitcoin Cash: la pelea por el tamaño del bloque (video completo)"
+    }
+  ]
+}

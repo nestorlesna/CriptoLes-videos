@@ -1,0 +1,36 @@
+TÍTULO
+World Chain: una red donde los humanos pasan primero | Cripto desde cero
+
+DESCRIPCIÓN
+UNA RED DONDE LOS HUMANOS PASAN PRIMERO
+
+World Chain es una capa 2 de Ethereum con el OP Stack que da prioridad a las personas verificadas.
+
+EN ESTE VIDEO
+1. Qué es World Chain
+2. Prioridad para humanos
+3. Lo que hereda
+
+LA IDEA CLAVE
+Un lugar que el bot no puede comprar.
+
+GLOSARIO
+- Capa 2: red que funciona encima de Ethereum.
+- Secuenciador: quien ordena las operaciones.
+
+OJO CON
+Como toda capa 2, depende de su secuenciador y sus contratos.
+
+SERIE LAS GRANDES REDES · Video completo: World Chain: probar que sos humano (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#WorldChain #Ethereum #Capa2 #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+world chain, capa 2, op stack, worldcoin, ethereum, criptomonedas en español, cripto desde cero, las grandes redes

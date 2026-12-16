@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "La empresa Rípol, la moneda equis erre pe y la red se confunden. Son tres cosas distintas."
+    },
+    {
+      "id": "02",
+      "text": "La empresa es Rípol. La moneda es equis erre pe. La red es equis erre pe léyer. Tres nombres, tres funciones."
+    },
+    {
+      "id": "03",
+      "text": "Rípol vende software y recibió ochenta mil millones de equis erre pe, pero no controla la red. equis erre pe es la moneda, no una acción."
+    },
+    {
+      "id": "04",
+      "text": "Es como un banco y el dinero que guarda: el banco no es el billete. La empresa Rípol no es la moneda equis erre pe."
+    },
+    {
+      "id": "05",
+      "text": "Rípol es una empresa, equis erre pe es una moneda y la red no pertenece a Rípol. Si mezclás los tres, te vas a confundir."
+    },
+    {
+      "id": "06",
+      "text": "equis erre pe no da derechos societarios ni la red paga dividendos. No confundas empresa con moneda: son cosas distintas."
+    },
+    {
+      "id": "07",
+      "text": "La empresa es Rípol, la moneda es equis erre pe y la red no es de la empresa. Mirá el video de equis erre pe léyer en el canal."
+    }
+  ]
+}

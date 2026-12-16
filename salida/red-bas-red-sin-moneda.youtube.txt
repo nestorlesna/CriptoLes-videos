@@ -1,0 +1,37 @@
+TÍTULO
+Base: una red sin moneda propia | Cripto desde cero
+
+DESCRIPCIÓN
+UNA RED SIN TOKEN
+
+Base, la red de Coinbase, no tiene moneda propia: las comisiones se pagan en ether.
+
+EN ESTE VIDEO
+1. Qué paga la comisión
+2. Quién decide sin token
+3. Por qué se habla de un token
+
+LA IDEA CLAVE
+Una red puede funcionar con la moneda de otra: lo que cambia es quién manda.
+
+GLOSARIO
+- Token: moneda creada sobre una red.
+- Ether: la moneda de Ethereum.
+- Comisión: lo que pagás para que tu operación entre a la red.
+
+OJO CON
+Los falsos repartos de un token de Base piden conectar tu billetera. Solo la fuente oficial anuncia algo así.
+
+SERIE LAS GRANDES REDES · Video completo: Base: la red de una casa de cambio (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Base #Coinbase #Ethereum #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+base, base token, base coinbase, red sin token, capa 2, ethereum, criptomonedas en español, cripto desde cero, las grandes redes

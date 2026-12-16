@@ -1,0 +1,36 @@
+TÍTULO
+Bloques grandes: lo que se gana y lo que se paga | Cripto desde cero
+
+DESCRIPCIÓN
+BLOQUES GRANDES
+
+Bitcoin Cash tiene bloques mucho más grandes que Bitcoin. Eso tiene ventajas y costos.
+
+EN ESTE VIDEO
+1. Más espacio
+2. Nodos más caros
+3. Qué pasa hoy
+
+LA IDEA CLAVE
+Cada red elige entre más capacidad y más gente que pueda revisarla.
+
+GLOSARIO
+- Nodo: computadora que guarda y revisa la cadena.
+- Capacidad: cuántas operaciones entran por bloque.
+
+OJO CON
+Una red con menos mineros es más fácil de atacar: esperá más confirmaciones.
+
+SERIE LAS GRANDES REDES · Video completo: Bitcoin Cash: la pelea por el tamaño del bloque (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#BitcoinCash #Bloques #Escalabilidad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+bitcoin cash, tamaño del bloque, escalabilidad, nodos, bch, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "El equis erre pe léyer no tiene mineros: se pone de acuerdo con listas de validadores de confianza. Te lo explico en un minuto."
+    },
+    {
+      "id": "02",
+      "text": "Un validador es un nodo que revisa transacciones y vota por el próximo libro. No compite: compara y confirma."
+    },
+    {
+      "id": "03",
+      "text": "Es como una mesa de jurados: cada uno revisa y compara, y al final necesitan un acuerdo amplio, no unanimidad."
+    },
+    {
+      "id": "04",
+      "text": "Cada validador propone. Comparan en rondas. Cuando más del ochenta por ciento coincide, el libro nuevo queda cer rado."
+    },
+    {
+      "id": "05",
+      "text": "Bitcoin usa mineros y energía. equis erre pe usa listas de validadores, casi sin energía, y cierra en segundos."
+    },
+    {
+      "id": "06",
+      "text": "El riesgo está en la lista: con más del veinte por ciento caído, la red se frena. La confianza no es gratis."
+    },
+    {
+      "id": "07",
+      "text": "Sin mineros, con listas de confianza y un acuerdo de más del ochenta por ciento. Mirá el video completo en el canal."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+TÍTULO
+Blockchain monolítica o modular: la diferencia en 50 segundos | Cripto desde cero
+
+DESCRIPCIÓN
+MONOLÍTICA O MODULAR
+
+Toda blockchain hace cuatro tareas. Algunas las hacen todas en la misma red; otras las reparten en capas.
+
+EN ESTE VIDEO
+1. Las cuatro tareas
+2. Todo junto
+3. Repartido en capas
+
+LA IDEA CLAVE
+Repartir escala mejor, pero suma piezas que pueden fallar.
+
+GLOSARIO
+- Monolítica: red que hace todas las tareas.
+- Modular: red que reparte sus tareas en capas.
+
+OJO CON
+En una red modular, la seguridad es la de su pieza más débil.
+
+SERIE LAS GRANDES REDES · Video completo: Celestia: una red que solo guarda datos (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Blockchain #Modular #Celestia #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+blockchain modular, blockchain monolítica, celestia, rollups, escalabilidad, criptomonedas en español, cripto desde cero, las grandes redes

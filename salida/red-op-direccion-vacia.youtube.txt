@@ -1,0 +1,36 @@
+TÍTULO
+Los 20 millones de OP que fueron a una dirección vacía | Cripto desde cero
+
+DESCRIPCIÓN
+UNA DIRECCIÓN QUE NO EXISTÍA
+
+En 2022, una empresa recibió 20 millones de OP en una dirección que no existía en esa red. Alguien se adelantó.
+
+EN ESTE VIDEO
+1. Qué pasó
+2. Por qué la dirección estaba vacía
+3. Qué aprender
+
+LA IDEA CLAVE
+Una dirección de contrato puede existir en una red y no en otra.
+
+GLOSARIO
+- Contrato: programa en la red; su dirección existe solo donde se creó.
+- Dirección: el número de una cuenta en la red.
+
+OJO CON
+Si mandás a un contrato, confirmá que exista en esa red. Y probá con poco.
+
+SERIE LAS GRANDES REDES · Video completo: Optimism: el código que comparten muchas redes (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Optimism #Seguridad #Errores #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+optimism hack, wintermute op, 20 millones op, error de dirección, multifirma, optimism, criptomonedas en español, cripto desde cero, las grandes redes

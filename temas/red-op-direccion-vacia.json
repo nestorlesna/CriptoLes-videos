@@ -1,0 +1,172 @@
+{
+  "slug": "red-op-direccion-vacia",
+  "titulo": "Veinte millones a una dirección vacía",
+  "nivel": "Redes",
+  "descripcion": "En 2022 una empresa perdió 20 millones de OP por dar una dirección que existía en Ethereum pero no en Optimism.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Optimism.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Los 20 millones de OP que fueron a una dirección vacía | Cripto desde cero",
+    "descripcion": "UNA DIRECCIÓN QUE NO EXISTÍA\n\nEn 2022, una empresa recibió 20 millones de OP en una dirección que no existía en esa red. Alguien se adelantó.\n\nEN ESTE VIDEO\n1. Qué pasó\n2. Por qué la dirección estaba vacía\n3. Qué aprender\n\nLA IDEA CLAVE\nUna dirección de contrato puede existir en una red y no en otra.\n\nGLOSARIO\n- Contrato: programa en la red; su dirección existe solo donde se creó.\n- Dirección: el número de una cuenta en la red.\n\nOJO CON\nSi mandás a un contrato, confirmá que exista en esa red. Y probá con poco.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Optimism #Seguridad #Errores #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "optimism hack",
+      "wintermute op",
+      "20 millones op",
+      "error de dirección",
+      "multifirma",
+      "optimism",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una dirección",
+        "vacía"
+      ],
+      "sub": "El error de 2022",
+      "icono": "alerta",
+      "orbita": [
+        "moneda",
+        "billetera",
+        "pregunta",
+        "candado"
+      ],
+      "vo": "En 2022, veinte millones de monedas OP fueron a parar a una dirección que, en esa red, todavía no existía."
+    },
+    {
+      "kind": "concepto",
+      "badge": "JUNIO 2022",
+      "head": [
+        "Qué",
+        "pasó"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Una empresa iba a recibirlos",
+          "cue": "recibirlos"
+        },
+        {
+          "text": "Dio su dirección de Ethereum",
+          "cue": "Ethereum"
+        }
+      ],
+      "vo": "Una empresa iba a recibirlos para dar liquidez al token. Dio una dirección que usaba en Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "problema"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Era un contrato",
+          "cue": "contrato"
+        },
+        {
+          "text": "No lo habían creado en Optimism",
+          "cue": "no lo habían creado"
+        }
+      ],
+      "vo": "El problema: esa dirección era un contrato, y no lo habían creado en Optimism. En esa red, estaba vacía."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Alguien se",
+        "adelantó"
+      ],
+      "nodos": [
+        {
+          "icono": "lupa",
+          "label": "Lo vio",
+          "cue": "vio"
+        },
+        {
+          "icono": "computadora",
+          "label": "Creó el contrato",
+          "cue": "creó"
+        },
+        {
+          "icono": "billetera",
+          "label": "Se quedó las monedas",
+          "cue": "se quedó"
+        }
+      ],
+      "vo": "Alguien lo vio, creó ese contrato primero en Optimism y se quedó con las monedas. Después devolvió la mayor parte."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "La misma",
+        "dirección"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "mundo",
+        "label": "Una ciudad",
+        "cue": "una ciudad"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "mundo",
+        "label": "Otra ciudad",
+        "cue": "otra"
+      },
+      "vo": "Es como dar una dirección que existe en una ciudad y no en otra: alguien puede construir ahí antes que vos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Para no repetirlo",
+      "items": [
+        {
+          "text": "Confirmá que exista en esa red",
+          "cue": "exista"
+        },
+        {
+          "text": "Probá con poco",
+          "cue": "poco"
+        }
+      ],
+      "consejo": {
+        "text": "La misma dirección no siempre es lo mismo."
+      },
+      "vo": "Para no repetirlo: si mandás a un contrato, confirmá que exista en esa red, y probá primero con poco."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Veinte millones enviados",
+          "cue": "enviados"
+        },
+        {
+          "text": "El contrato no existía",
+          "cue": "no existía"
+        },
+        {
+          "text": "Alguien se adelantó",
+          "cue": "adelantó"
+        }
+      ],
+      "vo": "Veinte millones enviados, un contrato que no existía y alguien que se adelantó. El video completo de Optimism está en el canal.",
+      "proximo": "Optimism: el código que comparten muchas redes (video completo)"
+    }
+  ]
+}

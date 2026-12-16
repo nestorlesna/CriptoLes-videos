@@ -1,0 +1,771 @@
+{
+  "slug": "algorand",
+  "titulo": "Algorand: la red del sorteo",
+  "red": "Algorand",
+  "color": "#2CC7B0",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Kaspa: muchos bloques a la vez",
+  "miniatura": {
+    "ticker": "ALGO",
+    "titulo": [
+      "Algorand",
+      "**la red**",
+      "**del sorteo**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Algorand explicada: un sorteo secreto para elegir quién valida | Cripto desde cero",
+    "descripcion": "Algorand — La creó Silvio Micali, ganador del premio Turing y coinventor de las pruebas de conocimiento cero. Su idea: elegir con un sorteo secreto, en cada bloque, quién propone y quién vota. Así la red nunca se parte y cada bloque es final en segundos.\n\nCuadragésima cuarta entrega de la serie sobre las grandes redes. Con ejemplos claros: cómo funciona el sorteo criptográfico, por qué no hay bifurcaciones, cómo cambiaron los premios por participar, qué tienen de particular sus tokens y sus cuentas, y para qué se usa.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Sorteo criptográfico: elección al azar que nadie puede predecir ni falsificar.\n• Comité: grupo de cuentas elegidas para votar un bloque.\n• Finalidad instantánea: un bloque, una vez aprobado, no se deshace.\n• Activo estándar: token creado con las reglas propias de Algorand.\n\nOJO CON\nPara recibir un token en Algorand hay que aceptarlo primero: desconfiá de tokens o mensajes que te piden firmar algo para «reclamar» premios. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Algorand #ALGO #ProofOfStake #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "algorand",
+      "algorand explicada",
+      "qué es algorand",
+      "algo",
+      "silvio micali",
+      "pure proof of stake",
+      "sorteo criptográfico",
+      "finalidad instantánea",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 44",
+        "titulo": [
+          "Algorand",
+          "**la red**",
+          "**del sorteo**"
+        ],
+        "sub": "Un sorteo en cada bloque",
+        "ticker": "ALGO",
+        "vo": "Imaginá una votación donde, en cada ronda, se sortea en secreto quién vota, y nadie sabe quién fue elegido hasta que ya votó. Así no hay a quién sobornar ni a quién atacar de antemano. Esa es la idea central de Algorand, una red creada por Silvio Micali, uno de los criptógrafos más premiados del mundo. Promete bloques finales en segundos y una red que nunca se parte. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Cómo funciona el sorteo?",
+              "cue": "cómo funciona el sorteo"
+            },
+            {
+              "text": "¿Por qué nunca se parte?",
+              "cue": "nunca se parte"
+            },
+            {
+              "text": "¿Para qué se usa?",
+              "cue": "para qué se usa"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: cómo funciona el sorteo, y por qué nadie puede hacer trampa. Segunda: por qué la red nunca se parte, algo que vimos que sí pasa en Bitcoin o Ethereum Classic. Tercera: para qué se usa, y qué cambió con los años."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale Algorand",
+      "sub": "Un premio Turing",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia de Algorand.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia",
+          "eventos": [
+            {
+              "fecha": "1985",
+              "titulo": "Conocimiento cero",
+              "detalle": "Micali es uno de sus inventores",
+              "cue": "En 1985"
+            },
+            {
+              "fecha": "2012",
+              "titulo": "Premio Turing",
+              "detalle": "El Nobel de la informática",
+              "cue": "En 2012"
+            },
+            {
+              "fecha": "2017",
+              "titulo": "Nace Algorand",
+              "detalle": "Desde el MIT",
+              "cue": "En 2017"
+            },
+            {
+              "fecha": "jun 2019",
+              "titulo": "Red principal",
+              "detalle": "Y la moneda ALGO",
+              "cue": "junio de 2019"
+            }
+          ],
+          "vo": "En 1985, Silvio Micali, profesor del MIT, fue uno de los inventores de las pruebas de conocimiento cero, las que vimos con Zcash. En 2012 ganó el premio Turing, que se considera el Nobel de la informática. En 2017 fundó Algorand, a partir de su investigación. Y en junio de 2019 abrió la red principal con su moneda, ALGO."
+        },
+        {
+          "kind": "ideas",
+          "head": "El problema que quería resolver",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Seguridad",
+              "detalle": "Que nadie pueda atacarla",
+              "cue": "seguridad"
+            },
+            {
+              "text": "Descentralización",
+              "detalle": "Que no dependa de pocos",
+              "cue": "descentralización"
+            },
+            {
+              "text": "Velocidad",
+              "detalle": "Que sea rápida y barata",
+              "cue": "velocidad"
+            }
+          ],
+          "vo": "Micali quería resolver lo que se llama el trilema: tener a la vez seguridad, para que nadie pueda atacarla; descentralización, para que no dependa de pocos; y velocidad, para que sea rápida y barata. La mayoría de las redes sacrifican una. Algorand dice lograr las tres con su sorteo. Como siempre, conviene mirar cómo funciona en la práctica."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Trilema",
+              "definicion": "Tres metas difíciles de lograr juntas",
+              "cue": "Trilema"
+            },
+            {
+              "termino": "Participación pura",
+              "definicion": "Todos los que tienen ALGO pueden ser sorteados",
+              "cue": "Participación pura"
+            }
+          ],
+          "vo": "Dos palabras. Trilema: un problema con tres metas difíciles de lograr juntas; en las redes, seguridad, descentralización y velocidad. Participación pura: así llama Algorand a su sistema, porque cualquiera que tenga ALGO puede ser sorteado, sin un grupo fijo de validadores ni montos mínimos para votar."
+        }
+      ]
+    },
+    {
+      "titulo": "El sorteo",
+      "sub": "Quién propone y quién vota",
+      "icono": "regalo",
+      "vo": "Capítulo tres. Cómo funciona el sorteo.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cada bloque, un sorteo",
+          "nodos": [
+            {
+              "icono": "regalo",
+              "label": "Cada cuenta tira su dado",
+              "detalle": "En secreto, con su clave",
+              "cue": "su dado"
+            },
+            {
+              "icono": "persona",
+              "label": "Algunos salen elegidos",
+              "detalle": "Más ALGO, más chances",
+              "cue": "salen elegidos"
+            },
+            {
+              "icono": "check",
+              "label": "Proponen y votan",
+              "detalle": "Y muestran la prueba",
+              "cue": "muestran la prueba"
+            },
+            {
+              "icono": "reloj",
+              "label": "El comité cambia",
+              "detalle": "En cada paso",
+              "cue": "cambia"
+            }
+          ],
+          "vo": "En cada bloque, cada cuenta que participa tira su dado, en secreto, usando su clave. Algunos salen elegidos: cuantos más ALGO tenés, más chances. Los elegidos proponen el bloque o votan, y al hacerlo muestran la prueba de que salieron sorteados, que cualquiera puede verificar. Y el comité cambia en cada paso: el que votó recién ya no vuelve a votar en el siguiente."
+        },
+        {
+          "kind": "analogia",
+          "head": "Un jurado secreto",
+          "a": {
+            "icono": "grupo",
+            "label": "Jurado conocido",
+            "detalle": "Se lo puede presionar",
+            "cue": "jurado conocido"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "pregunta",
+            "label": "Jurado secreto",
+            "detalle": "Se conoce al votar",
+            "cue": "jurado secreto"
+          },
+          "nota": {
+            "text": "Cuando sabés quién es, ya votó.",
+            "cue": "ya votó"
+          },
+          "vo": "Pensalo como un jurado. A un jurado conocido de antemano se lo puede presionar o sobornar. Un jurado secreto, que solo se conoce al votar, no. En Algorand, cuando sabés quién fue elegido, ya votó, y para el próximo paso se sortea otro. No hay un blanco fijo para atacar."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Función aleatoria verificable",
+              "definicion": "Un número al azar con prueba",
+              "cue": "Función aleatoria verificable"
+            },
+            {
+              "termino": "Comité",
+              "definicion": "Grupo elegido para votar",
+              "cue": "Comité"
+            }
+          ],
+          "vo": "Dos palabras. Función aleatoria verificable: un número al azar, generado con tu clave, que viene con una prueba de que no lo elegiste vos; es el dado de Algorand, y la misma idea que vimos con el azar de Chainlink. Comité: el grupo de cuentas elegidas para votar un paso, que cambia todo el tiempo."
+        }
+      ]
+    },
+    {
+      "titulo": "Nunca se parte",
+      "sub": "Finalidad instantánea",
+      "icono": "check",
+      "vo": "Capítulo cuatro. Por qué Algorand no tiene bifurcaciones.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos tipos de final",
+          "cols": [
+            {
+              "titulo": "Bitcoin",
+              "icono": "reloj",
+              "items": [
+                {
+                  "text": "Final por probabilidad",
+                  "cue": "por probabilidad"
+                },
+                {
+                  "text": "Esperar confirmaciones",
+                  "cue": "confirmaciones"
+                }
+              ]
+            },
+            {
+              "titulo": "Algorand",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Final al aprobarse",
+                  "cue": "al aprobarse"
+                },
+                {
+                  "text": "Unos 3 segundos",
+                  "cue": "3 segundos"
+                }
+              ]
+            }
+          ],
+          "vo": "En Bitcoin, un bloque es final por probabilidad: cuantas más confirmaciones, más difícil es deshacerlo, pero nunca es imposible. En Algorand, un bloque es final al aprobarse: si el comité lo votó, no hay otra rama posible. Y eso pasa en unos 3 segundos. No hay que esperar confirmaciones."
+        },
+        {
+          "kind": "fork",
+          "head": "Lo que no pasa en Algorand",
+          "comun": 4,
+          "ramas": [
+            {
+              "nombre": "Una sola cadena",
+              "detalle": "Cada bloque aprobado es final",
+              "n": 6,
+              "tono": "leaf",
+              "cue": "una sola cadena"
+            },
+            {
+              "nombre": "Rama alternativa",
+              "detalle": "No puede existir",
+              "n": 1,
+              "tono": "alert",
+              "muere": true,
+              "cue": "no puede existir"
+            }
+          ],
+          "vo": "Lo que no pasa en Algorand: dos ramas a la vez. Hay una sola cadena, y cada bloque aprobado es final. Una rama alternativa no puede existir, salvo que más de un tercio del dinero que participa sea deshonesto. Si la red no logra acuerdo, en lugar de partirse, se frena hasta recuperarse. Es la misma elección que hicieron Cosmos y otras redes: preferir frenar antes que dividirse."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Finalidad",
+              "definicion": "Cuando una operación ya no se puede deshacer",
+              "cue": "Finalidad"
+            },
+            {
+              "termino": "Vivacidad",
+              "definicion": "Que la red siga avanzando",
+              "cue": "Vivacidad"
+            }
+          ],
+          "vo": "Dos palabras técnicas. Finalidad: el momento en que una operación ya no se puede deshacer. Vivacidad: que la red siga avanzando, sin frenarse. Ninguna red puede garantizar las dos en cualquier situación. Bitcoin prioriza seguir avanzando, aunque a veces haya que descartar bloques. Algorand prioriza la finalidad, aunque a veces tenga que frenarse."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "El supuesto de fondo",
+          "items": [
+            {
+              "text": "Dos tercios honestos",
+              "cue": "dos tercios"
+            },
+            {
+              "text": "Del dinero que participa",
+              "cue": "que participa"
+            },
+            {
+              "text": "Si pocos participan, menos seguridad",
+              "cue": "pocos participan"
+            }
+          ],
+          "consejo": {
+            "text": "La seguridad de una red de participación depende de cuánto se participa de verdad.",
+            "cue": "de verdad"
+          },
+          "vo": "El supuesto de fondo: más de dos tercios honestos, del dinero que participa, no del total. Si pocos participan, la seguridad depende de menos gente. Durante años, gran parte de los ALGO participaba a través de pocos nodos grandes. La seguridad de una red de participación depende de cuánto se participa de verdad."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Cuentas, tokens y firmas",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Lo que tiene de particular.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cómo está armada",
+          "capas": [
+            {
+              "titulo": "Saldo mínimo por cuenta",
+              "detalle": "0,1 ALGO",
+              "icono": "billetera",
+              "cue": "saldo mínimo"
+            },
+            {
+              "titulo": "Tokens con aceptación",
+              "detalle": "Hay que aceptar antes de recibir",
+              "icono": "check",
+              "cue": "aceptarlo"
+            },
+            {
+              "titulo": "Operaciones atómicas",
+              "detalle": "Todo o nada",
+              "icono": "intercambio",
+              "cue": "atómicas"
+            },
+            {
+              "titulo": "Contratos",
+              "detalle": "En su propia máquina",
+              "icono": "codigo",
+              "cue": "contratos"
+            }
+          ],
+          "vo": "Por dentro, Algorand tiene detalles propios. Cada cuenta necesita un saldo mínimo, 0,1 ALGO, para existir. Para recibir un token, primero hay que aceptarlo, y cada token aceptado sube ese saldo mínimo: así nadie te llena la cuenta de basura. Tiene operaciones atómicas: varias juntas, que se cumplen todas o ninguna. Y contratos en su propia máquina, distinta de la de Ethereum."
+        },
+        {
+          "kind": "flujo",
+          "head": "Operación atómica: un canje sin intermediario",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Ana manda ALGO",
+              "detalle": "A Beto",
+              "cue": "Ana manda"
+            },
+            {
+              "icono": "persona",
+              "label": "Beto manda un token",
+              "detalle": "A Ana",
+              "cue": "Beto manda"
+            },
+            {
+              "icono": "check",
+              "label": "Todo o nada",
+              "detalle": "Si falta una, no pasa ninguna",
+              "cue": "todo o nada"
+            }
+          ],
+          "vo": "Un ejemplo de operación atómica. Ana manda ALGO a Beto, y Beto manda un token a Ana, en un solo paquete. Es todo o nada: si falta una de las dos firmas, no pasa ninguna. Así dos personas canjean sin intermediario y sin que una tenga que confiar en la otra."
+        },
+        {
+          "kind": "ideas",
+          "head": "Pruebas de estado",
+          "icono": "candado",
+          "items": [
+            {
+              "text": "Resumen firmado de la red",
+              "detalle": "Cada cierto tiempo",
+              "cue": "resumen firmado"
+            },
+            {
+              "text": "Con firmas poscuánticas",
+              "detalle": "Resistentes a computadoras cuánticas",
+              "cue": "poscuánticas"
+            },
+            {
+              "text": "Para que otras redes la lean",
+              "detalle": "Sin intermediarios",
+              "cue": "otras redes"
+            }
+          ],
+          "vo": "Y algo poco común: pruebas de estado. Cada cierto tiempo, la red publica un resumen firmado de su estado. Esas firmas son poscuánticas, de un tipo pensado para resistir a futuras computadoras cuánticas. Sirven para que otras redes lean lo que pasó en Algorand sin intermediarios. Es una de las primeras redes grandes en usar este tipo de firmas, aunque solo en esta parte."
+        }
+      ]
+    },
+    {
+      "titulo": "Premios por participar",
+      "sub": "Cómo cambiaron",
+      "icono": "alcancia",
+      "vo": "Capítulo seis. Cómo se premia a quien asegura la red.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Tres etapas",
+          "eventos": [
+            {
+              "fecha": "2019–2021",
+              "titulo": "Premios por tener",
+              "detalle": "Sin hacer nada",
+              "cue": "por tener"
+            },
+            {
+              "fecha": "2021–2024",
+              "titulo": "Gobernanza",
+              "detalle": "Bloquear y votar",
+              "cue": "gobernanza"
+            },
+            {
+              "fecha": "desde 2025",
+              "titulo": "Premios a nodos",
+              "detalle": "Que proponen bloques",
+              "cue": "desde 2025"
+            }
+          ],
+          "vo": "Los premios cambiaron tres veces. Al principio, se premiaba por tener ALGO, sin hacer nada. Entre 2021 y 2024, el programa de gobernanza premiaba a quien bloqueaba sus ALGO y votaba propuestas cada tres meses. Y desde 2025, los premios van a quienes corren un nodo y proponen bloques, con un mínimo de 30.000 ALGO, y la fundación suma un extra por un tiempo."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Antes y ahora",
+          "cols": [
+            {
+              "titulo": "Antes",
+              "icono": "alcancia",
+              "items": [
+                {
+                  "text": "Premio sin trabajo",
+                  "cue": "sin trabajo"
+                },
+                {
+                  "text": "Pocos nodos reales",
+                  "cue": "pocos nodos"
+                }
+              ]
+            },
+            {
+              "titulo": "Desde 2025",
+              "icono": "servidor",
+              "items": [
+                {
+                  "text": "Premio por proponer",
+                  "cue": "por proponer"
+                },
+                {
+                  "text": "Más nodos",
+                  "cue": "más nodos"
+                }
+              ]
+            }
+          ],
+          "vo": "Antes, el premio sin trabajo atraía monedas pero no nodos: había pocos nodos reales asegurando la red. Desde 2025, el premio por proponer bloques busca más nodos independientes, y la cantidad de dinero que participa en línea creció. Sigue siendo una red joven en este aspecto."
+        },
+        {
+          "kind": "dato",
+          "head": "ALGO",
+          "datos": [
+            {
+              "valor": "10.000 M",
+              "etiqueta": "tope total",
+              "cue": "10.000 millones"
+            },
+            {
+              "valor": "fundación",
+              "etiqueta": "libera monedas de a poco",
+              "cue": "fundación"
+            },
+            {
+              "valor": "30.000",
+              "etiqueta": "ALGO mínimos para cobrar como nodo",
+              "cue": "30.000"
+            }
+          ],
+          "vo": "La moneda: el tope total es de 10.000 millones de ALGO, y la mayoría ya está en circulación; la fundación libera el resto de a poco. Para cobrar premios como nodo hacen falta al menos 30.000 ALGO. Con menos, podés delegar a servicios que corren nodos, con su propio riesgo."
+        }
+      ]
+    },
+    {
+      "titulo": "Para qué se usa",
+      "sub": "Pagos, activos y gobiernos",
+      "icono": "carrito",
+      "vo": "Capítulo siete. ¿Quién usa Algorand?",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Usos comunes",
+          "icono": "carrito",
+          "items": [
+            {
+              "text": "Pagos y dólares digitales",
+              "detalle": "USDC nativo",
+              "cue": "pagos"
+            },
+            {
+              "text": "Activos del mundo real",
+              "detalle": "Bonos, inmuebles en pruebas",
+              "cue": "mundo real"
+            },
+            {
+              "text": "Proyectos con gobiernos",
+              "detalle": "Muchos piloto",
+              "cue": "gobiernos"
+            }
+          ],
+          "vo": "Sus usos más comunes. Pagos y dólares digitales, con USDC emitido directamente en la red. Activos del mundo real, como bonos o inmuebles representados en tokens, muchos todavía en pruebas. Y proyectos con gobiernos e instituciones, en general pilotos. Su actividad de aplicaciones es menor que la de Ethereum o Solana."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Tokens que no pediste",
+          "items": [
+            {
+              "text": "Te piden aceptar un token",
+              "cue": "aceptar un token"
+            },
+            {
+              "text": "Para reclamar un premio",
+              "cue": "reclamar"
+            },
+            {
+              "text": "Firmás otra cosa",
+              "cue": "firmás otra cosa"
+            }
+          ],
+          "consejo": {
+            "text": "Leé qué firmás: aceptar un token desconocido no tiene premio.",
+            "cue": "leé qué firmás"
+          },
+          "vo": "Una trampa propia de Algorand. Como hay que aceptar los tokens, los estafadores te piden aceptar un token para reclamar un premio. Y en el camino, firmás otra cosa, como una autorización que les da control de tu cuenta. Leé qué firmás: aceptar un token desconocido no tiene premio."
+        },
+        {
+          "kind": "ideas",
+          "head": "Antes de empezar",
+          "icono": "billetera",
+          "items": [
+            {
+              "text": "Dejá el saldo mínimo",
+              "detalle": "No se puede sacar todo",
+              "cue": "saldo mínimo"
+            },
+            {
+              "text": "Aceptá solo lo que conocés",
+              "detalle": "Cada token reserva ALGO",
+              "cue": "solo lo que conocés"
+            },
+            {
+              "text": "Revisá la nota del envío",
+              "detalle": "Algunas casas la piden",
+              "cue": "nota"
+            }
+          ],
+          "vo": "Tres cosas antes de empezar. Dejá el saldo mínimo: una cuenta no puede quedar en cero, y si querés cerrarla del todo, hay que hacerlo con una opción especial de la billetera. Aceptá solo lo que conocés, porque cada token reserva una parte de tus ALGO. Y revisá la nota del envío: algunas casas de cambio piden un código en la nota para acreditarte."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula en esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que vas a ver en Algorand.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "ALGO",
+              "color": "#2CC7B0",
+              "nombre": "ALGO",
+              "rol": "Comisiones, saldo mínimo y participación",
+              "cue": "ALGO"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital nativo",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "goBTC",
+              "color": "#F7931A",
+              "nombre": "Bitcoin envuelto",
+              "rol": "Representación de BTC",
+              "cue": "envuelto"
+            }
+          ],
+          "vo": "ALGO paga las comisiones, que son de una fracción de centavo, cubre el saldo mínimo de cada cuenta y da peso en el sorteo. USDC es el dólar digital, emitido directamente en la red. Y hay representaciones de bitcoin, llamadas bitcoin envuelto, que dependen de quien guarda los bitcoins reales."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Activo estándar",
+              "definicion": "Token creado con las reglas de Algorand",
+              "cue": "Activo estándar"
+            },
+            {
+              "termino": "Envuelto",
+              "definicion": "Representación de una moneda de otra red",
+              "cue": "Envuelto"
+            }
+          ],
+          "vo": "Dos palabras. Activo estándar: un token creado con las reglas propias de Algorand, sin contrato; es como se crean casi todos los tokens de la red. Envuelto: una representación de una moneda de otra red; vale lo mismo solo si quien guarda la moneda real cumple."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Final en segundos",
+                  "cue": "finales en segundos"
+                },
+                {
+                  "text": "Nunca se partió",
+                  "cue": "nunca se partió"
+                },
+                {
+                  "text": "Diseño académico sólido",
+                  "cue": "académico"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Poco uso de aplicaciones",
+                  "cue": "poco uso"
+                },
+                {
+                  "text": "Premios que cambiaron mucho",
+                  "cue": "cambiaron"
+                },
+                {
+                  "text": "Fundación con mucho peso",
+                  "cue": "fundación"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: bloques finales en segundos, una red que nunca se partió, y un diseño académico sólido, de un premio Turing. En contra: poco uso de aplicaciones comparado con otras redes; premios que cambiaron mucho en pocos años; y una fundación con mucho peso en las decisiones y en la cantidad de monedas."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo tiene sentido?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Pagos que necesitan ser finales",
+                  "cue": "finales"
+                },
+                {
+                  "text": "Entender la participación",
+                  "cue": "entender"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si buscás muchas aplicaciones",
+                  "cue": "muchas aplicaciones"
+                },
+                {
+                  "text": "Si te piden aceptar tokens",
+                  "cue": "aceptar tokens"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para pagos que necesitan ser finales al instante, o para entender bien cómo funciona una red de participación. Pensalo dos veces si buscás muchas aplicaciones, o si alguien te pide aceptar tokens para cobrar premios."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Un sorteo secreto",
+              "cue": "sorteo secreto"
+            },
+            {
+              "text": "Final en 3 segundos",
+              "cue": "3 segundos"
+            },
+            {
+              "text": "Nunca se parte",
+              "cue": "nunca se parte"
+            },
+            {
+              "text": "Tokens que se aceptan",
+              "cue": "aceptan"
+            },
+            {
+              "text": "Premios a nodos",
+              "cue": "nodos"
+            }
+          ],
+          "proximoCue": "Kaspa",
+          "vo": "Recapitulando: Algorand elige con un sorteo secreto quién propone y quién vota. Cada bloque es final en unos 3 segundos. La red nunca se parte: si no hay acuerdo, se frena. Los tokens se aceptan antes de recibirlos. Y desde 2025 premia a los nodos que proponen bloques. En el próximo video, una red que hace lo contrario de todas: muchos bloques a la vez, sin descartar ninguno. Kaspa. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

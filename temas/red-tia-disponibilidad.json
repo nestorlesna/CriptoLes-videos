@@ -1,0 +1,181 @@
+{
+  "slug": "red-tia-disponibilidad",
+  "titulo": "Qué es la disponibilidad de datos",
+  "nivel": "Redes",
+  "descripcion": "Un rollup puede decir que todo está bien, pero si no publica sus datos, nadie puede comprobarlo. Por qué importa que estén a la vista.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Celestia.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Disponibilidad de datos: por qué las capas 2 necesitan publicar todo | Cripto desde cero",
+    "descripcion": "QUÉ ES LA DISPONIBILIDAD DE DATOS\n\nLa disponibilidad de datos es la garantía de que lo que hizo una red está publicado y cualquiera puede revisarlo.\n\nEN ESTE VIDEO\n1. El problema del acta escondida\n2. Por qué un rollup necesita publicar\n3. Dónde se publican\n\nLA IDEA CLAVE\nSi no podés leer los datos, no podés reclamar.\n\nGLOSARIO\n- Disponibilidad de datos: garantía de que los datos se publicaron.\n- Rollup: red que ejecuta aparte y publica en otra.\n\nOJO CON\nHay redes que guardan sus datos en un comité chico: ahí confiás en ese grupo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Celestia #DataAvailability #Rollups #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "disponibilidad de datos",
+      "data availability",
+      "celestia",
+      "rollups",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Datos",
+        "a la vista"
+      ],
+      "sub": "Disponibilidad de datos",
+      "icono": "lupa",
+      "orbita": [
+        "libro",
+        "check",
+        "cruz",
+        "red"
+      ],
+      "vo": "Una red te dice que todo está bien. Pero si no podés ver sus datos, ¿cómo lo comprobás? De eso se trata."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "El acta",
+        "escondida"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "Acta escondida",
+        "cue": "acta escondida"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "lupa",
+        "label": "Acta pública",
+        "cue": "acta pública"
+      },
+      "nota": {
+        "text": "Sin acta, no hay reclamo.",
+        "cue": "reclamar"
+      },
+      "vo": "Es como una elección con el acta escondida contra una con acta pública. Sin acta no podés reclamar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "significa"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Datos publicados",
+          "cue": "publicados"
+        },
+        {
+          "text": "Cualquiera los revisa",
+          "cue": "cualquiera"
+        }
+      ],
+      "vo": "Disponibilidad de datos es la garantía de que los datos están publicados y cualquiera puede revisarlos."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "En un",
+        "rollup"
+      ],
+      "nodos": [
+        {
+          "icono": "computadora",
+          "label": "Ejecuta aparte",
+          "cue": "ejecuta"
+        },
+        {
+          "icono": "libro",
+          "label": "Publica",
+          "cue": "publica"
+        },
+        {
+          "icono": "lupa",
+          "label": "Otros revisan",
+          "cue": "revisan"
+        }
+      ],
+      "vo": "Un rollup ejecuta aparte, publica sus datos y otros los revisan. Sin ese paso, solo queda confiar."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dónde",
+        "publicar"
+      ],
+      "a": {
+        "titulo": "Ethereum",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Más caro",
+            "cue": "más caro"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Celestia",
+        "icono": "libro",
+        "items": [
+          {
+            "text": "Más barato",
+            "cue": "más barato"
+          }
+        ]
+      },
+      "vo": "Publicar en Ethereum es más caro y más ligado a su seguridad. En Celestia es más barato, con seguridad propia."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Datos en pocas manos",
+      "items": [
+        {
+          "text": "Comités chicos",
+          "cue": "comités"
+        },
+        {
+          "text": "Confiás en el grupo",
+          "cue": "confiás"
+        }
+      ],
+      "consejo": "Preguntá dónde están los datos.",
+      "vo": "Algunas redes guardan sus datos en comités chicos: ahí confiás en el grupo. Preguntá dónde están los datos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Datos a la vista",
+          "cue": "a la vista"
+        },
+        {
+          "text": "Sin datos, no hay reclamo",
+          "cue": "reclamo"
+        },
+        {
+          "text": "Mirá dónde se publican",
+          "cue": "dónde"
+        }
+      ],
+      "vo": "Datos a la vista, porque sin ellos no hay reclamo. Mirá dónde se publican. El video completo de Celestia está en el canal.",
+      "proximo": "Celestia: una red que solo guarda datos (video completo)"
+    }
+  ]
+}

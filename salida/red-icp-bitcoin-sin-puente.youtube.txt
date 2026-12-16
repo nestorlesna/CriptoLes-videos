@@ -1,0 +1,36 @@
+TÍTULO
+ckBTC: bitcoin en Internet Computer sin puentes | Cripto desde cero
+
+DESCRIPCIÓN
+BITCOIN SIN PUENTES NI CUSTODIOS
+
+Internet Computer firma operaciones de Bitcoin entre muchos nodos. Con eso guarda bitcoins reales y emite ckBTC.
+
+EN ESTE VIDEO
+1. El problema de los puentes
+2. La firma entre muchos
+3. ckBTC
+
+LA IDEA CLAVE
+Nadie tiene la clave entera.
+
+GLOSARIO
+- Firma de umbral: firma armada entre muchos, sin clave completa.
+- ckBTC: bitcoin respaldado uno a uno en Internet Computer.
+
+OJO CON
+Sin custodio no es sin riesgo: hay que confiar en los nodos de esa subred.
+
+SERIE LAS GRANDES REDES · Video completo: Internet Computer: una nube en la blockchain (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#InternetComputer #ckBTC #Bitcoin #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+ckbtc, internet computer, bitcoin, chain key, puentes, criptomonedas en español, cripto desde cero, las grandes redes

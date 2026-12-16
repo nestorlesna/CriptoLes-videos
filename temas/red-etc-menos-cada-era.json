@@ -1,0 +1,168 @@
+{
+  "slug": "red-etc-menos-cada-era",
+  "titulo": "Un premio que baja un 20 % cada dos años",
+  "nivel": "Redes",
+  "descripcion": "Ethereum Classic baja el premio de sus mineros un 20 % cada 5 millones de bloques. Por eso tiene un tope de unos 210 millones de monedas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum Classic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La emisión de Ethereum Classic: −20 % cada era | Cripto desde cero",
+    "descripcion": "UN PREMIO QUE BAJA UN 20 % CADA DOS AÑOS\n\nEthereum Classic tiene una regla fija de emisión: cada 5 millones de bloques, el premio baja un 20 %.\n\nEN ESTE VIDEO\n1. La regla\n2. Cómo bajó\n3. El tope\n\nLA IDEA CLAVE\nEscalones chicos en lugar de un halving.\n\nGLOSARIO\n- Era: 5 millones de bloques con el mismo premio.\n- Tope: cantidad máxima de monedas.\n\nOJO CON\nUna regla de emisión conocida no garantiza ningún precio.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#EthereumClassic #ETC #Emision #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "ethereum classic",
+      "emisión etc",
+      "5m20",
+      "etc",
+      "tope de monedas",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "−20 %",
+        "cada era"
+      ],
+      "sub": "La emisión de ETC",
+      "icono": "reloj",
+      "orbita": [
+        "moneda",
+        "grafico",
+        "bloques",
+        "bitcoin"
+      ],
+      "vo": "Bitcoin corta su premio a la mitad cada cuatro años. Ethereum Classic lo hace distinto. Te cuento."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "regla"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "Cada 5 millones de bloques",
+          "cue": "5 millones"
+        },
+        {
+          "text": "Baja un 20 %",
+          "cue": "20 %"
+        }
+      ],
+      "vo": "La regla: cada 5 millones de bloques, unos dos años, el premio de los mineros baja un 20 %."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "bajó"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "5",
+          "cue": "5 monedas"
+        },
+        {
+          "icono": "moneda",
+          "label": "4",
+          "cue": "4"
+        },
+        {
+          "icono": "moneda",
+          "label": "3,2",
+          "cue": "3,2"
+        }
+      ],
+      "vo": "Empezó en 5 monedas por bloque, bajó a 4, después a 3,2, y así cada era."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "tope"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Unos 210 millones",
+          "cue": "210 millones"
+        }
+      ],
+      "vo": "Así, el total se acerca a un tope de unos 210 millones de monedas."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "formas"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Mitad cada 4 años",
+            "cue": "mitad"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Ethereum Classic",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "−20 % cada 2 años",
+            "cue": "escalones"
+          }
+        ]
+      },
+      "vo": "Bitcoin corta a la mitad cada cuatro años. Ethereum Classic baja en escalones más chicos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Regla no es precio",
+      "items": [
+        {
+          "text": "Se sabe de antemano",
+          "cue": "de antemano"
+        }
+      ],
+      "consejo": "No garantiza nada.",
+      "vo": "La regla se sabe de antemano, y no garantiza ningún precio. Desconfiá de quien diga lo contrario."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "−20 % cada era",
+          "cue": "20 %"
+        },
+        {
+          "text": "Tope de 210 millones",
+          "cue": "210"
+        },
+        {
+          "text": "Escalones chicos",
+          "cue": "escalones"
+        }
+      ],
+      "vo": "Menos 20 % cada era, tope de unos 210 millones y escalones chicos. El video completo de Ethereum Classic está en el canal.",
+      "proximo": "Ethereum Classic: el Ethereum que no quiso volver atrás (video completo)"
+    }
+  ]
+}

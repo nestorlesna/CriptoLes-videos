@@ -1,0 +1,154 @@
+{
+  "slug": "red-wld-paises-que-frenaron",
+  "titulo": "Los países que frenaron el escaneo",
+  "nivel": "Redes",
+  "descripcion": "Kenia, España, Portugal, Hong Kong, Alemania, Brasil e Indonesia frenaron o limitaron a World. Qué les preocupa a los reguladores.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · World Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "World y los reguladores: los países que frenaron el escaneo de iris | Cripto desde cero",
+    "descripcion": "LOS PAÍSES QUE FRENARON EL ESCANEO\n\nVarios países suspendieron, limitaron u ordenaron borrar datos de World por temas de protección de datos.\n\nEN ESTE VIDEO\n1. Quiénes lo frenaron\n2. Por qué\n3. Qué mirar antes\n\nLA IDEA CLAVE\nEl consentimiento y el pago por datos del cuerpo están en el centro.\n\nGLOSARIO\n- Regulador: organismo que controla que se cumplan las leyes.\n- Consentimiento: aceptar algo sabiendo qué implica.\n\nOJO CON\nQue te paguen por un dato del cuerpo no es un detalle: pensalo dos veces.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#World #Regulacion #Privacidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "worldcoin prohibido",
+      "world reguladores",
+      "privacidad",
+      "kenia worldcoin",
+      "españa worldcoin",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Países",
+        "en contra"
+      ],
+      "sub": "World y los reguladores",
+      "icono": "balanza",
+      "orbita": [
+        "mundo",
+        "alerta",
+        "lupa",
+        "edificio"
+      ],
+      "vo": "Pocas redes cripto tuvieron tantos gobiernos en contra como World. Estos son los casos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2023",
+      "head": [
+        "Kenia"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Suspende",
+          "cue": "suspendió"
+        }
+      ],
+      "vo": "En 2023, Kenia suspendió el escaneo, y después un tribunal ordenó borrar los datos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2024",
+      "head": [
+        "Europa y",
+        "Hong Kong"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "España, Portugal",
+          "cue": "España"
+        },
+        {
+          "text": "Alemania",
+          "cue": "Alemania"
+        }
+      ],
+      "vo": "En 2024, España, Portugal y Hong Kong ordenaron frenar, y Alemania ordenó borrar datos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2025",
+      "head": [
+        "Brasil e",
+        "Indonesia"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Sin pago por escanear",
+          "cue": "pagar"
+        }
+      ],
+      "vo": "En 2025, Brasil prohibió pagar por escanearse, e Indonesia suspendió el servicio."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Qué",
+        "preocupa"
+      ],
+      "items": [
+        {
+          "text": "Consentimiento",
+          "cue": "consentimiento"
+        },
+        {
+          "text": "Pago por datos",
+          "cue": "pago"
+        },
+        {
+          "text": "Menores",
+          "cue": "menores"
+        }
+      ],
+      "vo": "Preocupa si hay consentimiento real, el pago por datos del cuerpo y que se escanearan menores."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Pensalo dos veces",
+      "items": [
+        {
+          "text": "Datos del cuerpo",
+          "cue": "cuerpo"
+        }
+      ],
+      "consejo": "No es un detalle.",
+      "vo": "Que te paguen por un dato de tu cuerpo no es un detalle. Pensalo dos veces."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Varios países",
+          "cue": "países"
+        },
+        {
+          "text": "Protección de datos",
+          "cue": "datos"
+        },
+        {
+          "text": "Pensalo dos veces",
+          "cue": "pensalo"
+        }
+      ],
+      "vo": "Varios países, protección de datos, y pensalo dos veces. El video completo de World Chain está en el canal.",
+      "proximo": "World Chain: probar que sos humano (video completo)"
+    }
+  ]
+}

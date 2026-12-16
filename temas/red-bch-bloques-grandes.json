@@ -1,0 +1,162 @@
+{
+  "slug": "red-bch-bloques-grandes",
+  "titulo": "Bloques grandes: lo que se gana y lo que se paga",
+  "nivel": "Redes",
+  "descripcion": "Bitcoin Cash eligió bloques de 32 megabytes o más. Más espacio, comisiones bajas… y nodos más caros. Qué se gana y qué se paga.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin Cash.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Bloques grandes: lo que se gana y lo que se paga | Cripto desde cero",
+    "descripcion": "BLOQUES GRANDES\n\nBitcoin Cash tiene bloques mucho más grandes que Bitcoin. Eso tiene ventajas y costos.\n\nEN ESTE VIDEO\n1. Más espacio\n2. Nodos más caros\n3. Qué pasa hoy\n\nLA IDEA CLAVE\nCada red elige entre más capacidad y más gente que pueda revisarla.\n\nGLOSARIO\n- Nodo: computadora que guarda y revisa la cadena.\n- Capacidad: cuántas operaciones entran por bloque.\n\nOJO CON\nUna red con menos mineros es más fácil de atacar: esperá más confirmaciones.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#BitcoinCash #Bloques #Escalabilidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bitcoin cash",
+      "tamaño del bloque",
+      "escalabilidad",
+      "nodos",
+      "bch",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Bloques",
+        "grandes"
+      ],
+      "sub": "El caso Bitcoin Cash",
+      "icono": "bloques",
+      "orbita": [
+        "computadora",
+        "moneda",
+        "balanza",
+        "alerta"
+      ],
+      "vo": "¿Por qué no agrandar los bloques y listo? Bitcoin Cash lo hizo. Esto se gana y esto se paga."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Tamaño",
+        "máximo"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Hasta 4 MB",
+            "cue": "4"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Bitcoin Cash",
+        "icono": "bloques",
+        "items": [
+          {
+            "text": "32 MB o más",
+            "cue": "32"
+          }
+        ]
+      },
+      "vo": "Un bloque de Bitcoin llega a unos 4 megabytes. Uno de Bitcoin Cash, a 32 o más."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que",
+        "se gana"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Más operaciones",
+          "cue": "más operaciones"
+        },
+        {
+          "text": "Comisiones bajas",
+          "cue": "comisiones quedan bajas"
+        }
+      ],
+      "vo": "Lo que se gana: entran más operaciones por bloque, y las comisiones quedan bajas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que",
+        "se paga"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Nodos más caros",
+          "cue": "son más caros"
+        },
+        {
+          "text": "Menos gente revisando",
+          "cue": "menos gente"
+        }
+      ],
+      "vo": "Lo que se paga: si se llenan, los nodos son más caros, y menos gente puede revisar la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que",
+        "pasa hoy"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Bloques casi vacíos",
+          "cue": "casi vacíos"
+        }
+      ],
+      "vo": "Hoy los bloques de Bitcoin Cash van casi vacíos: hay espacio de sobra y poco uso."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Pocos mineros",
+      "items": [
+        {
+          "text": "Más fácil de atacar",
+          "cue": "atacar"
+        }
+      ],
+      "consejo": "Esperá más confirmaciones.",
+      "vo": "Y con pocos mineros, una red es más fácil de atacar. Para montos grandes, esperá más confirmaciones."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Más espacio",
+          "cue": "espacio"
+        },
+        {
+          "text": "Nodos más caros",
+          "cue": "nodos"
+        },
+        {
+          "text": "Poco uso",
+          "cue": "poco uso"
+        }
+      ],
+      "vo": "Más espacio, nodos más caros si se llenan, y hoy poco uso. El video completo de Bitcoin Cash está en el canal.",
+      "proximo": "Bitcoin Cash: la pelea por el tamaño del bloque (video completo)"
+    }
+  ]
+}

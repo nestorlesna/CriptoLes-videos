@@ -1,0 +1,150 @@
+{
+  "slug": "red-arc-usdc-temblo",
+  "titulo": "El fin de semana que USDC no valió un dólar",
+  "nivel": "Redes",
+  "descripcion": "En marzo de 2023 quebró un banco donde Circle tenía reservas, y USDC cayó por debajo del dólar. Qué pasó y qué enseña.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Arc.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cuando USDC dejó de valer un dólar | Cripto desde cero",
+    "descripcion": "USDC TEMBLÓ\n\nEn marzo de 2023, uno de los dólares digitales más usados dejó de valer un dólar por un fin de semana.\n\nEN ESTE VIDEO\n1. Qué banco quebró\n2. Qué pasó con USDC\n3. Qué enseña\n\nLA IDEA CLAVE\nUn dólar digital es tan seguro como sus reservas.\n\nGLOSARIO\n- Desanclaje: cuando una moneda estable deja de valer lo que promete.\n- Reservas: lo que respalda cada moneda.\n\nOJO CON\nEl rescate de 2023 fue una decisión del gobierno, no una garantía.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#USDC #Circle #MonedasEstables #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "usdc depeg",
+      "usdc 2023",
+      "silicon valley bank",
+      "circle",
+      "monedas estables",
+      "desanclaje",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "No valió",
+        "un dólar"
+      ],
+      "sub": "USDC, marzo de 2023",
+      "icono": "alerta",
+      "orbita": [
+        "banco",
+        "billete",
+        "reloj",
+        "grafico"
+      ],
+      "vo": "Durante un fin de semana de 2023, uno de los dólares digitales más usados no valió un dólar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Quebró",
+        "un banco"
+      ],
+      "icono": "banco",
+      "etiquetas": [
+        {
+          "text": "Un banco de California",
+          "cue": "California"
+        }
+      ],
+      "vo": "Quebró un banco de California, muy usado por empresas de tecnología. Circle tenía reservas ahí."
+    },
+    {
+      "kind": "concepto",
+      "badge": "3.300 MILLONES",
+      "head": [
+        "Reservas",
+        "atrapadas"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Nadie sabía si volvían",
+          "cue": "Nadie"
+        }
+      ],
+      "vo": "Eran unos 3.300 millones de dólares, y nadie sabía si se iban a recuperar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "USDC",
+        "cayó"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Cerca de 87 centavos",
+          "cue": "87"
+        }
+      ],
+      "vo": "La gente vendió en pánico, y USDC llegó a cotizar cerca de 87 centavos de dólar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "lunes"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Garantizaron los depósitos",
+          "cue": "depósitos"
+        }
+      ],
+      "vo": "El lunes, el gobierno garantizó los depósitos de ese banco, y USDC volvió a valer un dólar."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que enseña",
+      "items": [
+        {
+          "text": "Las reservas están en bancos",
+          "cue": "bancos"
+        },
+        {
+          "text": "El rescate no es seguro",
+          "cue": "rescate"
+        }
+      ],
+      "consejo": {
+        "text": "Tan seguro como sus reservas.",
+        "cue": "reservas"
+      },
+      "vo": "Lo que enseña: las reservas están en bancos y el rescate no es seguro. Un dólar digital es tan seguro como sus reservas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Quebró un banco",
+          "cue": "banco"
+        },
+        {
+          "text": "USDC tembló",
+          "cue": "tembló"
+        },
+        {
+          "text": "Mirá las reservas",
+          "cue": "reservas"
+        }
+      ],
+      "vo": "Quebró un banco, USDC tembló y conviene mirar las reservas. El video completo de Arc está en el canal.",
+      "proximo": "Arc: la red de los creadores de USDC (video completo)"
+    }
+  ]
+}

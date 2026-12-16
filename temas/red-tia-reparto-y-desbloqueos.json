@@ -1,0 +1,171 @@
+{
+  "slug": "red-tia-reparto-y-desbloqueos",
+  "titulo": "Reparto gratis y desbloqueos",
+  "nivel": "Redes",
+  "descripcion": "Celestia abrió en 2023 regalando TIA a cientos de miles de direcciones. Un año después empezaron los desbloqueos de inversores. Qué mirar.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Celestia.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El reparto de TIA y los desbloqueos: qué mirar en una moneda nueva | Cripto desde cero",
+    "descripcion": "REPARTO GRATIS Y DESBLOQUEOS\n\nCelestia regaló TIA al abrir en 2023. Un año después empezaron a liberarse las monedas de inversores y equipo.\n\nEN ESTE VIDEO\n1. Qué es un reparto gratuito\n2. Qué es un desbloqueo\n3. Qué mirar\n\nLA IDEA CLAVE\nAntes de mirar una moneda nueva, mirá su calendario de desbloqueos.\n\nGLOSARIO\n- Reparto gratuito: monedas regaladas a ciertos usuarios (airdrop).\n- Desbloqueo: monedas que estaban trabadas y pasan a poder venderse.\n\nOJO CON\nNingún reparto oficial te pide tu frase semilla ni que mandes monedas primero.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Celestia #TIA #Airdrop #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "celestia",
+      "tia",
+      "airdrop",
+      "desbloqueo de tokens",
+      "token unlock",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Monedas",
+        "regaladas"
+      ],
+      "sub": "El caso TIA",
+      "icono": "regalo",
+      "orbita": [
+        "moneda",
+        "reloj",
+        "candado",
+        "alerta"
+      ],
+      "vo": "Celestia abrió regalando su moneda a cientos de miles de personas. Lo que vino después también importa."
+    },
+    {
+      "kind": "concepto",
+      "badge": "OCT 2023",
+      "head": [
+        "El",
+        "reparto"
+      ],
+      "icono": "regalo",
+      "etiquetas": [
+        {
+          "text": "Usuarios de otras redes",
+          "cue": "otras redes"
+        },
+        {
+          "text": "Gratis",
+          "cue": "gratis"
+        }
+      ],
+      "vo": "En octubre de 2023, Celestia dio TIA gratis a usuarios de otras redes e investigadores."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Monedas",
+        "trabadas"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Inversores",
+          "cue": "inversores"
+        },
+        {
+          "text": "Equipo",
+          "cue": "equipo"
+        }
+      ],
+      "vo": "Pero gran parte de las monedas era de inversores y del equipo, y estaba trabada por un tiempo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Los",
+        "desbloqueos"
+      ],
+      "nodos": [
+        {
+          "icono": "candado",
+          "label": "Trabadas un año",
+          "cue": "un año"
+        },
+        {
+          "icono": "reloj",
+          "label": "Primer tramo grande",
+          "cue": "primer tramo"
+        },
+        {
+          "icono": "moneda",
+          "label": "Más cada mes",
+          "cue": "cada mes"
+        }
+      ],
+      "vo": "Estuvieron trabadas un año. En octubre de 2024 se liberó un primer tramo grande, y después, más cada mes."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Qué",
+        "mirar"
+      ],
+      "items": [
+        {
+          "text": "Cuánto falta liberar",
+          "cue": "cuánto falta"
+        },
+        {
+          "text": "Quién lo recibe",
+          "cue": "quién"
+        },
+        {
+          "text": "Cuándo",
+          "cue": "cuándo"
+        }
+      ],
+      "vo": "En una moneda nueva mirá cuánto falta liberar, quién lo recibe y cuándo."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Repartos falsos",
+      "items": [
+        {
+          "text": "Te piden conectar la billetera",
+          "cue": "conectar"
+        },
+        {
+          "text": "O mandar monedas antes",
+          "cue": "mandar monedas"
+        }
+      ],
+      "consejo": "Ningún reparto oficial pide eso.",
+      "vo": "Y cuidado con los repartos falsos que te piden conectar la billetera o mandar monedas antes. Ningún reparto oficial pide eso."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Reparto gratis al abrir",
+          "cue": "reparto"
+        },
+        {
+          "text": "Desbloqueos después",
+          "cue": "desbloqueos"
+        },
+        {
+          "text": "Mirá el calendario",
+          "cue": "calendario"
+        }
+      ],
+      "vo": "Reparto gratis al abrir, desbloqueos después: mirá el calendario. El video completo de Celestia está en el canal.",
+      "proximo": "Celestia: una red que solo guarda datos (video completo)"
+    }
+  ]
+}

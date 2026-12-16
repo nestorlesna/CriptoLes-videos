@@ -1,0 +1,36 @@
+TÍTULO
+Cómo se arma un precio confiable en una blockchain | Cripto desde cero
+
+DESCRIPCIÓN
+CÓMO SE ARMA UN PRECIO CONFIABLE
+
+Un feed de precios junta muchas fuentes y muchos nodos y publica el valor del medio, para que nadie pueda mentir solo.
+
+EN ESTE VIDEO
+1. Muchas fuentes
+2. Muchos nodos
+3. Por qué la mediana
+
+LA IDEA CLAVE
+Uno que miente no mueve el valor del medio.
+
+GLOSARIO
+- Mediana: el valor del medio de una lista ordenada.
+- Feed de precios: precio publicado por un grupo de nodos.
+
+OJO CON
+Una aplicación que toma el precio de una sola fuente es fácil de engañar.
+
+SERIE LAS GRANDES REDES · Video completo: Chainlink: el puente entre las blockchains y el mundo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Chainlink #Oraculos #DeFi #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+chainlink, feed de precios, oráculo, mediana, defi, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,36 @@
+TÍTULO
+Near: firmar en Bitcoin desde otra red | Cripto desde cero
+
+DESCRIPCIÓN
+FIRMAS EN CADENA
+
+Una cuenta de Near puede controlar bitcoin real, sin una billetera de Bitcoin aparte.
+
+EN ESTE VIDEO
+1. Cómo se firma
+2. Quién tiene la llave
+3. En quién confiás
+
+LA IDEA CLAVE
+Nadie tiene la llave entera: la firman entre todos.
+
+GLOSARIO
+- Firma: lo que autoriza una operación.
+- Llave repartida: llave dividida en pedazos entre varios.
+
+OJO CON
+Confiás en que los validadores de Near no se pongan de acuerdo para firmar algo indebido.
+
+SERIE LAS GRANDES REDES · Video completo: Near: una red pensada para ser fácil (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Near #Bitcoin #Firmas #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+near chain signatures, firmas en cadena, near bitcoin, multichain, mpc, near, criptomonedas en español, cripto desde cero, las grandes redes

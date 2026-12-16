@@ -1,0 +1,144 @@
+{
+  "slug": "red-pi-seis-anos-cerrada",
+  "titulo": "Seis años esperando que abra la red",
+  "nivel": "Redes",
+  "descripcion": "Pi Network salió en 2019, tuvo una red cerrada desde 2021 y recién se abrió en febrero de 2025. Qué significaba que estuviera cerrada.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Pi Network.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Pi Network: seis años esperando que abra la red | Cripto desde cero",
+    "descripcion": "SEIS AÑOS ESPERANDO QUE ABRA LA RED\n\nDurante años, las monedas de Pi existían pero no se podían sacar ni cambiar. La red se abrió en febrero de 2025.\n\nEN ESTE VIDEO\n1. La app de 2019\n2. La red cerrada\n3. La apertura\n\nLA IDEA CLAVE\nMientras estaba cerrada, cualquier precio era inventado.\n\nGLOSARIO\n- Red cerrada: red sin conexión con otras redes ni casas de cambio.\n- Red abierta: red conectada con el exterior.\n\nOJO CON\nDesconfiá de quien vende monedas de una red que todavía no se puede usar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#PiNetwork #Pi #Mainnet #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "pi network open mainnet",
+      "pi network",
+      "red abierta",
+      "pi coin",
+      "pi 2025",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Seis",
+        "años"
+      ],
+      "sub": "Pi Network",
+      "icono": "reloj",
+      "orbita": [
+        "candado",
+        "celular",
+        "red",
+        "moneda"
+      ],
+      "vo": "Una app que te daba monedas, pero que durante seis años no se podían usar. Así fue Pi Network."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2019",
+      "head": [
+        "La",
+        "app"
+      ],
+      "icono": "celular",
+      "etiquetas": [
+        {
+          "text": "Día de Pi",
+          "cue": "Día de Pi"
+        }
+      ],
+      "vo": "La app salió el 14 de marzo de 2019, el Día de Pi, por el número 3,14."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2021",
+      "head": [
+        "Red",
+        "cerrada"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Sin salida",
+          "cue": "sacar"
+        }
+      ],
+      "vo": "Desde 2021 hubo una red cerrada: las monedas existían, pero no se podían sacar ni cambiar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Precios",
+        "inventados"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "Mercados dudosos",
+          "cue": "dudosos"
+        }
+      ],
+      "vo": "Cualquier precio que circulaba era inventado o de mercados dudosos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "FEB 2025",
+      "head": [
+        "Red",
+        "abierta"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Se puede cambiar",
+          "cue": "cambiar"
+        }
+      ],
+      "vo": "En febrero de 2025 la red se abrió, y ya se puede cambiar en algunas casas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Ojo con la preventa",
+      "items": [
+        {
+          "text": "Vender antes de tiempo",
+          "cue": "antes de tiempo"
+        }
+      ],
+      "consejo": "Si no se puede usar, no se puede vender.",
+      "vo": "Ojo con quien vende monedas antes de tiempo: si una red no se puede usar, no hay nada que vender."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "App en 2019",
+          "cue": "2019"
+        },
+        {
+          "text": "Red cerrada",
+          "cue": "cerrada"
+        },
+        {
+          "text": "Abierta en 2025",
+          "cue": "2025"
+        }
+      ],
+      "vo": "App en 2019, años de red cerrada y abierta en 2025. El video completo de Pi Network está en el canal.",
+      "proximo": "Pi Network: minar desde el celular (video completo)"
+    }
+  ]
+}

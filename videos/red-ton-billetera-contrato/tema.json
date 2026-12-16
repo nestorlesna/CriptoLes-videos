@@ -1,0 +1,168 @@
+{
+  "slug": "red-ton-billetera-contrato",
+  "titulo": "En TON tu billetera es un contrato",
+  "nivel": "Redes",
+  "descripcion": "En TON cada billetera es un pequeño programa en la red. Por eso hay versiones de billetera y se activa la primera vez que enviás.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · TON. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Tu billetera es un programa 🧰 Cómo funcionan las billeteras de TON | Cripto desde cero",
+    "descripcion": "🧰 EN TON TU BILLETERA ES UN CONTRATO\n\nEn TON, tu billetera no es solo una dirección: es un pequeño programa que vive en la red.\n\n📚 EN ESTE VIDEO\n1️⃣ Dos ideas\n2️⃣ Versiones de billetera\n3️⃣ Hay que activarla\n4️⃣ Como una caja\n\n💡 LA IDEA CLAVE\nCada billetera es un contrato: da más opciones, pero hay versiones y hay que entenderlas.\n\n📖 GLOSARIO\n• Contrato: programa que vive en la cadena.\n• Versión de billetera: el código que usa tu billetera en TON.\n\n⚠️ OJO CON\nNunca escribas tu frase semilla en un sitio que te la pida, aunque digas que no ves tus fondos.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#TON #Billeteras #Telegram #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "billetera ton",
+      "contrato de billetera",
+      "versiones de billetera",
+      "ton",
+      "telegram",
+      "ton en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tu billetera",
+        "es un programa"
+      ],
+      "sub": "Así funciona TON",
+      "icono": "billetera",
+      "orbita": [
+        "billetera",
+        "computadora",
+        "llave",
+        "mensaje"
+      ],
+      "vo": "En TON, tu billetera no es solo una dirección: es un pequeño programa que vive en la red."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "ideas"
+      ],
+      "a": {
+        "titulo": "En Ethereum",
+        "icono": "llave",
+        "items": [
+          {
+            "text": "Cuenta con clave",
+            "cue": "clave"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "En TON",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Un contrato",
+            "cue": "contrato"
+          }
+        ]
+      },
+      "vo": "En Ethereum, una cuenta común es una clave. En TON, cada billetera es un contrato con su propio código."
+    },
+    {
+      "kind": "concepto",
+      "badge": "POR ESO",
+      "head": [
+        "Versiones",
+        "de billetera"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Varias versiones",
+          "cue": "versiones"
+        },
+        {
+          "text": "Otra dirección",
+          "cue": "otra dirección"
+        }
+      ],
+      "vo": "Por eso hay versiones de billetera. Con la misma frase semilla, cada versión puede mostrar otra dirección."
+    },
+    {
+      "kind": "concepto",
+      "badge": "ACTIVARLA",
+      "head": [
+        "Hay que",
+        "activarla"
+      ],
+      "icono": "cohete",
+      "etiquetas": [
+        {
+          "text": "Se instala al enviar",
+          "cue": "enviar"
+        },
+        {
+          "text": "Paga comisión",
+          "cue": "comisión"
+        }
+      ],
+      "vo": "Además, el contrato se instala la primera vez que la usás para enviar, y eso paga una comisión."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como una",
+        "caja"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "alcancia",
+        "label": "Una caja"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "computadora",
+        "label": "Cerradura programable",
+        "cue": "cerradura"
+      },
+      "nota": "Más **opciones**, más para entender.",
+      "vo": "Es como una caja con cerradura programable: da más opciones, como pagos en lote, pero hay que entenderla."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "No te",
+        "asustes"
+      ],
+      "titulo": "Si no ves tus fondos",
+      "items": [
+        {
+          "text": "Revisá la versión",
+          "cue": "versión"
+        },
+        {
+          "text": "Tu frase, en ningún sitio",
+          "cue": "sitios"
+        }
+      ],
+      "consejo": "Tu frase **nunca** en una web.",
+      "vo": "Si no ves tus fondos, revisá la versión de billetera. Y nunca escribas tu frase en sitios que te la pidan."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "La billetera es contrato",
+        "Hay versiones",
+        "Se activa al enviar"
+      ],
+      "proximo": "TON: la red dentro del chat (video completo)",
+      "vo": "Un detalle que confunde a muchos. Mirá el video completo en el canal."
+    }
+  ]
+}

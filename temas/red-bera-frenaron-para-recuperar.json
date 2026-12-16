@@ -1,0 +1,148 @@
+{
+  "slug": "red-bera-frenaron-para-recuperar",
+  "titulo": "Frenar una red para recuperar lo robado",
+  "nivel": "Redes",
+  "descripcion": "En noviembre de 2025, los validadores de Berachain frenaron la red para recuperar fondos expuestos por un robo. Qué implica.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Berachain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Berachain frenó su red para recuperar fondos | Cripto desde cero",
+    "descripcion": "FRENAR PARA RECUPERAR\n\nUn robo en otro lado expuso fondos en Berachain. Los validadores frenaron la red.\n\nEN ESTE VIDEO\n1. Qué pasó\n2. Qué hicieron\n3. Qué pregunta deja\n\nLA IDEA CLAVE\nSi pueden frenar para recuperar, pueden frenar por otros motivos.\n\nGLOSARIO\n- Bifurcación de emergencia: cambio de reglas urgente.\n- Validadores: quienes confirman los bloques.\n\nOJO CON\nEn redes jóvenes, un grupo chico puede tomar decisiones grandes rápido.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Berachain #Seguridad #Hackeo #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "berachain",
+      "hard fork",
+      "hackeo",
+      "balancer",
+      "red frenada",
+      "bera",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Frenar para",
+        "recuperar"
+      ],
+      "sub": "Berachain, noviembre de 2025",
+      "icono": "alerta",
+      "orbita": [
+        "candado",
+        "grupo",
+        "reloj",
+        "escudo"
+      ],
+      "vo": "En noviembre de 2025, una red se frenó a propósito para recuperar fondos que estaban por robar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "robo"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Un programa muy usado",
+          "cue": "programa"
+        }
+      ],
+      "vo": "Hubo un robo en un programa de intercambios usado por muchas redes. Berachain usaba ese mismo código."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "decisión"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Frenar la red",
+          "cue": "Frenar"
+        }
+      ],
+      "vo": "Los validadores se coordinaron y frenaron la red, antes de que el atacante sacara los fondos."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Bifurcación",
+        "de emergencia"
+      ],
+      "terminos": [
+        {
+          "termino": "Bifurcación de emergencia",
+          "definicion": "Un **cambio de reglas** urgente.",
+          "icono": "reloj"
+        }
+      ],
+      "vo": "Después aplicaron una bifurcación de emergencia: un cambio de reglas urgente para recuperar el dinero."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Funcionó"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Fondos recuperados",
+          "cue": "Fondos"
+        }
+      ],
+      "vo": "Funcionó: los fondos se recuperaron. Para los afectados, fue una gran noticia."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "La pregunta",
+      "items": [
+        {
+          "text": "Un grupo chico decide",
+          "cue": "chico"
+        },
+        {
+          "text": "Podría frenar por otros motivos",
+          "cue": "motivos"
+        }
+      ],
+      "consejo": {
+        "text": "Mirá quién puede frenar.",
+        "cue": "frenar"
+      },
+      "vo": "La pregunta: si un grupo chico puede frenar la red para recuperar, también podría hacerlo por otros motivos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un robo",
+          "cue": "robo"
+        },
+        {
+          "text": "Una red frenada",
+          "cue": "frenada"
+        },
+        {
+          "text": "Una pregunta abierta",
+          "cue": "pregunta"
+        }
+      ],
+      "vo": "Un robo, una red frenada y una pregunta abierta. El video completo de Berachain está en el canal.",
+      "proximo": "Berachain: liquidez como garantía (video completo)"
+    }
+  ]
+}

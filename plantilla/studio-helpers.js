@@ -80,3 +80,82 @@ window.up = async (slug) => {
   await S(2500);
   return fill(slug);
 };
+
+// --- Tanda completa con el servidor local (usado el 16/12/2026, 22 videos) ---
+// Por video: await abrir() → await up(slug) → escribir "," → await vis() → focoFecha() y escribir "3 feb 2027" + Enter →
+// focoHora() y escribir "18:00" → clic en el título «Visibilidad» → await fin(slug, "3 feb 2027", "18:00").
+// Fecha y hora se escriben con el teclado: ponerlas solo por JS no funciona.
+window.focoFecha = () => { const i = document.querySelector("ytcp-date-picker input"); i?.focus(); i?.select(); return i?.value; };
+window.focoHora = () => { const i = dlg().querySelector("#time-of-day-container input, ytcp-datetime-picker input"); i.focus(); i.select(); return i.value; };
+
+// Cierra SOLO las ventanas de confirmación («Se está subiendo», «Se está procesando», «Aún estamos comprobando»).
+// Ojo: si hay otra subida abierta, su «Cerrar» cierra también esa subida y la CANCELA. Por eso fin() espera.
+window.cerrarConf = async () => {
+  let n = 0;
+  for (const d of document.querySelectorAll("ytcp-uploads-still-processing-dialog ytcp-dialog, ytcp-video-share-dialog ytcp-dialog, ytcp-prechecks-warning-dialog ytcp-dialog")) {
+    if (!d.offsetParent) continue;
+    const b = [...d.querySelectorAll("ytcp-button, button")].find((b) => b.offsetParent && /^(Cerrar|Entendido)$/.test(b.textContent.trim()));
+    if (b) { b.click(); n++; await S(800); }
+  }
+  return n;
+};
+
+// Cierra la confirmación anterior y abre Crear → Subir vídeos.
+window.abrir = async () => {
+  await cerrarConf();
+  if (dlg()?.querySelector("#done-button")?.offsetParent) throw new Error("hay una subida abierta");
+  [...document.querySelectorAll("button, ytcp-button")].find((b) => b.getAttribute("aria-label") === "Crear" || b.textContent.trim() === "Crear").click();
+  await S(1000);
+  [...document.querySelectorAll("tp-yt-paper-item")].find((i) => /Subir vídeos/.test(i.textContent) && i.offsetParent).click();
+  await S(2500);
+  return !!dlg()?.querySelector("input[type=file]");
+};
+
+const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+// Controla fecha y hora, programa y espera la confirmación que diga ESA fecha (las viejas quedan en la página).
+// Con esperar=true (Shorts) espera a que termine la subida y cierra la confirmación; con false (largos) usar esperarSubida().
+window.fin = async (slug, fecha, hora, esperar = true) => {
+  const f = dlg().querySelector("#datepicker-trigger").textContent.trim();
+  const h = dlg().querySelector("#time-of-day-container input, ytcp-datetime-picker input")?.value;
+  if (f !== fecha || h !== hora) throw new Error(`no coincide: ${f} ${h}`);
+  const link = dlg().querySelector("ytcp-video-info a")?.href;
+  const [d, m, y] = fecha.split(" ");
+  const largo = `${d} de ${MESES.find((x) => x.startsWith(m))} de ${y} a las ${hora}`;
+  dlg().querySelector("#done-button").click();
+  let conf;
+  for (let i = 0; i < 60 && !conf; i++) {
+    await S(1000);
+    for (const b of document.querySelectorAll("ytcp-prechecks-warning-dialog ytcp-button")) if (b.offsetParent && /^Entendido$/.test(b.textContent.trim())) b.click();
+    conf = [...document.querySelectorAll("ytcp-dialog, tp-yt-paper-dialog")].find((x) => x.offsetParent && x.innerText.includes(largo));
+  }
+  if (!conf) return { slug, ok: false, link, largo };
+  const t0 = Date.now();
+  while (esperar && /Subiéndose/.test(conf.innerText) && Date.now() - t0 < 240000) await S(2000);
+  if (esperar && !/Subiéndose/.test(conf.innerText)) await cerrarConf();
+  return { slug, ok: true, link };
+};
+
+// Largos: llamar varias veces (cada llamada a JS tiene que durar menos de 45 s) hasta que diga "terminó".
+window.esperarSubida = async (max = 38000) => {
+  const t0 = Date.now();
+  const sub = () => [...document.querySelectorAll("ytcp-uploads-still-processing-dialog ytcp-dialog, ytcp-video-share-dialog ytcp-dialog")].find((x) => x.offsetParent && /Subiéndose/.test(x.innerText));
+  while (sub() && Date.now() - t0 < max) await S(3000);
+  const c = sub();
+  return c ? c.innerText.match(/Subiéndose[^\n]*/)[0] : "terminó";
+};
+
+// Listas: en «Añadir vídeos» de una lista nueva, tilda en este orden (META tiene que tener los títulos: se cargan con up()).
+window.elegir = async (slugs) => {
+  const out = [];
+  for (const s of slugs) {
+    const t = META[s].t;
+    const c = [...document.querySelectorAll("ytcp-checkbox-lit")].filter((c) => c.offsetParent).find((c) => {
+      let r = c;
+      for (let i = 0; i < 6 && r && !(r.innerText || "").includes("Cripto desde cero"); i++) r = r.parentElement;
+      return r && r.innerText.trim().startsWith(t.slice(0, 40));
+    });
+    if (!c) { out.push(s + ": NO"); continue; }
+    c.scrollIntoView({ block: "center" }); c.click(); await S(500); out.push(s + ": ok");
+  }
+  return out;
+};

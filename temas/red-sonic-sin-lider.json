@@ -1,0 +1,147 @@
+{
+  "slug": "red-sonic-sin-lider",
+  "titulo": "Una red sin líder en cada bloque",
+  "nivel": "Redes",
+  "descripcion": "En Sonic no hay un validador que proponga cada bloque: el orden surge de una red de mensajes. Cómo funciona el consenso por grafos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sonic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Sonic: consenso sin líder | Cripto desde cero",
+    "descripcion": "SIN LÍDER\n\nEn muchas redes, alguien propone cada bloque. En Sonic, nadie: el orden surge de los mensajes.\n\nEN ESTE VIDEO\n1. Cómo es con líder\n2. Cómo es en Sonic\n3. Qué gana\n\nLA IDEA CLAVE\nUn árbol genealógico de mensajes del que sale el orden.\n\nGLOSARIO\n- Consenso: cómo se ponen de acuerdo los validadores.\n- Grafo: puntos unidos por flechas.\n\nOJO CON\nMás rápido no significa más repartido: mirá cuántos validadores hay.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sonic #Consenso #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "sonic",
+      "consenso dag",
+      "grafo",
+      "lachesis",
+      "fantom",
+      "finalidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin",
+        "líder"
+      ],
+      "sub": "El consenso de Sonic",
+      "icono": "red",
+      "orbita": [
+        "mensaje",
+        "grupo",
+        "reloj",
+        "check"
+      ],
+      "vo": "En muchas redes, un validador propone cada bloque y los demás votan. En Sonic, no hay líder."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Con",
+        "líder"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Uno propone",
+          "cue": "propone"
+        },
+        {
+          "text": "Los demás votan",
+          "cue": "votan"
+        }
+      ],
+      "vo": "Con líder: en cada bloque, uno propone y los demás votan. Si el líder falla, hay que esperar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Sonic"
+      ],
+      "icono": "mensaje",
+      "etiquetas": [
+        {
+          "text": "Todos mandan eventos",
+          "cue": "mandan"
+        }
+      ],
+      "vo": "En Sonic, todos los validadores mandan paquetes de operaciones sin esperar turno."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Grafo"
+      ],
+      "terminos": [
+        {
+          "termino": "Grafo",
+          "definicion": "Puntos unidos por **flechas**.",
+          "icono": "red"
+        }
+      ],
+      "vo": "Cada paquete apunta a los que vio antes. Se arma un grafo: puntos unidos por flechas, como un árbol genealógico."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sale el",
+        "orden"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Menos de un segundo",
+          "cue": "segundo"
+        }
+      ],
+      "vo": "Mirando ese grafo, todos llegan al mismo orden, y la finalidad llega en menos de un segundo."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Rápido no es repartido",
+      "items": [
+        {
+          "text": "Mirá cuántos validadores",
+          "cue": "cuántos"
+        }
+      ],
+      "consejo": {
+        "text": "La velocidad no lo dice todo."
+      },
+      "vo": "Ojo: más rápido no significa más repartido. Mirá siempre cuántos validadores hay y quiénes son."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Sin líder",
+          "cue": "líder"
+        },
+        {
+          "text": "Red de mensajes",
+          "cue": "mensajes"
+        },
+        {
+          "text": "Finalidad rápida",
+          "cue": "rápida"
+        }
+      ],
+      "vo": "Sin líder, con una red de mensajes y finalidad rápida. El video completo de Sonic está en el canal.",
+      "proximo": "Sonic: Fantom con otro nombre (video completo)"
+    }
+  ]
+}

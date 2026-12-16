@@ -1,0 +1,36 @@
+TÍTULO
+Prueba de reservas: comprobar que el respaldo existe | Cripto desde cero
+
+DESCRIPCIÓN
+COMPROBAR QUE EL RESPALDO EXISTE
+
+Muchas monedas dicen estar respaldadas. Una prueba de reservas publica ese respaldo en la red y lo vigila.
+
+EN ESTE VIDEO
+1. Qué promete un respaldo
+2. Cómo se publica
+3. Qué no muestra
+
+LA IDEA CLAVE
+Mejor que una promesa, pero no es una auditoría completa.
+
+GLOSARIO
+- Prueba de reservas: verificación automática de que un respaldo existe.
+- Respaldo: lo que sostiene el valor de una moneda.
+
+OJO CON
+La prueba muestra lo que hay, no necesariamente lo que se debe.
+
+SERIE LAS GRANDES REDES · Video completo: Chainlink: el puente entre las blockchains y el mundo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Chainlink #ProofOfReserve #Stablecoins #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+prueba de reservas, proof of reserve, chainlink, stablecoins, respaldo, criptomonedas en español, cripto desde cero, las grandes redes

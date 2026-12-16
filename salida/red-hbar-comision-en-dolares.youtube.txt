@@ -1,0 +1,36 @@
+TÍTULO
+Hedera: comisiones fijadas en dólares, cobradas en HBAR | Cripto desde cero
+
+DESCRIPCIÓN
+COMISIONES EN DÓLARES
+
+Las comisiones de Hedera tienen un precio en dólares, que se convierte a HBAR al momento de pagar.
+
+EN ESTE VIDEO
+1. Precio en dólares
+2. Cobro en HBAR
+3. Para quién sirve
+
+LA IDEA CLAVE
+Costos previsibles para quien usa la red.
+
+GLOSARIO
+- Comisión: lo que se paga por usar la red.
+- Cotización: cuánto vale una moneda en otra.
+
+OJO CON
+Una comisión fija no significa que la red sea gratis para siempre: el consejo puede cambiarla.
+
+SERIE LAS GRANDES REDES · Video completo: Hedera: una red gobernada por empresas (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Hedera #HBAR #Comisiones #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+hedera comisiones, hbar, hedera, fees en dólares, red empresarial, criptomonedas en español, cripto desde cero, las grandes redes

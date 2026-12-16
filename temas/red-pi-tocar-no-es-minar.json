@@ -1,0 +1,154 @@
+{
+  "slug": "red-pi-tocar-no-es-minar",
+  "titulo": "Tocar un botón no es minar",
+  "nivel": "Redes",
+  "descripcion": "En Pi Network, «minar» es tocar un botón una vez por día. Tu celular no calcula nada. Por qué no es lo mismo que la minería de Bitcoin.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Pi Network.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Pi Network: tocar un botón no es minar | Cripto desde cero",
+    "descripcion": "TOCAR UN BOTÓN NO ES MINAR\n\nEl minado de Pi Network es confirmar cada 24 horas que seguís activo. No hay trabajo que asegure la red.\n\nEN ESTE VIDEO\n1. Qué es minar en Bitcoin\n2. Qué es minar en Pi\n3. A qué se parece\n\nLA IDEA CLAVE\nSe parece más a un programa de puntos que a la minería.\n\nGLOSARIO\n- Minar: en Bitcoin, hacer trabajo para asegurar la red.\n- Pionero: usuario de Pi Network.\n\nOJO CON\nQue algo se llame minar no quiere decir que funcione igual.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#PiNetwork #Pi #Mineria #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "pi network minar",
+      "pi network",
+      "minar desde el celular",
+      "pi coin",
+      "minería",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Minar",
+        "con un botón?"
+      ],
+      "sub": "Pi Network",
+      "icono": "celular",
+      "orbita": [
+        "moneda",
+        "reloj",
+        "pregunta",
+        "bitcoin"
+      ],
+      "vo": "Millones de personas minan Pi tocando un botón en el celular. Pero, ¿eso es minar? No exactamente."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Bitcoin"
+      ],
+      "icono": "bitcoin",
+      "etiquetas": [
+        {
+          "text": "Trabajo real",
+          "cue": "trabajo"
+        },
+        {
+          "text": "Asegura la red",
+          "cue": "asegura"
+        }
+      ],
+      "vo": "En Bitcoin, minar es trabajo de computadoras que gastan electricidad y asegura la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Pi"
+      ],
+      "icono": "celular",
+      "etiquetas": [
+        {
+          "text": "Cada 24 horas",
+          "cue": "24 horas"
+        }
+      ],
+      "vo": "En Pi, tocás un botón cada 24 horas para confirmar que seguís activo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El celular",
+        "no calcula"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Nada",
+          "cue": "nada"
+        }
+      ],
+      "vo": "Tu celular no calcula nada ni asegura nada: la app te anota monedas."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Se",
+        "parece a"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "celular",
+        "label": "El botón",
+        "cue": "botón"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "etiqueta",
+        "label": "Puntos",
+        "cue": "puntos"
+      },
+      "nota": {
+        "text": "No a la minería.",
+        "cue": "minería"
+      },
+      "vo": "Ese botón se parece más a un programa de puntos que a la minería."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Mismo nombre",
+      "items": [
+        {
+          "text": "No es lo mismo",
+          "cue": "no es lo mismo"
+        }
+      ],
+      "consejo": "Mirá cómo funciona.",
+      "vo": "Que algo se llame minar no es lo mismo que serlo. Mirá siempre cómo funciona por dentro."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un botón por día",
+          "cue": "botón"
+        },
+        {
+          "text": "No calcula nada",
+          "cue": "calcula"
+        },
+        {
+          "text": "Programa de puntos",
+          "cue": "puntos"
+        }
+      ],
+      "vo": "Un botón por día, que no calcula nada: un programa de puntos. El video completo de Pi Network está en el canal.",
+      "proximo": "Pi Network: minar desde el celular (video completo)"
+    }
+  ]
+}

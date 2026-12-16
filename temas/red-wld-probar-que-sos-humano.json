@@ -1,0 +1,152 @@
+{
+  "slug": "red-wld-probar-que-sos-humano",
+  "titulo": "¿Cómo probás que no sos un bot?",
+  "nivel": "Redes",
+  "descripcion": "Con la inteligencia artificial, va a ser difícil saber si del otro lado hay una persona. World propone una prueba de humanidad. Qué es.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · World Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Prueba de humanidad: cómo probar que no sos un bot | Cripto desde cero",
+    "descripcion": "¿CÓMO PROBÁS QUE NO SOS UN BOT?\n\nLa prueba de humanidad busca demostrar que sos una persona única sin decir quién sos. World la ofrece escaneando el iris.\n\nEN ESTE VIDEO\n1. El problema de los bots\n2. Qué es una prueba de humanidad\n3. La propuesta de World\n\nLA IDEA CLAVE\nProbar que sos una persona, sin decir cuál.\n\nGLOSARIO\n- Bot: programa que actúa como una persona.\n- Prueba de humanidad: demostrar que sos una persona única.\n\nOJO CON\nToda solución de identidad pide confiar en alguien. Preguntá en quién.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#World #PruebaDeHumanidad #IA #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "prueba de humanidad",
+      "proof of personhood",
+      "world",
+      "worldcoin",
+      "bots",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Humano",
+        "o bot?"
+      ],
+      "sub": "Prueba de humanidad",
+      "icono": "persona",
+      "orbita": [
+        "computadora",
+        "pregunta",
+        "candado",
+        "mundo"
+      ],
+      "vo": "Pronto va a ser muy difícil saber si del otro lado hay una persona o una inteligencia artificial. ¿Cómo lo probás?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "problema"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Bots que imitan",
+          "cue": "imitan"
+        },
+        {
+          "text": "Cuentas falsas",
+          "cue": "cuentas falsas"
+        }
+      ],
+      "vo": "Hay bots que imitan personas y crean miles de cuentas falsas para votar, opinar o cobrar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Prueba de",
+        "humanidad"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Persona única",
+          "cue": "persona única"
+        },
+        {
+          "text": "Sin decir quién",
+          "cue": "sin decir quién"
+        }
+      ],
+      "vo": "Una prueba de humanidad demuestra que sos una persona única, sin decir quién sos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La idea",
+        "de World"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Escanear el iris",
+          "cue": "iris"
+        }
+      ],
+      "vo": "World propone escanear tu iris con un aparato y darte una identidad digital."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Para",
+        "qué"
+      ],
+      "items": [
+        {
+          "text": "Votar una vez",
+          "cue": "votar"
+        },
+        {
+          "text": "Frenar cuentas falsas",
+          "cue": "frenar"
+        }
+      ],
+      "vo": "Serviría para votar una sola vez por persona y frenar cuentas falsas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Confiar en alguien",
+      "items": [
+        {
+          "text": "Siempre hay alguien",
+          "cue": "alguien"
+        }
+      ],
+      "consejo": "Preguntá en quién.",
+      "vo": "Pero toda solución de identidad pide confiar en alguien. Preguntá siempre en quién."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Bots que imitan",
+          "cue": "bots"
+        },
+        {
+          "text": "Persona única",
+          "cue": "única"
+        },
+        {
+          "text": "¿En quién confiás?",
+          "cue": "confiás"
+        }
+      ],
+      "vo": "Bots que imitan, prueba de persona única, y ¿en quién confiás? El video completo de World Chain está en el canal.",
+      "proximo": "World Chain: probar que sos humano (video completo)"
+    }
+  ]
+}

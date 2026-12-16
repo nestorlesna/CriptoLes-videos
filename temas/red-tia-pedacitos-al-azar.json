@@ -1,0 +1,165 @@
+{
+  "slug": "red-tia-pedacitos-al-azar",
+  "titulo": "Verificar un bloque sin descargarlo",
+  "nivel": "Redes",
+  "descripcion": "En Celestia, un celular puede comprobar que un bloque está completo pidiendo solo pedacitos al azar. Cómo funciona el muestreo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Celestia.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Verificar un bloque sin descargarlo: el muestreo de Celestia | Cripto desde cero",
+    "descripcion": "VERIFICAR SIN DESCARGAR TODO\n\nEn Celestia, un nodo liviano comprueba que un bloque está completo pidiendo pedacitos al azar.\n\nEN ESTE VIDEO\n1. El problema de descargar todo\n2. Pedacitos al azar\n3. Por qué funciona\n\nLA IDEA CLAVE\nPara esconder algo habría que esconder más de la mitad, y eso se nota.\n\nGLOSARIO\n- Nodo liviano: programa que verifica sin guardar todo.\n- Codificación de borrado: datos de sobra para reconstruir lo que falta.\n\nOJO CON\nEl muestreo funciona si hay muchos nodos livianos revisando, no solo uno.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Celestia #DAS #NodoLiviano #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "celestia",
+      "data availability sampling",
+      "muestreo",
+      "nodo liviano",
+      "tia",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin descargar",
+        "todo"
+      ],
+      "sub": "Muestreo de datos",
+      "icono": "celular",
+      "orbita": [
+        "bloques",
+        "lupa",
+        "check",
+        "pregunta"
+      ],
+      "vo": "¿Se puede comprobar que un bloque gigante está completo sin descargarlo? En Celestia sí, desde un celular."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Pedacitos",
+        "al azar"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Pide unos pocos",
+          "cue": "unos pocos"
+        },
+        {
+          "text": "Al azar",
+          "cue": "al azar"
+        }
+      ],
+      "vo": "Un nodo liviano no baja el bloque entero: pide unos pocos pedacitos, elegidos al azar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Datos",
+        "de sobra"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "Se duplican",
+          "cue": "se duplican"
+        },
+        {
+          "text": "Con la mitad alcanza",
+          "cue": "la mitad"
+        }
+      ],
+      "vo": "Antes, los datos se duplican con redundancia: con la mitad se puede reconstruir todo."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "QR rayado"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "etiqueta",
+        "label": "Código QR rayado",
+        "cue": "rayado"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "check",
+        "label": "Igual se lee",
+        "cue": "se lee"
+      },
+      "nota": {
+        "text": "Los datos de sobra lo salvan.",
+        "cue": "de sobra"
+      },
+      "vo": "Es como un código QR rayado que igual se lee: los datos de sobra salvan lo que falta."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Por qué",
+        "funciona"
+      ],
+      "items": [
+        {
+          "text": "Esconder exige más de la mitad",
+          "cue": "más de la mitad"
+        },
+        {
+          "text": "Unas pocas muestras lo notan",
+          "cue": "pocas muestras"
+        },
+        {
+          "text": "Más nodos, más seguro",
+          "cue": "más nodos"
+        }
+      ],
+      "vo": "Para esconder algo habría que esconder más de la mitad, y pocas muestras lo notan. Más nodos, más seguro."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Una condición",
+      "items": [
+        {
+          "text": "Hacen falta muchos nodos",
+          "cue": "muchos nodos"
+        }
+      ],
+      "consejo": "Uno solo no alcanza.",
+      "vo": "Una condición: hacen falta muchos nodos livianos revisando. Uno solo no alcanza para todo el bloque."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Pedacitos al azar",
+          "cue": "pedacitos"
+        },
+        {
+          "text": "Datos de sobra",
+          "cue": "de sobra"
+        },
+        {
+          "text": "Muchos nodos revisan",
+          "cue": "revisan"
+        }
+      ],
+      "vo": "Pedacitos al azar, datos de sobra y muchos nodos que revisan. El video completo de Celestia está en el canal.",
+      "proximo": "Celestia: una red que solo guarda datos (video completo)"
+    }
+  ]
+}

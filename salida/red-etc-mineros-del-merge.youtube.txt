@@ -1,0 +1,36 @@
+TÍTULO
+Adónde fueron los mineros de Ethereum después del Merge | Cripto desde cero
+
+DESCRIPCIÓN
+ADÓNDE FUERON LOS MINEROS DE ETHEREUM
+
+Cuando Ethereum dejó la minería en septiembre de 2022, muchos mineros se mudaron a Ethereum Classic.
+
+EN ESTE VIDEO
+1. El Merge
+2. La mudanza
+3. Qué cambió
+
+LA IDEA CLAVE
+Ethereum Classic pasó a ser la red grande de su fórmula de minado.
+
+GLOSARIO
+- Merge: el paso de Ethereum de minería a participación.
+- Potencia de minado: cuánto cálculo dedica la red a minar.
+
+OJO CON
+La potencia de minado sube y baja: no es una garantía fija de seguridad.
+
+SERIE LAS GRANDES REDES · Video completo: Ethereum Classic: el Ethereum que no quiso volver atrás (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#EthereumClassic #Merge #Mineria #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+ethereum merge, ethereum classic, minería, mineros ethereum, etc, criptomonedas en español, cripto desde cero, las grandes redes

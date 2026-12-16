@@ -1,0 +1,190 @@
+{
+  "slug": "red-xrp-el-juicio",
+  "titulo": "El juicio con el regulador",
+  "nivel": "Redes",
+  "descripcion": "La SEC demandó a Ripple en 2020. Qué se decidió, qué no se decidió y por qué el caso terminó en 2025 sin una victoria total.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · XRP Ledger.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El juicio de XRP: qué se decidió y qué no | Cripto desde cero",
+    "descripcion": "EL JUICIO DE XRP\n\nLa SEC demandó a Ripple en 2020. Qué se decidió, qué no se decidió y por qué el caso terminó en 2025 sin una victoria total.\n\nEN ESTE VIDEO\n1. La demanda\n2. El fallo dividido\n3. El cierre\n\nLA IDEA CLAVE\nEl fallo no dijo que XRP fuera un valor en todos los casos: dependía de cómo se vendía.\n\nGLOSARIO\n- SEC: regulador de valores de Estados Unidos.\n- Contrato de inversión: prueba legal para decidir si algo es un valor.\n\nOJO CON\nEl caso terminó con una multa de 125 millones y una orden judicial, no con una absolución general.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#XRP #Ripple #SEC #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "juicio xrp",
+      "sec ripple",
+      "demanda sec xrp",
+      "fallo xrp",
+      "ripple sec 2025",
+      "xrp ledger",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "El juicio",
+        "de XRP"
+      ],
+      "sub": "Cinco años de caso",
+      "icono": "balanza",
+      "orbita": [
+        "balanza",
+        "edificio",
+        "libro",
+        "alerta"
+      ],
+      "vo": "La SEC demandó a Ripple en 2020 y el caso duró casi cinco años. Te explico qué se decidió y qué no, sin tecnicismos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "pasó"
+      ],
+      "sub": "Demanda, fallo y cierre",
+      "icono": "libro",
+      "orbita": [
+        "libro",
+        "balanza",
+        "check",
+        "reloj"
+      ],
+      "vo": "La SEC acusó a Ripple de vender XRP sin registrarlo como valor. Ripple dijo que XRP no era un valor. El caso terminó en 2025."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Las",
+        "etapas"
+      ],
+      "nodos": [
+        {
+          "icono": "edificio",
+          "label": "Demanda",
+          "cue": "demanda"
+        },
+        {
+          "icono": "balanza",
+          "label": "Fallo",
+          "cue": "fallo"
+        },
+        {
+          "icono": "alerta",
+          "label": "Apelaciones",
+          "cue": "apelaciones"
+        },
+        {
+          "icono": "check",
+          "label": "Cierre",
+          "cue": "cierre"
+        }
+      ],
+      "vo": "La demanda llegó en 2020. El fallo dividido, en 2023. Hubo apelaciones en 2024. Y el cierre, en agosto de 2025."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Qué dijo",
+        "el fallo"
+      ],
+      "a": {
+        "titulo": "Sí dijo",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Ventas a instituciones",
+            "cue": "ventas a instituciones"
+          },
+          {
+            "text": "Contratos de inversión",
+            "cue": "contratos de inversión"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "No dijo",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Que XRP sea valor en todos los casos",
+            "cue": "un valor siempre"
+          }
+        ]
+      },
+      "vo": "El fallo dijo que las ventas a instituciones eran contratos de inversión. No dijo que XRP fuera un valor siempre."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Lo que",
+        "quedó"
+      ],
+      "items": [
+        {
+          "text": "Multa de 125 millones",
+          "cue": "ciento veinticinco millones"
+        },
+        {
+          "text": "Orden judicial vigente",
+          "cue": "orden judicial"
+        },
+        {
+          "text": "Apelaciones retiradas",
+          "cue": "apelaciones"
+        }
+      ],
+      "vo": "Quedó una multa de ciento veinticinco millones, una orden judicial vigente y las apelaciones retiradas."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "No fue una absolución",
+      "items": [
+        {
+          "text": "El fallo no declaró legal todo",
+          "cue": "no declaró legal todo"
+        },
+        {
+          "text": "La orden sigue vigente",
+          "cue": "orden sigue vigente"
+        }
+      ],
+      "consejo": "Leé el fallo completo, no el titular.",
+      "vo": "El fallo no declaró legal todo ni absolvió a Ripple. La orden sigue vigente. Leé el fallo completo, no el titular."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Demanda en 2020",
+          "cue": "2020"
+        },
+        {
+          "text": "Fallo dividido en 2023",
+          "cue": "2023"
+        },
+        {
+          "text": "Cierre en 2025",
+          "cue": "2025"
+        }
+      ],
+      "proximo": "XRP Ledger: pagos sin minería (video completo)",
+      "vo": "Demanda en 2020, fallo dividido en 2023 y cierre en 2025. Mirá el video completo en el canal."
+    }
+  ]
+}

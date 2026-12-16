@@ -1,0 +1,160 @@
+{
+  "slug": "red-sei-todos-a-ethereum",
+  "titulo": "Por qué todas las redes se acercan a Ethereum",
+  "nivel": "Redes",
+  "descripcion": "Sei, Monad y muchas más eligieron ser compatibles con Ethereum. Qué ganan y qué dice eso de la industria.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sei.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Por qué todas las redes quieren ser compatibles con Ethereum | Cripto desde cero",
+    "descripcion": "TODOS A ETHEREUM\n\nRedes que empezaron distintas terminan hablando el mismo idioma: el de Ethereum.\n\nEN ESTE VIDEO\n1. Qué es ser compatible\n2. Por qué todos lo buscan\n3. Qué se pierde\n\nLA IDEA CLAVE\nProgramadores, billeteras y aplicaciones ya hablan ese idioma.\n\nGLOSARIO\n- Compatible con Ethereum: mismas aplicaciones y direcciones.\n- Máquina de Ethereum: el sistema que ejecuta los contratos.\n\nOJO CON\nCompatible no es lo mismo que segura como Ethereum.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #Sei #Monad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "evm",
+      "compatible ethereum",
+      "sei",
+      "monad",
+      "redes blockchain",
+      "tendencias cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Todos a",
+        "Ethereum"
+      ],
+      "sub": "Una tendencia",
+      "icono": "red",
+      "orbita": [
+        "mundo",
+        "computadora",
+        "billetera",
+        "grupo"
+      ],
+      "vo": "Redes que nacieron muy distintas terminan hablando el mismo idioma: el de Ethereum. ¿Por qué?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Ser",
+        "compatible"
+      ],
+      "terminos": [
+        {
+          "termino": "Compatible con Ethereum",
+          "definicion": "Mismas **aplicaciones y direcciones**.",
+          "icono": "red"
+        }
+      ],
+      "vo": "Ser compatible con Ethereum es aceptar sus mismas aplicaciones, direcciones y billeteras."
+    },
+    {
+      "kind": "claves",
+      "badge": "PORQUE AHÍ ESTÁN",
+      "head": [
+        "Los",
+        "motivos"
+      ],
+      "items": [
+        {
+          "text": "Programadores",
+          "cue": "Programadores"
+        },
+        {
+          "text": "Billeteras",
+          "cue": "Billeteras"
+        },
+        {
+          "text": "Aplicaciones",
+          "cue": "Aplicaciones"
+        }
+      ],
+      "vo": "El motivo: ahí están los programadores, las billeteras y miles de aplicaciones ya escritas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Ejemplos"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Sei giró",
+          "cue": "Sei"
+        },
+        {
+          "text": "Monad nació así",
+          "cue": "Monad"
+        }
+      ],
+      "vo": "Sei giró hacia Ethereum después de años. Monad nació compatible desde el primer día."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué se",
+        "pierde"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Ideas propias",
+          "cue": "propias"
+        }
+      ],
+      "vo": "Lo que se pierde: ideas propias, como otros lenguajes más seguros, que quedan en pocas redes."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Compatible no es Ethereum",
+      "items": [
+        {
+          "text": "Otra seguridad",
+          "cue": "seguridad"
+        },
+        {
+          "text": "Confirmá la red",
+          "cue": "red"
+        }
+      ],
+      "consejo": {
+        "text": "Misma dirección, otra red.",
+        "cue": "otra red"
+      },
+      "vo": "Ojo: compatible no es Ethereum. Tiene otra seguridad, y con la misma dirección podés estar en otra red."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un idioma común",
+          "cue": "idioma"
+        },
+        {
+          "text": "Ahí está la gente",
+          "cue": "gente"
+        },
+        {
+          "text": "Otra seguridad",
+          "cue": "seguridad"
+        }
+      ],
+      "vo": "Un idioma común, porque ahí está la gente, pero con otra seguridad. El video completo de Sei está en el canal.",
+      "proximo": "Sei: de red de trading a red compatible con Ethereum (video completo)"
+    }
+  ]
+}

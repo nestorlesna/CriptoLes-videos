@@ -1,0 +1,36 @@
+TÍTULO
+Bittensor 2024: el robo con un paquete de software infectado | Cripto desde cero
+
+DESCRIPCIÓN
+EL ROBO QUE NO ROMPIÓ LA BLOCKCHAIN
+
+En julio de 2024, una versión infectada de un paquete de Bittensor robó claves y vació billeteras. La red se pausó.
+
+EN ESTE VIDEO
+1. Cómo fue el ataque
+2. Por qué se pausó
+3. Cómo protegerte
+
+LA IDEA CLAVE
+No hace falta romper la cadena si se pueden infectar las herramientas.
+
+GLOSARIO
+- Paquete de software: pieza de código que otros programas descargan.
+- Ataque a la cadena de suministro: infectar algo que muchos descargan.
+
+OJO CON
+Descargá billeteras y herramientas solo de fuentes oficiales.
+
+SERIE LAS GRANDES REDES · Video completo: Bittensor: un mercado de inteligencia artificial (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Bittensor #Seguridad #TAO #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+bittensor hack, bittensor 2024, seguridad cripto, paquete infectado, tao, criptomonedas en español, cripto desde cero, las grandes redes

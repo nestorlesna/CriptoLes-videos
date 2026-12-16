@@ -1,0 +1,150 @@
+{
+  "slug": "red-zec-transparente-o-blindada",
+  "titulo": "Privacidad que se elige",
+  "nivel": "Redes",
+  "descripcion": "Zcash tiene direcciones transparentes, como Bitcoin, y blindadas, privadas. Qué se ve en cada caso y por qué la elección importa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Zcash.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Zcash: direcciones transparentes y blindadas | Cripto desde cero",
+    "descripcion": "PRIVACIDAD QUE SE ELIGE\n\nEn Zcash podés usar direcciones transparentes, a la vista, o blindadas, privadas. No es lo mismo.\n\nEN ESTE VIDEO\n1. Transparente\n2. Blindada\n3. Qué se ve en cada caso\n\nLA IDEA CLAVE\nEntre blindadas no se ve nada; con transparentes, todo.\n\nGLOSARIO\n- Dirección transparente: a la vista, como en Bitcoin.\n- Dirección blindada: privada, con pruebas de conocimiento cero.\n\nOJO CON\nSi solo usás direcciones transparentes, Zcash no tiene más privacidad que Bitcoin.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Zcash #Privacidad #ZEC #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "zcash",
+      "dirección blindada",
+      "shielded",
+      "transparente",
+      "privacidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Elegís",
+        "vos"
+      ],
+      "sub": "Privacidad en Zcash",
+      "icono": "etiqueta",
+      "orbita": [
+        "candado",
+        "lupa",
+        "moneda",
+        "check"
+      ],
+      "vo": "En Zcash, la privacidad no viene puesta: la elegís vos. Y elegir mal te deja a la vista."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Trans",
+        "parente"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Como Bitcoin",
+          "cue": "como Bitcoin"
+        }
+      ],
+      "vo": "Las direcciones transparentes funcionan como Bitcoin: todo queda a la vista."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Blindada"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Nada a la vista",
+          "cue": "nada"
+        }
+      ],
+      "vo": "Las blindadas son privadas: entre blindadas no se ve nada, ni quién, ni a quién, ni cuánto."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Entrar y",
+        "salir"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "Entra: se ve",
+          "cue": "entra"
+        },
+        {
+          "icono": "candado",
+          "label": "Adentro: no",
+          "cue": "adentro"
+        },
+        {
+          "icono": "moneda",
+          "label": "Sale: se ve",
+          "cue": "sale"
+        }
+      ],
+      "vo": "Cuando una moneda entra al pozo blindado se ve. Adentro, no. Cuando sale, se ve otra vez."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Por qué",
+        "opcional?"
+      ],
+      "icono": "banco",
+      "etiquetas": [
+        {
+          "text": "Casas de cambio",
+          "cue": "casas de cambio"
+        }
+      ],
+      "vo": "Es opcional para que las casas de cambio puedan operarla con direcciones transparentes."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Solo transparentes",
+      "items": [
+        {
+          "text": "Igual que Bitcoin",
+          "cue": "igual que Bitcoin"
+        }
+      ],
+      "consejo": "Usá una billetera que blinde.",
+      "vo": "Si solo usás transparentes, es igual que Bitcoin. Usá una billetera que soporte direcciones blindadas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Transparente: todo",
+          "cue": "todo"
+        },
+        {
+          "text": "Blindada: nada",
+          "cue": "nada"
+        },
+        {
+          "text": "Elegís vos",
+          "cue": "elegís"
+        }
+      ],
+      "vo": "Transparente, se ve todo. Blindada, nada. Y elegís vos. El video completo de Zcash está en el canal.",
+      "proximo": "Zcash: privacidad con pruebas matemáticas (video completo)"
+    }
+  ]
+}

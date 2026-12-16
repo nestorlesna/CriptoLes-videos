@@ -1,0 +1,162 @@
+{
+  "slug": "red-xpl-quien-paga",
+  "titulo": "Mandar dólares gratis: quién paga",
+  "nivel": "Redes",
+  "descripcion": "En Plasma, mandar USDT no cuesta comisión. Pero alguien la paga. Cómo funciona el subsidio y qué límites tiene.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Plasma.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Plasma: mandar dólares gratis, ¿quién paga? | Cripto desde cero",
+    "descripcion": "QUIÉN PAGA\n\nMandás USDT en Plasma y no pagás comisión. Pero la comisión existe.\n\nEN ESTE VIDEO\n1. Quién paga\n2. Qué es gratis y qué no\n3. Qué puede cambiar\n\nLA IDEA CLAVE\nGratis no es gratis: alguien siempre paga.\n\nGLOSARIO\n- Subsidio: cuando otro paga parte de tu costo.\n- Comisión: lo que se paga para usar la red.\n\nOJO CON\nEl subsidio depende de un fondo que se gasta: puede cambiar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Plasma #USDT #Comisiones #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "plasma",
+      "usdt gratis",
+      "sin comisión",
+      "subsidio",
+      "xpl",
+      "tether",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Gratis,",
+        "¿quién paga?"
+      ],
+      "sub": "Plasma y el USDT",
+      "icono": "regalo",
+      "orbita": [
+        "moneda",
+        "billetera",
+        "pregunta",
+        "edificio"
+      ],
+      "vo": "En una red llamada Plasma, mandar dólares digitales no cuesta nada. Pero alguien paga. ¿Quién?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La comisión",
+        "existe"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Los validadores cobran"
+        }
+      ],
+      "vo": "La comisión existe: los que mantienen la red tienen que cobrar. Lo que cambia es quién la paga."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Un envío",
+        "gratis"
+      ],
+      "nodos": [
+        {
+          "icono": "billetera",
+          "label": "Mandás USDT",
+          "cue": "Mandás"
+        },
+        {
+          "icono": "edificio",
+          "label": "La red paga",
+          "cue": "red paga"
+        },
+        {
+          "icono": "persona",
+          "label": "Llega completo",
+          "cue": "completo"
+        }
+      ],
+      "vo": "Mandás USDT, la red paga la comisión con un fondo propio, y tu destinatario recibe el monto completo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Solo lo",
+        "simple"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Envíos simples",
+          "cue": "simples"
+        },
+        {
+          "text": "Con límites",
+          "cue": "límites"
+        }
+      ],
+      "vo": "Pero solo los envíos simples son gratis, y con límites por usuario. Lo demás se paga."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Puede cambiar",
+      "items": [
+        {
+          "text": "El fondo se gasta",
+          "cue": "gasta"
+        },
+        {
+          "text": "Las reglas cambian",
+          "cue": "reglas"
+        }
+      ],
+      "consejo": {
+        "text": "Preguntá hasta cuándo.",
+        "cue": "cuándo"
+      },
+      "vo": "Y puede cambiar: el fondo se gasta y las reglas también. Ante algo gratis, preguntá hasta cuándo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Para qué",
+        "lo hacen"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Atraer usuarios",
+          "cue": "Atraer"
+        }
+      ],
+      "vo": "¿Para qué lo hacen? Para atraer usuarios y competir con las redes por donde hoy circula más USDT."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "La comisión existe",
+          "cue": "existe"
+        },
+        {
+          "text": "La paga la red",
+          "cue": "red"
+        },
+        {
+          "text": "Hasta cuándo",
+          "cue": "cuándo"
+        }
+      ],
+      "vo": "La comisión existe, la paga la red y la pregunta es hasta cuándo. El video completo de Plasma está en el canal.",
+      "proximo": "Plasma: una red hecha para dólares digitales (video completo)"
+    }
+  ]
+}

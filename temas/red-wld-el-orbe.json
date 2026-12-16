@@ -1,0 +1,151 @@
+{
+  "slug": "red-wld-el-orbe",
+  "titulo": "Escanear tu iris para tener una cuenta",
+  "nivel": "Redes",
+  "descripcion": "El orbe de World fotografía tu iris, calcula un código y te da una identidad digital. Qué se guarda, qué dice la empresa y qué preocupa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · World Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El orbe de World: qué pasa con tu iris | Cripto desde cero",
+    "descripcion": "ESCANEAR TU IRIS PARA TENER UNA CUENTA\n\nEl orbe de World fotografía tu iris y calcula un código para comprobar que no estés registrado dos veces.\n\nEN ESTE VIDEO\n1. Cómo funciona\n2. Qué dice la empresa\n3. Qué preocupa\n\nLA IDEA CLAVE\nEl iris no se cambia como una contraseña.\n\nGLOSARIO\n- Orbe: aparato que escanea el iris.\n- Biometría: datos de tu cuerpo que te identifican.\n\nOJO CON\nSi se filtra un dato biométrico, es para siempre.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#World #Orbe #Iris #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "orbe world",
+      "worldcoin iris",
+      "world id",
+      "biometría",
+      "privacidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tu",
+        "iris"
+      ],
+      "sub": "El orbe de World",
+      "icono": "lupa",
+      "orbita": [
+        "persona",
+        "candado",
+        "alerta",
+        "celular"
+      ],
+      "vo": "Hay una red cripto que te pide escanear el ojo para abrirte una cuenta. ¿Qué pasa con ese dato?"
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "lupa",
+          "label": "Foto del iris",
+          "cue": "foto"
+        },
+        {
+          "icono": "llave",
+          "label": "Un código",
+          "cue": "código"
+        },
+        {
+          "icono": "celular",
+          "label": "Tu World ID",
+          "cue": "World ID"
+        }
+      ],
+      "vo": "El orbe saca una foto de tu iris, calcula un código y te da un World ID en el celular."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una persona,",
+        "una cuenta"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Sin repetidos",
+          "cue": "repetido"
+        }
+      ],
+      "vo": "El código se compara con todos los demás para que nadie esté repetido: una persona, una cuenta."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La empresa",
+        "dice"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Borra las fotos",
+          "cue": "borra"
+        }
+      ],
+      "vo": "La empresa dice que borra las fotos y reparte el código cifrado entre varias organizaciones."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que",
+        "preocupa"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "No se cambia",
+          "cue": "no se cambia"
+        }
+      ],
+      "vo": "Lo que preocupa: el iris no se cambia como una contraseña. Si algo se filtra, es para siempre."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Decidí con calma",
+      "items": [
+        {
+          "text": "No por unas monedas",
+          "cue": "monedas"
+        }
+      ],
+      "consejo": "Leé qué aceptás.",
+      "vo": "Decidí con calma, no por unas monedas. Leé qué aceptás antes de escanearte."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Foto y código",
+          "cue": "código"
+        },
+        {
+          "text": "Una persona, una cuenta",
+          "cue": "persona"
+        },
+        {
+          "text": "El iris no se cambia",
+          "cue": "no se cambia"
+        }
+      ],
+      "vo": "Foto y código, una persona por cuenta, y el iris no se cambia. El video completo de World Chain está en el canal.",
+      "proximo": "World Chain: probar que sos humano (video completo)"
+    }
+  ]
+}

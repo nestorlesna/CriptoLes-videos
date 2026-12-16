@@ -1,0 +1,36 @@
+TÍTULO
+Delegar monedas a un validador: cómo funciona | Cripto desde cero
+
+DESCRIPCIÓN
+DELEGAR
+
+No necesitás ser validador para participar: podés prestarle tus monedas a uno.
+
+EN ESTE VIDEO
+1. Qué es delegar
+2. Qué ganás
+3. Qué riesgos hay
+
+LA IDEA CLAVE
+Delegás el voto, no la propiedad.
+
+GLOSARIO
+- Delegar: prestarle tus monedas a un validador para que vote.
+- Plazo de salida: días que esperás para retirar lo delegado.
+
+OJO CON
+Si el validador se porta mal, parte de lo delegado puede perderse.
+
+SERIE LAS GRANDES REDES · Video completo: Sei: de red de trading a red compatible con Ethereum (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Sei #Staking #Validadores #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+delegar, staking, sei staking, validadores, recompensas, sei, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,159 @@
+{
+  "slug": "red-sonic-salida-de-emergencia",
+  "titulo": "Un puente con salida de emergencia",
+  "nivel": "Redes",
+  "descripcion": "El puente oficial de Sonic permite recuperar fondos en Ethereum si deja de funcionar. Por qué eso importa después de 2023.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sonic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Sonic: un puente con salida de emergencia | Cripto desde cero",
+    "descripcion": "SALIDA DE EMERGENCIA\n\nSi el puente se cae, podés recuperar tus fondos en Ethereum sin pedir permiso.\n\nEN ESTE VIDEO\n1. Qué pasa si el puente se cae\n2. Cómo funciona la salida\n3. Qué riesgos quedan\n\nLA IDEA CLAVE\nAprender del golpe de 2023.\n\nGLOSARIO\n- Puente oficial: el que mantiene el equipo de la red.\n- Salida de emergencia: recuperar fondos si el puente falla.\n\nOJO CON\nUna salida de emergencia reduce el riesgo, pero no lo elimina.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sonic #Puentes #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "sonic gateway",
+      "puente",
+      "sonic",
+      "seguridad puentes",
+      "fail-safe",
+      "ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Salida de",
+        "emergencia"
+      ],
+      "sub": "El puente de Sonic",
+      "icono": "escudo",
+      "orbita": [
+        "cadena",
+        "reloj",
+        "billetera",
+        "alerta"
+      ],
+      "vo": "Después de que un puente se cayó y dejó a todos sin nada, Sonic diseñó el suyo con una salida de emergencia."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "miedo"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Que el puente desaparezca",
+          "cue": "puente"
+        }
+      ],
+      "vo": "El miedo con cualquier puente: que deje de funcionar y tus fondos queden atrapados del otro lado."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Si se",
+        "cae"
+      ],
+      "nodos": [
+        {
+          "icono": "cadena",
+          "label": "Deja de responder",
+          "cue": "responder"
+        },
+        {
+          "icono": "reloj",
+          "label": "Pasa un plazo",
+          "cue": "plazo"
+        },
+        {
+          "icono": "billetera",
+          "label": "Recuperás en Ethereum",
+          "cue": "Ethereum"
+        }
+      ],
+      "vo": "Si el puente deja de responder y pasa un plazo fijo, podés recuperar tus fondos directamente en Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin pedir",
+        "permiso"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Demostrás lo que tenías",
+          "cue": "tenías"
+        }
+      ],
+      "vo": "Lo hacés sin pedirle permiso a nadie: demostrás lo que tenías y lo retirás."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que queda",
+      "items": [
+        {
+          "text": "Errores de programación",
+          "cue": "programación"
+        },
+        {
+          "text": "Puentes de terceros",
+          "cue": "terceros"
+        }
+      ],
+      "consejo": {
+        "text": "Reduce el riesgo, no lo elimina.",
+        "cue": "elimina"
+      },
+      "vo": "Lo que queda: errores de programación y puentes de terceros sin esa salida. Reduce el riesgo, no lo elimina."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Aprender del",
+        "pasado"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Respuesta a 2023",
+          "cue": "2023"
+        }
+      ],
+      "vo": "Es una respuesta directa a lo que le pasó a Fantom en 2023. Una lección convertida en diseño."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Puente oficial",
+          "cue": "oficial"
+        },
+        {
+          "text": "Salida de emergencia",
+          "cue": "emergencia"
+        },
+        {
+          "text": "Riesgo menor",
+          "cue": "menor"
+        }
+      ],
+      "vo": "Un puente oficial, una salida de emergencia y un riesgo menor. El video completo de Sonic está en el canal.",
+      "proximo": "Sonic: Fantom con otro nombre (video completo)"
+    }
+  ]
+}

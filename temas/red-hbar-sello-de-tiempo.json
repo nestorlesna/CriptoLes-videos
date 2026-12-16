@@ -1,0 +1,162 @@
+{
+  "slug": "red-hbar-sello-de-tiempo",
+  "titulo": "Probar cuándo existió un dato",
+  "nivel": "Redes",
+  "descripcion": "Hedera permite sellar un dato con fecha y hora sin publicarlo: solo se guarda su huella. Para qué lo usan empresas y cómo funciona.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hedera.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Sellos de tiempo en Hedera: probar cuándo existió un dato | Cripto desde cero",
+    "descripcion": "PROBAR CUÁNDO EXISTIÓ UN DATO\n\nEl servicio de consenso de Hedera ordena y sella mensajes con fecha y hora. Muchas empresas lo usan para registrar datos.\n\nEN ESTE VIDEO\n1. Qué es un sello de tiempo\n2. Por qué solo la huella\n3. Para qué se usa\n\nLA IDEA CLAVE\nProbar que algo existía, sin mostrarlo.\n\nGLOSARIO\n- Sello de tiempo: prueba de cuándo existió un dato.\n- Hash: huella digital de un archivo.\n\nOJO CON\nUn sello prueba cuándo se registró un dato, no que el dato sea verdadero.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hedera #SelloDeTiempo #Hash #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "sello de tiempo",
+      "timestamp blockchain",
+      "hedera",
+      "hash",
+      "hcs",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Cuándo",
+        "existió?"
+      ],
+      "sub": "Sellos de tiempo",
+      "icono": "reloj",
+      "orbita": [
+        "libro",
+        "candado",
+        "check",
+        "edificio"
+      ],
+      "vo": "¿Cómo probás que un documento existía en cierta fecha, sin mostrarlo? Hedera lo hace así."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "huella"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Un hash",
+          "cue": "hash"
+        },
+        {
+          "text": "Único por archivo",
+          "cue": "único"
+        }
+      ],
+      "vo": "De cualquier archivo se puede sacar una huella, un hash: un código corto y único."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "sello"
+      ],
+      "nodos": [
+        {
+          "icono": "libro",
+          "label": "Tu archivo",
+          "cue": "archivo"
+        },
+        {
+          "icono": "lupa",
+          "label": "Su huella",
+          "cue": "huella"
+        },
+        {
+          "icono": "reloj",
+          "label": "Sellada con hora",
+          "cue": "hora"
+        }
+      ],
+      "vo": "Tomás tu archivo, sacás su huella y la red la sella con fecha y hora. El archivo nunca sale."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Después",
+        "se prueba"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Misma huella",
+          "cue": "misma huella"
+        }
+      ],
+      "vo": "Después, cualquiera puede comprobar que el archivo da la misma huella sellada ese día."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Para",
+        "qué"
+      ],
+      "items": [
+        {
+          "text": "Cadenas de suministro",
+          "cue": "suministro"
+        },
+        {
+          "text": "Certificados",
+          "cue": "certificados"
+        }
+      ],
+      "vo": "Empresas lo usan para registrar cadenas de suministro y certificados."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Sello no es verdad",
+      "items": [
+        {
+          "text": "Prueba cuándo",
+          "cue": "cuándo"
+        },
+        {
+          "text": "No si es cierto",
+          "cue": "cierto"
+        }
+      ],
+      "consejo": "Basura sellada sigue siendo basura.",
+      "vo": "Un sello prueba cuándo se registró algo, no si es cierto. Un dato falso sellado sigue siendo falso."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Una huella",
+          "cue": "huella"
+        },
+        {
+          "text": "Fecha y hora",
+          "cue": "fecha"
+        },
+        {
+          "text": "No prueba que sea cierto",
+          "cue": "cierto"
+        }
+      ],
+      "vo": "Una huella, con fecha y hora, que no prueba que el dato sea cierto. El video completo de Hedera está en el canal.",
+      "proximo": "Hedera: una red gobernada por empresas (video completo)"
+    }
+  ]
+}

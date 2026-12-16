@@ -1,0 +1,36 @@
+TÍTULO
+Zcash: los errores que arruinan tu privacidad | Cripto desde cero
+
+DESCRIPCIÓN
+CÓMO SE PIERDE LA PRIVACIDAD
+
+La privacidad de Zcash es fuerte, pero se pierde fácil: mismo monto, mismo momento, mismas direcciones.
+
+EN ESTE VIDEO
+1. El mismo monto
+2. El mismo momento
+3. Qué hacer
+
+LA IDEA CLAVE
+La técnica protege; los hábitos te delatan.
+
+GLOSARIO
+- Pozo blindado: el conjunto de monedas privadas.
+- Correlación: unir dos datos que parecen separados.
+
+OJO CON
+La privacidad también depende de cuánta gente usa el pozo.
+
+SERIE LAS GRANDES REDES · Video completo: Zcash: privacidad con pruebas matemáticas (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Zcash #Privacidad #ZEC #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+privacidad zcash, zcash, pozo blindado, rastreo, errores privacidad, criptomonedas en español, cripto desde cero, las grandes redes

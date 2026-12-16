@@ -1,0 +1,36 @@
+TÍTULO
+Por qué Uniswap armó su propia red | Cripto desde cero
+
+DESCRIPCIÓN
+UNA APLICACIÓN CON RED PROPIA
+
+Uniswap generaba muchísima actividad en redes ajenas. Las comisiones se las quedaban otros.
+
+EN ESTE VIDEO
+1. Qué se iba a otros
+2. Qué gana con su red
+3. Una tendencia
+
+LA IDEA CLAVE
+Como un local que trae toda la gente al shopping, pero el alquiler lo cobra otro.
+
+GLOSARIO
+- Secuenciador: quien ordena las operaciones.
+- Superchain: redes que comparten el código de Optimism.
+
+OJO CON
+Una red de una aplicación depende mucho de esa aplicación.
+
+SERIE LAS GRANDES REDES · Video completo: Unichain: la red de un exchange descentralizado (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Unichain #Uniswap #CapasDos #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+unichain, por qué unichain, uniswap red propia, appchain, capa 2, superchain, criptomonedas en español, cripto desde cero, las grandes redes

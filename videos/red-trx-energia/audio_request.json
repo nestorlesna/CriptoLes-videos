@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En Tron no pagás gas como en Etérium. Congelás te erre equis y recibís energía para usar la red."
+    },
+    {
+      "id": "02",
+      "text": "Tron te da dos recursos: energía para contratos y ancho de banda para transferencias."
+    },
+    {
+      "id": "03",
+      "text": "Es como un abono que se recarga: cada día volvés a tener energía. Si usás más de la que tenés, pagás aparte."
+    },
+    {
+      "id": "04",
+      "text": "Se congela te erre equis y se recibe energía para usar la red. Si falta, se quema te erre equis de tu saldo."
+    },
+    {
+      "id": "05",
+      "text": "En Etérium pagás por operación, con precio variable. En Tron congelás y usás, con una cuota gratis diaria."
+    },
+    {
+      "id": "06",
+      "text": "No es gratis: inmovilizás monedas y tardás catorce días en recuperarlas. Barato no es lo mismo que gratis."
+    },
+    {
+      "id": "07",
+      "text": "Tron cobra con energía, no con gas. Mirá el video completo en el canal."
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "slug": "red-algo-firmas-cuanticas",
+  "titulo": "Firmas pensadas para las computadoras cuánticas",
+  "nivel": "Redes",
+  "descripcion": "Algorand publica resúmenes de su estado firmados con un tipo de firma resistente a futuras computadoras cuánticas. Qué significa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Algorand.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Algorand y las firmas poscuánticas | Cripto desde cero",
+    "descripcion": "FIRMAS PENSADAS PARA LAS COMPUTADORAS CUÁNTICAS\n\nAlgorand firma resúmenes de su estado con firmas poscuánticas, pensadas para resistir a computadoras cuánticas futuras.\n\nEN ESTE VIDEO\n1. El riesgo cuántico\n2. Las pruebas de estado\n3. Qué cubre y qué no\n\nLA IDEA CLAVE\nUna parte de la red ya usa firmas del futuro.\n\nGLOSARIO\n- Computadora cuántica: máquina que podría romper muchas firmas actuales.\n- Firma poscuántica: firma pensada para resistirlas.\n\nOJO CON\nLas cuentas comunes todavía usan firmas clásicas: «poscuántico» no aplica a toda la red.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Algorand #Cuantica #Criptografia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "algorand",
+      "firmas poscuánticas",
+      "computación cuántica",
+      "falcon",
+      "state proofs",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Firmas",
+        "del futuro"
+      ],
+      "sub": "Algorand y lo cuántico",
+      "icono": "candado",
+      "orbita": [
+        "computadora",
+        "llave",
+        "reloj",
+        "alerta"
+      ],
+      "vo": "Las computadoras cuánticas podrían romper las firmas de muchas redes. Algorand ya se preparó en parte."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "riesgo"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Computadoras cuánticas",
+          "cue": "cuántica"
+        },
+        {
+          "text": "Firmas rotas",
+          "cue": "romper"
+        }
+      ],
+      "vo": "Una computadora cuántica potente podría romper las firmas que usan hoy casi todas las redes."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Pruebas de",
+        "estado"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Resumen firmado",
+          "cue": "resumen"
+        }
+      ],
+      "vo": "Algorand publica cada cierto tiempo un resumen firmado de su estado."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Firmas",
+        "poscuánticas"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Pensadas para resistir",
+          "cue": "resistir"
+        }
+      ],
+      "vo": "Esas firmas son poscuánticas: pensadas para resistir a esas computadoras."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Para",
+        "qué"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Otras redes la leen",
+          "cue": "otras redes"
+        }
+      ],
+      "vo": "Sirven para que otras redes lean lo que pasó en Algorand, sin intermediarios."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Solo una parte",
+      "items": [
+        {
+          "text": "Las cuentas usan firmas clásicas",
+          "cue": "clásicas"
+        }
+      ],
+      "consejo": "No toda la red es poscuántica.",
+      "vo": "Pero ojo: las cuentas comunes todavía usan firmas clásicas. No toda la red es poscuántica."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Riesgo cuántico",
+          "cue": "cuántico"
+        },
+        {
+          "text": "Resúmenes con firmas nuevas",
+          "cue": "firmas"
+        },
+        {
+          "text": "Solo una parte",
+          "cue": "parte"
+        }
+      ],
+      "vo": "Riesgo cuántico, resúmenes con firmas nuevas, pero solo en una parte. El video completo de Algorand está en el canal.",
+      "proximo": "Algorand: la red del sorteo (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "slug": "red-etc-el-hackeo",
+  "titulo": "El hackeo que partió Ethereum",
+  "nivel": "Redes",
+  "descripcion": "En 2016, un error en un contrato llamado The DAO permitió sacar unos 3,6 millones de ether. La respuesta partió Ethereum en dos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum Classic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "The DAO: el hackeo que partió Ethereum en 2016 | Cripto desde cero",
+    "descripcion": "EL HACKEO QUE PARTIÓ ETHEREUM\n\nThe DAO era un fondo manejado por un contrato. En junio de 2016, un error permitió vaciarlo.\n\nEN ESTE VIDEO\n1. Qué era The DAO\n2. El error\n3. La respuesta\n\nLA IDEA CLAVE\nUn error de código terminó en dos redes distintas.\n\nGLOSARIO\n- DAO: organización manejada por contratos y votos.\n- Reentrada: volver a llamar a un contrato antes de que termine.\n\nOJO CON\nUn contrato puede tener errores aunque lo hayan revisado. Nunca pongas lo que no podés perder.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#EthereumClassic #TheDAO #Ethereum #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "the dao",
+      "hackeo the dao",
+      "ethereum classic",
+      "ethereum 2016",
+      "reentrada",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "El",
+        "hackeo"
+      ],
+      "sub": "The DAO, 2016",
+      "icono": "alerta",
+      "orbita": [
+        "computadora",
+        "moneda",
+        "cadena",
+        "candado"
+      ],
+      "vo": "En 2016, un error en un contrato partió Ethereum en dos redes. Esto fue lo que pasó."
+    },
+    {
+      "kind": "concepto",
+      "badge": "ABRIL 2016",
+      "head": [
+        "The",
+        "DAO"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Un fondo en un contrato",
+          "cue": "fondo"
+        },
+        {
+          "text": "Cerca del 14 %",
+          "cue": "14 %"
+        }
+      ],
+      "vo": "The DAO era un fondo manejado por un contrato. Juntó cerca del 14 % de todos los ethers."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "error"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Pide retirar",
+          "cue": "pide"
+        },
+        {
+          "icono": "computadora",
+          "label": "Le pagan sin anotar",
+          "cue": "sin anotar"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Pide otra vez",
+          "cue": "otra vez"
+        }
+      ],
+      "vo": "El error: alguien pide retirar, el contrato le paga sin anotar y él pide otra vez, una y otra vez."
+    },
+    {
+      "kind": "concepto",
+      "badge": "17 JUN 2016",
+      "head": [
+        "El",
+        "ataque"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "3,6 millones de ether",
+          "cue": "3,6 millones"
+        }
+      ],
+      "vo": "El 17 de junio de 2016, un atacante sacó así unos 3,6 millones de ether."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "respuesta"
+      ],
+      "icono": "cadena",
+      "etiquetas": [
+        {
+          "text": "Cambiar la historia",
+          "cue": "cambiar"
+        },
+        {
+          "text": "O no",
+          "cue": "o no"
+        }
+      ],
+      "vo": "La comunidad debía elegir: cambiar la historia para devolver la plata, o no tocarla."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Contratos con errores",
+      "items": [
+        {
+          "text": "Aunque estén revisados",
+          "cue": "revisados"
+        }
+      ],
+      "consejo": "No pongas lo que no podés perder.",
+      "vo": "La lección: los contratos pueden tener errores, aunque estén revisados. No pongas lo que no podés perder."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un fondo en un contrato",
+          "cue": "fondo"
+        },
+        {
+          "text": "Un error",
+          "cue": "error"
+        },
+        {
+          "text": "Dos redes",
+          "cue": "dos redes"
+        }
+      ],
+      "vo": "Un fondo en un contrato, un error y, al final, dos redes. El video completo de Ethereum Classic está en el canal.",
+      "proximo": "Ethereum Classic: el Ethereum que no quiso volver atrás (video completo)"
+    }
+  ]
+}

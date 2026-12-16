@@ -1,0 +1,36 @@
+TÍTULO
+Linea: la red de los creadores de MetaMask | Cripto desde cero
+
+DESCRIPCIÓN
+BILLETERA, ACCESO Y RED
+
+La empresa del zorro naranja también tiene una red propia. Se llama Linea.
+
+EN ESTE VIDEO
+1. Quién es Consensys
+2. Qué es Linea
+3. Por qué importa
+
+LA IDEA CLAVE
+Tener la puerta, el pasillo y la habitación da mucho poder.
+
+GLOSARIO
+- Capa 2: red que procesa afuera de Ethereum y le entrega resultados.
+- Billetera: aplicación que guarda tus claves.
+
+OJO CON
+Que una red aparezca recomendada en tu billetera no la hace mejor ni más segura.
+
+SERIE LAS GRANDES REDES · Video completo: Linea: la capa 2 de los creadores de MetaMask (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Linea #MetaMask #Consensys #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+linea, metamask, consensys, linea red, capa 2, ethereum, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,158 @@
+{
+  "slug": "red-etc-codigo-es-ley",
+  "titulo": "¿El código es ley?",
+  "nivel": "Redes",
+  "descripcion": "Después del hackeo de The DAO, Ethereum cambió su historia para devolver la plata. Ethereum Classic se negó: el código es ley. Las dos posturas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum Classic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿El código es ley? El debate que partió Ethereum | Cripto desde cero",
+    "descripcion": "¿EL CÓDIGO ES LEY?\n\nSi un contrato hace algo injusto pero está escrito así, ¿hay que respetarlo? Esa pregunta partió Ethereum en 2016.\n\nEN ESTE VIDEO\n1. La postura de Ethereum\n2. La de Ethereum Classic\n3. Qué está en juego\n\nLA IDEA CLAVE\nSi la historia se cambia una vez, ¿se puede cambiar siempre?\n\nGLOSARIO\n- Inmutabilidad: que la historia de la cadena no se cambia.\n- Bifurcación dura: cambio de reglas que parte la red.\n\nOJO CON\nEn la mayoría de las redes, si te roban, nadie va a cambiar la historia para devolverte la plata.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#EthereumClassic #CodigoEsLey #Ethereum #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "código es ley",
+      "code is law",
+      "ethereum classic",
+      "the dao",
+      "inmutabilidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Código",
+        "es ley?"
+      ],
+      "sub": "El debate de 2016",
+      "icono": "balanza",
+      "orbita": [
+        "computadora",
+        "candado",
+        "grupo",
+        "pregunta"
+      ],
+      "vo": "Si un contrato hace algo injusto, pero está escrito así, ¿hay que respetarlo? Así se partió Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Devolver",
+        "la plata"
+      ],
+      "icono": "apreton",
+      "etiquetas": [
+        {
+          "text": "Fue un robo",
+          "cue": "robo"
+        },
+        {
+          "text": "La red empezaba",
+          "cue": "empezaba"
+        }
+      ],
+      "vo": "Unos decían: fue un robo, y la red recién empezaba. Hay que devolver la plata."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "No tocar",
+        "la historia"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "El código es ley",
+          "cue": "el código es ley"
+        }
+      ],
+      "vo": "Otros decían: el código es ley. El contrato hizo lo que estaba escrito, aunque fuera un error."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "miedo"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Si se cambia una vez…",
+          "cue": "una vez"
+        }
+      ],
+      "vo": "El miedo: si la historia se cambia una vez, se puede cambiar siempre, por presión de quien sea."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Lo que",
+        "eligieron"
+      ],
+      "a": {
+        "titulo": "Ethereum",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Cambió la historia",
+            "cue": "cambió"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Ethereum Classic",
+        "icono": "candado",
+        "items": [
+          {
+            "text": "La mantuvo",
+            "cue": "mantuvo"
+          }
+        ]
+      },
+      "vo": "Ethereum cambió la historia y devolvió los fondos. Ethereum Classic la mantuvo tal cual."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No cuentes con eso",
+      "items": [
+        {
+          "text": "Casi nunca se vuelve atrás",
+          "cue": "casi nunca"
+        }
+      ],
+      "consejo": "Si te roban, la red no te devuelve.",
+      "vo": "Pero no cuentes con eso: casi nunca se vuelve atrás. Si te roban, en general la red no te devuelve nada."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Devolver o no",
+          "cue": "devolver"
+        },
+        {
+          "text": "El código es ley",
+          "cue": "ley"
+        },
+        {
+          "text": "Dos caminos",
+          "cue": "caminos"
+        }
+      ],
+      "vo": "Devolver o no, el código es ley, y dos caminos desde 2016. El video completo de Ethereum Classic está en el canal.",
+      "proximo": "Ethereum Classic: el Ethereum que no quiso volver atrás (video completo)"
+    }
+  ]
+}

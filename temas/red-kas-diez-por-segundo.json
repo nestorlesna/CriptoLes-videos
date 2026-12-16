@@ -1,0 +1,155 @@
+{
+  "slug": "red-kas-diez-por-segundo",
+  "titulo": "Diez bloques por segundo, con minería",
+  "nivel": "Redes",
+  "descripcion": "En mayo de 2025, Kaspa pasó de 1 a 10 bloques por segundo con la actualización Crescendo. Qué cambió y qué no.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Kaspa.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Kaspa Crescendo: diez bloques por segundo con minería | Cripto desde cero",
+    "descripcion": "DIEZ BLOQUES POR SEGUNDO\n\nCon Crescendo, en mayo de 2025, Kaspa multiplicó por diez sus bloques, sin dejar la minería.\n\nEN ESTE VIDEO\n1. Qué fue Crescendo\n2. Por qué se puede\n3. Lo que no cambia\n\nLA IDEA CLAVE\nRapidez sin dejar la minería.\n\nGLOSARIO\n- Crescendo: la actualización de Kaspa de mayo de 2025.\n- Rust: lenguaje de programación rápido y seguro.\n\nOJO CON\nQue algo aparezca confirmado en segundos no lo hace imposible de revertir en un ataque.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Kaspa #Crescendo #KAS #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "kaspa crescendo",
+      "kaspa 10 bps",
+      "kaspa",
+      "kas",
+      "minería",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "10 por",
+        "segundo"
+      ],
+      "sub": "Kaspa Crescendo",
+      "icono": "cohete",
+      "orbita": [
+        "bloques",
+        "reloj",
+        "computadora",
+        "bitcoin"
+      ],
+      "vo": "Una red minada que hace diez bloques por segundo. Bitcoin hace uno cada diez minutos. ¿Cómo?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "MAYO 2025",
+      "head": [
+        "Cres",
+        "cendo"
+      ],
+      "icono": "cohete",
+      "etiquetas": [
+        {
+          "text": "De 1 a 10",
+          "cue": "de 1 a 10"
+        }
+      ],
+      "vo": "En mayo de 2025, la actualización Crescendo llevó a Kaspa de 1 a 10 bloques por segundo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Software",
+        "nuevo"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Reescrito en Rust",
+          "cue": "Rust"
+        }
+      ],
+      "vo": "Para eso, el software se reescribió en Rust, un lenguaje más rápido y seguro."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por qué",
+        "se puede"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "No descarta bloques",
+          "cue": "no descarta"
+        }
+      ],
+      "vo": "Se puede porque Kaspa no descarta bloques: los choques no se pierden, se ordenan."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Cada",
+        "cuánto"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "1 cada 10 minutos",
+            "cue": "10 minutos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Kaspa",
+        "icono": "bloques",
+        "items": [
+          {
+            "text": "10 por segundo",
+            "cue": "por segundo"
+          }
+        ]
+      },
+      "vo": "Bitcoin: uno cada 10 minutos. Kaspa: 10 por segundo, con la misma idea de minería."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que no cambia",
+      "items": [
+        {
+          "text": "Ataque del 51 %",
+          "cue": "51 %"
+        }
+      ],
+      "consejo": "La potencia manda.",
+      "vo": "Lo que no cambia: un ataque del 51 % sigue siendo posible. La potencia honesta manda."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Crescendo, 2025",
+          "cue": "2025"
+        },
+        {
+          "text": "10 por segundo",
+          "cue": "10"
+        },
+        {
+          "text": "La potencia manda",
+          "cue": "potencia"
+        }
+      ],
+      "vo": "Crescendo en 2025, 10 bloques por segundo, y la potencia sigue mandando. El video completo de Kaspa está en el canal.",
+      "proximo": "Kaspa: muchos bloques a la vez (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "red-bera-que-es-liquidez",
+  "titulo": "Qué es la liquidez, con una feria",
+  "nivel": "Redes",
+  "descripcion": "La liquidez es el dinero disponible para comprar y vender. Sin ella, cualquier compra mueve mucho el precio. Explicado con una feria.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Berachain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Qué es la liquidez en cripto | Cripto desde cero",
+    "descripcion": "LIQUIDEZ\n\nUna feria con dos puestos o una feria llena: ahí está la diferencia.\n\nEN ESTE VIDEO\n1. Qué es la liquidez\n2. Por qué importa\n3. Qué es la liquidez mercenaria\n\nLA IDEA CLAVE\nCon poca liquidez, una compra grande mueve mucho el precio.\n\nGLOSARIO\n- Liquidez: dinero disponible para comprar y vender.\n- Liquidez mercenaria: dinero que se va apenas aparece un premio mejor.\n\nOJO CON\nEn monedas con poca liquidez, podés comprar fácil y no poder vender.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Liquidez #Berachain #DeFi #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "liquidez",
+      "qué es liquidez",
+      "liquidez cripto",
+      "berachain",
+      "defi",
+      "intercambios",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Qué es la",
+        "liquidez"
+      ],
+      "sub": "Con una feria",
+      "icono": "carrito",
+      "orbita": [
+        "intercambio",
+        "moneda",
+        "grupo",
+        "grafico"
+      ],
+      "vo": "Todo el mundo cripto habla de liquidez. ¿Qué es? Se entiende fácil con una feria."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Dos puestos",
+        "o muchos"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "carrito",
+        "label": "Dos puestos",
+        "cue": "dos puestos"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "grupo",
+        "label": "Feria llena",
+        "cue": "llena"
+      },
+      "vo": "En una feria con dos puestos, si alguien compra mucho, los precios saltan. En una feria llena, casi no se mueven."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Liquidez"
+      ],
+      "terminos": [
+        {
+          "termino": "Liquidez",
+          "definicion": "Dinero disponible para **comprar y vender**.",
+          "icono": "intercambio"
+        }
+      ],
+      "vo": "Eso es la liquidez: cuánto dinero y cuántas monedas hay disponibles para comprar y vender."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por qué",
+        "importa"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Precios estables"
+        }
+      ],
+      "vo": "Importa porque, con mucha liquidez, podés comprar o vender sin mover el precio en tu contra."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Liquidez",
+        "mercenaria"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Se va con el premio",
+          "cue": "premio"
+        }
+      ],
+      "vo": "Hay liquidez mercenaria: dinero que llega por un premio y se va apenas aparece uno mejor."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Poca liquidez",
+      "items": [
+        {
+          "text": "Comprás fácil",
+          "cue": "fácil"
+        },
+        {
+          "text": "Vender cuesta",
+          "cue": "Vender"
+        }
+      ],
+      "consejo": {
+        "text": "Mirá la liquidez antes.",
+        "cue": "antes"
+      },
+      "vo": "En monedas con poca liquidez, comprás fácil, pero vender puede costarte mucho. Mirala antes de entrar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Dinero disponible",
+          "cue": "disponible"
+        },
+        {
+          "text": "Precios estables",
+          "cue": "estables"
+        },
+        {
+          "text": "Ojo con la poca",
+          "cue": "poca"
+        }
+      ],
+      "vo": "Dinero disponible, precios más estables y cuidado con la poca liquidez. El video completo de Berachain está en el canal.",
+      "proximo": "Berachain: liquidez como garantía (video completo)"
+    }
+  ]
+}

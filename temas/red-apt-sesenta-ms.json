@@ -1,0 +1,145 @@
+{
+  "slug": "red-apt-sesenta-ms",
+  "titulo": "Un bloque cada 60 milisegundos",
+  "nivel": "Redes",
+  "descripcion": "Aptos bajó su tiempo de bloque de 100 a 60 milisegundos en 2025. Qué es el tiempo de bloque y qué es la finalidad.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Aptos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Aptos: un bloque cada 60 milisegundos | Cripto desde cero",
+    "descripcion": "60 MILISEGUNDOS\n\nEthereum produce un bloque cada 12 segundos. Aptos, cada 60 milisegundos.\n\nEN ESTE VIDEO\n1. Qué es el tiempo de bloque\n2. Qué es la finalidad\n3. Por qué no son lo mismo\n\nLA IDEA CLAVE\nRápido producir no es lo mismo que rápido confirmar.\n\nGLOSARIO\n- Tiempo de bloque: cada cuánto se produce un bloque.\n- Finalidad: cuándo una operación ya no se deshace.\n\nOJO CON\nRápida no es infalible: Aptos también tuvo frenadas.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Aptos #Velocidad #APT #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "aptos",
+      "tiempo de bloque",
+      "finalidad",
+      "raptr",
+      "velocidad blockchain",
+      "apt",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "60",
+        "milisegundos"
+      ],
+      "sub": "La velocidad de Aptos",
+      "icono": "reloj",
+      "orbita": [
+        "bloque",
+        "cohete",
+        "check",
+        "red"
+      ],
+      "vo": "Ethereum produce un bloque cada 12 segundos. Aptos, uno cada 60 milisegundos. ¿Qué significa?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Tiempo de",
+        "bloque"
+      ],
+      "terminos": [
+        {
+          "termino": "Tiempo de bloque",
+          "definicion": "Cada cuánto **sale un bloque** nuevo.",
+          "icono": "reloj"
+        }
+      ],
+      "vo": "El tiempo de bloque es cada cuánto se produce un bloque nuevo. En Aptos, 60 milisegundos desde fines de 2025."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Finalidad"
+      ],
+      "terminos": [
+        {
+          "termino": "Finalidad",
+          "definicion": "Cuando una operación **ya no se deshace**.",
+          "icono": "check"
+        }
+      ],
+      "vo": "La finalidad es otra cosa: el momento en que una operación ya no se puede deshacer."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "No son",
+        "lo mismo"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Producir no es confirmar",
+          "cue": "Producir"
+        }
+      ],
+      "vo": "No son lo mismo: una red puede producir bloques muy seguido y tardar más en darlos por finales."
+    },
+    {
+      "kind": "concepto",
+      "badge": "MENOS DE 1 SEGUNDO",
+      "head": [
+        "En",
+        "Aptos"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Las dos rápidas",
+          "cue": "rápidas"
+        }
+      ],
+      "vo": "En Aptos, las dos son rápidas: la finalidad llega en menos de un segundo. Un pago se siente instantáneo."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Rápida no es infalible",
+      "items": [
+        {
+          "text": "Tuvo frenadas",
+          "cue": "frenadas"
+        }
+      ],
+      "consejo": {
+        "text": "Tené un plan B.",
+        "cue": "plan"
+      },
+      "vo": "Pero rápida no es infalible: Aptos tuvo frenadas de horas. Si dependés de un momento exacto, tené un plan B."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "60 milisegundos",
+          "cue": "60"
+        },
+        {
+          "text": "Finalidad en menos de 1 s",
+          "cue": "Finalidad"
+        },
+        {
+          "text": "No es infalible",
+          "cue": "infalible"
+        }
+      ],
+      "vo": "Bloques cada 60 milisegundos, finalidad en menos de un segundo y nada infalible. El video completo de Aptos está en el canal.",
+      "proximo": "Aptos: la otra hija de Diem (video completo)"
+    }
+  ]
+}

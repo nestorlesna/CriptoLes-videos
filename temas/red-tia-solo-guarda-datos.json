@@ -1,0 +1,169 @@
+{
+  "slug": "red-tia-solo-guarda-datos",
+  "titulo": "Una blockchain que no ejecuta nada",
+  "nivel": "Redes",
+  "descripcion": "Celestia no tiene contratos ni aplicaciones: solo ordena y guarda datos para otras redes. Por qué alguien querría eso.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Celestia.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Celestia: una blockchain que no ejecuta nada | Cripto desde cero",
+    "descripcion": "UNA BLOCKCHAIN QUE NO EJECUTA NADA\n\nCelestia no tiene contratos ni aplicaciones propias: solo ordena y guarda datos que publican otras redes.\n\nEN ESTE VIDEO\n1. Qué hace y qué no\n2. Para quién trabaja\n3. Qué riesgo cambia\n\nLA IDEA CLAVE\nHacer una sola cosa, pero para muchas redes.\n\nGLOSARIO\n- Rollup: red que ejecuta aparte y publica sus datos en otra.\n- Datos: el registro de lo que pasó en una red.\n\nOJO CON\nQue los datos estén en Celestia no hace seguro al rollup: cada uno tiene sus propios riesgos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Celestia #TIA #Modular #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "celestia",
+      "tia",
+      "blockchain modular",
+      "rollups",
+      "datos",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "No ejecuta",
+        "nada"
+      ],
+      "sub": "El caso Celestia",
+      "icono": "libro",
+      "orbita": [
+        "bloques",
+        "lupa",
+        "red",
+        "candado"
+      ],
+      "vo": "Hay una blockchain que no tiene contratos ni aplicaciones. Solo guarda datos. ¿Para qué sirve? Te cuento."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una sola",
+        "tarea"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "Ordenar datos",
+          "cue": "ordena"
+        },
+        {
+          "text": "Publicarlos",
+          "cue": "publica"
+        }
+      ],
+      "vo": "Celestia ordena y publica los datos que le mandan otras redes. No los lee ni los ejecuta."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Un archivo",
+        "público"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "Archivo público",
+        "cue": "archivo público"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "lupa",
+        "label": "Carpetas a la vista",
+        "cue": "a la vista"
+      },
+      "nota": {
+        "text": "No lee las carpetas.",
+        "cue": "no las lee"
+      },
+      "vo": "Es como un archivo público: guarda carpetas a la vista de todos, en orden, pero no las lee."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Quién",
+        "la usa?"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Rollups",
+          "cue": "rollups"
+        },
+        {
+          "text": "Datos más baratos",
+          "cue": "más baratos"
+        }
+      ],
+      "vo": "La usan sobre todo rollups: redes que ejecutan aparte y buscan publicar sus datos más baratos."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Por qué",
+        "separar"
+      ],
+      "items": [
+        {
+          "text": "Cada pieza hace menos",
+          "cue": "hace menos"
+        },
+        {
+          "text": "Bloques más grandes",
+          "cue": "más grandes"
+        },
+        {
+          "text": "Más redes la comparten",
+          "cue": "comparten"
+        }
+      ],
+      "vo": "Separar sirve: cada pieza hace menos, los bloques pueden ser más grandes y muchas redes la comparten."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que cambia",
+      "items": [
+        {
+          "text": "Otra seguridad",
+          "cue": "es otra"
+        },
+        {
+          "text": "Más piezas que pueden fallar",
+          "cue": "más piezas"
+        }
+      ],
+      "consejo": "Mirá dónde publica tu red.",
+      "vo": "Pero cambia la seguridad: es otra, no la de Ethereum, y hay más piezas que pueden fallar. Mirá dónde publica tu red."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "No ejecuta nada",
+          "cue": "no ejecuta"
+        },
+        {
+          "text": "Ordena y publica datos",
+          "cue": "publica"
+        },
+        {
+          "text": "Otra seguridad",
+          "cue": "seguridad"
+        }
+      ],
+      "vo": "No ejecuta nada: ordena y publica datos, con su propia seguridad. El video completo de Celestia está en el canal.",
+      "proximo": "Celestia: una red que solo guarda datos (video completo)"
+    }
+  ]
+}

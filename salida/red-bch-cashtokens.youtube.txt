@@ -1,0 +1,36 @@
+TÍTULO
+CashTokens: tokens en Bitcoin Cash sin contratos como Ethereum | Cripto desde cero
+
+DESCRIPCIÓN
+TOKENS SIN CONTRATOS COMO ETHEREUM
+
+Desde mayo de 2023, Bitcoin Cash permite crear tokens que viven en su propia cadena: los CashTokens.
+
+EN ESTE VIDEO
+1. Qué es un token
+2. Cómo funcionan acá
+3. Para qué sirven
+
+LA IDEA CLAVE
+Tokens que viajan pegados a las monedas, como en Bitcoin.
+
+GLOSARIO
+- Token: una moneda o ficha creada dentro de otra red.
+- CashTokens: los tokens de Bitcoin Cash.
+
+OJO CON
+Que crear un token sea fácil significa que hay muchos sin valor ni respaldo.
+
+SERIE LAS GRANDES REDES · Video completo: Bitcoin Cash: la pelea por el tamaño del bloque (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#BitcoinCash #CashTokens #Tokens #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+cashtokens, bitcoin cash, tokens, bch, utxo, criptomonedas en español, cripto desde cero, las grandes redes

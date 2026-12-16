@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.716,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "alguien tuvo que recibir el primer envío de Bitcoin. Pasó en enero de 2009, casi sin testigos."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.033,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El 9 de enero se publicó el programa, cualquiera podía instalarlo, pero casi nadie le prestó atención."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.092,
+    "score": 0.903,
+    "faltan": [],
+    "oido": "Uno sí, Alfini, un criptógrafo con experiencia. Lo instaló, escribió a Satoshi y reportó errores."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.007,
+    "score": 0.944,
+    "faltan": [],
+    "oido": "El 12 de enero, Satoshi le mandó 10 bitcoins a Fini. Fue la primera transacción de la historia."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.53,
+    "score": 0.929,
+    "faltan": [],
+    "oido": "Durante meses todo funcionaba con unas pocas computadoras y aficionados que probaban la idea."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.875,
+    "score": 0.909,
+    "faltan": [],
+    "oido": "Cuidado, muchas estafas prometen ser el próximo bitcoin y te meten a puro para que no pienses."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.808,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Así empezó, entre muy pocos. La historia completa está en el video largo de Bitcoin, en el canal."
+  }
+]

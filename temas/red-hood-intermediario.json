@@ -1,0 +1,162 @@
+{
+  "slug": "red-hood-intermediario",
+  "titulo": "El día que no pudieron comprar",
+  "nivel": "Redes",
+  "descripcion": "En enero de 2021, una app de inversión limitó las compras de acciones de moda. Qué enseña sobre cualquier intermediario, también en cripto.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Robinhood Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El día que no pudieron comprar: la lección de 2021 | Cripto desde cero",
+    "descripcion": "UN INTERMEDIARIO FRENA\n\nEn enero de 2021, miles de personas no pudieron comprar las acciones que querían. La app las había limitado.\n\nEN ESTE VIDEO\n1. Qué pasó en 2021\n2. Por qué un intermediario frena\n3. Qué vale para cripto\n\nLA IDEA CLAVE\nSi alguien está en el medio, ese alguien puede decir que no.\n\nGLOSARIO\n- Intermediario: quien está entre vos y el mercado.\n- Garantía: dinero que se exige para cubrir riesgos.\n\nOJO CON\nEn una red de empresa, la empresa sigue siendo un intermediario.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Intermediarios #Bolsa #RobinhoodChain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "gamestop 2021",
+      "robinhood restricción",
+      "intermediarios",
+      "custodia",
+      "robinhood chain",
+      "bolsa",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "No pudieron",
+        "comprar"
+      ],
+      "sub": "Enero de 2021",
+      "icono": "candado",
+      "orbita": [
+        "celular",
+        "grafico",
+        "alerta",
+        "grupo"
+      ],
+      "vo": "En enero de 2021, miles de personas abrieron su app para comprar unas acciones de moda. Y no pudieron."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La app",
+        "limitó"
+      ],
+      "icono": "celular",
+      "etiquetas": [
+        {
+          "text": "Limitó compras",
+          "cue": "limitó"
+        },
+        {
+          "text": "Por garantías",
+          "cue": "garantías"
+        }
+      ],
+      "vo": "La app limitó las compras. Explicó que la cámara que liquida operaciones le pedía más garantías de golpe."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Intermediario"
+      ],
+      "terminos": [
+        {
+          "termino": "Intermediario",
+          "definicion": "Quien está **entre vos y el mercado**.",
+          "icono": "edificio"
+        }
+      ],
+      "vo": "Un intermediario es quien está entre vos y el mercado. Si está en el medio, puede decir que no."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "La puerta",
+        "del edificio"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Vos",
+        "cue": "Vos"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "candado",
+        "label": "Una puerta con llave ajena",
+        "cue": "llave"
+      },
+      "vo": "Vos querés entrar, pero la puerta tiene una llave que no es tuya. Quien tiene la llave decide."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EN CRIPTO",
+      "head": [
+        "También",
+        "pasa"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Casas de cambio",
+          "cue": "casas"
+        },
+        {
+          "text": "Redes de empresa",
+          "cue": "redes"
+        }
+      ],
+      "vo": "En cripto también pasa: casas de cambio y redes de empresa pueden frenar operaciones en momentos de crisis."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Qué",
+        "mirar"
+      ],
+      "items": [
+        {
+          "text": "Quién está en el medio",
+          "cue": "medio"
+        },
+        {
+          "text": "Qué puede frenar",
+          "cue": "frenar"
+        }
+      ],
+      "vo": "Para vos: mirá siempre quién está en el medio y qué puede frenar. Así sabés qué esperar en una crisis."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "En 2021 limitaron compras",
+          "cue": "limitaron"
+        },
+        {
+          "text": "Un intermediario puede frenar",
+          "cue": "frenar"
+        },
+        {
+          "text": "En cripto también",
+          "cue": "también"
+        }
+      ],
+      "vo": "En 2021 limitaron compras, un intermediario puede frenar, y en cripto también. El video completo está en el canal.",
+      "proximo": "Robinhood Chain: acciones en una blockchain (video completo)"
+    }
+  ]
+}

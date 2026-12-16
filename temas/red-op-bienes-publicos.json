@@ -1,0 +1,168 @@
+{
+  "slug": "red-op-bienes-publicos",
+  "titulo": "Pagar después de que sirvió",
+  "nivel": "Redes",
+  "descripcion": "Optimism reparte fondos a quienes ya hicieron algo útil para todos. Qué es un bien público y por qué pagar después.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Optimism.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Fondos retroactivos: el experimento de Optimism | Cripto desde cero",
+    "descripcion": "PAGAR DESPUÉS\n\nOptimism paga a quienes ya hicieron algo útil para todos, cuando el impacto ya se ve.\n\nEN ESTE VIDEO\n1. Qué es un bien público\n2. Por qué pagar después\n3. Qué salió difícil\n\nLA IDEA CLAVE\nEs más fácil saber qué sirvió que adivinar qué va a servir.\n\nGLOSARIO\n- Bien público: algo que usan todos y nadie paga.\n- Retroactivo: que se paga después.\n\nOJO CON\nMedir el impacto es difícil y los votos pueden favorecer a los más conocidos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Optimism #BienesPublicos #CodigoAbierto #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "optimism",
+      "retropgf",
+      "bienes públicos",
+      "fondos retroactivos",
+      "código abierto",
+      "optimism collective",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Pagar",
+        "después"
+      ],
+      "sub": "El experimento de Optimism",
+      "icono": "regalo",
+      "orbita": [
+        "foco",
+        "grupo",
+        "moneda",
+        "libro"
+      ],
+      "vo": "¿Y si en vez de pagar por adelantado, pagaras a la gente después de que su trabajo sirvió? Optimism lo probó."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Bien",
+        "público"
+      ],
+      "terminos": [
+        {
+          "termino": "Bien público",
+          "definicion": "Algo que usan todos y **nadie paga**.",
+          "icono": "mundo"
+        }
+      ],
+      "vo": "Un bien público es algo que usan todos y nadie paga, como una herramienta de código abierto o una guía gratis."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Nadie",
+        "lo financia"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Todos lo usan",
+          "cue": "todos"
+        },
+        {
+          "text": "Nadie quiere pagarlo",
+          "cue": "nadie quiere"
+        }
+      ],
+      "vo": "El problema: todos lo usan, pero nadie quiere pagarlo. Por eso muchas herramientas útiles se abandonan."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Alguien aporta",
+          "cue": "aporta"
+        },
+        {
+          "icono": "lupa",
+          "label": "Se mide el impacto",
+          "cue": "impacto"
+        },
+        {
+          "icono": "regalo",
+          "label": "Se le paga",
+          "cue": "paga"
+        }
+      ],
+      "vo": "Alguien aporta algo útil, se mide el impacto y, si sirvió, se le paga con fondos del colectivo."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Mirar",
+        "atrás"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "foco",
+        "label": "Adivinar",
+        "cue": "adivinar"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "check",
+        "label": "Comprobar",
+        "cue": "comprobar"
+      },
+      "vo": "Es la diferencia entre adivinar qué va a servir y comprobar qué ya sirvió. Lo segundo es más fácil."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo difícil",
+      "items": [
+        {
+          "text": "Medir el impacto",
+          "cue": "medir"
+        },
+        {
+          "text": "Ganan los más conocidos",
+          "cue": "conocidos"
+        }
+      ],
+      "consejo": {
+        "text": "Una buena idea, todavía en prueba.",
+        "cue": "en prueba"
+      },
+      "vo": "Lo difícil: medir el impacto de verdad y evitar que ganen solo los más conocidos. Es una buena idea, todavía en prueba."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Bienes públicos",
+          "cue": "públicos"
+        },
+        {
+          "text": "Pagar después",
+          "cue": "después"
+        },
+        {
+          "text": "Medir es difícil",
+          "cue": "difícil"
+        }
+      ],
+      "vo": "Bienes públicos, pagados después, aunque medir sea difícil. El video completo de Optimism está en el canal.",
+      "proximo": "Optimism: el código que comparten muchas redes (video completo)"
+    }
+  ]
+}

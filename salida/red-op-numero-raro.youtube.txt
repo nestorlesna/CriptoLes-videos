@@ -1,0 +1,36 @@
+TÍTULO
+Por qué hay 4.294.967.296 OP | Cripto desde cero
+
+DESCRIPCIÓN
+UN NÚMERO DE PROGRAMADOR
+
+El token OP arrancó con un número raro de monedas. Tiene una explicación.
+
+EN ESTE VIDEO
+1. De dónde sale el número
+2. Qué es un bit
+3. Para qué sirve OP
+
+LA IDEA CLAVE
+Dos elevado a treinta y dos es cuántos valores distintos entran en treinta y dos casillas de unos y ceros.
+
+GLOSARIO
+- Bit: la unidad mínima de información: un uno o un cero.
+- Suministro: cantidad de monedas que existen.
+
+OJO CON
+Un número curioso no dice nada sobre el valor de una moneda.
+
+SERIE LAS GRANDES REDES · Video completo: Optimism: el código que comparten muchas redes (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Optimism #OP #Curiosidades #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+op token, suministro op, optimism curiosidades, dos elevado a 32, bits, optimism, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,36 @@
+TÍTULO
+Final en segundos: el consenso de Cosmos y su contracara | Cripto desde cero
+
+DESCRIPCIÓN
+FINAL EN SEGUNDOS, O FRENADA
+
+En las cadenas de Cosmos, un bloque queda final cuando lo firman dos tercios de los validadores. Eso tiene una contracara.
+
+EN ESTE VIDEO
+1. Qué es la finalidad
+2. Dos tercios que firman
+3. Por qué puede frenarse
+
+LA IDEA CLAVE
+Una red prefiere no equivocarse; otra prefiere no detenerse.
+
+GLOSARIO
+- Finalidad: momento en que una operación ya no se puede deshacer.
+- CometBFT: el consenso de Cosmos, antes llamado Tendermint.
+
+OJO CON
+Una red frenada no pierde tus fondos, pero no podés moverlos hasta que vuelva.
+
+SERIE LAS GRANDES REDES · Video completo: Cosmos: el internet de las blockchains (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Cosmos #Consenso #CometBFT #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+cosmos, tendermint, cometbft, finalidad, consenso, criptomonedas en español, cripto desde cero, las grandes redes

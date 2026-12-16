@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.101,
+    "score": 0.947,
+    "faltan": [],
+    "oido": "Tom lleva la cripto dentro de Telegram, billetera, mini apps y pagos sin salir del chat. Te explico cómo."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.508,
+    "score": 0.919,
+    "faltan": [],
+    "oido": "Una MiniApp es una aplicación que vive dentro de Telegram. No se instala, se abre como una conversación."
+  },
+  {
+    "id": "03",
+    "duration_s": 9.397,
+    "score": 0.933,
+    "faltan": [],
+    "oido": "Abrís la Mini App Store. Se conecta a tu billetera con Tone Connect. Vos firmas. Y el pago se liquida en la red."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.003,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como una tienda dentro de tu app de mensajes. Todo pasa en la misma ventana, no cambias de aplicación."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.257,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Tres ventajas, no instalar nada, billetera integrada y firma simple, todo en una interfaz que ya conoces."
+  },
+  {
+    "id": "06",
+    "duration_s": 8.485,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Telegram puede cambiar las reglas y tu acceso pasa por tu cuenta. Simple no es lo mismo que neutral."
+  },
+  {
+    "id": "07",
+    "duration_s": 7.21,
+    "score": 0.923,
+    "faltan": [],
+    "oido": "Mini apps dentro del chat, billetera con TonConnect y pagos sin salir. Mira el video completo en el canal."
+  }
+]

@@ -1,0 +1,757 @@
+{
+  "slug": "megaeth",
+  "titulo": "MegaETH: la apuesta por el tiempo real",
+  "red": "MegaETH",
+  "color": "#E8E3D5",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Stellar: pagos baratos entre países",
+  "miniatura": {
+    "ticker": "MEGA",
+    "titulo": [
+      "MegaETH",
+      "**la apuesta por**",
+      "**el tiempo real**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "MegaETH explicada: la apuesta por el tiempo real | Cripto desde cero",
+    "descripcion": "MegaETH — Una capa 2 de Ethereum que confirma en milisegundos. Para lograrlo, pone a una sola computadora muy potente a ordenar todo y deja a las demás revisar. Qué gana y qué resigna.\n\nVigésima tercera entrega de la serie sobre las grandes redes. Con ejemplos claros: qué significa «tiempo real» en una blockchain, cómo se reparten el trabajo los nodos especializados, por qué los datos no van a Ethereum, cómo está armado el token MEGA y qué es USDm.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Latencia: tiempo entre que pedís algo y ves el resultado.\n• Nodo especializado: computadora con una sola tarea dentro de la red.\n• Disponibilidad de datos: garantía de que los datos de la red se pueden descargar.\n• KPI: meta medible de uso.\n\nOJO CON\nVelocidad y descentralización tiran para lados opuestos. Una red muy rápida con un solo ordenador depende mucho de quien lo opera. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#MegaETH #MEGA #CapasDos #Ethereum #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "megaeth",
+      "megaeth explicado",
+      "qué es megaeth",
+      "mega token",
+      "usdm",
+      "blockchain tiempo real",
+      "capa 2 ethereum",
+      "eigenda",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 23",
+        "titulo": [
+          "MegaETH",
+          "**la apuesta por**",
+          "**el tiempo real**"
+        ],
+        "sub": "Bloques en milisegundos",
+        "ticker": "MEGA",
+        "vo": "Ethereum produce un bloque cada doce segundos. Las capas 2 que vimos, entre uno y dos segundos. MegaETH promete algo distinto: confirmaciones en milisegundos, tan rápidas como una página web. Su equipo lo llama una blockchain en tiempo real. Abrió su red principal en febrero de 2026, después de una venta pública con muchísima más demanda que oferta, y lanzó su token, MEGA, en abril. Para ir tan rápido, tomó decisiones que otras redes evitan: una sola computadora muy potente que ordena todo y datos que no se guardan en Ethereum. En este video vamos a ver qué significa tiempo real, cómo se logra, qué se resigna a cambio, y cómo están armados su token y su dólar digital. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Para qué tanta velocidad?",
+              "cue": "tanta velocidad"
+            },
+            {
+              "text": "¿Cómo se logra?",
+              "cue": "cómo se logra"
+            },
+            {
+              "text": "¿Qué se resigna a cambio?",
+              "cue": "qué se resigna"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: para qué hace falta tanta velocidad, si las capas 2 ya confirman en uno o dos segundos. Segunda: cómo se logra, si una blockchain tiene que coordinar a muchas computadoras. Tercera: qué se resigna a cambio, porque en estas redes nada es gratis. Al final vas a poder juzgar si esa apuesta te convence o no."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale",
+      "sub": "Un equipo joven con padrinos conocidos",
+      "icono": "cohete",
+      "vo": "Capítulo dos. MegaETH es de las redes más nuevas de esta serie.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Del anuncio a la red",
+          "eventos": [
+            {
+              "fecha": "2024",
+              "titulo": "Primera ronda",
+              "detalle": "Con figuras de Ethereum",
+              "cue": "En 2024"
+            },
+            {
+              "fecha": "mar 2025",
+              "titulo": "Red de prueba",
+              "detalle": "Abierta al público",
+              "cue": "En marzo de 2025"
+            },
+            {
+              "fecha": "oct 2025",
+              "titulo": "Venta pública",
+              "detalle": "Mucha más demanda que oferta",
+              "cue": "En octubre de 2025"
+            },
+            {
+              "fecha": "feb 2026",
+              "titulo": "Red principal",
+              "detalle": "Abierta a todos",
+              "cue": "En febrero de 2026"
+            },
+            {
+              "fecha": "abr 2026",
+              "titulo": "Token MEGA",
+              "detalle": "Tras cumplir metas de uso",
+              "cue": "En abril de 2026"
+            }
+          ],
+          "vo": "En 2024, un equipo joven, encabezado por el investigador Lei Yang, consiguió su primera ronda de inversión, con figuras conocidas de Ethereum entre los inversores, como Vitalik Buterin y Joseph Lubin, a título personal. En marzo de 2025 abrió la red de prueba al público. En octubre de 2025 hizo una venta pública del token con mucha más demanda que oferta. En febrero de 2026 abrió la red principal. Y en abril de 2026 lanzó MEGA, recién cuando diez aplicaciones cumplieron una meta de uso."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Padrinos famosos no son garantía",
+          "items": [
+            {
+              "text": "Invertir no es avalar",
+              "cue": "no es avalar"
+            },
+            {
+              "text": "Mucha demanda no es seguridad",
+              "cue": "seguridad"
+            },
+            {
+              "text": "Red nueva, poca historia",
+              "cue": "poca historia"
+            }
+          ],
+          "consejo": {
+            "text": "Juzgá la red por cómo funciona, no por quién invirtió.",
+            "cue": "quién invirtió"
+          },
+          "vo": "Una aclaración antes de seguir. Que figuras conocidas hayan invertido no significa que avalen todo lo que hace la red: invertir no es avalar. Que una venta tenga mucha demanda no dice nada sobre la seguridad del sistema. Y una red de 2026 tiene poca historia: no pasó por crisis largas ni ataques grandes. Juzgá la red por cómo funciona, no por quién invirtió ni por cuánta gente quiso entrar."
+        }
+      ]
+    },
+    {
+      "titulo": "Qué es tiempo real",
+      "sub": "Milisegundos en vez de segundos",
+      "icono": "reloj",
+      "vo": "Capítulo tres. ¿Qué cambia entre un segundo y unos milisegundos?",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Mensaje o llamada",
+          "a": {
+            "icono": "mensaje",
+            "label": "Mandar un mensaje",
+            "detalle": "Esperás la respuesta",
+            "cue": "mandar un mensaje"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "celular",
+            "label": "Una llamada",
+            "detalle": "Respuesta al instante",
+            "cue": "una llamada"
+          },
+          "nota": {
+            "text": "Hay aplicaciones que con un segundo de espera no funcionan.",
+            "cue": "no funcionan"
+          },
+          "vo": "Pensá en la diferencia entre mandar un mensaje y hacer una llamada. Con el mensaje, escribís y esperás; con la llamada, la respuesta es al instante. Para pagar algo, un segundo de espera da igual. Pero hay aplicaciones que con un segundo de espera no funcionan: un juego de acción, un intercambio que actualiza precios muchas veces por segundo, una aplicación que reacciona a cada movimiento. MegaETH apunta a esas."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Latencia",
+              "definicion": "Tiempo entre que pedís algo y ves el resultado",
+              "cue": "Latencia"
+            },
+            {
+              "termino": "Mini bloque",
+              "definicion": "Confirmación cada pocos milisegundos",
+              "cue": "Mini bloque"
+            },
+            {
+              "termino": "Operaciones por segundo",
+              "definicion": "Cuántas puede procesar la red",
+              "cue": "Operaciones por segundo"
+            }
+          ],
+          "vo": "Tres palabras. Latencia: el tiempo entre que pedís algo y ves el resultado; es lo que más se siente al usar una aplicación. Mini bloque: en MegaETH, una confirmación que llega cada pocos milisegundos, dentro de bloques más grandes. Operaciones por segundo: cuántas puede procesar la red; MegaETH tiene como objetivo cien mil. Ojo: los objetivos y las pruebas de laboratorio no son lo mismo que el uso real con gente operando."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Velocidad entre redes",
+          "cols": [
+            {
+              "titulo": "Ethereum y capas 2",
+              "icono": "reloj",
+              "items": [
+                {
+                  "text": "Ethereum: 12 segundos",
+                  "cue": "12 segundos"
+                },
+                {
+                  "text": "Capas 2: 1 a 2 segundos",
+                  "cue": "1 a 2 segundos"
+                }
+              ]
+            },
+            {
+              "titulo": "MegaETH",
+              "icono": "cohete",
+              "items": [
+                {
+                  "text": "Milisegundos",
+                  "cue": "milisegundos"
+                },
+                {
+                  "text": "Pensada para reaccionar",
+                  "cue": "reaccionar"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparemos. Ethereum produce un bloque cada 12 segundos. Las capas 2 que vimos confirman en 1 a 2 segundos, y algunas, como Unichain, con sub-bloques de una fracción de segundo. MegaETH baja a milisegundos, una red pensada para reaccionar al instante. Para la mayoría de los usos diarios, la diferencia no se nota. Para unos pocos usos muy específicos, es todo."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo lo logra",
+      "sub": "Cada computadora con una tarea",
+      "icono": "chip",
+      "vo": "Capítulo cuatro. El truco de MegaETH es repartir el trabajo de otra manera.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Quién hace qué",
+          "nodos": [
+            {
+              "icono": "servidor",
+              "label": "Secuenciador",
+              "detalle": "Una máquina muy potente",
+              "cue": "una máquina muy potente"
+            },
+            {
+              "icono": "computadora",
+              "label": "Nodos que replican",
+              "detalle": "Reciben los resultados",
+              "cue": "reciben los resultados"
+            },
+            {
+              "icono": "lupa",
+              "label": "Probadores",
+              "detalle": "Revisan lo dudoso",
+              "cue": "revisan"
+            }
+          ],
+          "vo": "En una blockchain clásica, cada computadora hace todo: recibe operaciones, las ejecuta y guarda el resultado. En MegaETH, el trabajo se reparte. Un secuenciador, una máquina muy potente, con mucha memoria, ejecuta todo al instante. Otros nodos reciben los resultados ya calculados y los copian, sin volver a ejecutar cada operación, así que pueden ser computadoras comunes. Y otros, los probadores, revisan lo dudoso y generan pruebas si algo no coincide."
+        },
+        {
+          "kind": "capas",
+          "head": "Las piezas de MegaETH",
+          "capas": [
+            {
+              "titulo": "Secuenciador",
+              "detalle": "Ordena y ejecuta en memoria",
+              "icono": "servidor",
+              "cue": "secuenciador"
+            },
+            {
+              "titulo": "Nodos livianos",
+              "detalle": "Copian el resultado",
+              "icono": "computadora",
+              "cue": "nodos livianos"
+            },
+            {
+              "titulo": "Datos en EigenDA",
+              "detalle": "Fuera de Ethereum",
+              "icono": "nube",
+              "cue": "EigenDA"
+            },
+            {
+              "titulo": "Ethereum",
+              "detalle": "Resuelve disputas",
+              "icono": "diario",
+              "cue": "Ethereum"
+            }
+          ],
+          "vo": "Las piezas quedan así. El secuenciador ordena y ejecuta todo en memoria, sin esperar al disco. Los nodos livianos copian el resultado y pueden seguir la red con poco hardware. Los datos de cada bloque se publican en EigenDA, un servicio de datos que no es Ethereum, porque Ethereum no tiene lugar para tanto volumen. Y Ethereum queda como árbitro final: ahí se resuelven las disputas si alguien demuestra que el secuenciador hizo trampa."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Todos hacen todo o cada uno lo suyo",
+          "cols": [
+            {
+              "titulo": "Blockchain clásica",
+              "icono": "grupo",
+              "items": [
+                {
+                  "text": "Cada uno ejecuta todo",
+                  "cue": "ejecuta todo"
+                },
+                {
+                  "text": "Lento pero repartido",
+                  "cue": "repartido"
+                }
+              ]
+            },
+            {
+              "titulo": "MegaETH",
+              "icono": "servidor",
+              "items": [
+                {
+                  "text": "Uno ejecuta, el resto copia",
+                  "cue": "el resto copia"
+                },
+                {
+                  "text": "Rápido pero concentrado",
+                  "cue": "concentrado"
+                }
+              ]
+            }
+          ],
+          "vo": "En una blockchain clásica, cada computadora ejecuta todo: es lento, pero el trabajo está repartido y nadie depende de nadie. En MegaETH, una ejecuta y el resto copia: es rapidísimo, pero concentrado. Es como una cocina: en una, cada cocinero prepara el plato completo; en la otra, un chef muy rápido cocina todo y los demás solo controlan que el plato salga bien. Funciona, mientras el chef esté y se porte bien."
+        },
+        {
+          "kind": "flujo",
+          "head": "Si el secuenciador se cae",
+          "nodos": [
+            {
+              "icono": "alerta",
+              "label": "Se frena la red",
+              "detalle": "No hay bloques nuevos",
+              "cue": "se frena"
+            },
+            {
+              "icono": "diario",
+              "label": "Ethereum como salida",
+              "detalle": "Lenta, pero existe",
+              "cue": "salida"
+            },
+            {
+              "icono": "servidor",
+              "label": "Otra máquina toma el lugar",
+              "detalle": "Si el sistema lo permite",
+              "cue": "lugar"
+            }
+          ],
+          "vo": "¿Qué pasa si el secuenciador se cae? Primero, se frena la red: no hay bloques nuevos, y las aplicaciones que dependen de reaccionar al instante dejan de funcionar. Segundo, Ethereum queda como salida: en las capas 2 bien diseñadas, podés pedir tu retiro directo en Ethereum, aunque sea lento. Tercero, otra máquina tiene que tomar el lugar del secuenciador, y eso depende de que el sistema lo permita y de que haya alguien con hardware suficiente para hacerlo."
+        }
+      ]
+    },
+    {
+      "titulo": "El precio de la velocidad",
+      "sub": "Lo que se resigna",
+      "icono": "balanza",
+      "vo": "Capítulo cinco. Toda esta velocidad tiene un costo, y conviene verlo de frente.",
+      "escenas": [
+        {
+          "kind": "alerta",
+          "titulo": "Tres concesiones",
+          "items": [
+            {
+              "text": "Un solo secuenciador, muy caro de operar",
+              "cue": "muy caro de operar"
+            },
+            {
+              "text": "Los datos no están en Ethereum",
+              "cue": "no están en Ethereum"
+            },
+            {
+              "text": "Verificar depende de probadores",
+              "cue": "depende de probadores"
+            }
+          ],
+          "consejo": {
+            "text": "Rápido y descentralizado a la vez es muy difícil.",
+            "cue": "muy difícil"
+          },
+          "vo": "Hay tres concesiones. Un solo secuenciador, muy caro de operar: no cualquiera puede reemplazarlo si falla o si decide censurar. Los datos no están en Ethereum, sino en otro servicio, con otras reglas de seguridad; si ese servicio fallara, reconstruir la red sería más difícil. Y verificar depende de probadores que revisen a tiempo. Rápido y descentralizado a la vez es muy difícil: MegaETH eligió rápido, y lo dice abiertamente."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Datos en Ethereum o afuera",
+          "cols": [
+            {
+              "titulo": "En Ethereum",
+              "icono": "diario",
+              "items": [
+                {
+                  "text": "La misma seguridad que Ethereum",
+                  "cue": "misma seguridad"
+                },
+                {
+                  "text": "Más caro y con menos espacio",
+                  "cue": "menos espacio"
+                }
+              ]
+            },
+            {
+              "titulo": "En otro servicio",
+              "icono": "nube",
+              "items": [
+                {
+                  "text": "Mucho más espacio",
+                  "cue": "más espacio"
+                },
+                {
+                  "text": "Otra confianza",
+                  "cue": "otra confianza"
+                }
+              ]
+            }
+          ],
+          "vo": "Esto de los datos es importante. Las capas 2 que guardan sus datos en Ethereum tienen la misma seguridad que Ethereum para esa parte, pero es más caro y hay menos espacio. Las que los guardan en otro servicio tienen mucho más espacio, pero suman otra confianza: la de ese servicio y quienes lo operan. Por eso, para algunos analistas, una red así no es exactamente un rollup, sino algo intermedio."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Disponibilidad de datos",
+              "definicion": "Garantía de que cualquiera puede descargar los datos",
+              "cue": "Disponibilidad de datos"
+            },
+            {
+              "termino": "Censura",
+              "definicion": "Impedir que alguien opere",
+              "cue": "Censura"
+            },
+            {
+              "termino": "Salida forzada",
+              "definicion": "Retirar sin permiso del secuenciador",
+              "cue": "Salida forzada"
+            }
+          ],
+          "vo": "Tres palabras de este capítulo. Disponibilidad de datos: la garantía de que cualquiera puede descargar los datos de la red y reconstruir los saldos. Censura: impedir que alguien opere, algo que un solo secuenciador puede hacer. Salida forzada: la posibilidad de retirar tus fondos pasando por Ethereum, sin pedirle permiso al secuenciador. En cualquier capa 2, conviene saber si esa salida existe y cuánto tarda."
+        }
+      ]
+    },
+    {
+      "titulo": "El token MEGA",
+      "sub": "Recompensas atadas a metas",
+      "icono": "moneda",
+      "vo": "Capítulo seis. El token llegó con una idea poco común.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "MEGA en números",
+          "datos": [
+            {
+              "valor": "10.000 M",
+              "etiqueta": "MEGA en total, fijo",
+              "cue": "10.000 millones"
+            },
+            {
+              "valor": "53,3 %",
+              "etiqueta": "para recompensas atadas a metas",
+              "cue": "53,3 %"
+            },
+            {
+              "valor": "10",
+              "etiqueta": "aplicaciones cumplieron la primera meta",
+              "cue": "diez aplicaciones"
+            }
+          ],
+          "vo": "MEGA tiene un total fijo de 10.000 millones de unidades. Lo raro es que el 53,3 % quedó reservado para recompensas de participación que solo se liberan si la red cumple metas de uso, medidas con indicadores públicos. El propio lanzamiento del token esperó a que diez aplicaciones cumplieran la primera meta. La idea es que el reparto acompañe al crecimiento real, y no a un calendario fijo."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "KPI",
+              "definicion": "Indicador clave: una meta medible",
+              "cue": "KPI"
+            },
+            {
+              "termino": "Calendario de liberación",
+              "definicion": "Cuándo se pueden vender las monedas bloqueadas",
+              "cue": "Calendario de liberación"
+            }
+          ],
+          "vo": "Dos palabras. KPI es la sigla en inglés de indicador clave: una meta medible, como cantidad de usuarios o de operaciones. Calendario de liberación: el plan de cuándo se pueden vender las monedas que estaban bloqueadas. En la mayoría de los tokens, ese calendario es fijo: pasa el tiempo y se liberan. En MEGA, una parte grande depende de que se cumplan metas."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Metas medibles, pero manipulables",
+          "items": [
+            {
+              "text": "Las metas se pueden inflar",
+              "cue": "inflar"
+            },
+            {
+              "text": "Quien define la meta tiene poder",
+              "cue": "define la meta"
+            },
+            {
+              "text": "Igual hay monedas de equipo e inversores",
+              "cue": "equipo e inversores"
+            }
+          ],
+          "consejo": {
+            "text": "Una buena idea de reparto no es una garantía.",
+            "cue": "no es una garantía"
+          },
+          "vo": "La idea es interesante, pero tiene límites. Las metas de uso se pueden inflar, por ejemplo con cuentas que operan solo para mover los números. Quien define la meta tiene poder sobre cuándo se liberan las monedas. Y además de esa reserva, igual hay monedas de equipo e inversores, con su propio calendario. Una buena idea de reparto no es una garantía de nada."
+        }
+      ]
+    },
+    {
+      "titulo": "USDm, el dólar de la red",
+      "sub": "Ingresos que vuelven al token",
+      "icono": "billete",
+      "vo": "Capítulo siete. MegaETH tiene su propio dólar digital.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "De dónde salen los ingresos",
+          "nodos": [
+            {
+              "icono": "billete",
+              "label": "Depositan en USDm",
+              "cue": "USDm"
+            },
+            {
+              "icono": "edificio",
+              "label": "Las reservas rinden",
+              "detalle": "Bonos y otras inversiones",
+              "cue": "reservas"
+            },
+            {
+              "icono": "moneda",
+              "label": "Se recompra MEGA",
+              "cue": "recomprar MEGA"
+            }
+          ],
+          "vo": "USDm es una moneda estable, un dólar digital, que usan las aplicaciones principales de la red. Funciona así: la gente deposita en USDm, y las reservas que lo respaldan se invierten y rinden, por ejemplo en bonos del Tesoro de Estados Unidos. En la mayoría de las monedas estables, esa ganancia se la queda la empresa emisora. En MegaETH, la fundación dijo que usará los ingresos para recomprar MEGA. Así, la red financia su propio token con el uso de su dólar."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Un dólar digital tiene sus riesgos",
+          "items": [
+            {
+              "text": "Depende de las reservas",
+              "cue": "depende de las reservas"
+            },
+            {
+              "text": "Depende del emisor",
+              "cue": "del emisor"
+            },
+            {
+              "text": "Recompra no es promesa",
+              "cue": "no es promesa"
+            }
+          ],
+          "consejo": {
+            "text": "Antes de usar un dólar digital, mirá quién lo emite y qué lo respalda.",
+            "cue": "qué lo respalda"
+          },
+          "vo": "Un dólar digital tiene sus riesgos. Depende de las reservas: tienen que existir y ser fáciles de vender. Depende del emisor, que en este caso trabaja con otra empresa del mundo cripto. Y la recompra no es promesa: puede cambiar o achicarse si bajan los ingresos. Antes de usar un dólar digital, mirá quién lo emite y qué lo respalda. Lo vimos en Tron con USDT: es una pregunta que vale para todos."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en MegaETH.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "Paga las comisiones",
+              "cue": "ether"
+            },
+            {
+              "ticker": "MEGA",
+              "color": "#E8E3D5",
+              "nombre": "MEGA",
+              "rol": "Participación y votos",
+              "cue": "MEGA"
+            },
+            {
+              "ticker": "USDm",
+              "color": "#9AD0B0",
+              "nombre": "USDm",
+              "rol": "El dólar de la red",
+              "cue": "USDm"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital que llega por puentes",
+              "cue": "USDC"
+            }
+          ],
+          "vo": "El ether paga las comisiones, como en las demás capas 2 de Ethereum. MEGA se usa en la participación y para votar. USDm es el dólar de la red, el que usan las aplicaciones principales y el que financia las recompras. Y USDC, el dólar digital más conocido después de USDT, llega por puentes desde otras redes. Si movés dólares entre redes, fijate cuál de los dos tenés: no son intercambiables automáticamente."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué se hace en MegaETH",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Intercambios con precios al instante",
+              "detalle": "Libros de órdenes en la cadena",
+              "cue": "precios al instante"
+            },
+            {
+              "text": "Juegos en tiempo real",
+              "detalle": "Cada movimiento en la red",
+              "cue": "juegos"
+            },
+            {
+              "text": "Préstamos y cambios",
+              "detalle": "Como en otras redes",
+              "cue": "préstamos"
+            }
+          ],
+          "vo": "¿Qué se hace en MegaETH? Intercambios con precios al instante, que funcionan con libros de órdenes dentro de la cadena, como en Hyperliquid, algo que en redes más lentas es casi imposible. Juegos en tiempo real, donde cada movimiento pasa por la red. Y lo de siempre: préstamos y cambios de monedas. Como es una red nueva, muchas aplicaciones son recientes, sin historia: conviene empezar con montos chicos."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Confirmaciones en milisegundos",
+                  "cue": "milisegundos"
+                },
+                {
+                  "text": "Nodos livianos fáciles de correr",
+                  "cue": "nodos livianos"
+                },
+                {
+                  "text": "Un reparto atado a metas",
+                  "cue": "atado a metas"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Un secuenciador muy concentrado",
+                  "cue": "muy concentrado"
+                },
+                {
+                  "text": "Datos fuera de Ethereum",
+                  "cue": "fuera de Ethereum"
+                },
+                {
+                  "text": "Red muy nueva",
+                  "cue": "muy nueva"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: confirmaciones en milisegundos, nodos livianos fáciles de correr para seguir la red, y un reparto del token atado a metas de uso. En contra: un secuenciador muy concentrado y caro de reemplazar, datos fuera de Ethereum con otra confianza, y una red muy nueva, sin crisis largas en su historia. Es, quizás, la capa 2 que más lejos llevó la idea de sacrificar descentralización por velocidad."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Aplicaciones que necesitan reacción instantánea",
+                  "cue": "reacción instantánea"
+                },
+                {
+                  "text": "Probar algo nuevo con poco",
+                  "cue": "con poco"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Para guardar ahorros",
+                  "cue": "guardar ahorros"
+                },
+                {
+                  "text": "Si te importa la neutralidad",
+                  "cue": "neutralidad"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para aplicaciones que necesitan reacción instantánea, como intercambios con libros de órdenes o juegos, y para probar algo nuevo con poco dinero. Pensalo dos veces para guardar ahorros, porque la seguridad depende de más partes que en otras capas 2, o si te importa la neutralidad: con un solo secuenciador, la red depende de una sola organización."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Confirmaciones en milisegundos",
+              "cue": "milisegundos"
+            },
+            {
+              "text": "Uno ejecuta, el resto copia",
+              "cue": "el resto copia"
+            },
+            {
+              "text": "Los datos van a otro servicio",
+              "cue": "otro servicio"
+            },
+            {
+              "text": "MEGA se libera con metas",
+              "cue": "con metas"
+            },
+            {
+              "text": "USDm financia recompras",
+              "cue": "recompras"
+            }
+          ],
+          "proximoCue": "Stellar",
+          "vo": "Recapitulando: MegaETH busca confirmaciones en milisegundos, para aplicaciones que necesitan reaccionar al instante. Lo logra con una máquina muy potente que ejecuta, mientras el resto copia. Los datos van a otro servicio, no a Ethereum, y eso suma otra confianza. MEGA se libera, en buena parte, con metas de uso. Y USDm, su dólar digital, financia recompras de MEGA. En el próximo video cambiamos de mundo: vamos a ver Stellar, una red pensada desde 2014 para mandar dinero barato entre países. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

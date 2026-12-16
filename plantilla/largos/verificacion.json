@@ -19,6 +19,25 @@
     "jetton", "jettons", "Yetón", "jetón", "Etons", "Emelyanenko", "Emelianenko",
     "ADA", "Ouroboros", "eUTXO", "Plutus", "Haskell", "Aiken", "Byron", "Shelley", "Alonzo", "Vasil",
     "Voltaire", "Chang", "Plomin", "Rossem", "Dijkstra", "Leios", "IOHK", "Emurgo", "Lovelace",
-    "DRep", "DReps", "USDCx", "USDM", "DJED", "SHEN", "iUSD", "Midnight", "NIGHT"
+    "DRep", "DReps", "USDCx", "USDM", "DJED", "SHEN", "iUSD", "Midnight", "NIGHT",
+    "Base", "Beis", "Superchain", "Jesse", "Pollak", "cbBTC", "AERO", "Aerodrome", "Reth",
+    "Offchain", "Labs", "Felten", "Goldfeder", "Kalodner", "Nitro", "Nova", "Orbit", "BoLD", "Bold", "Stylus", "Timeboost", "AnyTrust", "Robinhood", "Princeton", "GMX", "WebAssembly", "Rust",
+    "Bedrock", "Wintermute", "Token", "House", "Citizens", "VELO", "Velodrome", "Karl", "Floersch", "Jinglan", "Wang", "Enterprise", "World", "Chain", "Unichain", "RetroPGF",
+    "Tenev", "Vlad", "Baiju", "Bhatt", "GameStop", "OpenAI", "SpaceX",
+    "ZKsync", "Matter", "Gluchowski", "Boojum", "Airbender", "Prividium", "Lite", "Era", "Nation", "sudoku",
+    "STARK", "STARKs", "SNARK", "SNARKs", "StarkWare", "StarkEx", "Eli", "Ben-Sasson", "Sasson", "Cairo", "Technion", "Grinta", "dYdX", "Immutable", "Sorare",
+    "LINEA", "Consensys", "MetaMask", "Infura", "Velocore", "LXP",
+    "UNI", "Hayden", "Adams", "Flashblocks", "Flashbots", "hooks", "USDT0",
+    "MegaETH", "MEGA", "USDm", "EigenDA", "EigenLayer", "Ethena", "Lei", "Yang",
+    "Stellar", "XLM", "Jed", "McCaleb", "Joyce", "MoneyGram", "Soroban", "Franklin", "Templeton", "EURC", "Mazières",
+    "Tempo", "Stripe", "Paradigm", "Bridge", "Privy", "Klarna", "MPP", "Mastercard", "UBS", "Zodia",
+    "Arc", "ARC", "Circle", "BlackRock", "DTCC", "Malachite", "Silicon", "Valley", "StableFX",
+    "XPL", "Bitfinex", "Paolo", "Ardoino",
+    "Aptos", "APT", "Avery", "Ching", "Mo", "Shaikh", "Block-STM", "Raptr", "Velociraptr", "Libra", "Diem", "Move",
+    "Monad", "MON", "Keone", "Hon", "Hunsaker", "MonadBFT", "MonadDb", "Jump",
+    "Sei", "SEI", "CosmWasm", "Giga", "Autobahn", "Jeff", "Feng", "Jayendra", "Jog", "SIP-3", "Cosmos",
+    "Near", "NEAR", "Illia", "Polosukhin", "Alexander", "Skidanov", "Nightshade", "Aurora", "NIST",
+    "Sonic", "Fantom", "FTM", "Andre", "Cronje", "Multichain", "FeeM", "Gateway",
+    "Berachain", "BERA", "BGT", "WBERA", "sWBERA", "HONEY", "BeaconKit", "Bong", "Bears", "Balancer", "BEX"
   ]
 }

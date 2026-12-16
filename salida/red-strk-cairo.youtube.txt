@@ -1,0 +1,36 @@
+TÍTULO
+Cairo: por qué Starknet no copió a Ethereum | Cripto desde cero
+
+DESCRIPCIÓN
+UN LENGUAJE PROPIO
+
+Casi todas las capas 2 copian a Ethereum. Starknet eligió otro lenguaje: Cairo.
+
+EN ESTE VIDEO
+1. Qué es ser compatible
+2. Qué gana con Cairo
+3. Qué pierde
+
+LA IDEA CLAVE
+Un idioma hecho a medida para demostrar, a cambio de traducir todo.
+
+GLOSARIO
+- Cairo: lenguaje de programación de Starknet.
+- Compatible con Ethereum: mismas aplicaciones y direcciones que Ethereum.
+
+OJO CON
+Tus billeteras de Ethereum no sirven directo en Starknet: necesitás una propia.
+
+SERIE LAS GRANDES REDES · Video completo: Starknet: la red de las pruebas STARK (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Starknet #Cairo #Programacion #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+cairo lenguaje, starknet, compatible con ethereum, evm, programación blockchain, capa 2, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,162 @@
+{
+  "slug": "red-etc-ataque-51",
+  "titulo": "Cuando reescribieron la cadena",
+  "nivel": "Redes",
+  "descripcion": "En 2019 y 2020, Ethereum Classic sufrió ataques que reescribieron bloques y permitieron gastar dos veces. Cómo es un ataque del 51 %.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum Classic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Ataque del 51 %: cuando reescribieron Ethereum Classic | Cripto desde cero",
+    "descripcion": "CUANDO REESCRIBIERON LA CADENA\n\nUna red minada chica puede ser atacada por quien junte más potencia que el resto. Le pasó a Ethereum Classic.\n\nEN ESTE VIDEO\n1. Cómo es el ataque\n2. Qué pasó en 2019 y 2020\n3. Cómo protegerse\n\nLA IDEA CLAVE\nMás confirmaciones, menos riesgo.\n\nGLOSARIO\n- Ataque del 51 %: controlar la mayoría del minado.\n- Gasto doble: gastar dos veces las mismas monedas.\n\nOJO CON\nEn redes chicas, una operación «confirmada» puede deshacerse. Esperá más bloques.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#EthereumClassic #Ataque51 #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "ataque 51",
+      "ethereum classic",
+      "gasto doble",
+      "seguridad blockchain",
+      "minería",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Cadena",
+        "reescrita"
+      ],
+      "sub": "Ataques del 51 %",
+      "icono": "alerta",
+      "orbita": [
+        "computadora",
+        "bloques",
+        "moneda",
+        "cruz"
+      ],
+      "vo": "En 2020, alguien reescribió miles de bloques de Ethereum Classic y gastó dos veces la misma plata. ¿Cómo?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Más",
+        "potencia"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Alquilada",
+          "cue": "alquila"
+        },
+        {
+          "text": "Más que el resto",
+          "cue": "más que el resto"
+        }
+      ],
+      "vo": "El atacante alquila potencia de minado: más que el resto de la red junta."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "truco"
+      ],
+      "nodos": [
+        {
+          "icono": "banco",
+          "label": "Deposita",
+          "cue": "deposita"
+        },
+        {
+          "icono": "bloques",
+          "label": "Mina en secreto",
+          "cue": "en secreto"
+        },
+        {
+          "icono": "cruz",
+          "label": "Borra el depósito",
+          "cue": "borra"
+        }
+      ],
+      "vo": "Deposita en una casa de cambio, mina en secreto otra cadena y al publicarla borra el depósito."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Le",
+        "pasó"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Enero de 2019",
+          "cue": "2019"
+        },
+        {
+          "text": "Agosto de 2020",
+          "cue": "2020"
+        }
+      ],
+      "vo": "Le pasó en enero de 2019 y tres veces en agosto de 2020."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Por",
+        "qué"
+      ],
+      "items": [
+        {
+          "text": "Poca potencia propia",
+          "cue": "poca potencia"
+        },
+        {
+          "text": "Máquinas alquilables",
+          "cue": "alquilables"
+        }
+      ],
+      "vo": "¿Por qué? Poca potencia propia y máquinas alquilables por horas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Confirmado no es final",
+      "items": [
+        {
+          "text": "En redes chicas",
+          "cue": "redes chicas"
+        }
+      ],
+      "consejo": "Esperá más bloques.",
+      "vo": "En redes chicas, confirmado no es final. Para montos grandes, esperá muchos más bloques."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Más potencia que el resto",
+          "cue": "potencia"
+        },
+        {
+          "text": "Gasto doble",
+          "cue": "dos veces"
+        },
+        {
+          "text": "Esperá más bloques",
+          "cue": "bloques"
+        }
+      ],
+      "vo": "Más potencia que el resto, gastar dos veces, y esperá más bloques. El video completo de Ethereum Classic está en el canal.",
+      "proximo": "Ethereum Classic: el Ethereum que no quiso volver atrás (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+TÍTULO
+Pagos entre máquinas: agentes de IA que pagan solos | Cripto desde cero
+
+DESCRIPCIÓN
+LAS MÁQUINAS PAGAN
+
+Un programa necesita un servicio, lo paga solo y sigue. Eso ya funciona en Tempo.
+
+EN ESTE VIDEO
+1. Qué es un agente
+2. Por qué con tarjeta no se puede
+3. Qué cuidar
+
+LA IDEA CLAVE
+Pagos de centavos, sin personas en el medio.
+
+GLOSARIO
+- Agente de IA: programa que hace tareas por su cuenta.
+- Micropago: pago muy chico, de centavos o menos.
+
+OJO CON
+Un programa con tu billetera necesita un límite de gasto: los errores se repiten rápido.
+
+SERIE LAS GRANDES REDES · Video completo: Tempo: la red de pagos de Stripe (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Tempo #IA #Pagos #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+agentes ia, pagos ia, tempo, micropagos, stripe, machine payments, criptomonedas en español, cripto desde cero, las grandes redes

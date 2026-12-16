@@ -1,0 +1,36 @@
+TÍTULO
+Monero o Zcash: dos formas de esconder | Cripto desde cero
+
+DESCRIPCIÓN
+MONERO O ZCASH
+
+Monero y Zcash son las monedas privadas más conocidas, pero esconden con técnicas y reglas distintas.
+
+EN ESTE VIDEO
+1. Cómo esconde cada una
+2. Siempre u opcional
+3. Acceso y reglas
+
+LA IDEA CLAVE
+Ninguna es mejor en todo: cada una gana en un punto.
+
+GLOSARIO
+- Señuelo: salida de otro usada para mezclar.
+- Pozo blindado: el conjunto de monedas privadas de Zcash.
+
+OJO CON
+Las reglas sobre monedas privadas cambian según el país. Informate antes.
+
+SERIE LAS GRANDES REDES · Video completo: Zcash: privacidad con pruebas matemáticas (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Monero #Zcash #Privacidad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+monero vs zcash, monedas privadas, monero, zcash, privacidad, criptomonedas en español, cripto desde cero, las grandes redes

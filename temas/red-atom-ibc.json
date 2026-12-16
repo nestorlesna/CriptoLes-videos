@@ -1,0 +1,186 @@
+{
+  "slug": "red-atom-ibc",
+  "titulo": "Cómo se pasan monedas dos blockchains",
+  "nivel": "Redes",
+  "descripcion": "IBC permite mandar monedas entre cadenas sin confiar en un custodio: cada red verifica a la otra. Cómo funciona y qué no resuelve.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cosmos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "IBC: cómo dos blockchains se pasan monedas sin intermediario | Cripto desde cero",
+    "descripcion": "CÓMO SE PASAN MONEDAS DOS BLOCKCHAINS\n\nCon IBC, dos cadenas se mandan monedas y cada una verifica a la otra, sin un custodio en el medio.\n\nEN ESTE VIDEO\n1. El recorrido de un envío\n2. Quién lleva el mensaje\n3. Qué no resuelve\n\nLA IDEA CLAVE\nEl mensajero solo lleva papeles: la firma la revisa el destino.\n\nGLOSARIO\n- Relayer: programa que lleva mensajes entre cadenas.\n- Cliente liviano: programa que sigue a otra cadena sin guardar todo.\n\nOJO CON\nUna misma moneda puede tener varias versiones según el camino que hizo. Mirá de qué cadena viene.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Cosmos #IBC #Puentes #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "ibc",
+      "cosmos",
+      "puentes cripto",
+      "interoperabilidad",
+      "relayer",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Monedas",
+        "entre redes"
+      ],
+      "sub": "Sin custodio en el medio",
+      "icono": "intercambio",
+      "orbita": [
+        "red",
+        "moneda",
+        "mensaje",
+        "lupa"
+      ],
+      "vo": "¿Cómo se pasa una moneda de una blockchain a otra sin confiar en nadie? En Cosmos se hace con IBC."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "recorrido"
+      ],
+      "nodos": [
+        {
+          "icono": "candado",
+          "label": "Se bloquea",
+          "cue": "bloquea"
+        },
+        {
+          "icono": "mensaje",
+          "label": "Viaja el mensaje",
+          "cue": "mensaje"
+        },
+        {
+          "icono": "lupa",
+          "label": "Se verifica",
+          "cue": "verifica"
+        },
+        {
+          "icono": "moneda",
+          "label": "Llega la versión",
+          "cue": "versión"
+        }
+      ],
+      "vo": "La red de origen bloquea tus monedas. Viaja un mensaje. La otra red lo verifica. Y recibís una versión de tu moneda."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "mensajero"
+      ],
+      "icono": "mensaje",
+      "etiquetas": [
+        {
+          "text": "Cualquiera puede llevarlo",
+          "cue": "cualquiera"
+        },
+        {
+          "text": "No puede cambiarlo",
+          "cue": "no puede cambiarlo"
+        }
+      ],
+      "vo": "El mensaje lo lleva un relayer, un programa que cualquiera puede correr. No puede cambiarlo sin que se note."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Firma",
+        "conocida"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "etiqueta",
+        "label": "Papel con sello",
+        "cue": "sello"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "lupa",
+        "label": "El destino revisa",
+        "cue": "revisa"
+      },
+      "nota": {
+        "text": "No hay que creerle al mensajero.",
+        "cue": "creerle"
+      },
+      "vo": "Es como un papel con sello oficial: el destino revisa la firma él mismo. No hay que creerle al mensajero."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos tipos",
+        "de puente"
+      ],
+      "a": {
+        "titulo": "Puente con custodio",
+        "icono": "banco",
+        "items": [
+          {
+            "text": "Confiás en un grupo",
+            "cue": "confiás"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "IBC",
+        "icono": "lupa",
+        "items": [
+          {
+            "text": "Cada red verifica",
+            "cue": "cada red verifica"
+          }
+        ]
+      },
+      "vo": "En muchos puentes confiás en un grupo que guarda las monedas. Con IBC, cada red verifica a la otra."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que no resuelve",
+      "items": [
+        {
+          "text": "Si una red cae, tu versión también",
+          "cue": "cae"
+        },
+        {
+          "text": "Versiones que se confunden",
+          "cue": "versiones"
+        }
+      ],
+      "consejo": "Mirá de qué cadena viene tu moneda.",
+      "vo": "Si la red de origen cae, tu versión también sufre. Y las versiones se confunden: mirá de qué cadena viene tu moneda."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Bloquear y enviar un mensaje",
+          "cue": "bloquea"
+        },
+        {
+          "text": "El destino verifica",
+          "cue": "verifica"
+        },
+        {
+          "text": "Cada red, su riesgo",
+          "cue": "riesgo"
+        }
+      ],
+      "vo": "Se bloquea, viaja un mensaje y el destino verifica, con el riesgo de cada red. El video completo de Cosmos está en el canal.",
+      "proximo": "Cosmos: el internet de las blockchains (video completo)"
+    }
+  ]
+}

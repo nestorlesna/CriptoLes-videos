@@ -1,0 +1,152 @@
+{
+  "slug": "red-sei-dos-direcciones",
+  "titulo": "Una cuenta con dos direcciones",
+  "nivel": "Redes",
+  "descripcion": "En Sei, una misma cuenta podía tener una dirección de Cosmos y otra de Ethereum. Por qué eso confundía y cómo se resolvió.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sei.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Sei: una cuenta con dos direcciones | Cripto desde cero",
+    "descripcion": "DOS DIRECCIONES\n\nTenías una cuenta, pero dos direcciones distintas. ¿Cuál dabas para cobrar?\n\nEN ESTE VIDEO\n1. Cómo eran\n2. Por qué confundían\n3. Cómo se resolvió\n\nLA IDEA CLAVE\nCada formato extra es una oportunidad de equivocarse.\n\nGLOSARIO\n- Dirección: el número de tu cuenta en una red.\n- Vincular: conectar dos direcciones como de la misma cuenta.\n\nOJO CON\nAntes de cobrar o enviar, confirmá el formato de dirección que acepta la otra parte.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sei #Direcciones #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "sei",
+      "direcciones cripto",
+      "sei evm",
+      "0x",
+      "billetera",
+      "errores al enviar",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Dos",
+        "direcciones"
+      ],
+      "sub": "Sei y sus cuentas",
+      "icono": "billetera",
+      "orbita": [
+        "etiqueta",
+        "pregunta",
+        "alerta",
+        "llave"
+      ],
+      "vo": "Tenías una sola cuenta, pero dos direcciones distintas. ¿Cuál le dabas a quien te pagaba?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Formato",
+        "sei"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Del mundo Cosmos",
+          "cue": "Cosmos"
+        }
+      ],
+      "vo": "Una dirección empezaba con las letras sei: era la del mundo Cosmos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Formato",
+        "0x"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Del mundo Ethereum",
+          "cue": "Ethereum"
+        }
+      ],
+      "vo": "La otra empezaba con 0x, como en Ethereum. Las dos podían estar vinculadas a la misma cuenta."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Por qué confundía",
+      "items": [
+        {
+          "text": "Casas de cambio con un solo formato",
+          "cue": "formato"
+        },
+        {
+          "text": "Billeteras distintas"
+        }
+      ],
+      "consejo": {
+        "text": "Más formatos, más errores.",
+        "cue": "errores"
+      },
+      "vo": "Confundía: algunas casas de cambio aceptaban un solo formato y cada billetera mostraba otra. Más formatos, más errores."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "solución"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Solo 0x",
+          "cue": "Solo"
+        }
+      ],
+      "vo": "La solución fue votar quedarse solo con las direcciones de estilo Ethereum para enviar operaciones."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Antes de",
+        "enviar"
+      ],
+      "items": [
+        {
+          "text": "Confirmá el formato",
+          "cue": "formato"
+        },
+        {
+          "text": "Probá con poco",
+          "cue": "poco"
+        }
+      ],
+      "vo": "Para vos, en cualquier red: confirmá el formato de dirección que acepta la otra parte y probá con poco."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Dos formatos",
+          "cue": "formatos"
+        },
+        {
+          "text": "Mucha confusión",
+          "cue": "confusión"
+        },
+        {
+          "text": "Uno solo",
+          "cue": "solo"
+        }
+      ],
+      "vo": "Dos formatos, mucha confusión y al final uno solo. El video completo de Sei está en el canal.",
+      "proximo": "Sei: de red de trading a red compatible con Ethereum (video completo)"
+    }
+  ]
+}

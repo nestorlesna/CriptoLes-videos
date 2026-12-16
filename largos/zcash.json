@@ -1,0 +1,777 @@
+{
+  "slug": "zcash",
+  "titulo": "Zcash: privacidad con pruebas matemáticas",
+  "red": "Zcash",
+  "color": "#F4B728",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Hedera: una red gobernada por empresas",
+  "miniatura": {
+    "ticker": "ZEC",
+    "titulo": [
+      "Zcash",
+      "**privacidad con**",
+      "**pruebas matemáticas**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Zcash explicado: pruebas de conocimiento cero y privacidad opcional | Cripto desde cero",
+    "descripcion": "Zcash — Zcash usa una matemática que permite probar que algo es cierto sin mostrar los datos: las pruebas de conocimiento cero. Con eso logra operaciones privadas, pero deja elegir: se puede usar a la vista o blindada.\n\nCuadragésima segunda entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es una prueba de conocimiento cero, qué diferencia hay entre direcciones transparentes y blindadas, qué fue la famosa ceremonia de 2016, cómo es su emisión de 21 millones y cómo se financia su desarrollo.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Prueba de conocimiento cero: prueba de que algo es cierto sin mostrar los datos.\n• Dirección blindada: dirección privada de Zcash.\n• Dirección transparente: dirección a la vista, como en Bitcoin.\n• Configuración de confianza: preparación inicial secreta que algunas pruebas necesitaban.\n\nOJO CON\nLa privacidad de Zcash depende de usarla bien: si pasás de transparente a blindado y volvés con el mismo monto, se puede seguir el rastro. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Zcash #ZEC #Privacidad #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "zcash",
+      "zcash explicado",
+      "qué es zcash",
+      "zec",
+      "zk snarks",
+      "conocimiento cero",
+      "zero knowledge",
+      "privacidad cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 42",
+        "titulo": [
+          "Zcash",
+          "**privacidad con**",
+          "**pruebas matemáticas**"
+        ],
+        "sub": "Probar sin mostrar",
+        "ticker": "ZEC",
+        "vo": "En el video anterior vimos Monero, que esconde a quien manda mezclando su firma con otras. Zcash tomó otro camino, más matemático: probar que una operación es válida sin mostrar nada de ella. Ni quién, ni a quién, ni cuánto. Esa técnica se llama prueba de conocimiento cero, y Zcash fue la primera red grande en usarla. Hoy esa misma idea está en el corazón de las capas 2 de Ethereum. Pero en Zcash la privacidad es opcional, y eso cambia mucho. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué es probar sin mostrar?",
+              "cue": "probar sin mostrar"
+            },
+            {
+              "text": "¿Por qué es opcional?",
+              "cue": "opcional"
+            },
+            {
+              "text": "¿Qué fue la ceremonia?",
+              "cue": "ceremonia"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué es probar sin mostrar, la idea de las pruebas de conocimiento cero. Segunda: por qué en Zcash la privacidad es opcional, y qué consecuencias tiene. Tercera: qué fue la ceremonia de 2016, uno de los episodios más raros de la historia cripto."
+        }
+      ]
+    },
+    {
+      "titulo": "Probar sin mostrar",
+      "sub": "Pruebas de conocimiento cero",
+      "icono": "candado",
+      "vo": "Capítulo dos. La idea central de Zcash.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Una cueva con dos caminos",
+          "a": {
+            "icono": "persona",
+            "label": "Sabe la contraseña",
+            "detalle": "De una puerta interna",
+            "cue": "la contraseña"
+          },
+          "simbolo": "+",
+          "b": {
+            "icono": "check",
+            "label": "Sale siempre por donde le piden",
+            "detalle": "Muchas veces seguidas",
+            "cue": "por donde le piden"
+          },
+          "nota": {
+            "text": "Lo prueba sin decir la contraseña.",
+            "cue": "sin decir la contraseña"
+          },
+          "vo": "El ejemplo clásico. Una cueva tiene dos caminos que se unen al fondo por una puerta con llave. Alguien dice que sabe la contraseña de esa puerta. Entra sin que lo veas, y vos le gritás por qué camino salir. Si sabe la contraseña, sale siempre por donde le piden, muchas veces seguidas. Si no la sabe, acertaría la mitad de las veces. Así lo prueba sin decir la contraseña."
+        },
+        {
+          "kind": "flujo",
+          "head": "En una operación de Zcash",
+          "nodos": [
+            {
+              "icono": "candado",
+              "label": "Todo cifrado",
+              "detalle": "Quién, a quién, cuánto",
+              "cue": "va cifrado"
+            },
+            {
+              "icono": "codigo",
+              "label": "Una prueba chica",
+              "detalle": "Que acompaña la operación",
+              "cue": "una prueba"
+            },
+            {
+              "icono": "check",
+              "label": "Los nodos la verifican",
+              "detalle": "Sin ver los datos",
+              "cue": "verifican"
+            }
+          ],
+          "vo": "En Zcash se hace con matemática. En una operación blindada, todo va cifrado: quién manda, a quién y cuánto. La acompaña una prueba chica, que dice: estas monedas existen, son de quien las gasta, no se gastaron antes y las cuentas cierran. Los nodos la verifican en milisegundos, sin ver ninguno de los datos."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Conocimiento cero",
+              "definicion": "Probar algo sin revelar nada más",
+              "cue": "Conocimiento cero"
+            },
+            {
+              "termino": "zk-SNARK",
+              "definicion": "Un tipo de prueba corta y rápida de verificar",
+              "cue": "zk-SNARK"
+            }
+          ],
+          "vo": "Dos palabras. Conocimiento cero: probar que algo es cierto sin revelar nada más que eso. zk-SNARK: el tipo de prueba que usa Zcash, corta y rápida de verificar; el nombre es una sigla en inglés. Lo vimos de pasada con zkSync y Starknet, que usan la misma familia de pruebas, pero para otra cosa: escalar, no esconder."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale Zcash",
+      "sub": "De un paper a una red",
+      "icono": "libro",
+      "vo": "Capítulo tres. La historia de Zcash.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia",
+          "eventos": [
+            {
+              "fecha": "2014",
+              "titulo": "Zerocash",
+              "detalle": "Un paper académico",
+              "cue": "En 2014"
+            },
+            {
+              "fecha": "oct 2016",
+              "titulo": "Nace Zcash",
+              "detalle": "Con una ceremonia previa",
+              "cue": "En octubre de 2016"
+            },
+            {
+              "fecha": "2018",
+              "titulo": "Sapling",
+              "detalle": "Pruebas mucho más rápidas",
+              "cue": "En 2018"
+            },
+            {
+              "fecha": "2022",
+              "titulo": "Orchard",
+              "detalle": "Sin ceremonia",
+              "cue": "En 2022"
+            }
+          ],
+          "vo": "En 2014, investigadores de varias universidades de Estados Unidos e Israel publicaron Zerocash, un paper que mostraba cómo usar estas pruebas en una moneda. En octubre de 2016 nació Zcash, impulsada por una empresa liderada por Zooko Wilcox, con una ceremonia previa que ya vamos a ver. En 2018, la actualización Sapling hizo las pruebas mucho más rápidas, posibles desde un celular. Y en 2022, Orchard trajo pruebas nuevas que ya no necesitan ceremonia."
+        },
+        {
+          "kind": "glosario",
+          "head": "Nombres que vas a escuchar",
+          "terminos": [
+            {
+              "termino": "Sprout",
+              "definicion": "Las pruebas originales de 2016",
+              "cue": "Sprout"
+            },
+            {
+              "termino": "Sapling",
+              "definicion": "Las de 2018, rápidas",
+              "cue": "Sapling"
+            },
+            {
+              "termino": "Orchard",
+              "definicion": "Las de 2022, sin ceremonia",
+              "cue": "Orchard"
+            }
+          ],
+          "vo": "Tres nombres de jardín que vas a escuchar, uno por cada generación de pruebas. Sprout, que significa brote: las pruebas originales de 2016, lentas y pesadas. Sapling, que significa arbolito: las de 2018, mucho más rápidas. Y Orchard, que significa huerto: las de 2022, que no necesitan ceremonia. Cada una tiene su propio pozo blindado."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Monero y Zcash",
+          "cols": [
+            {
+              "titulo": "Monero",
+              "icono": "grupo",
+              "items": [
+                {
+                  "text": "Esconde entre señuelos",
+                  "cue": "señuelos"
+                },
+                {
+                  "text": "Privacidad siempre",
+                  "cue": "siempre"
+                }
+              ]
+            },
+            {
+              "titulo": "Zcash",
+              "icono": "candado",
+              "items": [
+                {
+                  "text": "Prueba sin mostrar nada",
+                  "cue": "sin mostrar nada"
+                },
+                {
+                  "text": "Privacidad opcional",
+                  "cue": "opcional"
+                }
+              ]
+            }
+          ],
+          "vo": "La diferencia con Monero. Monero esconde tu operación entre señuelos: el anillo de 16. Zcash prueba sin mostrar nada, así que en una operación blindada el grupo de posibles remitentes son todas las monedas blindadas. Pero Monero tiene privacidad siempre, y Zcash la tiene opcional. Cada una gana en un punto."
+        }
+      ]
+    },
+    {
+      "titulo": "Transparente o blindada",
+      "sub": "Dos tipos de dirección",
+      "icono": "etiqueta",
+      "vo": "Capítulo cuatro. La decisión que define a Zcash.",
+      "escenas": [
+        {
+          "kind": "tabla",
+          "head": "Cuatro combinaciones",
+          "cols": [
+            "Desde",
+            "Hacia",
+            "Qué se ve"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Transparente",
+                "Transparente",
+                "Todo, como en Bitcoin"
+              ],
+              "cue": "como en Bitcoin"
+            },
+            {
+              "celdas": [
+                "Transparente",
+                "Blindada",
+                "Quién mandó y cuánto entró"
+              ],
+              "cue": "entra al pozo"
+            },
+            {
+              "celdas": [
+                "Blindada",
+                "Blindada",
+                "Nada"
+              ],
+              "cue": "nada"
+            },
+            {
+              "celdas": [
+                "Blindada",
+                "Transparente",
+                "Quién recibió y cuánto salió"
+              ],
+              "cue": "sale del pozo"
+            }
+          ],
+          "vo": "Zcash tiene dos tipos de dirección: transparentes, que funcionan como en Bitcoin, y blindadas, privadas. Entre transparentes, se ve todo, como en Bitcoin. Cuando una moneda entra al pozo blindado, se ve quién mandó y cuánto entró. Entre blindadas, no se ve nada. Y cuando sale del pozo blindado, se ve quién recibió y cuánto salió."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Cómo se pierde la privacidad",
+          "items": [
+            {
+              "text": "Entrar y salir con el mismo monto",
+              "cue": "el mismo monto"
+            },
+            {
+              "text": "Salir enseguida",
+              "cue": "enseguida"
+            },
+            {
+              "text": "Pocos usan el pozo",
+              "cue": "pocos usaban"
+            }
+          ],
+          "consejo": {
+            "text": "Para que sirva, quedate en el pozo blindado: entrar y salir enseguida no esconde nada.",
+            "cue": "quedate en el pozo"
+          },
+          "vo": "Cómo se pierde la privacidad. Si entrás con 7,3 monedas y salís con 7,3 monedas, cualquiera puede unir las dos puntas: el mismo monto. Si salís enseguida, el tiempo también te delata. Y durante años, pocos usaban el pozo, así que había menos gente con quien mezclarse. Para que sirva, quedate en el pozo blindado: entrar y salir enseguida no esconde nada."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué opcional",
+          "icono": "balanza",
+          "items": [
+            {
+              "text": "Casas de cambio pueden operarla",
+              "cue": "casas de cambio"
+            },
+            {
+              "text": "Auditorías más fáciles",
+              "cue": "auditorías"
+            },
+            {
+              "text": "Pero menos gente blindada",
+              "cue": "menos gente"
+            }
+          ],
+          "vo": "¿Por qué opcional? Porque así las casas de cambio pueden operarla con direcciones transparentes, cumpliendo sus reglas, y por eso Zcash se consigue más fácil que Monero. Las auditorías son más fáciles. Pero hay menos gente blindada, y la privacidad de cada uno depende de cuántos usan el pozo. En los últimos años, el uso blindado creció mucho."
+        }
+      ]
+    },
+    {
+      "titulo": "La ceremonia",
+      "sub": "Un secreto que había que destruir",
+      "icono": "llave",
+      "vo": "Capítulo cinco. Uno de los episodios más raros de la historia cripto.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "La ceremonia de 2016",
+          "nodos": [
+            {
+              "icono": "grupo",
+              "label": "Seis participantes",
+              "detalle": "En distintos lugares",
+              "cue": "seis personas"
+            },
+            {
+              "icono": "llave",
+              "label": "Cada uno, un pedazo secreto",
+              "detalle": "Para armar los parámetros",
+              "cue": "pedazo secreto"
+            },
+            {
+              "icono": "cruz",
+              "label": "Destruir el pedazo",
+              "detalle": "Computadoras incluidas",
+              "cue": "destruir"
+            }
+          ],
+          "vo": "Las primeras pruebas de Zcash necesitaban una preparación inicial secreta. Si alguien guardaba ese secreto, podía crear monedas falsas sin que nadie lo notara. La solución fue una ceremonia: seis personas, en distintos lugares, generaron cada una un pedazo secreto para armar los parámetros. Después tenían que destruir su pedazo, incluso las computadoras. Con que una sola lo hiciera bien, el secreto completo era imposible de reconstruir."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Por qué preocupaba",
+          "items": [
+            {
+              "text": "Monedas falsas invisibles",
+              "cue": "invisibles"
+            },
+            {
+              "text": "Había que confiar en la ceremonia",
+              "cue": "confiar"
+            }
+          ],
+          "consejo": {
+            "text": "Cuando una red pide confiar en un paso inicial, preguntá cómo se hizo y si ya se puede evitar.",
+            "cue": "paso inicial"
+          },
+          "vo": "Por qué preocupaba: en el pozo blindado, las monedas falsas serían invisibles, porque los montos no se ven. Había que confiar en que al menos uno de los seis destruyó su parte. En 2019 se reveló un error, ya corregido en secreto, que habría permitido justamente eso; no hay señales de que se usara. Cuando una red pide confiar en un paso inicial, preguntá cómo se hizo y si ya se puede evitar."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Cómo cambió",
+          "cols": [
+            {
+              "titulo": "2016",
+              "icono": "grupo",
+              "items": [
+                {
+                  "text": "Seis personas",
+                  "cue": "seis"
+                }
+              ]
+            },
+            {
+              "titulo": "Desde 2022",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Sin ceremonia",
+                  "cue": "no necesitan ceremonia"
+                }
+              ]
+            }
+          ],
+          "vo": "Cómo cambió. En 2016, seis personas. En 2018, la ceremonia de Sapling ya tuvo cerca de cien participantes. Y desde 2022, las pruebas nuevas llamadas Halo 2 no necesitan ceremonia: no hay ningún secreto que destruir. Es uno de los grandes avances que Zcash aportó a toda la criptografía."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Bloques, monedas y pozos",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo seis, modo técnico. Cómo funciona la red.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cómo está armada",
+          "capas": [
+            {
+              "titulo": "Código de Bitcoin",
+              "detalle": "Minería y bloques",
+              "icono": "codigo",
+              "cue": "código de Bitcoin"
+            },
+            {
+              "titulo": "Pozos blindados",
+              "detalle": "Sapling y Orchard",
+              "icono": "candado",
+              "cue": "pozos"
+            },
+            {
+              "titulo": "Direcciones unificadas",
+              "detalle": "Una sola para todo",
+              "icono": "etiqueta",
+              "cue": "unificadas"
+            }
+          ],
+          "vo": "Por debajo, Zcash parte del código de Bitcoin: minería, bloques y direcciones transparentes. Encima tiene pozos blindados, uno por cada generación de pruebas, como Sapling y Orchard, separados entre sí. Y las direcciones unificadas, desde 2022: una sola dirección que incluye las variantes, para que la billetera elija la más privada posible."
+        },
+        {
+          "kind": "barras",
+          "head": "Monedas nuevas por bloque",
+          "barras": [
+            {
+              "label": "2016",
+              "valor": 12.5,
+              "texto": "12,5",
+              "cue": "12,5"
+            },
+            {
+              "label": "2020",
+              "valor": 3.125,
+              "texto": "3,125",
+              "cue": "3,125"
+            },
+            {
+              "label": "2024",
+              "valor": 1.5625,
+              "texto": "1,5625",
+              "actual": true,
+              "cue": "1,5625"
+            },
+            {
+              "label": "≈2028",
+              "valor": 0.78125,
+              "texto": "0,78",
+              "futuro": true,
+              "cue": "siguiente"
+            }
+          ],
+          "vo": "Zcash tiene el mismo tope que Bitcoin: 21 millones, con halvings cada cuatro años. Pero sus bloques son más rápidos, uno cada 75 segundos, así que cada bloque crea menos. Arrancó con 12,5 monedas por bloque. Con el halving de 2020 bajó a 3,125, y con el de noviembre de 2024 a 1,5625. El siguiente, cerca de 2028, lo vuelve a cortar a la mitad."
+        },
+        {
+          "kind": "ideas",
+          "head": "Quién paga el desarrollo",
+          "icono": "grupo",
+          "items": [
+            {
+              "text": "Primeros cuatro años",
+              "detalle": "20 % del premio a fundadores e inversores",
+              "cue": "fundadores"
+            },
+            {
+              "text": "2020 a 2024",
+              "detalle": "20 % a un fondo de desarrollo",
+              "cue": "fondo de desarrollo"
+            },
+            {
+              "text": "Desde 2024",
+              "detalle": "Becas y un fondo bloqueado",
+              "cue": "becas"
+            }
+          ],
+          "vo": "¿Quién paga el desarrollo? Una parte del premio de cada bloque. En los primeros cuatro años, el 20 % fue a fundadores, inversores y empleados. De 2020 a 2024, el 20 % fue a un fondo de desarrollo repartido entre organizaciones. Y desde fines de 2024, una parte financia becas comunitarias y otra se acumula en un fondo bloqueado, cuyo uso se decidirá después. Es una discusión permanente en la comunidad."
+        }
+      ]
+    },
+    {
+      "titulo": "Reglas y uso",
+      "sub": "Más fácil de conseguir que Monero",
+      "icono": "banco",
+      "vo": "Capítulo siete. Zcash frente a las reglas.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Frente a las casas de cambio",
+          "cols": [
+            {
+              "titulo": "Monero",
+              "icono": "cruz",
+              "items": [
+                {
+                  "text": "Sacada de muchas",
+                  "cue": "sacada"
+                }
+              ]
+            },
+            {
+              "titulo": "Zcash",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Sigue en varias",
+                  "cue": "sigue"
+                },
+                {
+                  "text": "Con direcciones transparentes",
+                  "cue": "transparentes"
+                }
+              ]
+            }
+          ],
+          "vo": "Frente a las casas de cambio, Monero fue sacada de muchas. Zcash sigue en varias grandes, porque la casa de cambio puede operar solo con direcciones transparentes, cumpliendo sus reglas. Algunas igual la sacaron en ciertos países. Y en general, para retirar a una dirección blindada, primero hay que retirar a una transparente."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cómo se blinda, paso a paso",
+          "nodos": [
+            {
+              "icono": "banco",
+              "label": "Retirás de la casa de cambio",
+              "detalle": "A una dirección transparente",
+              "cue": "retirás"
+            },
+            {
+              "icono": "billetera",
+              "label": "Tu billetera la blinda",
+              "detalle": "Pasa al pozo",
+              "cue": "la blinda"
+            },
+            {
+              "icono": "candado",
+              "label": "Operás adentro",
+              "detalle": "Sin que se vea",
+              "cue": "operás adentro"
+            },
+            {
+              "icono": "reloj",
+              "label": "Salís cuando haga falta",
+              "detalle": "Con otro monto y otro momento",
+              "cue": "otro momento"
+            }
+          ],
+          "vo": "Cómo se blinda, paso a paso. Retirás de la casa de cambio a una dirección transparente, o a la parte transparente de una dirección unificada. Tu billetera la blinda: la pasa al pozo, y ese paso se ve. Después operás adentro, sin que se vea nada. Y salís solo cuando haga falta, con otro monto y en otro momento. Algunas billeteras hacen todo esto solas."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Antes de usarla",
+          "items": [
+            {
+              "text": "Las reglas cambian según el país",
+              "cue": "según el país"
+            },
+            {
+              "text": "No todas las billeteras blindan",
+              "cue": "no todas"
+            }
+          ],
+          "consejo": {
+            "text": "Usá una billetera que soporte direcciones blindadas si te importa la privacidad.",
+            "cue": "billetera que soporte"
+          },
+          "vo": "Antes de usarla, como con Monero: las reglas cambian según el país. Y no todas las billeteras blindan: algunas solo manejan direcciones transparentes, y ahí Zcash es tan privada como Bitcoin, o sea, nada. Usá una billetera que soporte direcciones blindadas si te importa la privacidad."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula en esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas alrededor de Zcash.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "ZEC",
+              "color": "#F4B728",
+              "nombre": "Zcash",
+              "rol": "La única moneda de la red",
+              "cue": "zcash"
+            },
+            {
+              "ticker": "XMR",
+              "color": "#FF6600",
+              "nombre": "Monero",
+              "rol": "La otra privada",
+              "cue": "monero"
+            },
+            {
+              "ticker": "BTC",
+              "color": "#F7931A",
+              "nombre": "Bitcoin",
+              "rol": "El código de base",
+              "cue": "bitcoin"
+            }
+          ],
+          "vo": "En Zcash hay una sola moneda: el zcash, o ZEC, que paga comisiones y premia a los mineros, tanto transparente como blindado. Su gran comparación es monero, la otra privada, con otra técnica. Y bitcoin es el código de base y el tope de 21 millones que comparten."
+        },
+        {
+          "kind": "ideas",
+          "head": "Lo que dejó Zcash",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Pruebas usadas en capas 2",
+              "cue": "capas 2"
+            },
+            {
+              "text": "Pruebas sin ceremonia",
+              "cue": "sin ceremonia"
+            },
+            {
+              "text": "Investigación abierta",
+              "cue": "investigación"
+            }
+          ],
+          "vo": "Lo que dejó Zcash al resto del mundo cripto. Las pruebas de conocimiento cero que hoy usan las capas 2 de Ethereum le deben mucho a su trabajo. Las pruebas sin ceremonia, Halo 2, se usan en otros proyectos. Y años de investigación abierta, publicada para que cualquiera la use."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Privacidad matemática fuerte",
+                  "cue": "matemática"
+                },
+                {
+                  "text": "Más fácil de conseguir",
+                  "cue": "más fácil"
+                },
+                {
+                  "text": "21 millones",
+                  "cue": "21 millones"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Privacidad opcional",
+                  "cue": "opcional"
+                },
+                {
+                  "text": "Fácil de usar mal",
+                  "cue": "usar mal"
+                },
+                {
+                  "text": "Debates por el financiamiento",
+                  "cue": "financiamiento"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: una privacidad matemática muy fuerte cuando se usa bien, más fácil de conseguir que Monero, y el mismo tope de 21 millones que Bitcoin. En contra: la privacidad es opcional, y mucha gente no la usa; es fácil de usar mal, entrando y saliendo del pozo; y hay debates constantes por el financiamiento del desarrollo."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo tiene sentido?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Si querés privacidad y acceso",
+                  "cue": "privacidad y acceso"
+                },
+                {
+                  "text": "Para entender el conocimiento cero",
+                  "cue": "entender"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si solo usás direcciones transparentes",
+                  "cue": "solo usás"
+                },
+                {
+                  "text": "Si tu país la restringe",
+                  "cue": "restringe"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido si querés privacidad y acceso a casas de cambio a la vez, o para entender el conocimiento cero con su caso más famoso. Pensalo dos veces si solo usás direcciones transparentes, porque entonces no hay privacidad, o si tu país la restringe."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Probar sin mostrar",
+              "cue": "probar sin mostrar"
+            },
+            {
+              "text": "Transparente o blindada",
+              "cue": "blindada"
+            },
+            {
+              "text": "La ceremonia",
+              "cue": "ceremonia"
+            },
+            {
+              "text": "21 millones y halving",
+              "cue": "21 millones"
+            },
+            {
+              "text": "Quedate en el pozo",
+              "cue": "pozo"
+            }
+          ],
+          "proximoCue": "Hedera",
+          "vo": "Recapitulando: Zcash usa pruebas de conocimiento cero para probar sin mostrar. Tiene direcciones transparentes o blindadas, y la privacidad es opcional. Empezó con una ceremonia que pedía confianza, y hoy ya no la necesita. Tiene 21 millones y halvings, como Bitcoin. Y para que la privacidad sirva, quedate en el pozo blindado. En el próximo video, un modelo muy distinto: Hedera, una red gobernada por empresas. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

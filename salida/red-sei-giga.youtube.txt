@@ -1,0 +1,36 @@
+TÍTULO
+Sei Giga: cómo leer una promesa de velocidad | Cripto desde cero
+
+DESCRIPCIÓN
+METAS DE VELOCIDAD
+
+Una red promete 200.000 operaciones por segundo. ¿Qué significa ese número?
+
+EN ESTE VIDEO
+1. Qué promete Giga
+2. Laboratorio contra uso real
+3. Qué mirar
+
+LA IDEA CLAVE
+Metas no son resultados.
+
+GLOSARIO
+- Operaciones por segundo: cuántas puede procesar una red.
+- Finalidad: cuándo una operación ya no se deshace.
+
+OJO CON
+Evaluá una red por lo que hace hoy, no por su plan.
+
+SERIE LAS GRANDES REDES · Video completo: Sei: de red de trading a red compatible con Ethereum (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Sei #Giga #Velocidad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+sei giga, tps, velocidad blockchain, sei, promesas cripto, roadmap, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,159 @@
+{
+  "slug": "red-zec-probar-sin-mostrar",
+  "titulo": "Probar algo sin mostrarlo",
+  "nivel": "Redes",
+  "descripcion": "Una prueba de conocimiento cero demuestra que algo es cierto sin revelar los datos. Es la base de Zcash. Te lo explico con una cueva.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Zcash.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Pruebas de conocimiento cero explicadas con una cueva | Cripto desde cero",
+    "descripcion": "PROBAR ALGO SIN MOSTRARLO\n\nLas pruebas de conocimiento cero permiten demostrar que algo es cierto sin revelar nada más. Zcash las usa para esconder operaciones.\n\nEN ESTE VIDEO\n1. El ejemplo de la cueva\n2. Cómo se usa en Zcash\n3. Dónde más se usa\n\nLA IDEA CLAVE\nSe prueba que es cierto, y nada más.\n\nGLOSARIO\n- Conocimiento cero: probar algo sin revelar datos.\n- zk-SNARK: un tipo de prueba corta y rápida.\n\nOJO CON\nQue una red use estas pruebas no la hace privada por sí sola: depende de cómo se usen.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Zcash #ConocimientoCero #ZK #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "conocimiento cero",
+      "zero knowledge",
+      "zk snarks",
+      "zcash",
+      "pruebas zk",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Probar",
+        "sin mostrar"
+      ],
+      "sub": "Conocimiento cero",
+      "icono": "candado",
+      "orbita": [
+        "llave",
+        "check",
+        "lupa",
+        "pregunta"
+      ],
+      "vo": "¿Se puede probar que sabés una contraseña sin decirla? Sí. Y una moneda entera se basa en eso."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "cueva"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Dos caminos",
+          "cue": "dos caminos"
+        },
+        {
+          "text": "Una puerta al fondo",
+          "cue": "puerta"
+        }
+      ],
+      "vo": "Imaginá una cueva con dos caminos que se unen al fondo por una puerta con contraseña."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "juego"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Entra sin que lo veas",
+          "cue": "sin que lo veas"
+        },
+        {
+          "text": "Sale por donde pedís",
+          "cue": "salir por un camino"
+        }
+      ],
+      "vo": "Alguien entra sin que lo veas, y vos le pedís salir por un camino. Si sabe la contraseña, siempre puede."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Muchas",
+        "veces"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Sin suerte posible",
+          "cue": "suerte"
+        }
+      ],
+      "vo": "Repetido muchas veces, ya no puede ser suerte: lo prueba sin decir la contraseña."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "En",
+        "Zcash"
+      ],
+      "nodos": [
+        {
+          "icono": "candado",
+          "label": "Datos cifrados",
+          "cue": "cifrados"
+        },
+        {
+          "icono": "check",
+          "label": "Una prueba",
+          "cue": "una prueba"
+        },
+        {
+          "icono": "red",
+          "label": "La red verifica",
+          "cue": "verifica"
+        }
+      ],
+      "vo": "En Zcash, los datos van cifrados con una prueba, y la red verifica que todo cierra sin verlos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No alcanza solo",
+      "items": [
+        {
+          "text": "Depende del uso",
+          "cue": "depende"
+        }
+      ],
+      "consejo": "La herramienta no hace todo.",
+      "vo": "Pero no alcanza solo con la técnica: la privacidad depende de cómo la uses."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Probar sin mostrar",
+          "cue": "probar"
+        },
+        {
+          "text": "Datos cifrados",
+          "cue": "cifrados"
+        },
+        {
+          "text": "Depende del uso",
+          "cue": "uso"
+        }
+      ],
+      "vo": "Probar sin mostrar, datos cifrados, y todo depende del uso. El video completo de Zcash está en el canal.",
+      "proximo": "Zcash: privacidad con pruebas matemáticas (video completo)"
+    }
+  ]
+}

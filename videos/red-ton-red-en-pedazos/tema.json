@@ -1,0 +1,181 @@
+{
+  "slug": "red-ton-red-en-pedazos",
+  "titulo": "Una red partida en pedazos",
+  "nivel": "Redes",
+  "descripcion": "Masterchain, basechain y shardchains: cómo TON se divide para escalar y por qué la teoría no siempre es la práctica.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · TON.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Una red partida en pedazos: la arquitectura de TON | Cripto desde cero",
+    "descripcion": "UNA RED PARTIDA EN PEDAZOS\n\nMasterchain, basechain y shardchains: cómo TON se divide para escalar y por qué la teoría no siempre es la práctica.\n\nEN ESTE VIDEO\n1. Qué es un shard\n2. Los tres niveles de la red\n3. Los límites de la escala\n\nLA IDEA CLAVE\nTON divide la red en partes que se crean y se unen según la carga.\n\nGLOSARIO\n- Shard: una parte de la red que procesa un grupo de cuentas.\n- Masterchain: la cadena principal que coordina.\n\nOJO CON\nLa fragmentación promete escala, pero operarla tiene límites prácticos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#TON #Sharding #Blockchain #Escalabilidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "ton sharding",
+      "arquitectura ton",
+      "masterchain",
+      "shardchains",
+      "escalabilidad blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una red",
+        "en pedazos"
+      ],
+      "sub": "Cadenas que se dividen",
+      "icono": "bloques",
+      "orbita": [
+        "bloques",
+        "red",
+        "intercambio",
+        "check"
+      ],
+      "vo": "TON no es una sola cadena: se parte en pedazos para aguantar más carga. Te explico la fragmentación."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "un shard"
+      ],
+      "sub": "Una parte de la red",
+      "icono": "bloques",
+      "orbita": [
+        "bloques",
+        "red",
+        "escudo",
+        "intercambio"
+      ],
+      "vo": "Un shard es una parte de la red que procesa un grupo de cuentas. La red lo crea cuando hay mucha carga."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Tres",
+        "niveles"
+      ],
+      "items": [
+        {
+          "text": "Masterchain",
+          "cue": "masterchain"
+        },
+        {
+          "text": "Basechain",
+          "cue": "basechain"
+        },
+        {
+          "text": "Shardchains",
+          "cue": "shardchains"
+        }
+      ],
+      "vo": "Arriba está la masterchain. Abajo, la basechain. Y dentro, las shardchains, que se dividen según la carga."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo se",
+        "divide"
+      ],
+      "nodos": [
+        {
+          "icono": "cohete",
+          "label": "Carga sube",
+          "cue": "carga sube"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Se parte",
+          "cue": "se parte"
+        },
+        {
+          "icono": "foco",
+          "label": "Más capacidad",
+          "cue": "capacidad"
+        },
+        {
+          "icono": "check",
+          "label": "Se une",
+          "cue": "se vuelven a unir"
+        }
+      ],
+      "vo": "Cuando la carga sube, la red se parte en dos. Gana capacidad. Y cuando baja, las partes se vuelven a unir."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como",
+        "una autopista"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "red",
+        "label": "Autopista",
+        "cue": "autopista"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "bloques",
+        "label": "Carriles",
+        "cue": "carriles"
+      },
+      "nota": {
+        "text": "Más carriles, más autos a la vez.",
+        "cue": "más carriles"
+      },
+      "vo": "Es como una autopista: con mucho tráfico se agregan carriles y después se cierran. Más carriles, más autos a la vez."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "La escala tiene límites",
+      "items": [
+        {
+          "text": "La red limita los shards",
+          "cue": "limita los shards"
+        },
+        {
+          "text": "Hubo un incidente en 2026",
+          "cue": "incidente"
+        }
+      ],
+      "consejo": "La teoría no es la práctica.",
+      "vo": "La red limita los shards y en 2026 hubo un incidente de rendimiento. La teoría no es la práctica."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Masterchain y basechain",
+          "cue": "masterchain"
+        },
+        {
+          "text": "Shards según la carga",
+          "cue": "se dividen"
+        },
+        {
+          "text": "La escala tiene límites",
+          "cue": "límites"
+        }
+      ],
+      "proximo": "TON: la red dentro del chat (video completo)",
+      "vo": "Masterchain, basechain y shards que se dividen con la carga. La escala tiene límites. Mirá el video completo en el canal."
+    }
+  ]
+}

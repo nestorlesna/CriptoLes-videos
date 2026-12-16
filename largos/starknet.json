@@ -1,0 +1,762 @@
+{
+  "slug": "starknet",
+  "titulo": "Starknet: la red de las pruebas STARK",
+  "red": "Starknet",
+  "color": "#EC796B",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Linea: la capa 2 de los creadores de MetaMask",
+  "miniatura": {
+    "ticker": "STRK",
+    "titulo": [
+      "Starknet",
+      "**la red de las**",
+      "**pruebas STARK**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Starknet explicada: la red de las pruebas STARK | Cripto desde cero",
+    "descripcion": "Starknet — Un profesor coinventó un tipo de prueba matemática y armó una capa 2 alrededor de ella. Starknet no copia a Ethereum: tiene su propio lenguaje, su propia máquina y pruebas que no necesitan ceremonias secretas.\n\nVigésima entrega de la serie sobre las grandes redes. Con ejemplos claros: qué hace distinta a una prueba STARK, por qué Cairo no es compatible con las aplicaciones de Ethereum, cómo se paga con STRK, qué pasó en las caídas de 2025 y 2026, y qué riesgos tiene poner bitcoin a trabajar en otra red.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Prueba STARK: prueba matemática transparente, sin configuración secreta, basada en funciones hash.\n• Cairo: el lenguaje de programación de Starknet.\n• Secuenciador: quien ordena las operaciones.\n• Bitcoin envuelto: ficha en otra red que representa un bitcoin guardado por alguien.\n\nOJO CON\nQue una red use pruebas no impide que se frene: Starknet tuvo cortes de varias horas. Y el bitcoin envuelto depende de quien guarda el bitcoin real. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Starknet #STRK #ConocimientoCero #CapasDos #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "starknet",
+      "starknet explicado",
+      "qué es starknet",
+      "strk token",
+      "pruebas stark",
+      "cairo lenguaje",
+      "starkware",
+      "rollup zk",
+      "capa 2 ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 20",
+        "titulo": [
+          "Starknet",
+          "**la red de las**",
+          "**pruebas STARK**"
+        ],
+        "sub": "Una matemática con nombre de red",
+        "ticker": "STRK",
+        "vo": "Pocas redes llevan en el nombre la matemática que las sostiene. Starknet sí: se llama así por las pruebas STARK, un tipo de demostración matemática que coinventó el mismo profesor que después fundó la empresa. Como zkSync, que vimos en el video anterior, Starknet no supone que las cuentas están bien: lo demuestra. Pero tomó un camino más radical. No copia a Ethereum: tiene su propio lenguaje, su propia máquina y su propia forma de pensar las cuentas. En este video vamos a ver quién está detrás, qué tiene de especial una prueba STARK, por qué eligió no ser compatible, qué pasó cuando la red se frenó y cómo llegó el bitcoin a Starknet. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué tiene de especial una prueba STARK?",
+              "cue": "prueba STARK"
+            },
+            {
+              "text": "¿Por qué no copiar a Ethereum?",
+              "cue": "no copiar a Ethereum"
+            },
+            {
+              "text": "¿Una red con pruebas puede frenarse?",
+              "cue": "puede frenarse"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué tiene de especial una prueba STARK frente a otras pruebas de conocimiento cero. Segunda: por qué Starknet eligió no copiar a Ethereum, si eso le hace perder todas las aplicaciones ya escritas. Tercera: una red con pruebas matemáticas, ¿puede frenarse? La respuesta a la última te va a sorprender, y explica bien qué protege una prueba y qué no."
+        }
+      ]
+    },
+    {
+      "titulo": "StarkWare y Eli Ben-Sasson",
+      "sub": "De la universidad a las aplicaciones",
+      "icono": "libro",
+      "vo": "Capítulo dos. Detrás de Starknet hay una empresa israelí y un profesor.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De la teoría a la red",
+          "eventos": [
+            {
+              "fecha": "2018",
+              "titulo": "StarkWare",
+              "detalle": "Nace la empresa",
+              "cue": "En 2018"
+            },
+            {
+              "fecha": "2020",
+              "titulo": "StarkEx",
+              "detalle": "Motor para aplicaciones",
+              "cue": "StarkEx"
+            },
+            {
+              "fecha": "nov 2021",
+              "titulo": "Starknet",
+              "detalle": "La red abre",
+              "cue": "En noviembre de 2021"
+            },
+            {
+              "fecha": "feb 2024",
+              "titulo": "Token STRK",
+              "detalle": "Reparto a usuarios",
+              "cue": "En febrero de 2024"
+            },
+            {
+              "fecha": "may 2025",
+              "titulo": "Etapa uno",
+              "detalle": "Menos dependencia del equipo",
+              "cue": "En mayo de 2025"
+            }
+          ],
+          "vo": "Eli Ben-Sasson es profesor de computación en Israel, en el instituto Technion, y es uno de los coinventores de las pruebas STARK. En 2018 fundó StarkWare con otros investigadores. Primero no hicieron una red, sino StarkEx, un motor que desde 2020 usaron aplicaciones grandes, como intercambios de derivados y juegos, para procesar operaciones afuera y probarlas en Ethereum. En noviembre de 2021 abrió Starknet, una red general donde cualquiera puede programar. En febrero de 2024 llegó el token STRK. Y en mayo de 2025, la red pasó a la etapa uno."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Motor o red",
+          "cols": [
+            {
+              "titulo": "StarkEx",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Una aplicación, un motor",
+                  "cue": "una aplicación"
+                },
+                {
+                  "text": "Lo opera cada empresa",
+                  "cue": "cada empresa"
+                }
+              ]
+            },
+            {
+              "titulo": "Starknet",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Muchas aplicaciones juntas",
+                  "cue": "muchas aplicaciones"
+                },
+                {
+                  "text": "Cualquiera programa",
+                  "cue": "cualquiera programa"
+                }
+              ]
+            }
+          ],
+          "vo": "La diferencia entre los dos productos es importante. StarkEx es un motor para una aplicación: cada empresa lo usa para su propio servicio, lo opera ella, y nadie más puede programar ahí. Starknet es una red con muchas aplicaciones juntas, donde cualquiera programa y las aplicaciones pueden interactuar entre sí. Primero vendieron el motor, que daba ingresos y probaba la tecnología, y después construyeron la red. Esa experiencia es uno de sus puntos fuertes."
+        }
+      ]
+    },
+    {
+      "titulo": "Qué es una prueba STARK",
+      "sub": "Transparente y sin ceremonias",
+      "icono": "lupa",
+      "vo": "Capítulo tres. No todas las pruebas de conocimiento cero son iguales.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Una ceremonia o ninguna",
+          "a": {
+            "icono": "grupo",
+            "label": "Otras pruebas",
+            "detalle": "A veces necesitan una ceremonia",
+            "cue": "ceremonia"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "lupa",
+            "label": "STARK",
+            "detalle": "Todo a la vista",
+            "cue": "STARK es transparente"
+          },
+          "nota": {
+            "text": "Transparente quiere decir que no hay ningún secreto inicial que alguien pueda guardar.",
+            "cue": "ningún secreto"
+          },
+          "vo": "Muchas pruebas de conocimiento cero necesitan, al principio, una ceremonia: un grupo de personas genera unos números secretos y después tiene que destruirlos. Si alguien se guardara esos secretos, podría fabricar pruebas falsas. Una prueba STARK es transparente: no necesita ceremonia. Transparente quiere decir que no hay ningún secreto inicial que alguien pueda guardar. Todo sale de matemática pública y de funciones hash, las mismas que usa Bitcoin para sus bloques."
+        },
+        {
+          "kind": "comparacion",
+          "head": "STARK contra SNARK",
+          "cols": [
+            {
+              "titulo": "SNARK",
+              "icono": "candado",
+              "items": [
+                {
+                  "text": "Prueba muy corta",
+                  "cue": "muy corta"
+                },
+                {
+                  "text": "Suele necesitar ceremonia",
+                  "cue": "necesitar ceremonia"
+                }
+              ]
+            },
+            {
+              "titulo": "STARK",
+              "icono": "escudo",
+              "items": [
+                {
+                  "text": "Prueba más grande",
+                  "cue": "más grande"
+                },
+                {
+                  "text": "Sin ceremonia, resistente a cuánticas",
+                  "cue": "resistente"
+                }
+              ]
+            }
+          ],
+          "vo": "Las dos grandes familias son SNARK y STARK. Las pruebas SNARK son muy cortas y baratas de verificar, pero muchas suelen necesitar ceremonia. Las STARK son más grandes y más caras de publicar, pero no necesitan ceremonia y, como se basan en funciones hash, se consideran resistentes a las computadoras cuánticas del futuro. En la práctica, muchas redes combinan las dos: generan una STARK y después la comprimen."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Ceremonia",
+              "definicion": "Generación inicial de números secretos que después se destruyen",
+              "cue": "Ceremonia"
+            },
+            {
+              "termino": "Función hash",
+              "definicion": "Convierte cualquier dato en una huella fija",
+              "cue": "Función hash"
+            },
+            {
+              "termino": "Resistente a cuánticas",
+              "definicion": "Que una computadora cuántica no la rompería",
+              "cue": "Resistente a cuánticas"
+            }
+          ],
+          "vo": "Tres palabras. Ceremonia: la generación inicial de números secretos que después se destruyen; funciona si al menos un participante fue honesto. Función hash: una operación que convierte cualquier dato en una huella fija, imposible de revertir. Resistente a cuánticas: que, por lo que se sabe hoy, una computadora cuántica no la rompería. Las funciones hash se consideran fuertes en ese sentido, a diferencia de otras herramientas que usan muchas redes."
+        },
+        {
+          "kind": "flujo",
+          "head": "Muchas redes, una prueba",
+          "nodos": [
+            {
+              "icono": "bloques",
+              "label": "Lotes de varias redes",
+              "cue": "lotes de varias"
+            },
+            {
+              "icono": "chip",
+              "label": "Un probador compartido",
+              "cue": "probador compartido"
+            },
+            {
+              "icono": "diario",
+              "label": "Una sola prueba en Ethereum",
+              "cue": "una sola prueba"
+            }
+          ],
+          "vo": "StarkWare tiene otro truco: un probador compartido. Junta lotes de varias redes y aplicaciones que usan su tecnología, y genera una sola prueba para todos. Esa única prueba se publica en Ethereum. Así, el costo de verificar se reparte entre muchos, y cada uno paga menos. Es como compartir un flete: el camión cuesta lo mismo, pero si llevás cargas de varios vecinos, cada uno paga una parte."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Starknet y zkSync",
+          "cols": [
+            {
+              "titulo": "zkSync",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Compatible con Ethereum",
+                  "cue": "compatible con Ethereum"
+                },
+                {
+                  "text": "Etapa cero",
+                  "cue": "etapa cero"
+                },
+                {
+                  "text": "Comisiones en ether",
+                  "cue": "comisiones"
+                }
+              ]
+            },
+            {
+              "titulo": "Starknet",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Lenguaje propio",
+                  "cue": "lenguaje propio"
+                },
+                {
+                  "text": "Etapa uno",
+                  "cue": "etapa uno"
+                },
+                {
+                  "text": "Comisiones en STRK",
+                  "cue": "comisiones"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparémosla con zkSync, la red del video anterior. Las dos demuestran con matemática que las cuentas están bien. Pero zkSync buscó ser compatible con Ethereum, para recibir sus aplicaciones, y Starknet usa un lenguaje propio. A fines de 2026, zkSync estaba en la etapa cero y Starknet en la etapa uno, con más tiempo para salir antes de un cambio de código. Y en zkSync las comisiones se pagan en ether, mientras que en Starknet también se pagan con su moneda, STRK. Mismo objetivo, caminos distintos."
+        }
+      ]
+    },
+    {
+      "titulo": "Cairo, un lenguaje propio",
+      "sub": "No copiar a Ethereum",
+      "icono": "codigo",
+      "vo": "Capítulo cuatro. La decisión más discutida de Starknet: no ser compatible con Ethereum.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Compatible o propio",
+          "cols": [
+            {
+              "titulo": "Compatible con Ethereum",
+              "icono": "intercambio",
+              "items": [
+                {
+                  "text": "Aplicaciones listas",
+                  "cue": "aplicaciones listas"
+                },
+                {
+                  "text": "Pruebas más difíciles",
+                  "cue": "Pruebas"
+                }
+              ]
+            },
+            {
+              "titulo": "Cairo",
+              "icono": "codigo",
+              "items": [
+                {
+                  "text": "Hecho para probar",
+                  "cue": "hecho para probar"
+                },
+                {
+                  "text": "Hay que reescribir",
+                  "cue": "reescribir"
+                }
+              ]
+            }
+          ],
+          "vo": "Las redes compatibles con Ethereum reciben las aplicaciones listas, pero generar pruebas sobre un sistema que no se pensó para eso es más difícil y más caro. Starknet eligió otro camino: Cairo, un lenguaje hecho para probar. Todo lo que se escribe en Cairo se puede demostrar de forma eficiente. El costo: hay que reescribir las aplicaciones y aprender un lenguaje nuevo. Por eso Starknet tiene menos aplicaciones, pero muchas fueron diseñadas para aprovechar lo que la red hace bien."
+        },
+        {
+          "kind": "ideas",
+          "head": "Lo que gana el usuario",
+          "icono": "billetera",
+          "items": [
+            {
+              "text": "Cuentas inteligentes de fábrica",
+              "detalle": "Todas son contratos",
+              "cue": "cuentas inteligentes"
+            },
+            {
+              "text": "Cálculos pesados más baratos",
+              "detalle": "Juegos y lógica compleja",
+              "cue": "cálculos pesados"
+            },
+            {
+              "text": "Varias operaciones en una",
+              "detalle": "Aprobar y usar en un paso",
+              "cue": "varias operaciones"
+            }
+          ],
+          "vo": "¿Qué gana el usuario? Primero, cuentas inteligentes de fábrica: igual que en zkSync, todas las cuentas son contratos, y pueden tener recuperación o pagar con otras monedas. Segundo, cálculos pesados más baratos, algo que aprovechan juegos que corren enteros en la red. Tercero, varias operaciones en una: aprobar un permiso y usarlo, en un solo paso. Lo que pierde: las billeteras de Ethereum no funcionan directo, y las direcciones tienen otro formato. Necesitás una billetera para Starknet."
+        }
+      ]
+    },
+    {
+      "titulo": "El token STRK",
+      "sub": "Comisiones, votos y participación",
+      "icono": "moneda",
+      "vo": "Capítulo cinco. A diferencia de otras capas 2, el token de Starknet también paga comisiones.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "El token STRK",
+          "datos": [
+            {
+              "valor": "feb 2024",
+              "etiqueta": "reparto inicial",
+              "cue": "febrero de 2024"
+            },
+            {
+              "valor": "10.000 M",
+              "etiqueta": "STRK en total",
+              "cue": "10.000 millones"
+            },
+            {
+              "valor": "3 usos",
+              "etiqueta": "comisiones, votos y participación",
+              "cue": "tres usos"
+            }
+          ],
+          "vo": "STRK llegó en febrero de 2024, con un total de 10.000 millones de unidades, y una parte se repartió entre usuarios y programadores. Tiene tres usos. Pagar comisiones: en Starknet se puede pagar con STRK, algo que no pasa en Arbitrum, Optimism o zkSync, donde se paga en ether. Votar cambios en la red. Y participar: desde fines de 2024, quienes bloquean STRK y apoyan a la red reciben recompensas. La idea es que, con el tiempo, esos participantes ayuden a ordenar las operaciones."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que conviene saber de STRK",
+          "items": [
+            {
+              "text": "Muchas monedas se liberan de a poco",
+              "cue": "poco"
+            },
+            {
+              "text": "La participación no es un plazo fijo",
+              "cue": "no es un plazo fijo"
+            },
+            {
+              "text": "Votar no garantiza nada",
+              "cue": "no garantiza"
+            }
+          ],
+          "consejo": {
+            "text": "Recompensa no es ganancia segura.",
+            "cue": "ganancia segura"
+          },
+          "vo": "Tres cosas para saber. Una parte grande de las monedas, la de inversores y equipo, se libera de a poco durante años, y eso suma oferta. La participación no es un plazo fijo: te pagan en STRK, y el valor de STRK cambia. Y votar no garantiza nada sobre el futuro de la red. Recompensa no es ganancia segura. Si alguien te ofrece participación con un rendimiento alto y garantizado, desconfiá."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Secuenciador, actualizaciones y caídas",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo seis, modo técnico. Cómo funciona la red hoy y qué falló.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cuatro piezas",
+          "capas": [
+            {
+              "titulo": "Secuenciador",
+              "detalle": "Todavía del equipo, en camino a repartirse",
+              "icono": "servidor",
+              "cue": "secuenciador"
+            },
+            {
+              "titulo": "Ejecutor",
+              "detalle": "Corre los programas de Cairo",
+              "icono": "codigo",
+              "cue": "ejecutor"
+            },
+            {
+              "titulo": "Probador",
+              "detalle": "Genera la prueba STARK",
+              "icono": "chip",
+              "cue": "probador"
+            },
+            {
+              "titulo": "Verificador en Ethereum",
+              "detalle": "Acepta o rechaza",
+              "icono": "diario",
+              "cue": "verificador"
+            }
+          ],
+          "vo": "Por dentro hay cuatro piezas. El secuenciador ordena las operaciones; todavía lo maneja el equipo, aunque en 2025 una actualización armó la estructura para repartirlo entre varios. El ejecutor corre los programas de Cairo y calcula los nuevos saldos. El probador genera la prueba STARK de que todo se hizo bien. Y el verificador en Ethereum la acepta o la rechaza. Esa actualización de 2025 también trajo confirmaciones de menos de un segundo y un nuevo sistema de comisiones."
+        },
+        {
+          "kind": "linea",
+          "head": "Dos frenadas",
+          "eventos": [
+            {
+              "fecha": "sep 2025",
+              "titulo": "Primer corte",
+              "detalle": "Varias horas sin bloques",
+              "cue": "En septiembre de 2025"
+            },
+            {
+              "fecha": "ene 2026",
+              "titulo": "Segundo corte",
+              "detalle": "Más de cuatro horas",
+              "cue": "En enero de 2026"
+            },
+            {
+              "fecha": "ene 2026",
+              "titulo": "Lo que no pasó",
+              "detalle": "La cuenta mala no llegó a Ethereum",
+              "cue": "nunca llegó a Ethereum"
+            }
+          ],
+          "vo": "Después de esa actualización, la red se frenó dos veces. En septiembre de 2025, un corte de varias horas, con problemas en el secuenciador y en servicios de conexión con Ethereum. En enero de 2026, otro, de más de cuatro horas, por una falla en el ejecutor: calculó mal unas operaciones. Pero acá está lo interesante. Esa cuenta mal hecha nunca llegó a Ethereum, porque la prueba no cerraba. Hubo que descartar unos minutos de operaciones, pero ningún usuario perdió fondos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Qué protege una prueba y qué no",
+          "items": [
+            {
+              "text": "Protege contra cuentas falsas",
+              "cue": "cuentas falsas"
+            },
+            {
+              "text": "No evita que la red se frene",
+              "cue": "no evita que la red se frene"
+            },
+            {
+              "text": "No evita perder minutos de operaciones",
+              "cue": "minutos"
+            }
+          ],
+          "consejo": {
+            "text": "Seguridad de los fondos no es lo mismo que disponibilidad.",
+            "cue": "disponibilidad"
+          },
+          "vo": "La lección es clara. Una prueba protege contra cuentas falsas: nadie puede inventar saldos. Pero no evita que la red se frene, porque eso depende del secuenciador y del software, no de la matemática. Y tampoco evita perder unos minutos de operaciones que ya parecían confirmadas. Seguridad de los fondos no es lo mismo que disponibilidad, es decir, que la red esté funcionando cuando la necesitás."
+        }
+      ]
+    },
+    {
+      "titulo": "Bitcoin en Starknet",
+      "sub": "Poner bitcoin a trabajar",
+      "icono": "bitcoin",
+      "vo": "Capítulo siete. En 2025, Starknet empezó a buscar a los poseedores de bitcoin.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo llega un bitcoin",
+          "nodos": [
+            {
+              "icono": "bitcoin",
+              "label": "Bitcoin real",
+              "detalle": "Lo guarda alguien",
+              "cue": "bitcoin real"
+            },
+            {
+              "icono": "moneda",
+              "label": "Ficha envuelta",
+              "detalle": "En Starknet",
+              "cue": "ficha envuelta"
+            },
+            {
+              "icono": "escudo",
+              "label": "Participación",
+              "detalle": "Recompensas en STRK",
+              "cue": "participación"
+            }
+          ],
+          "vo": "Un bitcoin no puede moverse solo a otra red. Lo que llega a Starknet es una ficha envuelta: alguien guarda el bitcoin real, y en Starknet se emite una ficha que lo representa. Desde 2025, esas fichas se pueden usar en la participación de la red, junto con STRK, y reciben recompensas en STRK. La idea es atraer a la enorme cantidad de bitcoin que no hace nada y, de paso, sumar más participantes a la seguridad de la red."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Bitcoin envuelto, riesgos sumados",
+          "items": [
+            {
+              "text": "Depende de quien guarda el bitcoin",
+              "cue": "quien guarda"
+            },
+            {
+              "text": "Depende del puente",
+              "cue": "del puente"
+            },
+            {
+              "text": "La recompensa es en otra moneda",
+              "cue": "otra moneda"
+            }
+          ],
+          "consejo": {
+            "text": "Un bitcoin envuelto ya no es solo bitcoin.",
+            "cue": "ya no es solo bitcoin"
+          },
+          "vo": "Los riesgos se suman. Dependés de quien guarda el bitcoin real, que puede ser una empresa o un grupo de firmantes. Dependés del puente que conecta las dos redes, y los puentes son de lo más atacado en cripto. Y la recompensa es en otra moneda, cuyo valor cambia. Un bitcoin envuelto ya no es solo bitcoin: es bitcoin más la confianza en todos los que están en el medio."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en Starknet.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "STRK",
+              "color": "#EC796B",
+              "nombre": "STRK",
+              "rol": "Comisiones, votos y participación",
+              "cue": "STRK"
+            },
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "Llega por el puente desde Ethereum",
+              "cue": "ether"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "BTC",
+              "color": "#F7931A",
+              "nombre": "Bitcoin envuelto",
+              "rol": "Para participación y préstamos",
+              "cue": "bitcoin envuelto"
+            }
+          ],
+          "vo": "STRK paga comisiones, vota y se usa en la participación. El ether llega por el puente desde Ethereum y sigue siendo muy usado. USDC es el dólar digital principal. Y el bitcoin envuelto, en varias versiones de distintos emisores, se usa para participación y préstamos. Ojo con las versiones: dos fichas que dicen bitcoin pueden tener respaldos y riesgos distintos, según quién guarde el bitcoin real."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué se hace en Starknet",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Juegos que viven en la red",
+              "detalle": "Toda la lógica, no solo los objetos",
+              "cue": "juegos que viven"
+            },
+            {
+              "text": "Préstamos y cambios",
+              "detalle": "Como en otras redes",
+              "cue": "préstamos"
+            },
+            {
+              "text": "Pagos con cuentas inteligentes",
+              "detalle": "Sin pedir ether antes",
+              "cue": "pagos"
+            }
+          ],
+          "vo": "¿Qué se hace en Starknet? Lo más llamativo son los juegos que viven en la red: no solo guardan los objetos del jugador, sino toda la lógica del juego, cada movimiento y cada regla, algo que en otras redes sería carísimo. También hay préstamos y cambios de monedas, como en cualquier red con contratos. Y pagos con cuentas inteligentes, donde una aplicación puede cubrir la comisión. Comparada con las grandes capas 2, tiene menos movimiento, pero un perfil más técnico y experimental."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Pruebas sin ceremonia",
+                  "cue": "sin ceremonia"
+                },
+                {
+                  "text": "Etapa uno",
+                  "cue": "etapa uno"
+                },
+                {
+                  "text": "Cuentas inteligentes",
+                  "cue": "cuentas inteligentes"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "No es compatible con Ethereum",
+                  "cue": "no es compatible"
+                },
+                {
+                  "text": "Caídas recientes",
+                  "cue": "caídas"
+                },
+                {
+                  "text": "Menos aplicaciones",
+                  "cue": "menos aplicaciones"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: pruebas sin ceremonia y resistentes a cuánticas, etapa uno, por encima de otras redes de pruebas, y cuentas inteligentes de fábrica. En contra: no es compatible con Ethereum, así que necesitás otra billetera y hay menos aplicaciones; tuvo caídas recientes de varias horas; y un secuenciador todavía en manos del equipo. Es la capa 2 más diferente de todas las que vimos."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Juegos y cálculos pesados",
+                  "cue": "juegos"
+                },
+                {
+                  "text": "Explorar otra forma de programar",
+                  "cue": "otra forma"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si necesitás que nunca se frene",
+                  "cue": "nunca se frene"
+                },
+                {
+                  "text": "Si buscás las aplicaciones de Ethereum",
+                  "cue": "aplicaciones de Ethereum"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para juegos y aplicaciones con cálculos pesados, y para programadores que quieren explorar otra forma de programar. Pensalo dos veces si necesitás que la red nunca se frene, por ejemplo para operaciones con plazo, o si buscás las aplicaciones de Ethereum de siempre: muchas no están, o están en versiones distintas."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "La red lleva el nombre de su prueba",
+              "cue": "nombre de su prueba"
+            },
+            {
+              "text": "STARK no necesita ceremonia",
+              "cue": "no necesita ceremonia"
+            },
+            {
+              "text": "Cairo: un lenguaje propio",
+              "cue": "lenguaje propio"
+            },
+            {
+              "text": "Una prueba no evita que la red se frene",
+              "cue": "no evita que la red se frene"
+            },
+            {
+              "text": "Bitcoin llega envuelto",
+              "cue": "llega envuelto"
+            }
+          ],
+          "proximoCue": "Linea",
+          "vo": "Recapitulando: Starknet lleva el nombre de su prueba, coinventada por su fundador. STARK no necesita ceremonia y se considera resistente a cuánticas. Cairo es un lenguaje propio, hecho para probar, aunque eso aleja a las aplicaciones de Ethereum. Una prueba no evita que la red se frene: lo vimos en 2025 y 2026. Y el bitcoin llega envuelto, con riesgos sumados. En el próximo video vamos a ver Linea, la capa 2 de los creadores de una de las billeteras más usadas del mundo. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

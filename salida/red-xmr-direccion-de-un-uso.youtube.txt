@@ -1,0 +1,36 @@
+TÍTULO
+Direcciones de un solo uso: cómo Monero esconde quién recibe | Cripto desde cero
+
+DESCRIPCIÓN
+UNA DIRECCIÓN NUEVA PARA CADA PAGO
+
+En Monero, quien te paga calcula una dirección nueva para ese pago. En la cadena no aparece la tuya.
+
+EN ESTE VIDEO
+1. La dirección publicada
+2. La dirección de un uso
+3. Cómo la reconocés
+
+LA IDEA CLAVE
+Publicás una, recibís en miles distintas.
+
+GLOSARIO
+- Dirección de un solo uso: dirección nueva por cada pago.
+- Clave privada: lo que te permite reconocer y gastar.
+
+OJO CON
+En Bitcoin, reusar una dirección facilita que te rastreen. Usá una nueva para cada pago.
+
+SERIE LAS GRANDES REDES · Video completo: Monero: la moneda que esconde todo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Monero #Direcciones #Privacidad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+stealth address, dirección de un solo uso, monero, privacidad, xmr, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,181 @@
+{
+  "slug": "red-zec-monero-o-zcash",
+  "titulo": "Monero o Zcash: dos formas de esconder",
+  "nivel": "Redes",
+  "descripcion": "Las dos monedas privadas más conocidas esconden de formas distintas. Monero mezcla con señuelos y siempre es privada; Zcash prueba sin mostrar y es opcional.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Zcash.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Monero o Zcash: dos formas de esconder | Cripto desde cero",
+    "descripcion": "MONERO O ZCASH\n\nMonero y Zcash son las monedas privadas más conocidas, pero esconden con técnicas y reglas distintas.\n\nEN ESTE VIDEO\n1. Cómo esconde cada una\n2. Siempre u opcional\n3. Acceso y reglas\n\nLA IDEA CLAVE\nNinguna es mejor en todo: cada una gana en un punto.\n\nGLOSARIO\n- Señuelo: salida de otro usada para mezclar.\n- Pozo blindado: el conjunto de monedas privadas de Zcash.\n\nOJO CON\nLas reglas sobre monedas privadas cambian según el país. Informate antes.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monero #Zcash #Privacidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "monero vs zcash",
+      "monedas privadas",
+      "monero",
+      "zcash",
+      "privacidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Monero",
+        "o Zcash"
+      ],
+      "sub": "Dos formas de esconder",
+      "icono": "candado",
+      "orbita": [
+        "grupo",
+        "lupa",
+        "balanza",
+        "moneda"
+      ],
+      "vo": "Monero y Zcash esconden tus operaciones. Pero lo hacen de formas muy distintas. Te las comparo."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Cómo",
+        "esconden"
+      ],
+      "a": {
+        "titulo": "Monero",
+        "icono": "grupo",
+        "items": [
+          {
+            "text": "Entre señuelos",
+            "cue": "señuelos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Zcash",
+        "icono": "candado",
+        "items": [
+          {
+            "text": "Prueba sin mostrar",
+            "cue": "sin mostrar"
+          }
+        ]
+      },
+      "vo": "Monero te mezcla entre señuelos. Zcash prueba que todo cierra sin mostrar nada."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "¿Siempre?"
+      ],
+      "a": {
+        "titulo": "Monero",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Siempre privada",
+            "cue": "siempre"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Zcash",
+        "icono": "etiqueta",
+        "items": [
+          {
+            "text": "Opcional",
+            "cue": "opcional"
+          }
+        ]
+      },
+      "vo": "Monero es privada siempre. En Zcash es opcional: hay direcciones transparentes y blindadas."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Acceso"
+      ],
+      "a": {
+        "titulo": "Monero",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Pocas casas de cambio",
+            "cue": "pocas"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Zcash",
+        "icono": "banco",
+        "items": [
+          {
+            "text": "Más casas de cambio",
+            "cue": "más"
+          }
+        ]
+      },
+      "vo": "Monero está en pocas casas de cambio. Zcash, en más, gracias a sus direcciones transparentes."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Cada una",
+        "gana"
+      ],
+      "items": [
+        {
+          "text": "Monero: privacidad por defecto",
+          "cue": "por defecto"
+        },
+        {
+          "text": "Zcash: matemática más fuerte",
+          "cue": "más fuerte"
+        }
+      ],
+      "vo": "Monero gana en privacidad por defecto. Zcash, en matemática más fuerte cuando se usa bien."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Reglas",
+      "items": [
+        {
+          "text": "Cambian según el país",
+          "cue": "según el país"
+        }
+      ],
+      "consejo": "Informate antes.",
+      "vo": "En las dos, las reglas cambian según el país. Informate antes de usarlas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Señuelos o pruebas",
+          "cue": "pruebas"
+        },
+        {
+          "text": "Siempre u opcional",
+          "cue": "opcional"
+        },
+        {
+          "text": "Informate antes",
+          "cue": "informate"
+        }
+      ],
+      "vo": "Señuelos o pruebas, siempre u opcional. Informate antes. El video completo de Zcash está en el canal.",
+      "proximo": "Zcash: privacidad con pruebas matemáticas (video completo)"
+    }
+  ]
+}

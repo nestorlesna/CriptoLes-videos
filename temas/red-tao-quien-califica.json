@@ -1,0 +1,144 @@
+{
+  "slug": "red-tao-quien-califica",
+  "titulo": "¿Quién decide qué respuesta es buena?",
+  "nivel": "Redes",
+  "descripcion": "En Bittensor, los validadores califican el trabajo de IA, y su voto pesa según cuántos TAO tienen. Cómo se evita que hagan trampa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bittensor.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Bittensor: quién decide qué trabajo de IA es bueno | Cripto desde cero",
+    "descripcion": "¿QUIÉN DECIDE QUÉ ES BUENO?\n\nLos validadores de Bittensor califican a los mineros. El sistema castiga a quien se aparta de la mayoría.\n\nEN ESTE VIDEO\n1. Las notas\n2. El peso de cada validador\n3. Las trampas\n\nLA IDEA CLAVE\nMuchas notas combinadas, con castigo para quien se aparta.\n\nGLOSARIO\n- Consenso de Yuma: forma de combinar las notas de los validadores.\n- Delegar: prestar tu peso a un validador.\n\nOJO CON\nUn sistema de premios automático siempre atrae a quien busca ganarle sin trabajar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bittensor #Validadores #TAO #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bittensor validadores",
+      "yuma consensus",
+      "bittensor",
+      "tao",
+      "ia",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Quién",
+        "califica?"
+      ],
+      "sub": "Validadores de Bittensor",
+      "icono": "balanza",
+      "orbita": [
+        "grupo",
+        "check",
+        "cruz",
+        "moneda"
+      ],
+      "vo": "Si nadie manda en Bittensor, ¿quién decide qué respuesta de inteligencia artificial es buena?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Los",
+        "validadores"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Ponen notas",
+          "cue": "notas"
+        }
+      ],
+      "vo": "Los validadores ponen notas a cada minero, según la regla de la subred."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Peso",
+        "por TAO"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Más TAO, más peso",
+          "cue": "más peso"
+        }
+      ],
+      "vo": "Sus notas pesan según cuántos TAO tienen bloqueados, propios o delegados. Más TAO, más peso."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Castigo",
+        "al que se aparta"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Lejos de la mayoría",
+          "cue": "mayoría"
+        }
+      ],
+      "vo": "Si un validador se aparta mucho de la mayoría, cobra menos. Así es más difícil favorecer amigos."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Las",
+        "trampas"
+      ],
+      "items": [
+        {
+          "text": "Copiar notas",
+          "cue": "copian notas"
+        },
+        {
+          "text": "Mineros tramposos",
+          "cue": "tramposos"
+        }
+      ],
+      "vo": "Las trampas: validadores que copian notas sin evaluar y mineros tramposos que copian respuestas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Premios automáticos",
+      "items": [
+        {
+          "text": "Atraen tramposos",
+          "cue": "atrae"
+        }
+      ],
+      "consejo": "Las reglas cambian seguido.",
+      "vo": "Todo sistema de premios automático atrae a quien busca ganarle sin trabajar. Por eso las reglas cambian seguido."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Notas de validadores",
+          "cue": "notas"
+        },
+        {
+          "text": "Peso por TAO",
+          "cue": "peso"
+        },
+        {
+          "text": "Trampas",
+          "cue": "trampas"
+        }
+      ],
+      "vo": "Notas de validadores, peso por TAO, y trampas que hay que frenar. El video completo de Bittensor está en el canal.",
+      "proximo": "Bittensor: un mercado de inteligencia artificial (video completo)"
+    }
+  ]
+}

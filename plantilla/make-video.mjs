@@ -250,8 +250,20 @@ function mp4Duration(file) {
   return r.status === 0 ? Number(r.stdout.trim()) : null;
 }
 
+// publicacion.csv (slug;fecha;hora;youtube;publico): fecha de publicación e id de YouTube de cada video subido.
+function publicacion() {
+  const f = join(ROOT, "publicacion.csv");
+  if (!existsSync(f)) return {};
+  return Object.fromEntries(readFileSync(f, "utf8").trim().split(/\r?\n/).slice(1).map((l) => l.split(";")).map((c) => [c[0], { fecha: c[1], hora: c[2], youtube: c[3] }]));
+}
+
 export function checklist() {
   const csv = readCsv();
+  const pub = publicacion();
+  const ytCell = (slug) => {
+    const p = pub[slug];
+    return p?.youtube ? `${p.fecha}${p.hora ? ` ${p.hora}` : ""} · [${p.youtube}](https://youtube.com/shorts/${p.youtube})` : "—";
+  };
   const specs = Object.fromEntries(
     readdirSync(join(ROOT, "temas")).filter((f) => f.endsWith(".json") && !f.startsWith("_")).map((f) => {
       const spec = JSON.parse(readFileSync(join(ROOT, "temas", f), "utf8"));
@@ -274,7 +286,7 @@ export function checklist() {
     const nivel = s?.spec.nivel || row?.nivel || "";
     if (!s) {
       next ??= `${n} · ${titulo}`;
-      return `| ${n} | ${titulo} | ${nivel} | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | ⬜ | ⬜ | ${row?.estado || ""} |`;
+      return `| ${n} | ${titulo} | ${nivel} | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | ⬜ | ⬜ | ${ytCell(slug)} | ${row?.estado || ""} |`;
     }
     fichas++;
     const { spec, file } = s;
@@ -287,20 +299,20 @@ export function checklist() {
     const notas = [spec.notas, st.vozDudas ? `🎧 voz: ${st.vozDudas} escena(s) para escuchar` : null, ...(ytWarns || []).map((w) => `⚠️ YouTube: ${w}`)].filter(Boolean).join(" · ");
     const dur = rendered ? `${mp4Duration(out)?.toFixed(1)} s` : st.duracion ? `(${st.duracion.toFixed(1)} s)` : "—";
     const mini = foundPath(`${slug}.miniatura.png`);
-    return `| ${n} | ${titulo} | ${nivel} | ✅ | ${ok(st.voz)} | ${ok(st.composicion)} | ${st.check == null ? "⬜" : st.check ? "✅" : "❌"} | ${rendered ? (stale ? "⚠️ desactualizado" : "✅") : "⬜"} | ${ytWarns ? `[${ytWarns.length ? "⚠️" : "✅"}](${rel(outPath(`${slug}.youtube.txt`))})` : "⬜"} | ${existsSync(mini) ? `[✅](${rel(mini)})` : "⬜"} | ${dur} | ${rendered ? `[${slug}.mp4](${rel(out)})` : "—"} | ${ok(spec.revisado)} | ${ok(subido)} | ${notas} |`;
+    return `| ${n} | ${titulo} | ${nivel} | ✅ | ${ok(st.voz)} | ${ok(st.composicion)} | ${st.check == null ? "⬜" : st.check ? "✅" : "❌"} | ${rendered ? (stale ? "⚠️ desactualizado" : "✅") : "⬜"} | ${ytWarns ? `[${ytWarns.length ? "⚠️" : "✅"}](${rel(outPath(`${slug}.youtube.txt`))})` : "⬜"} | ${existsSync(mini) ? `[✅](${rel(mini)})` : "⬜"} | ${dur} | ${rendered ? `[${slug}.mp4](${rel(out)})` : "—"} | ${ok(spec.revisado)} | ${ok(subido)} | ${ytCell(slug)} | ${notas} |`;
   });
   const md = `# Checklist — Cripto desde cero
 
 Generado automáticamente por \`node plantilla/make-video.mjs --checklist\` (no editar a mano).
 La lista y su orden salen de \`temas/temas.csv\`; el estado, de \`temas/<clave>.json\`, \`videos/<clave>/.pipeline.json\` y \`salida/\`.
 Para aprobar un video: \`"revisado": true\` en su JSON; las notas salen de \`"notas"\` (y de la columna estado del CSV si no hay ficha).
-Subido = el .mp4 está en \`salida/subidos/\` (lo mueve el dueño del canal después de publicarlo). Identidad visual activa: \`${identidadActiva().id}\`.
+Subido = el .mp4 está en \`salida/subidos/\` (lo mueve el dueño del canal después de publicarlo). Publicación en YouTube = fecha e id, de \`publicacion.csv\` (al subir un video se agrega ahí su fila con el id). Identidad visual activa: \`${identidadActiva().id}\`.
 **Listas de reproducción de YouTube:** los Shorts del curso básico (nivel Bienvenida a Básico) van en la lista «Cripto desde cero: el curso básico, en orden», y los de cada red (\`red-…\`) en «<Red> a fondo», después de los largos de esa red. Las listas están en orden manual, igual al de esta tabla: al subir un video nuevo hay que sumarlo a su lista en ese lugar. Ids y reglas: \`SUBIR-A-YOUTUBE.md\` → «Listas de reproducción».
 
 **Renderizados:** ${done} / ${items.length} · **Fichas:** ${fichas} · **Descripción YouTube:** ${yts} · **Subidos:** ${subidos}${next ? ` · **Próximo:** ${next}` : ""}
 
-| # | Tema | Nivel | Ficha | Voz | Composición | Check | Render | YouTube | Miniatura | Duración | Archivo | Revisado | Subido | Notas |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| # | Tema | Nivel | Ficha | Voz | Composición | Check | Render | YouTube | Miniatura | Duración | Archivo | Revisado | Subido | Publicación en YouTube | Notas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 ${rows.join("\n")}
 
 Leyenda: ✅ listo · ⬜ pendiente · ❌ falló · ⚠️ desactualizado = lo que se ve/escucha en la ficha cambió después del último render (volver a renderizar) · Duración entre paréntesis = estimada (todavía sin render).

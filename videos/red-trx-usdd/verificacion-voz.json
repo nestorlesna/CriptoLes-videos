@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "04164d1c17ba52bdb0387f9968872ee7c6554206",
+  "esperado": "Una estable promete valer un dólar. En 2022, la estable propia de Tron dejó de valerlo por un tiempo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un estable promete valer un dólar. En 2022, la estable propia de Tron dejó de valerlo por un tiempo."
+ },
+ "02": {
+  "sha": "309f722cd89ee36575ca22c0d37dfcb206352d44",
+  "esperado": "USDD nació en mayo de 2022 como estable algorítmica: no tenía dólares guardados, sino reglas de un programa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "USDD nació en mayo de 2022 como estable algoritmica, no tenía dólares guardados, sino reglas de un programa."
+ },
+ "03": {
+  "sha": "4d9722723be9c16f3f0ad933b78f7bf98b53d884",
+  "esperado": "Un mes después cayó otra estable algorítmica muy grande, y USDD perdió la paridad con el dólar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un mes después cayó otra estable algoritmica muy grande, y USDD perdió la paridad con el dólar."
+ },
+ "04": {
+  "sha": "4219521e256f907d18ad97c5548bd972d79a3943",
+  "esperado": "Después cambió: pasó a respaldarse con más valor en otras criptomonedas que el que emite.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Después cambió, pasó a respaldarse con más valor en otras criptomonedas que el que emite."
+ },
+ "05": {
+  "sha": "7d8daf5351f6d0b43694ca502c2e7ac980f58d38",
+  "esperado": "Unas guardan dólares o bonos. Otras dependen de reglas y de que la gente confíe. No son lo mismo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "unas guardan dólares o bonos, otras dependen de reglas y de que la gente confíe. No son lo mismo."
+ },
+ "06": {
+  "sha": "fc3ff787d99b94ab6813c62f8ba292367f184cfa",
+  "esperado": "Estable no significa sin riesgo. Preguntá qué hay detrás y quién controla las reservas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "estable no significa sin riesgo. Pregunta qué hay detrás y quién controla las reservas."
+ },
+ "07": {
+  "sha": "f1c69235ddac889a33485d321af0fa2344916b89",
+  "esperado": "Cada stablecoin depende de algo. Mirá el video completo de Tron en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cada stablecoin depende de algo, mira el video completo de Tron en el canal."
+ }
+}

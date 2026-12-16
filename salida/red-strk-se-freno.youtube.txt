@@ -1,0 +1,36 @@
+TÍTULO
+Starknet se frenó: qué protege una prueba y qué no | Cripto desde cero
+
+DESCRIPCIÓN
+LA RED SE FRENÓ
+
+En enero de 2026 Starknet estuvo horas sin producir bloques. Pero la cuenta mal hecha nunca llegó a Ethereum.
+
+EN ESTE VIDEO
+1. Qué pasó
+2. Qué hizo la prueba
+3. Qué no puede evitar
+
+LA IDEA CLAVE
+Seguridad de los fondos no es lo mismo que disponibilidad.
+
+GLOSARIO
+- Disponibilidad: que la red funcione cuando la necesitás.
+- Ejecutor: parte del software que calcula los nuevos saldos.
+
+OJO CON
+Operaciones que parecían confirmadas pueden descartarse si la red retrocede antes de probarlas.
+
+SERIE LAS GRANDES REDES · Video completo: Starknet: la red de las pruebas STARK (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Starknet #Seguridad #CapasDos #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+starknet caída, starknet outage, red frenada, pruebas zk, disponibilidad, capa 2, criptomonedas en español, cripto desde cero, las grandes redes

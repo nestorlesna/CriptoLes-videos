@@ -1,0 +1,166 @@
+{
+  "slug": "red-btc-primera-transaccion",
+  "titulo": "El primer envío de Bitcoin",
+  "nivel": "Redes",
+  "descripcion": "El 12 de enero de 2009 Satoshi le manda 10 bitcoins a Hal Finney. La red eran unas pocas computadoras.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin. Voz: Hal Finney.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El primer envío de Bitcoin 📨 Satoshi y Hal Finney | Cripto desde cero",
+    "descripcion": "📨 EL PRIMER ENVÍO DE BITCOIN\n\nHubo un primer envío, y el que lo recibió fue uno de los pocos que prestó atención.\n\n📚 EN ESTE VIDEO\n1️⃣ El programa sale a la luz\n2️⃣ Quién era Hal Finney\n3️⃣ El primer envío\n4️⃣ Una red diminuta\n\n💡 LA IDEA CLAVE\nToda red grande empieza chica: al principio la sostenían unos pocos aficionados.\n\n📖 GLOSARIO\n• Transacción: un envío anotado en la cadena.\n• Nodo: una computadora que guarda la cadena y la controla.\n\n⚠️ OJO CON\nLas historias de los primeros tiempos no dicen nada sobre lo que va a pasar después.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bitcoin #HalFinney #Historia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "primera transacción de bitcoin",
+      "hal finney",
+      "satoshi nakamoto",
+      "historia de bitcoin",
+      "2009",
+      "primer envío",
+      "bitcoin en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "El primer",
+        "envío"
+      ],
+      "sub": "Enero de 2009",
+      "icono": "mensaje",
+      "orbita": [
+        "bitcoin",
+        "persona",
+        "computadora",
+        "reloj"
+      ],
+      "vo": "Alguien tuvo que recibir el primer envío de Bitcoin. Pasó en enero de 2009, casi sin testigos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "9 DE ENERO",
+      "head": [
+        "Sale el",
+        "programa"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Cualquiera podía instalarlo",
+          "cue": "instalarlo"
+        },
+        {
+          "text": "Casi nadie miró",
+          "cue": "nadie"
+        }
+      ],
+      "vo": "El 9 de enero se publicó el programa. Cualquiera podía instalarlo, pero casi nadie le prestó atención."
+    },
+    {
+      "kind": "concepto",
+      "badge": "QUIÉN",
+      "head": [
+        "Hal",
+        "Finney"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Criptógrafo",
+          "cue": "criptógrafo"
+        },
+        {
+          "text": "Reportaba errores",
+          "cue": "errores"
+        }
+      ],
+      "vo": "Uno sí: Hal Finney, un criptógrafo con experiencia. Lo instaló, escribió a Satoshi y reportó errores."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "12 de enero",
+        "de 2009"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Satoshi",
+          "cue": "Satoshi"
+        },
+        {
+          "icono": "bitcoin",
+          "label": "10 bitcoins",
+          "cue": "diez"
+        },
+        {
+          "icono": "persona",
+          "label": "Hal Finney",
+          "cue": "Finney"
+        }
+      ],
+      "vo": "El 12 de enero, Satoshi le mandó diez bitcoins a Finney. Fue la primera transacción de la historia."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA RED",
+      "head": [
+        "Muy pero muy",
+        "chica"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Pocas computadoras",
+          "cue": "computadoras"
+        },
+        {
+          "text": "Aficionados",
+          "cue": "aficionados"
+        }
+      ],
+      "vo": "Durante meses, todo funcionaba con unas pocas computadoras de aficionados que probaban la idea."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con la",
+        "nostalgia"
+      ],
+      "titulo": "Si hubiera estado ahí...",
+      "items": [
+        {
+          "text": "Promesas del próximo Bitcoin",
+          "cue": "próximo"
+        },
+        {
+          "text": "Apuro por entrar",
+          "cue": "apuro"
+        }
+      ],
+      "consejo": { "text": "Desconfiá de quien **te apura** con eso.", "cue": "apuro" },
+      "vo": "Cuidado: muchas estafas prometen ser el próximo Bitcoin y te meten apuro para que no pienses."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Fue en enero de 2009",
+        "Diez bitcoins",
+        "La red era chiquita"
+      ],
+      "proximo": "Bitcoin: la historia completa y cómo funciona (video completo)",
+      "vo": "Así empezó, entre muy pocos. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

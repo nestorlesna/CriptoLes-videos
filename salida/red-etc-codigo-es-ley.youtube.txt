@@ -1,0 +1,36 @@
+TÍTULO
+¿El código es ley? El debate que partió Ethereum | Cripto desde cero
+
+DESCRIPCIÓN
+¿EL CÓDIGO ES LEY?
+
+Si un contrato hace algo injusto pero está escrito así, ¿hay que respetarlo? Esa pregunta partió Ethereum en 2016.
+
+EN ESTE VIDEO
+1. La postura de Ethereum
+2. La de Ethereum Classic
+3. Qué está en juego
+
+LA IDEA CLAVE
+Si la historia se cambia una vez, ¿se puede cambiar siempre?
+
+GLOSARIO
+- Inmutabilidad: que la historia de la cadena no se cambia.
+- Bifurcación dura: cambio de reglas que parte la red.
+
+OJO CON
+En la mayoría de las redes, si te roban, nadie va a cambiar la historia para devolverte la plata.
+
+SERIE LAS GRANDES REDES · Video completo: Ethereum Classic: el Ethereum que no quiso volver atrás (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#EthereumClassic #CodigoEsLey #Ethereum #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+código es ley, code is law, ethereum classic, the dao, inmutabilidad, criptomonedas en español, cripto desde cero, las grandes redes

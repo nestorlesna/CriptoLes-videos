@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "f05e6f2be90f5068b63955dcebbb605993802456",
+  "esperado": "Telegram creó TON, la abandonó en 2020 y volvió en 2026. Te cuento esa historia en un minuto.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Telegram creó Ton. La abandonó en 2020 y volvió en 2026. Te cuento esa historia en un minuto."
+ },
+ "02": {
+  "sha": "d6e29b20f97f09fba1c7deaa1768158bc3b1e0bb",
+  "esperado": "En 2018, Telegram vendió el token Gram por mil setecientos millones de dólares: una de las mayores ventas de la historia.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2018 Telegram vendió el token gram por 1.700 millones de dólares, una de las mayores ventas de la historia."
+ },
+ "03": {
+  "sha": "7c69951c35719315ba227acc60053af60e1c091d",
+  "esperado": "En 2019 llegó la demanda de la SEC. En 2020, el freno judicial. Telegram abandonó el proyecto. Y la comunidad lo rescató.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2019 llegó la demanda de la SEC, en 2020 el freno judicial. Telegram abandonó el proyecto y la comunidad lo rescató."
+ },
+ "04": {
+  "sha": "b762a6086a67c8289a5ff853f1a8b25f86fc4c24",
+  "esperado": "Primero fue Telegram: venta privada y token Gram. Después la comunidad: código abierto y una fundación.",
+  "score": 0.903,
+  "faltan": [],
+  "oido": "Primero fue Telegram, Venta Privada y Tokengram. Después la comunidad, Código Abierto y una fundación."
+ },
+ "05": {
+  "sha": "5195bdfaa75aea8b713be87fc328fa16c42a96b6",
+  "esperado": "En 2023 llegó la billetera. En 2024, USDT. Y en 2026, Telegram volvió como el mayor validador de la red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2023 llegó la billetera, en 2024 USDT, y en 2026 Telegram volvió como el mayor validador de la red."
+ },
+ "06": {
+  "sha": "7e91bd793184e1b6e6e652f44965e07aff30be4e",
+  "esperado": "Esa cercanía le da una distribución enorme y también un punto único de falla. Cercanía no es lo mismo que control.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Esa cercanía le da una distribución enorme y también un punto único de falla. Cercanía no es lo mismo que control."
+ },
+ "07": {
+  "sha": "df536c291efbcc52ace051dd1aecd6cb112d1347",
+  "esperado": "2018: venta de mil setecientos millones. 2020: abandono. 2026: Telegram vuelve. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "2018, venta de mil setecientos millones 2020, abandono 2026, Telegram vuelve Mira el video completo en el canal"
+ }
+}

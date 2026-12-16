@@ -1,0 +1,36 @@
+TÍTULO
+Tempo: una blockchain sin moneda propia | Cripto desde cero
+
+DESCRIPCIÓN
+SIN MONEDA PROPIA
+
+Casi todas las redes te obligan a usar su ficha para pagar comisiones. Tempo no.
+
+EN ESTE VIDEO
+1. Qué es pagar comisiones
+2. Qué cambia en Tempo
+3. Por qué no hay token
+
+LA IDEA CLAVE
+Pagás el peaje con la misma plata que mandás.
+
+GLOSARIO
+- Comisión: lo que pagás para usar la red.
+- Moneda estable: cripto que busca valer un dólar.
+
+OJO CON
+Que no haya token hoy no significa que vaya a haber uno: no lo des por hecho.
+
+SERIE LAS GRANDES REDES · Video completo: Tempo: la red de pagos de Stripe (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Tempo #Stripe #MonedasEstables #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+tempo, stripe, sin token, comisiones stablecoin, monedas estables, pagos cripto, criptomonedas en español, cripto desde cero, las grandes redes

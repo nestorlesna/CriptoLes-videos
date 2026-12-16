@@ -1,0 +1,771 @@
+{
+  "slug": "bittensor",
+  "titulo": "Bittensor: un mercado de inteligencia artificial",
+  "red": "Bittensor",
+  "color": "#B8BFC6",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "World Chain: probar que sos humano",
+  "miniatura": {
+    "ticker": "TAO",
+    "titulo": [
+      "Bittensor",
+      "**un mercado de**",
+      "**inteligencia artificial**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Bittensor (TAO) explicado: minería de inteligencia artificial | Cripto desde cero",
+    "descripcion": "Bittensor — En Bitcoin, los mineros resuelven acertijos sin utilidad para asegurar la red. En Bittensor, los mineros hacen trabajos de inteligencia artificial, otros los califican, y la red reparte monedas según la calidad. Un mercado abierto de IA, con sus promesas y sus problemas.\n\nCuadragésima séptima entrega de la serie sobre las grandes redes. Con ejemplos claros: cómo funciona una subred, quién mina y quién califica, cómo se reparten los premios, qué cambió con los tokens de cada subred en 2025, cómo es la emisión de TAO con su halving y qué pasó con el robo de 2024.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Subred: competencia dentro de Bittensor para una tarea concreta.\n• Minero: quien hace el trabajo de inteligencia artificial.\n• Validador: quien califica el trabajo de los mineros.\n• Token alfa: moneda propia de cada subred.\n\nOJO CON\nQue una moneda tenga «inteligencia artificial» en la descripción no dice nada sobre su calidad. Y las subredes nuevas pueden desaparecer. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Bittensor #TAO #InteligenciaArtificial #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "bittensor",
+      "bittensor explicado",
+      "qué es bittensor",
+      "tao",
+      "inteligencia artificial cripto",
+      "subnets",
+      "dtao",
+      "ia descentralizada",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 47",
+        "titulo": [
+          "Bittensor",
+          "**un mercado de**",
+          "**inteligencia artificial**"
+        ],
+        "sub": "Minar con inteligencia artificial",
+        "ticker": "TAO",
+        "vo": "En Bitcoin, los mineros gastan electricidad resolviendo acertijos que no sirven para nada más que asegurar la red. Bittensor se preguntó: ¿y si el trabajo de los mineros fuera útil? En Bittensor, los mineros hacen tareas de inteligencia artificial, como responder preguntas o generar imágenes, otros participantes califican ese trabajo, y la red reparte monedas nuevas según la calidad. Es un mercado abierto de inteligencia artificial. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué es una subred?",
+              "cue": "subred"
+            },
+            {
+              "text": "¿Quién decide qué es bueno?",
+              "cue": "es bueno"
+            },
+            {
+              "text": "¿Qué riesgos tiene?",
+              "cue": "riesgos"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué es una subred, la unidad básica de Bittensor. Segunda: quién decide qué trabajo es bueno, si no hay un jefe. Tercera: qué riesgos tiene, porque los tiene, y bastantes."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale",
+      "sub": "Un paper firmado con seudónimo",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia de Bittensor.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia",
+          "eventos": [
+            {
+              "fecha": "2021",
+              "titulo": "Primer paper y red",
+              "detalle": "Sin venta previa",
+              "cue": "En 2021"
+            },
+            {
+              "fecha": "mar 2023",
+              "titulo": "Red actual",
+              "detalle": "Con subredes",
+              "cue": "En marzo de 2023"
+            },
+            {
+              "fecha": "jul 2024",
+              "titulo": "Robo y pausa",
+              "detalle": "Un paquete infectado",
+              "cue": "En julio de 2024"
+            },
+            {
+              "fecha": "feb 2025",
+              "titulo": "Tokens de subred",
+              "detalle": "Cada subred, su moneda",
+              "cue": "En febrero de 2025"
+            },
+            {
+              "fecha": "dic 2025",
+              "titulo": "Primer halving",
+              "detalle": "La emisión a la mitad",
+              "cue": "En diciembre de 2025"
+            }
+          ],
+          "vo": "En 2021 se publicó el primer paper, firmado con un seudónimo, y arrancó la red, sin venta previa. Detrás estaban Jacob Steeves y Ala Shaabana, que formaron la Fundación Opentensor. En marzo de 2023 llegó la red actual, organizada en subredes. En julio de 2024 hubo un robo y la red se pausó. En febrero de 2025, cada subred tuvo su propia moneda. Y en diciembre de 2025, el primer halving."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Dos formas de minar",
+          "cols": [
+            {
+              "titulo": "Bitcoin",
+              "icono": "pico",
+              "items": [
+                {
+                  "text": "Acertijos sin otro uso",
+                  "cue": "acertijos"
+                },
+                {
+                  "text": "Se verifica fácil",
+                  "cue": "se verifica fácil"
+                }
+              ]
+            },
+            {
+              "titulo": "Bittensor",
+              "icono": "foco",
+              "items": [
+                {
+                  "text": "Trabajo de IA",
+                  "cue": "trabajo de IA"
+                },
+                {
+                  "text": "Difícil de calificar",
+                  "cue": "difícil de calificar"
+                }
+              ]
+            }
+          ],
+          "vo": "Dos formas de minar. En Bitcoin, el trabajo son acertijos sin otro uso, pero se verifica fácil: cualquiera comprueba en un instante si la solución es correcta. En Bittensor, el trabajo de IA es útil, pero difícil de calificar: ¿qué respuesta es mejor? Esa es la gran diferencia, y el gran problema que la red intenta resolver."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Modelo",
+              "definicion": "Programa de IA entrenado con muchos datos",
+              "cue": "Modelo"
+            },
+            {
+              "termino": "Inferencia",
+              "definicion": "Usar un modelo para responder algo",
+              "cue": "Inferencia"
+            }
+          ],
+          "vo": "Dos palabras de inteligencia artificial. Modelo: un programa entrenado con muchos datos, que aprendió a hacer una tarea, como escribir o reconocer imágenes. Inferencia: usar un modelo ya entrenado para responder algo concreto. Muchas subredes de Bittensor premian inferencia; otras, el entrenamiento de modelos, que es mucho más caro."
+        }
+      ]
+    },
+    {
+      "titulo": "Subredes",
+      "sub": "Una competencia por tarea",
+      "icono": "red",
+      "vo": "Capítulo tres. Cómo funciona una subred.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Dentro de una subred",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "El dueño define la tarea",
+              "detalle": "Y cómo se califica",
+              "cue": "define la tarea"
+            },
+            {
+              "icono": "computadora",
+              "label": "Los mineros trabajan",
+              "detalle": "Con sus modelos y equipos",
+              "cue": "los mineros trabajan"
+            },
+            {
+              "icono": "balanza",
+              "label": "Los validadores califican",
+              "detalle": "Con notas",
+              "cue": "califican"
+            },
+            {
+              "icono": "moneda",
+              "label": "La red reparte",
+              "detalle": "Según las notas",
+              "cue": "reparte"
+            }
+          ],
+          "vo": "Dentro de una subred hay cuatro pasos. El dueño de la subred define la tarea, por ejemplo traducir textos o predecir precios del clima, y cómo se califica. Los mineros trabajan, con sus propios modelos y equipos. Los validadores califican ese trabajo con notas. Y la red reparte monedas nuevas según las notas: a mejor trabajo, más premio."
+        },
+        {
+          "kind": "analogia",
+          "head": "Un concurso permanente",
+          "a": {
+            "icono": "grupo",
+            "label": "Concursantes",
+            "detalle": "Los mineros",
+            "cue": "concursantes"
+          },
+          "simbolo": "+",
+          "b": {
+            "icono": "balanza",
+            "label": "Jurado",
+            "detalle": "Los validadores",
+            "cue": "jurado"
+          },
+          "nota": {
+            "text": "El premio se reparte todo el tiempo.",
+            "cue": "todo el tiempo"
+          },
+          "vo": "Pensalo como un concurso permanente. Los mineros son los concursantes, que presentan su trabajo una y otra vez. Los validadores son el jurado, que pone notas. Y el premio se reparte todo el tiempo, no una vez al año. Hay más de cien concursos distintos, uno por subred."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Subred",
+              "definicion": "Una competencia para una tarea",
+              "cue": "Subred"
+            },
+            {
+              "termino": "Minero",
+              "definicion": "Hace el trabajo",
+              "cue": "Minero"
+            },
+            {
+              "termino": "Validador",
+              "definicion": "Lo califica",
+              "cue": "Validador"
+            }
+          ],
+          "vo": "Tres palabras. Subred: una competencia dentro de Bittensor para una tarea concreta. Minero: quien hace el trabajo, que acá no es minar en el sentido de Bitcoin. Validador: quien lo califica, y para eso tiene que tener monedas bloqueadas, propias o delegadas por otros."
+        }
+      ]
+    },
+    {
+      "titulo": "Quién decide qué es bueno",
+      "sub": "El consenso de Yuma",
+      "icono": "balanza",
+      "vo": "Capítulo cuatro. Si no hay un jefe, ¿quién decide qué trabajo vale?",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo se combinan las notas",
+          "nodos": [
+            {
+              "icono": "grupo",
+              "label": "Cada validador pone notas",
+              "detalle": "A cada minero",
+              "cue": "pone notas"
+            },
+            {
+              "icono": "balanza",
+              "label": "Pesan según su participación",
+              "detalle": "Más TAO, más peso",
+              "cue": "más peso"
+            },
+            {
+              "icono": "cruz",
+              "label": "Se castiga al que se aparta",
+              "detalle": "De lo que dice la mayoría",
+              "cue": "se aparta"
+            }
+          ],
+          "vo": "El sistema se llama consenso de Yuma. Cada validador pone notas a cada minero. Las notas pesan según la participación del validador: más TAO bloqueado, más peso. Y se castiga al validador que se aparta mucho de lo que dice la mayoría, para que nadie favorezca a sus amigos. Así se arma una nota final para cada minero."
+        },
+        {
+          "kind": "analogia",
+          "head": "Varios profesores corrigiendo",
+          "a": {
+            "icono": "grupo",
+            "label": "Varios profesores",
+            "detalle": "Corrigen el mismo examen",
+            "cue": "varios profesores"
+          },
+          "simbolo": "+",
+          "b": {
+            "icono": "balanza",
+            "label": "Nota final",
+            "detalle": "Combinada",
+            "cue": "nota final"
+          },
+          "nota": {
+            "text": "El que pone notas raras pierde peso.",
+            "cue": "notas raras"
+          },
+          "vo": "Pensalo como varios profesores corrigiendo el mismo examen. Cada uno pone su nota, y la nota final se arma combinándolas, con más peso para los profesores con más trayectoria. Si un profesor pone notas raras, muy distintas de las de sus colegas, pierde peso y cobra menos. Funciona bien mientras la mayoría de los profesores corrija en serio."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Los problemas conocidos",
+          "items": [
+            {
+              "text": "Copiar las notas de otros",
+              "cue": "copiar"
+            },
+            {
+              "text": "Mineros que hacen trampa",
+              "cue": "trampa"
+            },
+            {
+              "text": "Pocos validadores grandes",
+              "cue": "pocos validadores"
+            }
+          ],
+          "consejo": {
+            "text": "Un sistema de premios automático siempre atrae a quienes buscan ganarle sin hacer el trabajo.",
+            "cue": "ganarle"
+          },
+          "vo": "Los problemas conocidos. Algunos validadores podían copiar las notas de otros, sin evaluar nada, y cobrar igual; la red fue cambiando reglas para evitarlo. Hay mineros que hacen trampa, copiando respuestas o adaptándose a la forma de calificar en vez de mejorar. Y pocos validadores grandes concentran mucho peso. Un sistema de premios automático siempre atrae a quienes buscan ganarle sin hacer el trabajo."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "La cadena y los tokens de subred",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Cómo está armado.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Dos niveles",
+          "capas": [
+            {
+              "titulo": "La cadena Subtensor",
+              "detalle": "Registra saldos, notas y premios",
+              "icono": "bloques",
+              "cue": "Subtensor"
+            },
+            {
+              "titulo": "Las subredes",
+              "detalle": "Trabajan fuera de la cadena",
+              "icono": "red",
+              "cue": "fuera de la cadena"
+            },
+            {
+              "titulo": "Validadores y mineros",
+              "detalle": "Se comunican directo",
+              "icono": "grupo",
+              "cue": "directo"
+            }
+          ],
+          "vo": "Hay dos niveles. Abajo, una blockchain llamada Subtensor, hecha con las herramientas de Polkadot, que registra saldos, notas y premios. Arriba, las subredes, que trabajan fuera de la cadena: el trabajo de IA no se hace en la blockchain, sería imposible. Validadores y mineros se comunican directo, por internet, y solo las notas van a la cadena."
+        },
+        {
+          "kind": "flujo",
+          "head": "Tokens de subred, desde 2025",
+          "nodos": [
+            {
+              "icono": "moneda",
+              "label": "Cada subred tiene su alfa",
+              "detalle": "Una moneda propia",
+              "cue": "su propia moneda"
+            },
+            {
+              "icono": "intercambio",
+              "label": "Se cambia por TAO",
+              "detalle": "En un fondo de la subred",
+              "cue": "fondo"
+            },
+            {
+              "icono": "grafico",
+              "label": "Más TAO adentro, más emisión",
+              "detalle": "El mercado elige",
+              "cue": "el mercado elige"
+            }
+          ],
+          "vo": "Desde febrero de 2025, cada subred tiene su propia moneda, llamada alfa. Se cambia por TAO en un fondo de la propia subred. Y cuanto más TAO hay adentro de ese fondo, más monedas nuevas recibe la subred. Antes, unos pocos validadores grandes decidían qué subred recibía más. Ahora, el mercado elige, con todo lo bueno y lo malo que eso significa."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Cuidado con los tokens de subred",
+          "items": [
+            {
+              "text": "Muy volátiles",
+              "cue": "volátiles"
+            },
+            {
+              "text": "Subredes que se cierran",
+              "cue": "se cierran"
+            },
+            {
+              "text": "Dueños con muchas monedas",
+              "cue": "dueños"
+            }
+          ],
+          "consejo": {
+            "text": "Un token de subred depende de una sola subred: si se cierra, su valor puede desaparecer.",
+            "cue": "si se cierra"
+          },
+          "vo": "Cuidado con los tokens de subred: son muy volátiles, porque hay poco dinero en cada fondo. Hay subredes que se cierran y son reemplazadas por otras. Y sus dueños suelen tener muchas monedas de su propia subred. Un token de subred depende de una sola subred: si se cierra, su valor puede desaparecer."
+        }
+      ]
+    },
+    {
+      "titulo": "TAO",
+      "sub": "21 millones y halving",
+      "icono": "moneda",
+      "vo": "Capítulo seis. La moneda principal.",
+      "escenas": [
+        {
+          "kind": "barras",
+          "head": "TAO nuevos por día",
+          "barras": [
+            {
+              "label": "Hasta dic 2025",
+              "valor": 7200,
+              "texto": "7.200",
+              "cue": "7.200"
+            },
+            {
+              "label": "Desde dic 2025",
+              "valor": 3600,
+              "texto": "3.600",
+              "actual": true,
+              "cue": "3.600"
+            },
+            {
+              "label": "Próximo halving",
+              "valor": 1800,
+              "texto": "1.800",
+              "futuro": true,
+              "cue": "1.800"
+            }
+          ],
+          "vo": "TAO copia la idea de Bitcoin: un tope de 21 millones y halvings. Hasta diciembre de 2025 se emitían unos 7.200 TAO por día. Con el primer halving pasaron a 3.600. Y el próximo los dejará en 1.800. El halving no depende de una fecha fija sino de cuántas monedas se emitieron, y el número de días puede moverse un poco."
+        },
+        {
+          "kind": "ideas",
+          "head": "Para qué sirve TAO",
+          "icono": "moneda",
+          "items": [
+            {
+              "text": "Registrar mineros y subredes",
+              "detalle": "Hay que pagar para entrar",
+              "cue": "registrar"
+            },
+            {
+              "text": "Bloquear para validar",
+              "detalle": "Propio o delegado",
+              "cue": "bloquear"
+            },
+            {
+              "text": "Elegir subredes",
+              "detalle": "Poniéndolo en sus fondos",
+              "cue": "elegir subredes"
+            }
+          ],
+          "vo": "Para qué sirve TAO. Para registrar mineros y crear subredes, porque hay que pagar para entrar. Para bloquear y validar, propio o delegado a un validador, cobrando una parte de los premios. Y para elegir subredes, poniendo TAO en sus fondos. Como en Bitcoin, no hubo venta previa: todo TAO salió de la emisión."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Antes de delegar",
+          "items": [
+            {
+              "text": "El validador cobra una parte",
+              "cue": "cobra una parte"
+            },
+            {
+              "text": "Hay que mirar qué subred",
+              "cue": "qué subred"
+            },
+            {
+              "text": "Aplicaciones falsas",
+              "cue": "falsas"
+            }
+          ],
+          "consejo": {
+            "text": "Delegá solo desde billeteras oficiales y entendiendo en qué subred quedan tus monedas.",
+            "cue": "billeteras oficiales"
+          },
+          "vo": "Antes de delegar TAO a un validador: el validador cobra una parte de tus premios, y conviene comparar. Desde 2025, hay que mirar en qué subred delegás, porque podés terminar con tokens alfa en lugar de TAO. Y hay aplicaciones falsas que imitan las billeteras de Bittensor. Delegá solo desde billeteras oficiales y entendiendo en qué subred quedan tus monedas."
+        }
+      ]
+    },
+    {
+      "titulo": "El robo de 2024",
+      "sub": "Un paquete infectado",
+      "icono": "alerta",
+      "vo": "Capítulo siete. Lo que pasó en julio de 2024.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo fue",
+          "nodos": [
+            {
+              "icono": "codigo",
+              "label": "Un paquete de software infectado",
+              "detalle": "Que muchos descargaron",
+              "cue": "paquete"
+            },
+            {
+              "icono": "llave",
+              "label": "Robaba las claves",
+              "detalle": "De las billeteras",
+              "cue": "robaba las claves"
+            },
+            {
+              "icono": "cruz",
+              "label": "Vaciaron billeteras",
+              "detalle": "Millones de dólares",
+              "cue": "vaciaron"
+            },
+            {
+              "icono": "reloj",
+              "label": "La red se pausó",
+              "detalle": "Para frenar el robo",
+              "cue": "pausó la red"
+            }
+          ],
+          "vo": "Cómo fue. Alguien publicó una versión infectada de un paquete de software de Bittensor, que muchos descargaron para manejar sus billeteras. Ese paquete robaba las claves. Con ellas, vaciaron billeteras por millones de dólares. Y la fundación pausó la red durante días para frenar el robo, algo que en una red descentralizada genera debate."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Las lecciones",
+          "items": [
+            {
+              "text": "El software también se ataca",
+              "cue": "software"
+            },
+            {
+              "text": "Alguien pudo pausar la red",
+              "cue": "pausar"
+            }
+          ],
+          "consejo": {
+            "text": "Descargá billeteras solo de fuentes oficiales, y desconfiá de una red que puede frenarse por decisión de pocos.",
+            "cue": "fuentes oficiales"
+          },
+          "vo": "Dos lecciones. El software también se ataca: no hace falta romper la blockchain si podés infectar las herramientas que usa la gente. Y alguien pudo pausar la red: protegió a los usuarios, pero mostró que pocos tienen ese poder. Descargá billeteras solo de fuentes oficiales, y desconfiá de una red que puede frenarse por decisión de pocos."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Paquete de software",
+              "definicion": "Código que otros programas descargan y usan",
+              "cue": "Paquete de software"
+            },
+            {
+              "termino": "Ataque a la cadena de suministro",
+              "definicion": "Infectar algo que muchos descargan",
+              "cue": "cadena de suministro"
+            }
+          ],
+          "vo": "Dos palabras. Paquete de software: un pedazo de código que otros programas descargan y usan, sin que el usuario lo vea. Ataque a la cadena de suministro: infectar algo que muchos descargan, en lugar de atacar a cada víctima. Es de los ataques más peligrosos, porque llega por una fuente en la que la gente ya confía."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula en esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas de Bittensor.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Dos tipos",
+          "monedas": [
+            {
+              "ticker": "TAO",
+              "color": "#B8BFC6",
+              "nombre": "TAO",
+              "rol": "La moneda principal",
+              "cue": "TAO"
+            },
+            {
+              "ticker": "α",
+              "color": "#4F7DF3",
+              "nombre": "Tokens alfa",
+              "rol": "Uno por subred",
+              "cue": "tokens alfa"
+            }
+          ],
+          "vo": "Hay dos tipos de moneda. TAO, la principal, con tope de 21 millones, que paga registros, se bloquea para validar y elige subredes. Y los tokens alfa, uno por cada subred, que se cambian por TAO en el fondo de cada una. No hay dólares digitales importantes en Bittensor."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué producen las subredes",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Texto y chat",
+              "detalle": "Modelos de lenguaje",
+              "cue": "texto"
+            },
+            {
+              "text": "Cálculo y entrenamiento",
+              "detalle": "Poder de computadoras",
+              "cue": "cálculo"
+            },
+            {
+              "text": "Predicciones",
+              "detalle": "De mercados o del clima",
+              "cue": "predicciones"
+            }
+          ],
+          "vo": "¿Qué producen las subredes? Texto y chat, con modelos de lenguaje. Cálculo y entrenamiento de modelos, alquilando poder de computadoras. Y predicciones, de mercados, del clima o de deportes. La calidad varía mucho: algunas compiten con servicios comerciales, otras producen poco y viven de la emisión."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Inteligencia artificial como gancho",
+          "items": [
+            {
+              "text": "Monedas que dicen usar IA",
+              "cue": "dicen usar"
+            },
+            {
+              "text": "Bots que prometen ganancias",
+              "cue": "bots"
+            },
+            {
+              "text": "Copias de TAO",
+              "cue": "copias"
+            }
+          ],
+          "consejo": {
+            "text": "Si te prometen ganancias porque una IA opera por vos, es una estafa conocida.",
+            "cue": "una IA opera"
+          },
+          "vo": "Un cuidado general. La inteligencia artificial es hoy el gancho favorito: monedas que dicen usar IA sin hacerlo, bots que prometen ganancias automáticas, y copias de TAO en otras redes con nombres parecidos. Si te prometen ganancias porque una IA opera por vos, es una estafa conocida."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Trabajo útil premiado",
+                  "cue": "trabajo útil"
+                },
+                {
+                  "text": "Abierto a cualquiera",
+                  "cue": "abierto"
+                },
+                {
+                  "text": "Sin venta previa",
+                  "cue": "sin venta previa"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Difícil calificar bien",
+                  "cue": "calificar bien"
+                },
+                {
+                  "text": "Emisión que paga a muchos que aportan poco",
+                  "cue": "aportan poco"
+                },
+                {
+                  "text": "Poder concentrado",
+                  "cue": "concentrado"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: premia trabajo útil en lugar de acertijos; es abierto a cualquiera que quiera minar o validar; y salió sin venta previa. En contra: es difícil calificar bien el trabajo de IA; la emisión paga a muchos que aportan poco; y el poder está concentrado en pocos validadores y en la fundación."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo tiene sentido?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Entender IA y cripto",
+                  "cue": "entender"
+                },
+                {
+                  "text": "Si sabés de IA y querés competir",
+                  "cue": "competir"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Tokens de subredes nuevas",
+                  "cue": "subredes nuevas"
+                },
+                {
+                  "text": "Promesas de ganancia por la IA",
+                  "cue": "promesas"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para entender cómo se cruzan IA y cripto, o si sabés de IA y querés competir como minero. Pensalo dos veces antes de comprar tokens de subredes nuevas, o si te hacen promesas de ganancia porque algo dice inteligencia artificial."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Minar con IA",
+              "cue": "minar con"
+            },
+            {
+              "text": "Subredes que compiten",
+              "cue": "subredes"
+            },
+            {
+              "text": "Validadores que califican",
+              "cue": "califican"
+            },
+            {
+              "text": "Tokens por subred",
+              "cue": "tokens"
+            },
+            {
+              "text": "21 millones y halving",
+              "cue": "21 millones"
+            }
+          ],
+          "proximoCue": "World Chain",
+          "vo": "Recapitulando: en Bittensor se puede minar con inteligencia artificial, haciendo trabajo útil. Hay subredes que compiten, cada una por una tarea. Los validadores califican, y la red premia según las notas. Desde 2025 hay tokens por subred. Y TAO tiene 21 millones y halving, como Bitcoin. En el próximo video, otra red cruzada con la inteligencia artificial, pero al revés: World Chain, una red para probar que sos humano. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

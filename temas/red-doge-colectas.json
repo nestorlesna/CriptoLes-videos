@@ -1,0 +1,157 @@
+{
+  "slug": "red-doge-colectas",
+  "titulo": "Un trineo olímpico pagado con dogecoins",
+  "nivel": "Redes",
+  "descripcion": "En 2014, la comunidad de Dogecoin juntó dinero para un equipo olímpico de trineo y para pozos de agua. Lo que mostró, y lo que hay que mirar en una colecta cripto.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Dogecoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Las colectas de Dogecoin: un trineo olímpico y pozos de agua | Cripto desde cero",
+    "descripcion": "UN TRINEO OLÍMPICO PAGADO CON DOGECOINS\n\nEn 2014, la comunidad de Dogecoin hizo colectas que se volvieron famosas. Así se conoció la moneda fuera del mundo cripto.\n\nEN ESTE VIDEO\n1. El equipo de trineo\n2. Los pozos de agua\n3. Qué mirar en una colecta\n\nLA IDEA CLAVE\nUna comunidad amistosa fue su mejor publicidad.\n\nGLOSARIO\n- Colecta: juntar dinero entre muchos para una causa.\n- Dirección pública: donde cualquiera puede ver lo que entra.\n\nOJO CON\nEn una colecta cripto, verificá que la dirección sea la oficial: hay copias falsas.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Dogecoin #Comunidad #DOGE #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "dogecoin",
+      "colectas cripto",
+      "donaciones cripto",
+      "doge",
+      "comunidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un trineo",
+        "olímpico"
+      ],
+      "sub": "Las colectas de Dogecoin",
+      "icono": "corazon",
+      "orbita": [
+        "grupo",
+        "moneda",
+        "mundo",
+        "regalo"
+      ],
+      "vo": "En 2014, una moneda creada como chiste ayudó a pagar el viaje de un equipo olímpico. Así pasó."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2014",
+      "head": [
+        "El equipo",
+        "de trineo"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Jamaica",
+          "cue": "Jamaica"
+        },
+        {
+          "text": "Juegos de invierno",
+          "cue": "invierno"
+        }
+      ],
+      "vo": "El equipo de trineo de Jamaica no tenía cómo viajar a los Juegos de invierno. La comunidad de Dogecoin juntó la plata."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Pozos",
+        "de agua"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Agua potable",
+          "cue": "agua potable"
+        },
+        {
+          "text": "En Kenia",
+          "cue": "Kenia"
+        }
+      ],
+      "vo": "Ese mismo año hizo otra colecta para construir pozos de agua potable en Kenia."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Lo que",
+        "mostró"
+      ],
+      "items": [
+        {
+          "text": "Pagos sin fronteras",
+          "cue": "sin fronteras"
+        },
+        {
+          "text": "Muchos aportes chicos",
+          "cue": "aportes chicos"
+        },
+        {
+          "text": "Todo a la vista",
+          "cue": "a la vista"
+        }
+      ],
+      "vo": "Mostró algo útil: pagos sin fronteras, muchos aportes chicos y todo a la vista en la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Su mejor",
+        "publicidad"
+      ],
+      "icono": "mensaje",
+      "etiquetas": [
+        {
+          "text": "Noticias en todo el mundo",
+          "cue": "noticias"
+        }
+      ],
+      "vo": "Fue su mejor publicidad: salió en noticias de todo el mundo y mucha gente la conoció así."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Colectas falsas",
+      "items": [
+        {
+          "text": "Direcciones copiadas",
+          "cue": "copiadas"
+        }
+      ],
+      "consejo": "Verificá la dirección oficial.",
+      "vo": "Pero hoy abundan las colectas falsas con direcciones copiadas. Verificá siempre la dirección oficial."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Trineo y agua",
+          "cue": "trineo"
+        },
+        {
+          "text": "Aportes chicos",
+          "cue": "aportes"
+        },
+        {
+          "text": "Cuidado con las copias",
+          "cue": "copias"
+        }
+      ],
+      "vo": "Un trineo y pozos de agua, con aportes chicos. Y cuidado con las copias. El video completo de Dogecoin está en el canal.",
+      "proximo": "Dogecoin: la moneda que empezó como un chiste (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "slug": "red-algo-silvio-micali",
+  "titulo": "El premio Turing detrás de una red",
+  "nivel": "Redes",
+  "descripcion": "Silvio Micali, coinventor de las pruebas de conocimiento cero y premio Turing 2012, fundó Algorand en 2017. Qué aportó.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Algorand.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Silvio Micali: el premio Turing que creó Algorand | Cripto desde cero",
+    "descripcion": "EL PREMIO TURING DETRÁS DE UNA RED\n\nAlgorand la fundó Silvio Micali, profesor del MIT y uno de los inventores de las pruebas de conocimiento cero.\n\nEN ESTE VIDEO\n1. Quién es Micali\n2. Qué inventó\n3. Qué trajo a Algorand\n\nLA IDEA CLAVE\nUn diseño que sale de la investigación académica.\n\nGLOSARIO\n- Premio Turing: el premio más importante de la informática.\n- Conocimiento cero: probar algo sin revelar datos.\n\nOJO CON\nUn creador famoso no garantiza el éxito ni el valor de una red.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Algorand #SilvioMicali #Criptografia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "silvio micali",
+      "algorand",
+      "premio turing",
+      "conocimiento cero",
+      "mit",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un premio",
+        "Turing"
+      ],
+      "sub": "Silvio Micali",
+      "icono": "libro",
+      "orbita": [
+        "persona",
+        "candado",
+        "foco",
+        "check"
+      ],
+      "vo": "Detrás de Algorand hay uno de los criptógrafos más importantes del mundo. Te cuento quién es."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Silvio",
+        "Micali"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Profesor del MIT",
+          "cue": "MIT"
+        }
+      ],
+      "vo": "Silvio Micali es profesor del MIT, una de las universidades más importantes del mundo."
+    },
+    {
+      "kind": "concepto",
+      "badge": "1985",
+      "head": [
+        "Conocimiento",
+        "cero"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Uno de sus inventores",
+          "cue": "inventores"
+        }
+      ],
+      "vo": "En 1985 fue uno de los inventores de las pruebas de conocimiento cero, las que usa Zcash."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2012",
+      "head": [
+        "Premio",
+        "Turing"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "El Nobel de la informática",
+          "cue": "Nobel"
+        }
+      ],
+      "vo": "En 2012 ganó el premio Turing, considerado el Nobel de la informática."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2017",
+      "head": [
+        "Algorand"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "El sorteo criptográfico",
+          "cue": "sorteo"
+        }
+      ],
+      "vo": "En 2017 fundó Algorand, con su idea de un sorteo criptográfico para elegir quién valida."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Un nombre no alcanza",
+      "items": [
+        {
+          "text": "No garantiza éxito",
+          "cue": "éxito"
+        }
+      ],
+      "consejo": "Mirá el uso real.",
+      "vo": "Pero un creador famoso no garantiza el éxito ni el valor de una red. Mirá el uso real."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Profesor del MIT",
+          "cue": "MIT"
+        },
+        {
+          "text": "Conocimiento cero",
+          "cue": "conocimiento cero"
+        },
+        {
+          "text": "Un nombre no alcanza",
+          "cue": "nombre"
+        }
+      ],
+      "vo": "Profesor del MIT y coinventor del conocimiento cero. Un nombre no alcanza. El video completo de Algorand está en el canal.",
+      "proximo": "Algorand: la red del sorteo (video completo)"
+    }
+  ]
+}

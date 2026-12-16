@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "4f74cf40d694f5b60a1516ecbee1a2841b9202ac",
+  "esperado": "El XRP Ledger no tiene mineros: se pone de acuerdo con listas de validadores de confianza. Te lo explico en un minuto.",
+  "score": 0.955,
+  "faltan": [],
+  "oido": "El XRP Layer no tiene mineros, se pone de acuerdo con listas de validadores de confianza. Te lo explico en un minuto."
+ },
+ "02": {
+  "sha": "afe16eeaa1a7a19c5ef0d024e7184287bcdccc1d",
+  "esperado": "Un validador es un nodo que revisa transacciones y vota por el próximo libro. No compite: compara y confirma.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un validador es un nodo que revisa transacciones y vota por el próximo libro. No compite, compara y confirma."
+ },
+ "03": {
+  "sha": "90a0e1fa889b5fffb126f0341d0eeb29aeef7172",
+  "esperado": "Es como una mesa de jurados: cada uno revisa y compara, y al final necesitan un acuerdo amplio, no unanimidad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una mesa de jurados, cada uno revisa y compara, y al final necesitan un acuerdo amplio, no unanimidad."
+ },
+ "04": {
+  "sha": "9ae22d123097f789c93a55d464e9cf2b6ee213a3",
+  "esperado": "Cada validador propone. Comparan en rondas. Cuando más del ochenta por ciento coincide, el libro nuevo queda cerrado.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cada validador propone, comparan en rondas. Cuando más del 80% coincide, el libro nuevo queda cerrado."
+ },
+ "05": {
+  "sha": "90292f9b6f792753e7fa60b150b36983cc28ca89",
+  "esperado": "Bitcoin usa mineros y energía. XRP usa listas de validadores, casi sin energía, y cierra en segundos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Bitcoin usa mineros y energía. XRP usa listas de validadores casi sin energía y cierra en segundos."
+ },
+ "06": {
+  "sha": "1a61a5a3d6d77b5266fce98e773c0e7bdd3fa54a",
+  "esperado": "El riesgo está en la lista: con más del veinte por ciento caído, la red se frena. La confianza no es gratis.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El riesgo está en la lista. Con más del 20% caído, la red se frena. La confianza no es gratis."
+ },
+ "07": {
+  "sha": "1e187c76c8efba61937bfd76f65ec251e9fc70ec",
+  "esperado": "Sin mineros, con listas de confianza y un acuerdo de más del ochenta por ciento. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Sin mineros, con listas de confianza y un acuerdo de más del 80%. Mira el video completo en el canal."
+ }
+}

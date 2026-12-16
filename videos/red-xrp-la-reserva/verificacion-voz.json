@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "8019a09e64a435c625ac1a3ae76f3bf08ef35d34",
+  "esperado": "En el XRP Ledger, una parte de tus XRP no se puede gastar. Se llama reserva y tiene un motivo.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "en el XRP Leisure. Una parte de tus XRP no se puede gastar, se llama Reserva y tiene un motivo."
+ },
+ "02": {
+  "sha": "0c4b56bb218d57765eb391c887b3dd6e1ce8a532",
+  "esperado": "Hoy, cada cuenta tiene que guardar un XRP, más cero coma dos por cada objeto, como una línea de confianza.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hoy cada cuenta tiene que guardar un XRP más 0,2 por cada objeto como una línea de confianza."
+ },
+ "03": {
+  "sha": "6844588ce3c56434a21ff5fefa5a442918eef95b",
+  "esperado": "Evita que alguien llene la red de cuentas basura, porque cada nodo tiene que guardarlas todas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Evita que alguien llene la red de cuentas basura, porque cada nodo tiene que guardarlas todas."
+ },
+ "04": {
+  "sha": "922cd006495d4bf87856e28c2fb4663a40b7348d",
+  "esperado": "Además, cada operación destruye un poquito de XRP: diez drops, la parte más chica de la moneda.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Además cada operación destruye un poquito de XRP 10 drops, la parte más chica de la moneda."
+ },
+ "05": {
+  "sha": "d1142fdb21a78659a5b7f73e455cc325a671d82f",
+  "esperado": "Es como el depósito de un alquiler: queda apartado mientras usás el lugar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como el depósito de un alquiler, queda apartado mientras usas el lugar."
+ },
+ "06": {
+  "sha": "80da0238666abff161a7858d2e5f31d419688bf0",
+  "esperado": "Ojo: el saldo que ves incluye la reserva. Si intentás mandar todo, la operación falla.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ojo, el saldo que ves incluye la reserva. Si intentas mandar todo, la operación falla."
+ },
+ "07": {
+  "sha": "abac2a05cb1e8d8706726be4d3ac18b03b4eb661",
+  "esperado": "Un detalle que evita sorpresas. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un detalle que evita sorpresas, mira el video completo en el canal."
+ }
+}

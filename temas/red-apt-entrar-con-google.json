@@ -1,0 +1,153 @@
+{
+  "slug": "red-apt-entrar-con-google",
+  "titulo": "Una billetera que se abre con tu cuenta de Google",
+  "nivel": "Redes",
+  "descripcion": "Aptos permite crear una cuenta entrando con Google o Apple, sin frase semilla. Qué gana en comodidad y qué riesgo suma.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Aptos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Aptos: billetera con tu cuenta de Google | Cripto desde cero",
+    "descripcion": "ENTRAR CON GOOGLE\n\nEn Aptos podés tener una cuenta sin anotar doce palabras: entrás con Google o Apple.\n\nEN ESTE VIDEO\n1. Cómo funciona\n2. Qué gana\n3. Qué riesgo suma\n\nLA IDEA CLAVE\nMás fácil, pero dependés de otra cuenta.\n\nGLOSARIO\n- Frase semilla: palabras que permiten recuperar una billetera.\n- Inicio de sesión de terceros: entrar usando una cuenta de otra empresa.\n\nOJO CON\nSi perdés o te roban esa cuenta de Google o Apple, tu billetera queda en riesgo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Aptos #Billeteras #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "aptos keyless",
+      "billetera sin frase semilla",
+      "aptos",
+      "seguridad cripto",
+      "login google cripto",
+      "billeteras",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Entrar con",
+        "Google"
+      ],
+      "sub": "Cuentas en Aptos",
+      "icono": "celular",
+      "orbita": [
+        "billetera",
+        "llave",
+        "candado",
+        "persona"
+      ],
+      "vo": "¿Y si para tener una billetera cripto no tuvieras que anotar doce palabras? En Aptos se puede."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Frase",
+        "semilla"
+      ],
+      "terminos": [
+        {
+          "termino": "Frase semilla",
+          "definicion": "Palabras para **recuperar** tu billetera.",
+          "icono": "llave"
+        }
+      ],
+      "vo": "La frase semilla son las palabras que permiten recuperar una billetera. Perderlas es perder la plata."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Aptos"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Entrás con Google o Apple",
+          "cue": "Apple"
+        }
+      ],
+      "vo": "En Aptos podés crear una cuenta entrando con Google o Apple, sin anotar ninguna frase."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "gana"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Mucho más fácil",
+          "cue": "fácil"
+        }
+      ],
+      "vo": "Gana comodidad: es mucho más fácil para alguien que recién empieza, y no hay papel que perder."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El riesgo",
+      "items": [
+        {
+          "text": "Dependés de esa cuenta",
+          "cue": "cuenta"
+        },
+        {
+          "text": "Si te la roban",
+          "cue": "roban"
+        }
+      ],
+      "consejo": {
+        "text": "Activá doble verificación.",
+        "cue": "verificación"
+      },
+      "vo": "El riesgo: dependés de esa cuenta. Si te la roban, tu billetera queda expuesta. Activá la doble verificación."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Una",
+        "regla"
+      ],
+      "items": [
+        {
+          "text": "Para probar, sirve",
+          "cue": "probar"
+        },
+        {
+          "text": "Para mucho, frase propia",
+          "cue": "frase"
+        }
+      ],
+      "vo": "Una regla: para probar con poco, sirve. Para montos grandes, mejor una billetera con frase propia."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Sin frase",
+          "cue": "frase"
+        },
+        {
+          "text": "Más fácil",
+          "cue": "fácil"
+        },
+        {
+          "text": "Otra dependencia",
+          "cue": "dependencia"
+        }
+      ],
+      "vo": "Sin frase, más fácil y con otra dependencia. El video completo de Aptos está en el canal.",
+      "proximo": "Aptos: la otra hija de Diem (video completo)"
+    }
+  ]
+}

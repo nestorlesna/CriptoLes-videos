@@ -1,0 +1,154 @@
+{
+  "slug": "red-icp-apps-por-chat",
+  "titulo": "Crear una app escribiendo en un chat",
+  "nivel": "Redes",
+  "descripcion": "Desde 2025, en Internet Computer se pueden crear aplicaciones describiéndolas con palabras a una inteligencia artificial. Qué ofrece y qué cuidar.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Internet Computer.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Crear apps por chat con IA en Internet Computer | Cripto desde cero",
+    "descripcion": "CREAR UNA APP ESCRIBIENDO EN UN CHAT\n\nUna herramienta llamada Caffeine permite describir una app con palabras y la publica en Internet Computer.\n\nEN ESTE VIDEO\n1. Cómo funciona\n2. Por qué en esta red\n3. Qué cuidar\n\nLA IDEA CLAVE\nLa app queda alojada en la red, sin servidor aparte.\n\nGLOSARIO\n- Inteligencia artificial: programas que generan texto o código a partir de instrucciones.\n- Canister: programa de Internet Computer.\n\nOJO CON\nUna app hecha por IA puede tener errores de seguridad. No guardes ahí datos delicados sin revisarla.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#InternetComputer #IA #Caffeine #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "caffeine icp",
+      "internet computer",
+      "apps con ia",
+      "icp",
+      "no code",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una app",
+        "por chat"
+      ],
+      "sub": "IA en Internet Computer",
+      "icono": "mensaje",
+      "orbita": [
+        "computadora",
+        "foco",
+        "red",
+        "alerta"
+      ],
+      "vo": "Escribís qué app querés y una inteligencia artificial la arma y la publica. En Internet Computer ya existe."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2025",
+      "head": [
+        "Caffeine"
+      ],
+      "icono": "mensaje",
+      "etiquetas": [
+        {
+          "text": "Describís con palabras",
+          "cue": "palabras"
+        }
+      ],
+      "vo": "Desde 2025, una herramienta llamada Caffeine te deja describir una app con palabras."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "mensaje",
+          "label": "Describís",
+          "cue": "describís"
+        },
+        {
+          "icono": "foco",
+          "label": "La IA programa",
+          "cue": "programa"
+        },
+        {
+          "icono": "red",
+          "label": "Queda en la red",
+          "cue": "en la red"
+        }
+      ],
+      "vo": "Describís lo que querés, la IA programa la app y queda publicada en la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por qué",
+        "acá"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Sin servidor aparte",
+          "cue": "sin servidor"
+        }
+      ],
+      "vo": "Funciona en esta red porque la app entera, con su página, vive en un canister, sin servidor aparte."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Sirve",
+        "para"
+      ],
+      "items": [
+        {
+          "text": "Probar ideas",
+          "cue": "probar ideas"
+        },
+        {
+          "text": "Apps chicas",
+          "cue": "apps chicas"
+        }
+      ],
+      "vo": "Sirve para probar ideas rápido y armar apps chicas sin saber programar."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Revisá antes",
+      "items": [
+        {
+          "text": "Errores de seguridad",
+          "cue": "errores"
+        }
+      ],
+      "consejo": "Ojo con datos delicados.",
+      "vo": "Pero una app hecha por IA puede tener errores de seguridad. No guardes datos delicados sin revisarla."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Describís",
+          "cue": "describís"
+        },
+        {
+          "text": "Queda en la red",
+          "cue": "red"
+        },
+        {
+          "text": "Revisá antes",
+          "cue": "revisá"
+        }
+      ],
+      "vo": "Describís, la IA arma, queda en la red. Pero revisá antes. El video completo de Internet Computer está en el canal.",
+      "proximo": "Internet Computer: una nube en la blockchain (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "7be3d537b9da56642fa6c2adedfdc0ce106a130c",
+  "esperado": "En Tron no pagás gas como en Ethereum. Congelás TRX y recibís energía para usar la red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Tron no pagas gas como en Ethereum, congelas TRX y recibís energía para usar la red."
+ },
+ "02": {
+  "sha": "0cdc3303b47781f05947748eea05492222f5d65a",
+  "esperado": "Tron te da dos recursos: energía para contratos y ancho de banda para transferencias.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tron te da dos recursos, energía para contratos y ancho de banda para transferencias."
+ },
+ "03": {
+  "sha": "7c76eff57addd86abace0596360eac1132883b15",
+  "esperado": "Es como un abono que se recarga: cada día volvés a tener energía. Si usás más de la que tenés, pagás aparte.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un abono que se recarga, cada día volvés a tener energía. Si usás más de la que tenés, pagás aparte."
+ },
+ "04": {
+  "sha": "200baf6235e07b1b2a1d345ae770cfdd206db49a",
+  "esperado": "Se congela TRX y se recibe energía para usar la red. Si falta, se quema TRX de tu saldo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Se congela TRX y se recibe energía para usar la red. Si falta, se quema TRX de tu saldo."
+ },
+ "05": {
+  "sha": "a6bb1de5ef3803f81c77d7f7b473e1e327908ca2",
+  "esperado": "En Ethereum pagás por operación, con precio variable. En Tron congelás y usás, con una cuota gratis diaria.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Ethereum pagás por operación con precio variable. En Tron congelás y usás con una cuota gratis diaria."
+ },
+ "06": {
+  "sha": "3220ad0c576d5f1bd10026981f8dee082012afdf",
+  "esperado": "No es gratis: inmovilizás monedas y tardás catorce días en recuperarlas. Barato no es lo mismo que gratis.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "No es gratis, inmovilizas monedas y tardas 14 días en recuperarlas. Barato no es lo mismo que gratis."
+ },
+ "07": {
+  "sha": "0ebfc684ff0ee965779196170376904134f1905c",
+  "esperado": "Tron cobra con energía, no con gas. Mirá el video completo en el canal.",
+  "score": 0.857,
+  "faltan": [],
+  "oido": "Tronc obra con energía, no con gas. Mira el video completo en el canal."
+ }
+}

@@ -31,6 +31,15 @@ Shorts de redes escritos: **114**. Bitcoin (17: 3 publicados, 14 sin producir), 
 BNB Chain (7), Tron (6), XRP Ledger (6), TON (6), Cardano (7), Polkadot (7), Avalanche (7), Sui (7), Hyperliquid (7) y 4 cruzados.
 Publicados o programados: los 3 de Bitcoin y los 14 de Ethereum, Capas 2 y Polygon. Todo lo demás está escrito y sin producir.
 
+**Actualización 2026-12-16 (guiones de las redes 16 a 50):**
+- **Redes 16–34 (Base → Berachain):** 19 largos y 114 Shorts escritos y revisados. `validar-fichas` da 0 errores y 9 avisos de subtítulo largo
+  (más de 125 caracteres: `red-bas-red-sin-moneda` f3/f4/f6, `red-arb-primera-votacion` f7, `red-op-direccion-vacia` f7,
+  `red-uni-pozo-de-monedas` f3/f5, `red-xlm-anclas` f7, `red-tempo-maquinas-pagan` f6). Los cues de los largos y la cadena de «próximo» están bien.
+- **Redes 35–50 (Cosmos → Pi Network):** 16 largos (7:56 a 9:47 estimados, 33 a 35 escenas) y 96 Shorts escritos el 2026-12-15/16. Cues,
+  íconos y largo de las voces están validados, y la pronunciación está cargada en los dos `pronunciacion.json`. **Sin voz ni render.** Los datos recientes que no se pudieron
+  confirmar en una fuente primaria están marcados «confirmar al producir» en «Datos verificados».
+- Pi Network cierra la serie: su «próximo» es «Repasá la serie completa en el canal».
+
 ## Revisión del 2026-12-06 y entrega a producción
 
 Se revisó todo lo planificado de Solana a Hyperliquid (11 largos y 41 Shorts) antes de producirlo. Quedó **validado y listo para
@@ -1056,145 +1065,1093 @@ ya lo cubre `red-trx-misma-moneda-otra-red`. Su cierre apunta a la serie complet
 | `red-x-memo-o-etiqueta` | Memo o etiqueta: el dato que no podés olvidar | Algunas redes, como XRP Ledger o TON, usan un memo o una etiqueta para saber de quién es cada depósito en una casa de cambio. | Etiqueta de destino en XRP y comentario o memo en TON (conocimiento general): confirmar con documentación oficial al producir |
 
 
-## 16. Base — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
-
-## 17. Arbitrum — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
-
-## 18. Optimism — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
-
-## 19. Robinhood Chain — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
-
-## 20. zkSync — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
-
-## 21. Starknet — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
-
-## 22. Linea — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
-
-## 23. Unichain — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
-
-## 24. MegaETH — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Capas 2 y redes de empresas sobre Ethereum.
-
-## 25. Stellar — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Pagos y dólares digitales.
-
-## 26. Tempo — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Pagos y dólares digitales.
-
-## 27. Arc — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Pagos y dólares digitales.
-
-## 28. Plasma — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Pagos y dólares digitales.
-
-## 29. Aptos — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Nueva generación.
-
-## 30. Monad — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Nueva generación.
-
-## 31. Sei — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Nueva generación.
-
-## 32. Near — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Nueva generación.
-
-## 33. Sonic — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Nueva generación.
-
-## 34. Berachain — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Nueva generación.
-
-## 35. Cosmos — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Conexión e infraestructura.
-
-## 36. Celestia — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Conexión e infraestructura.
-
-## 37. Chainlink — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Conexión e infraestructura.
-
-## 38. Litecoin — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Las clásicas.
-
-## 39. Dogecoin — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Las clásicas.
-
-## 40. Bitcoin Cash — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Las clásicas.
-
-## 41. Ethereum Classic — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Las clásicas.
-
-## 42. Monero — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Privacidad.
-
-## 43. Zcash — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Privacidad.
-
-## 44. Hedera — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
-
-## 45. Algorand — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
-
-## 46. Kaspa — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
-
-## 47. Internet Computer — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
-
-## 48. Bittensor — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
-
-## 49. World Chain — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
-
-## 50. Pi Network — por planificar
-
-Solo el nombre (agregada el 2026-12-06). Grupo: Otras muy consultadas.
+## 16. Base — 1 largo + 6 Shorts
+
+**Ángulo:** «Una casa de cambio que cotiza en bolsa construye su propia red sobre Ethereum… y no le pone moneda».
+
+### Largo — `base`
+**Ficha:** color `#0052FF` · ticker `BASE` · miniatura «Base / **la red de** / **una casa de cambio**» · sello «Historia y cómo
+funciona» · próximo: «Arbitrum: el rollup que nació en Princeton».
+
+1. **Introducción** — gancho: una empresa con millones de clientes que arma una red pública [ideas].
+2. **Por qué Coinbase armó una red** — anuncio de febrero de 2023, apertura en agosto de 2023 [linea, comparacion].
+3. **Cómo funciona** — rollup optimista explicado con el ejemplo de un envío: secuenciador, lote, Ethereum como juez [flujo, analogia].
+4. **Una red sin moneda propia** — se paga en ETH; quién cobra; la exploración de un token desde septiembre de 2025 [comparacion, dato].
+5. **De la Superchain a un código propio** — OP Stack, reparto con Optimism y la salida de febrero de 2026 [linea, comparacion].
+6. **Por dentro (técnico)** — secuenciador único, pruebas de fallas, etapa 1, consejo de seguridad, retiros [capas, alerta].
+7. **Qué se usa en Base** — billeteras con llave de acceso, pagos en USDC, memecoins (alerta) [ideas, alerta].
+8. **Monedas importantes** — ETH, USDC, cbBTC, AERO [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Base («Béis»), Coinbase («Cóinbeis», ya estaba), Superchain («Súper chein»), Jesse Pollak («Yési Pólac»),
+cbBTC («ce be, be te ce»), Aerodrome («Aerodrom»), AERO («Áero»), passkey → «llave de acceso» (decirlo en español).
+
+### Shorts de Base
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-bas-red-sin-moneda` | Una red sin moneda propia | Base no tiene token: las comisiones se pagan en ether. Por qué una red puede funcionar así y qué cambia para vos. | Sin token a fines de 2026; exploración anunciada el 15/9/2025 (verificado) |
+| `red-bas-negocio-de-la-red` | ¿Qué gana una empresa con su propia red? | Coinbase ordena las operaciones de Base y cobra las comisiones. Le paga a Ethereum por los datos y se queda con la diferencia. | Secuenciador operado por Coinbase; reparto con Optimism hasta 2026 (verificado). Sin cifras de ingresos |
+| `red-bas-dejo-optimism` | La red que dejó el código de Optimism | Base usaba el mismo código que otras redes de la Superchain. En febrero de 2026 anunció que pasaba a uno propio. Qué cambia. | Anuncio del 18/2/2026, base/base, de 3 a 6 actualizaciones por año, deja de repartir ingresos (verificado) |
+| `red-bas-sin-frase-semilla` | Una billetera sin frase semilla | En Base hay billeteras que se abren con la huella o la cara del celular. Qué es una llave de acceso y qué riesgo cambia. | Billeteras inteligentes con llaves de acceso (passkeys) en Base: conocimiento general, confirmar al producir |
+| `red-bas-confirmada-no-final` | Confirmada, pero todavía no final | En Base tu operación aparece confirmada en segundos, pero queda final cuando Ethereum la respalda. Por qué hay dos momentos. | Confirmación del secuenciador y publicación en Ethereum (mecanismo general de los rollups) |
+| `red-bas-empresa-y-red` | Coinbase y Base no son lo mismo | Una es una casa de cambio que guarda tu cripto; la otra es una red donde vos tenés tus claves. Están conectadas, pero no son iguales. | Diferencia entre custodia en la casa de cambio y uso de la red con billetera propia (conceptual) |
+## 17. Arbitrum — 1 largo + 6 Shorts
+
+**Ángulo:** «Un trabajo de universidad sobre cómo resolver discusiones se convirtió en la capa 2 que más valor guarda».
+
+### Largo — `arbitrum`
+**Ficha:** color `#28A0F0` · ticker `ARB` · miniatura «Arbitrum / **el rollup que nació** / **en Princeton**» · sello «Historia
+y cómo funciona» · próximo: «Optimism: el código que comparten muchas redes».
+
+1. **Introducción** — gancho: un árbitro que solo interviene si hay pelea [ideas].
+2. **De Princeton a una empresa** — Ed Felten, Steven Goldfeder, Harry Kalodner; Offchain Labs; red principal en 2021 [linea, analogia].
+3. **Cómo funciona: la discusión por partes** — impugnación interactiva, el ejemplo de la cuenta larga [flujo, analogia].
+4. **ARB y la DAO** — reparto de marzo de 2023, la polémica de abril de 2023, qué vota la DAO [dato, alerta, comparacion].
+5. **BoLD y el consejo de seguridad** — cualquiera puede defender la cadena desde febrero de 2025; etapa 1 [capas, alerta].
+6. **Por dentro (técnico)** — Nitro, Stylus, Timeboost [capas, glosario, comparacion].
+7. **Una red de redes** — Nova, cadenas Orbit, Robinhood Chain (julio de 2026) [flujo, tabla].
+8. **Monedas importantes** — ETH, ARB, USDC, GMX [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2, alerta].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Arbitrum («Árbitrum», ya estaba), Offchain Labs («Ofchein Labs»), Ed Felten («Ed Félten»), Steven Goldfeder («Stíven
+Góldfeder»), Harry Kalodner («Jári Kálodner»), Nitro, Nova, Orbit («Órbit»), BoLD («Bold»), Stylus («Stáilus»), Timeboost
+(«Táimbust»), AnyTrust («Eni Trast»), Robinhood («Róbinjud»), GMX («ye eme equis»), Princeton («Prínceton»).
+
+### Shorts de Arbitrum
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-arb-el-arbitro` | Un árbitro que parte la cuenta | Cuando alguien impugna en Arbitrum, la cuenta se parte a la mitad una y otra vez hasta encontrar el único paso en disputa. | Impugnación interactiva (mecanismo general de Arbitrum) |
+| `red-arb-bold` | Cualquiera puede defender la red | Desde febrero de 2025, con BoLD, cualquier persona puede defender el resultado correcto de Arbitrum sin pedir permiso. | BoLD en Arbitrum One y Nova, 12/2/2025 (verificado) |
+| `red-arb-primera-votacion` | La primera votación que salió mal | En abril de 2023, la fundación de Arbitrum pidió 750 millones de ARB, pero parte ya se había movido antes del voto. | AIP-1, abril de 2023, 750 M de ARB: conocimiento general, confirmar al producir |
+| `red-arb-timeboost` | Pagar para pasar primero | En Arbitrum existe una fila rápida que se subasta: Timeboost. Quién gana, quién cobra y por qué genera debate. | Timeboost desde 2025; más de 6 M USD a la DAO en 2025 (verificado) |
+| `red-arb-red-de-redes` | Una casa de bolsa con cadena propia | Con el código de Arbitrum, empresas y proyectos arman sus propias cadenas. La más llamativa: la de una casa de bolsa, desde julio de 2026. | Robinhood Chain: red de prueba 10/2/2026, red principal 1/7/2026, cadena Orbit (verificado) |
+| `red-arb-stylus` | Contratos en otros lenguajes | Con Stylus, en Arbitrum se pueden escribir contratos en lenguajes como Rust, no solo en Solidity. Qué gana un programador. | Stylus en Arbitrum One desde 2024: conocimiento general, confirmar al producir |
+## 18. Optimism — 1 largo + 6 Shorts
+
+**Ángulo:** «La capa 2 que regaló su código, armó una familia de redes… y vio irse a su miembro más grande».
+
+### Largo — `optimism`
+**Ficha:** color `#FF0420` · ticker `OP` · miniatura «Optimism / **el código que** / **comparten muchas redes**» · sello
+«Historia y cómo funciona» · próximo: «Robinhood Chain: acciones en una blockchain».
+
+1. **Introducción** — gancho: regalar la receta [ideas].
+2. **De Plasma a Optimism** — Plasma Group, la empresa de 2019, la red de 2021 [linea, comparacion].
+3. **Cómo funciona** — rollup optimista, pruebas de fallas desde 2024 [flujo, glosario].
+4. **El colectivo y sus dos cámaras** — Token House, Citizens' House, fondos retroactivos [capas, analogia].
+5. **El token OP** — reparto de 2022, el número raro, el error de los 20 millones [dato, alerta].
+6. **La Superchain** — OP Stack, quiénes lo usan, el reparto de ingresos [analogia, tabla].
+7. **2026: recompra y salida de Base** — recompra aprobada en enero, salida de Base en febrero, OP Enterprise [linea, comparacion].
+8. **Por dentro (técnico)** — Bedrock, secuenciador, consejo de seguridad, etapa 1 [capas, alerta].
+9. **Monedas importantes** — ETH, OP, USDC, VELO [monedas].
+10. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+11. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Optimism («Óptimism», ya estaba), OP Mainnet, OP Stack (ya estaban), Superchain, Bedrock («Bédroc»), Token House
+(«Tóquen Jaus»), Citizens' House («Sítisens Jaus»), Wintermute («Uíntermiut»), Velodrome («Vélodroum»), VELO, Karl Floersch
+(«Karl Flersh»), Jinglan Wang («Yinglan Uang»).
+
+### Shorts de Optimism
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-op-bienes-publicos` | Pagar después de que sirvió | Optimism reparte fondos a quienes ya hicieron algo útil para todos. Qué es un bien público y por qué pagar después. | Fondos retroactivos (RetroPGF) del Optimism Collective: conocimiento general, sin cifras |
+| `red-op-superchain` | Una familia de redes con el mismo código | Optimism regaló su código y armó la Superchain: redes que lo comparten y reparten ingresos. Cómo funciona la franquicia. | OP Stack y Superchain; reparto de 2,5 % o 15 % (conocimiento general, confirmar al producir) |
+| `red-op-dos-camaras` | Un gobierno con dos cámaras | En Optimism votan los que tienen tokens y también ciudadanos elegidos, con un voto por persona. Por qué separar las dos. | Token House y Citizens' House del Optimism Collective (conocimiento general, confirmar al producir) |
+| `red-op-direccion-vacia` | Veinte millones a una dirección vacía | En 2022 una empresa perdió 20 millones de OP por dar una dirección que existía en Ethereum pero no en Optimism. | Wintermute, junio de 2022, 20 M de OP, devolución parcial: conocimiento general, confirmar al producir |
+| `red-op-recompra` | Una recompra que se quedó sin plata | En enero de 2026 Optimism decidió usar la mitad de sus ingresos para comprar OP. En febrero se fue Base, que aportaba casi todo. | Recompra del 50 % aprobada el 22/1/2026; salida de Base el 18/2/2026; recompras mucho menores (verificado) |
+| `red-op-numero-raro` | El número raro del token OP | El token OP empezó con 4.294.967.296 unidades. No es casual: es dos elevado a treinta y dos, un guiño para programadores. | Suministro inicial de 4.294.967.296 OP (conocimiento general, confirmar al producir) |
+## 19. Robinhood Chain — 1 largo + 6 Shorts
+
+**Ángulo:** «Una casa de bolsa arma su propia blockchain para que las acciones se muevan como cripto. Qué se gana y qué es una ficha que sigue el precio de una acción».
+
+### Largo — `robinhood-chain`
+**Ficha:** color `#CCFF00` · ticker `HOOD` · miniatura «Robinhood Chain / **acciones en** / **una blockchain**» · sello «Historia y
+cómo funciona» · próximo: «zkSync: pruebas matemáticas en vez de confianza».
+
+1. **Introducción** — gancho: una acción que se mueve un domingo a la noche [ideas].
+2. **Quién es Robinhood** — la app sin comisiones, la restricción de enero de 2021, las fichas de acciones de 2025 [linea, alerta].
+3. **Qué es una acción tokenizada** — la ficha que sigue el precio, quién guarda la acción real [analogia, flujo, glosario].
+4. **El caso de las empresas privadas** — julio de 2025: una empresa dijo que esas fichas no eran sus acciones [alerta, comparacion].
+5. **Por qué una cadena propia** — de Arbitrum One a una cadena Orbit: red de prueba en febrero y apertura en julio de 2026 [comparacion, ideas].
+6. **Por dentro (técnico)** — cadena Orbit, ether para las comisiones, secuenciador de la empresa, publicación en Ethereum [capas, alerta].
+7. **Qué derechos tenés** — exposición al precio, sin voto, reglas por país [comparacion, tabla].
+8. **Monedas importantes** — ETH, USDC, fichas de acciones [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Robinhood («Róbinjud»), Robinhood Chain («Róbinjud Chein»), Vlad Tenev («Vlad Ténev»), Baiju Bhatt («Báiyu Bat»),
+GameStop («Guéimstop»), Orbit («Órbit»), Arbitrum (ya estaba), SpaceX («Speis Equis»), OpenAI («Óupen ei ai»).
+
+### Shorts de Robinhood Chain
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-hood-accion-tokenizada` | ¿Qué es una acción tokenizada? | Una ficha en una blockchain que sigue el precio de una acción. Quién guarda la acción real y qué tenés vos en la mano. | Mecanismo general de las acciones tokenizadas |
+| `red-hood-no-es-la-accion` | La empresa dijo: no son nuestras acciones | En 2025 se ofrecieron fichas de empresas privadas. Una de ellas salió a decir que no eran sus acciones. Qué aprender de eso. | OpenAI y SpaceX, fines de junio y principios de julio de 2025; declaración de OpenAI y respuesta de Vlad Tenev (verificado) |
+| `red-hood-bolsa-que-no-cierra` | Una bolsa que no cierra nunca | Las fichas de acciones se pueden operar un domingo a la noche. Qué ventaja tiene y qué riesgo trae un mercado que no cierra. | Operación de fichas de acciones todos los días en Robinhood Chain (verificado, julio de 2026) |
+| `red-hood-cadena-propia` | ¿Por qué una casa de bolsa arma su red? | Robinhood empezó en una red compartida y después armó la suya con el código de Arbitrum. Qué gana y qué entrega a cambio. | Fichas en Arbitrum (2025) y Robinhood Chain como cadena Orbit, julio de 2026 (verificado) |
+| `red-hood-intermediario` | El día que no pudieron comprar | En enero de 2021, una app de inversión limitó las compras de acciones de moda. Qué enseña sobre cualquier intermediario, también en cripto. | Restricción de compras de enero de 2021: conocimiento general, confirmar al producir |
+| `red-hood-quien-guarda` | ¿Quién guarda la acción de verdad? | Detrás de cada ficha de acción hay una acción real guardada por alguien. Qué es un custodio y qué pasa si falla. | Custodia y sociedad vehículo en fichas de acciones (verificado en el caso de 2025, conceptual) |
+## 20. zkSync — 1 largo + 6 Shorts
+
+**Ángulo:** «En vez de confiar y dejar una semana para reclamar, demostrar con matemática que las cuentas están bien».
+
+### Largo — `zksync`
+**Ficha:** color `#8C8DFC` · ticker `ZK` · miniatura «zkSync / **pruebas en vez** / **de confianza**» · sello «Historia y cómo
+funciona» · próximo: «Starknet: la red de las pruebas STARK».
+
+1. **Introducción** — gancho: demostrar sin mostrar [ideas].
+2. **Matter Labs y los primeros años** — Alex Gluchowski, la red Lite de 2020, Era en 2023 [linea, comparacion].
+3. **Cómo funciona una prueba de validez** — el ejemplo del sudoku, prover y verificador [analogia, flujo, glosario].
+4. **Cuentas inteligentes de fábrica** — abstracción de cuentas: pagar comisión con otra moneda, recuperar acceso [comparacion, ideas].
+5. **El token ZK y su reparto** — junio de 2024, la polémica, el incidente de abril de 2025 [dato, alerta ×2].
+6. **Por dentro (técnico)** — secuenciador, probador, verificador en Ethereum; etapa 0 [capas, alerta].
+7. **Una red de redes y los bancos** — ZK Stack, cadenas privadas para bancos, cierre de la red Lite en mayo de 2026 [flujo, comparacion].
+8. **Monedas importantes** — ETH, ZK, USDC [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** zkSync / ZKsync («zeta ka sinc», ya estaba), Matter Labs («Máter Labs»), Alex Gluchowski («Álex Gluyóvski»), ZK Stack
+(«zeta ka stac»), Boojum («Búyum»), Airbender («Érbender»), Prividium («Privídium»), prover → «probador» (decirlo en español).
+
+### Shorts de zkSync
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-zks-el-sudoku` | Demostrar en vez de confiar | zkSync manda a Ethereum una prueba de que cada lote está bien. Comprobar es mucho más barato que calcular, como en un sudoku. | Mecanismo general de las pruebas de validez |
+| `red-zks-cuenta-inteligente` | Una billetera que paga en dólares | En zkSync las cuentas son programas: pueden pagar la comisión con un dólar digital o recuperarse con personas de confianza. | Abstracción de cuentas nativa en zkSync Era (conocimiento general, confirmar al producir) |
+| `red-zks-reparto-polemico` | El reparto que dejó a muchos afuera | En junio de 2024 zkSync repartió su token ZK. Los filtros contra cuentas falsas dejaron afuera a usuarios reales y hubo enojo. | Token ZK, junio de 2024, filtros contra cuentas falsas: conocimiento general, confirmar al producir |
+| `red-zks-llave-robada` | Cuando roban la llave del administrador | En abril de 2025, alguien usó una cuenta de administración de zkSync para emitir tokens no reclamados. La red no falló: falló una llave. | Incidente de abril de 2025 (~5 M USD, recuperado en gran parte): conocimiento general, confirmar al producir |
+| `red-zks-etapa-cero` | Mucha matemática, poca independencia | zkSync usa pruebas matemáticas y aun así estaba en la etapa cero a fines de 2026. Por qué la seguridad no es solo matemática. | ZKsync Era en etapa 0 al 3/12/2026 (verificado) |
+| `red-zks-bancos` | Cadenas privadas para bancos | Matter Labs ofrece cadenas privadas que mandan sus pruebas a Ethereum. Un banco muestra que sus cuentas están bien sin mostrar los datos. | Cadenas privadas para bancos (Prividium) y acuerdos de 2026: fuentes secundarias, confirmar al producir |
+## 21. Starknet — 1 largo + 6 Shorts
+
+**Ángulo:** «Un profesor que inventó una matemática y armó una red que no copia a Ethereum: lenguaje propio, pruebas sin ceremonia y bitcoin adentro».
+
+### Largo — `starknet`
+**Ficha:** color `#EC796B` · ticker `STRK` · miniatura «Starknet / **la red de las** / **pruebas STARK**» · sello «Historia y
+cómo funciona» · próximo: «Linea: la capa 2 de los creadores de MetaMask».
+
+1. **Introducción** — gancho: una matemática nombrada en una red [ideas].
+2. **StarkWare y Eli Ben-Sasson** — la universidad, StarkEx para aplicaciones, la red de 2021 [linea, comparacion].
+3. **Qué es una prueba STARK** — transparente, sin ceremonia, basada en funciones hash [analogia, comparacion, glosario].
+4. **Cairo, un lenguaje propio** — por qué no copia a Ethereum, cuentas inteligentes [comparacion, ideas].
+5. **El token STRK** — reparto de febrero de 2024, comisiones y participación [dato, alerta].
+6. **Por dentro (técnico)** — secuenciador, probador compartido, actualización de 2025, caídas de 2025 y 2026 [capas, linea, alerta].
+7. **Bitcoin en Starknet** — participación con bitcoin envuelto, riesgos [flujo, alerta].
+8. **Monedas importantes** — STRK, ETH, USDC, bitcoin envuelto [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Starknet («Stárcnet», ya estaba), STARK («Stark»), STRK (ya estaba), StarkWare («Stárcuer»), StarkEx («Stárc Ex»),
+Eli Ben-Sasson («Éli Ben Sásson»), Cairo («Cáiro»), Technion («Téknion»), Grinta («Grínta»), SHARP («Sharp»).
+
+### Shorts de Starknet
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-strk-sin-ceremonia` | Una prueba sin ceremonia secreta | Muchas pruebas de conocimiento cero necesitan una ceremonia con números secretos. Las STARK, no. Por qué importa. | STARK transparente, basada en hash (conocimiento general) |
+| `red-strk-cairo` | Una red que no copió a Ethereum | Starknet eligió un lenguaje propio, Cairo, en vez de ser compatible con Ethereum. Qué gana y qué pierde con esa decisión. | Lenguaje Cairo y no compatibilidad con la EVM (conocimiento general) |
+| `red-strk-se-freno` | Una red con pruebas también se frena | En enero de 2026 Starknet estuvo más de cuatro horas sin bloques. La prueba evitó que una cuenta mal hecha llegara a Ethereum. | Corte del 5/1/2026 de 09:42 a 14:17 UTC, operaciones descartadas, sin pérdida de fondos (verificado) |
+| `red-strk-paga-con-strk` | Una capa 2 que cobra con su propia moneda | En Arbitrum, Optimism y zkSync las comisiones se pagan en ether. En Starknet se puede pagar con STRK. Qué cambia. | Comisiones en STRK y participación desde fines de 2024 (conocimiento general, confirmar al producir) |
+| `red-strk-motor-para-apps` | Antes de la red, un motor para aplicaciones | Antes de Starknet, StarkWare vendió StarkEx: un motor que usaron intercambios y juegos para procesar afuera y probar en Ethereum. | StarkEx desde 2020 (dYdX, Immutable, Sorare): conocimiento general, confirmar al producir |
+| `red-strk-bitcoin` | Bitcoin trabajando en otra red | Desde 2025 se puede usar bitcoin envuelto en la participación de Starknet. Cómo funciona y qué riesgos se suman. | Participación con BTC en Starknet desde 2025 (verificado; cifras sin confirmar, no van) |
+## 22. Linea — 1 largo + 6 Shorts
+
+**Ángulo:** «La capa 2 de la empresa que hace una de las billeteras más usadas del mundo: pruebas matemáticas, doble quema y un secuenciador que una vez frenó a un ladrón».
+
+### Largo — `linea`
+**Ficha:** color `#61DFFF` · ticker `LINEA` · miniatura «Linea / **la capa 2 de los** / **creadores de MetaMask**» · sello
+«Historia y cómo funciona» · próximo: «Unichain: la red de un exchange descentralizado».
+
+1. **Introducción** — gancho: la billetera del zorro y su red [ideas].
+2. **Consensys, la empresa detrás** — Joseph Lubin, MetaMask, Infura, la red de 2023 [linea, comparacion].
+3. **Cómo funciona** — rollup de conocimiento cero compatible con Ethereum [flujo, glosario].
+4. **Puntos antes que moneda** — la campaña de puntos de 2023 y el token de 2025 [linea, alerta].
+5. **La doble quema** — 20 % del ether y 80 % para comprar y quemar LINEA [flujo, dato].
+6. **El día que frenó la red** — junio de 2024: el secuenciador se detuvo para frenar un robo [alerta, comparacion].
+7. **Por dentro (técnico)** — secuenciador, probador, consejo, etapa 0 [capas, alerta].
+8. **Monedas importantes** — ETH, LINEA, USDC [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Linea («Línia», ya estaba), LINEA («Línia»), Consensys («Consénsis»), MetaMask («Meta Másc»), Infura («Infiúra»),
+Joseph Lubin (ya estaba), Velocore («Vélocor»), LXP («ele equis pe»).
+
+### Shorts de Linea
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-linea-la-red-de-metamask` | La red de la billetera del zorro | La empresa que hace MetaMask también tiene su capa 2: Linea. Qué gana una empresa que tiene la billetera, el acceso y la red. | Consensys, MetaMask e Infura; Linea desde 2023 (conocimiento general y verificado) |
+| `red-linea-frenaron-la-red` | Frenaron la red para frenar un robo | En junio de 2024, Linea detuvo su secuenciador para que un atacante no sacara el dinero robado. ¿Protección o censura? | Pausa del 2/6/2024 tras el robo a Velocore: conocimiento general, confirmar al producir |
+| `red-linea-doble-quema` | Una red que quema dos monedas | Cada comisión en Linea quema un poco de ether y compra y quema LINEA. Cómo funciona la doble quema y qué no garantiza. | 20 % del ether neto se quema y 80 % compra y quema LINEA (verificado) |
+| `red-linea-puntos` | Los puntos no son dinero | Durante dos años Linea repartió puntos por usar la red. Qué son los puntos, por qué atraen tanto y por qué no son una moneda. | Campaña de puntos LXP desde 2023; token en septiembre de 2025 (conocimiento general, confirmar al producir) |
+| `red-linea-sin-fondos` | Un reparto sin fondos de inversión | El token LINEA no reservó parte para fondos de inversión. Consensys tiene el 15 %, bloqueado cinco años. Qué significa y qué no. | 15 % para Consensys bloqueado 5 años (verificado); sin parte para fondos y ~85 % ecosistema (conocimiento general, confirmar) |
+| `red-linea-retiro-en-horas` | Retirar en horas y no en una semana | En las redes optimistas, retirar a Ethereum tarda una semana. En las de pruebas, como Linea, horas. Por qué la diferencia. | Diferencia de retiros entre rollups optimistas y de pruebas (mecanismo general) |
+## 23. Unichain — 1 largo + 6 Shorts
+
+**Ángulo:** «El intercambio descentralizado más grande de Ethereum se armó su propia red, para que el orden de las operaciones deje de favorecer a unos pocos».
+
+### Largo — `unichain`
+**Ficha:** color `#F50DB4` · ticker `UNI` · miniatura «Unichain / **la red de un** / **exchange descentralizado**» · sello
+«Historia y cómo funciona» · próximo: «MegaETH: la apuesta por el tiempo real».
+
+1. **Introducción** — gancho: un intercambio sin empresa que arma una red [ideas].
+2. **Qué es Uniswap** — fondos de liquidez y fórmula, Hayden Adams, de 2018 a v4 [analogia, linea].
+3. **Por qué una red propia** — comisiones, orden de operaciones, valor que se iba a otros [comparacion, ideas].
+4. **Cómo funciona** — OP Stack, Superchain, bloques de 1 s y sub-bloques [flujo, glosario].
+5. **El orden justo** — armado de bloques en un entorno seguro de hardware, MEV [analogia, alerta].
+6. **UNI y la quema** — la activación de comisiones de diciembre de 2025, 100 M quemados, ingresos de Unichain [linea, dato, alerta].
+7. **Por dentro (técnico)** — secuenciador, pruebas de fallas, red de validación [capas, alerta].
+8. **Monedas importantes** — ETH, UNI, USDC, USDT0 [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Unichain («Iúnichein»), Uniswap («Iúniswap», ya estaba), UNI («Iuni»), Hayden Adams («Jéiden Ádams»), Flashblocks («Flash
+bloks»), Flashbots («Flash bots»), hooks («juks»).
+
+### Shorts de Unichain
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-uni-pozo-de-monedas` | Un intercambio sin nadie del otro lado | Uniswap cambia monedas con pozos de dos monedas y una fórmula, sin comprador ni vendedor. Cómo funciona un fondo de liquidez. | Mecanismo general de los fondos de liquidez |
+| `red-uni-se-cuelan` | Alguien se cuela antes que vos | El orden de las operaciones vale plata: alguien ve tu cambio y se cuela antes. Qué es el MEV y cómo te puede costar dinero. | Mecanismo general del MEV y del deslizamiento |
+| `red-uni-quema-uni` | Cinco años para que el token cobre | UNI nació en 2020 solo para votar. En diciembre de 2025 se activó el cobro de comisiones y la quema. Qué cambió. | Votación de diciembre de 2025 (~99,9 %), quema de 100 M UNI, ingresos de Unichain a la quema (verificado) |
+| `red-uni-sub-bloques` | Bloques dentro de bloques | Unichain cierra un bloque por segundo, pero te confirma en una fracción de segundo con sub-bloques. Qué son y qué garantizan. | Bloques de 1 s y sub-bloques de ~200–250 ms (conocimiento general, confirmar al producir) |
+| `red-uni-por-que-red-propia` | Una aplicación con su propia red | Uniswap funcionaba en muchas redes, pero otros cobraban sus comisiones y ordenaban sus operaciones. Por eso armó Unichain. | Unichain sobre OP Stack, en la Superchain (conocimiento general, confirmar al producir) |
+| `red-uni-token-falso` | El token falso con nombre conocido | En un intercambio abierto cualquiera crea un token con el nombre que quiera. Cómo detectar copias antes de cambiar. | Riesgo general de tokens falsos en intercambios descentralizados |
+## 24. MegaETH — 1 largo + 6 Shorts
+
+**Ángulo:** «Una capa 2 que apuesta todo a la velocidad: bloques en milisegundos con una sola computadora muy potente, y la pregunta de cuánto se resigna a cambio».
+
+### Largo — `megaeth`
+**Ficha:** color `#E8E3D5` · ticker `MEGA` · miniatura «MegaETH / **la apuesta por** / **el tiempo real**» · sello «Historia y
+cómo funciona» · próximo: «Stellar: pagos baratos entre países».
+
+1. **Introducción** — gancho: un bloque cada pocos milisegundos [ideas].
+2. **De dónde sale** — equipo, apoyo de figuras de Ethereum, venta pública, red principal en febrero de 2026 [linea].
+3. **Qué es «tiempo real»** — milisegundos, por qué importa, latencia [analogia, glosario, comparacion].
+4. **Cómo lo logra** — nodos especializados: una máquina potente que ordena, muchas livianas que revisan [flujo, capas].
+5. **El precio de la velocidad** — centralización, quién puede verificar, datos fuera de Ethereum [alerta, comparacion].
+6. **El token MEGA** — 10.000 M, más de la mitad atada a metas de uso [dato, alerta].
+7. **USDm** — un dólar digital propio cuyos ingresos recompran MEGA [flujo, alerta].
+8. **Monedas importantes** [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** MegaETH («Méga i ti eich»), MEGA («Méga»), USDm («u ese de eme»), EigenDA («Áiguen de a»).
+
+### Shorts de MegaETH
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-mega-tiempo-real` | Una blockchain en tiempo real | MegaETH confirma en milisegundos, no en segundos. Para qué sirve tanta velocidad y para qué no hace falta. | Red principal 9/2/2026 (verificado); mini bloques de ~10 ms (conocimiento general, confirmar) |
+| `red-mega-un-chef` | Un chef que cocina todo | En MegaETH una sola máquina muy potente ejecuta todo y las demás copian el resultado. Cómo funciona y qué riesgo tiene. | Nodos especializados: secuenciador potente, nodos que replican, probadores (conocimiento general, confirmar) |
+| `red-mega-datos-afuera` | Una capa 2 que no guarda sus datos en Ethereum | MegaETH publica los datos de sus bloques en otro servicio, no en Ethereum. Por qué lo hace y qué confianza suma. | Datos en EigenDA (conocimiento general, confirmar al producir) |
+| `red-mega-token-con-metas` | Un token que se libera con metas | Más de la mitad de MEGA se libera solo si la red cumple metas de uso. Qué es un KPI y por qué no es una garantía. | 10.000 M MEGA, 53,3 % atado a KPI, lanzamiento tras 10 apps (verificado) |
+| `red-mega-dolar-propio` | Una red con su propio dólar | MegaETH tiene USDm, un dólar digital cuyas ganancias se usan para recomprar su token. Cómo funciona y qué mirar. | Ingresos de USDm para recomprar MEGA (verificado); emisión con Ethena (conocimiento general, confirmar) |
+| `red-mega-padrinos` | Padrinos famosos no son garantía | MegaETH tuvo inversores conocidos y una venta con mucha más demanda que oferta. Por qué eso no dice nada de su seguridad. | Inversores de 2024 y venta pública de octubre de 2025 (conocimiento general, confirmar al producir) |
+## 25. Stellar — 1 largo + 6 Shorts
+
+**Ángulo:** «Una red de 2014 pensada para que mandar plata a otro país cueste casi nada: puntos de entrada y salida, un intercambio incorporado y la mitad de sus monedas quemadas de un día para el otro».
+
+### Largo — `stellar`
+**Ficha:** color `#FDDA24` · ticker `XLM` · miniatura «Stellar / **pagos baratos** / **entre países**» · sello «Historia y
+cómo funciona» · próximo: «Tempo: la red de pagos de Stripe».
+
+1. **Introducción** — gancho: mandar plata a otro país [ideas].
+2. **De Ripple a Stellar** — Jed McCaleb, 2014, fundación sin fines de lucro [linea, comparacion].
+3. **Cómo se pone de acuerdo** — el consenso de Stellar, quórums elegidos [analogia, glosario, alerta].
+4. **Anclas: la puerta al dinero de verdad** — anclas, MoneyGram, efectivo [flujo, alerta].
+5. **Un intercambio incorporado** — libro de órdenes nativo, pagos con conversión [flujo, ideas].
+6. **XLM y la gran quema de 2019** — lúmenes, reserva mínima, 55.000 M quemados [dato, linea, alerta].
+7. **Por dentro (técnico)** — comisiones mínimas, reserva, Soroban, activos con control del emisor [capas, comparacion].
+8. **Fondos tokenizados** — fondos del mercado de dinero en la red [ideas, alerta].
+9. **Monedas importantes** — XLM, USDC, EURC, activos de anclas [monedas].
+10. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+11. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Stellar («Stélar»), XLM («equis ele eme»), lumen («lúmen»), Jed McCaleb («Yed Mac Kéileb»), Soroban («Sóroban»),
+MoneyGram («Moni Gram»), Franklin Templeton («Fránklin Témpleton»).
+
+### Shorts de Stellar
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-xlm-anclas` | Quién convierte la plata en Stellar | Mandar dinero por Stellar cuesta casi nada. Pero para entrar y salir hace falta un ancla: una empresa que cambia dinero común por digital. | Anclas y alianza con MoneyGram desde 2021 (conocimiento general, confirmar al producir) |
+| `red-xlm-gran-quema` | La mitad de las monedas, quemadas | En 2019 la fundación de Stellar quemó 55.000 millones de XLM, casi la mitad del total. Qué dice eso de quién tenía las monedas. | Quema de ~55.000 M XLM en noviembre de 2019 y fin de la inflación (conocimiento general, confirmar al producir) |
+| `red-xlm-prima-de-ripple` | La prima de Ripple | Stellar y el XRP Ledger tienen el mismo cofundador y objetivos parecidos. En qué se parecen y en qué se separaron. | Jed McCaleb cofundó Ripple en 2012 y Stellar en 2014 (conocimiento general, confirmar al producir) |
+| `red-xlm-aceptar-moneda` | Una red donde tenés que aceptar cada moneda | En Stellar, antes de recibir un activo tenés que aceptarlo con una línea de confianza. Para qué sirve y qué protege. | Líneas de confianza y reserva mínima (mecanismo de la red) |
+| `red-xlm-fondos` | Un fondo de inversión en una blockchain | Desde 2021, una gestora tradicional registra las cuotas de un fondo en Stellar. Qué cambia y qué sigue igual. | Fondo del mercado de dinero de Franklin Templeton en Stellar desde 2021 (conocimiento general, confirmar al producir) |
+| `red-xlm-circulos` | Una red que se pone de acuerdo por confianza | Stellar no usa minería ni sorteos: cada servidor elige en quién confiar. Cómo funciona y qué pasa cuando fallan varios. | Consenso SCP con quórums; corte de mayo de 2019 (conocimiento general, confirmar al producir) |
+
+## 26. Tempo — 1 largo + 6 Shorts
+
+**Ángulo:** «Una de las empresas de cobros online más grandes del mundo armó su propia blockchain: sin moneda propia, comisiones en dólares digitales y pagos entre máquinas».
+
+### Largo — `tempo`
+**Ficha:** color `#7C6BF2` · ticker `USD` · miniatura «Tempo / **la red de pagos** / **de Stripe**» · sello «Historia y cómo
+funciona» · próximo: «Arc: la red de los creadores de USDC».
+
+1. **Introducción** — gancho: un procesador de pagos con red propia [ideas].
+2. **Stripe y el camino a Tempo** — compra de Bridge y Privy, Paradigm, testnet y red principal [linea, comparacion].
+3. **Una red sin moneda propia** — comisiones en monedas estables [analogia, glosario].
+4. **Cómo funciona** — capa 1 compatible con Ethereum, finalidad rápida, carriles de pagos [flujo, capas].
+5. **Validadores con nombre y apellido** — red con permiso, empresas validadoras [comparacion, alerta].
+6. **Pagos entre máquinas** — protocolo de pagos para agentes de IA [flujo, ideas, alerta].
+7. **Para qué la usan las empresas** — nómina, remesas, pagos a proveedores, una moneda estable de una fintech [ideas].
+8. **Monedas importantes** [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Tempo, Stripe («Stráip», ya estaba en largos), Paradigm («Páradaim»), Bridge («Brich»), Privy («Prívi»),
+Klarna («Klárna»), MPP («eme pe pe»).
+
+### Shorts de Tempo
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-tempo-sin-token` | Una blockchain sin moneda propia | En Tempo, la red de Stripe, las comisiones se pagan en dólares digitales. No hay una ficha propia que comprar. Por qué. | Sin token propio, comisiones en monedas estables, falta de claridad regulatoria (verificado) |
+| `red-tempo-maquinas-pagan` | Cuando los programas se pagan entre sí | Tempo presentó un protocolo para que agentes de IA paguen servicios solos, con centavos en dólares digitales. Qué habilita y qué riesgos tiene. | Protocolo de pagos entre máquinas y directorio de más de 100 servicios al lanzar (verificado) |
+| `red-tempo-validadores` | Una red donde solo validan empresas | Tempo arrancó como una red con permiso: solo validan empresas aprobadas. Qué gana y qué pierde frente a una red abierta. | Red con permiso y validadores de empresas (una sola fuente; va con cautela y sin nombres) |
+| `red-tempo-tarjeta-o-dolar` | Pagar con tarjeta o con dólar digital | Un pago con tarjeta pasa por varios intermediarios y se liquida en días. Uno con dólar digital, en segundos. Qué cambia para un comercio. | Comparación general de liquidación con tarjeta y con monedas estables |
+| `red-tempo-carriles` | Un carril exclusivo para pagos | En Tempo los pagos tienen espacio reservado en cada bloque, para que no se encarezcan cuando hay mucho movimiento. Cómo funciona. | Carriles de pagos con espacio reservado (conocimiento general de la documentación, confirmar al producir) |
+| `red-tempo-piezas-de-stripe` | Las piezas que juntó Stripe | Antes de Tempo, Stripe compró una empresa de dólares digitales y otra de billeteras. Con la red, completó el circuito. | Compras de Bridge (2024) y Privy (2025), anuncio de Tempo (sep 2025): conocimiento general, confirmar al producir |
+## 27. Arc — 1 largo + 6 Shorts
+
+**Ángulo:** «La empresa que emite uno de los dólares digitales más usados armó su propia red: comisiones en USDC, validadores que son gigantes financieros y un token creado que todavía no salió».
+
+### Largo — `arc`
+**Ficha:** color `#3C5BFF` · ticker `USDC` · miniatura «Arc / **la red de los** / **creadores de USDC**» · sello «Historia y
+cómo funciona» · próximo: «Plasma: una red hecha para dólares digitales».
+
+1. **Introducción** — gancho: el emisor de un dólar digital con red propia [ideas].
+2. **Circle y USDC** — de 2018 a la bolsa, cómo gana un emisor [linea, flujo].
+3. **Marzo de 2023: el día que USDC tembló** — reservas en un banco quebrado [alerta, ideas].
+4. **Por qué Arc** — depender de redes ajenas, controlar la experiencia [comparacion, ideas].
+5. **Cómo funciona** — USDC como comisión, finalidad en menos de un segundo, privacidad opcional, cambio de divisas [flujo, glosario].
+6. **Validadores gigantes** — prueba de autoridad, instituciones financieras [comparacion, alerta].
+7. **El token ARC** — creado pero no lanzado [dato, alerta].
+8. **Monedas importantes** [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Circle («Sérkol»), Arc, BlackRock («Blac Roc»), DTCC («de te ce ce»), EURC («e u erre ce»), Malachite («Málakait»).
+
+### Shorts de Arc
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-arc-como-gana-circle` | Cómo gana plata un dólar digital | USDC siempre vale un dólar. Entonces, ¿cómo gana dinero quien lo emite? Las reservas, los bonos y los intereses. | Modelo de negocio general de los emisores de monedas estables |
+| `red-arc-usdc-temblo` | El fin de semana que USDC no valió un dólar | En marzo de 2023 quebró un banco donde Circle tenía reservas, y USDC cayó por debajo del dólar. Qué pasó y qué enseña. | 3.300 M USD en Silicon Valley Bank, USDC cerca de 0,87 USD (conocimiento general, confirmar al producir) |
+| `red-arc-gigantes-validan` | Una red validada por gigantes financieros | En Arc, la red de Circle, validan instituciones aprobadas, entre ellas grandes gestoras y redes de tarjetas. Qué es la prueba de autoridad. | Prueba de autoridad, 11 validadores institucionales más Circle, con BlackRock, Visa y DTCC (verificado; sin nombres en pantalla) |
+| `red-arc-token-no-lanzado` | Un token creado que nadie puede comprar | Circle creó 10.000 millones de ARC pero no lanzó ninguno. Por qué eso atrae estafas y cómo evitarlas. | 10.000 M ARC creados en el bloque inicial, sin lanzamiento público ni función en comisiones (verificado) |
+| `red-arc-cobrador-e-imprenta` | La red del cobrador y la del que imprime el billete | Tempo nace de un procesador de pagos; Arc, del emisor de USDC. Dos redes de dólares digitales con dueños muy distintos. | Comparación Tempo (mar 2026) y Arc (sep 2026), ambas con comisiones en dólares (verificado) |
+| `red-arc-comision-en-dolares` | Pagar la comisión con el mismo dólar | En Arc mandás USDC y pagás la comisión en USDC, alrededor de un centavo. Por qué eso importa para empresas y personas. | Comisiones en USDC, ~1 centavo por operación (verificado) |
+## 28. Plasma — 1 largo + 6 Shorts
+
+**Ángulo:** «Una red hecha para mandar el dólar de Tether sin pagar comisión: un lanzamiento con miles de millones en depósitos, una caída fuerte de actividad y un giro hacia ser un banco digital».
+
+### Largo — `plasma`
+**Ficha:** color `#1FBF8F` · ticker `XPL` · miniatura «Plasma / **una red hecha para** / **dólares digitales**» · sello «Historia
+y cómo funciona» · próximo: «Aptos: la otra hija de Diem».
+
+1. **Introducción** — gancho: mandar dólares sin comisión [ideas].
+2. **Un nombre repetido** — no confundir con la idea de 2017 [comparacion].
+3. **De dónde sale** — cercanía con Tether, depósitos récord, lanzamiento de 2025 [linea, alerta].
+4. **Envíos sin comisión** — quién paga, límites [flujo, alerta, glosario].
+5. **Cómo funciona** — capa 1 compatible con Ethereum, consenso rápido, puente con Bitcoin [capas, comparacion].
+6. **El token XPL** — 10.000 M, liberaciones, recompensas [dato, alerta].
+7. **Del lanzamiento a la realidad** — actividad que cae cuando terminan los premios [ideas, alerta].
+8. **El giro hacia el banco digital** — app, tarjetas, cuentas para empresas, recompras [flujo, alerta].
+9. **Monedas importantes** [monedas].
+10. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+11. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Plasma (ya estaba), XPL («equis pe ele»), Tether («Téder», ya estaba), Bitfinex («Bítfinex»), Paolo Ardoino («Páolo
+Ardoíno»), USDT0 («u ese de te cero»).
+
+### Shorts de Plasma
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-xpl-quien-paga` | Mandar dólares gratis: quién paga | En Plasma, mandar USDT no cuesta comisión. Pero alguien la paga. Cómo funciona el subsidio y qué límites tiene. | Envíos simples de USDT sin comisión, subsidiados por la red (verificado como mecanismo) |
+| `red-xpl-dos-plasmas` | Dos cosas llamadas Plasma | En cripto, Plasma es una idea de 2017 para escalar Ethereum y también una red de 2025 para dólares digitales. No son lo mismo. | Plasma 2017 (Buterin y Poon) y Plasma 2025 (red para monedas estables): conocimiento general |
+| `red-xpl-premios-y-uso` | Cuando terminan los premios | Plasma arrancó con miles de millones depositados por premios. Después, la actividad bajó fuerte. Un patrón que se repite. | Campaña de depósitos de 2025, ~2.000 M USD al lanzar, baja de actividad en 2026 (conocimiento general, sin cifras de precio) |
+| `red-xpl-banco-digital` | Una red que quiere ser banco | Plasma giró hacia una app con cuenta en dólares digitales, tarjeta y cuentas para empresas. Qué ofrece y qué no. | Cuentas para empresas (1/12/2026), membresías para recomprar XPL (10/12/2026) — fuentes de agregador, cotejar |
+| `red-xpl-token-gratis` | Si lo principal es gratis, ¿para qué el token? | En Plasma, mandar USDT es gratis. Entonces, ¿quién necesita XPL? El desafío de un token en una red subsidiada. | 10.000 M XPL, liberación de 1.000 M en julio de 2026, liberaciones mensuales desde octubre de 2026 (fuentes de agregador) |
+| `red-xpl-contra-tron` | La pelea por el dólar de Tether | Hoy la mayor parte del USDT circula por Tron. Plasma quiere quedarse con ese uso ofreciendo envíos gratis. Qué tan fácil es. | Tron como red principal de USDT; Plasma con envíos simples gratis (conocimiento general y verificado) |
+## 29. Aptos — 1 largo + 6 Shorts
+
+**Ángulo:** «La otra red que nació de las cenizas de la moneda de Facebook: mismo lenguaje que Sui, otra forma de organizar los datos, y una apuesta fuerte por fondos tokenizados de gestoras tradicionales».
+
+### Largo — `aptos`
+**Ficha:** color `#3DDBD9` · ticker `APT` · miniatura «Aptos / **la otra hija** / **de Diem**» · sello «Historia y cómo
+funciona» · próximo: «Monad: Ethereum en paralelo».
+
+1. **Introducción** — gancho: dos redes hermanas [ideas].
+2. **De Libra a Aptos** — Facebook, Diem, el cierre y las dos salidas [linea, comparacion].
+3. **Move y las cuentas** — recursos que no se copian, cuentas con inicio de sesión [analogia, glosario].
+4. **Ejecutar en paralelo sin avisar** — ejecución optimista, reintentos [flujo, comparacion].
+5. **Bloques cada vez más rápidos** — Raptr, 60 milisegundos [dato, glosario].
+6. **Tropiezos** — un lanzamiento criticado y frenadas [linea, alerta].
+7. **El token APT** — liberaciones, cambio de 2026 con tope y comisiones más altas [dato, alerta].
+8. **Fondos de gestoras tradicionales** — fondos tokenizados en la red [ideas, alerta].
+9. **Monedas importantes** [monedas].
+10. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+11. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Aptos (ya estaba), APT («a pe te»), Move («Muv», ya estaba), Diem («Díem», ya estaba), Avery Ching («Éivri Ching»),
+Mo Shaikh («Mo Shéij»), Block-STM («Bloc ese te eme»), Raptr («Ráptor»).
+
+### Shorts de Aptos
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-apt-moneda-de-facebook` | La moneda de Facebook que nunca salió | En 2019 Facebook anunció Libra. Nunca se lanzó, pero de sus restos nacieron dos redes: Sui y Aptos. | Libra (jun 2019), Diem (dic 2020), cierre (ene 2022), Aptos (oct 2022): conocimiento general, confirmar al producir |
+| `red-apt-hacer-y-corregir` | Hacer todo a la vez y corregir después | Aptos ejecuta todas las operaciones de un bloque al mismo tiempo y rehace solo las que chocan. Cómo funciona. | Ejecución optimista Block-STM (conocimiento general) |
+| `red-apt-billete-o-foto` | Una moneda que no se puede copiar | En Move, el lenguaje de Aptos, una moneda se comporta como un billete: no se puede copiar ni perder por accidente. | Recursos de Move (conocimiento general) |
+| `red-apt-sesenta-ms` | Un bloque cada 60 milisegundos | Aptos bajó su tiempo de bloque de 100 a 60 milisegundos en 2025. Qué es el tiempo de bloque y qué es la finalidad. | Baby Raptr (jun 2025, ~20 % menos de latencia) y 60 ms por bloque desde dic 2025 (verificado) |
+| `red-apt-tope-2026` | Una red que cambió las reglas de su moneda | En 2026, Aptos anunció un tope para APT y comisiones más altas para quemar monedas. Qué cambia y qué no garantiza. | Anuncio de febrero de 2026: tope de suministro y comisiones más altas (verificado) |
+| `red-apt-entrar-con-google` | Una billetera que se abre con tu cuenta de Google | Aptos permite crear una cuenta entrando con Google o Apple, sin frase semilla. Qué gana en comodidad y qué riesgo suma. | Cuentas sin frase semilla con inicio de sesión de terceros (conocimiento general, confirmar al producir) |
+## 30. Monad — 1 largo + 6 Shorts
+
+**Ángulo:** «Las aplicaciones de Ethereum, pero ejecutadas en paralelo: una capa 1 que promete diez mil operaciones por segundo sin pedirle a nadie que reescriba su código».
+
+### Largo — `monad`
+**Ficha:** color `#836EF9` · ticker `MON` · miniatura «Monad / **Ethereum** / **en paralelo**» · sello «Historia y cómo funciona»
+· próximo: «Sei: de red de trading a red compatible con Ethereum».
+
+1. **Introducción** — gancho: el cuello de botella de Ethereum [ideas].
+2. **De dónde sale** — ex operadores de alta frecuencia, rondas, venta pública y red principal en noviembre de 2025 [linea].
+3. **Por qué Ethereum va de a una** — ejecución en serie [analogia, glosario].
+4. **Cuatro trucos** — ejecución en paralelo optimista, ejecución diferida, consenso propio, base de datos propia [capas, flujo].
+5. **Capa 1 compatible, no capa 2** — diferencias con las capas 2 [comparacion, alerta].
+6. **El token MON y el reparto** — 100.000 M, reparto a la comunidad, filtro de cuentas falsas [dato, alerta].
+7. **Nodos más exigentes** — hardware, cuántos validadores [comparacion, glosario].
+8. **Monedas importantes** [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Monad («Mónad»), MON («Mon»), Keone Hon («Kéoni Jon»), MonadBFT («Mónad be efe te»), MonadDb («Mónad de be»).
+
+### Shorts de Monad
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-mon-una-sola-caja` | Ethereum tiene una sola caja | Ethereum procesa las operaciones de a una, como un súper con una sola caja. Monad quiere abrir muchas. El problema: que dos no cobren lo mismo. | Ejecución en serie de Ethereum y en paralelo de Monad (conocimiento general) |
+| `red-mon-linea-de-montaje` | Primero el orden, después la cuenta | En Monad, los validadores acuerdan el orden de las operaciones y las ejecutan después. Así ganan tiempo. Qué es la ejecución diferida. | Ejecución diferida y bloques de ~0,4 s (conocimiento general, confirmar al producir) |
+| `red-mon-no-es-capa-2` | Compatible con Ethereum, pero no es Ethereum | Monad usa las mismas aplicaciones y direcciones que Ethereum, pero tiene su propia seguridad. Por qué no es una capa 2. | Monad como capa 1 compatible con la EVM (conocimiento general) |
+| `red-mon-filtro-de-cuentas` | El reparto que dejó afuera a miles | Monad repartió parte de su token a más de 200.000 personas, con un filtro duro de cuentas falsas. Qué es y por qué molestó. | Reparto a más de 230.000 habilitados con filtro de cuentas falsas (verificado) |
+| `red-mon-misma-app` | La misma aplicación, en otra red | Una app de Ethereum puede funcionar en Monad sin cambiar una línea. Qué significa para usuarios y qué hay que revisar. | Compatibilidad con aplicaciones de Ethereum (conocimiento general) |
+| `red-mon-hardware` | Más velocidad, menos validadores | Monad exige computadoras más potentes que Ethereum para validar. Por qué la velocidad suele reducir la cantidad de participantes. | Requisitos de hardware y pocos cientos de validadores (conocimiento general, confirmar al producir) |
+## 31. Sei — 1 largo + 6 Shorts
+
+**Ángulo:** «Una red que nació para operar en bolsa dentro del mundo Cosmos y terminó apagando esa mitad para quedarse solo con la compatibilidad con Ethereum: una historia de cambio de rumbo».
+
+### Largo — `sei`
+**Ficha:** color `#9E1F19` · ticker `SEI` · miniatura «Sei / **de red de trading** / **a red compatible con Ethereum**» · sello
+«Historia y cómo funciona» · próximo: «Near: una red pensada para ser fácil».
+
+1. **Introducción** — gancho: una red que cambió de identidad [ideas].
+2. **Una red para operar** — 2022–2023, Cosmos, libro de órdenes incorporado [linea, glosario].
+3. **Dos mundos en una red** — Cosmos y Ethereum a la vez, direcciones dobles [comparacion, alerta].
+4. **El giro: solo Ethereum** — votación de 2025, plan para 2026 [flujo, alerta].
+5. **Cómo funciona** — consenso, ejecución en paralelo, bloques rápidos [capas, glosario].
+6. **Giga** — el plan de 2026: más velocidad y un nuevo consenso [dato, alerta].
+7. **El token SEI** [dato, alerta].
+8. **Monedas importantes** [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Sei («Séi»), SEI («Séi»), CosmWasm («Cósm Uásm»), Giga («Guíga»), Autobahn («Áutoban»), Jeff Feng («Yef Feng»).
+
+### Shorts de Sei
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-sei-apago-la-mitad` | La red que votó apagar su mitad | Sei tenía dos mundos, Cosmos y Ethereum. En 2025 su comunidad votó quedarse solo con Ethereum. Por qué y qué cambia. | SIP-3 aprobada en mayo de 2025, meta de transición a mediados de 2026 (verificado) |
+| `red-sei-especializada` | ¿Una red para todo o para una sola cosa? | Sei nació para operar en bolsa y terminó siendo una red general. Qué gana y qué pierde una red especializada. | Sei nació con un libro de órdenes incorporado (2023) y se volvió general (conocimiento general) |
+| `red-sei-dos-direcciones` | Una cuenta con dos direcciones | En Sei, una misma cuenta podía tener una dirección de Cosmos y otra de Ethereum. Por qué eso confundía y cómo se resolvió. | Direcciones vinculadas sei… y 0x… durante Sei V2 (conocimiento general) |
+| `red-sei-giga` | 200.000 operaciones por segundo: meta o realidad | Sei presentó Giga, un plan para llegar a 200.000 operaciones por segundo. Cómo leer este tipo de promesas. | Plan Giga: 200.000 TPS y 400 ms de finalidad, presentado el 29/5/2026 (verificado) |
+| `red-sei-delegar` | Prestarle tus monedas a un validador | En Sei podés delegar SEI a un validador y recibir recompensas sin entregarle la propiedad. Cómo funciona y qué riesgos tiene. | Participación delegada en redes de la familia Cosmos (mecanismo general) |
+| `red-sei-todos-a-ethereum` | Por qué todas las redes se acercan a Ethereum | Sei, Monad y muchas más eligieron ser compatibles con Ethereum. Qué ganan y qué dice eso de la industria. | Tendencia de compatibilidad con la máquina de Ethereum (conocimiento general) |
+## 32. Near — 1 largo + 6 Shorts
+
+**Ángulo:** «Una red que desde el principio quiso ser fácil: nombres de cuenta legibles, una cadena partida en pedazos y, más tarde, una apuesta por la inteligencia artificial y por operar en otras redes desde una sola cuenta».
+
+### Largo — `near`
+**Ficha:** color `#00EC97` · ticker `NEAR` · miniatura «Near / **una red pensada** / **para ser fácil**» · sello «Historia y cómo
+funciona» · próximo: «Sonic: Fantom con otro nombre».
+
+1. **Introducción** — gancho: una dirección que se puede leer [ideas].
+2. **De la inteligencia artificial a la blockchain** — Illia Polosukhin, el artículo de 2017, la red de 2020 [linea, comparacion].
+3. **Cuentas con nombre** — nombres legibles, varias llaves, permisos [analogia, glosario].
+4. **Partir la red en pedazos** — fragmentación, Nightshade, fragmentos dinámicos [analogia, flujo].
+5. **Operar en otras redes desde Near** — firmas en cadena e intenciones [flujo, alerta].
+6. **La apuesta por la IA** — agentes, cómputo confidencial [ideas, alerta].
+7. **El token NEAR** — comisiones que se queman, inflación [dato, alerta].
+8. **Monedas importantes** [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Near/NEAR («Nír»), Illia Polosukhin («Ília Polosújin»), Alexander Skidanov («Alexánder Skídanov»), Nightshade
+(«Náitsheid»), Aurora («Auróra»).
+
+### Shorts de Near
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-near-cuenta-con-nombre` | Una dirección que se puede leer | En Near tu cuenta puede llamarse como un usuario, en vez de una tira de 40 caracteres. Qué gana y qué riesgo tiene. | Cuentas con nombre en Near (mecanismo de la red) |
+| `red-near-ventanillas` | Una red partida en pedazos | Near se divide en fragmentos que trabajan en paralelo, como abrir más ventanillas. Qué es la fragmentación. | Fragmentación Nightshade y dinámica (conocimiento general; actualización de 2026 verificada en una fuente) |
+| `red-near-firmar-en-bitcoin` | Manejar bitcoin desde otra red | Con las firmas en cadena, una cuenta de Near puede firmar operaciones en Bitcoin o Ethereum. Cómo funciona y en quién confiás. | Firmas en cadena desde 2024 (conocimiento general, confirmar al producir) |
+| `red-near-intenciones` | Decí qué querés y que otros busquen cómo | Con las intenciones, en Near decís el resultado que buscás y otros compiten por conseguirlo. Cómo funciona. | Intenciones como foco de 2026 (verificado); cifras de volumen de una sola fuente (no van) |
+| `red-near-pionero-ia` | Un pionero de la IA que armó una blockchain | Uno de los autores del artículo que dio origen a la IA moderna cofundó Near. Por qué terminó en una blockchain. | Illia Polosukhin, coautor del artículo de 2017; Near fundada en 2018 (conocimiento general, confirmar al producir) |
+| `red-near-llaves-con-permiso` | Una llave que solo sirve para una app | En Near podés darle a una aplicación una llave limitada: puede operar, pero no vaciarte la cuenta. Cómo funciona. | Llaves de acceso total y de acceso limitado (mecanismo de la red) |
+## 33. Sonic — 1 largo + 6 Shorts
+
+**Ángulo:** «Una red que cambió de nombre para dejar atrás un mal momento: de Fantom a Sonic, con comisiones que se reparten con los programadores y un giro hacia los mercados de Estados Unidos».
+
+### Largo — `sonic`
+**Ficha:** color `#FE9A4C` · ticker `S` · miniatura «Sonic / **Fantom** / **con otro nombre**» · sello «Historia y cómo funciona» ·
+próximo: «Berachain: liquidez como garantía».
+
+1. **Introducción** — gancho: cambiar de nombre [ideas].
+2. **La historia de Fantom** — 2018, el auge de 2021, el golpe de Multichain en 2023 [linea, alerta].
+3. **Por qué cambiar de nombre** — reputación, nueva tecnología, cambio de monedas [comparacion, flujo].
+4. **Cómo funciona** — consenso por grafos, finalidad en menos de un segundo [analogia, capas].
+5. **Comisiones para los programadores** — el sistema que reparte comisiones [flujo, alerta].
+6. **El puente con salida de emergencia** [flujo, glosario].
+7. **El giro hacia Estados Unidos** — votación de 2025, emisión de tokens [dato, alerta].
+8. **Monedas importantes** [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Sonic («Sónic»), S (el token: se lee «ese»; no se agregó al mapa porque la letra sola aparece en «S&P» del largo de Hyperliquid — escuchar con --pronunciacion y, si falla, reescribir como «la moneda de Sonic»), Fantom («Fántom»), FTM («efe te eme»), Andre Cronje («Ándre Cróñe»),
+Multichain («Multichéin»), FeeM («fi eme»).
+
+### Shorts de Sonic
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-sonic-cambio-de-nombre` | Una red que cambió de nombre | Fantom pasó a llamarse Sonic, con tecnología nueva y una moneda que se cambió uno a uno. Qué cambia con un nombre nuevo y qué no. | Sonic desde diciembre de 2024, cambio FTM a S uno a uno (conocimiento general, confirmar al producir) |
+| `red-sonic-puente-que-cayo` | El día que un puente dejó sin valor a una red | En 2023 colapsó el puente más usado de Fantom y muchas monedas perdieron su respaldo. Qué es una ficha puenteada. | Colapso de Multichain en julio de 2023 (conocimiento general, confirmar al producir) |
+| `red-sonic-comisiones-programadores` | Una red que le paga a los programadores | En Sonic, hasta el 90 % de la comisión puede ir al programador de la aplicación que usás. Cómo funciona y qué riesgo crea. | Reparto de comisiones de hasta 90 % para programadores (versión de noviembre de 2025, verificado) |
+| `red-sonic-salida-de-emergencia` | Un puente con salida de emergencia | El puente oficial de Sonic permite recuperar fondos en Ethereum si deja de funcionar. Por qué eso importa después de 2023. | Puente Sonic Gateway con mecanismo de recuperación (conocimiento general, confirmar al producir) |
+| `red-sonic-emitir-para-crecer` | Emitir monedas para crecer | En 2025, Sonic votó emitir unos 150 millones de dólares en tokens nuevos para expandirse en Estados Unidos. Quién paga eso. | Plan aprobado en agosto de 2025: ~150 M USD en S nuevos, empresa en EE. UU. y objetivo de fondo cotizado (verificado) |
+| `red-sonic-sin-lider` | Una red sin líder en cada bloque | En Sonic no hay un validador que proponga cada bloque: el orden surge de una red de mensajes. Cómo funciona el consenso por grafos. | Consenso por grafos heredado de Fantom (conocimiento general) |
+## 34. Berachain — 1 largo + 6 Shorts
+
+**Ángulo:** «Una red que nació de una colección de dibujos de osos e inventó un sistema para premiar a quien aporta liquidez… y en 2026 lo cambió de raíz. Una lección sobre diseños ingeniosos y reglas que cambian».
+
+### Largo — `berachain`
+**Ficha:** color `#C8742B` · ticker `BERA` · miniatura «Berachain / **liquidez** / **como garantía**» · sello «Historia y
+cómo funciona» · próximo: «Cosmos: el internet de las blockchains».
+
+1. **Introducción** — gancho: de dibujos de osos a una red [ideas].
+2. **De una colección de osos a una red** — 2021, red principal en febrero de 2025 [linea, alerta].
+3. **Qué es la liquidez** — pozos de monedas, por qué una red la necesita [analogia, glosario].
+4. **Prueba de liquidez: dos monedas** — BERA y BGT, validadores que reparten premios [flujo, capas].
+5. **El mercado de votos** — sobornos legales, incentivos [flujo, alerta].
+6. **Noviembre de 2025: frenar la red** — un intercambio afectado por un robo, la red se detiene [alerta, comparacion].
+7. **2026: el cambio de reglas** — recorte de inflación, fin de BGT y premios en BERA [linea, alerta].
+8. **Monedas importantes** [monedas].
+9. **Ventajas, desventajas y cuándo elegirla** [comparacion ×2].
+10. **Lo que aprendiste** [cierre].
+
+**Pronunciación:** Berachain («Bérachéin»), BERA («Béra»), BGT («be ge te»), WBERA («dóble u Béra»), HONEY («Jáni»), BeaconKit
+(«Bícon Kit»).
+
+### Shorts de Berachain
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-bera-que-es-liquidez` | Qué es la liquidez, con una feria | La liquidez es el dinero disponible para comprar y vender. Sin ella, cualquier compra mueve mucho el precio. Explicado con una feria. | Concepto general de liquidez |
+| `red-bera-moneda-que-no-se-vende` | Una moneda que no se podía vender | Berachain premiaba con BGT, una moneda intransferible que solo servía para votar. Por qué se diseñó así y por qué se retiró. | BGT intransferible (diseño original, conocimiento general) y fin de su emisión en julio de 2026 (verificado) |
+| `red-bera-mercado-de-votos` | Pagar para que te premien | En Berachain, las aplicaciones pagaban a los validadores para que dirigieran premios a sus pozos. Qué es un mercado de votos. | Incentivos a validadores en la prueba de liquidez (diseño original, conocimiento general) |
+| `red-bera-frenaron-para-recuperar` | Frenar una red para recuperar lo robado | En noviembre de 2025, los validadores de Berachain frenaron la red para recuperar fondos expuestos por un robo. Qué implica. | Bifurcación de emergencia de noviembre de 2025 tras el robo en Balancer (conocimiento general, confirmar al producir) |
+| `red-bera-reglas-que-cambian` | Cuando una red cambia sus reglas de raíz | En julio de 2026, Berachain terminó su sistema de dos monedas. Los usuarios tuvieron que pasar sus fondos a mano. Qué aprender. | Bifurcación del 7–8/7/2026: fin de BGT, premios en WBERA, paso manual a sWBERA (verificado) |
+| `red-bera-osos` | Una red que nació de dibujos de osos | Berachain empezó como una broma de una colección de dibujos de osos y terminó siendo una red con 100 millones de inversión. | Origen en la colección Bong Bears (2021), ronda de 100 M USD (2024), red en febrero de 2025 (conocimiento general, confirmar) |
+## 35. Cosmos — 1 largo + 6 Shorts
+
+**Grupo:** Conexión e infraestructura. **Ángulo:** «En vez de una red gigante para todo, muchas redes independientes que hablan un idioma común. Una caja de herramientas que dio redes famosas, un derrumbe y una moneda que todavía busca su papel».
+
+### Largo — `cosmos`
+**Ficha:** color `#6C7BFF` · ticker `ATOM` · miniatura «Cosmos / **el internet** / **de las blockchains**» · sello «undefined» · próximo: «Celestia: una red que solo guarda datos».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Muchas redes que se hablan [ideas].
+2. **Del consenso a un internet de redes** — Una idea de 2014 [linea, cita, glosario].
+3. **Una cadena para cada aplicación** — Barrio propio en vez de departamento [analogia, comparacion, glosario].
+4. **IBC: cómo se hablan dos redes** — Mandar monedas sin un intermediario [flujo, analogia, alerta].
+5. **Por dentro (técnico)** — Consenso, módulos y finalidad [capas, dato, comparacion, glosario].
+6. **Redes que nacieron con Cosmos** — Aciertos y un derrumbe [tabla, alerta, ideas].
+7. **El Hub y ATOM** — ¿Para qué sirve la moneda? [cita, linea, alerta].
+8. **Monedas importantes** — Qué circula por estas redes [monedas, ideas].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Cosmos («Cósmos»), ATOM («Átom»), IBC («i be ce»), Tendermint («Téndermint»), CometBFT («Comet be efe te»), Jae Kwon («Yei Cuon»), Ethan Buchman («Ízan Búcman»), Osmosis («Osmósis»), OSMO («Ósmo»), Interchain Foundation («Ínterchein Faundéishon»), relayer («rilléier»), Terra («Térra»), Cosmos SDK («Cósmos es de ka»), Noble («Nóubel»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Cosmos
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-atom-internet-de-blockchains` | El internet de las blockchains | Cosmos no es una red: son muchas redes independientes que hablan un idioma común. Qué quiere decir eso y por qué importa. | Concepto del proyecto (lema «Internet of Blockchains») |
+| `red-atom-una-cadena-por-app` | Una blockchain para una sola aplicación | En Cosmos, un intercambio o un juego puede tener su propia cadena. Qué gana con eso y qué tiene que resolver solo. | dYdX v4 como cadena propia de Cosmos en 2023 (conocimiento general, confirmar) |
+| `red-atom-ibc` | Cómo se pasan monedas dos blockchains | IBC permite mandar monedas entre cadenas sin confiar en un custodio: cada red verifica a la otra. Cómo funciona y qué no resuelve. | IBC con clientes livianos y relayers (documentación general) |
+| `red-atom-final-en-segundos` | Final en segundos, o frenada | El consenso de Cosmos deja cada bloque final en segundos. A cambio, si faltan validadores, la red se detiene. Por qué es una elección. | Finalidad con 2/3 del poder de voto; se detiene si falta más de 1/3 (diseño de Tendermint/CometBFT) |
+| `red-atom-terra` | La red que cayó por su dólar | Terra estaba hecha con la tecnología de Cosmos y se derrumbó en 2022. La red funcionaba: lo que falló fue su dólar digital. | Terra hecha con el Cosmos SDK; derrumbe de mayo de 2022 (conocimiento general) |
+| `red-atom-para-que-sirve-atom` | ¿Para qué sirve ATOM? | Las herramientas de Cosmos son gratis y las cadenas no le pagan al Hub. Entonces, ¿qué hace ATOM? Una pregunta que la red discute desde hace años. | Prop. 1063 aprobada en dic. 2026: emisión −22 % para volver al tope de 10 % (verificado con fuentes secundarias, confirmar en el foro) |
+
+## 36. Celestia — 1 largo + 6 Shorts
+
+**Grupo:** Conexión e infraestructura. **Ángulo:** «Una blockchain que no ejecuta nada: solo ordena y publica datos para que otras redes los usen. La idea de las redes modulares, explicada con una cocina por puestos».
+
+### Largo — `celestia`
+**Ficha:** color `#7B2BF9` · ticker `TIA` · miniatura «Celestia / **una red que** / **solo guarda datos**» · sello «undefined» · próximo: «Chainlink: el puente entre las blockchains y el mundo».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Una blockchain con una sola tarea [ideas].
+2. **De LazyLedger a Celestia** — Una idea académica [linea, cita, glosario].
+3. **Las cuatro tareas de una blockchain** — Monolítica o modular [capas, comparacion, analogia].
+4. **Qué es la disponibilidad de datos** — El problema que resuelve [flujo, analogia, alerta].
+5. **Por dentro (técnico)** — Verificar sin descargar todo [flujo, dato, glosario, capas].
+6. **Quién la usa y con quién compite** — Rollups y blobs de Ethereum [ideas, comparacion, alerta].
+7. **TIA y su reparto** — Una moneda repartida a muchos [ideas, linea, alerta].
+8. **Monedas importantes** — Qué circula por esta red [monedas, ideas].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Celestia («Seléstia»), TIA («te i a»), LazyLedger («Léisi Léyer»), Mustafa Al-Bassam («Mustafá Al Basám»), blob («blob»), blobs («blobs»), airdrop («érdrop»), rollups («róulaps»), rollup («róulap»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Celestia
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-tia-solo-guarda-datos` | Una blockchain que no ejecuta nada | Celestia no tiene contratos ni aplicaciones: solo ordena y guarda datos para otras redes. Por qué alguien querría eso. | Diseño de Celestia: ordenar y publicar datos, sin ejecución (documentación general) |
+| `red-tia-disponibilidad` | Qué es la disponibilidad de datos | Un rollup puede decir que todo está bien, pero si no publica sus datos, nadie puede comprobarlo. Por qué importa que estén a la vista. | Concepto de disponibilidad de datos en rollups (general) |
+| `red-tia-pedacitos-al-azar` | Verificar un bloque sin descargarlo | En Celestia, un celular puede comprobar que un bloque está completo pidiendo solo pedacitos al azar. Cómo funciona el muestreo. | Muestreo con codificación de borrado 2D; reconstrucción con la mitad (diseño de Celestia) |
+| `red-tia-monolitica-o-modular` | Blockchain monolítica o modular | Una blockchain hace cuatro tareas: ejecutar, ordenar, guardar datos y resolver. Algunas las hacen todas juntas; otras las reparten. | Las cuatro tareas: ejecución, orden, datos y resolución (conceptual) |
+| `red-tia-blobs` | Blobs: paquetes de datos baratos | Los rollups publican sus datos en paquetes llamados blobs. Ethereum los tiene desde 2024 y Celestia los ofrece más grandes. Qué cambia. | Blobs de Ethereum desde marzo de 2024 (Dencun); blobs de Celestia pagados en TIA (conocimiento general) |
+| `red-tia-reparto-y-desbloqueos` | Reparto gratis y desbloqueos | Celestia abrió en 2023 regalando TIA a cientos de miles de direcciones. Un año después empezaron los desbloqueos de inversores. Qué mirar. | Red y reparto el 31/10/2023; primer desbloqueo grande el 30–31/10/2024 (conocimiento general, confirmar) |
+
+## 37. Chainlink — 1 largo + 6 Shorts
+
+**Grupo:** Conexión e infraestructura. **Ángulo:** «Una blockchain es un árbitro perfecto encerrado en una sala sin ventana: alguien le tiene que contar qué pasa afuera. Chainlink es la red que le cuenta, y de ella dependen muchas aplicaciones».
+
+### Largo — `chainlink`
+**Ficha:** color `#375BD2` · ticker `LINK` · miniatura «Chainlink / **el puente** / **con el mundo**» · sello «Historia y cómo funciona» · próximo: «Litecoin: la plata digital».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Una blockchain no ve el mundo [ideas].
+2. **El problema del oráculo** — Por qué no puede mirar internet [analogia, flujo, glosario].
+3. **De dónde sale Chainlink** — De 2014 a la red de hoy [linea, ideas].
+4. **Cómo funciona una red de oráculos** — Muchos nodos, un solo precio [flujo, analogia, alerta].
+5. **Por dentro (técnico)** — Redes de nodos y actualizaciones [capas, dato, alerta].
+6. **Más que precios** — Azar, reservas y mensajes entre redes [tabla, glosario, alerta].
+7. **LINK y la Reserva** — Para qué sirve la moneda [ideas, dato, alerta].
+8. **Monedas importantes** — Qué circula alrededor de Chainlink [monedas, ideas].
+9. **Ventajas, desventajas y cuándo importa** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Chainlink («Chéinlink»), LINK («Link»), CCIP («ce ce i pe»), Sergey Nazarov («Serguéi Názarov»), Steve Ellis («Stiv Élis»), SmartContract («Smart Cóntract»), Cornell («Cornél»), feed («fid»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Chainlink
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-link-blockchain-ciega` | Las blockchains no saben qué pasa afuera | Una blockchain no puede consultar el precio del dólar ni el resultado de un partido. Por qué, y quién le lleva esos datos. | Problema del oráculo (conceptual) |
+| `red-link-mediana` | Cómo se arma un precio confiable | Chainlink no le pregunta el precio a uno solo: consulta muchas fuentes con muchos nodos y usa el valor del medio. Por qué eso protege. | Agregación por mediana de varios nodos (documentación general de los feeds) |
+| `red-link-precio-manipulado` | Cuando un oráculo miente | Hubo robos grandes en aplicaciones cripto sin un solo error en el código: el atacante movió el precio que leía el contrato. Cómo funciona. | Robos por oráculos de una sola fuente en 2020 y 2022 (conocimiento general, sin nombres ni cifras) |
+| `red-link-azar` | Sacar un número al azar en una blockchain | En una blockchain todo es predecible, así que un sorteo justo es difícil. Cómo se genera un número al azar con prueba de que nadie lo eligió. | Azar verificable (VRF) con prueba criptográfica (documentación general) |
+| `red-link-prueba-de-reservas` | Comprobar que el respaldo existe | Un dólar digital dice tener un dólar guardado por cada moneda. La prueba de reservas lo publica y lo vigila en la blockchain. Qué muestra y qué no. | Prueba de reservas y freno de emisión en algunos tokens (documentación general) |
+| `red-link-no-es-blockchain` | Chainlink no es una blockchain | LINK es una moneda dentro de Ethereum y Chainlink es una red de nodos que trabaja para muchas blockchains. Qué es y para qué sirve LINK. | LINK en Ethereum, 1.000 M en total; Reserva creada en agosto de 2025, ~7,21 M LINK el 10/12/2026 (verificado con fuentes secundarias) |
+
+## 38. Litecoin — 1 largo + 6 Shorts
+
+**Grupo:** Las clásicas. **Ángulo:** «Una de las primeras copias de Bitcoin, de 2011, que sigue funcionando: la «plata» al lado del oro, laboratorio de mejoras y con privacidad opcional».
+
+### Largo — `litecoin`
+**Ficha:** color `#4A7BD0` · ticker `LTC` · miniatura «Litecoin / **la plata** / **digital**» · sello «Historia y cómo funciona» · próximo: «Dogecoin: la moneda que empezó como un chiste».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Una copia de Bitcoin que sobrevivió [ideas].
+2. **De dónde sale Litecoin** — Charlie Lee y la plata digital [linea, analogia, fork].
+3. **Qué cambió de Bitcoin** — Tres cambios [tabla, comparacion, glosario].
+4. **Minado y halving** — Scrypt y 84 millones [flujo ×2, barras].
+5. **Campo de pruebas** — SegWit y Lightning primero [linea, ideas, glosario].
+6. **MWEB: privacidad opcional (técnico)** — Por dentro [flujo, glosario, alerta].
+7. **Para qué se usa hoy** — Pagos y casas de cambio [ideas, comparacion, alerta].
+8. **Monedas importantes** — Qué circula en esta red [monedas, alerta].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Litecoin («Láitcoin»), litecoin («láitcoin»), litecoins («láitcoins»), LTC («ele te ce»), Charlie Lee («Charli Li»), Scrypt («Escript»), MWEB («eme dóbleve e be»), MimbleWimble («Mímbel Uímbel»), SegWit («Ség uit»), Lightning («Láitnin»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Litecoin
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-ltc-plata-digital` | Litecoin: la plata digital | En 2011, Charlie Lee copió Bitcoin, le cambió tres cosas y la presentó como la plata, si Bitcoin era el oro. Qué cambió y qué significa. | Lanzamiento en octubre de 2011 por Charlie Lee (ex Google), sin venta previa; bloques de 2,5 min; 84 M (conocimiento general) |
+| `red-ltc-cuatro-veces-mas-rapido` | Bloques cuatro veces más seguidos | Litecoin hace un bloque cada dos minutos y medio, cuatro veces más seguido que Bitcoin. Qué gana y qué pierde con eso. | Bloques de 2,5 min contra 10 min de Bitcoin (parámetros de la red) |
+| `red-ltc-mineria-de-dos` | Minar dos monedas con el mismo trabajo | La mayoría de los mineros de Litecoin mina también Dogecoin al mismo tiempo, sin trabajo extra. Cómo funciona el minado conjunto. | Minado conjunto con Dogecoin desde 2014 (AuxPoW, conocimiento general) |
+| `red-ltc-campo-de-pruebas` | La red que probó primero | SegWit se activó en Litecoin meses antes que en Bitcoin, y los primeros pagos con Lightning se probaron ahí. Por qué una red chica sirve de laboratorio. | SegWit en Litecoin en mayo de 2017; en Bitcoin en agosto de 2017; pagos Lightning de prueba en 2017 (conocimiento general) |
+| `red-ltc-mweb` | Privacidad opcional en Litecoin | Desde 2022, Litecoin permite ocultar montos y direcciones si querés. Se llama MWEB. Cómo funciona y por qué algunas casas de cambio la sacaron. | MWEB activado en mayo de 2022; Upbit y Bithumb sacaron LTC en junio de 2022 (conocimiento general, confirmar) |
+| `red-ltc-84-millones` | 84 millones y un halving cada cuatro años | Litecoin tiene un tope de 84 millones de monedas y corta su emisión a la mitad cada cuatro años. El próximo halving es en 2027. | Halving cada 840.000 bloques; 6,25 desde agosto de 2023; próximo ~mediados de 2027 a 3,125 (verificado) |
+
+## 39. Dogecoin — 1 largo + 6 Shorts
+
+**Grupo:** Las clásicas. **Ángulo:** «Un chiste de 2013 con la cara de un perro que terminó siendo una de las monedas más conocidas: pariente de Litecoin, sin tope de monedas y madre de todas las memecoins».
+
+### Largo — `dogecoin`
+**Ficha:** color `#C2A633` · ticker `DOGE` · miniatura «Dogecoin / **empezó como** / **un chiste**» · sello «Historia y cómo funciona» · próximo: «Bitcoin Cash: la pelea por el tamaño del bloque».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Un chiste que salió en serio [ideas].
+2. **Cómo nació** — Un perro, dos programadores [linea, analogia, glosario].
+3. **Cómo funciona** — Un pariente de Litecoin [tabla, flujo, alerta].
+4. **Sin tope de monedas** — 10.000 por bloque, para siempre [linea, barras, comparacion].
+5. **Por dentro (técnico)** — Bloques, comisiones y quién decide [capas, ideas, glosario].
+6. **Fama y mensajes** — Cuando un famoso escribe [linea, alerta].
+7. **Las memecoins** — El chiste se copió [ideas, alerta, flujo].
+8. **Monedas importantes** — Qué circula alrededor [monedas, alerta, ideas].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Dogecoin («Dóchcoin»), dogecoin («dóchcoin»), dogecoins («dóchcoins»), DOGE («Dóch»), Doge («Dóch»), Billy Markus («Bíli Márcus»), Jackson Palmer («Yácson Pálmer»), Elon Musk («Ílon Mosc»), Shiba Inu («Shíba Ínu»), shiba («shíba»), Luckycoin («Lákicoin»), memecoin («mímcoin»), memecoins («mímcoins»), Dogecoin Foundation («Dóchcoin Faundéishon»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Dogecoin
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-doge-un-chiste` | La moneda que empezó como un chiste | En 2013, dos programadores crearon Dogecoin para reírse de la fiebre cripto, con la cara de un perro famoso. Por qué el chiste no se apagó. | Creada el 6/12/2013 por Billy Markus y Jackson Palmer; Palmer se alejó en 2015 (conocimiento general) |
+| `red-doge-sin-tope` | Una moneda sin tope | Bitcoin tendrá 21 millones. Dogecoin no tiene límite: crea 10.000 monedas por minuto, para siempre. Qué significa y por qué se eligió así. | 10.000 DOGE por bloque desde 2015, bloque de 1 min, >150.000 M en circulación, inflación ~3,4 % (cálculo propio; confirmar al producir) |
+| `red-doge-colectas` | Un trineo olímpico pagado con dogecoins | En 2014, la comunidad de Dogecoin juntó dinero para un equipo olímpico de trineo y para pozos de agua. Lo que mostró, y lo que hay que mirar en una colecta cripto. | Colecta para el equipo jamaiquino de bobsleigh (Sochi 2014) y pozos en Kenia (2014) (conocimiento general) |
+| `red-doge-mensajes-famosos` | Cuando un famoso mueve una moneda | En 2021, mensajes de Elon Musk y otros famosos movieron el precio de Dogecoin de un día para otro. Qué enseña una moneda que depende de la fama. | Mensajes de Musk en 2021 y su participación en un programa de TV en mayo de 2021; demanda desestimada (conocimiento general, confirmar) |
+| `red-doge-memecoins` | Qué es una memecoin | Dogecoin fue la primera moneda famosa basada en un chiste. Hoy se crean miles de memecoins por día. Qué son y por qué la mayoría termina mal. | Memecoins creadas en minutos en Solana o Base (conceptual, ver largos de Solana y Base) |
+| `red-doge-salvada-por-litecoin` | La red que Litecoin salvó | En 2014, Dogecoin tenía tan pocos mineros que era fácil de atacar. La salvó un acuerdo para minarla junto con Litecoin. | Minado conjunto con Litecoin desde 2014 (AuxPoW, bloque 371.337) (conocimiento general) |
+
+## 40. Bitcoin Cash — 1 largo + 6 Shorts
+
+**Grupo:** Las clásicas. **Ángulo:** «Una pregunta que parecía técnica, qué tan grande debe ser un bloque, partió Bitcoin en 2017. Bitcoin Cash es el lado de los bloques grandes, y se volvió a partir dos veces».
+
+### Largo — `bitcoin-cash`
+**Ficha:** color `#0AC18E` · ticker `BCH` · miniatura «Bitcoin Cash / **la pelea por** / **el tamaño del bloque**» · sello «Historia y cómo funciona» · próximo: «Ethereum Classic: el Ethereum que no quiso volver atrás».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Una pelea que partió una red [ideas].
+2. **La guerra del tamaño del bloque** — Dos visiones de Bitcoin [comparacion, linea, glosario].
+3. **Cómo se parte una red** — Bifurcación dura [fork, utxo, alerta, glosario].
+4. **Se volvió a partir** — Bitcoin SV y eCash [fork ×2, ideas].
+5. **Por dentro (técnico)** — Bloques grandes hoy [tabla, capas, alerta].
+6. **Direcciones y confusiones** — Cómo no mandar a la red equivocada [codigo, alerta].
+7. **Para qué se usa** — Efectivo digital, versión 2026 [ideas, comparacion, alerta].
+8. **Monedas importantes** — Tres parientes [monedas, alerta].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Bitcoin Cash («Bítcoin Cash»), BCH («be ce hache»), Bitcoin SV («Bítcoin ese ve»), BSV («be ese ve»), eCash («i Cash»), XEC («equis e ce»), Craig Wright («Créig Ráit»), CashTokens («Cash Tókens»), bitcoincash («bítcoin cash»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Bitcoin Cash
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-bch-la-pelea` | La pelea que partió Bitcoin | En 2017, la comunidad de Bitcoin se dividió por el tamaño de los bloques. Un lado quería bloques grandes; el otro, chicos. Así nació Bitcoin Cash. | División el 1/8/2017, bloque 478.558, bloques de 8 MB (conocimiento general) |
+| `red-bch-monedas-duplicadas` | Tenías un bitcoin y amaneciste con dos monedas | Cuando Bitcoin se partió en 2017, quien tenía bitcoins recibió la misma cantidad de Bitcoin Cash. Cómo funciona y qué trampas trajo. | Mismo saldo en BCH para tenedores de BTC; protección contra repetición (conocimiento general) |
+| `red-bch-se-volvio-a-partir` | La red que se partió tres veces | Bitcoin Cash nació de una división en 2017, y después se volvió a partir: Bitcoin SV en 2018 y eCash en 2020. Qué enseña eso. | Bitcoin SV el 15/11/2018; eCash (ABC) el 15/11/2020 por el plan de 8 %; fallo británico de 2024 sobre Craig Wright (conocimiento general) |
+| `red-bch-direcciones` | Mandé bitcoins a la red equivocada | Bitcoin y Bitcoin Cash usaban direcciones iguales, y mucha gente mandó a la red equivocada. Por qué pasa y cómo evitarlo. | Formato CashAddr (bitcoincash:q…/p…) de enero de 2018 (conocimiento general) |
+| `red-bch-bloques-grandes` | Bloques grandes: lo que se gana y lo que se paga | Bitcoin Cash eligió bloques de 32 megabytes o más. Más espacio, comisiones bajas… y nodos más caros. Qué se gana y qué se paga. | 32 MB desde mayo de 2018; límite adaptable (ABLA) desde mayo de 2024 (conocimiento general, confirmar) |
+| `red-bch-cashtokens` | Tokens sin contratos como Ethereum | Desde 2023, Bitcoin Cash permite crear tokens dentro de su propia cadena, con el modelo de Bitcoin. Qué son los CashTokens. | CashTokens activados el 15/5/2023 (conocimiento general) |
+
+## 41. Ethereum Classic — 1 largo + 6 Shorts
+
+**Grupo:** Las clásicas. **Ángulo:** «El hackeo de The DAO obligó a Ethereum a decidir si se puede cambiar la historia. La mayoría lo hizo; Ethereum Classic es la minoría que dijo «el código es ley» y siguió minando».
+
+### Largo — `ethereum-classic`
+**Ficha:** color `#3AB83A` · ticker `ETC` · miniatura «Ethereum Classic / **el Ethereum que** / **no quiso volver atrás**» · sello «Historia y cómo funciona» · próximo: «Monero: la moneda que esconde todo».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Dos Ethereum [ideas].
+2. **El hackeo de The DAO** — Junio de 2016 [linea, flujo, dato, glosario].
+3. **Volver atrás o no** — ¿El código es ley? [comparacion, fork, cita].
+4. **Cómo funciona** — El Ethereum de antes, con minería [tabla, barras, glosario].
+5. **Por dentro (técnico)** — Minería y ataques [flujo, linea, glosario, alerta].
+6. **Después del Merge** — Cuando Ethereum dejó la minería [flujo, comparacion].
+7. **Monedas importantes** — Qué circula en esta red [monedas, alerta].
+8. **Quién la sostiene** — Una red chica y conservadora [ideas, comparacion].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Ethereum Classic («Etéreum Clásic»), ETC («e te ce»), The DAO («de dao»), DAO («dao»), ECIP («e ce i pe»), Merge («Merch»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Ethereum Classic
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-etc-el-hackeo` | El hackeo que partió Ethereum | En 2016, un error en un contrato llamado The DAO permitió sacar unos 3,6 millones de ether. La respuesta partió Ethereum en dos. | The DAO (abril de 2016, ~14 % de los ETH); ataque del 17/6/2016, ~3,6 M ETH (conocimiento general) |
+| `red-etc-codigo-es-ley` | ¿El código es ley? | Después del hackeo de The DAO, Ethereum cambió su historia para devolver la plata. Ethereum Classic se negó: el código es ley. Las dos posturas. | Bifurcación del 20/7/2016 en el bloque 1.920.000 (conocimiento general) |
+| `red-etc-dos-ethereum` | Dos Ethereum con la misma historia | Ethereum y Ethereum Classic comparten todo hasta julio de 2016. Desde ahí, dos redes y dos monedas distintas. Qué tienen en común y en qué difieren. | Historia común hasta el bloque 1.920.000; ETH pasó a participación en septiembre de 2022 (conocimiento general) |
+| `red-etc-ataque-51` | Cuando reescribieron la cadena | En 2019 y 2020, Ethereum Classic sufrió ataques que reescribieron bloques y permitieron gastar dos veces. Cómo es un ataque del 51 %. | Ataques de enero de 2019 y tres en agosto de 2020, uno con miles de bloques reorganizados (conocimiento general, confirmar) |
+| `red-etc-mineros-del-merge` | Adónde fueron los mineros de Ethereum | En 2022, Ethereum dejó la minería. Miles de mineros se quedaron sin trabajo y muchos se mudaron a Ethereum Classic. Qué cambió. | Merge del 15/9/2022 y suba fuerte del hashrate de ETC (conocimiento general) |
+| `red-etc-menos-cada-era` | Un premio que baja un 20 % cada dos años | Ethereum Classic baja el premio de sus mineros un 20 % cada 5 millones de bloques. Por eso tiene un tope de unos 210 millones de monedas. | ECIP-1017 (5M20): −20 % cada 5 M de bloques; 5 → 4 → 3,2 → 2,56 → 2,048; tope ~210,7 M (conocimiento general) |
+
+## 42. Monero — 1 largo + 6 Shorts
+
+**Grupo:** Privacidad. **Ángulo:** «Bitcoin no es anónimo: su historia queda a la vista. Monero oculta quién manda, quién recibe y cuánto, siempre. Cómo lo hace y cuánto le cuesta, técnica y legalmente».
+
+### Largo — `monero`
+**Ficha:** color `#FF6600` · ticker `XMR` · miniatura «Monero / **la moneda que** / **esconde todo**» · sello «Historia y cómo funciona» · próximo: «Zcash: privacidad con pruebas matemáticas».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Bitcoin no es anónimo [ideas].
+2. **Por qué hace falta** — Una cadena a la vista [flujo, analogia, ideas].
+3. **De dónde sale Monero** — Una comunidad sin dueño [linea, ideas].
+4. **Cómo esconde todo** — Tres técnicas [tabla, analogia, flujo].
+5. **Por dentro (técnico)** — Montos ocultos y clave de vista [flujo, capas, alerta].
+6. **Minería y emisión** — Para computadoras comunes [comparacion, dato, alerta].
+7. **Reglas y casas de cambio** — Por qué cuesta conseguirla [linea, comparacion, alerta].
+8. **Monedas importantes** — Qué circula en esta red [monedas, ideas].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Monero («Monéro»), monero («monéro»), XMR («equis eme erre»), CryptoNote («Cripto Nout»), RandomX («Rándom equis»), Qubic («Cúbic»), zcash («zi cash»), Zcash («Zi cash»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Monero
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-xmr-bitcoin-no-es-anonimo` | Bitcoin no es anónimo | En Bitcoin no hay nombres, pero todo queda a la vista para siempre. Por qué eso no es anonimato y qué intenta resolver Monero. | Rastreo en Bitcoin por vínculos con casas de cambio (conceptual) |
+| `red-xmr-firma-en-grupo` | Una firma que no dice quién firmó | En Monero, tu firma se mezcla con otras 15. Se prueba que fue alguien del grupo, pero no quién. Cómo funciona la firma en anillo. | Anillo de 16 desde agosto de 2022 (conocimiento general) |
+| `red-xmr-clave-de-vista` | Privado, pero se puede mostrar | Una billetera de Monero tiene una clave para gastar y otra solo para mirar. Con la clave de vista podés mostrar tus movimientos a quien elijas. | Claves de gasto y de vista; pruebas de pago (documentación general) |
+| `red-xmr-direccion-de-un-uso` | Una dirección nueva para cada pago | En Monero publicás una sola dirección, pero cada pago llega a una dirección distinta que nadie puede unir con la tuya. Cómo funciona. | Direcciones de un solo uso (stealth addresses) (documentación general) |
+| `red-xmr-minar-con-la-compu` | Una moneda que se mina con la compu | Monero se mina con el procesador de una computadora común. Eso reparte el minado… y también atrae programas que minan a escondidas. | RandomX desde noviembre de 2019; Qubic y reorganizaciones en agosto de 2025 (verificado con fuentes secundarias) |
+| `red-xmr-sin-casas-de-cambio` | La moneda que las casas de cambio sacan | Binance y muchas otras casas de cambio dejaron de operar Monero. Por qué pasa, qué dicen quienes la critican y quienes la defienden. | Binance la sacó en febrero de 2024; salidas previas en Japón y Corea (conocimiento general) |
+
+## 43. Zcash — 1 largo + 6 Shorts
+
+**Grupo:** Privacidad. **Ángulo:** «Probar que una operación es válida sin mostrar nada de ella: Zcash llevó las pruebas de conocimiento cero a una moneda. Privacidad matemática fuerte, pero opcional, y una ceremonia famosa».
+
+### Largo — `zcash`
+**Ficha:** color `#F4B728` · ticker `ZEC` · miniatura «Zcash / **privacidad con** / **pruebas matemáticas**» · sello «Historia y cómo funciona» · próximo: «Hedera: una red gobernada por empresas».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Probar sin mostrar [ideas].
+2. **Probar sin mostrar** — Pruebas de conocimiento cero [analogia, flujo, glosario].
+3. **De dónde sale Zcash** — De un paper a una red [linea, glosario, comparacion].
+4. **Transparente o blindada** — Dos tipos de dirección [tabla, alerta, ideas].
+5. **La ceremonia** — Un secreto que había que destruir [flujo, alerta, comparacion].
+6. **Por dentro (técnico)** — Bloques, monedas y pozos [capas, barras, ideas].
+7. **Reglas y uso** — Más fácil de conseguir que Monero [comparacion, flujo, alerta].
+8. **Monedas importantes** — Qué circula en esta red [monedas, ideas].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Sprout («Spráut»), Zcash («Zi cash»), ZEC («zec»), Zerocash («Ziro cash»), Zooko Wilcox («Zúco Uílcox»), zk-SNARK («zi ka snark»), Sapling («Sápling»), Orchard («Órchard»), Halo 2 («Hálo dos»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Zcash
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-zec-probar-sin-mostrar` | Probar algo sin mostrarlo | Una prueba de conocimiento cero demuestra que algo es cierto sin revelar los datos. Es la base de Zcash. Te lo explico con una cueva. | Ejemplo clásico de la cueva (Quisquater y otros); zk-SNARKs en Zcash (conceptual) |
+| `red-zec-transparente-o-blindada` | Privacidad que se elige | Zcash tiene direcciones transparentes, como Bitcoin, y blindadas, privadas. Qué se ve en cada caso y por qué la elección importa. | Direcciones transparentes y blindadas; direcciones unificadas desde NU5 (2022) (documentación general) |
+| `red-zec-la-ceremonia` | El secreto que había que destruir | En 2016, seis personas generaron un secreto para lanzar Zcash y después tuvieron que destruirlo. Si alguien lo guardaba, podía crear monedas falsas. | Ceremonia de 2016 con 6 participantes; Halo 2 sin configuración de confianza desde NU5 (mayo de 2022) (conocimiento general) |
+| `red-zec-no-salgas-enseguida` | Cómo se pierde la privacidad | En Zcash, entrar al pozo blindado y salir enseguida con el mismo monto deja un rastro clarísimo. Los errores que arruinan la privacidad. | Correlación por monto y tiempo entre pozo blindado y transparente (conceptual) |
+| `red-zec-21-millones` | Otra moneda de 21 millones | Zcash copió el tope de Bitcoin: 21 millones de monedas y halving cada cuatro años. Pero con bloques de 75 segundos. | Tope de 21 M; bloque de 75 s; 12,5 → 3,125 (nov. 2020) → 1,5625 (nov. 2024) (conocimiento general) |
+| `red-zec-monero-o-zcash` | Monero o Zcash: dos formas de esconder | Las dos monedas privadas más conocidas esconden de formas distintas. Monero mezcla con señuelos y siempre es privada; Zcash prueba sin mostrar y es opcional. | Comparación conceptual con el largo de Monero |
+
+## 44. Hedera — 1 largo + 6 Shorts
+
+**Grupo:** Otras muy consultadas. **Ángulo:** «Una red pública sin bloques ni mineros: un hashgraph donde las computadoras se cuentan todo como en un chisme, gobernada por un consejo de grandes empresas».
+
+### Largo — `hedera`
+**Ficha:** color `#8259EF` · ticker `HBAR` · miniatura «Hedera / **una red gobernada** / **por empresas**» · sello «Historia y cómo funciona» · próximo: «Algorand: la red del sorteo».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Ni bloques ni mineros [ideas].
+2. **De dónde sale Hedera** — Un algoritmo patentado [linea, comparacion].
+3. **Cómo funciona el hashgraph** — El chisme sobre el chisme [flujo, analogia, dato, glosario].
+4. **El consejo** — Empresas que gobiernan [ideas, comparacion, alerta].
+5. **Por dentro (técnico)** — Servicios y comisiones [capas, flujo, glosario].
+6. **HBAR** — 50.000 millones, de una vez [dato, ideas, alerta].
+7. **Para qué se usa** — Más allá de las promesas [ideas, flujo, alerta].
+8. **Monedas importantes** — Qué circula en esta red [monedas, ideas].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Hedera («Hedéra»), HBAR («hache bar»), hashgraph («jash graf»), Hashgraph («Jash graf»), Leemon Baird («Límon Béird»), Swirlds («Suírlds»), Hiero («Hiéro»), Fundación Linux («Fundación Línux»), Circle («Círcol»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Hedera
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-hbar-consejo-de-empresas` | Una red gobernada por empresas | Hedera no la gobiernan mineros ni votos de monedas, sino un consejo de unas 30 organizaciones, como Google o IBM. Qué significa eso. | Consejo de ~30 organizaciones (hasta 39) con nodos propios (verificado con fuentes secundarias) |
+| `red-hbar-hashgraph` | Una red sin bloques | Hedera no usa una cadena de bloques: usa un hashgraph, donde las computadoras se cuentan todo, como un chisme. Cómo llegan a un acuerdo. | Gossip about gossip y votación virtual; finalidad en segundos (documentación general) |
+| `red-hbar-comision-en-dolares` | Comisiones que se fijan en dólares | En Hedera, cada operación tiene un precio en dólares que se cobra en HBAR. Si HBAR sube, pagás menos HBAR. Por qué lo eligieron así. | Comisiones fijadas en USD y cobradas en HBAR (documentación general) |
+| `red-hbar-patente` | El algoritmo que estaba patentado | El hashgraph estuvo patentado: nadie podía copiarlo. En 2022 se liberó el código y en 2024 pasó a la Fundación Linux. Qué cambió. | Patente de Swirlds; código abierto en 2022; Hiero en LF Decentralized Trust en 2024 (verificado con fuentes secundarias) |
+| `red-hbar-50-mil-millones` | 50.000 millones creados de una vez | Todos los HBAR que van a existir se crearon en 2018. La mayoría quedó en una tesorería que los libera de a poco. Qué mirar. | 50.000 M HBAR creados en 2018, tesorería con liberaciones (conocimiento general) |
+| `red-hbar-sello-de-tiempo` | Probar cuándo existió un dato | Hedera permite sellar un dato con fecha y hora sin publicarlo: solo se guarda su huella. Para qué lo usan empresas y cómo funciona. | Servicio de consenso (HCS) para ordenar y sellar mensajes (documentación general) |
+
+## 45. Algorand — 1 largo + 6 Shorts
+
+**Grupo:** Otras muy consultadas. **Ángulo:** «Un premio Turing diseñó una red donde, en cada bloque, se sortea en secreto quién propone y quién vota. Bloques finales en segundos y una red que, en vez de partirse, se frena».
+
+### Largo — `algorand`
+**Ficha:** color `#2CC7B0` · ticker `ALGO` · miniatura «Algorand / **la red** / **del sorteo**» · sello «Historia y cómo funciona» · próximo: «Kaspa: muchos bloques a la vez».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Un sorteo en cada bloque [ideas].
+2. **De dónde sale Algorand** — Un premio Turing [linea, ideas, glosario].
+3. **El sorteo** — Quién propone y quién vota [flujo, analogia, glosario].
+4. **Nunca se parte** — Finalidad instantánea [comparacion, fork, glosario, alerta].
+5. **Por dentro (técnico)** — Cuentas, tokens y firmas [capas, flujo, ideas].
+6. **Premios por participar** — Cómo cambiaron [linea, comparacion, dato].
+7. **Para qué se usa** — Pagos, activos y gobiernos [ideas ×2, alerta].
+8. **Monedas importantes** — Qué circula en esta red [monedas, glosario].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Algorand («Álgorand»), ALGO («Álgo»), Silvio Micali («Sílvio Micáli»), MIT («eme i te»), Turing («Túring»), goBTC («go be te ce»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Algorand
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-algo-el-sorteo` | Un sorteo secreto en cada bloque | En Algorand, en cada bloque se sortea en secreto quién propone y quién vota. Nadie sabe quién fue elegido hasta que ya votó. | Sorteo con función aleatoria verificable (VRF), proporcional al stake (documentación general) |
+| `red-algo-nunca-se-parte` | Una red que nunca se partió | En Algorand, un bloque aprobado es final: no hay ramas ni confirmaciones que esperar. Si no hay acuerdo, la red se frena en lugar de partirse. | Finalidad instantánea, bloques de ~2,8–3,3 s, sin bifurcaciones (documentación general) |
+| `red-algo-silvio-micali` | El premio Turing detrás de una red | Silvio Micali, coinventor de las pruebas de conocimiento cero y premio Turing 2012, fundó Algorand en 2017. Qué aportó. | Micali: conocimiento cero (1985), premio Turing 2012, Algorand 2017, red principal junio de 2019 (conocimiento general) |
+| `red-algo-aceptar-tokens` | Para recibir un token, primero aceptalo | En Algorand no podés recibir cualquier token: primero tenés que aceptarlo. Por qué existe esa regla y la trampa que la aprovecha. | Opt-in de activos y saldo mínimo de 0,1 ALGO por activo (documentación general) |
+| `red-algo-premios-a-nodos` | Premios para quien hace el trabajo | Algorand cambió tres veces cómo premia a quien la asegura. Desde 2025, el premio va a los nodos que proponen bloques. Qué cambió y por qué. | Recompensas a proponentes desde enero de 2025, mínimo 30.000 ALGO, bono de la fundación (verificado con fuentes secundarias) |
+| `red-algo-firmas-cuanticas` | Firmas pensadas para las computadoras cuánticas | Algorand publica resúmenes de su estado firmados con un tipo de firma resistente a futuras computadoras cuánticas. Qué significa. | Pruebas de estado con firmas Falcon desde 2022 (conocimiento general) |
+
+## 46. Kaspa — 1 largo + 6 Shorts
+
+**Grupo:** Otras muy consultadas. **Ángulo:** «Una red minada que no tira bloques: si dos llegan a la vez, se quedan los dos y después se ordenan. Así hace diez bloques por segundo, sin venta previa y con una emisión que baja todos los meses».
+
+### Largo — `kaspa`
+**Ficha:** color `#70C7BA` · ticker `KAS` · miniatura «Kaspa / **muchos bloques** / **a la vez**» · sello «Historia y cómo funciona» · próximo: «Internet Computer: una nube en la blockchain».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Minería sin descartar bloques [ideas].
+2. **De dónde sale Kaspa** — De un paper de 2013 [linea, ideas, glosario].
+3. **El grafo de bloques** — Que no se pierda ninguno [fork, flujo, analogia, glosario].
+4. **Cómo se ordenan** — GHOSTDAG [flujo, analogia, alerta].
+5. **Por dentro (técnico)** — Diez bloques por segundo [tabla, capas, glosario].
+6. **Emisión** — Un halving que se reparte en el año [comparacion, dato, alerta].
+7. **Para qué se usa** — Pagos rápidos con minería [ideas, flujo, comparacion].
+8. **Monedas importantes** — Qué circula en esta red [monedas, alerta].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Kaspa («Káspa»), KAS («Kas»), GHOST («Gost»), GHOSTDAG («Gost dag»), PHANTOM («Fántom»), Yonatan Sompolinsky («Yonatán Sompolínski»), Aviv Zohar («Avív Zojar»), Crescendo («Creshéndo»), Rust («Rast»), kHeavyHash («ka Jévi Jash»), BlockDAG («Blok dag»), blockDAG («blok dag»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Kaspa
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-kas-muchos-bloques` | Una red que no descarta bloques | En Bitcoin, si dos bloques llegan a la vez, uno se descarta. En Kaspa se quedan los dos. Qué es un grafo de bloques. | BlockDAG con varios padres y orden GHOSTDAG (documentación general) |
+| `red-kas-diez-por-segundo` | Diez bloques por segundo, con minería | En mayo de 2025, Kaspa pasó de 1 a 10 bloques por segundo con la actualización Crescendo. Qué cambió y qué no. | Crescendo el 5/5/2025: de 1 a 10 bloques por segundo, nodo en Rust (verificado con fuentes secundarias) |
+| `red-kas-lanzamiento-justo` | Una red sin venta previa | Kaspa salió en 2021 sin venta previa ni monedas reservadas: todas se crearon por minería. Qué es un lanzamiento justo y qué no garantiza. | Lanzamiento el 7/11/2021 sin venta previa ni reservas (conocimiento general) |
+| `red-kas-halving-mensual` | Un halving que pasa todos los meses | Kaspa no corta la emisión a la mitad de golpe: la baja un poco cada mes, y en un año queda a la mitad. Cómo funciona. | Emisión que baja cada mes, mitad por año; tope ~28.700 M (conocimiento general, confirmar) |
+| `red-kas-borra-lo-viejo` | Una red que borra su pasado | Con diez bloques por segundo, guardar todo llenaría cualquier disco. Por eso los nodos de Kaspa podan los datos viejos. Qué se pierde y qué no. | Poda de datos con nodos de archivo opcionales (documentación general) |
+| `red-kas-de-ghost-a-kaspa` | Una idea de 2013 que llegó a Ethereum y a Kaspa | En 2013, dos investigadores propusieron aprovechar los bloques descartados. Una versión llegó al primer Ethereum; años después, a Kaspa. | GHOST (2013, Sompolinsky y Zohar), variante en Ethereum PoW; PHANTOM/GHOSTDAG (2018) (conocimiento general) |
+
+## 47. Internet Computer — 1 largo + 6 Shorts
+
+**Grupo:** Otras muy consultadas. **Ángulo:** «Una red que quiere ser una nube: programas grandes que guardan datos y sirven la página web desde la blockchain, pagados por el propio programa, con nodos en centros de datos y gobernanza con neuronas».
+
+### Largo — `internet-computer`
+**Ficha:** color `#29ABE2` · ticker `ICP` · miniatura «Internet Computer / **una nube** / **en la blockchain**» · sello «Historia y cómo funciona» · próximo: «Bittensor: un mercado de inteligencia artificial».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Todo en la red [ideas].
+2. **De dónde sale** — DFINITY y un lanzamiento ruidoso [linea, comparacion, glosario].
+3. **Canisters** — Programas que sirven páginas [capas, analogia, glosario].
+4. **Paga el programa** — Gas al revés [comparacion, flujo, alerta].
+5. **Por dentro (técnico)** — Subredes y claves de cadena [capas, flujo, glosario].
+6. **Gobernanza con neuronas** — Votar con monedas bloqueadas [flujo ×2, alerta].
+7. **Para qué se usa** — Apps, chat e identidad [ideas, flujo].
+8. **Monedas importantes** — Qué circula en esta red [monedas, glosario, alerta].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** ck («ce ka»), Internet Computer («Ínternet Compiúter»), ICP («i ce pe»), DFINITY («Difíniti»), Dominic Williams («Dóminic Uíliams»), canister («cánister»), canisters («cánisters»), ckBTC («ce ka be te ce»), ckUSDC («ce ka u ese de ce»), Caffeine («Cafín»), Internet Identity («Ínternet Aidéntiti»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Internet Computer
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-icp-una-nube` | Una página web dentro de la blockchain | En casi todas las redes, la página de una app está en un servidor común. En Internet Computer, la página vive en la red. Qué es un canister. | Canisters que sirven HTTP y guardan datos (documentación general) |
+| `red-icp-paga-el-programa` | Una red donde el usuario no paga | En Ethereum, cada operación la paga el usuario. En Internet Computer, paga el programa con ciclos. Cómo funciona el gas al revés. | Modelo de gas al revés con ciclos; ICP quemado para ciclos a precio estable (XDR) (documentación general) |
+| `red-icp-neuronas` | Votar con monedas bloqueadas por años | En Internet Computer se vota bloqueando ICP en una neurona, con plazos de hasta 8 años. Cómo funciona y qué hay que mirar antes. | NNS con neuronas y plazo de disolución de hasta 8 años (documentación general) |
+| `red-icp-bitcoin-sin-puente` | Bitcoin sin puentes ni custodios | Internet Computer tiene su propia dirección de Bitcoin, firmada entre muchos nodos. Así emite ckBTC sin una empresa custodia. Cómo funciona. | Integración con Bitcoin por firmas de umbral; ckBTC desde 2023 (conocimiento general) |
+| `red-icp-subredes` | Quién corre Internet Computer | Internet Computer no se corre desde una computadora de casa: sus nodos están en centros de datos, aprobados por votación. Qué significa. | Proveedores de nodos aprobados por la NNS en centros de datos; subredes (documentación general) |
+| `red-icp-apps-por-chat` | Crear una app escribiendo en un chat | Desde 2025, en Internet Computer se pueden crear aplicaciones describiéndolas con palabras a una inteligencia artificial. Qué ofrece y qué cuidar. | Caffeine (2025), creación de apps por chat (verificado con fuentes secundarias) |
+
+## 48. Bittensor — 1 largo + 6 Shorts
+
+**Grupo:** Otras muy consultadas. **Ángulo:** «Una red donde minar es hacer inteligencia artificial: más de cien subredes compiten por tareas, validadores ponen notas y la red reparte monedas según la calidad. Con 21 millones y halving, como Bitcoin».
+
+### Largo — `bittensor`
+**Ficha:** color `#B8BFC6` · ticker `TAO` · miniatura «Bittensor / **un mercado de** / **inteligencia artificial**» · sello «Historia y cómo funciona» · próximo: «World Chain: probar que sos humano».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Minar con inteligencia artificial [ideas].
+2. **De dónde sale** — Un paper firmado con seudónimo [linea, comparacion, glosario].
+3. **Subredes** — Una competencia por tarea [flujo, analogia, glosario].
+4. **Quién decide qué es bueno** — El consenso de Yuma [flujo, analogia, alerta].
+5. **Por dentro (técnico)** — La cadena y los tokens de subred [capas, flujo, alerta].
+6. **TAO** — 21 millones y halving [barras, ideas, alerta].
+7. **El robo de 2024** — Un paquete infectado [flujo, alerta, glosario].
+8. **Monedas importantes** — Qué circula en esta red [monedas, ideas, alerta].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** Bittensor («Bitténsor»), TAO («Tao»), Jacob Steeves («Yéicob Stívs»), Ala Shaabana («Ala Shabána»), Opentensor («Ópen ténsor»), Subtensor («Sab ténsor»), Yuma («Yúma»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Bittensor
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-tao-minar-con-ia` | Minar haciendo inteligencia artificial | En Bitcoin, los mineros resuelven acertijos sin otro uso. En Bittensor, hacen trabajos de inteligencia artificial y otros los califican. | Mineros y validadores por subred (documentación general) |
+| `red-tao-subredes` | Más de cien concursos de inteligencia artificial | Bittensor se divide en subredes: cada una es una competencia para una tarea, con sus mineros, su jurado y su premio. | Más de 100 subredes activas (verificado con fuentes secundarias) |
+| `red-tao-tokens-de-subred` | Una moneda para cada subred | Desde febrero de 2025, cada subred de Bittensor tiene su propia moneda. Cuanto más TAO recibe su fondo, más premio recibe la subred. | Dynamic TAO desde el 13/2/2025, tokens alfa y fondos por subred (verificado con fuentes secundarias) |
+| `red-tao-halving` | La otra moneda de 21 millones con halving | TAO copió la emisión de Bitcoin: 21 millones y halvings. El primero fue en diciembre de 2025 y bajó la emisión de 7.200 a 3.600 por día. | Primer halving ~14/12/2025: 7.200 → 3.600 TAO por día (verificado con fuentes secundarias) |
+| `red-tao-paquete-infectado` | El robo que no rompió la blockchain | En julio de 2024, un paquete de software infectado robó claves de billeteras de Bittensor. La red se pausó. Qué pasó y qué enseña. | Paquete de PyPI infectado y pausa de la red en julio de 2024, ~8 M US$ robados (conocimiento general, sin cifra en el guion) |
+| `red-tao-quien-califica` | ¿Quién decide qué respuesta es buena? | En Bittensor, los validadores califican el trabajo de IA, y su voto pesa según cuántos TAO tienen. Cómo se evita que hagan trampa. | Consenso de Yuma, peso por stake, castigo al que se aparta (documentación general) |
+
+## 49. World Chain — 1 largo + 6 Shorts
+
+**Grupo:** Otras muy consultadas. **Ángulo:** «En un internet lleno de bots e IA, World quiere probar que sos humano escaneando tu iris. Una capa 2 que da prioridad a personas, una moneda y una lista larga de reguladores en contra».
+
+### Largo — `world-chain`
+**Ficha:** color `#D9D9D9` · ticker `WLD` · miniatura «World Chain / **probar que** / **sos humano**» · sello «Historia y cómo funciona» · próximo: «Pi Network: minar desde el celular».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — ¿Humano o bot? [ideas].
+2. **De dónde sale** — Sam Altman y el orbe [linea, ideas, comparacion].
+3. **El orbe** — Qué pasa con tu iris [flujo, comparacion, glosario].
+4. **Los reguladores** — Países que lo frenaron [linea, ideas, alerta].
+5. **World Chain** — Una capa 2 para humanos [capas, comparacion, alerta, flujo].
+6. **Por dentro (técnico)** — Probar sin revelar [flujo, glosario, alerta].
+7. **WLD** — La moneda [dato, ideas].
+8. **Monedas importantes** — Qué circula en esta red [monedas, alerta, glosario].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y próximo video [cierre].
+
+**Pronunciación:** World Chain («Uérld Chein»), World («Uérld»), Worldcoin («Uérldcoin»), WLD («dóbleve ele de»), World ID («Uérld ai di»), World App («Uérld ap»), Sam Altman («Sam Áltman»), Alex Blania («Álex Blánia»), Tools for Humanity («Tuls for Jiumániti»), OpenAI («Open ei ai»), ChatGPT («Chat yi pi ti»), OP Stack («o pe stak»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de World Chain
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-wld-probar-que-sos-humano` | ¿Cómo probás que no sos un bot? | Con la inteligencia artificial, va a ser difícil saber si del otro lado hay una persona. World propone una prueba de humanidad. Qué es. | Concepto de prueba de humanidad (conceptual) |
+| `red-wld-el-orbe` | Escanear tu iris para tener una cuenta | El orbe de World fotografía tu iris, calcula un código y te da una identidad digital. Qué se guarda, qué dice la empresa y qué preocupa. | Orbe, código de iris, borrado de imágenes y cómputo multipartito (2024) según la empresa (documentación general) |
+| `red-wld-paises-que-frenaron` | Los países que frenaron el escaneo | Kenia, España, Portugal, Hong Kong, Alemania, Brasil e Indonesia frenaron o limitaron a World. Qué les preocupa a los reguladores. | Kenia (2023), España, Portugal, Hong Kong (2024), Alemania (dic. 2024), Brasil e Indonesia (2025) (verificado con fuentes secundarias) |
+| `red-wld-red-para-humanos` | Una red donde los humanos pasan primero | World Chain es una capa 2 de Ethereum que da prioridad y operaciones gratis a humanos verificados. Qué cambia frente a los bots. | World Chain (OP Stack, octubre de 2024) con prioridad para humanos verificados (conocimiento general) |
+| `red-wld-no-vendas-tu-cuenta` | No vendas tu cuenta verificada | Hubo reportes de personas que venden su cuenta de World a otros. Por qué es peligroso y cómo te pueden usar. | Reportes de venta de cuentas verificadas (prensa, conocimiento general) |
+| `red-wld-sin-revelar` | Probar que sos humano sin decir quién sos | Cuando usás tu World ID, el celular genera una prueba de conocimiento cero: la app sabe que sos humano, pero no quién sos. | World ID con pruebas de conocimiento cero y nulificadores (documentación general) |
+
+## 50. Pi Network — 1 largo + 6 Shorts
+
+**Grupo:** Otras muy consultadas. **Ángulo:** «Una app que prometió minar desde el celular y juntó decenas de millones de usuarios: qué es de verdad ese minado, la red cerrada durante años, el KYC y la migración, la apertura de 2025 y las estafas con su nombre. Cierra la serie».
+
+### Largo — `pi-network`
+**Ficha:** color `#8C3FD1` · ticker `PI` · miniatura «Pi Network / **minar desde** / **el celular**» · sello «Historia y cómo funciona» · próximo: «Repasá la serie completa en el canal».
+Escrita el 2026-12-16 (sin voz ni render).
+
+1. **Introducción** — Un botón por día [ideas].
+2. **De dónde sale** — Stanford y el Día de Pi [linea, ideas, alerta].
+3. **¿Es minar?** — Tocar un botón [comparacion, flujo, glosario].
+4. **KYC y migración** — Del saldo de la app a la red [flujo ×2, alerta, glosario].
+5. **Por dentro (técnico)** — Círculos de confianza [capas, analogia, alerta].
+6. **La moneda PI** — 100.000 millones [barras, alerta].
+7. **Para qué se usa** — Apps, pagos y publicidad [ideas, comparacion, glosario].
+8. **Estafas con el nombre Pi** — Lo más importante del video [flujo, alerta, glosario].
+9. **Ventajas, desventajas y cuándo elegirla** — Lo bueno, lo malo y para quién [comparacion ×2].
+10. **Lo que aprendiste** — Resumen y cierre de la serie [cierre].
+
+**Pronunciación:** Pi Network («Pi Nétuork»), Pi Browser («Pi Bráuser»), Nicolas Kokkalis («Nicolás Kokális»), Chengdiao Fan («Chendiáo Fan»), Stanford («Stánford»). Escuchar cada entrada nueva antes de publicar.
+
+### Shorts de Pi Network
+| Clave | Título | Idea | Datos a verificar |
+|---|---|---|---|
+| `red-pi-tocar-no-es-minar` | Tocar un botón no es minar | En Pi Network, «minar» es tocar un botón una vez por día. Tu celular no calcula nada. Por qué no es lo mismo que la minería de Bitcoin. | Minado = toque cada 24 h sin cómputo (documentación general) |
+| `red-pi-seis-anos-cerrada` | Seis años esperando que abra la red | Pi Network salió en 2019, tuvo una red cerrada desde 2021 y recién se abrió en febrero de 2025. Qué significaba que estuviera cerrada. | App el 14/3/2019; red cerrada desde dic. 2021; red abierta el 20/2/2025 (verificado con fuentes secundarias) |
+| `red-pi-kyc` | Por qué Pi te pide el documento | Para pasar tu saldo de Pi a la red principal, tenés que verificar tu identidad. Qué es el KYC, quién revisa tus datos y qué cuidar. | KYC obligatorio para migrar, con validadores humanos (pioneros) y automáticos (documentación general) |
+| `red-pi-24-palabras` | Las 24 palabras que nadie te tiene que pedir | La estafa más común con Pi: alguien que se hace pasar por soporte y te pide las 24 palabras de tu billetera. Cómo reconocerla. | Billetera de Pi con frase de 24 palabras (documentación general) |
+| `red-pi-cien-mil-millones` | 100.000 millones de monedas | Pi tiene un tope de 100.000 millones de monedas. Cómo se reparten entre pioneros, equipo y fundación, y por qué importa. | Tope de 100.000 M; reparto 65/20/10/5 según el whitepaper (documentación general) |
+| `red-pi-circulos-de-confianza` | Tu círculo de seguridad | En la app de Pi elegís entre 3 y 5 personas de confianza. La empresa dice que esos círculos sirven para el consenso de la red. | Círculos de seguridad de 3 a 5 personas; consenso derivado del SCP de Stellar (documentación general) |
 ---
 
 # Datos verificados
@@ -1557,6 +2514,286 @@ Tomados del documento de Satoshi: tabla de probabilidades del atacante con el 10
 la mitad de la potencia por la prohibición china de 2021; los últimos mensajes de Satoshi (diciembre de 2010 y abril de 2011); el
 millón de monedas que se le atribuye (estimación); los años de las placas de video y los ASIC; los fondos cotizados de 2024. El
 consumo de energía y la potencia de la red se dicen solo como orden de magnitud.
+
+## Base
+
+Confirmados con búsqueda (2026-12-15): Base anunciada en **febrero de 2023** y abierta el **9/8/2023** (ya en «Capas 2»);
+el **15/9/2025** Base dijo que empezaba a **explorar** un token propio, sin fecha, reparto ni promesa a octubre de 2026; el
+**18/2/2026** anunció que deja el **OP Stack** por un código propio unificado (repositorio base/base, basado en piezas abiertas
+como Reth), sigue compatible con la especificación y reemplaza a Optimism en su consejo de seguridad; pasa de 3 a 6
+actualizaciones por año. Con la salida, el reparto de ingresos con el Optimism Collective no continúa. Al 3/12/2026 Base figura
+en **etapa 1** (ethbeat.org). **Conocimiento general, confirmar al producir:** Jesse Pollak lidera Base; las comisiones se pagan en
+ETH; el secuenciador lo opera Coinbase; cbBTC (septiembre de 2024) es un bitcoin envuelto custodiado por Coinbase; Aerodrome es
+el mayor intercambio de la red. Sin cifras de valor bloqueado ni de ingresos en el guion.
+
+## Arbitrum
+
+Confirmados con búsqueda: Arbitrum One abrió el **31/8/2021** y ARB se lanzó en **marzo de 2023** (ver «Capas 2»); **BoLD**
+llegó a Arbitrum One y Nova el **12/2/2025** tras un voto de la DAO, con validación sin permiso; **Timeboost** devolvió más de
+**6 M USD** a la DAO en 2025; la DAO tuvo **6,19 M USD** de ingresos en el primer semestre de 2026 (comisiones de Arbitrum One,
+Timeboost, licencias del programa de expansión y tesorería); **Robinhood Chain** (cadena Orbit) abrió su red de prueba el
+**10/2/2026** y la red principal el **1/7/2026**; en julio de 2026 aportó ~35 % de los ingresos de la DAO. Offchain Labs tiene un plan
+de compra de ARB desde marzo de 2025. Al 3/12/2026 Arbitrum One está en **etapa 1**. **Conocimiento general, confirmar al producir:**
+fundadores Ed Felten, Steven Goldfeder y Harry Kalodner, con origen en investigación de Princeton (paper de 2018); Nitro en
+agosto de 2022; Nova (AnyTrust) en 2022; suministro de ARB de 10.000 M; la polémica AIP-1 de abril de 2023 (750 M de ARB ya
+movidos por la fundación antes del voto); consejo de seguridad de 12 miembros que actúa con 9 firmas; Stylus en 2024.
+
+## Optimism
+
+Confirmados con búsqueda (2026-12-15): OP Mainnet abierta en **diciembre de 2021** (una fuente secundaria, ver «Capas 2»); el
+**22/1/2026** la Fundación Optimism aprobó destinar el **50 %** de los ingresos de la Superchain a recomprar OP cada mes; el **18/2/2026**
+Base anunció que dejaba el OP Stack y el reparto de ingresos con el colectivo no continúa; Base aportaba la gran mayoría de esos
+ingresos (las fuentes dicen entre ~90 % y 96,5 %) y la recompra mensual cayó fuerte (una fuente: de 6,95 M a 0,93 M de OP); los
+ingresos de **OP Enterprise** van a la fundación y no a la recompra. OP Mainnet en **etapa 1** al 3/12/2026. **Conocimiento general,
+confirmar al producir:** origen en Plasma Group (2018) y Optimism PBC (2019) con Jinglan Wang, Karl Floersch, Kevin Ho y Ben Jones;
+token OP en **mayo de 2022** con un suministro inicial de **4.294.967.296** (2 elevado a 32); el error de **junio de 2022** en que
+Wintermute perdió **20 M de OP** por dar una dirección que no existía en Optimism (devolvió la mayor parte después); Bedrock el
+**6/6/2023**; pruebas de fallas sin permiso en **junio de 2024**; Token House y Citizens' House; financiamiento retroactivo de bienes
+públicos (RetroPGF); reparto de la Superchain: 2,5 % de los ingresos del secuenciador o 15 % de la ganancia neta, lo que sea mayor.
+Sin precios ni caídas de cotización en el guion.
+
+## Robinhood Chain
+
+Confirmados con búsqueda (2026-12-15): Robinhood ofreció fichas de acciones de Estados Unidos a clientes elegibles de la
+Unión Europea, emitidas sobre **Arbitrum**, a fines de **junio de 2025**; a principios de **julio de 2025** OpenAI dijo que esas
+fichas «no son acciones de OpenAI» y que no había participado; el director de Robinhood, **Vlad Tenev**, admitió que técnicamente
+no eran acciones y que la exposición era a través de una sociedad vehículo; las fuentes no coinciden sobre los dividendos y el
+voto queda en Robinhood. **Robinhood Chain**: red de prueba el **10/2/2026**, red principal pública el **1/7/2026**, cadena de
+**Arbitrum Orbit** sobre Ethereum, comisiones en **ETH**; fichas de acciones disponibles en **más de 120 países** según la
+jurisdicción. Las cifras de valor bloqueado y volumen no coinciden entre fuentes: no van en el guion. **Conocimiento general,
+confirmar al producir:** Robinhood fundada en **2013** por Vlad Tenev y Baiju Bhatt; restricción de compras de GameStop y otras
+acciones en **enero de 2021**.
+
+## zkSync
+
+Confirmados con búsqueda: zkSync Era abrió en **marzo de 2023** (ver «Capas 2»); al 3/12/2026 ZKsync Era está en **etapa 0**;
+**ZKsync Lite**, la red original, cerró el **4/5/2026** (anunciado en febrero de 2026); en 2026 Matter Labs firmó acuerdos con bancos
+para cadenas privadas y una fuente señala que el token no recibía nada de esos acuerdos (opinión de un medio); hubo un piloto de
+staking de ZK entre febrero y mayo de 2026 (fuente secundaria). **Conocimiento general, confirmar al producir:** Matter Labs fundada
+por **Alex Gluchowski**; zkSync Lite (antes 1.0) en **junio de 2020**; token **ZK** el **17/6/2024** con un suministro de **21.000 M** y un
+reparto polémico por los filtros contra cuentas falsas; en **abril de 2025** una cuenta de administración comprometida emitió tokens
+del reparto no reclamados (~5 M USD; se recuperó la mayor parte); abstracción de cuentas nativa; probador Boojum (2023) y Airbender
+(2025); ZK Stack y cadenas privadas Prividium. Sin precios en el guion.
+
+## Starknet
+
+Confirmados con búsqueda: Starknet abrió el **16/11/2021** (ver «Capas 2») y está en **etapa 1** desde **mayo de 2025** (al 3/12/2026,
+también etapa 1); la actualización **Grinta** introdujo una arquitectura de secuenciador descentralizado, preconfirmaciones de menos de un
+segundo y un nuevo mercado de comisiones; tras ella hubo un corte en **septiembre de 2025** (unas 9 h según una fuente) y otro el **5/1/2026**,
+de **09:42 a 14:17 UTC** según el informe oficial, por una falla del ejecutor: la ejecución incorrecta nunca llegó a Ethereum gracias a las
+pruebas y no se perdieron fondos; la participación con bitcoin se introdujo en **2025** (STRK y BTC envuelto; la cifra de 75 %/25 % es de un
+artículo de opinión, no va al guion). **Conocimiento general, confirmar al producir:** StarkWare fundada en **2018** por **Eli Ben-Sasson**
+(profesor del Technion, coinventor de las pruebas STARK) y otros; **StarkEx** desde 2020 para aplicaciones como dYdX, Immutable y Sorare;
+lenguaje **Cairo**; token **STRK** con reparto en **febrero de 2024** y un suministro de **10.000 M**; abstracción de cuentas nativa;
+participación de STRK desde noviembre de 2024.
+
+## Linea
+
+Confirmados con búsqueda: Linea abrió en **agosto de 2023** (ver «Capas 2»); está en **etapa 0** al 3/12/2026; su quema: el **20 %** de las
+comisiones netas en ether se quema y el **80 %** se usa para comprar LINEA en el mercado y quemarlo; **Consensys** tiene el **15 %** del
+suministro bloqueado por **cinco años**; la red anunció rendimiento nativo para el ether que se deposita en ella (2025). **Conocimiento
+general, confirmar al producir:** Consensys fundada por **Joseph Lubin** en **2014**, creadora de **MetaMask** e **Infura**; campaña de
+puntos **LXP** en 2023; token **LINEA** en **septiembre de 2025** con un suministro de unos **72.000 M** y sin reparto a fondos de inversión;
+el **2/6/2024** el secuenciador se detuvo para frenar a quien había robado al intercambio Velocore (~6,8 M USD), con críticas por
+censura. Sin precios ni caídas de cotización en el guion; la prueba con bancos y el posible ingreso de Consensys a la bolsa no se
+confirmaron y no van.
+
+## Unichain
+
+Confirmados con búsqueda (2026-12-15): Unichain abrió su red principal el **11/2/2025** (algunas fuentes; confirmar); en **diciembre de 2025**
+la gobernanza de Uniswap aprobó con ~**99,9 %** la propuesta que activa el cobro de comisiones del protocolo (en pools v2 y v3) y una
+quema de **100 M UNI** de la tesorería; los ingresos netos del secuenciador de Unichain van al sistema de quema; el **15/12/2026** otra
+votación subió la comisión del protocolo en algunos pools de v4. **Conocimiento general, confirmar al producir:** Uniswap lanzado en
+**noviembre de 2018** por **Hayden Adams**; Unichain anunciada en **octubre de 2024**, construida con el **OP Stack** y miembro de la
+Superchain; bloques de **1 s** y sub-bloques de ~**200–250 ms** (Flashblocks, con Flashbots); armado de bloques dentro de entornos
+seguros de hardware; Uniswap v4 con «hooks» desde **enero de 2025**; red de validación con UNI en participación (planificada); Unichain
+en etapa 1. Las cifras anualizadas de volumen e ingresos son de una sola fuente: no van al guion.
+
+## MegaETH
+
+Confirmados con búsqueda (2026-12-15): red principal pública el **9/2/2026**; token **MEGA** lanzado el **30/4/2026**, suministro fijo de
+**10.000 M**, **53,3 %** reservado para recompensas de participación atadas a metas de uso (KPI); el lanzamiento se habilitó cuando
+**10 aplicaciones** cumplieron la primera meta; la fundación dice que usará los ingresos de la moneda estable **USDm** para recomprar MEGA;
+objetivo declarado de **100.000** operaciones por segundo. **Conocimiento general, confirmar al producir:** fundadores **Lei Yang** (y
+Shuyao Kong); ronda inicial de **2024** con participación de **Vitalik Buterin** y **Joseph Lubin** como inversores individuales; red de
+prueba pública en **marzo de 2025**; venta pública del token en **octubre de 2025**, con mucha más demanda que oferta; mini bloques de
+~**10 ms**; datos publicados en **EigenDA** (no en Ethereum); USDm emitido con **Ethena**. Cifras de valor bloqueado y precios: no van.
+
+## Stellar
+
+**Conocimiento general, confirmar al producir** (la búsqueda de 2026-12-15 solo trajo agregadores): Stellar fundada en **2014** por
+**Jed McCaleb** (cofundador de Ripple y creador de Mt. Gox antes de venderlo) y **Joyce Kim**; la **Stellar Development Foundation** es una
+fundación sin fines de lucro; en **2015** cambió a su propio protocolo de consenso (SCP, de David Mazières); el **4/11/2019** la fundación
+quemó unos **55.000 M XLM**, cerca de la mitad del suministro, y se había eliminado la inflación ese mismo año; suministro total ~**50.000 M**;
+comisión base **0,00001 XLM**; cada cuenta necesita una reserva mínima (1 XLM); un libro de órdenes incorporado; alianza con **MoneyGram**
+desde **2021** para cargar y retirar efectivo con USDC; contratos inteligentes **Soroban** desde **febrero de 2024**; el fondo del mercado de
+dinero de **Franklin Templeton** registra sus cuotas en Stellar desde **2021**; corte de la red en **mayo de 2019** (~1 h). Fuentes de agregador
+(sin confirmar, no van): MoneyGram y Figure como validadores (7/2026) y unos 3.000 M USD en activos tokenizados (8/2026).
+
+## Plasma
+
+Confirmados con búsqueda (2026-12-15, fuentes de agregadores, cotejar): Plasma es una capa 1 para monedas estables con envíos de
+**USDT sin comisión**; **XPL** paga las comisiones de lo que no está subsidiado; suministro total **10.000 M**; el **28/7/2026** se liberaron
+**1.000 M XPL** (10 %) a compradores de la venta en Estados Unidos; desde el **25/10/2026**, liberaciones mensuales de equipo e inversores;
+**1/12/2026**: cuentas en dólares para empresas; **10/12/2026**: la empresa anunció que destinará las cuotas de membresía en dólares a recomprar
+XPL y que planea terminar las recompensas en XPL a principios de **2027**; alianza con **Stripe** para tarjetas en más de **30** países
+(octubre de 2026, una fuente: va con cautela). **Conocimiento general, confirmar al producir:** fundador **Paul Faecks**; inversores
+vinculados a **Bitfinex** y Tether (incluido **Paolo Ardoino**); campaña de depósitos de **junio de 2025** que se llenó en minutos; red
+principal y token el **25/9/2025**, con unos **2.000 M USD** en monedas estables desde el inicio; consenso PlasmaBFT; puente con Bitcoin
+planificado; app **Plasma One**; caída fuerte de la actividad y del valor del token después del lanzamiento (sin cifras en el guion).
+
+## Monad
+
+Confirmados con búsqueda (2026-12-15): red principal y token **MON** el **24/11/2025**; reparto a más de **230.000** personas habilitadas,
+con reclamos entre mediados de octubre y el **3/11/2025** y un filtro fuerte de cuentas falsas; el reparto fue cerca del **3 %** del total y unas
+**3.330 M** de MON; suministro total **100.000 M** MON (otra fuente dice 1.000 M: no va); objetivo de rendimiento comparable con Solana manteniendo
+compatibilidad con Ethereum. **Conocimiento general, confirmar al producir:** fundada en **2022** por **Keone Hon** y James Hunsaker, ex
+**Jump Trading**; ronda de **225 M USD** en **2024** liderada por **Paradigm**; venta pública en la plataforma de Coinbase en **noviembre de
+2025**; objetivo de **10.000** operaciones por segundo, bloques de **0,4 s** y finalidad cercana a **0,8 s**; ejecución en paralelo optimista,
+ejecución diferida, consenso MonadBFT y base de datos MonadDb. Sin datos de actividad de 2026 confirmados: no van cifras de uso.
+
+## Arc
+
+Confirmados con búsqueda (2026-12-15): red principal de **Arc** el **16/9/2026**; las comisiones se pagan en **USDC** (apunta a ~**1 centavo**
+por operación); consenso de **prueba de autoridad** con **11** validadores institucionales más Circle (otra fuente dice más de 100: no va);
+entre los fundadores validadores, **BlackRock, Visa y DTCC**; Circle creó **10.000 M ARC** en el bloque inicial pero aclaró que eso no es un
+compromiso de lanzamiento público y que ningún token ARC se lanzó; ARC no tiene función en las comisiones. **Conocimiento general, confirmar
+al producir:** **Circle** emite **USDC** desde **2018** (al principio junto con Coinbase); salió a la bolsa de Nueva York en **junio de 2025**;
+en **marzo de 2023**, con **3.300 M USD** de reservas atrapadas en Silicon Valley Bank, USDC llegó a cotizar cerca de **0,87 USD** por un fin de
+semana hasta que se garantizaron los depósitos; Arc anunciada en **agosto de 2025**, red de prueba en **octubre de 2025**; consenso
+Malachite, privacidad opcional y un motor de cambio de divisas (StableFX); **EURC** es el euro digital de Circle.
+
+## Tempo
+
+Confirmados con búsqueda (2026-12-15): red principal de Tempo el **18/3/2026**, tras una red de prueba pública en **diciembre de 2025**;
+la impulsan **Stripe** y **Paradigm**; no tiene token propio: las comisiones se pagan en monedas estables, y el equipo citó la falta de
+claridad regulatoria; junto con la red principal presentó un protocolo abierto de **pagos entre máquinas** (Machine Payments Protocol,
+MPP) para que programas y agentes de IA paguen servicios; un directorio con **más de 100** servicios integrados; empresas como
+**Mastercard, UBS, Klarna y Visa** probaron pagos en la red de prueba; **Klarna** anunció una moneda estable en Tempo. Una sola fuente
+(sin confirmar, va con cautela): validadores externos (Stripe, Visa, Zodia Custody) desde abril de 2026 y red con permiso, con plan de
+abrirse. **Conocimiento general, confirmar al producir:** Tempo anunciada en **septiembre de 2025**, compatible con la máquina de Ethereum;
+ronda de **500 M USD** en **octubre de 2025**; Stripe compró **Bridge** (moneda estable, anunciado en 2024) y **Privy** (billeteras, 2025).
+
+## Aptos
+
+Confirmados con búsqueda (2026-12-15): **Baby Raptr**, primera parte del consenso Raptr, llegó a la red principal en **junio de 2025** y
+redujo la latencia de finalidad cerca de un **20 %**; con **Velociraptr** el tiempo de bloque bajó de unos **100 ms** a **60 ms** en
+**diciembre de 2025**; en **febrero de 2026** la fundación anunció un cambio del token con **tope máximo de suministro** y comisiones más altas
+(se habló de **10 veces**), buscando que APT se vuelva deflacionario; **BlackRock y Franklin Templeton** gestionan más de **723 M USD** en
+activos tokenizados en Aptos; contratos de futuros de APT regulados en Estados Unidos. **Conocimiento general, confirmar al producir:**
+Aptos fundada en **2021** por **Mo Shaikh** y **Avery Ching**, ex integrantes del proyecto Diem de Meta; red principal el **17/10/2022**;
+**Libra** anunciada en **junio de 2019**, rebautizada **Diem** en **diciembre de 2020**, cerrada en **enero de 2022**; ejecución en paralelo
+Block-STM; cuentas sin frase semilla con inicio de sesión de Google o Apple; red frenada unas **5 h** el **19/10/2023**; suministro inicial
+**1.000 M APT** con liberaciones mensuales.
+
+## Sei
+
+Confirmados con búsqueda (2026-12-15): la comunidad aprobó en **mayo de 2025** la propuesta **SIP-3**, que retira los contratos CosmWasm y las
+operaciones nativas de Cosmos, para que solo direcciones compatibles con Ethereum puedan enviar operaciones; en **enero de 2026** Sei fijó
+como meta terminar la transición a **mediados de 2026** (con pasos en la red de prueba entre enero y marzo); el plan **Giga**, presentado el
+**29/5/2026**, apunta a **200.000** operaciones por segundo y finalidad de **400 ms**, con un nuevo motor de ejecución, uno de almacenamiento y
+el consenso **Autobahn**; según una fuente, la versión **6.6** de la red principal ya incluyó los dos primeros (sin confirmar si la
+transición completa terminó: el guion lo dice con cautela). **Conocimiento general, confirmar al producir:** Sei fundada en **2022** por
+**Jeff Feng** y **Jayendra Jog**; red principal en **agosto de 2023**, construida con herramientas de Cosmos y un libro de órdenes incorporado;
+**Sei V2** (mediados de 2024) sumó una máquina compatible con Ethereum con ejecución en paralelo; bloques de ~**400 ms**.
+
+## Near
+
+Confirmados con búsqueda (2026-12-15, fuentes secundarias, cotejar): las prioridades de 2026 se centraron en las **intenciones** (NEAR
+Intents) y en **NEAR AI**; una fuente dice que las intenciones llegaron a **10.000 M USD** de volumen acumulado en **enero de 2026** (no va al
+guion como cifra exacta); en **febrero de 2026** Near presentó infraestructura confidencial entre redes para agentes de IA; una actualización
+de **julio de 2026** sumó firmas resistentes a computadoras cuánticas (estándar aprobado por el NIST) y fragmentación dinámica. **Conocimiento
+general, confirmar al producir:** Near fundada en **2018** por **Illia Polosukhin** (coautor del artículo de **2017** que presentó los
+transformadores, base de los modelos de lenguaje actuales) y **Alexander Skidanov**; red principal en **2020**; fragmentación **Nightshade**;
+cuentas con nombre (por ejemplo «ana.near»); el **70 %** de las comisiones se quema; inflación anual de alrededor de **5 %**, con una
+propuesta aprobada en **2025** para bajarla a **2,5 %** (la búsqueda no la confirmó: va con cautela); **firmas en cadena** desde **2024**.
+
+## Sonic
+
+Confirmados con búsqueda (2026-12-15): en **agosto de 2025** los poseedores de S aprobaron un plan que autoriza emitir unos **150 M USD** en
+tokens S para expandirse en Estados Unidos (otra cifra: 633,9 M S nuevos, ~196 M USD), con una empresa en Estados Unidos, un fondo cotizado
+que siga a S y una oficina en Nueva York; en **noviembre de 2025**, Sonic Labs presentó una nueva versión del sistema de reparto de comisiones
+(**hasta 90 %** para programadores; en otras operaciones, la mitad se quema y la mitad va a validadores) y más quema programada; la búsqueda no
+trajo novedades de 2026. **Conocimiento general, confirmar al producir:** Fantom nació en **2018**; **Andre Cronje** fue una figura clave en el
+auge de **2021**; en **julio de 2023** colapsó **Multichain**, el puente más usado por Fantom, y muchas monedas puenteadas perdieron su respaldo;
+Sonic abrió en **diciembre de 2024**, con cambio de **FTM a S uno a uno**; finalidad en menos de un segundo; puente **Sonic Gateway** con un
+mecanismo de salida si el puente deja de funcionar.
+
+## Berachain
+
+Confirmados con búsqueda (2026-12-15): en **enero de 2026** se propuso bajar la inflación anual de **BGT** de **8 % a 5 %**; el **7 y 8 de julio
+de 2026** una bifurcación de la red principal («PoL Next») terminó la emisión de BGT y pasó los premios a **WBERA** (BERA envuelto); quienes
+tenían BGT o derivados debían pasarlos a mano a sWBERA con las herramientas oficiales; hubo críticas porque quitar la función de gobierno de
+BGT concentra poder; un resumen de fin de **2025** habla de más de **25 M BERA** en prueba de liquidez y más de **30 M USD** en ingresos
+repartidos (fuente secundaria, no va como cifra). **Conocimiento general, confirmar al producir:** nació de la colección de dibujos de osos
+**Bong Bears** (2021), con fundadores seudónimos; ronda de **100 M USD** en **2024**; red principal y token **BERA** el **6/2/2025** con un reparto;
+prueba de liquidez con BGT intransferible que los validadores dirigen a «bóvedas de premios»; BGT se podía quemar 1 a 1 por BERA; moneda
+estable **HONEY**; en **noviembre de 2025**, tras un robo en Balancer que afectó al intercambio nativo de Berachain, los validadores frenaron la
+red y aplicaron una bifurcación de emergencia para recuperar fondos.
+
+## Cosmos
+
+Confirmados con búsqueda (2026-12-16): el **26/11/2026** Cosmos Labs publicó una hoja de ruta de cuatro votaciones sobre la economía de ATOM; la primera, la **Prop. 1063**, se aprobó el **10–11/12/2026** y recorta la emisión por bloque cerca de **22 %** para volver al tope de **10 %** anual (la emisión se había ido a ~12,8 %); las siguientes (enero y febrero de 2027) tratan premios para quien reinvierte y bajar la inflación según ingresos; la seguridad compartida (Interchain Security) ya no es parte de la estrategia del Hub; el 12/12/2026 se formó un grupo para migrar a criptografía poscuántica (fuentes secundarias: confirmar en el foro del Hub). **Conocimiento general, confirmar al producir:** Tendermint (Jae Kwon, 2014), documento de Cosmos (2016, con Ethan Buchman), venta de ATOM en **abril de 2017** completada en minutos, Hub el **13/3/2019**, IBC en **2021** (actualización Stargate), Tendermint renombrado **CometBFT** en 2023; ATOM 2.0 rechazado en noviembre de 2022; seguridad compartida desde 2023; tope de inflación de 10 % votado en 2024; Terra hecha con el Cosmos SDK, derrumbe en mayo de 2022; dYdX v4 como cadena propia en octubre de 2023; la primera cadena de Binance (2019) usaba Tendermint; Celestia hecha con el Cosmos SDK; USDC llega por IBC desde la cadena Noble.
+
+## Celestia
+
+Confirmados con búsqueda (2026-12-16): en **2026** se presentó una propuesta («economía sostenible de blobs», septiembre) para cobrar por capacidad reservada y que esos ingresos reemplacen parte de la emisión de TIA; hubo actualizaciones de la red durante 2026 (una fuente habla de bloques de 6 a 3 segundos en julio y de una versión 10 con una nueva capa de datos): **no van como cifras** porque las fuentes se contradicen. **Conocimiento general, confirmar al producir:** paper **LazyLedger** (2019, Mustafa Al-Bassam y otros); nombre Celestia en **2021**; red principal y TIA el **31/10/2023** con un reparto gratuito («Genesis Drop») a cientos de miles de direcciones; desbloqueo grande de inversores y equipo a fines de **octubre de 2024** y después mensual; muestreo de disponibilidad con codificación de borrado; hecha con el Cosmos SDK; blobs de Ethereum desde **marzo de 2024** (Dencun).
+
+## Chainlink
+
+Confirmados con búsqueda (2026-12-16): la **Reserva de Chainlink** llegó a unos **7,21 M LINK** tras un depósito del **10/12/2026**; se alimenta con ingresos (pagos de empresas fuera de la red y comisiones convertidas a LINK) y el contrato nunca sacó LINK; CCIP se desactivó en **11 redes** el **30/11/2026**; un cambio de comisión de CCIP de 0,05 % hizo pausar servicios a Lido en cuatro capas 2; Fidelity presentó un fondo cotizado de LINK (fuentes secundarias). **Conocimiento general, confirmar al producir:** SmartContract fundada en **2014** por Sergey Nazarov y Steve Ellis; documento de **2017** con Ari Juels (Cornell) y venta de LINK en septiembre de 2017; red principal el **30/5/2019**; azar verificable (2020); CCIP en **julio de 2023**; participación (staking) desde diciembre de 2022; Reserva anunciada en **agosto de 2025**; LINK es un token de Ethereum con un total de **1.000 M**; robos por oráculos débiles en 2020 y 2022.
+
+## Litecoin
+
+Confirmados con búsqueda (2026-12-16): el próximo halving se espera para **mediados de 2027** (de 6,25 a 3,125 LTC por bloque); hay fondos cotizados de Litecoin en EE. UU. desde 2025 (no van en el guion); una fuente informa una falla en MWEB y una reorganización de 13 bloques en 2026: **no se usa** hasta confirmarla. **Conocimiento general, confirmar al producir:** lanzamiento el **13/10/2011** por Charlie Lee, sin venta previa; bloques de **2,5 min**, Scrypt, tope de **84 M**; halvings en 2015, 2019 y **agosto de 2023**; minado conjunto con Dogecoin desde **2014**; SegWit en **mayo de 2017** (Bitcoin en agosto); Lee anunció en **diciembre de 2017** que vendió o donó sus LTC; MWEB en **mayo de 2022**; Upbit, Bithumb y otras casas coreanas sacaron LTC en junio de 2022 por MWEB.
+
+## Dogecoin
+
+Confirmados con búsqueda (2026-12-16): hay fondos cotizados de Dogecoin en EE. UU. (uno de 21Shares desde enero de 2026; no van en el guion); hay una propuesta pendiente para bajar la recompensa a 1.000 DOGE por bloque, **no aprobada**. **Conocimiento general, confirmar al producir:** creada el **6/12/2013** por Billy Markus y Jackson Palmer a partir de Luckycoin (copia de Litecoin); premios al azar al principio; recompensa fija de **10.000 DOGE** por bloque desde el bloque 600.000 (febrero de 2015); bloque de **1 minuto**; minado conjunto con Litecoin desde **agosto–septiembre de 2014**; colectas de 2014 para el equipo de trineo de Jamaica (Sochi) y pozos en Kenia; Palmer se alejó en 2015; mensajes de Musk en 2021 y su paso por Saturday Night Live en **mayo de 2021**; Dogecoin Foundation reactivada en **2021**; Shiba Inu (SHIB) es un token de Ethereum de 2020; más de **150.000 M** en circulación en 2026 (cálculo: ~5.256 M por año).
+
+## Bitcoin Cash
+
+Confirmados con búsqueda (2026-12-16): la actualización programada del **15/5/2026** sumó más funciones a los contratos (bucles y números grandes, según fuentes secundarias; **no van con nombre** en el guion: se dice «actualizaciones cada mayo»). **Conocimiento general, confirmar al producir:** límite de 1 MB de 2010; acuerdo de Nueva York (mayo de 2017); división el **1/8/2017** en el bloque **478.558**, bloques de 8 MB; 32 MB desde mayo de 2018; Bitcoin SV el **15/11/2018**; eCash (Bitcoin ABC) el **15/11/2020**; formato CashAddr; CashTokens el **15/5/2023**; límite adaptable desde **mayo de 2024**; halving de abril de 2024 a 3,125 BCH; fallo del Tribunal Superior de Londres (marzo de 2024): Craig Wright no es Satoshi.
+
+## Ethereum Classic
+
+Confirmados con búsqueda (2026-12-16): no se encontró una actualización de red de Ethereum Classic en 2026 que cambie lo que dice el guion. **Conocimiento general, confirmar al producir:** The DAO (abril–mayo de 2016, ~14 % de los ETH); ataque del **17/6/2016** (~3,6 M ETH, reentrada); bifurcación de Ethereum el **20/7/2016** en el bloque **1.920.000**; Poloniex listó ETC días después; política monetaria **ECIP-1017** (−20 % cada 5 M de bloques, tope ~210,7 M); ataques del 51 % en **enero de 2019** y **agosto de 2020** (tres, uno de más de 3.000 bloques); cambio de algoritmo a Etchash (noviembre de 2020); suba de la potencia tras el **Merge** del 15/9/2022; investigación periodística de 2022 que señaló a un posible autor del ataque de The DAO, que lo negó.
+
+## Monero
+
+Confirmados con búsqueda (2026-12-16): en **agosto de 2025**, Qubic juntó gran parte de la potencia y hubo reorganizaciones de algunos bloques; la mejora **FCMP++** (pruebas de pertenencia sobre toda la cadena) sigue en pruebas, **no en la red principal** (no se menciona como hecho); el 5/12/2026 se presentó una hoja de ruta poscuántica (no va en el guion). **Conocimiento general, confirmar al producir:** CryptoNote (2012); Monero el **18/4/2014** desde Bytecoin, con la comunidad tomando el control; montos ocultos (RingCT) obligatorios desde **2017**; Bulletproofs en **2018**; RandomX desde **noviembre de 2019**; anillo de **16** desde agosto de 2022; emisión de cola de **0,6 XMR** por bloque desde **junio de 2022**, ~18,1 M emitidos antes; bloque de **2 min**; Binance la sacó en **febrero de 2024**.
+
+## Zcash
+
+Confirmados con búsqueda (2026-12-16): hubo cambios en los equipos de desarrollo en 2026 y una actualización de red (NU7) anunciada con fechas que no se pudieron confirmar: **no van en el guion**; tampoco las afirmaciones sin confirmar sobre fallas recientes. **Conocimiento general, confirmar al producir:** paper Zerocash (**2014**); lanzamiento el **28/10/2016** (Electric Coin Company, Zooko Wilcox); ceremonia de 2016 con **6** participantes; Sapling (**octubre de 2018**) y su ceremonia con ~90 participantes; falla de falsificación descubierta en 2018 y corregida en secreto (publicada en **febrero de 2019**), sin señales de uso; NU5 con Orchard y **Halo 2** en **mayo de 2022**; bloque de **75 s**; halvings en noviembre de **2020** y **2024**; 20 % del premio para fundadores (2016–2020) y fondo de desarrollo (2020–2024); desde noviembre de 2024, becas comunitarias y fondo bloqueado.
+
+## Hedera
+
+Confirmados con búsqueda (2026-12-16): el consejo tiene alrededor de **30** organizaciones; el código pasó a **Hiero**, proyecto de la LF Decentralized Trust (Fundación Linux). **Conocimiento general, confirmar al producir:** paper de hashgraph de Leemon Baird (**2016**), Swirlds; Hedera fundada en **2018**, apertura en **septiembre de 2019**; el consejo compró los derechos y liberó el código en **2022**; **50.000 M** HBAR creados de una vez; comisiones en dólares (transferencia ~0,0001 US$); participación delegada (staking) desde 2022; ataque a contratos en **marzo de 2023** con cierre temporal de los proxies; USDC nativo en Hedera; miembros como Google, IBM, Boeing, Deutsche Telekom, LG, Dell.
+
+## Algorand
+
+Confirmados con búsqueda (2026-12-16): desde **enero de 2025** los premios por participar van a los nodos que proponen bloques, con un mínimo de **30.000 ALGO** y un bono de la fundación por ~24 meses. **Conocimiento general, confirmar al producir:** Micali (MIT) coinventor de las pruebas de conocimiento cero (**1985**), premio Turing **2012**; Algorand fundada en **2017**; red principal en **junio de 2019**; tope de **10.000 M** ALGO; programa de gobernanza **2021–2024**; bloques de ~**2,8–3,3 s** con finalidad instantánea; saldo mínimo de **0,1 ALGO** y opt-in de activos; pruebas de estado con firmas poscuánticas **Falcon** (2022); USDC nativo.
+
+## Kaspa
+
+Confirmados con búsqueda (2026-12-16): la actualización **Crescendo** se activó el **5/5/2025** y llevó la red a **10 bloques por segundo**; hay planes de contratos y nuevas actualizaciones en 2026–2027 con fechas que no se pudieron confirmar: **no van con fecha** en el guion. **Conocimiento general, confirmar al producir:** GHOST (**2013**, Sompolinsky y Zohar) y su variante en Ethereum; PHANTOM/GHOSTDAG (**2018**); lanzamiento el **7/11/2021** sin venta previa; minería kHeavyHash (hoy con ASIC); emisión que baja mes a mes (mitad por año); tope ~**28.700 M** KAS; nodo reescrito en Rust; poda de datos viejos; estándar de tokens KRC-20 de la comunidad.
+
+## Internet Computer
+
+Confirmados con búsqueda (2026-12-16): **Caffeine**, la herramienta para crear apps por chat con IA, se presentó en **2025** y tuvo nuevas versiones en 2026; hubo propuestas para bajar la inflación de ICP que no se pudieron confirmar en fuente primaria: **no van como hecho** (el guion dice que «la comunidad discute cómo bajar los premios»). **Conocimiento general, confirmar al producir:** DFINITY (Dominic Williams, Suiza, **2016**); reparto y rondas de inversión en **2018**; red principal el **10/5/2021** y fuerte caída de ICP en las semanas siguientes; canisters con ciclos (precio atado al XDR); neuronas con plazo de hasta **8 años**; integración nativa con Bitcoin y ckBTC (**2023**); ckETH y ckUSDC; Internet Identity con llaves de acceso.
+
+## Bittensor
+
+Confirmados con búsqueda (2026-12-16): **Dynamic TAO** (tokens alfa por subred) desde **febrero de 2025**; primer **halving** hacia el **14/12/2025**, de **7.200 a 3.600 TAO** por día; más de **100 subredes**. **Conocimiento general, confirmar al producir:** primer paper y red en **2021**, sin venta previa; Jacob Steeves y Ala Shaabana (Fundación Opentensor); red Finney en **marzo de 2023**; robo con un paquete de software infectado y pausa de la red en **julio de 2024**; cadena Subtensor hecha con Substrate (Polkadot); tope de **21 M** TAO.
+
+## World Chain
+
+Confirmados con búsqueda (2026-12-16): unos **18 M** de personas verificadas con orbe (no va como cifra en el guion); frenos o restricciones de reguladores en **Kenia, España, Portugal, Hong Kong, Alemania, Brasil e Indonesia**; World Chain sobre el **OP Stack**; los repartos de WLD a verificados se fueron reduciendo. **Conocimiento general, confirmar al producir:** Tools for Humanity fundada en **2019** por Sam Altman y Alex Blania; lanzamiento y WLD el **24/7/2023** (con escaneos en Argentina); cambio de nombre a World y World Chain en **octubre de 2024**; llegada a EE. UU. en **2025**; tope inicial de **10.000 M** WLD con 75 % para la comunidad; comisiones de World Chain en ETH; reportes de venta de cuentas verificadas.
+
+## Pi Network
+
+Confirmados con búsqueda (2026-12-16): **red abierta el 20/2/2025**; problemas y demoras con KYC y migración; unos **16,5 M** de pioneros migrados hacia el Pi Day de 2026 (no va como cifra en el guion). **Conocimiento general, confirmar al producir:** fundadores Nicolas Kokkalis y Chengdiao Fan (doctores de Stanford); app el **14/3/2019**; red cerrada desde **diciembre de 2021**; tope de **100.000 M** PI con reparto **65 / 20 / 10 / 5 %**; círculos de seguridad de **3 a 5** personas; consenso derivado del SCP de Stellar; frase de **24 palabras**; fuerte caída tras la apertura y grandes casas de cambio que no la listaron.
 
 # Decisiones del dueño (2026-12-01)
 

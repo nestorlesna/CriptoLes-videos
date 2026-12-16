@@ -1,0 +1,36 @@
+TÍTULO
+Ataque del 51 %: cuando reescribieron Ethereum Classic | Cripto desde cero
+
+DESCRIPCIÓN
+CUANDO REESCRIBIERON LA CADENA
+
+Una red minada chica puede ser atacada por quien junte más potencia que el resto. Le pasó a Ethereum Classic.
+
+EN ESTE VIDEO
+1. Cómo es el ataque
+2. Qué pasó en 2019 y 2020
+3. Cómo protegerse
+
+LA IDEA CLAVE
+Más confirmaciones, menos riesgo.
+
+GLOSARIO
+- Ataque del 51 %: controlar la mayoría del minado.
+- Gasto doble: gastar dos veces las mismas monedas.
+
+OJO CON
+En redes chicas, una operación «confirmada» puede deshacerse. Esperá más bloques.
+
+SERIE LAS GRANDES REDES · Video completo: Ethereum Classic: el Ethereum que no quiso volver atrás (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#EthereumClassic #Ataque51 #Seguridad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+ataque 51, ethereum classic, gasto doble, seguridad blockchain, minería, criptomonedas en español, cripto desde cero, las grandes redes

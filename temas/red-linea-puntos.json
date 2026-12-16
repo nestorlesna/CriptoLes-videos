@@ -1,0 +1,153 @@
+{
+  "slug": "red-linea-puntos",
+  "titulo": "Los puntos no son dinero",
+  "nivel": "Redes",
+  "descripcion": "Durante dos años Linea repartió puntos por usar la red. Qué son los puntos, por qué atraen tanto y por qué no son una moneda.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Linea.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Puntos en cripto: por qué no son dinero | Cripto desde cero",
+    "descripcion": "PUNTOS\n\nMuchas redes reparten puntos antes de lanzar una moneda. Linea lo hizo durante dos años.\n\nEN ESTE VIDEO\n1. Qué son los puntos\n2. Por qué atraen\n3. Qué riesgo tienen\n\nLA IDEA CLAVE\nLos puntos son una promesa sin fecha ni monto.\n\nGLOSARIO\n- Puntos: registro de uso que no es una moneda.\n- Reparto: entrega de monedas a usuarios.\n\nOJO CON\nPagar comisiones solo para sumar puntos es apostar tu tiempo y tu dinero.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Linea #Puntos #Airdrop #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "puntos cripto",
+      "linea puntos",
+      "lxp",
+      "airdrop",
+      "farming",
+      "linea",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Puntos,",
+        "no dinero"
+      ],
+      "sub": "Linea y sus campañas",
+      "icono": "regalo",
+      "orbita": [
+        "moneda",
+        "reloj",
+        "persona",
+        "pregunta"
+      ],
+      "vo": "Durante dos años, miles de personas juntaron puntos en Linea. ¿Qué eran esos puntos, en realidad?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Puntos"
+      ],
+      "terminos": [
+        {
+          "termino": "Puntos",
+          "definicion": "Un registro de uso que **no es una moneda**.",
+          "icono": "etiqueta"
+        }
+      ],
+      "vo": "Los puntos son un registro de cuánto usaste la red. No son una moneda ni se pueden vender."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por qué",
+        "atraen"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Se espera un reparto",
+          "cue": "reparto"
+        }
+      ],
+      "vo": "Atraen porque todos suponen que, algún día, se van a cambiar por monedas en un reparto."
+    },
+    {
+      "kind": "concepto",
+      "badge": "SEPTIEMBRE 2025",
+      "head": [
+        "Llegó el",
+        "token"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Dos años después",
+          "cue": "años"
+        }
+      ],
+      "vo": "En Linea, el token llegó dos años después, en septiembre de 2025, y se repartió en parte según los puntos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El riesgo",
+      "items": [
+        {
+          "text": "Las reglas cambian",
+          "cue": "reglas"
+        },
+        {
+          "text": "El premio puede ser chico",
+          "cue": "chico"
+        }
+      ],
+      "consejo": {
+        "text": "Es una apuesta de tu tiempo.",
+        "cue": "apuesta"
+      },
+      "vo": "El riesgo: las reglas cambian y el premio puede ser chico. Pagar comisiones por puntos es una apuesta de tu tiempo."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Una",
+        "regla"
+      ],
+      "items": [
+        {
+          "text": "Usá la red si te sirve",
+          "cue": "sirve"
+        },
+        {
+          "text": "Los puntos, un extra",
+          "cue": "extra"
+        }
+      ],
+      "vo": "Una regla simple: usá una red si te sirve. Los puntos, si llegan, son un extra, no el objetivo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Puntos no son dinero",
+          "cue": "dinero"
+        },
+        {
+          "text": "Las reglas cambian",
+          "cue": "reglas"
+        },
+        {
+          "text": "Usala si te sirve",
+          "cue": "sirve"
+        }
+      ],
+      "vo": "Los puntos no son dinero, las reglas cambian y conviene usar la red si te sirve. El video completo está en el canal.",
+      "proximo": "Linea: la capa 2 de los creadores de MetaMask (video completo)"
+    }
+  ]
+}

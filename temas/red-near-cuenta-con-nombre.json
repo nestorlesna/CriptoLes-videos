@@ -1,0 +1,147 @@
+{
+  "slug": "red-near-cuenta-con-nombre",
+  "titulo": "Una dirección que se puede leer",
+  "nivel": "Redes",
+  "descripcion": "En Near tu cuenta puede llamarse como un usuario, en vez de una tira de 40 caracteres. Qué gana y qué riesgo tiene.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Near.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Near: cuentas con nombre en vez de direcciones | Cripto desde cero",
+    "descripcion": "UNA DIRECCIÓN LEGIBLE\n\nEn vez de una tira de 40 caracteres, una cuenta que se lee como un usuario.\n\nEN ESTE VIDEO\n1. Cómo son\n2. Qué ganás\n3. Qué riesgo tiene\n\nLA IDEA CLAVE\nMás fácil de leer, pero también de imitar.\n\nGLOSARIO\n- Dirección: el número de tu cuenta en una red.\n- Cuenta con nombre: dirección legible.\n\nOJO CON\nRevisá cada letra: un estafador puede crear una cuenta casi igual.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Near #Direcciones #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "near",
+      "near cuentas",
+      "named accounts",
+      "direcciones cripto",
+      "seguridad",
+      "near protocol",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una dirección",
+        "legible"
+      ],
+      "sub": "Las cuentas de Near",
+      "icono": "persona",
+      "orbita": [
+        "etiqueta",
+        "billetera",
+        "lupa",
+        "alerta"
+      ],
+      "vo": "Tu dirección cripto suele ser una tira de 40 caracteres. En Near puede ser algo como ana punto near."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Como un",
+        "usuario"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Fácil de dictar",
+          "cue": "dictar"
+        }
+      ],
+      "vo": "Funciona como un usuario de una aplicación: es fácil de dictar, de recordar y de revisar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Menos",
+        "errores"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Se ve si está mal"
+        }
+      ],
+      "vo": "Reduce errores: si te equivocás en una letra de un nombre, se nota más que en una tira de números."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "También se imita",
+      "items": [
+        {
+          "text": "Nombre casi igual",
+          "cue": "igual"
+        },
+        {
+          "text": "Una letra cambiada",
+          "cue": "letra"
+        }
+      ],
+      "consejo": {
+        "text": "Revisá cada letra.",
+        "cue": "letra"
+      },
+      "vo": "Pero también se imita: un estafador crea una cuenta casi igual, con una letra cambiada. Revisá cada letra."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Varias",
+        "llaves"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Una por dispositivo"
+        }
+      ],
+      "vo": "Además, una cuenta puede tener varias llaves: una para el celular, otra para la computadora."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Llave",
+        "robada"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Se cambia sin cambiar de cuenta",
+          "cue": "cambia"
+        }
+      ],
+      "vo": "Y si te roban una llave, podés cambiarla sin cambiar de cuenta. En Bitcoin, eso no se puede."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un nombre legible",
+          "cue": "legible"
+        },
+        {
+          "text": "Menos errores",
+          "cue": "errores"
+        },
+        {
+          "text": "Revisá cada letra",
+          "cue": "letra"
+        }
+      ],
+      "vo": "Un nombre legible, menos errores y cada letra revisada. El video completo de Near está en el canal.",
+      "proximo": "Near: una red pensada para ser fácil (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "slug": "red-xlm-fondos",
+  "titulo": "Un fondo de inversión en una blockchain",
+  "nivel": "Redes",
+  "descripcion": "Desde 2021, una gestora tradicional registra las cuotas de un fondo en Stellar. Qué cambia y qué sigue igual.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Stellar.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Fondos tokenizados en Stellar | Cripto desde cero",
+    "descripcion": "UN FONDO EN LA RED\n\nUna gestora de fondos tradicional registra las cuotas de uno de sus fondos en Stellar.\n\nEN ESTE VIDEO\n1. Qué es un fondo del mercado de dinero\n2. Qué cambia en la red\n3. Qué sigue igual\n\nLA IDEA CLAVE\nLa blockchain cambia el registro, no las reglas.\n\nGLOSARIO\n- Fondo tokenizado: fondo cuyas cuotas se registran en una blockchain.\n- Bono del Tesoro: deuda del gobierno de Estados Unidos.\n\nOJO CON\nSolo cuentas autorizadas pueden tener esas cuotas, y el emisor puede congelarlas.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Stellar #Tokenizacion #Fondos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "tokenización",
+      "fondos tokenizados",
+      "stellar",
+      "franklin templeton",
+      "rwa",
+      "activos reales",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un fondo",
+        "en la red"
+      ],
+      "sub": "Stellar y la tokenización",
+      "icono": "edificio",
+      "orbita": [
+        "libro",
+        "moneda",
+        "banco",
+        "grafico"
+      ],
+      "vo": "Una gestora de fondos tradicional registra las cuotas de uno de sus fondos en una blockchain. Desde 2021."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Qué",
+        "fondo?"
+      ],
+      "icono": "banco",
+      "etiquetas": [
+        {
+          "text": "Bonos del Tesoro",
+          "cue": "Bonos"
+        }
+      ],
+      "vo": "Es un fondo del mercado de dinero: invierte en bonos del Tesoro de Estados Unidos, algo muy conservador."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Tokenizar"
+      ],
+      "terminos": [
+        {
+          "termino": "Tokenizar",
+          "definicion": "Registrar un activo **en una blockchain**.",
+          "icono": "libro"
+        }
+      ],
+      "vo": "Tokenizar es registrar un activo en una blockchain. Las cuotas siguen siendo del fondo, pero el registro vive en la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "cambia"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Transferencias en segundos",
+          "cue": "segundos"
+        }
+      ],
+      "vo": "Lo que cambia: las cuotas se pueden transferir en segundos, a cualquier hora, entre cuentas autorizadas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que sigue igual",
+      "items": [
+        {
+          "text": "Solo cuentas autorizadas",
+          "cue": "autorizadas"
+        },
+        {
+          "text": "El emisor puede congelar",
+          "cue": "congelar"
+        }
+      ],
+      "consejo": {
+        "text": "Cambia el registro, no las reglas.",
+        "cue": "reglas"
+      },
+      "vo": "Lo que sigue igual: solo cuentas autorizadas y un emisor que puede congelar. Cambia el registro, no las reglas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "TENDENCIA",
+      "head": [
+        "Cada vez",
+        "más"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Otros emisores",
+          "cue": "emisores"
+        }
+      ],
+      "vo": "Después se sumaron otros emisores, y estos activos se volvieron uno de los usos principales de Stellar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un fondo tradicional",
+          "cue": "tradicional"
+        },
+        {
+          "text": "Registro en la red",
+          "cue": "registro"
+        },
+        {
+          "text": "Las mismas reglas",
+          "cue": "reglas"
+        }
+      ],
+      "vo": "Un fondo tradicional, un registro en la red y las mismas reglas. El video completo de Stellar está en el canal.",
+      "proximo": "Stellar: pagos baratos entre países (video completo)"
+    }
+  ]
+}

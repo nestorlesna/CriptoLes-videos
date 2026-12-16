@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "bd821daae94e0d3d2a38bf43c3a543c8aeb48add",
+  "esperado": "Tu dólar digital puede quedar congelado. No es un error del sistema: el emisor tiene ese poder.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tu dólar digital puede quedar congelado. No es un error del sistema. El emisor tiene ese poder."
+ },
+ "02": {
+  "sha": "8901770a7f4b003b8b58a9fb7d4bb9af6cf7a794",
+  "esperado": "La empresa que emite el dólar digital puede bloquear una dirección, por ejemplo por una orden legal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La empresa que emite el dólar digital puede bloquear una dirección, por ejemplo, por una orden legal."
+ },
+ "03": {
+  "sha": "38c01f2922e2655e0e045de1cc0f374c1963d9e1",
+  "esperado": "En 2024, en Tron se armó un grupo especial que sigue fondos ilícitos y pide congelarlos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2024, en Tron se armó un grupo especial que sigue fondos ilícitos y pide congelarlos."
+ },
+ "04": {
+  "sha": "aa37c030fb679220f0304f0a5cfa4363b94beb3b",
+  "esperado": "A favor: frena estafas y robos. En contra: muestra que alguien puede bloquear tu dinero digital.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "a favor, frena estafas y robos. En contra, muestra que alguien puede bloquear tu dinero digital."
+ },
+ "05": {
+  "sha": "532ec93e4f18c4b2628520b651c66fd9bd7102fc",
+  "esperado": "Es como una cuenta bancaria congelada: el dólar digital se parece más a un banco que a Bitcoin.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una cuenta bancaria congelada. El dólar digital se parece más a un banco que a Bitcoin."
+ },
+ "06": {
+  "sha": "688c34f26a83f184e77378f7322cbdb6867ac9aa",
+  "esperado": "No aceptes cualquier pago: si te llegan fondos de un robo, la dirección congelada puede ser la tuya.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "No aceptes cualquier pago. Si te llegan fondos de un robo, la dirección congelada puede ser la tuya."
+ },
+ "07": {
+  "sha": "491c11c10ab0e48a4a5866ee0e185dd8322117bc",
+  "esperado": "Dólar digital no es dinero sin dueño. Mirá el video completo de Tron en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Dólar digital no es dinero sin dueño. Mira el video completo de Tron en el canal."
+ }
+}

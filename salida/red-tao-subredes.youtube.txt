@@ -1,0 +1,36 @@
+TÍTULO
+Las subredes de Bittensor: concursos de inteligencia artificial | Cripto desde cero
+
+DESCRIPCIÓN
+MÁS DE CIEN CONCURSOS DE IA
+
+Cada subred de Bittensor es un concurso permanente para una tarea, con mineros que compiten y validadores que califican.
+
+EN ESTE VIDEO
+1. Qué es una subred
+2. Quién la arma
+3. Qué producen
+
+LA IDEA CLAVE
+Un concurso permanente, uno por tarea.
+
+GLOSARIO
+- Subred: competencia para una tarea.
+- Dueño de subred: quien define la tarea y la forma de calificar.
+
+OJO CON
+Las subredes se cierran y se reemplazan: lo que hoy existe puede no estar mañana.
+
+SERIE LAS GRANDES REDES · Video completo: Bittensor: un mercado de inteligencia artificial (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Bittensor #Subredes #TAO #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+bittensor subnets, subredes, bittensor, tao, ia, criptomonedas en español, cripto desde cero, las grandes redes

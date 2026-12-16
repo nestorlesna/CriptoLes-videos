@@ -1,0 +1,159 @@
+{
+  "slug": "red-doge-memecoins",
+  "titulo": "Qué es una memecoin",
+  "nivel": "Redes",
+  "descripcion": "Dogecoin fue la primera moneda famosa basada en un chiste. Hoy se crean miles de memecoins por día. Qué son y por qué la mayoría termina mal.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Dogecoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Qué es una memecoin y por qué la mayoría termina mal | Cripto desde cero",
+    "descripcion": "QUÉ ES UNA MEMECOIN\n\nUna memecoin es una moneda cuyo atractivo es un chiste o una comunidad. Dogecoin fue la primera famosa.\n\nEN ESTE VIDEO\n1. De dónde vienen\n2. Cómo se crean hoy\n3. Las trampas\n\nLA IDEA CLAVE\nDogecoin es la excepción, no la regla.\n\nGLOSARIO\n- Memecoin: moneda basada en un chiste o una comunidad.\n- Tirón de alfombra: cuando los creadores venden todo y se van.\n\nOJO CON\nNadie sabe cuál será «el próximo Dogecoin». Quien te lo asegura, te está vendiendo algo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Memecoins #Dogecoin #Estafas #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "memecoins",
+      "qué es una memecoin",
+      "dogecoin",
+      "shiba inu",
+      "estafas cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Memecoins"
+      ],
+      "sub": "Las hijas de Dogecoin",
+      "icono": "regalo",
+      "orbita": [
+        "moneda",
+        "alerta",
+        "cohete",
+        "persona"
+      ],
+      "vo": "Todos los días se crean miles de monedas basadas en chistes. Se llaman memecoins. ¿Qué son?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "son"
+      ],
+      "icono": "regalo",
+      "etiquetas": [
+        {
+          "text": "Un chiste o una comunidad",
+          "cue": "un chiste"
+        },
+        {
+          "text": "No una función",
+          "cue": "no una función"
+        }
+      ],
+      "vo": "Una memecoin es una moneda cuyo atractivo es un chiste o una comunidad, no una función."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "primera"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Dogecoin, 2013",
+          "cue": "2013"
+        },
+        {
+          "text": "Red propia",
+          "cue": "red propia"
+        }
+      ],
+      "vo": "La primera famosa fue Dogecoin, en 2013, y tiene red propia. Las de hoy suelen vivir dentro de otras redes."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Hoy",
+        "en minutos"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Sin programar",
+          "cue": "sin programar"
+        },
+        {
+          "text": "Miles por día",
+          "cue": "miles"
+        }
+      ],
+      "vo": "Hoy se crea una en minutos, sin programar, y aparecen miles por día. La mayoría muere en horas."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Las",
+        "trampas"
+      ],
+      "items": [
+        {
+          "text": "Creadores que venden todo",
+          "cue": "venden todo"
+        },
+        {
+          "text": "Precios inflados",
+          "cue": "inflados"
+        },
+        {
+          "text": "Nombres copiados",
+          "cue": "copiados"
+        }
+      ],
+      "vo": "Las trampas: creadores que venden todo y se van, precios inflados a propósito y nombres copiados."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El próximo Dogecoin",
+      "items": [
+        {
+          "text": "Nadie lo sabe",
+          "cue": "nadie lo sabe"
+        }
+      ],
+      "consejo": "Quien te lo asegura, te vende algo.",
+      "vo": "¿El próximo Dogecoin? Nadie lo sabe. Quien te lo asegura, te está vendiendo algo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un chiste como valor",
+          "cue": "chiste"
+        },
+        {
+          "text": "Miles por día",
+          "cue": "miles"
+        },
+        {
+          "text": "Dogecoin es la excepción",
+          "cue": "excepción"
+        }
+      ],
+      "vo": "Un chiste como valor, miles por día, y Dogecoin es la excepción. El video completo de Dogecoin está en el canal.",
+      "proximo": "Dogecoin: la moneda que empezó como un chiste (video completo)"
+    }
+  ]
+}

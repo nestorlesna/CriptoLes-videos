@@ -1,0 +1,36 @@
+TÍTULO
+Mandar a la red equivocada: el caso Bitcoin y Bitcoin Cash | Cripto desde cero
+
+DESCRIPCIÓN
+MANDÉ BITCOINS A LA RED EQUIVOCADA
+
+Bitcoin Cash heredó el formato de direcciones de Bitcoin, y eso causó envíos a la red equivocada.
+
+EN ESTE VIDEO
+1. Direcciones iguales
+2. El formato nuevo
+3. Cómo evitarlo
+
+LA IDEA CLAVE
+Una dirección puede servir en dos redes: lo que manda es la red elegida.
+
+GLOSARIO
+- Dirección: a donde se manda cripto.
+- Red de destino: la cadena por la que viaja el envío.
+
+OJO CON
+Si mandás a una casa de cambio por la red equivocada, puede que no te lo devuelvan.
+
+SERIE LAS GRANDES REDES · Video completo: Bitcoin Cash: la pelea por el tamaño del bloque (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#BitcoinCash #Direcciones #Seguridad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+bitcoin cash, red equivocada, dirección bitcoin cash, cashaddr, errores cripto, criptomonedas en español, cripto desde cero, las grandes redes

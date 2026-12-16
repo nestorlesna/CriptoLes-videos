@@ -1,0 +1,165 @@
+{
+  "slug": "red-hbar-consejo-de-empresas",
+  "titulo": "Una red gobernada por empresas",
+  "nivel": "Redes",
+  "descripcion": "Hedera no la gobiernan mineros ni votos de monedas, sino un consejo de unas 30 organizaciones, como Google o IBM. Qué significa eso.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hedera.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Hedera: una red gobernada por un consejo de empresas | Cripto desde cero",
+    "descripcion": "UNA RED GOBERNADA POR EMPRESAS\n\nHedera la gobierna un consejo de unas 30 organizaciones, que además corren los nodos que validan.\n\nEN ESTE VIDEO\n1. Quiénes están\n2. Qué deciden\n3. Qué no garantiza\n\nLA IDEA CLAVE\nReglas claras, pero pocos decisores.\n\nGLOSARIO\n- Consejo: grupo de organizaciones que gobierna la red.\n- Nodo: computadora que valida las operaciones.\n\nOJO CON\nUn logo famoso en el consejo no es una garantía para tu dinero.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hedera #HBAR #Gobernanza #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "hedera",
+      "consejo de hedera",
+      "hbar",
+      "gobernanza",
+      "google hedera",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Gobernada",
+        "por empresas"
+      ],
+      "sub": "El caso Hedera",
+      "icono": "edificio",
+      "orbita": [
+        "grupo",
+        "red",
+        "balanza",
+        "moneda"
+      ],
+      "vo": "¿Una red cripto gobernada por Google, IBM y otras grandes empresas? Existe. Se llama Hedera."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "consejo"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Unas 30 organizaciones",
+          "cue": "unas 30"
+        },
+        {
+          "text": "Un voto cada una",
+          "cue": "un voto"
+        }
+      ],
+      "vo": "La gobierna un consejo de unas 30 organizaciones, con un voto cada una y períodos limitados."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Qué",
+        "deciden"
+      ],
+      "items": [
+        {
+          "text": "Actualizaciones",
+          "cue": "actualizaciones"
+        },
+        {
+          "text": "Comisiones",
+          "cue": "comisiones"
+        },
+        {
+          "text": "La tesorería",
+          "cue": "tesorería"
+        }
+      ],
+      "vo": "Deciden las actualizaciones, las comisiones y cómo se usan las monedas de la tesorería."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "También",
+        "validan"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Un nodo cada una",
+          "cue": "un nodo"
+        }
+      ],
+      "vo": "Y hoy también validan: cada miembro del consejo corre un nodo de la red."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "modelos"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "grupo",
+        "items": [
+          {
+            "text": "Cualquiera valida",
+            "cue": "cualquiera"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Hedera",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Validan elegidos",
+            "cue": "elegidos"
+          }
+        ]
+      },
+      "vo": "En Bitcoin cualquiera puede validar. En Hedera, por ahora, validan elegidos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Logos famosos",
+      "items": [
+        {
+          "text": "No es una garantía",
+          "cue": "no es una garantía"
+        }
+      ],
+      "consejo": "Mirá el uso real.",
+      "vo": "Un logo famoso en el consejo no es una garantía para tu dinero. Mirá el uso real."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Consejo de empresas",
+          "cue": "consejo"
+        },
+        {
+          "text": "Deciden y validan",
+          "cue": "valida"
+        },
+        {
+          "text": "Logos no garantizan",
+          "cue": "logos"
+        }
+      ],
+      "vo": "Un consejo de empresas que decide y valida. Los logos no garantizan nada. El video completo de Hedera está en el canal.",
+      "proximo": "Hedera: una red gobernada por empresas (video completo)"
+    }
+  ]
+}

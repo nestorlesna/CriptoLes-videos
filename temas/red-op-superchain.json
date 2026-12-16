@@ -1,0 +1,171 @@
+{
+  "slug": "red-op-superchain",
+  "titulo": "Una familia de redes con el mismo código",
+  "nivel": "Redes",
+  "descripcion": "Optimism regaló su código y armó la Superchain: redes que lo comparten y reparten ingresos. Cómo funciona la franquicia.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Optimism.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Superchain: la familia de redes de Optimism | Cripto desde cero",
+    "descripcion": "LA SUPERCHAIN\n\nOptimism publicó su código y muchas redes lo usan juntas. Esa familia se llama Superchain.\n\nEN ESTE VIDEO\n1. Qué es el OP Stack\n2. Qué comparte la familia\n3. Por qué se fue Base\n\nLA IDEA CLAVE\nComo una franquicia: misma receta, muchos locales, y una parte vuelve a la casa central.\n\nGLOSARIO\n- OP Stack: el código abierto de Optimism.\n- Superchain: las redes que lo comparten con reglas comunes.\n\nOJO CON\nUna familia que depende de un solo miembro grande es frágil.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Optimism #Superchain #OPStack #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "superchain",
+      "op stack",
+      "optimism",
+      "base",
+      "world chain",
+      "unichain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una familia",
+        "de redes"
+      ],
+      "sub": "La Superchain",
+      "icono": "cadena",
+      "orbita": [
+        "red",
+        "libro",
+        "edificio",
+        "grupo"
+      ],
+      "vo": "¿Qué pasa si una red regala su código y otras lo usan para armar las suyas? Nace una familia: la Superchain."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Una",
+        "franquicia"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "La receta",
+        "cue": "receta"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "edificio",
+        "label": "Muchos locales",
+        "cue": "locales"
+      },
+      "vo": "Es como una franquicia: una misma receta y muchos locales. Cada local tiene su dueño, pero comparte la receta."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué se",
+        "comparte"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "Mejoras",
+          "cue": "mejoras"
+        },
+        {
+          "text": "Seguridad",
+          "cue": "seguridad"
+        },
+        {
+          "text": "Parte de los ingresos",
+          "cue": "ingresos"
+        }
+      ],
+      "vo": "La familia comparte mejoras, seguridad y una parte de los ingresos, que vuelve al colectivo de Optimism."
+    },
+    {
+      "kind": "claves",
+      "badge": "MIEMBROS",
+      "head": [
+        "Algunas",
+        "redes"
+      ],
+      "items": [
+        {
+          "text": "OP Mainnet",
+          "cue": "OP Mainnet"
+        },
+        {
+          "text": "World Chain",
+          "cue": "World Chain"
+        },
+        {
+          "text": "Unichain",
+          "cue": "Unichain"
+        }
+      ],
+      "vo": "Algunos miembros: OP Mainnet, la original; World Chain, del proyecto World; y Unichain, la red de Uniswap."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2026",
+      "head": [
+        "El grande",
+        "se fue"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Base aportaba casi todo",
+          "cue": "casi todo"
+        },
+        {
+          "text": "Pasó a código propio",
+          "cue": "propio"
+        }
+      ],
+      "vo": "Base, de Coinbase, aportaba casi todos los ingresos. En 2026 se fue y pasó a un código propio."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "lección"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Depender de uno es frágil",
+          "cue": "frágil"
+        }
+      ],
+      "vo": "La lección: una familia donde un solo miembro aporta casi todo es frágil. Cuando se va, se nota."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un código, muchas redes",
+          "cue": "muchas redes"
+        },
+        {
+          "text": "Ingresos compartidos",
+          "cue": "compartidos"
+        },
+        {
+          "text": "Base se fue en 2026",
+          "cue": "se fue"
+        }
+      ],
+      "vo": "Un código, muchas redes e ingresos compartidos, hasta que Base se fue. El video completo de Optimism está en el canal.",
+      "proximo": "Optimism: el código que comparten muchas redes (video completo)"
+    }
+  ]
+}

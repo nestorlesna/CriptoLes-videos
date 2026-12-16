@@ -1,0 +1,36 @@
+TÍTULO
+Cuentas inteligentes: pagar comisiones en dólares | Cripto desde cero
+
+DESCRIPCIÓN
+CUENTAS INTELIGENTES
+
+En zkSync tu cuenta puede pagar la comisión con un dólar digital. Se llama abstracción de cuentas.
+
+EN ESTE VIDEO
+1. Qué es una cuenta inteligente
+2. Qué permite
+3. Qué riesgo suma
+
+LA IDEA CLAVE
+Tu cuenta deja de ser una caja con una llave y pasa a ser una caja con reglas.
+
+GLOSARIO
+- Abstracción de cuentas: cuentas que son contratos con reglas propias.
+- Comisión: lo que pagás para que tu operación entre a la red.
+
+OJO CON
+Cada regla es código: un error en el código es un riesgo nuevo.
+
+SERIE LAS GRANDES REDES · Video completo: zkSync: pruebas matemáticas en vez de confianza (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#zkSync #Billeteras #AbstraccionDeCuentas #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+abstracción de cuentas, cuenta inteligente, zksync, billetera inteligente, pagar comisión en usdc, capa 2, criptomonedas en español, cripto desde cero, las grandes redes

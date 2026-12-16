@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En TON, tu billetera no es solo una dirección: es un pequeño programa que vive en la red."
+    },
+    {
+      "id": "02",
+      "text": "En Etérium, una cuenta común es una clave. En TON, cada billetera es un contrato con su propio código."
+    },
+    {
+      "id": "03",
+      "text": "Por eso hay versiones de billetera. Con la misma frase semilla, cada versión puede mostrar otra dirección."
+    },
+    {
+      "id": "04",
+      "text": "Además, el contrato se instala la primera vez que la usás para enviar, y eso paga una comisión."
+    },
+    {
+      "id": "05",
+      "text": "Es como una caja con cerradura programable: da más opciones, como pagos en lote, pero hay que entenderla."
+    },
+    {
+      "id": "06",
+      "text": "Si no ves tus fondos, revisá la versión de billetera. Y nunca escribas tu frase en sitios que te la pidan."
+    },
+    {
+      "id": "07",
+      "text": "Un detalle que confunde a muchos. Mirá el video completo en el canal."
+    }
+  ]
+}

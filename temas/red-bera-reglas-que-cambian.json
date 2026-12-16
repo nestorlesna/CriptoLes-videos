@@ -1,0 +1,147 @@
+{
+  "slug": "red-bera-reglas-que-cambian",
+  "titulo": "Cuando una red cambia sus reglas de raíz",
+  "nivel": "Redes",
+  "descripcion": "En julio de 2026, Berachain terminó su sistema de dos monedas. Los usuarios tuvieron que pasar sus fondos a mano. Qué aprender.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Berachain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Berachain 2026: cuando cambian las reglas | Cripto desde cero",
+    "descripcion": "REGLAS QUE CAMBIAN\n\nUna red cambió su sistema de premios. Nada era automático.\n\nEN ESTE VIDEO\n1. Qué cambió\n2. Qué tenían que hacer los usuarios\n3. Qué aprender\n\nLA IDEA CLAVE\nCuando una red cambia sus reglas, revisá qué tenés que hacer vos.\n\nGLOSARIO\n- Bifurcación: cambio de reglas de una red.\n- Moneda envuelta: versión de una moneda adaptada para contratos.\n\nOJO CON\nSitios falsos aprovechan cada cambio para robar: usá solo herramientas oficiales.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Berachain #BERA #Cambios #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "berachain",
+      "pol next",
+      "bgt",
+      "wbera",
+      "cambio de reglas",
+      "hard fork",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Reglas que",
+        "cambian"
+      ],
+      "sub": "Berachain, julio de 2026",
+      "icono": "intercambio",
+      "orbita": [
+        "moneda",
+        "reloj",
+        "alerta",
+        "billetera"
+      ],
+      "vo": "Una red cambió su sistema de premios de un día para el otro. Y nada era automático para sus usuarios."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Antes"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Dos monedas",
+          "cue": "Dos"
+        }
+      ],
+      "vo": "Antes, Berachain tenía dos monedas: una principal y otra de premio que no se podía vender."
+    },
+    {
+      "kind": "concepto",
+      "badge": "JULIO 2026",
+      "head": [
+        "Después"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Premios en BERA",
+          "cue": "BERA"
+        }
+      ],
+      "vo": "En julio de 2026, una bifurcación terminó con la moneda de premio. Ahora se premia en BERA."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "A",
+        "mano"
+      ],
+      "icono": "billetera",
+      "etiquetas": [
+        {
+          "text": "Pasar los fondos",
+          "cue": "Pasar"
+        }
+      ],
+      "vo": "Los que tenían la moneda vieja debían pasarla a mano a la nueva, con herramientas oficiales."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Cuidado en cada cambio",
+      "items": [
+        {
+          "text": "Sitios falsos",
+          "cue": "falsos"
+        },
+        {
+          "text": "Solo herramientas oficiales",
+          "cue": "oficiales"
+        }
+      ],
+      "consejo": {
+        "text": "Revisá qué tenés que hacer vos.",
+        "cue": "vos"
+      },
+      "vo": "En cada cambio aparecen sitios falsos. Usá solo herramientas oficiales y revisá qué tenés que hacer vos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Críticas"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Menos voto repartido",
+          "cue": "voto"
+        }
+      ],
+      "vo": "Hubo críticas: sin la moneda de voto, el poder queda en menos manos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Reglas nuevas",
+          "cue": "nuevas"
+        },
+        {
+          "text": "Nada automático",
+          "cue": "automático"
+        },
+        {
+          "text": "Atención",
+          "cue": "Atención"
+        }
+      ],
+      "vo": "Reglas nuevas, nada automático y mucha atención. El video completo de Berachain está en el canal.",
+      "proximo": "Berachain: liquidez como garantía (video completo)"
+    }
+  ]
+}

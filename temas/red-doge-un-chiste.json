@@ -1,0 +1,161 @@
+{
+  "slug": "red-doge-un-chiste",
+  "titulo": "La moneda que empezó como un chiste",
+  "nivel": "Redes",
+  "descripcion": "En 2013, dos programadores crearon Dogecoin para reírse de la fiebre cripto, con la cara de un perro famoso. Por qué el chiste no se apagó.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Dogecoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Dogecoin: la moneda que empezó como un chiste | Cripto desde cero",
+    "descripcion": "LA MONEDA QUE EMPEZÓ COMO UN CHISTE\n\nDogecoin nació en diciembre de 2013 como una burla a las criptomonedas. Más de diez años después sigue funcionando.\n\nEN ESTE VIDEO\n1. Quién la creó\n2. Por qué un perro\n3. Por qué no se apagó\n\nLA IDEA CLAVE\nLo amistoso atrajo a gente que nunca había usado cripto.\n\nGLOSARIO\n- Meme: imagen graciosa que se copia y comparte.\n- Propina: pago chico para agradecer.\n\nOJO CON\nQue algo haya empezado como chiste no lo hace inofensivo: el dinero en juego es real.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Dogecoin #DOGE #Memes #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "dogecoin",
+      "doge",
+      "historia de dogecoin",
+      "memecoins",
+      "shiba",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un",
+        "chiste"
+      ],
+      "sub": "El caso Dogecoin",
+      "icono": "regalo",
+      "orbita": [
+        "moneda",
+        "mensaje",
+        "corazon",
+        "grupo"
+      ],
+      "vo": "Una de las monedas más conocidas del mundo empezó como una broma. Literal. Te cuento cómo."
+    },
+    {
+      "kind": "concepto",
+      "badge": "DIC 2013",
+      "head": [
+        "Dos",
+        "creadores"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Billy Markus",
+          "cue": "Billy Markus"
+        },
+        {
+          "text": "Jackson Palmer",
+          "cue": "Jackson Palmer"
+        }
+      ],
+      "vo": "En diciembre de 2013, Billy Markus y Jackson Palmer la crearon para burlarse de la fiebre cripto."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La cara",
+        "de un perro"
+      ],
+      "icono": "corazon",
+      "etiquetas": [
+        {
+          "text": "Un meme famoso",
+          "cue": "meme"
+        },
+        {
+          "text": "Raza shiba",
+          "cue": "shiba"
+        }
+      ],
+      "vo": "Le pusieron la cara de un perro de raza shiba que era un meme famoso en internet."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Por qué",
+        "siguió"
+      ],
+      "items": [
+        {
+          "text": "Era amistosa",
+          "cue": "amistosa"
+        },
+        {
+          "text": "Propinas en redes",
+          "cue": "propinas"
+        },
+        {
+          "text": "Colectas solidarias",
+          "cue": "colectas"
+        }
+      ],
+      "vo": "Siguió porque era amistosa: la gente se mandaba propinas en redes e hizo colectas solidarias famosas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin sus",
+        "creadores"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Se fueron en 2015",
+          "cue": "2015"
+        },
+        {
+          "text": "La red siguió",
+          "cue": "siguió"
+        }
+      ],
+      "vo": "Los creadores se alejaron en 2015, pero la red siguió funcionando sin ellos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Chiste con plata real",
+      "items": [
+        {
+          "text": "El dinero es real",
+          "cue": "real"
+        }
+      ],
+      "consejo": "Un chiste no es inofensivo.",
+      "vo": "Pero ojo: empezó como chiste, y el dinero en juego hoy es real. Un chiste no es inofensivo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Nació como burla",
+          "cue": "burla"
+        },
+        {
+          "text": "Un perro famoso",
+          "cue": "perro"
+        },
+        {
+          "text": "Sigue desde 2013",
+          "cue": "2013"
+        }
+      ],
+      "vo": "Nació como burla, con un perro famoso, y sigue desde 2013. El video completo de Dogecoin está en el canal.",
+      "proximo": "Dogecoin: la moneda que empezó como un chiste (video completo)"
+    }
+  ]
+}

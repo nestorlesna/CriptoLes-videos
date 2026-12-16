@@ -1,0 +1,154 @@
+{
+  "slug": "red-near-intenciones",
+  "titulo": "Decí qué querés y que otros busquen cómo",
+  "nivel": "Redes",
+  "descripcion": "Con las intenciones, en Near decís el resultado que buscás y otros compiten por conseguirlo. Cómo funciona.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Near.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Near Intents: decí qué querés, no cómo | Cripto desde cero",
+    "descripcion": "INTENCIONES\n\nEn vez de armar cada paso de un cambio entre redes, decís qué querés lograr.\n\nEN ESTE VIDEO\n1. Qué es una intención\n2. Quién la cumple\n3. Qué mirar\n\nLA IDEA CLAVE\nComo pedir un viaje: decís adónde, no por qué calles.\n\nGLOSARIO\n- Intención: el resultado que querés lograr.\n- Resolvedor: quien compite por cumplirla.\n\nOJO CON\nCompará el resultado final: lo que recibís es lo que importa.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Near #Intents #DeFi #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "near intents",
+      "intenciones",
+      "cross-chain",
+      "near",
+      "solvers",
+      "intercambio entre redes",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Qué, no",
+        "cómo"
+      ],
+      "sub": "Las intenciones de Near",
+      "icono": "foco",
+      "orbita": [
+        "mundo",
+        "intercambio",
+        "persona",
+        "red"
+      ],
+      "vo": "Querés cambiar bitcoin por dólares digitales en otra red. Normalmente son muchos pasos. En Near, uno."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Intención"
+      ],
+      "terminos": [
+        {
+          "termino": "Intención",
+          "definicion": "El **resultado** que querés lograr.",
+          "icono": "foco"
+        }
+      ],
+      "vo": "Una intención es decir el resultado que querés, por ejemplo cambiar esto por aquello, sin armar cada paso."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Pedir un",
+        "viaje"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Decís adónde",
+        "cue": "adónde"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "mundo",
+        "label": "Otro elige el camino",
+        "cue": "elige"
+      },
+      "vo": "Es como pedir un viaje en una aplicación: decís adónde querés ir, y el conductor elige por qué calles."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Los",
+        "resolvedores"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Compiten por cumplirla",
+          "cue": "Compiten"
+        }
+      ],
+      "vo": "Quienes cumplen tu intención se llaman resolvedores, y compiten por darte el mejor precio."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2026",
+      "head": [
+        "Muy",
+        "usado"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Actividad principal",
+          "cue": "principal"
+        }
+      ],
+      "vo": "En 2026, este sistema se volvió una de las actividades principales de Near."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Qué mirar",
+      "items": [
+        {
+          "text": "Lo que recibís al final",
+          "cue": "final"
+        },
+        {
+          "text": "Comisiones incluidas",
+          "cue": "incluidas"
+        }
+      ],
+      "consejo": {
+        "text": "Compará el resultado.",
+        "cue": "resultado"
+      },
+      "vo": "Qué mirar: lo que recibís al final, con todas las comisiones incluidas. Compará el resultado antes de aceptar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Decís qué",
+          "cue": "qué"
+        },
+        {
+          "text": "Otros buscan cómo",
+          "cue": "cómo"
+        },
+        {
+          "text": "Compará el final",
+          "cue": "final"
+        }
+      ],
+      "vo": "Decís qué querés, otros buscan cómo y vos comparás el final. El video completo de Near está en el canal.",
+      "proximo": "Near: una red pensada para ser fácil (video completo)"
+    }
+  ]
+}

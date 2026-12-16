@@ -1,0 +1,162 @@
+{
+  "slug": "red-bch-monedas-duplicadas",
+  "titulo": "Tenías un bitcoin y amaneciste con dos monedas",
+  "nivel": "Redes",
+  "descripcion": "Cuando Bitcoin se partió en 2017, quien tenía bitcoins recibió la misma cantidad de Bitcoin Cash. Cómo funciona y qué trampas trajo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin Cash.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Qué pasa con tus monedas cuando una red se parte | Cripto desde cero",
+    "descripcion": "TENÍAS UN BITCOIN Y AMANECISTE CON DOS MONEDAS\n\nEn una división de red, la historia anterior se copia: quien tenía monedas queda con monedas en las dos redes.\n\nEN ESTE VIDEO\n1. Por qué se duplican\n2. Quién las recibió\n3. Las trampas\n\nLA IDEA CLAVE\nLas mismas claves abren las dos redes.\n\nGLOSARIO\n- División de red: cuando una cadena se parte en dos.\n- Frase semilla: palabras que permiten recuperar tus claves.\n\nOJO CON\nNadie legítimo te pide la frase semilla para reclamar monedas de una división.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#BitcoinCash #Fork #Bitcoin #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bitcoin cash",
+      "hard fork",
+      "airdrop fork",
+      "bitcoin",
+      "frase semilla",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Monedas",
+        "duplicadas"
+      ],
+      "sub": "Agosto de 2017",
+      "icono": "intercambio",
+      "orbita": [
+        "bitcoin",
+        "moneda",
+        "llave",
+        "alerta"
+      ],
+      "vo": "En agosto de 2017, quien tenía un bitcoin se despertó con una moneda más. ¿Cómo puede ser?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Historia",
+        "copiada"
+      ],
+      "icono": "cadena",
+      "etiquetas": [
+        {
+          "text": "Hasta la división, una sola",
+          "cue": "una sola"
+        },
+        {
+          "text": "Después, dos",
+          "cue": "dos"
+        }
+      ],
+      "vo": "Hasta la división había una sola historia. Después, dos cadenas que comparten todo lo anterior."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Qué",
+        "pasó"
+      ],
+      "nodos": [
+        {
+          "icono": "bitcoin",
+          "label": "Tenías 1 BTC",
+          "cue": "tenías"
+        },
+        {
+          "icono": "cadena",
+          "label": "La red se parte",
+          "cue": "se parte"
+        },
+        {
+          "icono": "moneda",
+          "label": "1 BTC y 1 BCH",
+          "cue": "1 BCH"
+        }
+      ],
+      "vo": "Tenías 1 BTC, la red se parte y quedás con 1 BTC y 1 BCH, con las mismas claves."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Quién",
+        "las recibió"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Con claves propias",
+          "cue": "claves propias"
+        },
+        {
+          "text": "O si la casa de cambio quiso",
+          "cue": "casa de cambio"
+        }
+      ],
+      "vo": "Las recibió quien tenía claves propias, o quien estaba en una casa de cambio que decidió entregarlas."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Las",
+        "trampas"
+      ],
+      "items": [
+        {
+          "text": "Billeteras falsas",
+          "cue": "billeteras falsas"
+        },
+        {
+          "text": "Te piden la frase",
+          "cue": "la frase"
+        }
+      ],
+      "vo": "Las trampas: billeteras falsas para reclamar las monedas nuevas, que te piden la frase semilla."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Nunca",
+      "items": [
+        {
+          "text": "Tu frase en una página",
+          "cue": "frase"
+        }
+      ],
+      "consejo": "Nadie legítimo te la pide.",
+      "vo": "Nunca escribas tu frase semilla en una página para reclamar monedas. Nadie legítimo te la pide."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Historia copiada",
+          "cue": "copiada"
+        },
+        {
+          "text": "Monedas en las dos",
+          "cue": "las dos"
+        },
+        {
+          "text": "Cuidado con la frase",
+          "cue": "frase"
+        }
+      ],
+      "vo": "Historia copiada, monedas en las dos redes y cuidado con tu frase. El video completo de Bitcoin Cash está en el canal.",
+      "proximo": "Bitcoin Cash: la pelea por el tamaño del bloque (video completo)"
+    }
+  ]
+}

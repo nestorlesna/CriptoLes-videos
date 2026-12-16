@@ -1,0 +1,150 @@
+{
+  "slug": "red-algo-premios-a-nodos",
+  "titulo": "Premios para quien hace el trabajo",
+  "nivel": "Redes",
+  "descripcion": "Algorand cambió tres veces cómo premia a quien la asegura. Desde 2025, el premio va a los nodos que proponen bloques. Qué cambió y por qué.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Algorand.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Algorand: cómo cambiaron los premios por participar | Cripto desde cero",
+    "descripcion": "PREMIOS PARA QUIEN HACE EL TRABAJO\n\nAlgorand pasó de premiar por tener ALGO a premiar a los nodos que proponen bloques.\n\nEN ESTE VIDEO\n1. Premios por tener\n2. La gobernanza\n3. Premios a nodos\n\nLA IDEA CLAVE\nPremiar el trabajo, no solo la tenencia.\n\nGLOSARIO\n- Nodo: computadora que participa del consenso.\n- Gobernanza: votar propuestas sobre la red.\n\nOJO CON\nDelegar a un servicio que corre nodos tiene sus propios riesgos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Algorand #Staking #ALGO #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "algorand staking",
+      "premios algorand",
+      "algo",
+      "nodos",
+      "gobernanza",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tres",
+        "cambios"
+      ],
+      "sub": "Premios en Algorand",
+      "icono": "alcancia",
+      "orbita": [
+        "moneda",
+        "computadora",
+        "reloj",
+        "grupo"
+      ],
+      "vo": "Algorand cambió tres veces cómo premia a quien la asegura. Así fue cada etapa."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por",
+        "tener"
+      ],
+      "icono": "alcancia",
+      "etiquetas": [
+        {
+          "text": "Sin hacer nada",
+          "cue": "sin hacer nada"
+        }
+      ],
+      "vo": "Al principio, se premiaba solo por tener ALGO, sin hacer nada."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2021–2024",
+      "head": [
+        "Gober",
+        "nanza"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Bloquear y votar",
+          "cue": "votaba"
+        }
+      ],
+      "vo": "Entre 2021 y 2024, se premiaba a quien bloqueaba sus ALGO y votaba propuestas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "DESDE 2025",
+      "head": [
+        "A los",
+        "nodos"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Que proponen bloques",
+          "cue": "proponen"
+        },
+        {
+          "text": "Desde 30.000 ALGO",
+          "cue": "30.000"
+        }
+      ],
+      "vo": "Desde 2025, el premio va a los nodos que proponen bloques, con al menos 30.000 ALGO."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Por qué",
+        "cambió"
+      ],
+      "items": [
+        {
+          "text": "Faltaban nodos",
+          "cue": "faltaban"
+        },
+        {
+          "text": "Premiar el trabajo",
+          "cue": "trabajo"
+        }
+      ],
+      "vo": "Cambió porque faltaban nodos reales: la idea es premiar el trabajo, no solo la tenencia."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Delegar",
+      "items": [
+        {
+          "text": "Servicios que corren nodos",
+          "cue": "servicios"
+        }
+      ],
+      "consejo": "Tienen sus propios riesgos.",
+      "vo": "Con menos ALGO, podés delegar en servicios que corren nodos, pero tienen sus propios riesgos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Por tener",
+          "cue": "tener"
+        },
+        {
+          "text": "Por votar",
+          "cue": "votar"
+        },
+        {
+          "text": "Por proponer bloques",
+          "cue": "proponer"
+        }
+      ],
+      "vo": "Primero por tener, después por votar, y hoy por proponer bloques. El video completo de Algorand está en el canal.",
+      "proximo": "Algorand: la red del sorteo (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "slug": "red-kas-muchos-bloques",
+  "titulo": "Una red que no descarta bloques",
+  "nivel": "Redes",
+  "descripcion": "En Bitcoin, si dos bloques llegan a la vez, uno se descarta. En Kaspa se quedan los dos. Qué es un grafo de bloques.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Kaspa.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Kaspa: una red minada que no descarta bloques | Cripto desde cero",
+    "descripcion": "UNA RED QUE NO DESCARTA BLOQUES\n\nKaspa reemplaza la cadena por un grafo de bloques: cada bloque puede apuntar a varios anteriores.\n\nEN ESTE VIDEO\n1. El problema de Bitcoin\n2. El grafo de bloques\n3. Qué permite\n\nLA IDEA CLAVE\nSi llegan dos a la vez, se quedan los dos.\n\nGLOSARIO\n- BlockDAG: grafo de bloques con varios padres.\n- Bloque descartado: bloque válido que pierde la carrera.\n\nOJO CON\nMás bloques no significa más seguridad: sigue dependiendo de la potencia honesta.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Kaspa #BlockDAG #KAS #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "kaspa",
+      "blockdag",
+      "kas",
+      "minería",
+      "ghostdag",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Ningún",
+        "bloque perdido"
+      ],
+      "sub": "El caso Kaspa",
+      "icono": "bloques",
+      "orbita": [
+        "red",
+        "computadora",
+        "reloj",
+        "check"
+      ],
+      "vo": "En Bitcoin se tiran bloques válidos todo el tiempo. En Kaspa, ninguno. Te explico cómo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Bitcoin"
+      ],
+      "icono": "bitcoin",
+      "etiquetas": [
+        {
+          "text": "Dos a la vez",
+          "cue": "dos"
+        },
+        {
+          "text": "Uno se descarta",
+          "cue": "se descarta"
+        }
+      ],
+      "vo": "En Bitcoin, si dos mineros encuentran un bloque a la vez, uno gana y el otro se descarta."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por eso",
+        "lento"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Cada 10 minutos",
+          "cue": "10 minutos"
+        }
+      ],
+      "vo": "Por eso Bitcoin hace un bloque cada 10 minutos: más seguido, habría demasiados choques."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Kaspa"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Varios padres",
+          "cue": "varios"
+        },
+        {
+          "text": "Se quedan los dos",
+          "cue": "los dos"
+        }
+      ],
+      "vo": "En Kaspa, el bloque siguiente apunta a varios anteriores, así que se quedan los dos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Un",
+        "grafo"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "No una cadena",
+          "cue": "no es una cadena"
+        }
+      ],
+      "vo": "Ya no es una cadena sino un grafo: muchos bloques entrelazados, que después se ordenan."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No es magia",
+      "items": [
+        {
+          "text": "Mayoría honesta",
+          "cue": "mayoría honesta"
+        }
+      ],
+      "consejo": "La potencia sigue importando.",
+      "vo": "No es magia: igual hace falta una mayoría honesta de la potencia de minado."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Bitcoin descarta",
+          "cue": "descarta"
+        },
+        {
+          "text": "Kaspa guarda los dos",
+          "cue": "los dos"
+        },
+        {
+          "text": "Un grafo",
+          "cue": "grafo"
+        }
+      ],
+      "vo": "Bitcoin descarta, Kaspa guarda los dos: un grafo de bloques. El video completo de Kaspa está en el canal.",
+      "proximo": "Kaspa: muchos bloques a la vez (video completo)"
+    }
+  ]
+}

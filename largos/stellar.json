@@ -1,0 +1,739 @@
+{
+  "slug": "stellar",
+  "titulo": "Stellar: pagos baratos entre países",
+  "red": "Stellar",
+  "color": "#FDDA24",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Tempo: la red de pagos de Stripe",
+  "miniatura": {
+    "ticker": "XLM",
+    "titulo": [
+      "Stellar",
+      "**pagos baratos**",
+      "**entre países**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Stellar explicada: pagos baratos entre países | Cripto desde cero",
+    "descripcion": "Stellar — Una red de 2014 pensada para que mandar dinero a otro país cueste casi nada. Puntos de entrada y salida al dinero de siempre, un intercambio incorporado y una quema de la mitad de sus monedas.\n\nVigésima cuarta entrega de la serie sobre las grandes redes. Con ejemplos claros: qué la une y qué la separa de Ripple, cómo se ponen de acuerdo sus servidores, qué es un ancla, cómo funciona el intercambio que trae incorporado, qué pasó en 2019 con la mitad del XLM y por qué hay fondos de inversión registrados en esta red.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Ancla: empresa que recibe dinero común y entrega su versión digital en la red, y al revés.\n• Quórum: grupo de servidores en los que cada uno elige confiar.\n• Reserva mínima: saldo que toda cuenta tiene que mantener.\n• Fondo tokenizado: fondo de inversión cuyas cuotas se registran en una blockchain.\n\nOJO CON\nUna moneda digital emitida por un ancla vale lo que vale la palabra de esa empresa. Y en Stellar, los emisores pueden congelar sus activos. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Stellar #XLM #Pagos #Remesas #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "stellar",
+      "stellar explicada",
+      "qué es stellar",
+      "xlm",
+      "lumens",
+      "remesas cripto",
+      "moneygram",
+      "soroban",
+      "jed mccaleb",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 24",
+        "titulo": [
+          "Stellar",
+          "**pagos baratos**",
+          "**entre países**"
+        ],
+        "sub": "Mandar plata a otro país",
+        "ticker": "XLM",
+        "vo": "Mandar dinero a un familiar en otro país sigue siendo caro y lento. Entre comisiones y tipo de cambio, se pierde una parte, y a veces tarda días. En 2014, un programador que ya había fundado otra red de pagos se propuso resolver eso con una blockchain. Así nació Stellar: una red donde enviar dinero cuesta una fracción de centavo y llega en segundos. Pero hay un detalle: para que ese dinero entre y salga de la red, alguien tiene que convertirlo en pesos, dólares o euros de verdad. En este video vamos a ver de dónde viene Stellar, cómo se ponen de acuerdo sus servidores, qué son las anclas, qué pasó cuando quemaron la mitad de sus monedas y por qué hay fondos de inversión registrados ahí. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿En qué se diferencia de Ripple?",
+              "cue": "diferencia de Ripple"
+            },
+            {
+              "text": "¿Quién convierte la plata?",
+              "cue": "quién convierte"
+            },
+            {
+              "text": "¿Por qué quemaron la mitad?",
+              "cue": "mitad"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: en qué se diferencia de Ripple, si tienen el mismo fundador y objetivos parecidos. Segunda: quién convierte la plata digital en plata de verdad, porque sin eso, mandar dinero barato no sirve de mucho. Tercera: por qué una fundación quemó la mitad de sus monedas de un día para el otro. Con esas tres respuestas vas a entender bien qué es Stellar y qué no."
+        }
+      ]
+    },
+    {
+      "titulo": "De Ripple a Stellar",
+      "sub": "El mismo fundador, otro camino",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia de Stellar empieza en otra red que ya vimos en esta serie.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Una historia de pagos",
+          "eventos": [
+            {
+              "fecha": "2012",
+              "titulo": "Ripple",
+              "detalle": "McCaleb cofunda la red",
+              "cue": "En 2012"
+            },
+            {
+              "fecha": "2014",
+              "titulo": "Stellar",
+              "detalle": "Nace con una fundación",
+              "cue": "En 2014"
+            },
+            {
+              "fecha": "2015",
+              "titulo": "Consenso propio",
+              "detalle": "Deja el código de Ripple",
+              "cue": "En 2015"
+            },
+            {
+              "fecha": "2019",
+              "titulo": "La gran quema",
+              "detalle": "Se queman 55.000 millones",
+              "cue": "En 2019"
+            },
+            {
+              "fecha": "2024",
+              "titulo": "Contratos",
+              "detalle": "Llega Soroban",
+              "cue": "En 2024"
+            }
+          ],
+          "vo": "Jed McCaleb es un programador con una historia larga en cripto: fundó una de las primeras casas de cambio de bitcoin, que después vendió, y en 2012 cofundó Ripple. Por diferencias con sus socios, se fue. En 2014 creó Stellar junto a Joyce Kim, empezando con una copia del código de Ripple. En 2015 la red pasó a usar un consenso propio. En 2019 quemó la mitad de sus monedas. Y en 2024 sumó contratos inteligentes, con un sistema llamado Soroban."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Stellar y XRP Ledger",
+          "cols": [
+            {
+              "titulo": "XRP Ledger",
+              "icono": "banco",
+              "items": [
+                {
+                  "text": "Pensado para bancos",
+                  "cue": "bancos"
+                },
+                {
+                  "text": "Una empresa grande detrás",
+                  "cue": "empresa"
+                }
+              ]
+            },
+            {
+              "titulo": "Stellar",
+              "icono": "persona",
+              "items": [
+                {
+                  "text": "Pensado para personas",
+                  "cue": "personas"
+                },
+                {
+                  "text": "Una fundación sin fines de lucro",
+                  "cue": "sin fines de lucro"
+                }
+              ]
+            }
+          ],
+          "vo": "Stellar y el XRP Ledger son primos. Los dos nacieron para pagos rápidos y baratos, los dos tienen un intercambio incorporado y ninguno usa minería. Pero apuntaron a públicos distintos. Ripple, la empresa, se enfocó en bancos e instituciones. Stellar puso el foco en personas sin acceso a bancos y en remesas, con una fundación sin fines de lucro al frente. Con los años, las dos terminaron trabajando con empresas grandes, pero ese origen todavía se nota."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo se pone de acuerdo",
+      "sub": "Cada uno elige en quién confiar",
+      "icono": "grupo",
+      "vo": "Capítulo tres. Stellar no usa minería ni participación clásica. Usa otra idea.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Círculos de confianza",
+          "a": {
+            "icono": "persona",
+            "label": "Cada servidor elige",
+            "detalle": "En quién confía",
+            "cue": "elige en quién confía"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "grupo",
+            "label": "Los círculos se superponen",
+            "detalle": "Y llegan a un acuerdo",
+            "cue": "se superponen"
+          },
+          "nota": {
+            "text": "No hay un sorteo ni un premio: hay confianza elegida.",
+            "cue": "confianza elegida"
+          },
+          "vo": "Imaginá que tenés que decidir algo importante y le preguntás a un grupo de amigos en los que confiás. Ellos, a su vez, les preguntan a sus propios grupos. Si los círculos se superponen lo suficiente, todos terminan de acuerdo. Así funciona el consenso de Stellar: cada servidor elige en quién confía, y como esos círculos se superponen, la red llega a una sola versión de la historia. No hay un sorteo ni un premio: hay confianza elegida."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Quórum",
+              "definicion": "Grupo de servidores en los que uno confía",
+              "cue": "Quórum"
+            },
+            {
+              "termino": "Validador",
+              "definicion": "Servidor que participa en el acuerdo",
+              "cue": "Validador"
+            },
+            {
+              "termino": "Libro mayor",
+              "definicion": "El registro de saldos, cerrado cada pocos segundos",
+              "cue": "Libro mayor"
+            }
+          ],
+          "vo": "Tres palabras. Quórum: el grupo de servidores en los que cada uno decide confiar; un cambio se acepta cuando suficientes de ellos están de acuerdo. Validador: un servidor que participa en ese acuerdo; en Stellar no recibe ningún premio por hacerlo, y suelen ser empresas y organizaciones que usan la red. Libro mayor: el registro de todos los saldos, que en Stellar se cierra cada cinco segundos, más o menos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que tiene esta forma de acuerdo",
+          "items": [
+            {
+              "text": "Sin premio, pocos validadores",
+              "cue": "pocos validadores"
+            },
+            {
+              "text": "Prefiere frenarse antes que equivocarse",
+              "cue": "frenarse"
+            },
+            {
+              "text": "La fundación pesa mucho",
+              "cue": "fundación pesa"
+            }
+          ],
+          "consejo": {
+            "text": "Rápida y barata, pero apoyada en pocos.",
+            "cue": "apoyada en pocos"
+          },
+          "vo": "Esta forma de acuerdo tiene particularidades. Como no hay premio, hay pocos validadores, en general empresas que usan la red. Ante un problema, prefiere frenarse antes que equivocarse: en 2019 la red se detuvo alrededor de una hora porque varios validadores importantes se desconectaron. Y la fundación pesa mucho en las decisiones. Rápida y barata, pero apoyada en pocos."
+        }
+      ]
+    },
+    {
+      "titulo": "Anclas: la puerta al dinero de verdad",
+      "sub": "Quién convierte la plata",
+      "icono": "banco",
+      "vo": "Capítulo cuatro. La pieza más importante de Stellar no es un programa: son empresas.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Una remesa con Stellar",
+          "nodos": [
+            {
+              "icono": "billete",
+              "label": "Entregás efectivo",
+              "detalle": "En un local del ancla",
+              "cue": "entregás efectivo"
+            },
+            {
+              "icono": "moneda",
+              "label": "Dólar digital",
+              "detalle": "Viaja por Stellar",
+              "cue": "Stellar"
+            },
+            {
+              "icono": "persona",
+              "label": "Retiran del otro lado",
+              "detalle": "En otro país",
+              "cue": "retira"
+            }
+          ],
+          "vo": "Un ejemplo de remesa. Entregás efectivo en un local de una empresa que funciona como ancla. El ancla te da a cambio dólares digitales en tu billetera de Stellar. Esos dólares viajan por la red en segundos, con una comisión mínima, hasta la billetera de tu familiar en otro país. Y tu familiar retira efectivo en un local de otra ancla. Desde 2021, una de las empresas de envíos de dinero más grandes del mundo, MoneyGram, funciona de esta forma."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Ancla",
+              "definicion": "Empresa que cambia dinero común por su versión digital, y al revés",
+              "cue": "Ancla"
+            },
+            {
+              "termino": "Rampa de entrada y salida",
+              "definicion": "El paso entre el dinero de siempre y la red",
+              "cue": "Rampa"
+            }
+          ],
+          "vo": "Dos palabras. Ancla: una empresa que recibe dinero común y entrega su versión digital en la red, y al revés; puede ser una casa de cambio, una billetera o una empresa de envíos. Rampa de entrada y salida: el paso entre el dinero de siempre y la red. En cualquier sistema de pagos con cripto, la rampa es la parte más cara y más regulada. Stellar no la elimina: la organiza."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Un ancla es una empresa",
+          "items": [
+            {
+              "text": "Te pide identificarte",
+              "cue": "identificarte"
+            },
+            {
+              "text": "Puede cobrar comisión de cambio",
+              "cue": "comisión de cambio"
+            },
+            {
+              "text": "Responde por lo que emite",
+              "cue": "responde"
+            }
+          ],
+          "consejo": {
+            "text": "La red es barata; la rampa, no siempre.",
+            "cue": "no siempre"
+          },
+          "vo": "Un ancla es una empresa, con todo lo que eso implica. Te pide identificarte, como cualquier servicio de dinero regulado. Puede cobrar una comisión de cambio, que a veces es más grande que lo que ahorrás en la red. Y responde por lo que emite: si un ancla emite dólares digitales y quiebra, esos dólares pueden quedar sin respaldo. La red es barata; la rampa, no siempre. Compará el costo total antes de mandar."
+        }
+      ]
+    },
+    {
+      "titulo": "Un intercambio incorporado",
+      "sub": "Pagar en una moneda y cobrar en otra",
+      "icono": "intercambio",
+      "vo": "Capítulo cinco. Stellar trae algo que casi ninguna red tenía en 2014: un intercambio adentro.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Un pago con conversión",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Mandás pesos digitales",
+              "cue": "mandás pesos"
+            },
+            {
+              "icono": "intercambio",
+              "label": "La red busca el cambio",
+              "detalle": "En su libro de órdenes",
+              "cue": "busca el mejor cambio"
+            },
+            {
+              "icono": "persona",
+              "label": "Llegan euros digitales",
+              "cue": "llegan euros"
+            }
+          ],
+          "vo": "En Stellar, la red misma tiene un libro de órdenes, donde la gente ofrece cambiar una moneda por otra. Eso permite algo útil: un pago con conversión. Mandás pesos digitales, la red busca el mejor cambio disponible, incluso pasando por una moneda intermedia, y a tu destinatario le llegan euros digitales. Todo en una sola operación: o se hace completa, o no se hace. No necesitás una casa de cambio en el medio."
+        },
+        {
+          "kind": "ideas",
+          "head": "Lo que permite",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Pagar en una moneda y cobrar en otra",
+              "detalle": "En segundos",
+              "cue": "pagar en una moneda"
+            },
+            {
+              "text": "Usar XLM como puente",
+              "detalle": "Entre monedas con poco cambio directo",
+              "cue": "como puente"
+            },
+            {
+              "text": "Crear tus propios activos",
+              "detalle": "Sin contratos inteligentes",
+              "cue": "propios activos"
+            }
+          ],
+          "vo": "Esto permite tres cosas. Pagar en una moneda y cobrar en otra, en segundos. Usar XLM como puente entre dos monedas que tienen poco cambio directo: de pesos a XLM, y de XLM a euros. Y crear tus propios activos sin escribir contratos inteligentes: en Stellar, emitir una moneda digital es una función básica de la red. Por eso, durante años, Stellar funcionó sin contratos, y aun así fue muy usada para emitir monedas."
+        }
+      ]
+    },
+    {
+      "titulo": "XLM y la gran quema de 2019",
+      "sub": "La mitad, de un día para el otro",
+      "icono": "moneda",
+      "vo": "Capítulo seis. La moneda de la red se llama lumen, y su sigla es XLM.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "XLM en números",
+          "datos": [
+            {
+              "valor": "0,00001",
+              "etiqueta": "XLM de comisión base",
+              "cue": "0,00001"
+            },
+            {
+              "valor": "1 XLM",
+              "etiqueta": "reserva mínima por cuenta",
+              "cue": "reserva mínima"
+            },
+            {
+              "valor": "55.000 M",
+              "etiqueta": "XLM quemados en 2019",
+              "cue": "55.000 millones"
+            }
+          ],
+          "vo": "El lumen, XLM, cumple dos funciones de seguridad más que de pago. Cada operación paga una comisión base de 0,00001 XLM: casi nada, pero suficiente para que inundar la red de operaciones falsas cueste. Y cada cuenta tiene que mantener una reserva mínima, de un XLM, para que nadie cree millones de cuentas vacías. Y después está la quema: en 2019, la fundación quemó 55.000 millones de XLM, casi la mitad de todos los que existían."
+        },
+        {
+          "kind": "linea",
+          "head": "Cómo cambió la cantidad",
+          "eventos": [
+            {
+              "fecha": "2014",
+              "titulo": "100.000 millones",
+              "detalle": "Creados al inicio",
+              "cue": "En 2014"
+            },
+            {
+              "fecha": "2014–2019",
+              "titulo": "Inflación",
+              "detalle": "1 % anual nuevo",
+              "cue": "uno por ciento"
+            },
+            {
+              "fecha": "2019",
+              "titulo": "Fin de la inflación",
+              "detalle": "Y quema de la mitad",
+              "cue": "En 2019"
+            },
+            {
+              "fecha": "Hoy",
+              "titulo": "Unos 50.000 millones",
+              "detalle": "Cantidad fija",
+              "cue": "Hoy"
+            }
+          ],
+          "vo": "En 2014 se crearon 100.000 millones de XLM. Durante cinco años hubo inflación: cada año se creaba un uno por ciento nuevo, que se repartía por votos entre las cuentas. En 2019, la comunidad votó terminar con esa inflación, y meses después la fundación quemó buena parte de lo que tenía guardado para regalos y programas. Hoy hay unos 50.000 millones, y la cantidad es fija."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que dice la quema",
+          "items": [
+            {
+              "text": "La fundación tenía la mitad",
+              "cue": "mitad"
+            },
+            {
+              "text": "Igual conserva mucho",
+              "cue": "conserva"
+            },
+            {
+              "text": "Una decisión de pocos",
+              "cue": "decisión de pocos"
+            }
+          ],
+          "consejo": {
+            "text": "Quemar no cambia quién decide.",
+            "cue": "quién decide"
+          },
+          "vo": "La quema dice mucho. Que la fundación tuviera tantas monedas como para quemar la mitad muestra cuánto concentraba. Después de la quema, igual conserva una cantidad grande para su trabajo. Y fue una decisión de pocos: no hubo una votación de toda la red. Quemar puede tener sentido, pero no cambia quién decide."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Activos, controles y contratos",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo siete, modo técnico. Cómo se arma un activo en Stellar.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cuatro piezas",
+          "capas": [
+            {
+              "titulo": "Cuentas",
+              "detalle": "Con reserva mínima",
+              "icono": "billetera",
+              "cue": "cuentas"
+            },
+            {
+              "titulo": "Línea de confianza",
+              "detalle": "Aceptás un activo antes de recibirlo",
+              "icono": "check",
+              "cue": "línea de confianza"
+            },
+            {
+              "titulo": "Controles del emisor",
+              "detalle": "Autorizar, congelar, recuperar",
+              "icono": "llave",
+              "cue": "controles del emisor"
+            },
+            {
+              "titulo": "Soroban",
+              "detalle": "Contratos inteligentes desde 2024",
+              "icono": "codigo",
+              "cue": "Soroban"
+            }
+          ],
+          "vo": "Por dentro hay cuatro piezas. Las cuentas, con su reserva mínima. La línea de confianza: en Stellar, antes de recibir un activo, tenés que aceptarlo, como decir sí, confío en este emisor; eso evita que te llenen la cuenta de monedas basura. Los controles del emisor: quien crea un activo puede exigir autorización, congelar saldos o incluso recuperarlos. Y Soroban, los contratos inteligentes que llegaron en 2024, para préstamos y aplicaciones más complejas."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Controles: virtud o riesgo",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "escudo",
+              "items": [
+                {
+                  "text": "Cumple reglas de bancos",
+                  "cue": "reglas de bancos"
+                },
+                {
+                  "text": "Recupera fondos robados",
+                  "cue": "recupera"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "candado",
+              "items": [
+                {
+                  "text": "El emisor puede congelarte",
+                  "cue": "congelarte"
+                },
+                {
+                  "text": "Menos libertad",
+                  "cue": "menos libertad"
+                }
+              ]
+            }
+          ],
+          "vo": "Esos controles son virtud o riesgo según quién mire. A favor: permiten cumplir reglas de bancos y reguladores, y recuperar fondos robados. Por eso tantas empresas emiten en Stellar. En contra: el emisor puede congelarte o sacarte el saldo, y eso es menos libertad que tener bitcoin. Pasa algo parecido con USDT en Tron o en Ethereum: la red es abierta, pero la moneda tiene dueño."
+        }
+      ]
+    },
+    {
+      "titulo": "Fondos tokenizados",
+      "sub": "Inversiones registradas en la red",
+      "icono": "edificio",
+      "vo": "Capítulo ocho. Stellar se volvió un lugar para algo que no es cripto: fondos de inversión.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Un fondo en la red",
+          "icono": "edificio",
+          "items": [
+            {
+              "text": "Cuotas registradas en Stellar",
+              "detalle": "Desde 2021",
+              "cue": "cuotas"
+            },
+            {
+              "text": "Bonos del Tesoro detrás",
+              "detalle": "Un fondo del mercado de dinero",
+              "cue": "bonos del Tesoro"
+            },
+            {
+              "text": "Transferencias en segundos",
+              "detalle": "Entre cuentas autorizadas",
+              "cue": "segundos"
+            }
+          ],
+          "vo": "En 2021, una gestora de fondos tradicional, Franklin Templeton, empezó a registrar las cuotas de uno de sus fondos en Stellar. Es un fondo del mercado de dinero: invierte en bonos del Tesoro de Estados Unidos. Las cuotas siguen siendo del fondo regulado, pero el registro de quién tiene cuánto vive en la red, y se pueden transferir en segundos entre cuentas autorizadas. Después se sumaron otros emisores, y los activos tokenizados se volvieron uno de los usos principales de la red."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Tokenizado no es libre",
+          "items": [
+            {
+              "text": "Solo cuentas autorizadas",
+              "cue": "cuentas autorizadas"
+            },
+            {
+              "text": "El emisor manda",
+              "cue": "el emisor manda"
+            },
+            {
+              "text": "La regulación es la de siempre",
+              "cue": "la de siempre"
+            }
+          ],
+          "consejo": {
+            "text": "La blockchain cambia el registro, no las reglas.",
+            "cue": "no las reglas"
+          },
+          "vo": "Tokenizado no es libre. Solo cuentas autorizadas pueden tener esas cuotas, después de identificarse. El emisor manda: puede congelar o corregir. Y la regulación es la de siempre, la de cualquier fondo. La blockchain cambia el registro, no las reglas. Lo vimos con Robinhood Chain y las acciones: es la misma idea, aplicada a otros activos."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo nueve. Las monedas que más vas a ver en Stellar.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "XLM",
+              "color": "#FDDA24",
+              "nombre": "Lumen",
+              "rol": "Comisiones, reserva y puente",
+              "cue": "lumen"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital, el más usado",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "EURC",
+              "color": "#3D7BE0",
+              "nombre": "EURC",
+              "rol": "Euro digital del mismo emisor",
+              "cue": "EURC"
+            },
+            {
+              "ticker": "ANC",
+              "color": "#888888",
+              "nombre": "Monedas de anclas",
+              "rol": "Pesos, reales y más",
+              "cue": "anclas"
+            }
+          ],
+          "vo": "El lumen paga comisiones, cubre la reserva mínima y sirve de puente entre monedas. USDC es el dólar digital más usado en Stellar, y es el que se usa en las remesas con efectivo. EURC es el euro digital del mismo emisor. Y hay muchas monedas de anclas locales: pesos, reales y otras, emitidas por empresas de cada país. Antes de aceptar una, mirá quién la emite: en Stellar, cualquiera puede crear un activo con el nombre que quiera."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo diez. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Envíos baratos y rápidos",
+                  "cue": "baratos y rápidos"
+                },
+                {
+                  "text": "Anclas con efectivo",
+                  "cue": "con efectivo"
+                },
+                {
+                  "text": "Más de diez años funcionando",
+                  "cue": "diez años"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Pocos validadores",
+                  "cue": "pocos validadores"
+                },
+                {
+                  "text": "Fundación con mucho poder",
+                  "cue": "mucho poder"
+                },
+                {
+                  "text": "Activos que se pueden congelar",
+                  "cue": "congelar"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: envíos baratos y rápidos, anclas que conectan con efectivo en muchos países, y más de diez años funcionando con pocas interrupciones. En contra: pocos validadores, sin premio para sumarse; una fundación con mucho poder y muchas monedas; y activos que sus emisores pueden congelar. Es una red práctica, pensada para mover dinero regulado, no para escapar de las reglas."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Remesas y pagos entre países",
+                  "cue": "remesas"
+                },
+                {
+                  "text": "Dólares digitales con salida a efectivo",
+                  "cue": "salida a efectivo"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si buscás resistencia a la censura",
+                  "cue": "censura"
+                },
+                {
+                  "text": "Si el ancla cobra mucho",
+                  "cue": "cobra mucho"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para remesas y pagos entre países, y para tener dólares digitales con salida a efectivo en tu ciudad. Pensalo dos veces si buscás resistencia a la censura, porque los emisores pueden congelar, o si el ancla de tu país cobra mucho: compará siempre el costo total, desde que entregás la plata hasta que la retiran."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo once. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Nació en 2014, prima de Ripple",
+              "cue": "prima de Ripple"
+            },
+            {
+              "text": "Cada servidor elige en quién confiar",
+              "cue": "en quién confiar"
+            },
+            {
+              "text": "Las anclas conectan con la plata de verdad",
+              "cue": "anclas"
+            },
+            {
+              "text": "Quemó la mitad de sus monedas",
+              "cue": "la mitad"
+            },
+            {
+              "text": "Los emisores pueden congelar",
+              "cue": "congelar"
+            }
+          ],
+          "proximoCue": "Tempo",
+          "vo": "Recapitulando: Stellar nació en 2014, prima de Ripple, pensando en personas y remesas. Cada servidor elige en quién confiar, y así la red se pone de acuerdo sin minería. Las anclas conectan con la plata de verdad, y son empresas con sus propias reglas. La fundación quemó la mitad de sus monedas en 2019. Y los emisores de activos pueden congelar saldos, algo útil para empresas y limitante para usuarios. En el próximo video vamos a ver Tempo, la red de pagos que armó una de las empresas de cobros online más grandes del mundo. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

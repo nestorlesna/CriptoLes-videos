@@ -1,0 +1,152 @@
+{
+  "slug": "red-zec-no-salgas-enseguida",
+  "titulo": "Cómo se pierde la privacidad",
+  "nivel": "Redes",
+  "descripcion": "En Zcash, entrar al pozo blindado y salir enseguida con el mismo monto deja un rastro clarísimo. Los errores que arruinan la privacidad.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Zcash.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Zcash: los errores que arruinan tu privacidad | Cripto desde cero",
+    "descripcion": "CÓMO SE PIERDE LA PRIVACIDAD\n\nLa privacidad de Zcash es fuerte, pero se pierde fácil: mismo monto, mismo momento, mismas direcciones.\n\nEN ESTE VIDEO\n1. El mismo monto\n2. El mismo momento\n3. Qué hacer\n\nLA IDEA CLAVE\nLa técnica protege; los hábitos te delatan.\n\nGLOSARIO\n- Pozo blindado: el conjunto de monedas privadas.\n- Correlación: unir dos datos que parecen separados.\n\nOJO CON\nLa privacidad también depende de cuánta gente usa el pozo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Zcash #Privacidad #ZEC #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "privacidad zcash",
+      "zcash",
+      "pozo blindado",
+      "rastreo",
+      "errores privacidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Te",
+        "delata"
+      ],
+      "sub": "Privacidad en Zcash",
+      "icono": "lupa",
+      "orbita": [
+        "candado",
+        "reloj",
+        "moneda",
+        "persona"
+      ],
+      "vo": "Podés usar la matemática más fuerte del mundo y aun así quedar a la vista. Así se pierde la privacidad."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Mismo",
+        "monto"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Entra 7,3",
+          "cue": "7,3"
+        },
+        {
+          "text": "Sale 7,3",
+          "cue": "sale"
+        }
+      ],
+      "vo": "Si entra 7,3 al pozo blindado y sale 7,3 de él, cualquiera puede unir las dos puntas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Mismo",
+        "momento"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Entrar y salir enseguida",
+          "cue": "enseguida"
+        }
+      ],
+      "vo": "Si entrás y salís enseguida, el tiempo también te delata."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Poca",
+        "gente"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Menos con quién mezclarse",
+          "cue": "mezclarse"
+        }
+      ],
+      "vo": "Y si poca gente usa el pozo, hay menos con quién mezclarse."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Qué",
+        "hacer"
+      ],
+      "items": [
+        {
+          "text": "Quedarse en el pozo",
+          "cue": "quedarse"
+        },
+        {
+          "text": "Billetera que blinde",
+          "cue": "billetera"
+        },
+        {
+          "text": "Montos distintos",
+          "cue": "montos iguales"
+        }
+      ],
+      "vo": "Qué hacer: quedarse en el pozo, usar una billetera que blinde y evitar montos iguales."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Técnica y hábitos",
+      "items": [
+        {
+          "text": "Los hábitos delatan",
+          "cue": "hábitos"
+        }
+      ],
+      "consejo": "La matemática no alcanza sola.",
+      "vo": "La técnica protege, pero los hábitos te delatan. La matemática sola no alcanza."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Mismo monto",
+          "cue": "monto"
+        },
+        {
+          "text": "Mismo momento",
+          "cue": "momento"
+        },
+        {
+          "text": "Quedate en el pozo",
+          "cue": "pozo"
+        }
+      ],
+      "vo": "Mismo monto, mismo momento: te delatan. Quedate en el pozo. El video completo de Zcash está en el canal.",
+      "proximo": "Zcash: privacidad con pruebas matemáticas (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "red-link-precio-manipulado",
+  "titulo": "Cuando un oráculo miente",
+  "nivel": "Redes",
+  "descripcion": "Hubo robos grandes en aplicaciones cripto sin un solo error en el código: el atacante movió el precio que leía el contrato. Cómo funciona.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Chainlink.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cuando un oráculo miente: robos sin errores en el código | Cripto desde cero",
+    "descripcion": "CUANDO UN ORÁCULO MIENTE\n\nAlgunos de los robos más grandes de las finanzas cripto no rompieron el código: movieron el precio que leía el contrato.\n\nEN ESTE VIDEO\n1. El ataque paso a paso\n2. Por qué el contrato cumplió\n3. Cómo se evita\n\nLA IDEA CLAVE\nUn contrato es tan bueno como sus datos.\n\nGLOSARIO\n- Liquidación: venta forzada de una garantía en un préstamo.\n- Oráculo: servicio que lleva datos de afuera a una blockchain.\n\nOJO CON\nEn préstamos y derivados, un precio mal tomado te puede liquidar aunque el mercado no se haya movido.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Chainlink #DeFi #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "manipulación de oráculos",
+      "defi",
+      "chainlink",
+      "seguridad cripto",
+      "préstamos cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un robo",
+        "sin errores"
+      ],
+      "sub": "Precios manipulados",
+      "icono": "alerta",
+      "orbita": [
+        "grafico",
+        "moneda",
+        "candado",
+        "persona"
+      ],
+      "vo": "Hubo robos de millones en aplicaciones cripto sin un solo error en el código. ¿Cómo? Moviendo un precio."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "ataque"
+      ],
+      "nodos": [
+        {
+          "icono": "grafico",
+          "label": "Mueve el precio",
+          "cue": "mueve"
+        },
+        {
+          "icono": "moneda",
+          "label": "Pide prestado de más",
+          "cue": "prestado de más"
+        },
+        {
+          "icono": "persona",
+          "label": "Se va",
+          "cue": "se va"
+        }
+      ],
+      "vo": "El atacante mueve el precio en un lugar chico, pide prestado de más contra ese precio falso y se va."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El contrato",
+        "cumplió"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Leyó un precio",
+          "cue": "leyó"
+        },
+        {
+          "text": "Hizo lo programado",
+          "cue": "lo programado"
+        }
+      ],
+      "vo": "El contrato no falló: leyó un precio y hizo lo programado. El problema era el precio."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una sola",
+        "fuente"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Un intercambio chico",
+          "cue": "intercambio chico"
+        },
+        {
+          "text": "Fácil de mover",
+          "cue": "fácil de mover"
+        }
+      ],
+      "vo": "Esas aplicaciones tomaban el precio de una sola fuente: un intercambio chico, fácil de mover por un momento."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Cómo",
+        "se evita"
+      ],
+      "items": [
+        {
+          "text": "Muchas fuentes",
+          "cue": "muchas fuentes"
+        },
+        {
+          "text": "Valor del medio",
+          "cue": "valor del medio"
+        },
+        {
+          "text": "Límites a cambios bruscos",
+          "cue": "cambios bruscos"
+        }
+      ],
+      "vo": "Se evita con muchas fuentes, el valor del medio y límites a los cambios bruscos de precio."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Si pedís prestado",
+      "items": [
+        {
+          "text": "Te pueden liquidar",
+          "cue": "liquidar"
+        },
+        {
+          "text": "Por un precio falso",
+          "cue": "precio falso"
+        }
+      ],
+      "consejo": "Mirá qué oráculo usa la app.",
+      "vo": "Si pedís prestado, te pueden liquidar por un precio falso. Mirá qué oráculo usa la app."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Sin errores en el código",
+          "cue": "sin errores"
+        },
+        {
+          "text": "Un precio movido",
+          "cue": "precio"
+        },
+        {
+          "text": "Datos de muchas fuentes",
+          "cue": "muchas fuentes"
+        }
+      ],
+      "vo": "Sin errores en el código, con un precio movido. Defensa: muchas fuentes. El video completo de Chainlink está en el canal.",
+      "proximo": "Chainlink: el puente entre las blockchains y el mundo (video completo)"
+    }
+  ]
+}

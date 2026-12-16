@@ -1,0 +1,36 @@
+TÍTULO
+Firmas en anillo: cómo Monero esconde quién manda | Cripto desde cero
+
+DESCRIPCIÓN
+UNA FIRMA QUE NO DICE QUIÉN FIRMÓ
+
+La firma en anillo prueba que una operación la firmó alguien de un grupo de 16, sin decir quién.
+
+EN ESTE VIDEO
+1. El grupo de 16
+2. Los señuelos
+3. Qué no oculta
+
+LA IDEA CLAVE
+Se prueba que fue alguien del grupo, nada más.
+
+GLOSARIO
+- Firma en anillo: firma que prueba que fue alguien de un grupo.
+- Señuelo: salida de otra persona usada para mezclar.
+
+OJO CON
+Ninguna técnica es perfecta: los investigadores siguen buscando formas de descartar señuelos.
+
+SERIE LAS GRANDES REDES · Video completo: Monero: la moneda que esconde todo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Monero #RingSignatures #Privacidad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+ring signatures, firma en anillo, monero, privacidad, xmr, criptomonedas en español, cripto desde cero, las grandes redes

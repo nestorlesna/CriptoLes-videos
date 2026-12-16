@@ -1,0 +1,157 @@
+{
+  "slug": "red-mega-tiempo-real",
+  "titulo": "Una blockchain en tiempo real",
+  "nivel": "Redes",
+  "descripcion": "MegaETH confirma en milisegundos, no en segundos. Para qué sirve tanta velocidad y para qué no hace falta.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · MegaETH.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "MegaETH: una blockchain en tiempo real | Cripto desde cero",
+    "descripcion": "TIEMPO REAL\n\nEthereum tarda 12 segundos por bloque. MegaETH confirma en milisegundos.\n\nEN ESTE VIDEO\n1. Qué es la latencia\n2. Para qué sirve\n3. Para qué no hace falta\n\nLA IDEA CLAVE\nComo pasar de un mensaje a una llamada.\n\nGLOSARIO\n- Latencia: tiempo entre que pedís algo y ves el resultado.\n- Capa 2: red que procesa afuera de Ethereum.\n\nOJO CON\nPara pagar o ahorrar, un segundo más da igual: la velocidad no es lo único que importa.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#MegaETH #CapasDos #Ethereum #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "megaeth",
+      "blockchain tiempo real",
+      "latencia",
+      "capa 2",
+      "ethereum",
+      "velocidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tiempo",
+        "real"
+      ],
+      "sub": "MegaETH",
+      "icono": "cohete",
+      "orbita": [
+        "reloj",
+        "celular",
+        "red",
+        "mensaje"
+      ],
+      "vo": "Ethereum tarda 12 segundos por bloque. Una red nueva promete confirmar en milisegundos. ¿Para qué?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Latencia"
+      ],
+      "terminos": [
+        {
+          "termino": "Latencia",
+          "definicion": "Lo que tardás en **ver el resultado**.",
+          "icono": "reloj"
+        }
+      ],
+      "vo": "La latencia es el tiempo entre que pedís algo y ves el resultado. Es lo que más se siente al usar una aplicación."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Mensaje o",
+        "llamada"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "mensaje",
+        "label": "Un mensaje",
+        "cue": "mensaje"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "celular",
+        "label": "Una llamada",
+        "cue": "llamada"
+      },
+      "vo": "Es como pasar de mandar un mensaje y esperar, a hacer una llamada con respuesta al instante."
+    },
+    {
+      "kind": "claves",
+      "badge": "SIRVE PARA",
+      "head": [
+        "Usos",
+        "rápidos"
+      ],
+      "items": [
+        {
+          "text": "Juegos de acción",
+          "cue": "Juegos"
+        },
+        {
+          "text": "Precios que cambian mucho",
+          "cue": "Precios"
+        }
+      ],
+      "vo": "Sirve para juegos de acción y para intercambios donde los precios cambian muchas veces por segundo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Para pagar,",
+        "da igual"
+      ],
+      "icono": "billetera",
+      "etiquetas": [
+        {
+          "text": "Un segundo no se nota",
+          "cue": "segundo"
+        }
+      ],
+      "vo": "Para pagar algo o guardar ahorros, un segundo más o menos no se nota. Ahí importan otras cosas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "La velocidad tiene precio",
+      "items": [
+        {
+          "text": "Más concentración",
+          "cue": "concentración"
+        },
+        {
+          "text": "Más confianza",
+          "cue": "confianza"
+        }
+      ],
+      "consejo": {
+        "text": "Rápido no es mejor para todo.",
+        "cue": "todo"
+      },
+      "vo": "Y la velocidad tiene precio: más concentración y más confianza en pocos. Rápido no es mejor para todo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Milisegundos",
+          "cue": "Milisegundos"
+        },
+        {
+          "text": "Para usos específicos",
+          "cue": "específicos"
+        },
+        {
+          "text": "Con un precio",
+          "cue": "precio"
+        }
+      ],
+      "vo": "Milisegundos, para usos específicos y con un precio. El video completo de MegaETH está en el canal.",
+      "proximo": "MegaETH: la apuesta por el tiempo real (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,862 @@
+{
+  "slug": "base",
+  "titulo": "Base: la red de una casa de cambio",
+  "red": "Base",
+  "color": "#0052FF",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Arbitrum: el rollup que nació en Princeton",
+  "miniatura": {
+    "ticker": "BASE",
+    "titulo": [
+      "Base",
+      "**la red de**",
+      "**una casa de cambio**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Base explicada: la red de Coinbase sobre Ethereum | Cripto desde cero",
+    "descripcion": "Base — Una casa de cambio que cotiza en bolsa armó su propia red sobre Ethereum y decidió no ponerle moneda. Cómo funciona, quién la controla y por qué en 2026 dejó el código de Optimism.\n\nDecimoquinta entrega de la serie sobre las grandes redes. Con ejemplos claros: qué hace el secuenciador, por qué tu operación queda confirmada en segundos pero final mucho después, quién cobra las comisiones y qué cambia cuando una empresa conocida es la puerta de entrada a una red.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Capa 2: red que procesa operaciones afuera de Ethereum y le entrega los resultados.\n• Rollup optimista: capa 2 que supone que todo está bien y deja un plazo para impugnar.\n• Secuenciador: el que ordena las operaciones de la capa 2; en Base, Coinbase.\n• OP Stack: el código abierto de Optimism que Base usó hasta 2026.\n\nOJO CON\nUna red de empresa puede frenar o demorar operaciones. Y en Base circulan miles de tokens creados en minutos: que estén en la red no significa que alguien los haya revisado. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Base #Coinbase #CapasDos #Ethereum #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "base",
+      "base blockchain",
+      "base coinbase",
+      "qué es base",
+      "base red",
+      "capa 2 ethereum",
+      "rollup optimista",
+      "op stack",
+      "superchain",
+      "base token",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 15",
+        "titulo": [
+          "Base",
+          "**la red de**",
+          "**una casa de cambio**"
+        ],
+        "sub": "La capa 2 de una empresa que cotiza en bolsa",
+        "ticker": "BASE",
+        "vo": "Imaginá que la casa de cambio donde compraste tu primera cripto un día te dice: ahora también tenemos nuestra propia red. No una moneda nueva, sino una autopista entera, conectada a Ethereum, donde cualquiera puede crear aplicaciones. Eso hizo Coinbase en 2023 con Base. Hoy es una de las capas 2 más usadas de Ethereum. Pero tiene algo raro: no tiene moneda propia. Las comisiones se pagan en ether, y quien ordena las operaciones es la misma empresa. En este video vamos a ver por qué una empresa grande armó una red, cómo funciona por dentro, por qué en 2026 dejó el código que compartía con Optimism y qué estás confiando cuando la usás. Como siempre, sin precios y sin recomendaciones. La idea es entender la herramienta, no venderte nada."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Por qué una empresa arma una red?",
+              "cue": "por qué una empresa"
+            },
+            {
+              "text": "¿Quién manda en Base?",
+              "cue": "quién manda"
+            },
+            {
+              "text": "¿Qué pasa con tus fondos?",
+              "cue": "qué pasa con tu plata"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: por qué una empresa que ya gana dinero con su casa de cambio arma una red pública. Segunda: quién manda en Base, si la red no tiene moneda ni votación de poseedores. Tercera: qué pasa con tu plata si la empresa se equivoca, se frena o cambia de idea. Las tres tienen respuesta, y ninguna es tan simple como parece. Al final vas a poder explicarle a otra persona qué es Base sin confundirla con Coinbase."
+        }
+      ]
+    },
+    {
+      "titulo": "Por qué Coinbase armó una red",
+      "sub": "De casa de cambio a red pública",
+      "icono": "edificio",
+      "vo": "Capítulo dos. Para entender Base, primero hay que entender qué le faltaba a Coinbase.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De la idea a la red",
+          "eventos": [
+            {
+              "fecha": "feb 2023",
+              "titulo": "El anuncio",
+              "detalle": "Una red sobre Ethereum",
+              "cue": "En febrero de 2023"
+            },
+            {
+              "fecha": "ago 2023",
+              "titulo": "Abre al público",
+              "detalle": "Cualquiera puede usarla",
+              "cue": "En agosto de 2023"
+            },
+            {
+              "fecha": "mar 2024",
+              "titulo": "Comisiones más bajas",
+              "detalle": "Ethereum abarata los datos",
+              "cue": "En marzo de 2024"
+            },
+            {
+              "fecha": "sep 2025",
+              "titulo": "¿Un token?",
+              "detalle": "Empieza a explorarlo",
+              "cue": "En septiembre de 2025"
+            },
+            {
+              "fecha": "feb 2026",
+              "titulo": "Código propio",
+              "detalle": "Deja el OP Stack",
+              "cue": "En febrero de 2026"
+            }
+          ],
+          "vo": "En febrero de 2023, Coinbase anunció que iba a construir una red sobre Ethereum. La idea era simple: millones de clientes ya tenían cripto en la empresa, pero usar Ethereum directamente era caro y lento. En agosto de 2023 la red abrió al público, y en pocas semanas se llenó de aplicaciones y de memecoins. En marzo de 2024, una actualización de Ethereum abarató los datos de las capas 2, y las comisiones en Base bajaron muchísimo. En septiembre de 2025, la red dijo que empezaba a explorar un token propio, sin fecha ni detalles. Y en febrero de 2026, anunció que dejaba el código que compartía con Optimism para usar uno propio."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Dos negocios distintos",
+          "cols": [
+            {
+              "titulo": "La casa de cambio",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Guarda tu cripto",
+                  "cue": "guarda tu cripto"
+                },
+                {
+                  "text": "Te pide identidad",
+                  "cue": "identidad"
+                },
+                {
+                  "text": "Gana con cada compra",
+                  "cue": "gana con cada compra"
+                }
+              ]
+            },
+            {
+              "titulo": "La red Base",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Vos guardás tus claves",
+                  "cue": "vos guardás tus claves"
+                },
+                {
+                  "text": "Cualquiera la usa",
+                  "cue": "cualquiera puede usarla"
+                },
+                {
+                  "text": "Gana con las comisiones",
+                  "cue": "comisiones de la red"
+                }
+              ]
+            }
+          ],
+          "vo": "Conviene separar dos negocios. La casa de cambio guarda tu cripto, te pide identidad y gana con cada compra o venta. La red es otra cosa: en Base vos guardás tus claves, cualquiera puede usarla sin pedir permiso, y la empresa gana con las comisiones de la red. Una persona puede usar Base sin tener cuenta en Coinbase, y un cliente de Coinbase puede no tocar nunca Base. Están conectadas, pero no son lo mismo."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué buscaba la empresa",
+          "icono": "edificio",
+          "items": [
+            {
+              "text": "Llevar clientes a la red",
+              "detalle": "Un puente directo desde la casa de cambio",
+              "cue": "llevar a sus clientes"
+            },
+            {
+              "text": "Bajar costos",
+              "detalle": "Operar en Ethereum era caro",
+              "cue": "bajar costos"
+            },
+            {
+              "text": "Un lugar para sus aplicaciones",
+              "detalle": "Pagos, billeteras y más",
+              "cue": "sus propias aplicaciones"
+            }
+          ],
+          "vo": "¿Qué buscaba la empresa? Tres cosas. Primero, llevar a sus clientes a la red sin que se pierdan en el camino: desde la casa de cambio, mover fondos a Base cuesta poco y es un par de toques. Segundo, bajar costos: operar directamente en Ethereum, en los momentos de mucha demanda, costaba varios dólares por operación. Tercero, tener un lugar para sus propias aplicaciones, como pagos y billeteras, sin depender de una red ajena. A cambio, asumió una responsabilidad: si la red falla, el nombre que aparece es el suyo."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona",
+      "sub": "Un envío, paso a paso",
+      "icono": "intercambio",
+      "vo": "Capítulo tres. Sigamos un envío desde tu billetera hasta Ethereum.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "La vida de un envío",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Firmás",
+              "detalle": "Desde tu billetera",
+              "cue": "firmás un envío"
+            },
+            {
+              "icono": "servidor",
+              "label": "Secuenciador",
+              "detalle": "Lo ordena en segundos",
+              "cue": "secuenciador"
+            },
+            {
+              "icono": "bloques",
+              "label": "Lote",
+              "detalle": "Muchos envíos juntos",
+              "cue": "un lote"
+            },
+            {
+              "icono": "diario",
+              "label": "Ethereum",
+              "detalle": "Guarda los datos",
+              "cue": "Ethereum guarda"
+            }
+          ],
+          "token": {
+            "ticker": "ETH",
+            "until": "end"
+          },
+          "nota": {
+            "text": "Confirmado en segundos, final cuando Ethereum lo respalda.",
+            "cue": "final"
+          },
+          "vo": "Supongamos que firmás un envío desde tu billetera. No va directo a Ethereum: primero llega al secuenciador, un servidor que ordena las operaciones y te responde en un par de segundos. Después, el secuenciador junta miles de operaciones en un lote, las comprime y las publica en Ethereum. Ethereum guarda los datos, y desde ese momento cualquiera puede revisar las cuentas. Por eso hay dos momentos distintos: tu envío aparece confirmado casi enseguida, pero queda final cuando Ethereum lo respalda."
+        },
+        {
+          "kind": "analogia",
+          "head": "El juez y el alumno",
+          "a": {
+            "icono": "persona",
+            "label": "Base hace las cuentas",
+            "cue": "Base hace las cuentas"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "balanza",
+            "label": "Ethereum hace de juez",
+            "cue": "Ethereum hace de juez"
+          },
+          "nota": {
+            "text": "Si alguien encuentra un error, lo puede demostrar.",
+            "cue": "demostrar"
+          },
+          "vo": "Una forma de pensarlo: Base hace las cuentas y Ethereum hace de juez. Base entrega la hoja con todas las operaciones y el resultado. Ethereum no rehace cada cuenta: supone que están bien. Pero deja un plazo en el que cualquiera que encuentre un error lo puede demostrar. Si la prueba es correcta, el resultado falso se descarta. Por eso se llama rollup optimista: optimista porque confía, y rollup porque enrolla muchas operaciones en un solo paquete."
+        },
+        {
+          "kind": "glosario",
+          "head": "Cuatro palabras",
+          "terminos": [
+            {
+              "termino": "Capa 2",
+              "definicion": "Red que procesa afuera de Ethereum y le entrega los resultados",
+              "cue": "capa 2"
+            },
+            {
+              "termino": "Secuenciador",
+              "definicion": "Quien recibe y ordena las operaciones",
+              "cue": "secuenciador es"
+            },
+            {
+              "termino": "Lote",
+              "definicion": "Muchas operaciones comprimidas en un solo envío a Ethereum",
+              "cue": "lote es"
+            },
+            {
+              "termino": "Impugnar",
+              "definicion": "Demostrar ante Ethereum que un resultado está mal",
+              "cue": "Impugnar es"
+            }
+          ],
+          "vo": "Antes de seguir, cuatro palabras. Una capa 2 es una red que procesa operaciones afuera de Ethereum y le entrega los resultados, para que sea más barato. El secuenciador es quien recibe y ordena las operaciones, como la persona que da los números en una fila. Un lote es un paquete con muchas operaciones comprimidas, que se envía a Ethereum de una sola vez. Impugnar es demostrar ante Ethereum que un resultado está mal. Con esas cuatro palabras se entiende casi todo lo que sigue."
+        }
+      ]
+    },
+    {
+      "titulo": "Una red sin moneda propia",
+      "sub": "Se paga en ether",
+      "icono": "moneda",
+      "vo": "Capítulo cuatro. Casi todas las redes tienen su moneda. Base, por ahora, no.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Con moneda y sin moneda",
+          "cols": [
+            {
+              "titulo": "Otras redes",
+              "icono": "moneda",
+              "items": [
+                {
+                  "text": "Moneda propia para comisiones",
+                  "cue": "moneda propia"
+                },
+                {
+                  "text": "Los poseedores votan",
+                  "cue": "poseedores votan"
+                }
+              ]
+            },
+            {
+              "titulo": "Base",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Comisiones en ETH",
+                  "cue": "en ether"
+                },
+                {
+                  "text": "Decide la empresa",
+                  "cue": "decide la empresa"
+                }
+              ]
+            }
+          ],
+          "vo": "En la mayoría de las redes, las comisiones se pagan con una moneda propia, y muchas veces sus poseedores votan cambios. En Base no: las comisiones se pagan en ether, la moneda de Ethereum. No hay un token que dé votos. Los cambios importantes los decide la empresa que la construye, con un consejo de seguridad que puede actuar en emergencias. Eso hace todo más simple para el usuario: con ether alcanza. Pero también deja claro quién manda."
+        },
+        {
+          "kind": "flujo",
+          "head": "Quién cobra",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Pagás la comisión",
+              "cue": "Pagás una comisión"
+            },
+            {
+              "icono": "edificio",
+              "label": "La cobra el secuenciador",
+              "cue": "la cobra el secuenciador"
+            },
+            {
+              "icono": "diario",
+              "label": "Paga a Ethereum",
+              "cue": "le paga a Ethereum"
+            },
+            {
+              "icono": "moneda",
+              "label": "La diferencia",
+              "cue": "La diferencia"
+            }
+          ],
+          "vo": "¿Quién cobra? Pagás una comisión en ether y la cobra el secuenciador, que opera Coinbase. Con esa plata, el secuenciador le paga a Ethereum por publicar los datos de cada lote. La diferencia es ingreso de la empresa. Hasta 2026, una parte de ese ingreso iba al colectivo que mantiene el código de Optimism. Es un negocio: la red existe porque le conviene a la empresa, y eso no es malo, pero conviene saberlo."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "¿Base va a tener un token?",
+          "items": [
+            {
+              "text": "Se exploró desde 2025",
+              "cue": "exploraba"
+            },
+            {
+              "text": "Sin fecha ni reparto anunciado",
+              "cue": "sin fecha"
+            },
+            {
+              "text": "Cuidado con los falsos repartos",
+              "cue": "falsos repartos"
+            }
+          ],
+          "consejo": {
+            "text": "Solo la fuente oficial anuncia un token.",
+            "cue": "fuente oficial"
+          },
+          "vo": "En septiembre de 2025, Base dijo que exploraba la idea de tener un token propio. A fines de 2026 seguía sin fecha, sin reparto y sin reglas anunciadas. Esa incertidumbre atrae a estafadores: aparecen falsos repartos que piden conectar la billetera o firmar algo. Si alguna vez existe un token, lo va a anunciar la fuente oficial. Todo lo demás, desconfiá."
+        }
+      ]
+    },
+    {
+      "titulo": "De la Superchain a un código propio",
+      "sub": "Compartir código y después irse",
+      "icono": "cadena",
+      "vo": "Capítulo cinco. Base no empezó de cero: usó un código que también usan otras redes.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Una franquicia de redes",
+          "a": {
+            "icono": "libro",
+            "label": "El OP Stack",
+            "detalle": "Código abierto de Optimism",
+            "cue": "OP Stack"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "red",
+            "label": "La Superchain",
+            "detalle": "Redes que lo comparten",
+            "cue": "Superchain"
+          },
+          "nota": {
+            "text": "Base pagaba una parte de sus ingresos para sostener ese código.",
+            "cue": "parte de sus ingresos"
+          },
+          "vo": "Optimism, otra capa 2, publicó su código como OP Stack, una especie de molde abierto para armar redes. Base lo usó, y se sumó a la Superchain: un grupo de redes que comparten ese código y se comprometen a mejorarlo juntas. Funcionaba como una franquicia. Base pagaba una parte de sus ingresos al colectivo de Optimism para sostener ese código. Por años fue la red más grande del grupo, y la que más aportaba."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Lo que cambió en 2026",
+          "cols": [
+            {
+              "titulo": "Antes",
+              "icono": "cadena",
+              "items": [
+                {
+                  "text": "Código compartido",
+                  "cue": "código compartido"
+                },
+                {
+                  "text": "Mejoras al ritmo del grupo",
+                  "cue": "ritmo del grupo"
+                },
+                {
+                  "text": "Ingresos repartidos",
+                  "cue": "repartía ingresos"
+                }
+              ]
+            },
+            {
+              "titulo": "Desde 2026",
+              "icono": "codigo",
+              "items": [
+                {
+                  "text": "Código propio",
+                  "cue": "código propio"
+                },
+                {
+                  "text": "Más actualizaciones",
+                  "cue": "seis actualizaciones"
+                },
+                {
+                  "text": "Sin reparto",
+                  "cue": "ya no reparte"
+                }
+              ]
+            }
+          ],
+          "vo": "En febrero de 2026, Base anunció que dejaba ese molde. Antes usaba código compartido y avanzaba al ritmo del grupo, y repartía ingresos con Optimism. Desde 2026 tiene un código propio, unificado en un solo lugar, y planea pasar de tres a seis actualizaciones por año. Ya no reparte ingresos con Optimism, y tomó su lugar en el consejo de seguridad. Sigue siendo compatible con las mismas aplicaciones: para el usuario, casi nada cambió el primer día."
+        },
+        {
+          "kind": "tabla",
+          "head": "Quiénes usaban el molde",
+          "cols": [
+            "Red",
+            "Quién está detrás",
+            "Situación"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "OP Mainnet",
+                "Optimism",
+                "La red original del molde"
+              ],
+              "cue": "La red original"
+            },
+            {
+              "celdas": [
+                "Base",
+                "Coinbase",
+                "Se fue en 2026"
+              ],
+              "cue": "Base, que se fue"
+            },
+            {
+              "celdas": [
+                "World Chain",
+                "El proyecto World",
+                "Sigue en el grupo"
+              ],
+              "cue": "World Chain"
+            },
+            {
+              "celdas": [
+                "Unichain",
+                "Uniswap",
+                "Sigue en el grupo"
+              ],
+              "cue": "Unichain"
+            }
+          ],
+          "vo": "¿Quiénes usaban ese molde? La red original es OP Mainnet, la del propio Optimism. Después venía Base, que se fue en 2026. También World Chain, la red del proyecto que verifica personas con un escaneo del ojo, y Unichain, la red de Uniswap, el intercambio descentralizado más conocido. Hubo otras, más chicas. A varias de estas redes las vamos a ver en sus propios videos. La salida de Base no apagó el grupo, pero le sacó a su miembro más grande y la mayor parte de los ingresos compartidos."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Secuenciador, pruebas y retiros",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo seis, modo técnico. Qué protege a tus fondos y qué no.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Tres piezas",
+          "capas": [
+            {
+              "titulo": "Secuenciador",
+              "detalle": "Ordena las operaciones; hoy, uno solo",
+              "icono": "servidor",
+              "cue": "El secuenciador"
+            },
+            {
+              "titulo": "Pruebas de fallas",
+              "detalle": "Cualquiera puede impugnar un resultado falso",
+              "icono": "balanza",
+              "cue": "pruebas de fallas"
+            },
+            {
+              "titulo": "Consejo de seguridad",
+              "detalle": "Puede actuar en una emergencia",
+              "icono": "escudo",
+              "cue": "consejo de seguridad"
+            }
+          ],
+          "vo": "Por dentro hay tres piezas. El secuenciador ordena las operaciones, y hoy hay uno solo, operado por la empresa. Las pruebas de fallas permiten que cualquiera impugne un resultado falso ante Ethereum, sin pedir permiso. Y el consejo de seguridad, un grupo de firmantes, puede actuar en una emergencia, por ejemplo si aparece un error grave en el código. Con esas piezas, la escala pública que mide las capas 2 pone a Base en la etapa uno: ya no depende solo de la empresa, pero todavía tiene rueditas."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Qué puede y qué no puede hacer",
+          "items": [
+            {
+              "text": "Puede demorar u ordenar",
+              "cue": "demorar"
+            },
+            {
+              "text": "Puede frenar la red un rato",
+              "cue": "frenar la red"
+            },
+            {
+              "text": "No puede firmar por vos",
+              "cue": "firmar por vos"
+            }
+          ],
+          "consejo": {
+            "text": "Siempre existe la salida directa por Ethereum.",
+            "cue": "salida directa"
+          },
+          "vo": "Un secuenciador único puede demorar tus operaciones o elegir el orden. También puede frenar la red un rato si falla, y ya pasó en varias capas 2. Lo que no puede es firmar por vos ni mover tus fondos sin tu clave. Si el secuenciador te ignora, existe una salida directa por Ethereum: más lenta y más cara, pero no depende de la empresa. Un retiro normal hacia Ethereum, en cambio, tarda días, porque hay que esperar el plazo de impugnación."
+        },
+        {
+          "kind": "flujo",
+          "head": "Un retiro a Ethereum",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Pedís el retiro",
+              "cue": "Pedís el retiro"
+            },
+            {
+              "icono": "diario",
+              "label": "Se publica",
+              "detalle": "Con una prueba del saldo",
+              "cue": "se publica"
+            },
+            {
+              "icono": "reloj",
+              "label": "Esperás el plazo",
+              "detalle": "Días, no minutos",
+              "cue": "esperar el plazo"
+            },
+            {
+              "icono": "check",
+              "label": "Cobrás en Ethereum",
+              "cue": "cobrás en Ethereum"
+            }
+          ],
+          "nota": {
+            "text": "Los puentes rápidos de terceros adelantan el pago, a cambio de una comisión y de otro riesgo.",
+            "cue": "puentes rápidos"
+          },
+          "vo": "Así es un retiro directo. Pedís el retiro en Base. Ese pedido se publica en Ethereum, junto con una afirmación sobre el estado de la red. Después hay que esperar el plazo, que se mide en días, no en minutos: es el tiempo que tiene cualquiera para impugnar si algo está mal. Cuando termina, cobrás en Ethereum. Por eso existen los puentes rápidos de terceros: te adelantan el pago en minutos, a cambio de una comisión, y te suman el riesgo de confiar en ese puente."
+        }
+      ]
+    },
+    {
+      "titulo": "Qué se usa en Base",
+      "sub": "Pagos, billeteras y memecoins",
+      "icono": "celular",
+      "vo": "Capítulo siete. Qué hace la gente en esta red.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres usos",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Pagos con dólares digitales",
+              "detalle": "USDC, con comisiones de centavos",
+              "cue": "dólares digitales"
+            },
+            {
+              "text": "Billeteras con llave de acceso",
+              "detalle": "Entrar con la huella, sin anotar frase",
+              "cue": "llave de acceso"
+            },
+            {
+              "text": "Aplicaciones sociales y juegos",
+              "detalle": "Mucho movimiento, mucho experimento",
+              "cue": "aplicaciones sociales"
+            }
+          ],
+          "vo": "El primer uso son los pagos con dólares digitales, sobre todo USDC, porque mandar unos dólares cuesta centavos. El segundo son las billeteras con llave de acceso: entrás con la huella o la cara del celular, sin anotar una frase de recuperación. Ojo, eso no la hace mágica: la llave vive en tu dispositivo o en tu cuenta, y si perdés las dos, perdés el acceso. El tercero son aplicaciones sociales y juegos, con mucho movimiento y mucho experimento."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Memecoins en minutos",
+          "items": [
+            {
+              "text": "Cualquiera crea un token",
+              "cue": "cualquiera crea"
+            },
+            {
+              "text": "Nadie lo revisa",
+              "cue": "nadie lo revisa"
+            },
+            {
+              "text": "Muchos son trampas",
+              "cue": "trampas"
+            }
+          ],
+          "consejo": {
+            "text": "Que esté en Base no lo hace confiable.",
+            "cue": "no lo hace confiable"
+          },
+          "vo": "En Base, como en cualquier red barata, cualquiera crea un token en minutos. Nadie lo revisa antes: ni Coinbase ni la red. Muchos de esos tokens son trampas, con contratos que no te dejan vender o creadores que se llevan la liquidez. Que esté en Base no lo hace confiable, aunque la red sea de una empresa conocida."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Base contra Ethereum directo",
+          "cols": [
+            {
+              "titulo": "Ethereum directo",
+              "icono": "mundo",
+              "items": [
+                {
+                  "text": "Más caro",
+                  "cue": "es más cara"
+                },
+                {
+                  "text": "Más neutral",
+                  "cue": "más neutral"
+                }
+              ]
+            },
+            {
+              "titulo": "Base",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Centavos por operación",
+                  "cue": "centavos por operación"
+                },
+                {
+                  "text": "Una empresa en el medio",
+                  "cue": "empresa en el medio"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparemos con usar Ethereum directamente. En Ethereum, cada operación es más cara, sobre todo cuando hay mucha demanda, pero la red es más neutral: miles de validadores y nadie que ordene la fila a su gusto. En Base pagás centavos por operación, pero hay una empresa en el medio que ordena todo y que puede demorarte. Las dos usan las mismas direcciones y casi las mismas aplicaciones. Muchas personas usan las dos: Ethereum para guardar y Base para mover."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en Base.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "Paga las comisiones",
+              "cue": "ether"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "El dólar digital principal",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "cbBTC",
+              "color": "#F7931A",
+              "nombre": "cbBTC",
+              "rol": "Bitcoin envuelto, custodiado por Coinbase",
+              "cue": "cbBTC"
+            },
+            {
+              "ticker": "AERO",
+              "color": "#0433FF",
+              "nombre": "AERO",
+              "rol": "El mayor intercambio de la red",
+              "cue": "AERO"
+            }
+          ],
+          "vo": "Primero, el ether, que paga todas las comisiones. Segundo, USDC, el dólar digital más usado en Base, emitido por Circle, una empresa socia de Coinbase. Tercero, cbBTC: un bitcoin envuelto, es decir, una ficha que representa un bitcoin guardado por Coinbase. Sirve para usar bitcoin en Base, pero depende de que la empresa tenga el bitcoin de verdad. Y cuarto, AERO, la moneda de Aerodrome, el intercambio más grande de la red. No es la moneda de Base: es la de una aplicación."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Comisiones de centavos",
+                  "cue": "centavos"
+                },
+                {
+                  "text": "Entrada fácil desde Coinbase",
+                  "cue": "entrada fácil"
+                },
+                {
+                  "text": "Seguridad apoyada en Ethereum",
+                  "cue": "apoyada en Ethereum"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Un solo secuenciador",
+                  "cue": "un solo secuenciador"
+                },
+                {
+                  "text": "Decide una empresa",
+                  "cue": "una empresa que decide"
+                },
+                {
+                  "text": "Retiros lentos a Ethereum",
+                  "cue": "retiros lentos"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: comisiones de centavos, una entrada fácil para millones de clientes de la casa de cambio y una seguridad apoyada en Ethereum. En contra: un solo secuenciador, una empresa que decide los cambios y que además está regulada, con todo lo que eso implica, y retiros lentos hacia Ethereum si no usás un puente de terceros. No es una red neutral como Ethereum: es una red pública, pero con dueño visible."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Pagos chicos en dólares digitales",
+                  "cue": "pagos chicos"
+                },
+                {
+                  "text": "Primeros pasos fuera de la casa de cambio",
+                  "cue": "primeros pasos"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si buscás neutralidad total",
+                  "cue": "neutralidad"
+                },
+                {
+                  "text": "Para tokens sin revisar",
+                  "cue": "nadie revisó"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para pagos chicos en dólares digitales y para dar los primeros pasos fuera de la casa de cambio, con tu propia billetera, sin pagar comisiones altas. Pensalo dos veces si lo que buscás es neutralidad total, porque una empresa puede cambiar las reglas, o si te tienta un token que nadie revisó. Como siempre, elegir red es elegir en quién confiás."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que la red no te cubre",
+          "items": [
+            {
+              "text": "Un token trampa",
+              "cue": "token trampa"
+            },
+            {
+              "text": "Un sitio falso",
+              "cue": "sitio falso"
+            },
+            {
+              "text": "Una firma que no leíste",
+              "cue": "firma que no leíste"
+            }
+          ],
+          "consejo": {
+            "text": "La red te protege de errores de cuentas, no de tus clics.",
+            "cue": "no de tus clics"
+          },
+          "vo": "Una última aclaración. La seguridad de Base, apoyada en Ethereum, protege contra cuentas mal hechas o resultados falsos. No te protege de un token trampa, de un sitio falso que imita a una aplicación conocida ni de una firma que no leíste antes de aprobar. Esos son los robos más comunes en cualquier red. La red te protege de errores de cuentas, no de tus clics. Esa parte depende de vos."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Base es la capa 2 de Coinbase",
+              "cue": "capa 2 de Coinbase"
+            },
+            {
+              "text": "Las comisiones se pagan en ether",
+              "cue": "se pagan en ether"
+            },
+            {
+              "text": "Un secuenciador de la empresa ordena todo",
+              "cue": "ordena todo"
+            },
+            {
+              "text": "En 2026 dejó el código de Optimism",
+              "cue": "dejó el código de Optimism"
+            },
+            {
+              "text": "La red no es la casa de cambio",
+              "cue": "no es la casa de cambio"
+            }
+          ],
+          "proximoCue": "Arbitrum",
+          "vo": "Recapitulando: Base es la capa 2 de Coinbase, construida sobre Ethereum. Las comisiones se pagan en ether y no hay token propio, por ahora. Un secuenciador de la empresa ordena todo, y Ethereum hace de juez. En 2026 dejó el código de Optimism para usar uno propio. Y la red no es la casa de cambio: podés usar una sin la otra. En el próximo video vamos a ver Arbitrum, el rollup que nació en una universidad y hoy guarda más valor que muchas redes enteras. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

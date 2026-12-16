@@ -1,0 +1,806 @@
+{
+  "slug": "world-chain",
+  "titulo": "World Chain: probar que sos humano",
+  "red": "World Chain",
+  "color": "#D9D9D9",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Pi Network: minar desde el celular",
+  "miniatura": {
+    "ticker": "WLD",
+    "titulo": [
+      "World Chain",
+      "**probar que**",
+      "**sos humano**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "World y World Chain explicados: el orbe, el iris y la prueba de humanidad | Cripto desde cero",
+    "descripcion": "World Chain — En un internet lleno de bots e inteligencia artificial, ¿cómo probás que sos una persona? World propone escanear tu iris con un aparato llamado orbe y darte una identidad digital. Tiene su propia red, World Chain, y su moneda, WLD. También tiene a muchos reguladores en contra.\n\nCuadragésima octava entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es una prueba de humanidad, cómo funciona el orbe, qué se guarda y qué no, por qué varios países lo frenaron, cómo funciona World Chain sobre Ethereum y qué riesgos tiene vender o prestar tu identidad.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Prueba de humanidad: forma de demostrar que sos una persona única, sin decir quién.\n• Orbe: aparato que escanea el iris para World.\n• World ID: la identidad digital que da World.\n• Capa 2: red que funciona encima de Ethereum.\n\nOJO CON\nTu iris no se cambia como una contraseña. Nunca vendas ni prestes tu cuenta verificada, y desconfiá de quien te pague por escanearte en su nombre. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#World #Worldcoin #WLD #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "world chain",
+      "worldcoin",
+      "wld",
+      "orbe",
+      "world id",
+      "prueba de humanidad",
+      "iris",
+      "sam altman",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 48",
+        "titulo": [
+          "World Chain",
+          "**probar que**",
+          "**sos humano**"
+        ],
+        "sub": "¿Humano o bot?",
+        "ticker": "WLD",
+        "vo": "Internet se está llenando de bots y de inteligencia artificial que escribe, habla y crea cuentas como una persona. Pronto va a ser difícil saber si del otro lado hay alguien. World propone una solución polémica: escanear tu iris con un aparato llamado orbe, y darte una identidad digital que prueba que sos una persona única, sin decir quién sos. Tiene su propia red, World Chain, y su moneda, WLD. Y tiene a varios países en contra. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué es probar que sos humano?",
+              "cue": "probar"
+            },
+            {
+              "text": "¿Qué pasa con tu iris?",
+              "cue": "tu iris"
+            },
+            {
+              "text": "¿Para qué sirve la red?",
+              "cue": "la red"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué significa probar que sos humano, y por qué de repente importa. Segunda: qué pasa con tu iris cuando te escaneás, y por qué preocupa a tantos reguladores. Tercera: para qué sirve la red, World Chain, y qué tiene de distinto."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale",
+      "sub": "Sam Altman y el orbe",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia de World.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia",
+          "eventos": [
+            {
+              "fecha": "2019",
+              "titulo": "Tools for Humanity",
+              "detalle": "Sam Altman y Alex Blania",
+              "cue": "En 2019"
+            },
+            {
+              "fecha": "jul 2023",
+              "titulo": "Lanzamiento y WLD",
+              "detalle": "Filas para escanearse",
+              "cue": "En julio de 2023"
+            },
+            {
+              "fecha": "oct 2024",
+              "titulo": "World y World Chain",
+              "detalle": "Nuevo nombre y red propia",
+              "cue": "En octubre de 2024"
+            },
+            {
+              "fecha": "2025",
+              "titulo": "Llega a Estados Unidos",
+              "detalle": "Y más frenos en otros países",
+              "cue": "En 2025"
+            }
+          ],
+          "vo": "En 2019, Sam Altman, el mismo de OpenAI, la empresa de ChatGPT, y Alex Blania fundaron Tools for Humanity, la empresa detrás del proyecto. En julio de 2023 lanzó su moneda, WLD, con filas de gente para escanearse a cambio de monedas en varios países, incluida Argentina. En octubre de 2024 pasó a llamarse World, y lanzó World Chain. En 2025 llegó a Estados Unidos, mientras otros países lo frenaban."
+        },
+        {
+          "kind": "ideas",
+          "head": "La idea detrás",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "La IA va a imitar personas",
+              "detalle": "Cada vez mejor",
+              "cue": "imitar personas"
+            },
+            {
+              "text": "Hace falta distinguir humanos",
+              "detalle": "Sin decir quiénes son",
+              "cue": "distinguir humanos"
+            },
+            {
+              "text": "Y quizás repartir algo",
+              "detalle": "Un ingreso para todos",
+              "cue": "repartir"
+            }
+          ],
+          "vo": "La idea detrás. La inteligencia artificial va a imitar personas cada vez mejor. Hace falta distinguir humanos de máquinas, sin decir quiénes son, para votar, repartir algo o frenar cuentas falsas. Y, según sus creadores, quizás repartir algo a cada persona en el futuro, como un ingreso para todos. Es una visión con muchos críticos."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Otras formas de probar que sos humano",
+          "cols": [
+            {
+              "titulo": "Sin biometría",
+              "icono": "grupo",
+              "items": [
+                {
+                  "text": "Que otros te avalen",
+                  "cue": "te avalen"
+                },
+                {
+                  "text": "Documentos oficiales",
+                  "cue": "documentos oficiales"
+                }
+              ]
+            },
+            {
+              "titulo": "Con biometría",
+              "icono": "lupa",
+              "items": [
+                {
+                  "text": "Huella o cara",
+                  "cue": "huella o cara"
+                },
+                {
+                  "text": "El iris, como World",
+                  "cue": "como World"
+                }
+              ]
+            }
+          ],
+          "vo": "Otras formas de probar que sos humano. Sin biometría: que otras personas ya verificadas te avalen, o usar documentos oficiales, como el pasaporte, que no todos tienen y que dicen mucho de vos. Con biometría: la huella o cara, que el celular ya usa, pero que son más fáciles de falsificar. Y el iris, como World, que según la empresa distingue mejor a millones de personas."
+        }
+      ]
+    },
+    {
+      "titulo": "El orbe",
+      "sub": "Qué pasa con tu iris",
+      "icono": "lupa",
+      "vo": "Capítulo tres. Cómo funciona el orbe.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Escanearse",
+          "nodos": [
+            {
+              "icono": "lupa",
+              "label": "El orbe fotografía tu iris",
+              "detalle": "Y tu cara",
+              "cue": "fotografía tu iris"
+            },
+            {
+              "icono": "llave",
+              "label": "Calcula un código",
+              "detalle": "El código de iris",
+              "cue": "calcula un código"
+            },
+            {
+              "icono": "check",
+              "label": "Compara con los demás",
+              "detalle": "Que no estés repetido",
+              "cue": "no estés repetido"
+            },
+            {
+              "icono": "celular",
+              "label": "Te da un World ID",
+              "detalle": "En tu celular",
+              "cue": "World ID"
+            }
+          ],
+          "vo": "Así funciona. El orbe fotografía tu iris y tu cara. Con eso calcula un código, el código de iris, un número que resume tu ojo. Lo compara con todos los demás, para comprobar que no estés repetido: una persona, una cuenta. Y te da un World ID en tu celular, que prueba que sos un humano único, sin decir tu nombre."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Lo que dice la empresa y lo que preocupa",
+          "cols": [
+            {
+              "titulo": "La empresa dice",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Las fotos se borran",
+                  "cue": "se borran"
+                },
+                {
+                  "text": "El código se reparte cifrado",
+                  "cue": "cifrado"
+                }
+              ]
+            },
+            {
+              "titulo": "Lo que preocupa",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "El iris no se cambia",
+                  "cue": "no se cambia"
+                },
+                {
+                  "text": "Hay que confiar en la empresa",
+                  "cue": "confiar"
+                }
+              ]
+            }
+          ],
+          "vo": "La empresa dice que las fotos se borran después de calcular el código, y que desde 2024 el código se reparte cifrado entre varias organizaciones, para que ninguna lo tenga entero. Lo que preocupa: el iris no se cambia como una contraseña; si algo se filtra, es para siempre. Y hay que confiar en la empresa y en su aparato para creer todo lo anterior."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Biometría",
+              "definicion": "Datos de tu cuerpo, como huellas o iris",
+              "cue": "Biometría"
+            },
+            {
+              "termino": "Prueba de humanidad",
+              "definicion": "Demostrar que sos una persona única",
+              "cue": "Prueba de humanidad"
+            }
+          ],
+          "vo": "Dos palabras. Biometría: datos de tu cuerpo, como la huella, la cara o el iris, que sirven para identificarte. Prueba de humanidad: demostrar que sos una persona única, sin decir quién. World usa la primera para dar la segunda, y en esa mezcla está toda la polémica."
+        }
+      ]
+    },
+    {
+      "titulo": "Los reguladores",
+      "sub": "Países que lo frenaron",
+      "icono": "balanza",
+      "vo": "Capítulo cuatro. Qué dijeron los gobiernos.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Frenos en el mundo",
+          "eventos": [
+            {
+              "fecha": "2023",
+              "titulo": "Kenia",
+              "detalle": "Suspende el escaneo",
+              "cue": "Kenia"
+            },
+            {
+              "fecha": "2024",
+              "titulo": "España, Portugal, Hong Kong",
+              "detalle": "Ordenan frenar",
+              "cue": "España"
+            },
+            {
+              "fecha": "2024",
+              "titulo": "Alemania",
+              "detalle": "Ordena borrar datos",
+              "cue": "Alemania"
+            },
+            {
+              "fecha": "2025",
+              "titulo": "Brasil e Indonesia",
+              "detalle": "Más restricciones",
+              "cue": "Brasil"
+            }
+          ],
+          "vo": "En 2023, Kenia suspendió el escaneo, y después un tribunal ordenó borrar los datos. En 2024, España, Portugal y Hong Kong ordenaron frenar, por temas de protección de datos. A fines de 2024, Alemania ordenó borrar datos que no cumplían sus reglas. Y en 2025, Brasil prohibió pagar a la gente por escanearse, e Indonesia suspendió el servicio. La lista sigue cambiando."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué les preocupa",
+          "icono": "alerta",
+          "items": [
+            {
+              "text": "Consentimiento real",
+              "detalle": "Si la gente entiende qué entrega",
+              "cue": "consentimiento"
+            },
+            {
+              "text": "Pagar por datos del cuerpo",
+              "detalle": "Sobre todo en países pobres",
+              "cue": "pagar"
+            },
+            {
+              "text": "Menores de edad",
+              "detalle": "Que se escanearon igual",
+              "cue": "menores"
+            }
+          ],
+          "vo": "¿Qué les preocupa? El consentimiento real: si la gente entiende qué entrega, cuando hace la fila por unas monedas. Pagar por datos del cuerpo, sobre todo en países con mucha necesidad, donde el pago pesa más que la duda. Y los menores de edad, que en algunos lugares se escanearon igual. La empresa respondió con cambios, pero el debate sigue."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Antes de escanearte",
+          "items": [
+            {
+              "text": "Leé qué aceptás",
+              "cue": "leé qué aceptás"
+            },
+            {
+              "text": "Preguntá si se puede borrar",
+              "cue": "borrar"
+            },
+            {
+              "text": "El pago no es lo importante",
+              "cue": "el pago"
+            }
+          ],
+          "consejo": {
+            "text": "Tu iris es tuyo para siempre: decidí con calma y no por unas monedas.",
+            "cue": "con calma"
+          },
+          "vo": "Antes de escanearte: leé qué aceptás, aunque sea largo. Preguntá si tus datos se pueden borrar y cómo. Y pensá que el pago no es lo importante. Tu iris es tuyo para siempre: decidí con calma y no por unas monedas."
+        }
+      ]
+    },
+    {
+      "titulo": "World Chain",
+      "sub": "Una capa 2 para humanos",
+      "icono": "red",
+      "vo": "Capítulo cinco. La red de World.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cómo está armada",
+          "capas": [
+            {
+              "titulo": "Ethereum",
+              "detalle": "La base",
+              "icono": "red",
+              "cue": "Ethereum"
+            },
+            {
+              "titulo": "OP Stack",
+              "detalle": "El mismo código de Optimism y Base",
+              "icono": "codigo",
+              "cue": "OP Stack"
+            },
+            {
+              "titulo": "World Chain",
+              "detalle": "Con prioridad para humanos",
+              "icono": "persona",
+              "cue": "prioridad"
+            },
+            {
+              "titulo": "World App",
+              "detalle": "La billetera",
+              "icono": "celular",
+              "cue": "World App"
+            }
+          ],
+          "vo": "World Chain es una capa 2 de Ethereum, como las que vimos en la serie. Usa el OP Stack, el mismo código de Optimism y Base, y forma parte de su Superchain. Su particularidad: da prioridad a los humanos verificados, que pasan primero cuando hay mucha demanda y tienen algunas operaciones gratis. Y se usa a través de World App, la billetera del proyecto."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Humanos y bots",
+          "cols": [
+            {
+              "titulo": "Redes comunes",
+              "icono": "computadora",
+              "items": [
+                {
+                  "text": "Gana quien paga más",
+                  "cue": "quien paga más"
+                },
+                {
+                  "text": "Los bots compiten igual",
+                  "cue": "compiten igual"
+                }
+              ]
+            },
+            {
+              "titulo": "World Chain",
+              "icono": "persona",
+              "items": [
+                {
+                  "text": "Humanos verificados primero",
+                  "cue": "humanos verificados primero"
+                },
+                {
+                  "text": "Algunas operaciones gratis",
+                  "cue": "gratis"
+                }
+              ]
+            }
+          ],
+          "vo": "La diferencia con otras redes. En redes comunes, cuando hay mucha demanda, gana quien paga más, y los bots compiten igual que las personas, muchas veces con ventaja. En World Chain, los humanos verificados primero, y con algunas operaciones gratis. Es un experimento: darle a la persona un lugar que el bot no puede comprar."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que hereda de las capas 2",
+          "items": [
+            {
+              "text": "Un secuenciador central",
+              "cue": "secuenciador"
+            },
+            {
+              "text": "Retiros con espera",
+              "cue": "retiros"
+            }
+          ],
+          "consejo": {
+            "text": "Una capa 2 no es más segura que su secuenciador y sus contratos: mirá en qué etapa está.",
+            "cue": "en qué etapa"
+          },
+          "vo": "Lo que hereda de las capas 2: un secuenciador central, operado por el proyecto, que ordena las operaciones. Y retiros con espera hacia Ethereum, como en los rollups optimistas. Una capa 2 no es más segura que su secuenciador y sus contratos: mirá en qué etapa está, como vimos con Base y Optimism."
+        },
+        {
+          "kind": "flujo",
+          "head": "Un pago en World App",
+          "nodos": [
+            {
+              "icono": "celular",
+              "label": "Abrís World App",
+              "detalle": "Tu billetera",
+              "cue": "abrís World App"
+            },
+            {
+              "icono": "persona",
+              "label": "Elegís un contacto",
+              "detalle": "Por su nombre de usuario",
+              "cue": "nombre de usuario"
+            },
+            {
+              "icono": "moneda",
+              "label": "Mandás dólares digitales",
+              "detalle": "Por World Chain",
+              "cue": "mandás dólares digitales"
+            },
+            {
+              "icono": "check",
+              "label": "Llega en segundos",
+              "detalle": "Con comisión baja o nula",
+              "cue": "en segundos"
+            }
+          ],
+          "vo": "Así es un pago en la práctica. Abrís World App, que funciona como billetera. Elegís un contacto por su nombre de usuario, sin copiar direcciones largas. Mandás dólares digitales, que viajan por World Chain. Y llega en segundos, con comisión baja o nula si estás verificado. Por debajo hay una capa 2 de Ethereum, pero el usuario casi no la ve."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Probar sin revelar",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo seis, modo técnico. Cómo se usa el World ID sin mostrar quién sos.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Usar tu World ID",
+          "nodos": [
+            {
+              "icono": "celular",
+              "label": "Una app te pide probar",
+              "detalle": "Que sos humano",
+              "cue": "te pide probar"
+            },
+            {
+              "icono": "candado",
+              "label": "Tu celular genera una prueba",
+              "detalle": "De conocimiento cero",
+              "cue": "conocimiento cero"
+            },
+            {
+              "icono": "check",
+              "label": "La app la verifica",
+              "detalle": "Sin saber quién sos",
+              "cue": "sin saber quién sos"
+            },
+            {
+              "icono": "etiqueta",
+              "label": "Un código distinto por app",
+              "detalle": "Para que no te sigan",
+              "cue": "distinto por app"
+            }
+          ],
+          "vo": "Cuando una aplicación te pide probar que sos humano, tu celular genera una prueba de conocimiento cero, como las que vimos con Zcash. La aplicación la verifica sin saber quién sos ni qué iris tenés. Y te da un código distinto por app, para que las aplicaciones no puedan cruzar datos y seguirte. Solo saben que sos una persona y que no votaste dos veces."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Nulificador",
+              "definicion": "Código que impide usar la prueba dos veces",
+              "cue": "Nulificador"
+            },
+            {
+              "termino": "Cómputo multipartito",
+              "definicion": "Calcular entre varios sin que nadie vea todo",
+              "cue": "Cómputo multipartito"
+            }
+          ],
+          "vo": "Dos palabras técnicas. Nulificador: un código que impide usar la misma prueba dos veces en la misma aplicación, para que una persona no vote dos veces. Cómputo multipartito: calcular entre varias organizaciones sin que ninguna vea todos los datos; así dice World que compara los códigos de iris desde 2024."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que la matemática no resuelve",
+          "items": [
+            {
+              "text": "Cuentas vendidas",
+              "cue": "vendidas"
+            },
+            {
+              "text": "Personas que escanean por otros",
+              "cue": "por otros"
+            },
+            {
+              "text": "El orbe hay que creerle",
+              "cue": "creerle"
+            }
+          ],
+          "consejo": {
+            "text": "La prueba dice que la cuenta la abrió un humano, no que la use ese humano.",
+            "cue": "no que la use"
+          },
+          "vo": "Lo que la matemática no resuelve. Hubo reportes de cuentas vendidas: personas que se escanean y venden su cuenta verificada a otros. Personas que escanean por otros, a cambio de dinero. Y al orbe hay que creerle: es un aparato de la empresa. La prueba dice que la cuenta la abrió un humano, no que la use ese humano."
+        }
+      ]
+    },
+    {
+      "titulo": "WLD",
+      "sub": "La moneda",
+      "icono": "moneda",
+      "vo": "Capítulo siete. La moneda del proyecto.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "WLD",
+          "datos": [
+            {
+              "valor": "10.000 M",
+              "etiqueta": "tope inicial",
+              "cue": "10.000 millones"
+            },
+            {
+              "valor": "75 %",
+              "etiqueta": "para la comunidad, según el plan",
+              "cue": "75 %"
+            },
+            {
+              "valor": "años",
+              "etiqueta": "de desbloqueos para equipo e inversores",
+              "cue": "desbloqueos"
+            }
+          ],
+          "vo": "WLD tiene un tope inicial de 10.000 millones de monedas. Según el plan, el 75 % es para la comunidad, sobre todo para repartir a personas verificadas. El resto, para el equipo e inversores, con desbloqueos durante varios años. Al principio, se regalaban WLD a quien se escaneaba; con el tiempo, esos repartos se fueron reduciendo."
+        },
+        {
+          "kind": "ideas",
+          "head": "Para qué sirve WLD",
+          "icono": "moneda",
+          "items": [
+            {
+              "text": "Repartos a humanos",
+              "detalle": "La idea original",
+              "cue": "repartos"
+            },
+            {
+              "text": "Votos futuros",
+              "detalle": "En la gobernanza",
+              "cue": "votos"
+            },
+            {
+              "text": "Pagos en World App",
+              "detalle": "Junto a dólares digitales",
+              "cue": "pagos"
+            }
+          ],
+          "vo": "Para qué sirve. Repartos a humanos verificados, que es la idea original. Votos en una gobernanza que todavía está en construcción. Y pagos dentro de World App, junto a dólares digitales. Las comisiones de World Chain, en cambio, se pagan en ether, como en otras capas 2 del OP Stack."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula en esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que vas a ver en World Chain.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "WLD",
+              "color": "#D9D9D9",
+              "nombre": "WLD",
+              "rol": "Repartos, votos y pagos",
+              "cue": "WLD"
+            },
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "Comisiones de la red",
+              "cue": "ether"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Pagos en World App",
+              "cue": "USDC"
+            }
+          ],
+          "vo": "WLD, la moneda del proyecto, para repartos, votos y pagos. Ether, que paga las comisiones de la red, como en toda capa 2 del OP Stack. Y USDC, el dólar digital, muy usado para pagos dentro de World App."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Estafas con el nombre World",
+          "items": [
+            {
+              "text": "Orbes falsos",
+              "cue": "orbes falsos"
+            },
+            {
+              "text": "Te piden tu cuenta",
+              "cue": "tu cuenta"
+            },
+            {
+              "text": "Repartos falsos de WLD",
+              "cue": "repartos falsos"
+            }
+          ],
+          "consejo": {
+            "text": "Escaneate solo en lugares oficiales, y nunca entregues el acceso a tu World App.",
+            "cue": "lugares oficiales"
+          },
+          "vo": "Estafas con el nombre World. Hubo reportes de orbes falsos o de gente que se hace pasar por operadores. Te piden tu cuenta a cambio de dinero, para revenderla. Y abundan los repartos falsos de WLD. Escaneate solo en lugares oficiales, y nunca entregues el acceso a tu World App."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Superchain",
+              "definicion": "Redes hechas con el OP Stack que comparten reglas",
+              "cue": "Superchain"
+            },
+            {
+              "termino": "Mini app",
+              "definicion": "Aplicación que funciona dentro de World App",
+              "cue": "Mini app"
+            }
+          ],
+          "vo": "Dos palabras. Superchain: el grupo de redes hechas con el OP Stack, como Optimism, Base y World Chain, que comparten reglas y quieren conectarse mejor entre sí. Mini app: una aplicación que funciona dentro de World App, como un juego o un servicio de pagos, y que puede pedirte probar que sos humano."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Ataca un problema real",
+                  "cue": "problema real"
+                },
+                {
+                  "text": "Prueba sin revelar quién sos",
+                  "cue": "sin revelar"
+                },
+                {
+                  "text": "Prioridad para personas",
+                  "cue": "prioridad"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Datos del cuerpo",
+                  "cue": "datos del cuerpo"
+                },
+                {
+                  "text": "Mucha confianza en una empresa",
+                  "cue": "una empresa"
+                },
+                {
+                  "text": "Frenado en varios países",
+                  "cue": "frenado"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: ataca un problema real, el de distinguir personas de bots; prueba que sos humano sin revelar quién sos; y da prioridad a personas en su red. En contra: se basa en datos del cuerpo, que no se cambian; pide mucha confianza en una empresa y en su aparato; y fue frenado en varios países por protección de datos."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo tiene sentido?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Entender la prueba de humanidad",
+                  "cue": "entender"
+                },
+                {
+                  "text": "Si leíste y aceptás el trato",
+                  "cue": "aceptás"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si es solo por el pago",
+                  "cue": "solo por el pago"
+                },
+                {
+                  "text": "Si alguien quiere comprarte la cuenta",
+                  "cue": "comprarte"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para entender el problema de la prueba de humanidad, o si leíste las condiciones y aceptás el trato. Pensalo dos veces si lo hacés solo por el pago, o si alguien quiere comprarte la cuenta: eso puede usarse para fraudes en tu nombre."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Humanos o bots",
+              "cue": "bots"
+            },
+            {
+              "text": "El orbe y el iris",
+              "cue": "iris"
+            },
+            {
+              "text": "Reguladores en contra",
+              "cue": "reguladores"
+            },
+            {
+              "text": "Una capa 2 para humanos",
+              "cue": "capa 2"
+            },
+            {
+              "text": "Probar sin revelar",
+              "cue": "sin revelar"
+            }
+          ],
+          "proximoCue": "Pi Network",
+          "vo": "Recapitulando: World quiere distinguir humanos de bots en la era de la inteligencia artificial. Lo hace escaneando el iris con un orbe. Varios reguladores lo frenaron por los datos que toca. World Chain es una capa 2 de Ethereum con prioridad para humanos. Y el World ID permite probar sin revelar quién sos. En el próximo video, el último de las grandes redes: Pi Network, la red que prometió minar desde el celular. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

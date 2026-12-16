@@ -1,0 +1,694 @@
+{
+  "slug": "near",
+  "titulo": "Near: una red pensada para ser fácil",
+  "red": "Near",
+  "color": "#00EC97",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Sonic: Fantom con otro nombre",
+  "miniatura": {
+    "ticker": "NEAR",
+    "titulo": [
+      "Near",
+      "**una red pensada**",
+      "**para ser fácil**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Near explicada: una red pensada para ser fácil | Cripto desde cero",
+    "descripcion": "Near — Una red que desde el principio quiso ser fácil de usar: nombres de cuenta legibles, una cadena partida en pedazos y una apuesta por la inteligencia artificial y por operar en otras redes desde una sola cuenta.\n\nTrigésima primera entrega de la serie sobre las grandes redes. Con ejemplos claros: quién es su cofundador y qué tiene que ver con la inteligencia artificial, cómo funcionan las cuentas con nombre y las llaves con permisos, qué es partir la red en fragmentos, cómo se opera en Bitcoin o Ethereum desde Near y cómo funciona su token.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Cuenta con nombre: dirección legible, como un usuario de una app.\n• Fragmentación: partir la red en pedazos que trabajan en paralelo.\n• Intención: decir qué querés lograr y dejar que otros busquen cómo.\n• Agente de IA: programa que actúa por su cuenta.\n\nOJO CON\nUn nombre legible ayuda, pero también se puede imitar: revisá cada letra antes de enviar. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Near #NEAR #IA #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "near",
+      "near protocol",
+      "qué es near",
+      "near token",
+      "sharding",
+      "near intents",
+      "chain signatures",
+      "ia blockchain",
+      "illia polosukhin",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 31",
+        "titulo": [
+          "Near",
+          "**una red pensada**",
+          "**para ser fácil**"
+        ],
+        "sub": "Una dirección que se puede leer",
+        "ticker": "NEAR",
+        "vo": "En casi todas las redes, tu dirección es una tira larga de letras y números imposible de recordar. En Near, puede ser algo como ana punto near. Esa idea resume la propuesta de esta red: ser fácil de usar, para que alguien sin conocimientos técnicos pueda entrar sin miedo. Near abrió en 2020 y la fundó, entre otros, uno de los autores del artículo que dio origen a los modelos de inteligencia artificial que hoy usamos todos los días. Con los años, sumó dos apuestas más: operar en otras redes desde una sola cuenta, y convertirse en una red para la inteligencia artificial. En este video vamos a ver cómo funciona todo eso. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué tiene de fácil?",
+              "cue": "de fácil"
+            },
+            {
+              "text": "¿Cómo se parte una red?",
+              "cue": "se parte una red"
+            },
+            {
+              "text": "¿Qué tiene que ver con la IA?",
+              "cue": "tiene"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué tiene de fácil, más allá de un nombre bonito para la dirección. Segunda: cómo se parte una red en pedazos sin que se rompa, que es la gran idea técnica de Near. Tercera: qué tiene que ver una blockchain con la inteligencia artificial, y por qué Near insiste tanto en eso. Vamos por partes."
+        }
+      ]
+    },
+    {
+      "titulo": "De la inteligencia artificial a la blockchain",
+      "sub": "Un fundador con historia",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia de Near empieza lejos de las criptomonedas.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Del artículo a la red",
+          "eventos": [
+            {
+              "fecha": "2017",
+              "titulo": "Un artículo famoso",
+              "detalle": "La base de la IA actual",
+              "cue": "En 2017"
+            },
+            {
+              "fecha": "2018",
+              "titulo": "Nace Near",
+              "detalle": "Primero como proyecto de IA",
+              "cue": "En 2018"
+            },
+            {
+              "fecha": "2020",
+              "titulo": "Red principal",
+              "detalle": "Se abre al público",
+              "cue": "En 2020"
+            },
+            {
+              "fecha": "2024",
+              "titulo": "Firmas en cadena",
+              "detalle": "Operar en otras redes"
+            },
+            {
+              "fecha": "2026",
+              "titulo": "IA e intenciones",
+              "detalle": "Las dos apuestas"
+            }
+          ],
+          "vo": "En 2017, un grupo de investigadores publicó un artículo que presentó una nueva forma de construir inteligencia artificial, la base de los asistentes que hoy usamos todos. Uno de sus autores era Illia Polosukhin. En 2018 fundó Near con Alexander Skidanov, primero como un proyecto de inteligencia artificial. Para pagarle a la gente que lo ayudaba en distintos países, chocaron con lo difícil que era mandar dinero, y giraron hacia una blockchain. La red principal abrió en 2020."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Near frente a Ethereum en 2020",
+          "cols": [
+            {
+              "titulo": "Ethereum en 2020",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Comisiones altísimas",
+                  "cue": "comisiones altísimas"
+                },
+                {
+                  "text": "Direcciones ilegibles",
+                  "cue": "direcciones ilegibles"
+                }
+              ]
+            },
+            {
+              "titulo": "Near en 2020",
+              "icono": "persona",
+              "items": [
+                {
+                  "text": "Comisiones de centavos",
+                  "cue": "centavos"
+                },
+                {
+                  "text": "Cuentas con nombre",
+                  "cue": "cuentas con nombre"
+                }
+              ]
+            }
+          ],
+          "vo": "En 2020, Ethereum tenía comisiones altísimas en los momentos de mucho uso, y direcciones ilegibles que asustaban a cualquiera. Near llegó con comisiones de centavos y cuentas con nombre. No era la única red que prometía eso, pero sí una de las que más se enfocó en la experiencia de quien recién empieza. Más tarde, las capas 2 de Ethereum bajaron mucho las comisiones, y Near tuvo que buscar otras diferencias."
+        }
+      ]
+    },
+    {
+      "titulo": "Cuentas con nombre",
+      "sub": "Usuarios, no números",
+      "icono": "persona",
+      "vo": "Capítulo tres. Lo más visible de Near son sus cuentas.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Un usuario, no un número",
+          "a": {
+            "icono": "etiqueta",
+            "label": "Otras redes",
+            "detalle": "Una tira de 40 caracteres",
+            "cue": "una tira"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "persona",
+            "label": "Near",
+            "detalle": "ana punto near",
+            "cue": "punto near"
+          },
+          "nota": {
+            "text": "Una dirección legible reduce errores, pero también se puede imitar.",
+            "cue": "se puede imitar"
+          },
+          "vo": "En otras redes, tu dirección es una tira de unos cuarenta caracteres. En Near, una cuenta puede tener un nombre, como ana punto near, parecido a un usuario de una aplicación. Es más fácil de dictar, de recordar y de revisar antes de mandar. Pero ojo: una dirección legible reduce errores, pero también se puede imitar. Un estafador puede crear una cuenta con un nombre casi igual, cambiando una letra. Revisá cada letra antes de enviar."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Cuenta con nombre",
+              "definicion": "Dirección legible, como un usuario",
+              "cue": "Cuenta con nombre"
+            },
+            {
+              "termino": "Llave de acceso total",
+              "definicion": "Puede hacer cualquier cosa con la cuenta",
+              "cue": "Llave de acceso total"
+            },
+            {
+              "termino": "Llave con permiso limitado",
+              "definicion": "Solo puede usar una aplicación y pagar poco",
+              "cue": "Llave con permiso limitado"
+            }
+          ],
+          "vo": "Tres palabras. Cuenta con nombre: una dirección legible, como un usuario. Llave de acceso total: la que puede hacer cualquier cosa con tu cuenta, incluso vaciarla; conviene guardarla muy bien. Llave con permiso limitado: una llave extra que solo puede usar una aplicación concreta y gastar poco en comisiones. Así, un juego puede operar sin pedirte permiso a cada rato, y si esa llave se filtra, no pueden vaciarte la cuenta."
+        },
+        {
+          "kind": "ideas",
+          "head": "Lo que permite",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Varias llaves por cuenta",
+              "detalle": "Celular, computadora, aplicación",
+              "cue": "varias llaves"
+            },
+            {
+              "text": "Cambiar una llave robada",
+              "detalle": "Sin cambiar de cuenta",
+              "cue": "cambiar una llave"
+            },
+            {
+              "text": "Aplicaciones que pagan por vos",
+              "detalle": "Sin tener NEAR al principio",
+              "cue": "pagan"
+            }
+          ],
+          "vo": "Esto permite tres cosas. Tener varias llaves por cuenta: una en el celular, otra en la computadora, otra para una aplicación. Cambiar una llave robada sin cambiar de cuenta, algo imposible en Bitcoin o Ethereum. Y aplicaciones que pagan las comisiones por vos, para que alguien nuevo pueda empezar sin comprar NEAR primero. Todo apunta a lo mismo: que usar la red se parezca a usar cualquier aplicación."
+        }
+      ]
+    },
+    {
+      "titulo": "Partir la red en pedazos",
+      "sub": "La fragmentación",
+      "icono": "bloques",
+      "nerd": true,
+      "vo": "Capítulo cuatro, modo técnico. La gran idea de Near para crecer.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Muchas ventanillas",
+          "a": {
+            "icono": "edificio",
+            "label": "Una ventanilla",
+            "detalle": "Todos en la misma fila",
+            "cue": "ventanilla"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "grupo",
+            "label": "Muchas ventanillas",
+            "detalle": "Cada una atiende a algunos",
+            "cue": "muchas ventanillas"
+          },
+          "nota": {
+            "text": "Cada fragmento procesa solo una parte de las cuentas.",
+            "cue": "solo una parte"
+          },
+          "vo": "Imaginá una oficina pública con una sola ventanilla: todos hacen la misma fila. Para atender más gente, abrís muchas ventanillas, y cada una atiende a un grupo de personas según su apellido. Eso es la fragmentación: la red se parte en pedazos, y cada fragmento procesa solo una parte de las cuentas. Los fragmentos trabajan en paralelo, y el resultado se junta en un solo bloque. Near la llama Nightshade."
+        },
+        {
+          "kind": "flujo",
+          "head": "Un pago entre fragmentos",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Ana en un fragmento",
+              "detalle": "Descuenta el saldo",
+              "cue": "descuenta"
+            },
+            {
+              "icono": "mensaje",
+              "label": "Un aviso viaja",
+              "detalle": "Al otro fragmento",
+              "cue": "un aviso"
+            },
+            {
+              "icono": "persona",
+              "label": "Beto en otro fragmento",
+              "detalle": "Suma el saldo",
+              "cue": "suma"
+            }
+          ],
+          "vo": "¿Qué pasa si Ana, en un fragmento, le paga a Beto, que está en otro? El pago se hace en dos pasos. En el fragmento de Ana se descuenta el saldo. Un aviso viaja al fragmento de Beto, y en el bloque siguiente se suma el saldo. Para el usuario es casi invisible: tarda uno o dos segundos. Pero para los programadores es un cambio importante, porque un contrato no puede leer al instante lo que pasa en otro fragmento."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Fragmento",
+              "definicion": "Un pedazo de la red que procesa parte de las cuentas",
+              "cue": "Fragmento"
+            },
+            {
+              "termino": "Fragmentación dinámica",
+              "definicion": "Agregar o dividir fragmentos según la demanda",
+              "cue": "Fragmentación dinámica"
+            }
+          ],
+          "vo": "Dos palabras. Fragmento: un pedazo de la red que procesa una parte de las cuentas; en inglés se dice shard. Fragmentación dinámica: agregar o dividir fragmentos según la demanda, sin parar la red, como abrir ventanillas cuando se arma fila. Una actualización de 2026 avanzó en esa dirección. Ethereum también pensó en fragmentarse, pero terminó eligiendo el camino de las capas 2."
+        }
+      ]
+    },
+    {
+      "titulo": "Operar en otras redes desde Near",
+      "sub": "Firmas en cadena e intenciones",
+      "icono": "mundo",
+      "vo": "Capítulo cinco. Near apostó a que no hace falta tener una billetera para cada red.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Firmar en otra red",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Tu cuenta de Near",
+              "detalle": "Pide una firma",
+              "cue": "tu cuenta"
+            },
+            {
+              "icono": "grupo",
+              "label": "Los validadores firman juntos",
+              "detalle": "Nadie tiene la llave entera",
+              "cue": "firman juntos"
+            },
+            {
+              "icono": "bitcoin",
+              "label": "Operación en Bitcoin",
+              "detalle": "O en Ethereum",
+              "cue": "operación en Bitcoin"
+            }
+          ],
+          "vo": "Desde 2024, Near tiene firmas en cadena. Funciona así: tu cuenta de Near pide una firma para una operación en otra red, por ejemplo Bitcoin. Los validadores de Near firman juntos, cada uno con un pedazo de una llave, y nadie tiene la llave entera. El resultado es una operación en Bitcoin válida, controlada desde tu cuenta de Near. Así podrías manejar bitcoin real, no envuelto, sin tener una billetera de Bitcoin aparte."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Intención",
+              "definicion": "Decir qué querés lograr y que otros busquen cómo",
+              "cue": "Intención"
+            },
+            {
+              "termino": "Resolvedor",
+              "definicion": "Quien compite por cumplir tu intención al mejor precio",
+              "cue": "Resolvedor"
+            }
+          ],
+          "vo": "La segunda pieza son las intenciones. Intención: en vez de armar cada paso, decís qué querés lograr, por ejemplo cambiar bitcoin por dólares digitales en Solana, y dejás que otros busquen cómo. Resolvedor: quien compite por cumplir tu intención al mejor precio, moviéndose entre redes. Near puso mucho esfuerzo en este sistema, y en 2026 se volvió una de sus principales fuentes de actividad."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Más cómodo, más piezas",
+          "items": [
+            {
+              "text": "Confiás en los validadores de Near",
+              "cue": "validadores"
+            },
+            {
+              "text": "Dependés de los resolvedores",
+              "cue": "resolvedores"
+            },
+            {
+              "text": "Un error toca varias redes",
+              "cue": "varias redes"
+            }
+          ],
+          "consejo": {
+            "text": "Cuantas más redes conecta un sistema, más lugares puede fallar.",
+            "cue": "más lugares"
+          },
+          "vo": "Es más cómodo, pero suma piezas. Con las firmas en cadena, confiás en que los validadores de Near no se pongan de acuerdo para firmar algo indebido. Con las intenciones, dependés de los resolvedores y de sus precios. Y un error en un sistema así puede tocar varias redes a la vez. Cuantas más redes conecta un sistema, más lugares puede fallar."
+        }
+      ]
+    },
+    {
+      "titulo": "La apuesta por la IA",
+      "sub": "Agentes y privacidad",
+      "icono": "computadora",
+      "vo": "Capítulo seis. Near volvió a sus orígenes: la inteligencia artificial.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Qué propone Near con la IA",
+          "icono": "computadora",
+          "items": [
+            {
+              "text": "Agentes que operan solos",
+              "detalle": "Con su propia cuenta",
+              "cue": "agentes que operan"
+            },
+            {
+              "text": "Cómputo confidencial",
+              "detalle": "Que nadie vea tus datos",
+              "cue": "cómputo confidencial"
+            },
+            {
+              "text": "IA que es de los usuarios",
+              "detalle": "No de una sola empresa",
+              "cue": "de los usuarios"
+            }
+          ],
+          "vo": "La propuesta tiene tres partes. Agentes que operan solos: programas de inteligencia artificial con su propia cuenta en Near, que pueden pagar, cambiar monedas o firmar en otras redes. Cómputo confidencial: correr modelos de inteligencia artificial en computadoras especiales donde ni el operador puede ver tus datos, algo que Near presentó en 2026. Y la idea de una inteligencia artificial que sea de los usuarios, no de una sola empresa. Es una visión ambiciosa, y en buena parte todavía en construcción."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Modelo de lenguaje",
+              "definicion": "Programa entrenado con textos que responde y escribe",
+              "cue": "Modelo de lenguaje"
+            },
+            {
+              "termino": "Cómputo confidencial",
+              "definicion": "Procesar datos sin que el dueño de la computadora los vea",
+              "cue": "Cómputo confidencial"
+            },
+            {
+              "termino": "Resistente a cuánticas",
+              "definicion": "Firmas que una computadora cuántica no podría falsificar",
+              "cue": "Resistente a cuánticas"
+            }
+          ],
+          "vo": "Tres palabras de este capítulo. Modelo de lenguaje: un programa entrenado con enormes cantidades de texto, que responde preguntas y escribe; nació de aquel artículo de 2017. Cómputo confidencial: procesar datos en un chip especial que impide que el dueño de la computadora los vea. Resistente a cuánticas: un tipo de firma que, por lo que se sabe, una futura computadora cuántica no podría falsificar; Near sumó una opción así en 2026, siguiendo un estándar oficial de Estados Unidos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "IA y cripto: cuidado con el entusiasmo",
+          "items": [
+            {
+              "text": "Mucho anuncio, poco uso",
+              "cue": "poco uso"
+            },
+            {
+              "text": "Un agente con tu dinero",
+              "cue": "con tu dinero"
+            },
+            {
+              "text": "Promesas difíciles de medir",
+              "cue": "difíciles de medir"
+            }
+          ],
+          "consejo": {
+            "text": "Si algo combina IA y cripto, pedí ver qué hace hoy, no qué promete.",
+            "cue": "qué hace hoy"
+          },
+          "vo": "Conviene cuidarse del entusiasmo. La combinación de inteligencia artificial y cripto genera mucho anuncio, pero poco uso medible todavía. Un agente con tu dinero puede equivocarse rápido, como vimos con Tempo. Y muchas promesas son difíciles de medir. Si algo combina inteligencia artificial y cripto, pedí ver qué hace hoy, no qué promete."
+        }
+      ]
+    },
+    {
+      "titulo": "El token NEAR",
+      "sub": "Comisiones, quema e inflación",
+      "icono": "moneda",
+      "vo": "Capítulo siete. Cómo funciona la moneda de la red.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "NEAR en números",
+          "datos": [
+            {
+              "valor": "70 %",
+              "etiqueta": "de cada comisión se quema",
+              "cue": "70 %"
+            },
+            {
+              "valor": "30 %",
+              "etiqueta": "va al contrato que se usó",
+              "cue": "30 %"
+            },
+            {
+              "valor": "~2,5 %",
+              "etiqueta": "de inflación anual tras el recorte",
+              "cue": "dos coma cinco"
+            }
+          ],
+          "vo": "NEAR paga comisiones, se usa en la participación y paga el espacio que ocupan tus datos. De cada comisión, el 70 % se quema y el 30 % va al contrato que se usó, como un premio para los programadores. Además, la red crea monedas nuevas cada año para pagar a los validadores: era alrededor de un cinco por ciento anual, y en 2025 se aprobó bajarlo a la mitad, a alrededor de dos coma cinco por ciento. Si se quema más de lo que se crea, la cantidad total baja; con poco uso, sube."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que conviene saber",
+          "items": [
+            {
+              "text": "Guardar datos cuesta NEAR bloqueado",
+              "cue": "datos"
+            },
+            {
+              "text": "Participar tiene plazo de salida",
+              "cue": "plazo de salida"
+            },
+            {
+              "text": "La inflación depende de votos",
+              "cue": "depende de votos"
+            }
+          ],
+          "consejo": {
+            "text": "Las reglas de un token pueden cambiar por votación.",
+            "cue": "por votación"
+          },
+          "vo": "Tres cosas para saber. Guardar datos en Near exige tener NEAR bloqueado: si una cuenta usa mucho espacio, necesita más saldo quieto. Participar tiene plazo de salida: si delegás y querés retirar, esperás unos días. Y la inflación depende de votos: ya cambió una vez y puede volver a cambiar. Las reglas de un token pueden cambiar por votación."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en Near.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "NEAR",
+              "color": "#00EC97",
+              "nombre": "NEAR",
+              "rol": "Comisiones, datos y participación",
+              "cue": "NEAR"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "USDT",
+              "color": "#26A17B",
+              "nombre": "USDT",
+              "rol": "Dólar digital",
+              "cue": "USDT"
+            },
+            {
+              "ticker": "BTC",
+              "color": "#F7931A",
+              "nombre": "Bitcoin",
+              "rol": "Por firmas en cadena o envuelto",
+              "cue": "bitcoin"
+            }
+          ],
+          "vo": "NEAR paga comisiones, guarda datos y sostiene la participación. USDC y USDT son los dólares digitales más usados, emitidos directamente en Near. Y el bitcoin aparece de dos formas: real, controlado con firmas en cadena, o envuelto, como ficha que lo representa. Fijate cuál de las dos tenés: tienen riesgos distintos. Near también tiene una red compatible con Ethereum funcionando encima, para usar aplicaciones de ese mundo."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué se hace en Near",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Cambios entre redes",
+              "detalle": "Con intenciones",
+              "cue": "cambios entre redes"
+            },
+            {
+              "text": "Juegos y apps sociales",
+              "detalle": "Cuentas fáciles",
+              "cue": "juegos"
+            },
+            {
+              "text": "Agentes de IA",
+              "detalle": "Experimentos en marcha",
+              "cue": "agentes"
+            }
+          ],
+          "vo": "¿Qué se hace en Near? Cambios entre redes, con intenciones, que en 2026 fueron una de sus actividades principales. Juegos y aplicaciones sociales, que aprovechan las cuentas fáciles y las llaves con permisos limitados. Y agentes de inteligencia artificial, todavía en etapa de experimentos. Es una red con muchos usuarios de aplicaciones chicas, y menos de las grandes aplicaciones financieras de Ethereum o Solana."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Cuentas con nombre y llaves con permisos",
+                  "cue": "llaves con permisos"
+                },
+                {
+                  "text": "Fragmentación para crecer",
+                  "cue": "para crecer"
+                },
+                {
+                  "text": "Operar en otras redes",
+                  "cue": "otras redes"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Muchos cambios de enfoque",
+                  "cue": "cambios de enfoque"
+                },
+                {
+                  "text": "Menos aplicaciones financieras",
+                  "cue": "menos aplicaciones"
+                },
+                {
+                  "text": "Promesas de IA por demostrar",
+                  "cue": "por demostrar"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: cuentas con nombre y llaves con permisos, una de las experiencias más amigables; fragmentación para crecer sin congestionarse; y la posibilidad de operar en otras redes desde una sola cuenta. En contra: muchos cambios de enfoque a lo largo de los años; menos aplicaciones financieras que sus competidoras; y promesas de inteligencia artificial que todavía están por demostrarse."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Empezar con algo fácil",
+                  "cue": "algo fácil"
+                },
+                {
+                  "text": "Cambiar entre redes",
+                  "cue": "entre redes"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si buscás las apps grandes",
+                  "cue": "grandes"
+                },
+                {
+                  "text": "Si te venden IA milagrosa"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para empezar con algo fácil, con una cuenta legible, y para cambiar monedas entre redes con intenciones. Pensalo dos veces si buscás las aplicaciones financieras más grandes, que están en otras redes, o si alguien te vende un producto de inteligencia artificial milagroso: la tecnología existe, pero los milagros no."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Fundada por un pionero de la IA",
+              "cue": "pionero"
+            },
+            {
+              "text": "Cuentas con nombre y llaves con permisos",
+              "cue": "cuentas con nombre"
+            },
+            {
+              "text": "La red se parte en fragmentos",
+              "cue": "fragmentos"
+            },
+            {
+              "text": "Firma en otras redes",
+              "cue": "otras redes"
+            },
+            {
+              "text": "Quema 70 % de cada comisión",
+              "cue": "70 %"
+            }
+          ],
+          "proximoCue": "Sonic",
+          "vo": "Recapitulando: Near fue fundada por uno de los pioneros de la inteligencia artificial moderna. Tiene cuentas con nombre y llaves con permisos, para que usarla sea fácil. La red se parte en fragmentos que trabajan en paralelo. Desde una cuenta de Near se puede firmar en otras redes y expresar intenciones. Y quema el 70 % de cada comisión, mientras crea monedas para los validadores. En el próximo video vamos a ver Sonic, una red que antes se llamaba Fantom y decidió empezar de nuevo con otro nombre. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "slug": "optimism",
+  "titulo": "Optimism: el código que comparten muchas redes",
+  "red": "Optimism",
+  "color": "#FF0420",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Robinhood Chain: acciones en una blockchain",
+  "miniatura": {
+    "ticker": "OP",
+    "titulo": [
+      "Optimism",
+      "**el código que**",
+      "**comparten muchas redes**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Optimism explicado: el código que comparten muchas redes | Cripto desde cero",
+    "descripcion": "Optimism — La capa 2 que regaló su código, armó una familia de redes llamada Superchain y en 2026 vio irse a su miembro más grande. Historia, gobierno en dos cámaras y cómo funciona.\n\nDecimoséptima entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es un rollup optimista, cómo vota un colectivo con dos cámaras, qué son los fondos retroactivos para bienes públicos, por qué el token OP tiene un número tan raro y qué cambió cuando Base se fue.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• OP Stack: el código abierto de Optimism para armar redes.\n• Superchain: las redes que comparten ese código.\n• Fondos retroactivos: pagar después a quien ya aportó algo útil.\n• Recompra: usar ingresos para comprar el propio token en el mercado.\n\nOJO CON\nUna recompra de tokens no garantiza nada sobre su valor, y depende de ingresos que pueden irse, como pasó en 2026. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Optimism #OP #Superchain #CapasDos #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "optimism",
+      "optimism explicado",
+      "qué es optimism",
+      "op token",
+      "op mainnet",
+      "op stack",
+      "superchain",
+      "rollup optimista",
+      "capa 2 ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 17",
+        "titulo": [
+          "Optimism",
+          "**el código que**",
+          "**comparten muchas redes**"
+        ],
+        "sub": "La capa 2 que regaló la receta",
+        "ticker": "OP",
+        "vo": "Imaginá un restaurante que, en vez de esconder su receta, la publica entera y le dice a los demás: usenla, armen sus locales, y si les va bien, compartan una parte. Eso hizo Optimism. Publicó el código de su capa 2, y con él se armaron muchas redes, entre ellas la de una casa de cambio enorme. A esa familia la llamó Superchain. En este video vamos a ver de dónde salió Optimism, cómo funciona un rollup optimista, cómo vota un colectivo con dos cámaras, por qué su token tiene un número tan raro y qué pasó en 2026, cuando el miembro más grande de la familia decidió irse. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué gana quien regala su código?",
+              "cue": "qué gana quien regala"
+            },
+            {
+              "text": "¿Quién decide en Optimism?",
+              "cue": "quién decide"
+            },
+            {
+              "text": "¿Qué pasa cuando el socio grande se va?",
+              "cue": "el socio más grande se va"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué gana quien regala su código, si cualquiera puede copiarlo. Segunda: quién decide en Optimism, porque no hay un dueño único sino un colectivo con reglas propias. Tercera: qué pasa cuando el socio más grande se va y se lleva la mayor parte de los ingresos. La historia de Optimism es, en el fondo, un experimento sobre cómo financiar algo que es de todos."
+        }
+      ]
+    },
+    {
+      "titulo": "De Plasma a Optimism",
+      "sub": "Del laboratorio a la red",
+      "icono": "libro",
+      "vo": "Capítulo dos. Optimism nació de un intento anterior que no funcionó del todo.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Los primeros años",
+          "eventos": [
+            {
+              "fecha": "2018",
+              "titulo": "Plasma Group",
+              "detalle": "Investigación sin fines de lucro",
+              "cue": "En 2018"
+            },
+            {
+              "fecha": "2019",
+              "titulo": "Optimism",
+              "detalle": "Nace la empresa",
+              "cue": "En 2019"
+            },
+            {
+              "fecha": "2021",
+              "titulo": "Red principal",
+              "detalle": "Primero limitada, después abierta",
+              "cue": "En 2021"
+            },
+            {
+              "fecha": "may 2022",
+              "titulo": "Token OP",
+              "detalle": "Y el colectivo",
+              "cue": "En mayo de 2022"
+            },
+            {
+              "fecha": "jun 2023",
+              "titulo": "Bedrock",
+              "detalle": "Se reescribe la red",
+              "cue": "Bedrock"
+            }
+          ],
+          "vo": "En 2018, un grupo de investigadores trabajaba en Plasma, una de las primeras ideas para escalar Ethereum. Plasma dejaba los datos afuera de Ethereum, y eso complicaba salir si algo fallaba. En 2019, parte de ese grupo, con Karl Floersch y Jinglan Wang entre otros, fundó Optimism para probar otro camino: los rollups, que sí guardan los datos en Ethereum. En 2021 abrió la red principal, primero limitada y a fin de año para todos. En mayo de 2022 llegó el token OP. Y en junio de 2023, una actualización llamada Bedrock reescribió la red casi desde cero."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Plasma contra rollup",
+          "cols": [
+            {
+              "titulo": "Plasma",
+              "icono": "nube",
+              "items": [
+                {
+                  "text": "Datos afuera de Ethereum",
+                  "cue": "Ethereum"
+                },
+                {
+                  "text": "Salir era difícil",
+                  "cue": "salir era difícil"
+                }
+              ]
+            },
+            {
+              "titulo": "Rollup",
+              "icono": "diario",
+              "items": [
+                {
+                  "text": "Datos dentro de Ethereum",
+                  "cue": "Ethereum"
+                },
+                {
+                  "text": "Cualquiera rehace las cuentas",
+                  "cue": "rehace las cuentas"
+                }
+              ]
+            }
+          ],
+          "vo": "La diferencia entre las dos ideas es dónde quedan los datos. Con Plasma, los datos quedaban afuera de Ethereum, y si el operador desaparecía, salir era difícil: tenías que tener guardadas tus propias pruebas. Con un rollup, los datos quedan dentro de Ethereum. Cualquiera rehace las cuentas cuando quiera, aunque el operador se esfume. Esa lección, aprendida con Plasma, es la base de todas las capas 2 que vimos en esta serie."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona",
+      "sub": "Optimista, pero vigilado",
+      "icono": "balanza",
+      "vo": "Capítulo tres. El nombre no es casual: la red supone que todo está bien.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Un envío en OP Mainnet",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Firmás",
+              "cue": "Firmás un envío"
+            },
+            {
+              "icono": "servidor",
+              "label": "Secuenciador",
+              "detalle": "Lo ordena",
+              "cue": "secuenciador"
+            },
+            {
+              "icono": "diario",
+              "label": "Ethereum",
+              "detalle": "Guarda los datos",
+              "cue": "Ethereum"
+            },
+            {
+              "icono": "balanza",
+              "label": "Plazo para impugnar",
+              "detalle": "Unos siete días",
+              "cue": "siete días"
+            }
+          ],
+          "token": {
+            "ticker": "ETH",
+            "until": "end"
+          },
+          "vo": "Firmás un envío en OP Mainnet, la red principal de Optimism. Lo recibe el secuenciador, que lo ordena con otros y te confirma en un par de segundos. Después, los datos de todas las operaciones se guardan en Ethereum. Alguien publica el resultado, y empieza un plazo de unos siete días para impugnar. Si nadie demuestra un error, el resultado queda firme. Es optimista porque confía por defecto, pero deja la puerta abierta para reclamar."
+        },
+        {
+          "kind": "glosario",
+          "head": "Cuatro términos",
+          "terminos": [
+            {
+              "termino": "OP Mainnet",
+              "definicion": "La red principal de Optimism",
+              "cue": "red principal de Optimism"
+            },
+            {
+              "termino": "Prueba de fallas",
+              "definicion": "Demostrar ante Ethereum que un resultado es falso",
+              "cue": "prueba de fallas"
+            },
+            {
+              "termino": "Sin permiso",
+              "definicion": "Cualquiera puede hacerlo, sin estar en una lista",
+              "cue": "sin permiso"
+            },
+            {
+              "termino": "Plazo de impugnación",
+              "definicion": "El tiempo para reclamar antes de que el resultado quede firme",
+              "cue": "plazo de impugnación"
+            }
+          ],
+          "vo": "Cuatro términos. OP Mainnet es la red principal de Optimism, la que usa la gente. Una prueba de fallas es la forma de demostrar ante Ethereum que un resultado es falso. Durante años, Optimism funcionó sin ese mecanismo activo: había que confiar en el equipo. Desde junio de 2024 funciona sin permiso, es decir, cualquiera puede presentar una prueba, sin estar en una lista. Y el plazo de impugnación es el tiempo para reclamar antes de que el resultado quede firme."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Optimism y Arbitrum",
+          "cols": [
+            {
+              "titulo": "Optimism",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Gobierno con dos cámaras",
+                  "cue": "dos cámaras"
+                },
+                {
+                  "text": "Familia de redes con reparto",
+                  "cue": "reparto de ingresos"
+                }
+              ]
+            },
+            {
+              "titulo": "Arbitrum",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Una DAO con un token",
+                  "cue": "una sola DAO"
+                },
+                {
+                  "text": "Cadenas con licencia",
+                  "cue": "licencia"
+                }
+              ]
+            }
+          ],
+          "vo": "Optimism y Arbitrum se parecen mucho: las dos son rollups optimistas, cobran en ether y tienen un solo secuenciador. Las diferencias están en cómo se organizan. Optimism tiene un gobierno con dos cámaras y armó una familia de redes con reparto de ingresos. Arbitrum tiene una sola DAO que vota con su token, y cobra una licencia a las cadenas que usan su código. Son dos formas de responder la misma pregunta: cómo se sostiene un software que usan muchos y que nadie es dueño del todo."
+        }
+      ]
+    },
+    {
+      "titulo": "El colectivo y sus dos cámaras",
+      "sub": "Un gobierno con dos casas",
+      "icono": "grupo",
+      "vo": "Capítulo cuatro. Optimism no se gobierna como una empresa ni como una DAO común.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Dos cámaras",
+          "capas": [
+            {
+              "titulo": "Cámara de tokens",
+              "detalle": "Votan quienes tienen OP o reciben votos delegados",
+              "icono": "moneda",
+              "cue": "cámara de tokens"
+            },
+            {
+              "titulo": "Cámara de ciudadanos",
+              "detalle": "Personas elegidas por su aporte, una persona, un voto",
+              "icono": "persona",
+              "cue": "cámara de ciudadanos"
+            },
+            {
+              "titulo": "La fundación",
+              "detalle": "Administra y propone, con mucho peso",
+              "icono": "edificio",
+              "cue": "la fundación"
+            }
+          ],
+          "vo": "El llamado Optimism Collective tiene dos cámaras, como un congreso. La cámara de tokens vota con OP: quien tiene más monedas, o recibe más votos delegados, pesa más. La cámara de ciudadanos funciona distinto: sus miembros son personas elegidas por su aporte a la comunidad, y cada una tiene un voto, sin importar cuánto dinero tenga. La idea es que el dinero no decida todo. Y por encima, la fundación administra el día a día y propone, con mucho peso en la práctica."
+        },
+        {
+          "kind": "analogia",
+          "head": "Pagar después de que sirvió",
+          "a": {
+            "icono": "foco",
+            "label": "Alguien hace algo útil",
+            "cue": "algo útil"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "regalo",
+            "label": "Se le paga después",
+            "cue": "se le paga después"
+          },
+          "nota": {
+            "text": "Es más fácil saber qué sirvió que adivinar qué va a servir.",
+            "cue": "qué sirvió"
+          },
+          "vo": "Su experimento más conocido son los fondos retroactivos para bienes públicos. Un bien público es algo que usan todos y nadie paga, como una herramienta de código abierto. La lógica es: alguien hace algo útil, y se le paga después, cuando ya se ve el impacto. Es más fácil saber qué sirvió que adivinar qué va a servir. Así, Optimism repartió millones de OP entre programadores, educadores y proyectos. Funcionó a medias: medir el impacto resultó más difícil de lo que parecía."
+        }
+      ]
+    },
+    {
+      "titulo": "El token OP",
+      "sub": "Un número raro y un error caro",
+      "icono": "moneda",
+      "vo": "Capítulo cinco. El token OP llegó en 2022, con un detalle curioso.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "Un número de programador",
+          "datos": [
+            {
+              "valor": "4.294.967.296",
+              "etiqueta": "OP iniciales",
+              "cue": "4.294.967.296"
+            },
+            {
+              "valor": "2³²",
+              "etiqueta": "dos elevado a treinta y dos",
+              "cue": "dos elevado a treinta y dos"
+            },
+            {
+              "valor": "ETH",
+              "etiqueta": "paga las comisiones",
+              "cue": "se pagan en ether"
+            }
+          ],
+          "vo": "El suministro inicial de OP fue de 4.294.967.296 monedas. No es un número al azar: es dos elevado a treinta y dos, un número muy familiar para cualquier programador, porque es la cantidad de valores que entran en treinta y dos bits. Fue un guiño. Igual que en Arbitrum, las comisiones de la red se pagan en ether, no en OP. OP sirve para votar en la cámara de tokens y para financiar al colectivo. Una parte se repartió entre usuarios tempranos."
+        },
+        {
+          "kind": "ideas",
+          "head": "Para qué se usó OP",
+          "icono": "moneda",
+          "items": [
+            {
+              "text": "Repartos a usuarios",
+              "detalle": "En varias rondas",
+              "cue": "repartos a usuarios"
+            },
+            {
+              "text": "Incentivos a aplicaciones",
+              "detalle": "Para atraer actividad",
+              "cue": "incentivos"
+            },
+            {
+              "text": "Fondos retroactivos",
+              "detalle": "Para bienes públicos",
+              "cue": "fondos retroactivos"
+            }
+          ],
+          "vo": "¿Para qué se usó OP en la práctica? Primero, para repartos a usuarios, en varias rondas, premiando a quienes usaban la red o votaban. Segundo, para incentivos a aplicaciones: se les daban monedas para que atrajeran gente, algo que funcionó mientras duraban y se apagaba después. Tercero, para los fondos retroactivos de bienes públicos. Todo eso sale de una tesorería que se va gastando. Por eso, en 2026, el colectivo empezó a buscar que el token se sostuviera con ingresos y no solo con repartos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Veinte millones a una dirección vacía",
+          "items": [
+            {
+              "text": "Una empresa recibió 20 millones de OP",
+              "cue": "20 millones de OP"
+            },
+            {
+              "text": "Dio una dirección que no existía en esa red",
+              "cue": "no existía en esa red"
+            },
+            {
+              "text": "Alguien la creó primero y se los quedó",
+              "cue": "se los quedó"
+            }
+          ],
+          "consejo": {
+            "text": "Antes de enviar mucho, probá con poco en la red correcta.",
+            "cue": "probá con poco"
+          },
+          "vo": "Al mes del lanzamiento hubo un error famoso. Una empresa que iba a dar liquidez al token recibió 20 millones de OP. Pero dio una dirección que existía en Ethereum y no existía en esa red, porque era un contrato que nunca habían creado ahí. Alguien se dio cuenta, creó ese contrato primero y se los quedó. Después devolvió la mayor parte. La lección vale para cualquiera: antes de enviar mucho, probá con poco en la red correcta."
+        }
+      ]
+    },
+    {
+      "titulo": "La Superchain",
+      "sub": "Una franquicia de redes",
+      "icono": "cadena",
+      "vo": "Capítulo seis. La gran apuesta de Optimism no fue su red: fue su código.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Regalar la receta",
+          "a": {
+            "icono": "libro",
+            "label": "OP Stack",
+            "detalle": "El código, abierto",
+            "cue": "OP Stack"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "red",
+            "label": "Superchain",
+            "detalle": "Las redes que lo usan",
+            "cue": "Superchain"
+          },
+          "nota": {
+            "text": "Cada red de la familia compartía una parte de sus ingresos.",
+            "cue": "compartía una parte"
+          },
+          "vo": "Optimism publicó el código de su red como OP Stack, un molde abierto para armar capas 2. Cualquiera podía usarlo. Pero las redes que se sumaban a la Superchain, la familia oficial, aceptaban reglas comunes y un trato: cada red de la familia compartía una parte de sus ingresos con el colectivo. El acuerdo era el dos y medio por ciento de lo que cobraba el secuenciador, o el quince por ciento de la ganancia, lo que fuera mayor. Con eso se financiaban los bienes públicos y el desarrollo del código."
+        },
+        {
+          "kind": "tabla",
+          "head": "Algunas redes de la familia",
+          "cols": [
+            "Red",
+            "Quién está detrás",
+            "Situación"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "OP Mainnet",
+                "Optimism",
+                "La original"
+              ],
+              "cue": "OP Mainnet, la original"
+            },
+            {
+              "celdas": [
+                "Base",
+                "Coinbase",
+                "Se fue en 2026"
+              ],
+              "cue": "Base, de Coinbase"
+            },
+            {
+              "celdas": [
+                "World Chain",
+                "El proyecto World",
+                "En la familia"
+              ],
+              "cue": "World Chain"
+            },
+            {
+              "celdas": [
+                "Unichain",
+                "Uniswap",
+                "En la familia"
+              ],
+              "cue": "Unichain"
+            }
+          ],
+          "vo": "Algunos miembros: OP Mainnet, la original. Base, de Coinbase, que creció hasta ser la más usada de todas. World Chain, la red del proyecto que verifica personas escaneando el ojo. Y Unichain, la red de Uniswap, el intercambio descentralizado más conocido. Hubo varias más, de empresas de tecnología, de juegos y de casas de cambio. La ventaja para todas: compartían mejoras, seguridad y herramientas, sin tener que construir desde cero."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Qué ganaba cada uno",
+          "cols": [
+            {
+              "titulo": "Las redes",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Código probado",
+                  "cue": "código probado"
+                },
+                {
+                  "text": "Mejoras compartidas",
+                  "cue": "mejoras compartidas"
+                }
+              ]
+            },
+            {
+              "titulo": "Optimism",
+              "icono": "grupo",
+              "items": [
+                {
+                  "text": "Ingresos compartidos",
+                  "cue": "ingresos compartidos"
+                },
+                {
+                  "text": "Su código como estándar",
+                  "cue": "estándar"
+                }
+              ]
+            }
+          ],
+          "vo": "¿Qué ganaba cada uno? Las redes recibían un código probado y mejoras compartidas, sin pagar un equipo enorme. Optimism recibía ingresos compartidos y, sobre todo, que su código se volviera un estándar. Era una apuesta a largo plazo: si muchas redes usan tu molde, tu colectivo queda en el centro. El problema de esa apuesta apareció cuando uno solo de los miembros pasó a aportar casi todo."
+        }
+      ]
+    },
+    {
+      "titulo": "2026: recompra y salida de Base",
+      "sub": "Un año de cambios",
+      "icono": "grafico",
+      "vo": "Capítulo siete. En pocas semanas de 2026, Optimism cambió su plan y perdió a su socio principal.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Dos noticias seguidas",
+          "eventos": [
+            {
+              "fecha": "ene 2026",
+              "titulo": "Recompra",
+              "detalle": "La mitad de los ingresos compra OP",
+              "cue": "En enero de 2026"
+            },
+            {
+              "fecha": "feb 2026",
+              "titulo": "Base se va",
+              "detalle": "Pasa a un código propio",
+              "cue": "En febrero"
+            },
+            {
+              "fecha": "2026",
+              "titulo": "Recompras chicas",
+              "detalle": "Sin el aporte de Base",
+              "cue": "recompras mensuales"
+            }
+          ],
+          "vo": "En enero de 2026, la fundación aprobó usar la mitad de los ingresos de la Superchain para comprar OP en el mercado cada mes. Es lo que se llama una recompra: usar ingresos para comprar el propio token. Un mes después, en febrero, Base anunció que dejaba el OP Stack para usar un código propio, y que el reparto de ingresos no seguía. Base aportaba la gran mayoría de esos ingresos. Resultado: las recompras mensuales se achicaron muchísimo, casi en el mismo momento en que empezaban."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Antes y después de la salida",
+          "cols": [
+            {
+              "titulo": "Con Base",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "La mayor parte de los ingresos",
+                  "cue": "mayor parte de los ingresos"
+                },
+                {
+                  "text": "La red más usada adentro",
+                  "cue": "más usada"
+                }
+              ]
+            },
+            {
+              "titulo": "Sin Base",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Ingresos mucho menores",
+                  "cue": "mucho menores"
+                },
+                {
+                  "text": "Busca clientes empresa",
+                  "cue": "clientes empresa"
+                }
+              ]
+            }
+          ],
+          "vo": "Con Base adentro, la familia tenía la mayor parte de los ingresos y la red más usada. Sin Base, los ingresos compartidos son mucho menores, y Optimism pasó a buscar clientes empresa con un servicio pago para armar y operar redes, con contratos y soporte. Esos ingresos van a la fundación, no a la recompra. Es un cambio de modelo: de franquicia comunitaria a proveedor de tecnología."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Recompra no es garantía",
+          "items": [
+            {
+              "text": "Depende de ingresos que pueden irse",
+              "cue": "pueden irse"
+            },
+            {
+              "text": "No fija ningún valor",
+              "cue": "no fija"
+            },
+            {
+              "text": "Puede cambiar por votación",
+              "cue": "por votación"
+            }
+          ],
+          "consejo": {
+            "text": "Ninguna recompra hace segura a una moneda.",
+            "cue": "Ninguna recompra"
+          },
+          "vo": "Una aclaración importante. Una recompra depende de ingresos que pueden irse, como se vio con Base. No fija ningún valor para el token, y puede cambiar por votación en cualquier momento. Que un proyecto anuncie recompras no dice nada sobre si conviene tener su moneda. Ninguna recompra hace segura a una moneda."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Bedrock, secuenciador y consejo",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo ocho, modo técnico. Qué protege a tus fondos en OP Mainnet.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Tres piezas",
+          "capas": [
+            {
+              "titulo": "Bedrock",
+              "detalle": "La base del código desde 2023, muy parecida a Ethereum",
+              "icono": "codigo",
+              "cue": "Bedrock"
+            },
+            {
+              "titulo": "Secuenciador",
+              "detalle": "Uno solo, a cargo de la fundación",
+              "icono": "servidor",
+              "cue": "secuenciador"
+            },
+            {
+              "titulo": "Consejo de seguridad",
+              "detalle": "Puede actuar en emergencias",
+              "icono": "escudo",
+              "cue": "consejo de seguridad"
+            }
+          ],
+          "vo": "Bedrock, desde 2023, es la base del código: separa las piezas como lo hace Ethereum y reutiliza su software, así que las aplicaciones funcionan casi sin cambios y la red es más barata de mantener. El secuenciador es uno solo, a cargo de la fundación, igual que en Base y Arbitrum. Y un consejo de seguridad puede actuar en emergencias, por ejemplo para corregir un error grave en el sistema de pruebas. Con pruebas sin permiso y ese consejo, OP Mainnet figura en la etapa uno."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que todavía depende de personas",
+          "items": [
+            {
+              "text": "Un solo secuenciador",
+              "cue": "un solo secuenciador"
+            },
+            {
+              "text": "Un consejo que puede actuar",
+              "cue": "puede actuar"
+            },
+            {
+              "text": "Actualizaciones decididas por pocos",
+              "cue": "Actualizaciones"
+            }
+          ],
+          "consejo": {
+            "text": "Etapa uno: protegida, todavía no autónoma.",
+            "cue": "todavía no autónoma"
+          },
+          "vo": "Lo que todavía depende de personas: un solo secuenciador, que puede demorarte o frenarse; un consejo que puede actuar sin esperar el voto general; y actualizaciones que, en la práctica, deciden pocos. Etapa uno significa protegida, todavía no autónoma. Como en las otras capas 2, existe una salida forzada por Ethereum si el secuenciador te ignora."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo nueve. Las monedas que más vas a ver en OP Mainnet.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "Paga las comisiones",
+              "cue": "ether"
+            },
+            {
+              "ticker": "OP",
+              "color": "#FF0420",
+              "nombre": "OP",
+              "rol": "Votos del colectivo",
+              "cue": "OP"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital principal",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "VELO",
+              "color": "#1B1F3B",
+              "nombre": "VELO",
+              "rol": "El mayor intercambio de la red",
+              "cue": "VELO"
+            }
+          ],
+          "vo": "El ether paga las comisiones, como en casi todas las capas 2. OP sirve para votar en la cámara de tokens y para los repartos del colectivo. USDC es el dólar digital más usado. Y VELO es la moneda de Velodrome, el mayor intercambio de la red: no es de Optimism, es de una aplicación. Sus creadores después armaron Aerodrome, el gran intercambio de Base. Las dos redes compartían más de lo que parece."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo diez. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Código abierto muy usado",
+                  "cue": "código abierto"
+                },
+                {
+                  "text": "Gobierno con ciudadanos",
+                  "cue": "ciudadanos"
+                },
+                {
+                  "text": "Pruebas sin permiso",
+                  "cue": "pruebas sin permiso"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Menos uso que sus hijas",
+                  "cue": "menos uso"
+                },
+                {
+                  "text": "Ingresos en baja",
+                  "cue": "ingresos"
+                },
+                {
+                  "text": "Un solo secuenciador",
+                  "cue": "un solo secuenciador"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: un código abierto muy usado, un gobierno que le da lugar a ciudadanos y no solo a tokens, y pruebas sin permiso. En contra: OP Mainnet tiene menos uso que algunas de sus hijas, los ingresos compartidos están en baja desde la salida de Base y, como todas, depende de un solo secuenciador. Optimism es más importante como código que como red."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Aplicaciones de Ethereum, más barato",
+                  "cue": "más barato"
+                },
+                {
+                  "text": "Participar en un gobierno distinto",
+                  "cue": "gobierno distinto"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si necesitás retirar ya a Ethereum",
+                  "cue": "retirar ya"
+                },
+                {
+                  "text": "Si comprás OP por las recompras",
+                  "cue": "por las recompras"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para usar aplicaciones de Ethereum más barato y para quien quiera participar en un gobierno distinto, con fondos para bienes públicos. Pensalo dos veces si necesitás retirar ya a Ethereum, porque el retiro directo tarda una semana, o si alguien te dice que compres OP por las recompras: ya viste lo rápido que pueden achicarse."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo once. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Nació de las lecciones de Plasma",
+              "cue": "lecciones de Plasma"
+            },
+            {
+              "text": "Confía y deja siete días para reclamar",
+              "cue": "siete días"
+            },
+            {
+              "text": "Se gobierna con dos cámaras",
+              "cue": "dos cámaras"
+            },
+            {
+              "text": "Su código armó la Superchain",
+              "cue": "Superchain"
+            },
+            {
+              "text": "En 2026 Base se fue",
+              "cue": "Base se fue"
+            }
+          ],
+          "proximoCue": "Robinhood Chain",
+          "vo": "Recapitulando: Optimism nació de las lecciones de Plasma. Confía por defecto y deja siete días para reclamar. Se gobierna con dos cámaras, una de tokens y otra de ciudadanos. Su código armó la Superchain, una familia de redes. Y en 2026 Base se fue, y con ella la mayor parte de los ingresos. En el próximo video vamos a ver Robinhood Chain, la cadena de una casa de bolsa armada con el código de Arbitrum para operar acciones tokenizadas. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

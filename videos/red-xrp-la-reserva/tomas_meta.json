@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.061,
+    "score": 0.95,
+    "faltan": [],
+    "oido": "en el XRP Leisure. Una parte de tus XRP no se puede gastar, se llama Reserva y tiene un motivo."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.839,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Hoy cada cuenta tiene que guardar un XRP más 0,2 por cada objeto como una línea de confianza."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.63,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Evita que alguien llene la red de cuentas basura, porque cada nodo tiene que guardarlas todas."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.161,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Además cada operación destruye un poquito de XRP 10 drops, la parte más chica de la moneda."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.359,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como el depósito de un alquiler, queda apartado mientras usas el lugar."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.603,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Ojo, el saldo que ves incluye la reserva. Si intentas mandar todo, la operación falla."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.41,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un detalle que evita sorpresas, mira el video completo en el canal."
+  }
+]

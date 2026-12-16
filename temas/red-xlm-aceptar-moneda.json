@@ -1,0 +1,149 @@
+{
+  "slug": "red-xlm-aceptar-moneda",
+  "titulo": "Una red donde tenés que aceptar cada moneda",
+  "nivel": "Redes",
+  "descripcion": "En Stellar, antes de recibir un activo tenés que aceptarlo con una línea de confianza. Para qué sirve y qué protege.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Stellar.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Stellar: aceptar cada moneda antes de recibirla | Cripto desde cero",
+    "descripcion": "LÍNEAS DE CONFIANZA\n\nEn Stellar no te pueden mandar cualquier moneda: primero tenés que aceptarla.\n\nEN ESTE VIDEO\n1. Qué es una línea de confianza\n2. Qué protege\n3. Qué cuesta\n\nLA IDEA CLAVE\nDecir que sí antes de recibir.\n\nGLOSARIO\n- Línea de confianza: permiso que das para recibir un activo.\n- Reserva mínima: saldo que la cuenta tiene que mantener.\n\nOJO CON\nAceptá solo activos de emisores que conozcas: cualquiera puede crear uno con cualquier nombre.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Stellar #XLM #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "stellar",
+      "trustline",
+      "línea de confianza",
+      "xlm reserva",
+      "stellar activos",
+      "seguridad cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Primero",
+        "aceptar"
+      ],
+      "sub": "Stellar y sus monedas",
+      "icono": "check",
+      "orbita": [
+        "billetera",
+        "moneda",
+        "candado",
+        "alerta"
+      ],
+      "vo": "En la mayoría de las redes te pueden mandar cualquier moneda. En Stellar, primero tenés que aceptarla."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Línea de",
+        "confianza"
+      ],
+      "terminos": [
+        {
+          "termino": "Línea de confianza",
+          "definicion": "Tu **permiso** para recibir un activo.",
+          "icono": "check"
+        }
+      ],
+      "vo": "Ese permiso se llama línea de confianza: decís sí, acepto este activo de este emisor."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "protege"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Sin monedas basura",
+          "cue": "basura"
+        }
+      ],
+      "vo": "Protege contra monedas basura: nadie te puede llenar la cuenta de activos que no pediste."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Reserva",
+        "mínima"
+      ],
+      "icono": "alcancia",
+      "etiquetas": [
+        {
+          "text": "Cada cuenta mantiene saldo",
+          "cue": "saldo"
+        }
+      ],
+      "vo": "Además, cada cuenta y cada línea de confianza exigen mantener un pequeño saldo de XLM como reserva."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Cuidado con el emisor",
+      "items": [
+        {
+          "text": "Cualquiera crea un activo",
+          "cue": "crea"
+        },
+        {
+          "text": "Mismo nombre, otro emisor",
+          "cue": "emisor"
+        }
+      ],
+      "consejo": {
+        "text": "Aceptá solo emisores conocidos.",
+        "cue": "conocidos"
+      },
+      "vo": "Cuidado: cualquiera crea un activo con el nombre que quiera. Aceptá solo los de emisores conocidos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El emisor",
+        "manda"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Puede congelar",
+          "cue": "congelar"
+        }
+      ],
+      "vo": "Y recordá que el emisor puede tener controles: por ejemplo, congelar ese activo en tu cuenta."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Aceptás antes",
+          "cue": "antes"
+        },
+        {
+          "text": "Sin basura",
+          "cue": "basura"
+        },
+        {
+          "text": "Mirá el emisor",
+          "cue": "emisor"
+        }
+      ],
+      "vo": "Aceptás antes de recibir, evitás la basura y mirás siempre el emisor. El video completo de Stellar está en el canal.",
+      "proximo": "Stellar: pagos baratos entre países (video completo)"
+    }
+  ]
+}

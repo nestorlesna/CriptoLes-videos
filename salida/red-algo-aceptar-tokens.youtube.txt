@@ -1,0 +1,36 @@
+TÍTULO
+Algorand: por qué hay que aceptar un token antes de recibirlo | Cripto desde cero
+
+DESCRIPCIÓN
+PARA RECIBIR UN TOKEN, PRIMERO ACEPTALO
+
+En Algorand, cada cuenta acepta los tokens que quiere recibir. Eso evita basura, pero abre una trampa.
+
+EN ESTE VIDEO
+1. La regla
+2. El saldo mínimo
+3. La trampa
+
+LA IDEA CLAVE
+Nadie puede llenarte la cuenta de tokens sin permiso.
+
+GLOSARIO
+- Aceptar un token: autorizar a tu cuenta a recibirlo.
+- Saldo mínimo: lo que una cuenta debe tener para existir.
+
+OJO CON
+Leé qué firmás: aceptar un token desconocido no tiene premio.
+
+SERIE LAS GRANDES REDES · Video completo: Algorand: la red del sorteo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Algorand #Tokens #Seguridad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+algorand opt in, aceptar token, algorand, estafas cripto, asa, criptomonedas en español, cripto desde cero, las grandes redes

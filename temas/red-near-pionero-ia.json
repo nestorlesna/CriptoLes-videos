@@ -1,0 +1,152 @@
+{
+  "slug": "red-near-pionero-ia",
+  "titulo": "Un pionero de la IA que armó una blockchain",
+  "nivel": "Redes",
+  "descripcion": "Uno de los autores del artículo que dio origen a la IA moderna cofundó Near. Por qué terminó en una blockchain.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Near.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El pionero de la IA que fundó Near | Cripto desde cero",
+    "descripcion": "DE LA IA A LA BLOCKCHAIN\n\nEscribió parte de la base de la IA actual. Después armó una blockchain.\n\nEN ESTE VIDEO\n1. El artículo de 2017\n2. Por qué una blockchain\n3. La vuelta a la IA\n\nLA IDEA CLAVE\nUn problema de pagos lo llevó a cripto.\n\nGLOSARIO\n- Inteligencia artificial: programas que aprenden de datos.\n- Agente: programa que actúa por su cuenta.\n\nOJO CON\nUn fundador famoso no garantiza que el proyecto funcione.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Near #IA #Historia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "near",
+      "illia polosukhin",
+      "transformers",
+      "ia blockchain",
+      "near ai",
+      "historia near",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "De la IA",
+        "a cripto"
+      ],
+      "sub": "El origen de Near",
+      "icono": "computadora",
+      "orbita": [
+        "libro",
+        "mundo",
+        "persona",
+        "foco"
+      ],
+      "vo": "Uno de los autores del artículo que dio origen a la inteligencia artificial moderna fundó una blockchain."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2017",
+      "head": [
+        "Un artículo",
+        "famoso"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "La base de la IA actual",
+          "cue": "base"
+        }
+      ],
+      "vo": "En 2017, un grupo publicó un artículo con una nueva forma de construir inteligencia artificial. Hoy es la base de todo."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2018",
+      "head": [
+        "Primero,",
+        "IA"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Un proyecto de IA",
+          "cue": "proyecto"
+        }
+      ],
+      "vo": "En 2018, uno de esos autores fundó Near, al principio como un proyecto de inteligencia artificial."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El problema",
+        "de pagar"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Gente en varios países",
+          "cue": "países"
+        }
+      ],
+      "vo": "Tenían que pagarle a gente en varios países, y mandar dinero era lento y caro. Ahí giraron a blockchain."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2026",
+      "head": [
+        "La vuelta",
+        "a la IA"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Agentes y privacidad",
+          "cue": "Agentes"
+        }
+      ],
+      "vo": "Años después, Near volvió a la inteligencia artificial: agentes con cuenta propia y cómputo privado."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Fundador famoso",
+      "items": [
+        {
+          "text": "No garantiza resultados",
+          "cue": "garantiza"
+        },
+        {
+          "text": "Mirá qué funciona hoy",
+          "cue": "hoy"
+        }
+      ],
+      "consejo": {
+        "text": "Juzgá el proyecto, no el nombre.",
+        "cue": "nombre"
+      },
+      "vo": "Ojo: un fundador famoso no garantiza que el proyecto funcione. Juzgá lo que funciona hoy, no el nombre."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un pionero de la IA",
+          "cue": "pionero"
+        },
+        {
+          "text": "Un problema de pagos",
+          "cue": "pagos"
+        },
+        {
+          "text": "La vuelta a la IA",
+          "cue": "vuelta"
+        }
+      ],
+      "vo": "Un pionero de la IA, un problema de pagos y la vuelta a la IA. El video completo de Near está en el canal.",
+      "proximo": "Near: una red pensada para ser fácil (video completo)"
+    }
+  ]
+}

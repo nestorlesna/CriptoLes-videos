@@ -1,0 +1,149 @@
+{
+  "slug": "red-arc-comision-en-dolares",
+  "titulo": "Pagar la comisión con el mismo dólar",
+  "nivel": "Redes",
+  "descripcion": "En Arc mandás USDC y pagás la comisión en USDC, alrededor de un centavo. Por qué eso importa para empresas y personas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Arc.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Arc: comisiones en USDC | Cripto desde cero",
+    "descripcion": "COMISIÓN EN DÓLARES\n\nEn la mayoría de las redes, para mandar dólares digitales necesitás otra moneda. En Arc, no.\n\nEN ESTE VIDEO\n1. El problema de siempre\n2. Qué hace Arc\n3. Para quién sirve\n\nLA IDEA CLAVE\nMandás dólares y pagás en dólares.\n\nGLOSARIO\n- Comisión: lo que pagás para usar la red.\n- Ficha de la red: la moneda propia que muchas redes exigen para operar.\n\nOJO CON\nRevisá siempre en qué red estás mandando USDC: hay versiones en muchas redes.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Arc #USDC #Comisiones #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "arc",
+      "usdc gas",
+      "comisiones en usdc",
+      "circle",
+      "monedas estables",
+      "pagos",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Comisión en",
+        "dólares"
+      ],
+      "sub": "Arc y USDC",
+      "icono": "moneda",
+      "orbita": [
+        "billetera",
+        "billete",
+        "cruz",
+        "check"
+      ],
+      "vo": "Tenés dólares digitales y querés mandarlos. Pero la red te pide otra moneda para la comisión. ¿Te pasó?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El problema",
+        "de siempre"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Necesitás otra ficha",
+          "cue": "ficha"
+        }
+      ],
+      "vo": "En casi todas las redes, para mover USDC necesitás también la ficha de la red, solo para la comisión."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Arc"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Comisión en USDC",
+          "cue": "USDC"
+        }
+      ],
+      "vo": "En Arc, mandás USDC y la comisión también la pagás en USDC. No necesitás ninguna otra moneda."
+    },
+    {
+      "kind": "concepto",
+      "badge": "~1 CENTAVO",
+      "head": [
+        "Un costo",
+        "previsible"
+      ],
+      "icono": "billete",
+      "etiquetas": [
+        {
+          "text": "Fácil de presupuestar",
+          "cue": "presupuestar"
+        }
+      ],
+      "vo": "La comisión ronda un centavo y es previsible: una empresa puede presupuestarla sin sorpresas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Para",
+        "empresas"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Sin fichas volátiles"
+        }
+      ],
+      "vo": "Para una empresa es clave: no tiene que comprar ni guardar una ficha que cambia de precio."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Revisá la red",
+      "items": [
+        {
+          "text": "USDC está en muchas redes",
+          "cue": "muchas"
+        },
+        {
+          "text": "Elegí la correcta",
+          "cue": "correcta"
+        }
+      ],
+      "consejo": {
+        "text": "Probá con poco.",
+        "cue": "poco"
+      },
+      "vo": "Ojo: USDC existe en muchas redes. Antes de enviar, elegí la red correcta y probá con poco."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Mandás dólares",
+          "cue": "Mandás"
+        },
+        {
+          "text": "Pagás en dólares",
+          "cue": "Pagás"
+        },
+        {
+          "text": "Revisá la red",
+          "cue": "red"
+        }
+      ],
+      "vo": "Mandás dólares, pagás en dólares y revisás la red. El video completo de Arc está en el canal.",
+      "proximo": "Arc: la red de los creadores de USDC (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+TÍTULO
+Kaspa Crescendo: diez bloques por segundo con minería | Cripto desde cero
+
+DESCRIPCIÓN
+DIEZ BLOQUES POR SEGUNDO
+
+Con Crescendo, en mayo de 2025, Kaspa multiplicó por diez sus bloques, sin dejar la minería.
+
+EN ESTE VIDEO
+1. Qué fue Crescendo
+2. Por qué se puede
+3. Lo que no cambia
+
+LA IDEA CLAVE
+Rapidez sin dejar la minería.
+
+GLOSARIO
+- Crescendo: la actualización de Kaspa de mayo de 2025.
+- Rust: lenguaje de programación rápido y seguro.
+
+OJO CON
+Que algo aparezca confirmado en segundos no lo hace imposible de revertir en un ataque.
+
+SERIE LAS GRANDES REDES · Video completo: Kaspa: muchos bloques a la vez (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Kaspa #Crescendo #KAS #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+kaspa crescendo, kaspa 10 bps, kaspa, kas, minería, criptomonedas en español, cripto desde cero, las grandes redes

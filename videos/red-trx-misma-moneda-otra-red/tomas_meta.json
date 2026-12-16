@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 7.114,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El mismo dólar digital existe en Tron, en Ethereum y en otras redes. Mandarlo por la equivocada puede hacerte perder todo."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.631,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "USDT no vive en un solo lugar, hay una versión en cada red, con su propio formato y su propio estándar."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.233,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Elegís la red, revisás el estándar, copías la dirección, envías."
+  },
+  {
+    "id": "04",
+    "duration_s": 8.923,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La red Tron usa direcciones TRC-20 con comisiones bajas. Ethereum usa ERC-20, otra red y otro formato."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.171,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El error clásico, misma moneda, otra red. La billetera no siempre frena y lo perdido no vuelve."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.038,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Antes de enviar, chequea tres cosas, red correcta, estándar correcto y dirección completa."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.948,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La misma moneda puede vivir en varias redes, revisa siempre. Mira el video completo en el canal."
+  }
+]

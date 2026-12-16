@@ -1,0 +1,36 @@
+TÍTULO
+Hedera: el algoritmo patentado que pasó a ser código abierto | Cripto desde cero
+
+DESCRIPCIÓN
+EL ALGORITMO QUE ESTABA PATENTADO
+
+A diferencia de Bitcoin o Ethereum, el algoritmo de Hedera estuvo patentado. Desde 2022 es código abierto.
+
+EN ESTE VIDEO
+1. Por qué era raro
+2. Qué cambió en 2022
+3. Hiero
+
+LA IDEA CLAVE
+En una red abierta, cualquiera debería poder copiarla.
+
+GLOSARIO
+- Patente: derecho exclusivo a usar un invento.
+- Código abierto: código que cualquiera puede ver y usar.
+
+OJO CON
+Código abierto no quiere decir que cualquiera pueda validar en la red.
+
+SERIE LAS GRANDES REDES · Video completo: Hedera: una red gobernada por empresas (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Hedera #Hiero #CodigoAbierto #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+hedera patente, hiero, hashgraph, código abierto, fundación linux, criptomonedas en español, cripto desde cero, las grandes redes

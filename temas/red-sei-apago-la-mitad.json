@@ -1,0 +1,161 @@
+{
+  "slug": "red-sei-apago-la-mitad",
+  "titulo": "La red que votó apagar su mitad",
+  "nivel": "Redes",
+  "descripcion": "Sei tenía dos mundos, Cosmos y Ethereum. En 2025 su comunidad votó quedarse solo con Ethereum. Por qué y qué cambia.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sei.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Sei apagó su mitad Cosmos | Cripto desde cero",
+    "descripcion": "APAGAR LA MITAD\n\nUna red con dos mundos votó apagar uno. Se quedó solo con Ethereum.\n\nEN ESTE VIDEO\n1. Qué eran los dos mundos\n2. Qué se votó\n3. Qué cambia para vos\n\nLA IDEA CLAVE\nUna sola dirección es más simple que dos.\n\nGLOSARIO\n- Cosmos: herramientas para crear blockchains propias.\n- Transición: pasar de un sistema viejo a uno nuevo.\n\nOJO CON\nEn cada cambio de este tipo aparecen estafas que ofrecen hacerlo por vos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sei #Ethereum #Cosmos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "sei",
+      "sip-3",
+      "sei evm",
+      "cosmos",
+      "migración",
+      "sei network",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Apagar",
+        "la mitad"
+      ],
+      "sub": "Sei, 2025",
+      "icono": "balanza",
+      "orbita": [
+        "red",
+        "billetera",
+        "grupo",
+        "cruz"
+      ],
+      "vo": "Una red funcionaba con dos mundos al mismo tiempo. Su comunidad votó apagar uno. ¿Por qué?"
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "mundos"
+      ],
+      "a": {
+        "titulo": "Cosmos",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Direcciones sei",
+            "cue": "sei"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Ethereum",
+        "icono": "billetera",
+        "items": [
+          {
+            "text": "Direcciones 0x",
+            "cue": "0x"
+          }
+        ]
+      },
+      "vo": "Sei tenía el mundo Cosmos, con direcciones que empezaban con sei, y el mundo Ethereum, con direcciones 0x."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Muy",
+        "confuso"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "Dos direcciones",
+          "cue": "direcciones"
+        }
+      ],
+      "vo": "Para un usuario era confuso: dos direcciones para lo mismo y errores al enviar."
+    },
+    {
+      "kind": "concepto",
+      "badge": "MAYO 2025",
+      "head": [
+        "La",
+        "votación"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Quedarse con Ethereum",
+          "cue": "Ethereum"
+        }
+      ],
+      "vo": "En mayo de 2025, la comunidad votó retirar el mundo Cosmos y quedarse solo con el de Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por qué",
+        "Ethereum"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Programadores y billeteras",
+          "cue": "billeteras"
+        }
+      ],
+      "vo": "¿Por qué Ethereum? Porque ahí están los programadores, las billeteras y las herramientas que todos usan."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Si tenías fondos",
+      "items": [
+        {
+          "text": "Seguí avisos oficiales",
+          "cue": "oficiales"
+        },
+        {
+          "text": "Nadie te ayuda por mensaje",
+          "cue": "mensaje"
+        }
+      ],
+      "consejo": {
+        "text": "Nunca des tus palabras."
+      },
+      "vo": "Si tenías fondos en el formato viejo, seguí los avisos oficiales. Nadie legítimo te ayuda por mensaje privado."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Dos mundos",
+          "cue": "mundos"
+        },
+        {
+          "text": "Votó uno"
+        },
+        {
+          "text": "Más simple",
+          "cue": "simple"
+        }
+      ],
+      "vo": "Dos mundos, uno votado y una red más simple. El video completo de Sei está en el canal.",
+      "proximo": "Sei: de red de trading a red compatible con Ethereum (video completo)"
+    }
+  ]
+}

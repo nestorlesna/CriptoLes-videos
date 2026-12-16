@@ -1,0 +1,36 @@
+TÍTULO
+Blobs: los paquetes de datos que abarataron las capas 2 | Cripto desde cero
+
+DESCRIPCIÓN
+BLOBS: PAQUETES DE DATOS BARATOS
+
+Un blob es un paquete de datos que una red publica en otra. Ethereum y Celestia compiten por ofrecerlos.
+
+EN ESTE VIDEO
+1. Qué es un blob
+2. Los blobs de Ethereum
+3. Los de Celestia
+
+LA IDEA CLAVE
+Más barato o más ligado a Ethereum: esa es la elección de cada rollup.
+
+GLOSARIO
+- Blob: paquete de datos que una red publica en otra.
+- Rollup: red que ejecuta aparte.
+
+OJO CON
+Comisiones bajas no quieren decir que la red sea gratis de asegurar.
+
+SERIE LAS GRANDES REDES · Video completo: Celestia: una red que solo guarda datos (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Blobs #Celestia #Ethereum #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+blobs, celestia, ethereum, rollups, capa 2, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,159 @@
+{
+  "slug": "red-strk-sin-ceremonia",
+  "titulo": "Una prueba sin ceremonia secreta",
+  "nivel": "Redes",
+  "descripcion": "Muchas pruebas de conocimiento cero necesitan una ceremonia con números secretos. Las STARK, no. Por qué importa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Starknet.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Pruebas STARK: sin ceremonia secreta | Cripto desde cero",
+    "descripcion": "SIN CEREMONIA\n\nAlgunas pruebas necesitan que alguien genere y destruya números secretos. Las STARK no.\n\nEN ESTE VIDEO\n1. Qué es una ceremonia\n2. Por qué es un riesgo\n3. Qué hace distinta a STARK\n\nLA IDEA CLAVE\nSi no hay secreto, nadie puede guardarlo.\n\nGLOSARIO\n- Ceremonia: generación de números secretos que después se destruyen.\n- Función hash: convierte datos en una huella fija.\n\nOJO CON\nSin ceremonia no significa sin riesgos: el software también puede fallar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Starknet #STARK #ConocimientoCero #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "pruebas stark",
+      "stark vs snark",
+      "starknet",
+      "conocimiento cero",
+      "ceremonia zk",
+      "criptografía",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin",
+        "ceremonia"
+      ],
+      "sub": "Las pruebas STARK",
+      "icono": "lupa",
+      "orbita": [
+        "candado",
+        "grupo",
+        "escudo",
+        "computadora"
+      ],
+      "vo": "Algunas pruebas matemáticas necesitan una ceremonia secreta para funcionar. Las de Starknet, no."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Una",
+        "ceremonia"
+      ],
+      "terminos": [
+        {
+          "termino": "Ceremonia",
+          "definicion": "Generar números secretos y **destruirlos** después.",
+          "icono": "grupo"
+        }
+      ],
+      "vo": "Una ceremonia es cuando un grupo genera números secretos al principio y después los destruye."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "riesgo"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Si alguien los guarda",
+          "cue": "guarda"
+        },
+        {
+          "text": "Podría falsificar pruebas",
+          "cue": "pruebas"
+        }
+      ],
+      "vo": "El riesgo: si alguien se guardara esos números, podría fabricar pruebas falsas sin que nadie lo note."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "STARK es",
+        "transparente"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Sin secretos",
+          "cue": "secretos"
+        },
+        {
+          "text": "Matemática pública",
+          "cue": "pública"
+        }
+      ],
+      "vo": "Una prueba STARK es transparente: no hay secretos iniciales. Todo sale de matemática pública."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Sin llave",
+        "que perder"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "llave",
+        "label": "Llave maestra",
+        "cue": "llave maestra"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "escudo",
+        "label": "Sin llave",
+        "cue": "llave"
+      },
+      "vo": "Es como una cerradura que no tiene llave maestra: si no existe, nadie la puede robar ni copiar."
+    },
+    {
+      "kind": "concepto",
+      "badge": "ADEMÁS",
+      "head": [
+        "Pensada para",
+        "el futuro"
+      ],
+      "icono": "cohete",
+      "etiquetas": [
+        {
+          "text": "Resistente a cuánticas",
+          "cue": "cuánticas"
+        }
+      ],
+      "vo": "Además, como se basa en funciones hash, se considera resistente a las computadoras cuánticas del futuro."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Otras usan ceremonia",
+          "cue": "ceremonia"
+        },
+        {
+          "text": "STARK no tiene secretos",
+          "cue": "secretos"
+        },
+        {
+          "text": "Pensada para el futuro",
+          "cue": "futuro"
+        }
+      ],
+      "vo": "Otras usan ceremonia, STARK no tiene secretos y está pensada para el futuro. El video completo de Starknet está en el canal.",
+      "proximo": "Starknet: la red de las pruebas STARK (video completo)"
+    }
+  ]
+}

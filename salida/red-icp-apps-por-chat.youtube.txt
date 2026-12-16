@@ -1,0 +1,36 @@
+TÍTULO
+Crear apps por chat con IA en Internet Computer | Cripto desde cero
+
+DESCRIPCIÓN
+CREAR UNA APP ESCRIBIENDO EN UN CHAT
+
+Una herramienta llamada Caffeine permite describir una app con palabras y la publica en Internet Computer.
+
+EN ESTE VIDEO
+1. Cómo funciona
+2. Por qué en esta red
+3. Qué cuidar
+
+LA IDEA CLAVE
+La app queda alojada en la red, sin servidor aparte.
+
+GLOSARIO
+- Inteligencia artificial: programas que generan texto o código a partir de instrucciones.
+- Canister: programa de Internet Computer.
+
+OJO CON
+Una app hecha por IA puede tener errores de seguridad. No guardes ahí datos delicados sin revisarla.
+
+SERIE LAS GRANDES REDES · Video completo: Internet Computer: una nube en la blockchain (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#InternetComputer #IA #Caffeine #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+caffeine icp, internet computer, apps con ia, icp, no code, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,36 @@
+TÍTULO
+Kaspa: una red minada que no descarta bloques | Cripto desde cero
+
+DESCRIPCIÓN
+UNA RED QUE NO DESCARTA BLOQUES
+
+Kaspa reemplaza la cadena por un grafo de bloques: cada bloque puede apuntar a varios anteriores.
+
+EN ESTE VIDEO
+1. El problema de Bitcoin
+2. El grafo de bloques
+3. Qué permite
+
+LA IDEA CLAVE
+Si llegan dos a la vez, se quedan los dos.
+
+GLOSARIO
+- BlockDAG: grafo de bloques con varios padres.
+- Bloque descartado: bloque válido que pierde la carrera.
+
+OJO CON
+Más bloques no significa más seguridad: sigue dependiendo de la potencia honesta.
+
+SERIE LAS GRANDES REDES · Video completo: Kaspa: muchos bloques a la vez (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Kaspa #BlockDAG #KAS #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+kaspa, blockdag, kas, minería, ghostdag, criptomonedas en español, cripto desde cero, las grandes redes

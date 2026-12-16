@@ -1,0 +1,36 @@
+TÍTULO
+¿Por qué zkSync está en la etapa cero? | Cripto desde cero
+
+DESCRIPCIÓN
+ETAPA CERO
+
+Una red con pruebas matemáticas puede estar por debajo de una red optimista en independencia. Te explico por qué.
+
+EN ESTE VIDEO
+1. Qué son las etapas
+2. Por qué zkSync está en cero
+3. Qué es la ventana de salida
+
+LA IDEA CLAVE
+Si el que cambia las reglas puede hacerlo de un día para otro, la matemática no alcanza.
+
+GLOSARIO
+- Etapa: nivel de independencia de una capa 2 frente a su equipo.
+- Ventana de salida: tiempo para irte antes de un cambio de código.
+
+OJO CON
+Una red en etapa cero depende de que el equipo actúe bien.
+
+SERIE LAS GRANDES REDES · Video completo: zkSync: pruebas matemáticas en vez de confianza (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#zkSync #CapasDos #Seguridad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+zksync etapa 0, etapas capa 2, l2beat, seguridad capa 2, zksync, rollup zk, criptomonedas en español, cripto desde cero, las grandes redes

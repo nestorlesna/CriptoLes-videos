@@ -1,0 +1,154 @@
+{
+  "slug": "red-algo-el-sorteo",
+  "titulo": "Un sorteo secreto en cada bloque",
+  "nivel": "Redes",
+  "descripcion": "En Algorand, en cada bloque se sortea en secreto quién propone y quién vota. Nadie sabe quién fue elegido hasta que ya votó.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Algorand.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Algorand: un sorteo secreto para elegir quién valida | Cripto desde cero",
+    "descripcion": "UN SORTEO SECRETO EN CADA BLOQUE\n\nAlgorand elige al azar, en secreto y en cada paso, a las cuentas que proponen y votan los bloques.\n\nEN ESTE VIDEO\n1. Cómo es el sorteo\n2. Por qué es secreto\n3. Qué lo hace seguro\n\nLA IDEA CLAVE\nCuando sabés quién votó, ya votó.\n\nGLOSARIO\n- Sorteo criptográfico: elección al azar que nadie puede falsificar.\n- Comité: grupo elegido para votar.\n\nOJO CON\nMás ALGO da más chances en el sorteo: la seguridad depende de cómo están repartidos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Algorand #ALGO #Consenso #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "algorand",
+      "sorteo criptográfico",
+      "vrf",
+      "consenso",
+      "algo",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un sorteo",
+        "secreto"
+      ],
+      "sub": "El caso Algorand",
+      "icono": "regalo",
+      "orbita": [
+        "grupo",
+        "candado",
+        "check",
+        "pregunta"
+      ],
+      "vo": "Imaginá una votación donde nadie sabe quién vota hasta que ya votó. Así funciona Algorand."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cada uno",
+        "tira su dado"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "En secreto",
+          "cue": "en secreto"
+        },
+        {
+          "text": "Con su clave",
+          "cue": "su clave"
+        }
+      ],
+      "vo": "En cada bloque, cada cuenta tira su dado en secreto, usando su clave."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Algunos",
+        "salen"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Más ALGO, más chances",
+          "cue": "más chances"
+        }
+      ],
+      "vo": "Algunos salen elegidos para proponer o votar. Cuantos más ALGO tenés, más chances."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Muestran",
+        "la prueba"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Cualquiera la verifica",
+          "cue": "verifica"
+        }
+      ],
+      "vo": "Al votar, muestran la prueba de que salieron sorteados. Cualquiera la verifica."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Un jurado",
+        "secreto"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grupo",
+        "label": "Jurado conocido",
+        "cue": "conocido"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "pregunta",
+        "label": "Jurado secreto",
+        "cue": "secreto"
+      },
+      "nota": {
+        "text": "No hay a quién sobornar.",
+        "cue": "sobornar"
+      },
+      "vo": "Es como un jurado secreto en vez de uno conocido: no hay a quién sobornar de antemano."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El reparto importa",
+      "items": [
+        {
+          "text": "Más monedas, más peso",
+          "cue": "más peso"
+        }
+      ],
+      "consejo": "Mirá cómo están repartidas.",
+      "vo": "Pero más monedas dan más peso. La seguridad depende de cómo están repartidas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Dado secreto",
+          "cue": "dado"
+        },
+        {
+          "text": "Prueba verificable",
+          "cue": "prueba"
+        },
+        {
+          "text": "Nadie a quién sobornar",
+          "cue": "sobornar"
+        }
+      ],
+      "vo": "Un dado secreto, una prueba verificable y nadie a quién sobornar. El video completo de Algorand está en el canal.",
+      "proximo": "Algorand: la red del sorteo (video completo)"
+    }
+  ]
+}

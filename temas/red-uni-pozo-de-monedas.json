@@ -1,0 +1,159 @@
+{
+  "slug": "red-uni-pozo-de-monedas",
+  "titulo": "Un intercambio sin nadie del otro lado",
+  "nivel": "Redes",
+  "descripcion": "Uniswap cambia monedas con pozos de dos monedas y una fórmula, sin comprador ni vendedor. Cómo funciona un fondo de liquidez.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Unichain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cómo funciona Uniswap: un pozo de dos monedas | Cripto desde cero",
+    "descripcion": "UN POZO DE DOS MONEDAS\n\nEn Uniswap no hay nadie que te compre: hay un pozo de dos monedas y una fórmula.\n\nEN ESTE VIDEO\n1. El pozo\n2. La fórmula del precio\n3. Quién pone las monedas\n\nLA IDEA CLAVE\nCuanto más sacás de una moneda, más cara se pone.\n\nGLOSARIO\n- Fondo de liquidez: pozo de dos monedas que permite cambiar.\n- Proveedor de liquidez: quien pone monedas en el pozo a cambio de comisiones.\n\nOJO CON\nPoner monedas en un pozo tiene riesgo: si los precios se mueven mucho, podés terminar con menos valor.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Uniswap #Unichain #DeFi #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "uniswap",
+      "cómo funciona uniswap",
+      "fondo de liquidez",
+      "amm",
+      "defi",
+      "unichain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Nadie del",
+        "otro lado"
+      ],
+      "sub": "Cómo funciona Uniswap",
+      "icono": "intercambio",
+      "orbita": [
+        "alcancia",
+        "moneda",
+        "persona",
+        "pregunta"
+      ],
+      "vo": "Cuando cambiás monedas en Uniswap, no hay nadie del otro lado que te compre. ¿Entonces quién?"
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Un pozo de",
+        "dos monedas"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "alcancia",
+        "label": "Un pozo",
+        "cue": "pozo"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "intercambio",
+        "label": "Ponés una, sacás otra",
+        "cue": "Ponés"
+      },
+      "vo": "Hay un pozo con dos monedas, por ejemplo ether y dólares digitales. Ponés una y sacás la otra. El pozo es tu contraparte."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "fórmula"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Más sacás, más cara",
+          "cue": "más cara"
+        }
+      ],
+      "vo": "Una fórmula fija el precio según cuánto hay de cada una: cuanto más sacás de una moneda, más cara se pone la siguiente unidad."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Quién pone",
+        "las monedas?"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Cualquiera",
+          "cue": "Cualquiera"
+        },
+        {
+          "text": "Cobra comisiones",
+          "cue": "comisiones"
+        }
+      ],
+      "vo": "Cualquiera puede poner monedas en el pozo y, a cambio, cobra una parte de las comisiones de cada cambio."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Poner monedas tiene riesgo",
+      "items": [
+        {
+          "text": "Si los precios se mueven mucho",
+          "cue": "mueven"
+        },
+        {
+          "text": "Podés terminar con menos",
+          "cue": "menos"
+        }
+      ],
+      "consejo": {
+        "text": "Las comisiones no siempre compensan.",
+        "cue": "compensan"
+      },
+      "vo": "Poner monedas tiene riesgo: si los precios se mueven mucho, podés terminar con menos valor. Las comisiones no siempre compensan."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2025",
+      "head": [
+        "Su propia",
+        "red"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Unichain",
+          "cue": "Unichain"
+        }
+      ],
+      "vo": "Uniswap creció tanto que en 2025 abrió su propia red, Unichain, pensada para hacer estos cambios más rápidos y baratos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un pozo de monedas",
+          "cue": "pozo"
+        },
+        {
+          "text": "Una fórmula de precio",
+          "cue": "fórmula"
+        },
+        {
+          "text": "Cualquiera aporta",
+          "cue": "aporta"
+        }
+      ],
+      "vo": "Un pozo de monedas, una fórmula de precio y cualquiera que aporta. El video completo de Unichain está en el canal.",
+      "proximo": "Unichain: la red de un exchange descentralizado (video completo)"
+    }
+  ]
+}

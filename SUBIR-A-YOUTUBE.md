@@ -66,6 +66,20 @@ Si Chrome bloquea el `fetch` a localhost (en VidesoEjercicios pasó algunas vece
 - Al terminar, **revisar Contenido → Shorts y Contenido → Vídeos** buscando «Borrador» y huecos en las fechas, y sacar de
   ahí los ids que falten.
 
+**Tanda del 16/12/2026 (22 videos: Tron, XRP Ledger y TON con sus Shorts, y el largo de Cardano).** Las funciones `abrir`,
+`fin`, `focoFecha`, `focoHora`, `cerrarConf`, `esperarSubida` y `elegir` ya están en `plantilla/studio-helpers.js`.
+- Con `browser_batch` entran de 2 a 4 Shorts por pedido (cada uno: `abrir`+`up` → coma → `vis`+`focoFecha` → fecha + Enter →
+  `focoHora` → hora → clic en «Visibilidad» → `fin`).
+- **Trampa nueva:** la ventana «Se está subiendo» del video anterior **vuelve a aparecer** sobre la subida siguiente y se lleva
+  lo que se escribe (la hora queda en 0:00; `fin` lo detecta y no programa). Si se toca su «Cerrar» con otra subida abierta,
+  **se cierra también esa subida y se cancela** (pasó dos veces: hubo que subir de nuevo). Por eso `fin` espera a que termine
+  la subida antes de cerrar la confirmación, y recién después se abre el siguiente.
+- **Largos:** `fin(slug, fecha, '12:00', false)` y después `esperarSubida()` varias veces hasta «terminó» (cada llamada a JS
+  tiene que durar menos de 45 s). Unos 5–8 min por largo de ~90 MB.
+- **Listas nuevas** (Crear → Nueva lista de reproducción): título y descripción, Visibilidad Pública, orden **«Ordenados
+  manualmente en YouTube»**, «Añadir vídeos» → `elegir([...slugs en orden])` → Hecho → Crear. El orden en que se tildan es el
+  orden de la lista: no hace falta reordenar.
+
 ## Listas de reproducción (desde el 13/12/2026)
 
 Todo video que se sube **va también a su lista**, en su lugar. Las listas son públicas y están en **orden manual**: el
@@ -80,6 +94,10 @@ orden automático de YouTube («fecha de publicación») no ordena bien los vide
 | Polygon a fondo: el video largo y todos los Shorts | `PLAcUUj_DP77I` | `polygon` y los `red-pol-*` |
 | Solana a fondo: los videos largos y todos los Shorts | `PLGeeAYXTzoU8` | `solana-1-historia`, `solana-2-tecnico` y los `red-sol-*` |
 | BNB Chain a fondo: el video largo y todos los Shorts | `PLQdx4pZg-3zI` | `bnb-chain` y los `red-bnb-*` |
+| Tron a fondo: el video largo y todos los Shorts | `PLc32H99QnWCI` | `tron` y los `red-trx-*` |
+| XRP Ledger a fondo: el video largo y todos los Shorts | `PLW9umAuPJcYE` | `xrp-ledger` y los `red-xrp-*` |
+| TON a fondo: el video largo y todos los Shorts | `PLX3K0U1MD5Fk` | `ton` y los `red-ton-*` |
+| Cardano a fondo: el video largo y todos los Shorts | `PLIiaZZnLmCVU` | `cardano` (los `red-ada-*` todavía no están subidos: van al final) |
 
 Link de cada una: `https://www.youtube.com/playlist?list=<Id>`.
 
@@ -116,8 +134,16 @@ Un video por día: **Shorts 18:00, largos 12:00** (Uruguay), como dice `PLAN-RED
 | 17 al 25/1/2027 | 9 Shorts de Solana | programados el 13/12 |
 | 26/1/2027 | largo `bnb-chain` (12:00) | programado el 13/12 |
 | 27/1 al 2/2/2027 | 7 Shorts de BNB Chain | programados el 13/12 |
+| 3/2/2027 | largo `tron` (12:00) | programado el 16/12 |
+| 4 al 9/2/2027 | 6 Shorts de Tron | programados el 16/12 |
+| 10/2/2027 | largo `xrp-ledger` (12:00) | programado el 16/12 |
+| 11 al 16/2/2027 | 6 Shorts de XRP Ledger | programados el 16/12 |
+| 17/2/2027 | largo `ton` (12:00) | programado el 16/12 |
+| 18 al 23/2/2027 | 6 Shorts de TON | programados el 16/12 |
+| 24/2/2027 | largo `cardano` (12:00) | programado el 16/12 |
 
-El próximo video libre es el **3/2/2027**. Los 40 Shorts de esta tanda tienen voz Chatterbox; los 3 largos, Piper.
+El próximo video libre es el **25/2/2027** (para los Shorts de Cardano, cuando estén renderizados). Los 40 Shorts de la tanda
+del 13/12 tienen voz Chatterbox y los 3 largos, Piper. Los 22 videos del 16/12 tienen todos voz Chatterbox.
 
 ---
 

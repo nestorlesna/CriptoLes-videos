@@ -1,0 +1,141 @@
+{
+  "slug": "red-kas-halving-mensual",
+  "titulo": "Un halving que pasa todos los meses",
+  "nivel": "Redes",
+  "descripcion": "Kaspa no corta la emisión a la mitad de golpe: la baja un poco cada mes, y en un año queda a la mitad. Cómo funciona.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Kaspa.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Kaspa: un halving repartido en doce meses | Cripto desde cero",
+    "descripcion": "UN HALVING QUE PASA TODOS LOS MESES\n\nLa emisión de Kaspa baja un poco cada mes. Al cabo de un año, queda a la mitad.\n\nEN ESTE VIDEO\n1. Bitcoin, de golpe\n2. Kaspa, de a poco\n3. El tope\n\nLA IDEA CLAVE\nDoce pasos chicos en lugar de un salto.\n\nGLOSARIO\n- Emisión: monedas nuevas que crea la red.\n- Halving: corte a la mitad de la emisión.\n\nOJO CON\nUn equipo de minería gana un poco menos cada mes: hacé las cuentas antes de comprar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Kaspa #Halving #KAS #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "kaspa halving",
+      "emisión kaspa",
+      "kaspa",
+      "kas",
+      "minería",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Halving",
+        "mensual"
+      ],
+      "sub": "La emisión de Kaspa",
+      "icono": "reloj",
+      "orbita": [
+        "moneda",
+        "bitcoin",
+        "grafico",
+        "computadora"
+      ],
+      "vo": "Bitcoin corta su emisión a la mitad cada cuatro años. Kaspa lo hace un poquito cada mes."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Bitcoin"
+      ],
+      "icono": "bitcoin",
+      "etiquetas": [
+        {
+          "text": "De golpe",
+          "cue": "de golpe"
+        }
+      ],
+      "vo": "En Bitcoin, la emisión baja a la mitad de golpe, cada cuatro años."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Kaspa"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Un poco cada mes",
+          "cue": "cada mes"
+        }
+      ],
+      "vo": "En Kaspa baja un poco cada mes, sin saltos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En un",
+        "año"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "La mitad",
+          "cue": "la mitad"
+        }
+      ],
+      "vo": "Al cabo de un año, los doce pasos chicos dejan la emisión a la mitad."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "tope"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Unos 28.700 millones",
+          "cue": "28.700 millones"
+        }
+      ],
+      "vo": "Así se acerca a un tope de unos 28.700 millones de monedas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Para mineros",
+      "items": [
+        {
+          "text": "Menos premio cada mes",
+          "cue": "menos premio"
+        }
+      ],
+      "consejo": "Hacé las cuentas antes.",
+      "vo": "Para mineros: un equipo gana menos premio cada mes. Hacé las cuentas antes de comprar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Baja cada mes",
+          "cue": "cada mes"
+        },
+        {
+          "text": "Mitad en un año",
+          "cue": "un año"
+        },
+        {
+          "text": "Hacé las cuentas",
+          "cue": "cuentas"
+        }
+      ],
+      "vo": "Baja cada mes, la mitad en un año, y hacé las cuentas. El video completo de Kaspa está en el canal.",
+      "proximo": "Kaspa: muchos bloques a la vez (video completo)"
+    }
+  ]
+}

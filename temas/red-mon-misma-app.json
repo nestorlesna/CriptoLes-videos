@@ -1,0 +1,153 @@
+{
+  "slug": "red-mon-misma-app",
+  "titulo": "La misma aplicación, en otra red",
+  "nivel": "Redes",
+  "descripcion": "Una app de Ethereum puede funcionar en Monad sin cambiar una línea. Qué significa para usuarios y qué hay que revisar.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Monad.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Monad: la misma aplicación en otra red | Cripto desde cero",
+    "descripcion": "LA MISMA APP\n\nMuchas aplicaciones de Ethereum aparecen también en Monad, idénticas. ¿Son lo mismo?\n\nEN ESTE VIDEO\n1. Por qué se copian fácil\n2. Qué es igual\n3. Qué es distinto\n\nLA IDEA CLAVE\nMismo programa, otros fondos y otros riesgos.\n\nGLOSARIO\n- Compatible: que funciona igual en otra red.\n- Despliegue: publicar una aplicación en una red.\n\nOJO CON\nCada versión de una app en otra red tiene sus propios fondos, su propia liquidez y sus propios riesgos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monad #DeFi #Ethereum #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "monad",
+      "apps ethereum",
+      "evm compatible",
+      "defi monad",
+      "multichain",
+      "mon",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La misma",
+        "app"
+      ],
+      "sub": "Ethereum y Monad",
+      "icono": "celular",
+      "orbita": [
+        "computadora",
+        "red",
+        "lupa",
+        "moneda"
+      ],
+      "vo": "Abrís una aplicación conocida y ves que también está en Monad, idéntica. ¿Es lo mismo?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin cambiar",
+        "nada"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Mismo código",
+          "cue": "código"
+        }
+      ],
+      "vo": "Como Monad es compatible con Ethereum, una aplicación puede publicarse ahí sin cambiar su código."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que es",
+        "igual"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Pantallas y reglas",
+          "cue": "reglas"
+        }
+      ],
+      "vo": "Lo igual: las pantallas, las reglas del programa y tu dirección de billetera."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que es",
+        "distinto"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Otros fondos",
+          "cue": "fondos"
+        },
+        {
+          "text": "Otra red",
+          "cue": "red"
+        }
+      ],
+      "vo": "Lo distinto: los fondos de esa versión, cuánta gente la usa y la red que la sostiene."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Copias",
+        "falsas"
+      ],
+      "icono": "anzuelo",
+      "etiquetas": [
+        {
+          "text": "Revisá la dirección oficial",
+          "cue": "oficial"
+        }
+      ],
+      "vo": "Además, en redes nuevas aparecen copias falsas de apps conocidas. Entrá siempre desde el sitio oficial."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Antes de usarla",
+      "items": [
+        {
+          "text": "¿Es la oficial?",
+          "cue": "oficial"
+        },
+        {
+          "text": "¿Cuánta gente la usa?",
+          "cue": "usa"
+        }
+      ],
+      "consejo": {
+        "text": "Probá con poco.",
+        "cue": "poco"
+      },
+      "vo": "Antes de usarla, preguntá si es la versión oficial y cuánta gente la usa. Y probá con poco."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Mismo programa",
+          "cue": "programa"
+        },
+        {
+          "text": "Otros fondos",
+          "cue": "fondos"
+        },
+        {
+          "text": "Revisá la oficial",
+          "cue": "oficial"
+        }
+      ],
+      "vo": "Mismo programa, otros fondos y siempre la versión oficial. El video completo de Monad está en el canal.",
+      "proximo": "Monad: Ethereum en paralelo (video completo)"
+    }
+  ]
+}

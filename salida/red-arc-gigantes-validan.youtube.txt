@@ -1,0 +1,36 @@
+TÍTULO
+Arc: una red validada por gigantes financieros | Cripto desde cero
+
+DESCRIPCIÓN
+VALIDAN GIGANTES
+
+En Arc no valida cualquiera: validan instituciones financieras aprobadas.
+
+EN ESTE VIDEO
+1. Qué es la prueba de autoridad
+2. Quiénes validan
+3. Qué implica
+
+LA IDEA CLAVE
+Confiable para bancos, no neutral.
+
+GLOSARIO
+- Prueba de autoridad: validan participantes conocidos y aprobados.
+- Validador: quien confirma los bloques.
+
+OJO CON
+Pocos validadores conocidos pueden frenar o bloquear si se lo ordenan.
+
+SERIE LAS GRANDES REDES · Video completo: Arc: la red de los creadores de USDC (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Arc #Circle #Validadores #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+arc, circle arc, prueba de autoridad, validadores, blackrock, visa, criptomonedas en español, cripto desde cero, las grandes redes

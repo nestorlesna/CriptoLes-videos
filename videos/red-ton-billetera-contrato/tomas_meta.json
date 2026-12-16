@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.032,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En Ton, tu billetera no es solo una dirección, es un pequeño programa que vive en la red."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.912,
+    "score": 0.947,
+    "faltan": [],
+    "oido": "En Ethereum una cuenta común es una clave, en Tone cada billetera es un contrato con su propio código."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.584,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Por eso hay versiones de billetera. Con la misma frase semilla, cada versión puede mostrar otra dirección."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.558,
+    "score": 0.944,
+    "faltan": [],
+    "oido": "Además, el contrato se instala la primera vez que lo usas para enviar y eso paga una comisión."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.889,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como una caja con cerradura programable, da más opciones, como pagos en lote, pero hay que entenderla."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.397,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Si no ves tus fondos, revisá la versión de billetera y nunca escribas tu frase en sitios que te la pidan."
+  },
+  {
+    "id": "07",
+    "duration_s": 3.396,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un detalle que confunde a muchos, mira el video completo en el canal."
+  }
+]

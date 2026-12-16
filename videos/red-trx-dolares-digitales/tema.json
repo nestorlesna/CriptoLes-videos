@@ -1,0 +1,186 @@
+{
+  "slug": "red-trx-dolares-digitales",
+  "titulo": "¿Por qué tantos dólares digitales viajan por Tron?",
+  "nivel": "Redes",
+  "descripcion": "Barato, rápido y llegó primero: cómo una red se volvió la ruta preferida de las estables.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Tron.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Por qué tantos dólares digitales viajan por Tron? | Cripto desde cero",
+    "descripcion": "DÓLARES DIGITALES EN TRON\n\nCerca de la mitad de todos los dólares digitales de Tether viven en Tron. No fue casualidad: fue precio, velocidad y una ventaja de arranque.\n\nEN ESTE VIDEO\n1. Por qué Tron se volvió la ruta de las estables\n2. Qué gana el usuario y qué paga\n3. La dependencia del emisor\n\nLA IDEA CLAVE\nTron no es la red más grande: es una de las autopistas principales del dólar digital.\n\nGLOSARIO\n- Stablecoin: una moneda que promete valer siempre un dólar.\n- Emisor: la empresa que crea y puede congelar esa moneda.\n\nOJO CON\nBarato no significa sin riesgo. El emisor de la stablecoin puede congelar fondos por orden legal.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tron #USDT #Stablecoins #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "tron",
+      "usdt en tron",
+      "dólares digitales",
+      "stablecoins",
+      "trc20",
+      "por qué tron",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Los dólares",
+        "eligen Tron"
+      ],
+      "sub": "Barato, rápido y primero",
+      "icono": "mundo",
+      "orbita": [
+        "mundo",
+        "moneda",
+        "reloj",
+        "check"
+      ],
+      "vo": "Cerca de la mitad de los dólares digitales de Tether viven en Tron. No fue casualidad."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La ruta",
+        "del dólar"
+      ],
+      "sub": "Una red de pagos, no de promesas",
+      "icono": "mundo",
+      "orbita": [
+        "moneda",
+        "reloj",
+        "banco",
+        "billetera"
+      ],
+      "vo": "Tron es una red de pagos barata y rápida. Y llegó antes que las demás a los dólares digitales."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "llega"
+      ],
+      "nodos": [
+        {
+          "icono": "banco",
+          "label": "Tether emite",
+          "cue": "Tether emite"
+        },
+        {
+          "icono": "red",
+          "label": "Entra a la red",
+          "cue": "Entra a la red"
+        },
+        {
+          "icono": "billetera",
+          "label": "Tu billetera",
+          "cue": "tu billetera"
+        },
+        {
+          "icono": "mensaje",
+          "label": "Lo enviás",
+          "cue": "lo enviás"
+        }
+      ],
+      "vo": "Tether emite el dólar en Tron. Entra a la red, llega a tu billetera y lo enviás a otra persona en segundos."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Por qué",
+        "gana"
+      ],
+      "a": {
+        "titulo": "Otras redes",
+        "icono": "cadena",
+        "items": [
+          {
+            "text": "Comisiones más altas",
+            "cue": "comisiones son más altas"
+          },
+          {
+            "text": "Más lentas",
+            "cue": "más lentas"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Tron",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Centavos",
+            "cue": "centavos"
+          },
+          {
+            "text": "Segundos",
+            "cue": "segundos"
+          }
+        ]
+      },
+      "vo": "En otras cadenas las comisiones son más altas y las transferencias, más lentas. En Tron, centavos y segundos."
+    },
+    {
+      "kind": "claves",
+      "badge": "LA VENTAJA",
+      "head": [
+        "Barato",
+        "y rápido"
+      ],
+      "items": [
+        {
+          "text": "Cerca de la mitad del USDT",
+          "cue": "la mitad"
+        },
+        {
+          "text": "Llegó primero",
+          "cue": "llegó primero"
+        },
+        {
+          "text": "Los exchanges ya la aceptaban",
+          "cue": "exchanges"
+        }
+      ],
+      "vo": "La ventaja se retroalimenta: la mitad de los dólares de Tether vive en Tron, llegó primero y los exchanges ya la aceptaban."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "La otra",
+        "cara"
+      ],
+      "titulo": "No todo es gratis",
+      "items": [
+        {
+          "text": "Depende de Tether",
+          "cue": "depende de Tether"
+        },
+        {
+          "text": "El emisor puede congelar",
+          "cue": "puede congelar"
+        }
+      ],
+      "consejo": "Barato no significa sin riesgo.",
+      "vo": "Pero la fama depende de Tether, y el emisor puede congelar fondos por orden legal. Barato no significa sin riesgo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Barato y rápido",
+        "Cerca de la mitad del USDT",
+        "Depende de un emisor"
+      ],
+      "proximo": "Tron: la ruta del dólar digital (video completo)",
+      "vo": "Tron mueve dólares porque es barato, rápido y llegó primero. Mirá el video completo en el canal."
+    }
+  ]
+}

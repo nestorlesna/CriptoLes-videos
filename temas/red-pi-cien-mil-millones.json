@@ -1,0 +1,143 @@
+{
+  "slug": "red-pi-cien-mil-millones",
+  "titulo": "100.000 millones de monedas",
+  "nivel": "Redes",
+  "descripcion": "Pi tiene un tope de 100.000 millones de monedas. Cómo se reparten entre pioneros, equipo y fundación, y por qué importa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Pi Network.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Pi Network: 100.000 millones de monedas y cómo se reparten | Cripto desde cero",
+    "descripcion": "100.000 MILLONES DE MONEDAS\n\nEl reparto de Pi: 65 % para pioneros, 20 % para el equipo, 10 % para la fundación y 5 % para liquidez.\n\nEN ESTE VIDEO\n1. El tope\n2. El reparto\n3. Lo que no circula\n\nLA IDEA CLAVE\nLo que no circula hoy puede salir mañana.\n\nGLOSARIO\n- Tope: cantidad máxima de monedas.\n- Liquidez: facilidad para cambiar una moneda.\n\nOJO CON\nUn 20 % para el equipo es una porción grande. Mirá cuándo se libera.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#PiNetwork #Tokenomics #Pi #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "pi network supply",
+      "pi tokenomics",
+      "pi network",
+      "100 mil millones",
+      "pi coin",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "100.000",
+        "millones"
+      ],
+      "sub": "Las monedas de Pi",
+      "icono": "moneda",
+      "orbita": [
+        "grupo",
+        "edificio",
+        "grafico",
+        "candado"
+      ],
+      "vo": "Bitcoin tiene 21 millones de monedas. Pi tiene un tope de 100.000 millones. ¿Quién las tiene?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Pioneros"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "65 %",
+          "cue": "65 %"
+        }
+      ],
+      "vo": "El 65 % es para los pioneros, que se reparte a lo largo de los años."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Equipo"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "20 %",
+          "cue": "20 %"
+        }
+      ],
+      "vo": "El 20 % es para el equipo que creó la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Fundación y",
+        "liquidez"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "10 %",
+          "cue": "10 %"
+        },
+        {
+          "text": "5 %",
+          "cue": "5 %"
+        }
+      ],
+      "vo": "El 10 % es para la fundación, y el 5 % para que se pueda cambiar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "No todo",
+        "circula"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Se libera de a poco",
+          "cue": "de a poco"
+        }
+      ],
+      "vo": "Gran parte todavía no circula y se libera de a poco."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que no circula",
+      "items": [
+        {
+          "text": "Puede salir mañana",
+          "cue": "mañana"
+        }
+      ],
+      "consejo": "Mirá cuándo se libera.",
+      "vo": "Lo que no circula hoy puede salir mañana. Mirá cuándo se libera."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Tope de 100.000 millones",
+          "cue": "100.000"
+        },
+        {
+          "text": "20 % del equipo",
+          "cue": "equipo"
+        },
+        {
+          "text": "Se libera de a poco",
+          "cue": "libera"
+        }
+      ],
+      "vo": "Tope de 100.000 millones, 20 % del equipo, y se libera de a poco. El video completo de Pi Network está en el canal.",
+      "proximo": "Pi Network: minar desde el celular (video completo)"
+    }
+  ]
+}

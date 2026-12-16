@@ -1,0 +1,36 @@
+TÍTULO
+¿Qué gana Coinbase con Base? El negocio de una red | Cripto desde cero
+
+DESCRIPCIÓN
+EL NEGOCIO DE UNA RED
+
+Base cobra las comisiones, le paga a Ethereum por guardar los datos y la empresa se queda con la diferencia.
+
+EN ESTE VIDEO
+1. Quién cobra la comisión
+2. Qué le paga a Ethereum
+3. Por qué conviene saberlo
+
+LA IDEA CLAVE
+Una red de empresa existe porque le conviene a la empresa. No es malo, pero cambia quién decide.
+
+GLOSARIO
+- Secuenciador: el que ordena las operaciones en una capa 2.
+- Capa 2: red que procesa afuera y entrega resultados a Ethereum.
+
+OJO CON
+Que una empresa gane con la red no la vuelve insegura, pero sí le da poder sobre las reglas.
+
+SERIE LAS GRANDES REDES · Video completo: Base: la red de una casa de cambio (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Base #Coinbase #Secuenciador #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+base coinbase, negocio base, secuenciador, capa 2, comisiones base, ethereum, criptomonedas en español, cripto desde cero, las grandes redes

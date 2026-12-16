@@ -1,0 +1,721 @@
+{
+  "slug": "monad",
+  "titulo": "Monad: Ethereum en paralelo",
+  "red": "Monad",
+  "color": "#836EF9",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Sei: de red de trading a red compatible con Ethereum",
+  "miniatura": {
+    "ticker": "MON",
+    "titulo": [
+      "Monad",
+      "**Ethereum**",
+      "**en paralelo**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Monad explicada: Ethereum en paralelo | Cripto desde cero",
+    "descripcion": "Monad — Una capa 1 que ejecuta las aplicaciones de Ethereum en paralelo. Promete miles de operaciones por segundo sin que nadie reescriba su código. Qué trucos usa y qué exige a cambio.\n\nVigésima novena entrega de la serie sobre las grandes redes. Con ejemplos claros: por qué Ethereum ejecuta las operaciones de a una, cómo Monad las ejecuta a la vez sin romper nada, qué es la ejecución diferida, en qué se diferencia de una capa 2 y cómo fue el reparto de su token.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Ejecución en serie: procesar las operaciones de a una.\n• Ejecución diferida: ponerse de acuerdo en el orden primero y ejecutar después.\n• Compatible con Ethereum: mismas aplicaciones y direcciones.\n• Filtro de cuentas falsas: descartar cuentas creadas solo para cobrar más de un reparto.\n\nOJO CON\nCompatible con Ethereum no es lo mismo que segura como Ethereum: Monad tiene sus propios validadores y su propia seguridad. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Monad #MON #Ethereum #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "monad",
+      "monad explicada",
+      "qué es monad",
+      "mon token",
+      "ejecución paralela",
+      "evm paralela",
+      "monad airdrop",
+      "capa 1",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 29",
+        "titulo": [
+          "Monad",
+          "**Ethereum**",
+          "**en paralelo**"
+        ],
+        "sub": "El cuello de botella de Ethereum",
+        "ticker": "MON",
+        "vo": "Ethereum tiene miles de aplicaciones y millones de usuarios, pero procesa las operaciones de una forma bastante vieja: de a una, en fila. Las capas 2 resolvieron parte del problema sacando operaciones de la red principal. Monad propone otra cosa: una red propia, compatible con las aplicaciones de Ethereum, que ejecute muchas operaciones a la vez. La red principal abrió en noviembre de 2025, después de años de espera y de un reparto de su token, MON, a más de doscientas mil personas. En este video vamos a ver por qué Ethereum va de a una, qué trucos usa Monad para ir en paralelo, en qué se diferencia de una capa 2 y qué exige a cambio. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Por qué Ethereum va de a una?",
+              "cue": "de a una"
+            },
+            {
+              "text": "¿Cómo ir en paralelo sin romper nada?",
+              "cue": "romper"
+            },
+            {
+              "text": "¿Capa 1 o capa 2?",
+              "cue": "capa"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: por qué Ethereum ejecuta las operaciones de a una, si las computadoras modernas pueden hacer muchas cosas a la vez. Segunda: cómo se puede ir en paralelo sin romper las aplicaciones que fueron escritas para ir de a una. Tercera: si Monad es compatible con Ethereum, por qué no es una capa 2, y qué cambia eso para tu seguridad."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale",
+      "sub": "Ingenieros de la velocidad",
+      "icono": "cohete",
+      "vo": "Capítulo dos. El equipo de Monad viene de un mundo donde los milisegundos valen plata.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De la idea a la red",
+          "eventos": [
+            {
+              "fecha": "2022",
+              "titulo": "Nace Monad",
+              "detalle": "Ex operadores de alta frecuencia",
+              "cue": "En 2022"
+            },
+            {
+              "fecha": "2024",
+              "titulo": "Gran ronda",
+              "detalle": "225 millones de dólares",
+              "cue": "En 2024"
+            },
+            {
+              "fecha": "oct 2025",
+              "titulo": "Reparto anunciado",
+              "detalle": "Más de 200.000 personas",
+              "cue": "En octubre de 2025"
+            },
+            {
+              "fecha": "nov 2025",
+              "titulo": "Red principal y MON",
+              "detalle": "Venta pública incluida",
+              "cue": "En noviembre de 2025"
+            }
+          ],
+          "vo": "Monad nació en 2022, fundada por Keone Hon y James Hunsaker, que venían de una empresa de operaciones financieras de alta frecuencia, donde se compite por milisegundos. En 2024 consiguió una ronda de 225 millones de dólares, liderada por Paradigm, el mismo fondo que vimos en Tempo. En octubre de 2025 anunció el reparto de su token. Y en noviembre de 2025 abrió la red principal, junto con MON, después de una venta pública en una plataforma de una casa de cambio muy grande."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Mucha espera, mucha expectativa",
+          "items": [
+            {
+              "text": "Años de red de prueba",
+              "cue": "años de red de prueba"
+            },
+            {
+              "text": "Comunidad atraída por el reparto",
+              "cue": "atraída"
+            },
+            {
+              "text": "Expectativas altísimas",
+              "cue": "expectativas"
+            }
+          ],
+          "consejo": {
+            "text": "Cuanto más grande la expectativa, más fuerte la desilusión posible.",
+            "cue": "desilusión"
+          },
+          "vo": "Monad tuvo años de red de prueba, con una comunidad enorme, en buena parte atraída por la posibilidad de un reparto. Eso generó expectativas altísimas. Como vimos con Plasma, cuando una red llega con tanta expectativa, una parte de la gente se va apenas recibe su premio. Cuanto más grande la expectativa, más fuerte la desilusión posible. Conviene evaluar la red por lo que hace, no por el ruido de su lanzamiento."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Alta frecuencia",
+              "definicion": "Comprar y vender miles de veces por segundo con programas",
+              "cue": "Alta frecuencia"
+            },
+            {
+              "termino": "Ronda de inversión",
+              "definicion": "Dinero que ponen inversores a cambio de una parte",
+              "cue": "Ronda de inversión"
+            },
+            {
+              "termino": "Red de prueba",
+              "definicion": "Copia de la red donde se usa dinero sin valor",
+              "cue": "Red de prueba"
+            }
+          ],
+          "vo": "Tres palabras de este capítulo. Alta frecuencia: comprar y vender miles de veces por segundo con programas; es un mundo donde ganar un milisegundo vale mucho, y de ahí viene la obsesión de Monad por la velocidad. Ronda de inversión: dinero que ponen fondos a cambio de una parte del proyecto o de sus tokens. Red de prueba: una copia de la red donde se usan monedas sin valor, para probar; Monad tuvo la suya durante mucho tiempo, con millones de cuentas."
+        }
+      ]
+    },
+    {
+      "titulo": "Por qué Ethereum va de a una",
+      "sub": "Ejecución en serie",
+      "icono": "reloj",
+      "vo": "Capítulo tres. Para entender Monad, primero hay que entender el problema.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Una sola caja en el súper",
+          "a": {
+            "icono": "carrito",
+            "label": "Una caja",
+            "detalle": "Todos hacen la fila",
+            "cue": "una sola caja"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "grupo",
+            "label": "Muchas cajas",
+            "detalle": "Pero cuidado con lo compartido",
+            "cue": "muchas cajas"
+          },
+          "nota": {
+            "text": "El problema no es abrir cajas: es que dos no cobren el mismo producto.",
+            "cue": "el mismo producto"
+          },
+          "vo": "Ethereum funciona como un supermercado con una sola caja: todas las operaciones hacen la fila y se procesan de a una, en orden. Es simple, y garantiza que todos los nodos lleguen al mismo resultado. Abrir muchas cajas parece obvio, pero hay un detalle: si dos cajeros cobran el mismo producto, o descuentan del mismo saldo, el resultado se rompe. El problema no es abrir cajas: es que dos no cobren el mismo producto."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Ejecución en serie",
+              "definicion": "Procesar las operaciones de a una, en orden",
+              "cue": "Ejecución en serie"
+            },
+            {
+              "termino": "Ejecución en paralelo",
+              "definicion": "Procesar muchas a la vez",
+              "cue": "Ejecución en paralelo"
+            },
+            {
+              "termino": "Estado",
+              "definicion": "Todos los saldos y datos de la red en un momento",
+              "cue": "Estado"
+            }
+          ],
+          "vo": "Tres palabras. Ejecución en serie: procesar las operaciones de a una, en orden; es lo que hace Ethereum. Ejecución en paralelo: procesar muchas a la vez, aprovechando los muchos procesadores de una computadora moderna. Estado: todos los saldos y datos de la red en un momento dado. Cada operación cambia un poco el estado, y lo difícil es que, yendo en paralelo, el estado final sea exactamente el mismo que yendo de a una."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Monad y Aptos",
+          "cols": [
+            {
+              "titulo": "Aptos",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Lenguaje Move",
+                  "cue": "lenguaje Move"
+                },
+                {
+                  "text": "Aplicaciones propias",
+                  "cue": "aplicaciones propias"
+                }
+              ]
+            },
+            {
+              "titulo": "Monad",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Lenguaje de Ethereum",
+                  "cue": "lenguaje de Ethereum"
+                },
+                {
+                  "text": "Aplicaciones de Ethereum",
+                  "cue": "aplicaciones de Ethereum"
+                }
+              ]
+            }
+          ],
+          "vo": "Esta idea ya la vimos en Aptos, el video anterior: ejecutar todo a la vez y rehacer lo que choca. La diferencia es el mundo en el que se aplica. Aptos usa el lenguaje Move, con aplicaciones propias, escritas para esa red. Monad usa el lenguaje de Ethereum, y recibe las aplicaciones de Ethereum tal como están. Es más difícil, porque esas aplicaciones no se pensaron para ir en paralelo, pero abre la puerta a todo lo que ya existe en Ethereum."
+        }
+      ]
+    },
+    {
+      "titulo": "Cuatro trucos",
+      "sub": "Cómo Monad gana velocidad",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cuatro, modo técnico. Monad combina cuatro ideas para ir más rápido.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Las cuatro piezas",
+          "capas": [
+            {
+              "titulo": "Paralelo optimista",
+              "detalle": "Ejecutar a la vez y rehacer choques",
+              "icono": "chip",
+              "cue": "paralelo optimista"
+            },
+            {
+              "titulo": "Ejecución diferida",
+              "detalle": "Primero el orden, después la cuenta",
+              "icono": "reloj",
+              "cue": "ejecución diferida"
+            },
+            {
+              "titulo": "Consenso propio",
+              "detalle": "Bloques cada 0,4 segundos",
+              "icono": "grupo",
+              "cue": "consenso propio"
+            },
+            {
+              "titulo": "Base de datos propia",
+              "detalle": "Leer y escribir más rápido",
+              "icono": "servidor",
+              "cue": "base de datos propia"
+            }
+          ],
+          "vo": "Son cuatro piezas. Ejecución en paralelo optimista: igual que Aptos, ejecuta muchas operaciones a la vez y rehace las que chocan. Ejecución diferida: los validadores primero se ponen de acuerdo en el orden de las operaciones, y la ejecución se hace después, sin frenar el acuerdo. Un consenso propio, con bloques cada 0,4 segundos y finalidad en menos de un segundo. Y una base de datos propia, diseñada para leer y escribir saldos más rápido, que es donde se pierde más tiempo."
+        },
+        {
+          "kind": "flujo",
+          "head": "Ejecución diferida",
+          "nodos": [
+            {
+              "icono": "grupo",
+              "label": "Acuerdan el orden",
+              "detalle": "Sin ejecutar todavía",
+              "cue": "acuerdan el orden"
+            },
+            {
+              "icono": "computadora",
+              "label": "Ejecutan después",
+              "detalle": "Mientras se acuerda el próximo",
+              "cue": "ejecutan"
+            },
+            {
+              "icono": "check",
+              "label": "Resultado verificado",
+              "detalle": "En un bloque siguiente",
+              "cue": "resultado"
+            }
+          ],
+          "vo": "La ejecución diferida merece un ejemplo. En Ethereum, los validadores tienen que ejecutar las operaciones antes de aprobar un bloque, y eso frena todo. En Monad, primero acuerdan el orden, sin ejecutar todavía. Mientras se ponen de acuerdo en el bloque siguiente, ejecutan el anterior. Y el resultado se verifica en un bloque posterior. Es como una línea de montaje: cada etapa trabaja al mismo tiempo en una pieza distinta."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Línea de montaje",
+              "definicion": "Etapas que trabajan a la vez en piezas distintas",
+              "cue": "Línea de montaje"
+            },
+            {
+              "termino": "Disco",
+              "definicion": "Donde la computadora guarda datos de forma permanente",
+              "cue": "Disco"
+            }
+          ],
+          "vo": "Dos palabras para cerrar la parte técnica. Línea de montaje, o pipeline en inglés: dividir un trabajo en etapas que funcionan a la vez sobre piezas distintas; Monad la usa en todo su diseño. Disco: donde la computadora guarda datos de forma permanente. Leer del disco es mucho más lento que calcular, y por eso una red rápida necesita una base de datos que lea y escriba de forma muy eficiente."
+        }
+      ]
+    },
+    {
+      "titulo": "Capa 1 compatible, no capa 2",
+      "sub": "Las mismas aplicaciones, otra seguridad",
+      "icono": "red",
+      "vo": "Capítulo cinco. Monad usa las aplicaciones de Ethereum, pero no es parte de Ethereum.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Capa 2 o capa 1 compatible",
+          "cols": [
+            {
+              "titulo": "Capa 2",
+              "icono": "cadena",
+              "items": [
+                {
+                  "text": "Se apoya en Ethereum",
+                  "cue": "se apoya en Ethereum"
+                },
+                {
+                  "text": "Podés salir a Ethereum",
+                  "cue": "salir a Ethereum"
+                }
+              ]
+            },
+            {
+              "titulo": "Monad",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Seguridad propia",
+                  "cue": "seguridad propia"
+                },
+                {
+                  "text": "Puentes para entrar y salir",
+                  "cue": "puentes"
+                }
+              ]
+            }
+          ],
+          "vo": "Una capa 2, como Arbitrum o Base, se apoya en Ethereum: publica sus datos ahí, y si algo sale mal, podés salir a Ethereum. Monad es una capa 1 compatible: usa las mismas aplicaciones, las mismas direcciones y las mismas billeteras, pero tiene seguridad propia, con sus propios validadores. Para entrar y salir, usás puentes, como con cualquier otra red. Si Monad fallara, Ethereum no te protege."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Compatible no es lo mismo",
+          "items": [
+            {
+              "text": "Otra seguridad",
+              "cue": "otra seguridad"
+            },
+            {
+              "text": "Puentes con riesgo",
+              "cue": "puentes"
+            },
+            {
+              "text": "Mismas direcciones, otra red",
+              "cue": "otra"
+            }
+          ],
+          "consejo": {
+            "text": "Antes de enviar, confirmá en qué red estás.",
+            "cue": "en qué red estás"
+          },
+          "vo": "Compatible no es lo mismo. Monad tiene otra seguridad, la de sus validadores y su token. Los puentes para entrar y salir suman riesgo, porque son de lo más atacado en cripto. Y como las direcciones son iguales a las de Ethereum, es fácil confundirse: tu dirección es la misma, pero la red es otra. Antes de enviar, confirmá en qué red estás, y que quien recibe también esté ahí."
+        },
+        {
+          "kind": "ideas",
+          "head": "Lo que gana un programador",
+          "icono": "codigo",
+          "items": [
+            {
+              "text": "Sin reescribir nada",
+              "detalle": "El mismo código de Ethereum",
+              "cue": "sin reescribir"
+            },
+            {
+              "text": "Comisiones bajas",
+              "detalle": "Por tener mucho espacio",
+              "cue": "comisiones bajas"
+            },
+            {
+              "text": "Aplicaciones más ambiciosas",
+              "detalle": "Libros de órdenes, juegos",
+              "cue": "más ambiciosas"
+            }
+          ],
+          "vo": "¿Qué gana un programador? Lanzar sin reescribir nada: el mismo código que funciona en Ethereum funciona en Monad. Comisiones bajas, porque hay mucho espacio en cada bloque. Y la posibilidad de aplicaciones más ambiciosas, como intercambios con libros de órdenes o juegos, que en Ethereum serían carísimas. La diferencia con Starknet es total: allá hay que aprender otro lenguaje; acá, nada cambia para el programador."
+        }
+      ]
+    },
+    {
+      "titulo": "El token MON y el reparto",
+      "sub": "100.000 millones y un filtro duro",
+      "icono": "moneda",
+      "vo": "Capítulo seis. MON llegó con uno de los repartos más comentados de 2025.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "MON en números",
+          "datos": [
+            {
+              "valor": "100.000 M",
+              "etiqueta": "MON en total",
+              "cue": "100.000 millones"
+            },
+            {
+              "valor": "3 %",
+              "etiqueta": "repartido a la comunidad",
+              "cue": "3 %"
+            },
+            {
+              "valor": "+200.000",
+              "etiqueta": "personas habilitadas",
+              "cue": "200.000"
+            }
+          ],
+          "vo": "MON tiene un total de 100.000 millones de unidades. Paga las comisiones y se usa en la participación que sostiene la red. En el reparto a la comunidad se entregó cerca del 3 % del total, entre más de 200.000 personas habilitadas: usuarios de la red de prueba, miembros de comunidades y usuarios activos de otras redes. Una parte grande del resto quedó para el equipo, los inversores y la fundación, con liberaciones durante años."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "El filtro de cuentas falsas",
+          "items": [
+            {
+              "text": "Muchas cuentas quedaron afuera",
+              "cue": "quedaron afuera"
+            },
+            {
+              "text": "Reglas que nadie conocía antes",
+              "cue": "nadie conocía"
+            },
+            {
+              "text": "Quejas y malestar",
+              "cue": "quejas"
+            }
+          ],
+          "consejo": {
+            "text": "Los repartos no son derechos: las reglas las pone quien reparte.",
+            "cue": "las reglas las pone"
+          },
+          "vo": "El reparto vino con un filtro duro de cuentas falsas: personas que crean cientos de billeteras para cobrar varias veces. Muchas cuentas quedaron afuera, a veces de usuarios reales, con reglas que nadie conocía antes. Hubo quejas y malestar. Lo vimos con los puntos de Linea: los repartos no son derechos, las reglas las pone quien reparte. Si pasás meses usando una red solo por un posible premio, estás apostando."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Cuentas falsas",
+              "definicion": "Muchas billeteras de una misma persona para cobrar varias veces",
+              "cue": "Cuentas falsas"
+            },
+            {
+              "termino": "Venta pública",
+              "definicion": "Venta del token a cualquier interesado antes de que cotice",
+              "cue": "Venta pública"
+            }
+          ],
+          "vo": "Dos palabras. Cuentas falsas: muchas billeteras de una misma persona, creadas para cobrar varias veces un reparto; en inglés se dice sybil. Venta pública: una venta del token a cualquier interesado, antes de que empiece a cotizar en casas de cambio. La de Monad se hizo en una plataforma regulada de Estados Unidos, algo poco común, y con reglas de identificación. No cambia los riesgos del token, pero sí quién pudo comprar."
+        }
+      ]
+    },
+    {
+      "titulo": "Nodos más exigentes",
+      "sub": "Velocidad y hardware",
+      "icono": "servidor",
+      "vo": "Capítulo siete. Ir más rápido tiene un costo en las computadoras.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Qué hace falta para validar",
+          "cols": [
+            {
+              "titulo": "Ethereum",
+              "icono": "computadora",
+              "items": [
+                {
+                  "text": "Una computadora común",
+                  "cue": "computadora común"
+                },
+                {
+                  "text": "Cientos de miles de validadores",
+                  "cue": "cientos de miles"
+                }
+              ]
+            },
+            {
+              "titulo": "Monad",
+              "icono": "servidor",
+              "items": [
+                {
+                  "text": "Una computadora potente",
+                  "cue": "computadora"
+                },
+                {
+                  "text": "Pocos cientos",
+                  "cue": "pocos cientos"
+                }
+              ]
+            }
+          ],
+          "vo": "En Ethereum, validar se puede hacer con una computadora común, y hay cientos de miles de validadores. En Monad, hace falta una computadora más potente, con un disco muy rápido y mucha memoria, y la cantidad de validadores es mucho menor, de pocos cientos. El equipo dice que eligió un hardware razonable, sin llegar a los extremos de otras redes, pero la diferencia con Ethereum existe. Más velocidad suele significar menos participantes."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué se hace en Monad",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Intercambios y préstamos",
+              "detalle": "Las mismas apps de Ethereum",
+              "cue": "intercambios"
+            },
+            {
+              "text": "Libros de órdenes",
+              "detalle": "Aprovechando la velocidad",
+              "cue": "libros de órdenes"
+            },
+            {
+              "text": "Juegos y apps sociales",
+              "detalle": "Muchas operaciones chicas",
+              "cue": "juegos"
+            }
+          ],
+          "vo": "¿Qué se hace en Monad? Intercambios y préstamos, con muchas de las mismas aplicaciones de Ethereum, que llegaron sin cambios. Libros de órdenes, que aprovechan la velocidad para actualizar precios muchas veces por segundo. Y juegos y aplicaciones sociales, que necesitan muchas operaciones chicas y baratas. Como toda red nueva, muchas aplicaciones son recientes: conviene empezar con poco y preferir las que ya funcionan en otras redes."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en Monad.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "MON",
+              "color": "#836EF9",
+              "nombre": "MON",
+              "rol": "Comisiones y participación",
+              "cue": "MON"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether puenteado",
+              "rol": "Llega desde Ethereum",
+              "cue": "ether"
+            },
+            {
+              "ticker": "BTC",
+              "color": "#F7931A",
+              "nombre": "Bitcoin envuelto",
+              "rol": "Para préstamos",
+              "cue": "bitcoin envuelto"
+            }
+          ],
+          "vo": "MON paga las comisiones y sostiene la participación. USDC es el dólar digital principal. El ether puenteado llega desde Ethereum: no es ether nativo, sino una ficha que lo representa. Y el bitcoin envuelto se usa en préstamos. Fijate en algo: en una capa 2, el ether se paga directo; en Monad, la comisión se paga en MON, y el ether es solo un activo más que viene de afuera."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Apps de Ethereum sin cambios",
+                  "cue": "sin cambios"
+                },
+                {
+                  "text": "Rápida y barata",
+                  "cue": "rápida y barata"
+                },
+                {
+                  "text": "Ingeniería muy cuidada",
+                  "cue": "ingeniería"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Seguridad propia, no de Ethereum",
+                  "cue": "seguridad"
+                },
+                {
+                  "text": "Pocos validadores",
+                  "cue": "pocos validadores"
+                },
+                {
+                  "text": "Token con mucha concentración",
+                  "cue": "concentración"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: las aplicaciones de Ethereum funcionan sin cambios, es rápida y barata, y tiene una ingeniería muy cuidada. En contra: su seguridad es propia, no la de Ethereum; tiene pocos validadores comparada con Ethereum; y su token tiene mucha concentración en equipo, inversores y fundación. Es, quizás, la apuesta más directa a la idea de que Ethereum, tal como es, se puede hacer mucho más rápido."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Usar apps de Ethereum más barato",
+                  "cue": "más barato"
+                },
+                {
+                  "text": "Aplicaciones que necesitan velocidad",
+                  "cue": "necesitan velocidad"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Para guardar mucho tiempo",
+                  "cue": "guardar"
+                },
+                {
+                  "text": "Si es solo por premios",
+                  "cue": "por premios"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para usar aplicaciones de Ethereum más barato y para aplicaciones que necesitan velocidad. Pensalo dos veces para guardar montos grandes mucho tiempo, porque la red es nueva y tiene su propia seguridad, o si la usás solo por premios futuros, que ya vimos cómo pueden terminar."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Ethereum va de a una",
+              "cue": "de a una"
+            },
+            {
+              "text": "Monad ejecuta en paralelo",
+              "cue": "en paralelo"
+            },
+            {
+              "text": "Primero el orden, después la cuenta",
+              "cue": "después"
+            },
+            {
+              "text": "Capa 1 compatible, no capa 2",
+              "cue": "capa"
+            },
+            {
+              "text": "Un reparto con filtro duro",
+              "cue": "filtro duro"
+            }
+          ],
+          "proximoCue": "Sei",
+          "vo": "Recapitulando: Ethereum ejecuta de a una, como un súper con una sola caja. Monad ejecuta en paralelo y rehace lo que choca. Primero acuerda el orden y después hace la cuenta, como una línea de montaje. Es una capa 1 compatible, no una capa 2: mismas aplicaciones, otra seguridad. Y su token llegó con un reparto con filtro duro de cuentas falsas. En el próximo video vamos a ver Sei, una red que empezó pensada para operar en bolsa y terminó apostando todo a la compatibilidad con Ethereum. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

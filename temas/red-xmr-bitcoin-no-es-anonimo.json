@@ -1,0 +1,162 @@
+{
+  "slug": "red-xmr-bitcoin-no-es-anonimo",
+  "titulo": "Bitcoin no es anónimo",
+  "nivel": "Redes",
+  "descripcion": "En Bitcoin no hay nombres, pero todo queda a la vista para siempre. Por qué eso no es anonimato y qué intenta resolver Monero.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Monero.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Bitcoin no es anónimo: por qué existe Monero | Cripto desde cero",
+    "descripcion": "BITCOIN NO ES ANÓNIMO\n\nBitcoin usa direcciones sin nombre, pero todas las operaciones quedan públicas. Con un solo dato, se puede seguir tu historia.\n\nEN ESTE VIDEO\n1. Seudónimo no es anónimo\n2. Cómo te encuentran\n3. Qué hace Monero\n\nLA IDEA CLAVE\nUn alias que deja huellas.\n\nGLOSARIO\n- Seudónimo: un alias en lugar de tu nombre.\n- Rastreo: seguir el camino de las monedas en la cadena.\n\nOJO CON\nSi retirás de una casa de cambio a tu billetera, esa dirección ya está unida a tu nombre.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monero #Bitcoin #Privacidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bitcoin anónimo",
+      "privacidad bitcoin",
+      "monero",
+      "rastreo blockchain",
+      "seudónimo",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "No es",
+        "anónimo"
+      ],
+      "sub": "Bitcoin y la privacidad",
+      "icono": "lupa",
+      "orbita": [
+        "bitcoin",
+        "persona",
+        "candado",
+        "mundo"
+      ],
+      "vo": "Mucha gente cree que Bitcoin es anónimo. No lo es. Te muestro por qué en un minuto."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Todo a",
+        "la vista"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Montos",
+          "cue": "montos"
+        },
+        {
+          "text": "Direcciones",
+          "cue": "direcciones"
+        }
+      ],
+      "vo": "En Bitcoin, montos y direcciones quedan a la vista de todos, para siempre."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo te",
+        "encuentran"
+      ],
+      "nodos": [
+        {
+          "icono": "banco",
+          "label": "Comprás con documento",
+          "cue": "documento"
+        },
+        {
+          "icono": "billetera",
+          "label": "Retirás a tu billetera",
+          "cue": "retirás"
+        },
+        {
+          "icono": "lupa",
+          "label": "Siguen el rastro",
+          "cue": "rastro"
+        }
+      ],
+      "vo": "Comprás con tu documento, retirás a tu billetera y desde ahí siguen el rastro de todo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Seudónimo"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Un alias",
+          "cue": "alias"
+        },
+        {
+          "text": "Que deja huellas",
+          "cue": "huellas"
+        }
+      ],
+      "vo": "Bitcoin es seudónimo: usás un alias en lugar de tu nombre, pero el alias deja huellas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que",
+        "hace Monero"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Oculta quién",
+          "cue": "quién"
+        },
+        {
+          "text": "Y cuánto",
+          "cue": "cuánto"
+        }
+      ],
+      "vo": "Monero oculta quién manda, quién recibe y cuánto. Siempre, en todas las operaciones."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Tu dirección",
+      "items": [
+        {
+          "text": "Unida a tu nombre",
+          "cue": "tu nombre"
+        }
+      ],
+      "consejo": "Lo que hagas, se puede seguir.",
+      "vo": "Si retiraste de una casa de cambio, tu dirección ya está unida a tu nombre. Lo que hagas, se puede seguir."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Todo a la vista",
+          "cue": "a la vista"
+        },
+        {
+          "text": "Seudónimo",
+          "cue": "seudónimo"
+        },
+        {
+          "text": "Monero oculta",
+          "cue": "oculta"
+        }
+      ],
+      "vo": "Todo a la vista: Bitcoin es seudónimo, y Monero oculta. El video completo de Monero está en el canal.",
+      "proximo": "Monero: la moneda que esconde todo (video completo)"
+    }
+  ]
+}

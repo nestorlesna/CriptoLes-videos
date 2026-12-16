@@ -1,0 +1,36 @@
+TÍTULO
+Cuando un oráculo miente: robos sin errores en el código | Cripto desde cero
+
+DESCRIPCIÓN
+CUANDO UN ORÁCULO MIENTE
+
+Algunos de los robos más grandes de las finanzas cripto no rompieron el código: movieron el precio que leía el contrato.
+
+EN ESTE VIDEO
+1. El ataque paso a paso
+2. Por qué el contrato cumplió
+3. Cómo se evita
+
+LA IDEA CLAVE
+Un contrato es tan bueno como sus datos.
+
+GLOSARIO
+- Liquidación: venta forzada de una garantía en un préstamo.
+- Oráculo: servicio que lleva datos de afuera a una blockchain.
+
+OJO CON
+En préstamos y derivados, un precio mal tomado te puede liquidar aunque el mercado no se haya movido.
+
+SERIE LAS GRANDES REDES · Video completo: Chainlink: el puente entre las blockchains y el mundo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Chainlink #DeFi #Seguridad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+manipulación de oráculos, defi, chainlink, seguridad cripto, préstamos cripto, criptomonedas en español, cripto desde cero, las grandes redes

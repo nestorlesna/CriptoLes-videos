@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.829,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En Tron no pagas gas como en Ethereum, congelas TRX y recibís energía para usar la red."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.29,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Tron te da dos recursos, energía para contratos y ancho de banda para transferencias."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.334,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como un abono que se recarga, cada día volvés a tener energía. Si usás más de la que tenés, pagás aparte."
+  },
+  {
+    "id": "04",
+    "duration_s": 7.621,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Se congela TRX y se recibe energía para usar la red. Si falta, se quema TRX de tu saldo."
+  },
+  {
+    "id": "05",
+    "duration_s": 7.706,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En Ethereum pagás por operación con precio variable. En Tron congelás y usás con una cuota gratis diaria."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.481,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "No es gratis, inmovilizas monedas y tardas 14 días en recuperarlas. Barato no es lo mismo que gratis."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.247,
+    "score": 0.857,
+    "faltan": [],
+    "oido": "Tronc obra con energía, no con gas. Mira el video completo en el canal."
+  }
+]

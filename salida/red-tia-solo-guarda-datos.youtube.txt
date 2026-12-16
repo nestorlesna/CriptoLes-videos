@@ -1,0 +1,36 @@
+TÍTULO
+Celestia: una blockchain que no ejecuta nada | Cripto desde cero
+
+DESCRIPCIÓN
+UNA BLOCKCHAIN QUE NO EJECUTA NADA
+
+Celestia no tiene contratos ni aplicaciones propias: solo ordena y guarda datos que publican otras redes.
+
+EN ESTE VIDEO
+1. Qué hace y qué no
+2. Para quién trabaja
+3. Qué riesgo cambia
+
+LA IDEA CLAVE
+Hacer una sola cosa, pero para muchas redes.
+
+GLOSARIO
+- Rollup: red que ejecuta aparte y publica sus datos en otra.
+- Datos: el registro de lo que pasó en una red.
+
+OJO CON
+Que los datos estén en Celestia no hace seguro al rollup: cada uno tiene sus propios riesgos.
+
+SERIE LAS GRANDES REDES · Video completo: Celestia: una red que solo guarda datos (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Celestia #TIA #Modular #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+celestia, tia, blockchain modular, rollups, datos, criptomonedas en español, cripto desde cero, las grandes redes

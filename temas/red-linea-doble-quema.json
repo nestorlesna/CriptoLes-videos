@@ -1,0 +1,158 @@
+{
+  "slug": "red-linea-doble-quema",
+  "titulo": "Una red que quema dos monedas",
+  "nivel": "Redes",
+  "descripcion": "Cada comisión en Linea quema un poco de ether y compra y quema LINEA. Cómo funciona la doble quema y qué no garantiza.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Linea.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La doble quema de Linea explicada | Cripto desde cero",
+    "descripcion": "DOBLE QUEMA\n\nEn Linea, cada comisión destruye un poco de ether y un poco de LINEA.\n\nEN ESTE VIDEO\n1. Qué es quemar\n2. Cómo se reparte la comisión\n3. Qué no garantiza\n\nLA IDEA CLAVE\nLa quema ata el token al uso, pero no fija ningún valor.\n\nGLOSARIO\n- Quemar: mandar monedas a una dirección de la que nadie puede sacarlas.\n- Comisión neta: lo que queda después de pagar los costos.\n\nOJO CON\nSi hay poco uso, se quema poco. Y pueden liberarse otras monedas al mismo tiempo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Linea #Quema #LINEA #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "linea quema",
+      "doble quema",
+      "linea token",
+      "quemar cripto",
+      "burn",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Dos monedas",
+        "al fuego"
+      ],
+      "sub": "La quema de Linea",
+      "icono": "moneda",
+      "orbita": [
+        "alerta",
+        "intercambio",
+        "red",
+        "grafico"
+      ],
+      "vo": "En Linea, cada vez que alguien usa la red, se destruyen dos monedas distintas. ¿Cómo funciona?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Quemar"
+      ],
+      "terminos": [
+        {
+          "termino": "Quemar",
+          "definicion": "Enviar monedas a un lugar **sin salida**.",
+          "icono": "candado"
+        }
+      ],
+      "vo": "Quemar es enviar monedas a una dirección de la que nadie puede sacarlas. Dejan de existir para el uso."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Qué pasa con",
+        "la comisión"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Pagás en ether",
+          "cue": "Pagás"
+        },
+        {
+          "icono": "moneda",
+          "label": "20 %: se quema",
+          "cue": "20 %"
+        },
+        {
+          "icono": "intercambio",
+          "label": "80 %: compra LINEA",
+          "cue": "80 %"
+        }
+      ],
+      "vo": "Pagás en ether. Del neto, el 20 % se quema y el 80 % compra LINEA en el mercado para quemarlo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Atar al",
+        "uso"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Más uso, más quema",
+          "cue": "más uso"
+        }
+      ],
+      "vo": "La idea es atar el token al uso real: más uso de la red, más monedas quemadas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que no garantiza",
+      "items": [
+        {
+          "text": "Poco uso, poca quema",
+          "cue": "quema"
+        },
+        {
+          "text": "Otras monedas se liberan",
+          "cue": "liberan"
+        }
+      ],
+      "consejo": {
+        "text": "Quema no es valor garantizado.",
+        "cue": "garantizado"
+      },
+      "vo": "Lo que no garantiza: con poco uso se quema poco, y al mismo tiempo se liberan otras monedas. No es valor garantizado."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin",
+        "votos"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "LINEA no vota",
+          "cue": "vota"
+        }
+      ],
+      "vo": "Un detalle raro: LINEA no se usa para votar. Las decisiones las toman la empresa y un consorcio."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Se quema ether",
+          "cue": "ether"
+        },
+        {
+          "text": "Se compra y quema LINEA",
+          "cue": "LINEA"
+        },
+        {
+          "text": "Nada garantizado",
+          "cue": "garantizado"
+        }
+      ],
+      "vo": "Se quema ether, se compra y quema LINEA, y nada está garantizado. El video completo de Linea está en el canal.",
+      "proximo": "Linea: la capa 2 de los creadores de MetaMask (video completo)"
+    }
+  ]
+}

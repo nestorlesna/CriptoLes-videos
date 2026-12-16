@@ -1,0 +1,158 @@
+{
+  "slug": "red-tempo-carriles",
+  "titulo": "Un carril exclusivo para pagos",
+  "nivel": "Redes",
+  "descripcion": "En Tempo los pagos tienen espacio reservado en cada bloque, para que no se encarezcan cuando hay mucho movimiento. Cómo funciona.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Tempo.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Tempo: un carril exclusivo para pagos | Cripto desde cero",
+    "descripcion": "CARRIL EXCLUSIVO\n\nEn muchas redes, cuando hay furor por una aplicación, todos pagan más. Tempo reserva lugar para los pagos.\n\nEN ESTE VIDEO\n1. Por qué suben las comisiones\n2. Qué es un carril reservado\n3. Otras funciones para pagos\n\nLA IDEA CLAVE\nComo un carril exclusivo para colectivos.\n\nGLOSARIO\n- Congestión: mucha demanda de lugar en los bloques.\n- Pago en lote: muchos pagos en una sola operación.\n\nOJO CON\nUn carril reservado lo diseña quien controla la red: las reglas pueden cambiar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tempo #Pagos #Comisiones #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "tempo",
+      "carriles de pago",
+      "comisiones blockchain",
+      "congestión",
+      "stripe",
+      "pagos",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Carril",
+        "exclusivo"
+      ],
+      "sub": "Pagos en Tempo",
+      "icono": "intercambio",
+      "orbita": [
+        "reloj",
+        "bloque",
+        "moneda",
+        "grafico"
+      ],
+      "vo": "Cuando una aplicación se pone de moda, en muchas redes todos terminan pagando más. Tempo intenta evitarlo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "congestión"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Todos pujan por lugar",
+          "cue": "pujan"
+        }
+      ],
+      "vo": "Pasa por la congestión: muchos quieren entrar en el mismo bloque y pujan, y la comisión sube para todos."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Carril de",
+        "colectivos"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grupo",
+        "label": "Tránsito",
+        "cue": "Tránsito"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "check",
+        "label": "Carril exclusivo",
+        "cue": "exclusivo"
+      },
+      "vo": "Tempo reserva lugar para los pagos, como un carril exclusivo para colectivos en una avenida llena de tránsito."
+    },
+    {
+      "kind": "claves",
+      "badge": "ADEMÁS",
+      "head": [
+        "Funciones de",
+        "pagos"
+      ],
+      "items": [
+        {
+          "text": "Notas con el motivo",
+          "cue": "motivo"
+        },
+        {
+          "text": "Pagos en lote",
+          "cue": "Pagos"
+        }
+      ],
+      "vo": "Además suma funciones de pagos: notas con el motivo del pago y muchos pagos juntos en una sola operación."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Pensado para",
+        "empresas"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Sueldos y proveedores",
+          "cue": "Sueldos"
+        }
+      ],
+      "vo": "Está pensado para empresas: pagar sueldos o proveedores sin que una moda ajena les cambie el costo."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Las reglas las pone alguien",
+      "items": [
+        {
+          "text": "Quien controla la red",
+          "cue": "controla"
+        },
+        {
+          "text": "Pueden cambiar",
+          "cue": "cambiar"
+        }
+      ],
+      "consejo": {
+        "text": "Mirá quién decide.",
+        "cue": "decide"
+      },
+      "vo": "Ojo: esas reglas las pone quien controla la red, y pueden cambiar. Mirá siempre quién decide."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Sin congestión ajena",
+          "cue": "congestión"
+        },
+        {
+          "text": "Carril reservado",
+          "cue": "reservado"
+        },
+        {
+          "text": "Funciones de pagos",
+          "cue": "funciones"
+        }
+      ],
+      "vo": "Sin congestión ajena, un carril reservado y funciones de pagos. El video completo de Tempo está en el canal.",
+      "proximo": "Tempo: la red de pagos de Stripe (video completo)"
+    }
+  ]
+}

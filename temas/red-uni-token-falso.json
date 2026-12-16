@@ -1,0 +1,163 @@
+{
+  "slug": "red-uni-token-falso",
+  "titulo": "El token falso con nombre conocido",
+  "nivel": "Redes",
+  "descripcion": "En un intercambio abierto cualquiera crea un token con el nombre que quiera. Cómo detectar copias antes de cambiar.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Unichain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Tokens falsos en intercambios descentralizados | Cripto desde cero",
+    "descripcion": "COPIAS CON NOMBRE CONOCIDO\n\nEn un intercambio descentralizado, cualquiera puede crear un token que se llame igual que uno famoso.\n\nEN ESTE VIDEO\n1. Por qué hay copias\n2. Cómo detectarlas\n3. Qué hacer\n\nLA IDEA CLAVE\nEl nombre se copia; la dirección del contrato, no.\n\nGLOSARIO\n- Dirección del contrato: el identificador único de un token.\n- Token: moneda creada sobre una red.\n\nOJO CON\nComprobá la dirección del contrato en la fuente oficial antes de cambiar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Estafas #Unichain #DeFi #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "token falso",
+      "estafa token",
+      "dirección de contrato",
+      "uniswap",
+      "defi seguridad",
+      "unichain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Mismo nombre,",
+        "otro token"
+      ],
+      "sub": "Copias en los intercambios",
+      "icono": "alerta",
+      "orbita": [
+        "moneda",
+        "lupa",
+        "anzuelo",
+        "pregunta"
+      ],
+      "vo": "Buscás una moneda conocida en un intercambio y aparecen tres con el mismo nombre. ¿Cuál es la verdadera?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cualquiera",
+        "crea"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Con el nombre que quiera",
+          "cue": "nombre"
+        }
+      ],
+      "vo": "En un intercambio abierto, cualquiera crea un token con el nombre y el símbolo que quiera."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Dirección del",
+        "contrato"
+      ],
+      "terminos": [
+        {
+          "termino": "Dirección del contrato",
+          "definicion": "El **identificador único** de un token.",
+          "icono": "etiqueta"
+        }
+      ],
+      "vo": "Lo que no se puede copiar es la dirección del contrato: el identificador único de cada token."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "comprobar"
+      ],
+      "nodos": [
+        {
+          "icono": "lupa",
+          "label": "Buscá la fuente oficial",
+          "cue": "fuente oficial"
+        },
+        {
+          "icono": "etiqueta",
+          "label": "Copiá la dirección",
+          "cue": "Copiá"
+        },
+        {
+          "icono": "check",
+          "label": "Compará",
+          "cue": "Compará"
+        }
+      ],
+      "vo": "Buscá la fuente oficial del proyecto, copiá la dirección del contrato y compará antes de cambiar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Señales",
+        "raras"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Poca liquidez",
+          "cue": "liquidez"
+        },
+        {
+          "text": "Recién creado",
+          "cue": "creado"
+        }
+      ],
+      "vo": "Señales raras: un token con poca liquidez, recién creado o que aparece en mensajes que te apuran."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Antes de cambiar",
+      "items": [
+        {
+          "text": "Dirección oficial",
+          "cue": "oficial"
+        },
+        {
+          "text": "Probá con poco",
+          "cue": "poco"
+        }
+      ],
+      "consejo": {
+        "text": "El nombre se copia; la dirección, no.",
+        "cue": "dirección"
+      },
+      "vo": "Antes de cambiar, usá la dirección oficial y probá con poco. El nombre se copia; la dirección, no."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Los nombres se copian",
+          "cue": "copian"
+        },
+        {
+          "text": "La dirección es única",
+          "cue": "única"
+        },
+        {
+          "text": "Comprobá siempre",
+          "cue": "Comprobá"
+        }
+      ],
+      "vo": "Los nombres se copian, la dirección es única y conviene comprobar siempre. El video completo de Unichain está en el canal.",
+      "proximo": "Unichain: la red de un exchange descentralizado (video completo)"
+    }
+  ]
+}

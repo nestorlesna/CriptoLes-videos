@@ -1,0 +1,159 @@
+{
+  "slug": "red-bera-mercado-de-votos",
+  "titulo": "Pagar para que te premien",
+  "nivel": "Redes",
+  "descripcion": "En Berachain, las aplicaciones pagaban a los validadores para que dirigieran premios a sus pozos. Qué es un mercado de votos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Berachain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El mercado de votos de Berachain | Cripto desde cero",
+    "descripcion": "MERCADO DE VOTOS\n\nLas aplicaciones pagaban para que los premios fueran a sus pozos.\n\nEN ESTE VIDEO\n1. Quién pagaba\n2. Quién elegía\n3. Qué generó\n\nLA IDEA CLAVE\nLos premios iban a quien más pagaba.\n\nGLOSARIO\n- Incentivo: pago para que alguien haga algo.\n- Validador: quien confirma los bloques.\n\nOJO CON\nSi para entender cómo ganás hace falta un diagrama, desconfiá.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Berachain #DeFi #Incentivos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "berachain",
+      "bribes",
+      "mercado de votos",
+      "incentivos defi",
+      "proof of liquidity",
+      "bera",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Pagar para",
+        "ser premiado"
+      ],
+      "sub": "El mercado de votos",
+      "icono": "balanza",
+      "orbita": [
+        "moneda",
+        "edificio",
+        "grupo",
+        "alerta"
+      ],
+      "vo": "En una red, las aplicaciones le pagaban a los validadores para recibir más premios. ¿Cómo funcionaba?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Los validadores",
+        "elegían"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "A qué pozos ir",
+          "cue": "pozos"
+        }
+      ],
+      "vo": "En Berachain, los validadores elegían a qué pozos de liquidez iban los premios de la red."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funcionaba"
+      ],
+      "nodos": [
+        {
+          "icono": "edificio",
+          "label": "La app ofrece pago",
+          "cue": "pago"
+        },
+        {
+          "icono": "grupo",
+          "label": "El validador elige",
+          "cue": "validador"
+        },
+        {
+          "icono": "alcancia",
+          "label": "Premios a ese pozo",
+          "cue": "Premios"
+        }
+      ],
+      "vo": "Una aplicación ofrecía un pago, el validador elegía al que más pagaba y los premios iban a ese pozo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Legal y",
+        "abierto"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Mercado de votos",
+          "cue": "votos"
+        }
+      ],
+      "vo": "Era legal y abierto. En cripto se llama mercado de votos, y existe en varios sistemas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que generó",
+      "items": [
+        {
+          "text": "Premios al que más paga",
+          "cue": "paga"
+        },
+        {
+          "text": "Monedas que se venden",
+          "cue": "Monedas"
+        }
+      ],
+      "consejo": {
+        "text": "Desconfiá del diagrama.",
+        "cue": "diagrama"
+      },
+      "vo": "Generó premios al que más paga y monedas de incentivo que se vendían enseguida. Si necesitás un diagrama, desconfiá."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Todo",
+        "cambió"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "Nuevo sistema en 2026",
+          "cue": "2026"
+        }
+      ],
+      "vo": "En 2026, la red cambió su sistema de premios, y este mercado quedó muy distinto."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Apps que pagan",
+          "cue": "pagan"
+        },
+        {
+          "text": "Validadores que eligen",
+          "cue": "eligen"
+        },
+        {
+          "text": "Sistema difícil",
+          "cue": "difícil"
+        }
+      ],
+      "vo": "Apps que pagan, validadores que eligen y un sistema difícil de seguir. El video completo de Berachain está en el canal.",
+      "proximo": "Berachain: liquidez como garantía (video completo)"
+    }
+  ]
+}

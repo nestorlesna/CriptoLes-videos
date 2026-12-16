@@ -1,0 +1,159 @@
+{
+  "slug": "red-strk-bitcoin",
+  "titulo": "Bitcoin trabajando en otra red",
+  "nivel": "Redes",
+  "descripcion": "Desde 2025 se puede usar bitcoin envuelto en la participación de Starknet. Cómo funciona y qué riesgos se suman.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Starknet.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Bitcoin en Starknet: qué es el bitcoin envuelto | Cripto desde cero",
+    "descripcion": "BITCOIN EN OTRA RED\n\nUn bitcoin no puede viajar a otra red. Lo que viaja es una ficha que lo representa.\n\nEN ESTE VIDEO\n1. Qué es un bitcoin envuelto\n2. Cómo se usa en Starknet\n3. Qué riesgos suma\n\nLA IDEA CLAVE\nUn bitcoin envuelto es bitcoin más la confianza en quien lo guarda.\n\nGLOSARIO\n- Bitcoin envuelto: ficha que representa un bitcoin guardado por alguien.\n- Puente: sistema que conecta dos redes.\n\nOJO CON\nLos puentes y custodios son de lo más atacado en cripto.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Starknet #Bitcoin #BitcoinEnvuelto #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bitcoin envuelto",
+      "btc starknet",
+      "staking bitcoin",
+      "puentes cripto",
+      "starknet",
+      "wrapped bitcoin",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Bitcoin",
+        "en otra red"
+      ],
+      "sub": "Starknet y el bitcoin",
+      "icono": "bitcoin",
+      "orbita": [
+        "candado",
+        "moneda",
+        "red",
+        "alerta"
+      ],
+      "vo": "Desde 2025, en Starknet se puede poner bitcoin a trabajar. Pero no es exactamente bitcoin."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Bitcoin",
+        "envuelto"
+      ],
+      "terminos": [
+        {
+          "termino": "Bitcoin envuelto",
+          "definicion": "Una ficha que **representa** un bitcoin guardado.",
+          "icono": "bitcoin"
+        }
+      ],
+      "vo": "Un bitcoin envuelto es una ficha que representa un bitcoin que alguien guarda en la red de Bitcoin."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "llega"
+      ],
+      "nodos": [
+        {
+          "icono": "bitcoin",
+          "label": "Se guarda el real",
+          "cue": "guarda"
+        },
+        {
+          "icono": "moneda",
+          "label": "Se emite la ficha",
+          "cue": "emite"
+        },
+        {
+          "icono": "escudo",
+          "label": "Participa",
+          "cue": "participa"
+        }
+      ],
+      "vo": "Alguien guarda el bitcoin real, se emite la ficha en Starknet y esa ficha participa en la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Recompensa",
+        "en STRK"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Se paga en otra moneda",
+          "cue": "moneda"
+        }
+      ],
+      "vo": "A cambio se recibe una recompensa, pero en STRK, la moneda de Starknet, cuyo valor cambia."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Riesgos sumados",
+      "items": [
+        {
+          "text": "Quien guarda el bitcoin",
+          "cue": "guarda"
+        },
+        {
+          "text": "El puente",
+          "cue": "puente"
+        }
+      ],
+      "consejo": {
+        "text": "Ya no es solo bitcoin.",
+        "cue": "solo bitcoin"
+      },
+      "vo": "Se suman riesgos: dependés de quien guarda el bitcoin y del puente entre las redes. Ya no es solo bitcoin."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "No todos",
+        "iguales"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Distintos emisores",
+          "cue": "emisores"
+        }
+      ],
+      "vo": "Además, hay varias fichas de bitcoin envuelto, de distintos emisores, cada una con su propio respaldo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Es una ficha",
+          "cue": "ficha"
+        },
+        {
+          "text": "Paga en STRK",
+          "cue": "STRK"
+        },
+        {
+          "text": "Suma riesgos",
+          "cue": "riesgos"
+        }
+      ],
+      "vo": "Es una ficha, paga en STRK y suma riesgos. El video completo de Starknet está en el canal.",
+      "proximo": "Starknet: la red de las pruebas STARK (video completo)"
+    }
+  ]
+}

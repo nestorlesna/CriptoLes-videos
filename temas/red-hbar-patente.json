@@ -1,0 +1,142 @@
+{
+  "slug": "red-hbar-patente",
+  "titulo": "El algoritmo que estaba patentado",
+  "nivel": "Redes",
+  "descripcion": "El hashgraph estuvo patentado: nadie podía copiarlo. En 2022 se liberó el código y en 2024 pasó a la Fundación Linux. Qué cambió.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hedera.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Hedera: el algoritmo patentado que pasó a ser código abierto | Cripto desde cero",
+    "descripcion": "EL ALGORITMO QUE ESTABA PATENTADO\n\nA diferencia de Bitcoin o Ethereum, el algoritmo de Hedera estuvo patentado. Desde 2022 es código abierto.\n\nEN ESTE VIDEO\n1. Por qué era raro\n2. Qué cambió en 2022\n3. Hiero\n\nLA IDEA CLAVE\nEn una red abierta, cualquiera debería poder copiarla.\n\nGLOSARIO\n- Patente: derecho exclusivo a usar un invento.\n- Código abierto: código que cualquiera puede ver y usar.\n\nOJO CON\nCódigo abierto no quiere decir que cualquiera pueda validar en la red.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hedera #Hiero #CodigoAbierto #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "hedera patente",
+      "hiero",
+      "hashgraph",
+      "código abierto",
+      "fundación linux",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Patentado"
+      ],
+      "sub": "El hashgraph",
+      "icono": "candado",
+      "orbita": [
+        "libro",
+        "computadora",
+        "check",
+        "edificio"
+      ],
+      "vo": "Bitcoin se puede copiar libremente. El algoritmo de Hedera, durante años, no. ¿Por qué?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "2016",
+      "head": [
+        "Una",
+        "patente"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Swirlds",
+          "cue": "Swirlds"
+        }
+      ],
+      "vo": "El hashgraph lo inventó Leemon Baird, y su empresa Swirlds lo patentó."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por qué",
+        "era raro"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "Nadie podía copiarlo",
+          "cue": "copiarlo"
+        }
+      ],
+      "vo": "Era raro: nadie podía copiarlo y lanzar otra red. Con Bitcoin o Ethereum, eso pasa todo el tiempo."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2022",
+      "head": [
+        "Código",
+        "abierto"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "El consejo compra los derechos",
+          "cue": "compró"
+        }
+      ],
+      "vo": "En 2022, el consejo de Hedera compró los derechos y liberó el código."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2024",
+      "head": [
+        "Hiero"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Fundación Linux",
+          "cue": "Fundación Linux"
+        }
+      ],
+      "vo": "En 2024 lo entregó a la Fundación Linux, con el nombre Hiero."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Abierto no es libre",
+      "items": [
+        {
+          "text": "Validan elegidos",
+          "cue": "elegidos"
+        }
+      ],
+      "consejo": "Código abierto no es validación abierta.",
+      "vo": "Pero el código abierto no cambia quién valida: en Hedera, siguen siendo elegidos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Patentado",
+          "cue": "patentado"
+        },
+        {
+          "text": "Liberado en 2022",
+          "cue": "2022"
+        },
+        {
+          "text": "Validan elegidos",
+          "cue": "elegidos"
+        }
+      ],
+      "vo": "Estuvo patentado, se liberó en 2022, y validan elegidos. El video completo de Hedera está en el canal.",
+      "proximo": "Hedera: una red gobernada por empresas (video completo)"
+    }
+  ]
+}

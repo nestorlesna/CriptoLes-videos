@@ -1,0 +1,790 @@
+{
+  "slug": "cosmos",
+  "titulo": "Cosmos: el internet de las blockchains",
+  "red": "Cosmos",
+  "color": "#6C7BFF",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Celestia: una red que solo guarda datos",
+  "miniatura": {
+    "ticker": "ATOM",
+    "titulo": [
+      "Cosmos",
+      "**el internet**",
+      "**de las blockchains**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Cosmos explicado: el internet de las blockchains | Cripto desde cero",
+    "descripcion": "Cosmos — En vez de una sola red gigante para todo, muchas redes independientes que se hablan entre sí. De ahí salieron cadenas famosas, aciertos y también un derrumbe.\n\nTrigésima cuarta entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es una cadena propia para cada aplicación, cómo se pasan monedas dos redes con IBC, qué hace el consenso que da finalidad en segundos, qué redes nacieron con estas herramientas y qué papel tiene el Hub y su moneda, ATOM.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• IBC: protocolo para que dos blockchains se manden mensajes y monedas.\n• Cadena de aplicación: una blockchain hecha para una sola aplicación.\n• Finalidad: el momento en que una operación ya no se puede deshacer.\n• Relayer: programa que lleva los mensajes de una cadena a otra.\n\nOJO CON\nQue dos redes usen la misma tecnología no quiere decir que sean igual de seguras: cada cadena tiene sus propios validadores y sus propias reglas. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Cosmos #ATOM #IBC #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "cosmos",
+      "cosmos explicado",
+      "qué es cosmos",
+      "atom",
+      "cosmos hub",
+      "ibc",
+      "tendermint",
+      "cometbft",
+      "cosmos sdk",
+      "interchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 34",
+        "titulo": [
+          "Cosmos",
+          "**el internet**",
+          "**de las blockchains**"
+        ],
+        "sub": "Muchas redes que se hablan",
+        "ticker": "ATOM",
+        "vo": "Hasta ahora vimos redes que quieren ser el lugar donde pasa todo: Ethereum, Solana, Sui. Cosmos propuso lo contrario. En vez de una red gigante para todas las aplicaciones, muchas redes chicas, cada una con sus reglas, que se pueden hablar entre sí. Sus creadores lo llamaron el internet de las blockchains. Con sus herramientas se armaron redes que ya viste en esta serie, y también una que se derrumbó en 2022. En este video vamos a ver cómo funciona, de dónde sale y qué lugar tiene su moneda, ATOM. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Por qué una red para cada aplicación?",
+              "cue": "una red para cada"
+            },
+            {
+              "text": "¿Cómo se hablan dos redes?",
+              "cue": "cómo se hablan"
+            },
+            {
+              "text": "¿Para qué sirve ATOM?",
+              "cue": "para qué sirve"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: por qué alguien querría una red para cada aplicación, en vez de compartir una grande. Segunda: cómo se hablan dos redes que no se conocen, para pasarse monedas sin un intermediario. Tercera: para qué sirve ATOM, la moneda del Hub, si cada red tiene la suya. Al final vas a ver por qué Cosmos es más una caja de herramientas que una sola red."
+        }
+      ]
+    },
+    {
+      "titulo": "Del consenso a un internet de redes",
+      "sub": "Una idea de 2014",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia empieza antes de Cosmos, con un problema de consenso.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De Tendermint al Hub",
+          "eventos": [
+            {
+              "fecha": "2014",
+              "titulo": "Tendermint",
+              "detalle": "Un consenso con finalidad rápida",
+              "cue": "En 2014"
+            },
+            {
+              "fecha": "2016",
+              "titulo": "El documento de Cosmos",
+              "detalle": "Muchas cadenas conectadas",
+              "cue": "En 2016"
+            },
+            {
+              "fecha": "2017",
+              "titulo": "Venta de ATOM",
+              "detalle": "Para financiar el proyecto",
+              "cue": "En 2017"
+            },
+            {
+              "fecha": "2019",
+              "titulo": "Abre el Hub",
+              "detalle": "La primera cadena",
+              "cue": "En marzo de 2019"
+            },
+            {
+              "fecha": "2021",
+              "titulo": "Llega IBC",
+              "detalle": "Las cadenas se conectan",
+              "cue": "En 2021"
+            }
+          ],
+          "vo": "En 2014, Jae Kwon diseñó Tendermint, una forma de ponerse de acuerdo que da finalidad en segundos, sin minería. En 2016, junto con Ethan Buchman, publicaron el documento de Cosmos: muchas cadenas conectadas entre sí. En 2017 hicieron una venta de ATOM para financiar el proyecto, que se completó en minutos. En marzo de 2019 abrió el Hub, la primera cadena. Y en 2021 llegó IBC, el protocolo que por fin conectó las cadenas."
+        },
+        {
+          "kind": "cita",
+          "head": "La idea en una frase",
+          "estilo": "oscura",
+          "fuente": "Lema del proyecto",
+          "texto": "The **Internet of Blockchains**",
+          "traduccion": {
+            "text": "El **internet de las blockchains**",
+            "cue": "internet de las blockchains"
+          },
+          "vo": "El lema del proyecto lo resume: el internet de las blockchains. Pensá en cómo funciona internet: no es una computadora gigante, son millones de redes distintas que se ponen de acuerdo en un idioma común para mandarse datos. Cosmos quiso hacer lo mismo con las blockchains: que cada una sea independiente, pero que todas hablen el mismo idioma."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos nombres",
+          "terminos": [
+            {
+              "termino": "Tendermint",
+              "definicion": "El consenso original, hoy llamado CometBFT",
+              "cue": "Tendermint"
+            },
+            {
+              "termino": "Interchain Foundation",
+              "definicion": "La fundación suiza que financia el desarrollo",
+              "cue": "Interchain Foundation"
+            }
+          ],
+          "vo": "Dos nombres que vas a escuchar. Tendermint: el sistema de consenso original, que desde 2023 se llama CometBFT. Interchain Foundation: la fundación suiza que recibió el dinero de la venta y financia buena parte del desarrollo. Con los años, el trabajo se repartió entre varias empresas y equipos, y eso trajo discusiones sobre quién decide el rumbo."
+        }
+      ]
+    },
+    {
+      "titulo": "Una cadena para cada aplicación",
+      "sub": "Barrio propio en vez de departamento",
+      "icono": "edificio",
+      "vo": "Capítulo tres. La idea central de Cosmos: que cada aplicación tenga su propia cadena.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Departamento o casa propia",
+          "a": {
+            "icono": "edificio",
+            "label": "Edificio compartido",
+            "detalle": "Todos usan el mismo ascensor",
+            "cue": "edificio"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "red",
+            "label": "Casa propia",
+            "detalle": "Tus reglas, tu entrada",
+            "cue": "casa propia"
+          },
+          "nota": {
+            "text": "Más libertad, pero tenés que cuidarla vos.",
+            "cue": "cuidarla vos"
+          },
+          "vo": "Pensalo así. Una red como Ethereum es un edificio compartido: todos los departamentos usan el mismo ascensor, y si hay mucha gente, todos esperan. Una cadena de Cosmos es una casa propia: tenés tu entrada, tus reglas y nadie te ocupa el ascensor. Pero también tenés que cuidarla vos: conseguir quién la vigile, o sea, tus propios validadores."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Dos formas de construir",
+          "cols": [
+            {
+              "titulo": "Una red para todos",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Comparten espacio y comisiones",
+                  "cue": "comparten espacio"
+                },
+                {
+                  "text": "Seguridad heredada",
+                  "cue": "seguridad heredada"
+                }
+              ]
+            },
+            {
+              "titulo": "Cadena propia",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Reglas a medida",
+                  "cue": "reglas a medida"
+                },
+                {
+                  "text": "Validadores propios",
+                  "cue": "validadores propios"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparemos. En una red para todos, las aplicaciones comparten espacio y comisiones: si una se vuelve muy popular, encarece a las demás. A cambio, tienen seguridad heredada: la de toda la red. En una cadena propia, ponés reglas a medida, por ejemplo qué moneda paga las comisiones o cada cuánto sale un bloque. Pero necesitás validadores propios, y si son pocos, la cadena es más fácil de atacar."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Cadena de aplicación",
+              "definicion": "Una blockchain hecha para una sola aplicación",
+              "cue": "Cadena de aplicación"
+            },
+            {
+              "termino": "Cosmos SDK",
+              "definicion": "La caja de herramientas para armarla",
+              "cue": "Cosmos SDK"
+            }
+          ],
+          "vo": "Dos palabras. Cadena de aplicación: una blockchain hecha para una sola aplicación, por ejemplo un intercambio. Cosmos SDK: la caja de herramientas para armarla, con piezas listas para cuentas, monedas, votaciones y participación. Así, un equipo no empieza de cero: elige piezas, agrega lo propio y tiene su red."
+        }
+      ]
+    },
+    {
+      "titulo": "IBC: cómo se hablan dos redes",
+      "sub": "Mandar monedas sin un intermediario",
+      "icono": "intercambio",
+      "vo": "Capítulo cuatro. Tener muchas cadenas sirve de poco si no se pueden hablar. Para eso está IBC.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Un envío entre dos cadenas",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Cadena A",
+              "detalle": "Bloquea tus monedas",
+              "cue": "bloquea"
+            },
+            {
+              "icono": "mensaje",
+              "label": "Relayer",
+              "detalle": "Lleva el mensaje",
+              "cue": "relayer"
+            },
+            {
+              "icono": "lupa",
+              "label": "Cadena B",
+              "detalle": "Verifica la prueba",
+              "cue": "verifica"
+            },
+            {
+              "icono": "moneda",
+              "label": "Recibís",
+              "detalle": "Una versión de tu moneda",
+              "cue": "una versión"
+            }
+          ],
+          "vo": "Así viaja una moneda. La cadena A bloquea tus monedas y deja escrito el envío. Un relayer, un programa que cualquiera puede correr, lleva ese mensaje a la cadena B. La cadena B verifica la prueba por su cuenta: sigue los bloques de la cadena A con un cliente liviano, sin confiar en el relayer. Si todo está bien, recibís una versión de tu moneda en la cadena B. Para volver, se hace el camino inverso."
+        },
+        {
+          "kind": "analogia",
+          "head": "Un notario en cada país",
+          "a": {
+            "icono": "diario",
+            "label": "Tu país",
+            "detalle": "Certifica que pagaste",
+            "cue": "certifica"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "lupa",
+            "label": "El otro país",
+            "detalle": "Revisa la firma él mismo",
+            "cue": "revisa la firma"
+          },
+          "nota": {
+            "text": "El mensajero no puede mentir: solo lleva papeles.",
+            "cue": "no puede mentir"
+          },
+          "vo": "Una forma de imaginarlo: tu país certifica, con sello y firma, que dejaste el dinero. Un mensajero lleva ese papel al otro país, que revisa la firma él mismo, porque conoce los sellos de tu país. El mensajero no puede mentir: solo lleva papeles, y si los cambia, la firma no coincide. Esa es la diferencia con muchos puentes, donde confiás en un grupo que custodia las monedas."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que IBC no resuelve",
+          "items": [
+            {
+              "text": "Cada cadena tiene su propia seguridad",
+              "cue": "propia seguridad"
+            },
+            {
+              "text": "Una moneda puede tener varias versiones",
+              "cue": "varias versiones"
+            },
+            {
+              "text": "Si una cadena cae, sus monedas en otras también",
+              "cue": "si una cadena cae"
+            }
+          ],
+          "consejo": {
+            "text": "Antes de recibir una moneda que viene de otra cadena, mirá de cuál viene.",
+            "cue": "de cuál viene"
+          },
+          "vo": "IBC tiene límites. Cada cadena tiene su propia seguridad: si una es atacada, IBC confía en lo que esa cadena diga. Una misma moneda puede tener varias versiones, según el camino que hizo, y no todas valen lo mismo para las aplicaciones. Y si una cadena cae, sus monedas en otras cadenas también quedan en problemas. Antes de recibir una moneda que viene de otra cadena, mirá de cuál viene."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Consenso, módulos y finalidad",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Qué hay adentro de una cadena de Cosmos.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Las piezas de una cadena",
+          "capas": [
+            {
+              "titulo": "CometBFT",
+              "detalle": "Ordena bloques y da finalidad",
+              "icono": "escudo",
+              "cue": "CometBFT"
+            },
+            {
+              "titulo": "Cosmos SDK",
+              "detalle": "Cuentas, monedas, votos",
+              "icono": "codigo",
+              "cue": "Cosmos SDK"
+            },
+            {
+              "titulo": "IBC",
+              "detalle": "Habla con otras cadenas",
+              "icono": "intercambio",
+              "cue": "IBC"
+            },
+            {
+              "titulo": "Tu aplicación",
+              "detalle": "Lo que hace distinta a la cadena",
+              "icono": "celular",
+              "cue": "tu aplicación"
+            }
+          ],
+          "vo": "Una cadena típica tiene cuatro capas. Abajo, CometBFT, que ordena los bloques y les da finalidad. Arriba, el Cosmos SDK, con módulos ya hechos para cuentas, monedas, votos y participación. Después IBC, para hablar con otras cadenas. Y arriba de todo, tu aplicación: lo que hace distinta a esa cadena. Muchas también suman la máquina virtual de Ethereum, para usar sus contratos."
+        },
+        {
+          "kind": "dato",
+          "head": "Cómo deciden los validadores",
+          "datos": [
+            {
+              "valor": "2/3",
+              "etiqueta": "del poder de voto firma cada bloque",
+              "cue": "dos tercios"
+            },
+            {
+              "valor": "segundos",
+              "etiqueta": "hasta la finalidad",
+              "cue": "en segundos"
+            },
+            {
+              "valor": "1/3",
+              "etiqueta": "fuera de línea alcanza para frenar",
+              "cue": "un tercio"
+            }
+          ],
+          "vo": "El consenso funciona así: un validador propone un bloque y los demás votan en dos rondas. Cuando dos tercios del poder de voto firman, el bloque queda final en segundos: no hay reorganizaciones como en Bitcoin. La contracara: si un tercio de los validadores queda fuera de línea, la cadena se detiene hasta que vuelvan. Prefiere frenar antes que equivocarse."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Frenar o seguir",
+          "cols": [
+            {
+              "titulo": "Bitcoin",
+              "icono": "bitcoin",
+              "items": [
+                {
+                  "text": "Nunca se detiene",
+                  "cue": "nunca se detiene"
+                },
+                {
+                  "text": "La finalidad es probabilística",
+                  "cue": "probabilística"
+                }
+              ]
+            },
+            {
+              "titulo": "Cadenas de Cosmos",
+              "icono": "escudo",
+              "items": [
+                {
+                  "text": "Final al instante",
+                  "cue": "finales al instante"
+                },
+                {
+                  "text": "Puede detenerse",
+                  "cue": "pueden detenerse"
+                }
+              ]
+            }
+          ],
+          "vo": "Es una elección de diseño. Bitcoin nunca se detiene, pero su finalidad es probabilística: cuantos más bloques pasan, más seguro estás. Las cadenas de Cosmos son finales al instante, pero pueden detenerse si faltan validadores. Ninguna es mejor en todo: una prioriza seguir andando y la otra, no equivocarse."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Cliente liviano",
+              "definicion": "Programa que sigue a otra cadena sin guardar todo",
+              "cue": "Cliente liviano"
+            },
+            {
+              "termino": "Participación delegada",
+              "definicion": "Votás con tus monedas a través de un validador",
+              "cue": "Participación delegada"
+            }
+          ],
+          "vo": "Dos palabras más. Cliente liviano: un programa que sigue a otra cadena sin guardar todos sus datos, solo los encabezados y las firmas de sus validadores; es lo que usa IBC para verificar. Participación delegada: no hace falta ser validador para participar; delegás tus monedas a uno, compartís sus premios y también sus castigos si se porta mal."
+        }
+      ]
+    },
+    {
+      "titulo": "Redes que nacieron con Cosmos",
+      "sub": "Aciertos y un derrumbe",
+      "icono": "red",
+      "vo": "Capítulo seis. Muchas redes que conocés se armaron con estas herramientas.",
+      "escenas": [
+        {
+          "kind": "tabla",
+          "head": "Algunas cadenas hechas con Cosmos",
+          "cols": [
+            "Red",
+            "Para qué",
+            "Detalle"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Primera cadena de Binance",
+                "Intercambio",
+                "De 2019"
+              ],
+              "cue": "la primera cadena de Binance"
+            },
+            {
+              "celdas": [
+                "Osmosis",
+                "Intercambio",
+                "Pozos de monedas"
+              ],
+              "cue": "Osmosis"
+            },
+            {
+              "celdas": [
+                "dYdX",
+                "Derivados",
+                "Se mudó en 2023"
+              ],
+              "cue": "dYdX"
+            },
+            {
+              "celdas": [
+                "Celestia",
+                "Guardar datos",
+                "Para otras redes"
+              ],
+              "cue": "Celestia"
+            }
+          ],
+          "vo": "Algunos ejemplos. La primera cadena de Binance, de 2019, usaba esta tecnología, antes de la red que vimos en BNB Chain. Osmosis, un intercambio con pozos de monedas, armado como cadena propia. dYdX, una plataforma de derivados que en 2023 dejó Ethereum para tener su propia cadena. Y Celestia, que vamos a ver en el próximo video, también se construyó con el Cosmos SDK."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Terra: la tecnología no salva un mal diseño",
+          "items": [
+            {
+              "text": "Una red hecha con Cosmos",
+              "cue": "hecha con Cosmos"
+            },
+            {
+              "text": "Un dólar digital sin respaldo real",
+              "cue": "respaldo real"
+            },
+            {
+              "text": "Se derrumbó en mayo de 2022",
+              "cue": "mayo de 2022"
+            }
+          ],
+          "consejo": {
+            "text": "Una red puede funcionar perfecto y su moneda, igual, desplomarse.",
+            "cue": "desplomarse"
+          },
+          "vo": "El caso más duro fue Terra, una red hecha con Cosmos. Su dólar digital no tenía un respaldo real: se sostenía con un mecanismo que dependía de otra moneda de la misma red. En mayo de 2022 perdió su paridad y se derrumbó, arrastrando miles de millones. La tecnología de Cosmos funcionó; lo que falló fue el diseño económico. Una red puede funcionar perfecto y su moneda, igual, desplomarse."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué tienen en común",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Cada una con su moneda",
+              "detalle": "Y sus validadores",
+              "cue": "su moneda"
+            },
+            {
+              "text": "Conectadas por IBC",
+              "detalle": "Cuando quieren",
+              "cue": "conectadas"
+            },
+            {
+              "text": "Independientes de ATOM",
+              "detalle": "No le pagan al Hub",
+              "cue": "no le pagan"
+            }
+          ],
+          "vo": "Fijate qué tienen en común. Cada una tiene su moneda y sus validadores. Están conectadas por IBC cuando quieren, no por obligación. Y son independientes de ATOM: no le pagan nada al Hub por usar las herramientas, que son de código abierto. Eso es bueno para la libertad, pero abre una pregunta incómoda que vemos en el próximo capítulo."
+        }
+      ]
+    },
+    {
+      "titulo": "El Hub y ATOM",
+      "sub": "¿Para qué sirve la moneda?",
+      "icono": "moneda",
+      "vo": "Capítulo siete. Si cada cadena es independiente, ¿qué hace el Hub y para qué sirve ATOM?",
+      "escenas": [
+        {
+          "kind": "cita",
+          "head": "La pregunta incómoda",
+          "estilo": "oscura",
+          "fuente": "Una discusión de años",
+          "texto": "Si todo funciona sin el Hub, ¿qué valor captura **ATOM**?",
+          "vo": "El Cosmos Hub fue la primera cadena y la idea era que fuera el centro de la red de redes. Pero IBC conecta cadenas directamente, sin pasar por el Hub. Y las herramientas son gratis. Entonces, ¿qué valor captura ATOM? Esa pregunta acompaña al proyecto desde hace años, y explica varias de sus decisiones."
+        },
+        {
+          "kind": "linea",
+          "head": "Intentos de responderla",
+          "eventos": [
+            {
+              "fecha": "2022",
+              "titulo": "ATOM 2.0",
+              "detalle": "Rechazado en votación",
+              "cue": "En 2022"
+            },
+            {
+              "fecha": "2023",
+              "titulo": "Seguridad compartida",
+              "detalle": "El Hub protege otras cadenas",
+              "cue": "En 2023"
+            },
+            {
+              "fecha": "2024",
+              "titulo": "Tope de inflación",
+              "detalle": "Diez por ciento anual",
+              "cue": "En 2024"
+            },
+            {
+              "fecha": "dic 2026",
+              "titulo": "Recorte de emisión",
+              "detalle": "Cerca de 22 %",
+              "cue": "En diciembre de 2026"
+            }
+          ],
+          "vo": "En 2022, una propuesta llamada ATOM 2.0, con un rediseño grande, fue rechazada en votación por los poseedores. En 2023 arrancó la seguridad compartida: el Hub ofrecía sus validadores para proteger otras cadenas, a cambio de una parte de sus comisiones. Atrajo a pocas, y con el tiempo dejó de ser la apuesta principal. En 2024 se votó un tope de inflación de 10 % anual. Y en diciembre de 2026 se aprobó recortar la emisión cerca de 22 %, para volver a ese tope."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Inflación y participación",
+          "items": [
+            {
+              "text": "ATOM se emite todo el tiempo",
+              "cue": "se emite"
+            },
+            {
+              "text": "Si no participás, tu parte se achica",
+              "cue": "se achica"
+            },
+            {
+              "text": "Las reglas se votan y cambian",
+              "cue": "se votan"
+            }
+          ],
+          "consejo": {
+            "text": "En redes con inflación, tener monedas quietas no es lo mismo que participar.",
+            "cue": "monedas quietas"
+          },
+          "vo": "Algo a tener en cuenta. ATOM se emite todo el tiempo para pagar a quienes participan. Si tenés ATOM y no participás, tu parte del total se achica año a año, aunque la cantidad sea la misma. Y las reglas se votan y cambian: tope, emisión, premios. En redes con inflación, tener monedas quietas no es lo mismo que participar."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por estas redes",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en el mundo Cosmos.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "ATOM",
+              "color": "#6C7BFF",
+              "nombre": "ATOM",
+              "rol": "Comisiones, participación y votos del Hub",
+              "cue": "ATOM"
+            },
+            {
+              "ticker": "OSMO",
+              "color": "#9B4DCA",
+              "nombre": "OSMO",
+              "rol": "La moneda de Osmosis",
+              "cue": "OSMO"
+            },
+            {
+              "ticker": "TIA",
+              "color": "#7B2BF9",
+              "nombre": "TIA",
+              "rol": "La moneda de Celestia",
+              "cue": "TIA"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital que llega por IBC",
+              "cue": "USDC"
+            }
+          ],
+          "vo": "ATOM paga comisiones en el Hub, se usa para participar y para votar. OSMO es la moneda de Osmosis, el intercambio de la red de redes. TIA es la moneda de Celestia, que vemos en el próximo video. Y USDC, el dólar digital de Circle, llega a muchas cadenas de Cosmos por IBC, en su versión emitida en una cadena llamada Noble. Recordá: cada cadena tiene su propia moneda, así que la lista completa es mucho más larga."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué se hace en Cosmos",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Participar y votar",
+              "detalle": "Delegando a validadores",
+              "cue": "participar"
+            },
+            {
+              "text": "Mover monedas entre cadenas",
+              "detalle": "Con IBC",
+              "cue": "mover monedas"
+            },
+            {
+              "text": "Usar aplicaciones con cadena propia",
+              "detalle": "Intercambios, derivados",
+              "cue": "su propia cadena"
+            }
+          ],
+          "vo": "¿Qué se hace en el mundo Cosmos? Participar y votar, delegando monedas a validadores, algo muy común en estas redes. Mover monedas entre cadenas con IBC, desde billeteras que manejan varias a la vez. Y usar aplicaciones que tienen su propia cadena, como intercambios o plataformas de derivados. Ojo: las billeteras de Ethereum no siempre sirven acá; muchas cadenas usan direcciones de otro formato."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Cadenas a medida",
+                  "cue": "a medida"
+                },
+                {
+                  "text": "Puentes que verifican",
+                  "cue": "verifican"
+                },
+                {
+                  "text": "Finalidad en segundos",
+                  "cue": "segundos"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Seguridad repartida",
+                  "cue": "repartida"
+                },
+                {
+                  "text": "Muchas versiones de una moneda",
+                  "cue": "versiones"
+                },
+                {
+                  "text": "ATOM sin un papel claro",
+                  "cue": "papel claro"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: cadenas a medida para cada aplicación, puentes que verifican en vez de pedir confianza, y finalidad en segundos. En contra: la seguridad queda repartida, porque cada cadena depende de sus propios validadores; una misma moneda tiene muchas versiones según por dónde pasó; y ATOM, la moneda del Hub, todavía busca un papel claro."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Si usás una app con cadena propia",
+                  "cue": "una app con cadena propia"
+                },
+                {
+                  "text": "Si querés participar y votar",
+                  "cue": "participar y votar"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si no sabés de qué cadena viene tu moneda",
+                  "cue": "de qué cadena viene"
+                },
+                {
+                  "text": "En cadenas con pocos validadores",
+                  "cue": "pocos validadores"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido si usás una app con cadena propia, porque ahí está la aplicación, o si querés participar y votar en una red con muchas opciones de delegación. Pensalo dos veces si no sabés de qué cadena viene tu moneda, porque las versiones se confunden, y en cadenas con pocos validadores, que son más fáciles de atacar o de frenar."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Muchas cadenas en vez de una",
+              "cue": "muchas cadenas"
+            },
+            {
+              "text": "Cada aplicación, su cadena",
+              "cue": "cada aplicación"
+            },
+            {
+              "text": "IBC verifica en vez de confiar",
+              "cue": "verifica"
+            },
+            {
+              "text": "Finalidad en segundos, pero puede frenar",
+              "cue": "puede frenar"
+            },
+            {
+              "text": "ATOM busca su papel",
+              "cue": "su papel"
+            }
+          ],
+          "proximoCue": "Celestia",
+          "vo": "Recapitulando: Cosmos propuso muchas cadenas en vez de una sola red gigante. Cada aplicación puede tener su cadena, armada con piezas listas. IBC las conecta y verifica en vez de confiar en un intermediario. El consenso da finalidad en segundos, pero puede frenar si faltan validadores. Y ATOM, la moneda del Hub, todavía busca su papel. En el próximo video vamos a ver Celestia, una red hecha con estas herramientas que solo se dedica a guardar datos para otras redes. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

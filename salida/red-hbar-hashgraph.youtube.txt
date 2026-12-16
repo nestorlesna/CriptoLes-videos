@@ -1,0 +1,36 @@
+TÍTULO
+Hashgraph: una red sin bloques que funciona como un chisme | Cripto desde cero
+
+DESCRIPCIÓN
+UNA RED SIN BLOQUES
+
+El hashgraph de Hedera registra quién le contó qué a quién. Con eso, cada nodo calcula el mismo orden de operaciones.
+
+EN ESTE VIDEO
+1. El chisme sobre el chisme
+2. La votación virtual
+3. Qué logra
+
+LA IDEA CLAVE
+Si sabés lo que sabe cada uno, sabés cómo votaría.
+
+GLOSARIO
+- Hashgraph: grafo de quién le contó qué a quién.
+- Votación virtual: calcular el voto de otros sin preguntarles.
+
+OJO CON
+Un buen algoritmo no resuelve quién controla los nodos.
+
+SERIE LAS GRANDES REDES · Video completo: Hedera: una red gobernada por empresas (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Hedera #Hashgraph #Consenso #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+hashgraph, hedera, consenso, gossip about gossip, hbar, criptomonedas en español, cripto desde cero, las grandes redes

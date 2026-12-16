@@ -1,0 +1,152 @@
+{
+  "slug": "red-arc-gigantes-validan",
+  "titulo": "Una red validada por gigantes financieros",
+  "nivel": "Redes",
+  "descripcion": "En Arc, la red de Circle, validan instituciones aprobadas, entre ellas grandes gestoras y redes de tarjetas. Qué es la prueba de autoridad.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Arc.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Arc: una red validada por gigantes financieros | Cripto desde cero",
+    "descripcion": "VALIDAN GIGANTES\n\nEn Arc no valida cualquiera: validan instituciones financieras aprobadas.\n\nEN ESTE VIDEO\n1. Qué es la prueba de autoridad\n2. Quiénes validan\n3. Qué implica\n\nLA IDEA CLAVE\nConfiable para bancos, no neutral.\n\nGLOSARIO\n- Prueba de autoridad: validan participantes conocidos y aprobados.\n- Validador: quien confirma los bloques.\n\nOJO CON\nPocos validadores conocidos pueden frenar o bloquear si se lo ordenan.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Arc #Circle #Validadores #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "arc",
+      "circle arc",
+      "prueba de autoridad",
+      "validadores",
+      "blackrock",
+      "visa",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Validan",
+        "gigantes"
+      ],
+      "sub": "Arc, la red de Circle",
+      "icono": "edificio",
+      "orbita": [
+        "banco",
+        "grupo",
+        "candado",
+        "balanza"
+      ],
+      "vo": "En Ethereum puede validar casi cualquiera. En la red de Circle, los bloques los confirman gigantes financieros."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Prueba de",
+        "autoridad"
+      ],
+      "terminos": [
+        {
+          "termino": "Prueba de autoridad",
+          "definicion": "Validan participantes **conocidos y aprobados**.",
+          "icono": "edificio"
+        }
+      ],
+      "vo": "Se llama prueba de autoridad: solo confirman bloques participantes conocidos, con nombre y apellido, y aprobados."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Quiénes?"
+      ],
+      "icono": "banco",
+      "etiquetas": [
+        {
+          "text": "Una gran gestora",
+          "cue": "gestora"
+        },
+        {
+          "text": "Una red de tarjetas",
+          "cue": "tarjetas"
+        }
+      ],
+      "vo": "Al lanzar, entre los validadores había una de las gestoras más grandes del mundo y una gran red de tarjetas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por qué",
+        "así"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Atraer a bancos",
+          "cue": "bancos"
+        }
+      ],
+      "vo": "Así atrae a bancos y gestoras, que prefieren operar donde confirman los bloques instituciones que conocen."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que implica",
+      "items": [
+        {
+          "text": "Pocos pueden frenar",
+          "cue": "frenar"
+        },
+        {
+          "text": "Pueden bloquear",
+          "cue": "bloquear"
+        }
+      ],
+      "consejo": {
+        "text": "Confiable para bancos, no neutral.",
+        "cue": "neutral"
+      },
+      "vo": "Lo que implica: pocos podrían frenar la red o bloquear direcciones. Es confiable para bancos, no neutral."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "USDC ya",
+        "se congelaba"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "En cualquier red",
+          "cue": "cualquier"
+        }
+      ],
+      "vo": "Además, USDC ya se podía congelar en cualquier red: su emisor tiene esa función desde siempre."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Prueba de autoridad",
+          "cue": "autoridad"
+        },
+        {
+          "text": "Validan gigantes",
+          "cue": "gigantes"
+        },
+        {
+          "text": "No es neutral",
+          "cue": "neutral"
+        }
+      ],
+      "vo": "Prueba de autoridad, gigantes que confirman bloques y una red que no es neutral. El video completo de Arc está en el canal.",
+      "proximo": "Arc: la red de los creadores de USDC (video completo)"
+    }
+  ]
+}

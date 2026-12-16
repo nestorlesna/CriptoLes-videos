@@ -1,0 +1,36 @@
+TÍTULO
+Dynamic TAO: una moneda para cada subred de Bittensor | Cripto desde cero
+
+DESCRIPCIÓN
+UNA MONEDA PARA CADA SUBRED
+
+Con el cambio de febrero de 2025, cada subred tiene un token alfa que se cambia por TAO en su propio fondo.
+
+EN ESTE VIDEO
+1. El token alfa
+2. Cómo decide el mercado
+3. Los riesgos
+
+LA IDEA CLAVE
+El mercado elige qué subred recibe más.
+
+GLOSARIO
+- Token alfa: moneda propia de una subred.
+- Fondo: reserva donde se cambia alfa por TAO.
+
+OJO CON
+Un token de una sola subred puede perder todo su valor si la subred se cierra.
+
+SERIE LAS GRANDES REDES · Video completo: Bittensor: un mercado de inteligencia artificial (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Bittensor #dTAO #TAO #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+dynamic tao, dtao, bittensor, token alfa, subnets, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,146 @@
+{
+  "slug": "red-tao-tokens-de-subred",
+  "titulo": "Una moneda para cada subred",
+  "nivel": "Redes",
+  "descripcion": "Desde febrero de 2025, cada subred de Bittensor tiene su propia moneda. Cuanto más TAO recibe su fondo, más premio recibe la subred.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bittensor.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Dynamic TAO: una moneda para cada subred de Bittensor | Cripto desde cero",
+    "descripcion": "UNA MONEDA PARA CADA SUBRED\n\nCon el cambio de febrero de 2025, cada subred tiene un token alfa que se cambia por TAO en su propio fondo.\n\nEN ESTE VIDEO\n1. El token alfa\n2. Cómo decide el mercado\n3. Los riesgos\n\nLA IDEA CLAVE\nEl mercado elige qué subred recibe más.\n\nGLOSARIO\n- Token alfa: moneda propia de una subred.\n- Fondo: reserva donde se cambia alfa por TAO.\n\nOJO CON\nUn token de una sola subred puede perder todo su valor si la subred se cierra.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bittensor #dTAO #TAO #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "dynamic tao",
+      "dtao",
+      "bittensor",
+      "token alfa",
+      "subnets",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una moneda",
+        "por subred"
+      ],
+      "sub": "Bittensor desde 2025",
+      "icono": "moneda",
+      "orbita": [
+        "red",
+        "intercambio",
+        "grafico",
+        "alerta"
+      ],
+      "vo": "En Bittensor no hay una moneda: hay más de cien. Desde 2025, cada subred tiene la suya."
+    },
+    {
+      "kind": "concepto",
+      "badge": "FEB 2025",
+      "head": [
+        "Token",
+        "alfa"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Uno por subred",
+          "cue": "subred"
+        }
+      ],
+      "vo": "Desde febrero de 2025, cada subred tiene su propia moneda, llamada alfa."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Un",
+        "fondo"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "Alfa por TAO",
+          "cue": "por TAO"
+        }
+      ],
+      "vo": "Cada alfa se cambia por TAO en un fondo de la propia subred."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El mercado",
+        "elige"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Más TAO, más premio",
+          "cue": "más premio"
+        }
+      ],
+      "vo": "Cuanto más TAO hay en el fondo de una subred, más premio recibe. El mercado elige."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Antes",
+        "elegían pocos"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Validadores grandes",
+          "cue": "validadores grandes"
+        }
+      ],
+      "vo": "Antes, unos pocos validadores grandes decidían qué subred cobraba más."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Muy volátiles",
+      "items": [
+        {
+          "text": "Poco dinero por fondo",
+          "cue": "poco dinero"
+        },
+        {
+          "text": "Subredes que cierran",
+          "cue": "subred cierra"
+        }
+      ],
+      "consejo": "Puede perder todo.",
+      "vo": "Pero son muy volátiles: hay poco dinero por fondo, y si la subred cierra, su token puede perder todo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un alfa por subred",
+          "cue": "alfa"
+        },
+        {
+          "text": "El mercado elige",
+          "cue": "mercado"
+        },
+        {
+          "text": "Muy volátil",
+          "cue": "volátil"
+        }
+      ],
+      "vo": "Un alfa por subred, el mercado elige, y todo es muy volátil. El video completo de Bittensor está en el canal.",
+      "proximo": "Bittensor: un mercado de inteligencia artificial (video completo)"
+    }
+  ]
+}

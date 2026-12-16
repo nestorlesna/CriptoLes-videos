@@ -1,0 +1,156 @@
+{
+  "slug": "red-tempo-piezas-de-stripe",
+  "titulo": "Las piezas que juntó Stripe",
+  "nivel": "Redes",
+  "descripcion": "Antes de Tempo, Stripe compró una empresa de dólares digitales y otra de billeteras. Con la red, completó el circuito.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Tempo.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Stripe y cripto: las piezas antes de Tempo | Cripto desde cero",
+    "descripcion": "LAS PIEZAS DE STRIPE\n\nUna empresa de pagos compró dólares digitales, billeteras y, al final, armó su red.\n\nEN ESTE VIDEO\n1. Qué compró\n2. Qué le faltaba\n3. Qué significa\n\nLA IDEA CLAVE\nDinero digital, billeteras y red: el circuito completo.\n\nGLOSARIO\n- Moneda estable: cripto que busca valer un dólar.\n- Billetera: aplicación que guarda tus claves.\n\nOJO CON\nUna empresa con todas las piezas tiene mucho poder sobre cómo pagás.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tempo #Stripe #Pagos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "stripe",
+      "stripe cripto",
+      "bridge stablecoin",
+      "privy",
+      "tempo",
+      "pagos",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Las piezas",
+        "de Stripe"
+      ],
+      "sub": "Antes de Tempo",
+      "icono": "edificio",
+      "orbita": [
+        "moneda",
+        "billetera",
+        "red",
+        "carrito"
+      ],
+      "vo": "Una empresa de pagos con tarjeta fue comprando piezas de cripto, una por una. Al final, armó su red."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2024",
+      "head": [
+        "Dólares",
+        "digitales"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Compra de Bridge",
+          "cue": "Bridge"
+        }
+      ],
+      "vo": "En 2024 anunció la compra de Bridge, una empresa que ayuda a otras a usar y emitir dólares digitales."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2025",
+      "head": [
+        "Billeteras"
+      ],
+      "icono": "billetera",
+      "etiquetas": [
+        {
+          "text": "Compra de Privy",
+          "cue": "Privy"
+        }
+      ],
+      "vo": "En 2025 sumó Privy, que hace billeteras para que las aplicaciones las den a sus usuarios."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2026",
+      "head": [
+        "La",
+        "red"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Tempo",
+          "cue": "Tempo"
+        }
+      ],
+      "vo": "Le faltaba la red. En 2026 abrió Tempo, junto con un fondo de inversión cripto muy conocido."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "El circuito",
+        "completo"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "moneda",
+        "label": "Dinero y billetera",
+        "cue": "billetera"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "red",
+        "label": "La ruta",
+        "cue": "ruta"
+      },
+      "vo": "Es como tener el auto, la billetera para el peaje y también la ruta: el circuito completo."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Mucho poder junto",
+      "items": [
+        {
+          "text": "Una empresa, todas las piezas",
+          "cue": "piezas"
+        },
+        {
+          "text": "Decide reglas",
+          "cue": "reglas"
+        }
+      ],
+      "consejo": {
+        "text": "Comodidad tiene un costo.",
+        "cue": "costo"
+      },
+      "vo": "Una empresa con todas las piezas decide muchas reglas sobre cómo pagás. La comodidad tiene un costo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Dólares digitales",
+          "cue": "Dólares"
+        },
+        {
+          "text": "Billeteras",
+          "cue": "Billeteras"
+        },
+        {
+          "text": "Y su red",
+          "cue": "red"
+        }
+      ],
+      "vo": "Dólares digitales, billeteras y su propia red. El video completo de Tempo está en el canal.",
+      "proximo": "Tempo: la red de pagos de Stripe (video completo)"
+    }
+  ]
+}

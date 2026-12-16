@@ -1,0 +1,36 @@
+TÍTULO
+MWEB: la privacidad opcional de Litecoin | Cripto desde cero
+
+DESCRIPCIÓN
+PRIVACIDAD OPCIONAL EN LITECOIN
+
+MWEB permite pasar litecoins a una parte privada de la red, donde montos y direcciones no se ven.
+
+EN ESTE VIDEO
+1. Qué oculta
+2. Cómo se entra y se sale
+3. Qué problemas trajo
+
+LA IDEA CLAVE
+Privacidad que elegís, no que viene puesta.
+
+GLOSARIO
+- MWEB: extensión de Litecoin con operaciones privadas.
+- Casa de cambio: empresa donde se compra y vende cripto.
+
+OJO CON
+Algunas casas de cambio no aceptan envíos desde la parte privada.
+
+SERIE LAS GRANDES REDES · Video completo: Litecoin: la plata digital (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Litecoin #MWEB #Privacidad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+litecoin mweb, mimblewimble, privacidad cripto, litecoin, ltc, criptomonedas en español, cripto desde cero, las grandes redes

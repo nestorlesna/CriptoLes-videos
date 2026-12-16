@@ -1,0 +1,153 @@
+{
+  "slug": "red-tempo-sin-token",
+  "titulo": "Una blockchain sin moneda propia",
+  "nivel": "Redes",
+  "descripcion": "En Tempo, la red de Stripe, las comisiones se pagan en dólares digitales. No hay una ficha propia que comprar. Por qué.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Tempo.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Tempo: una blockchain sin moneda propia | Cripto desde cero",
+    "descripcion": "SIN MONEDA PROPIA\n\nCasi todas las redes te obligan a usar su ficha para pagar comisiones. Tempo no.\n\nEN ESTE VIDEO\n1. Qué es pagar comisiones\n2. Qué cambia en Tempo\n3. Por qué no hay token\n\nLA IDEA CLAVE\nPagás el peaje con la misma plata que mandás.\n\nGLOSARIO\n- Comisión: lo que pagás para usar la red.\n- Moneda estable: cripto que busca valer un dólar.\n\nOJO CON\nQue no haya token hoy no significa que vaya a haber uno: no lo des por hecho.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tempo #Stripe #MonedasEstables #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "tempo",
+      "stripe",
+      "sin token",
+      "comisiones stablecoin",
+      "monedas estables",
+      "pagos cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin moneda",
+        "propia"
+      ],
+      "sub": "Tempo, la red de Stripe",
+      "icono": "billete",
+      "orbita": [
+        "moneda",
+        "billetera",
+        "edificio",
+        "pregunta"
+      ],
+      "vo": "Para usar Ethereum necesitás ether. Para Solana, SOL. Para la red de Stripe, solo dólares digitales."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "El",
+        "peaje"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "moneda",
+        "label": "Ficha especial",
+        "cue": "ficha"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "billete",
+        "label": "Pagás en dólares",
+        "cue": "dólares"
+      },
+      "vo": "Es como una ruta donde el peaje no se paga con una ficha especial, sino en dólares, la misma plata que llevás."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Para una",
+        "empresa"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Sin fichas volátiles"
+        }
+      ],
+      "vo": "Para una empresa es más simple: no tiene que comprar una ficha que cambia de precio todos los días."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Por qué",
+        "no hay token?"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Reglas poco claras",
+          "cue": "claras"
+        }
+      ],
+      "vo": "El equipo dijo que no lanzó un token, en parte, porque las reglas sobre los tokens todavía no son claras."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No lo des por hecho",
+      "items": [
+        {
+          "text": "No hay token anunciado",
+          "cue": "anunciado"
+        },
+        {
+          "text": "Usar por esperanza es apostar",
+          "cue": "apostar"
+        }
+      ],
+      "consejo": {
+        "text": "Usá la red si te sirve."
+      },
+      "vo": "No lo des por hecho: no hay ningún token anunciado, y usar una red esperando uno es apostar."
+    },
+    {
+      "kind": "concepto",
+      "badge": "MARZO 2026",
+      "head": [
+        "Ya",
+        "funciona"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Red principal",
+          "cue": "principal"
+        }
+      ],
+      "vo": "La red principal funciona desde marzo de 2026, impulsada por Stripe y un fondo de inversión cripto."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Sin ficha propia",
+          "cue": "ficha"
+        },
+        {
+          "text": "Comisiones en dólares",
+          "cue": "dólares"
+        },
+        {
+          "text": "Sin token anunciado",
+          "cue": "anunciado"
+        }
+      ],
+      "vo": "Sin ficha propia, comisiones en dólares y sin token anunciado. El video completo de Tempo está en el canal.",
+      "proximo": "Tempo: la red de pagos de Stripe (video completo)"
+    }
+  ]
+}

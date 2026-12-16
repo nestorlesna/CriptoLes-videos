@@ -1,0 +1,161 @@
+{
+  "slug": "red-apt-moneda-de-facebook",
+  "titulo": "La moneda de Facebook que nunca salió",
+  "nivel": "Redes",
+  "descripcion": "En 2019 Facebook anunció Libra. Nunca se lanzó, pero de sus restos nacieron dos redes: Sui y Aptos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Aptos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Libra: la moneda de Facebook que nunca salió | Cripto desde cero",
+    "descripcion": "LA MONEDA DE FACEBOOK\n\nFacebook quiso tener su propia moneda. Los gobiernos la frenaron. Pero dejó dos redes.\n\nEN ESTE VIDEO\n1. Qué era Libra\n2. Por qué se frenó\n3. Qué quedó\n\nLA IDEA CLAVE\nUn proyecto fracasado puede dejar ideas y equipos que siguen.\n\nGLOSARIO\n- Libra / Diem: la moneda digital que planeaba Facebook.\n- Move: el lenguaje que nació en ese proyecto.\n\nOJO CON\nQue una red venga de un gran proyecto no garantiza que sea mejor.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Aptos #Libra #Diem #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "libra facebook",
+      "diem",
+      "aptos",
+      "sui",
+      "move",
+      "historia cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La moneda",
+        "de Facebook"
+      ],
+      "sub": "Libra, 2019",
+      "icono": "moneda",
+      "orbita": [
+        "mundo",
+        "banco",
+        "grupo",
+        "cruz"
+      ],
+      "vo": "En 2019, una de las empresas más grandes del mundo anunció su propia moneda. No llegó a salir. ¿Qué pasó?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "2019",
+      "head": [
+        "Libra"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Una moneda global",
+          "cue": "moneda"
+        }
+      ],
+      "vo": "Facebook anunció Libra, una moneda digital para sus miles de millones de usuarios en todo el mundo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "frenaron"
+      ],
+      "icono": "banco",
+      "etiquetas": [
+        {
+          "text": "Gobiernos y bancos centrales",
+          "cue": "Gobiernos"
+        }
+      ],
+      "vo": "Gobiernos y bancos centrales reaccionaron muy mal: no querían que una empresa creara su propio dinero."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2022",
+      "head": [
+        "Se",
+        "cerró"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Cambió a Diem y cerró",
+          "cue": "cerró"
+        }
+      ],
+      "vo": "El proyecto cambió su nombre a Diem, se achicó y en 2022 cerró. Sus restos se vendieron."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que",
+        "quedó"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Ingenieros",
+          "cue": "Ingenieros"
+        },
+        {
+          "text": "Un lenguaje: Move",
+          "cue": "Move"
+        }
+      ],
+      "vo": "Pero quedaron ingenieros, ideas y un lenguaje de programación llamado Move."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "hijas"
+      ],
+      "a": {
+        "titulo": "Sui",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Todo es objeto"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Aptos",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Cuentas y recursos"
+          }
+        ]
+      },
+      "vo": "De ahí nacieron dos redes, Sui y Aptos. Usan Move, pero organizan los datos de forma distinta."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Libra no salió",
+          "cue": "salió"
+        },
+        {
+          "text": "Dejó un lenguaje",
+          "cue": "lenguaje"
+        },
+        {
+          "text": "Y dos redes",
+          "cue": "redes"
+        }
+      ],
+      "vo": "Libra no salió, pero dejó un lenguaje y dos redes. El video completo de Aptos está en el canal.",
+      "proximo": "Aptos: la otra hija de Diem (video completo)"
+    }
+  ]
+}

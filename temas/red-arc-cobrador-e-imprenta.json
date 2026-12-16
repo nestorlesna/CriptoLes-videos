@@ -1,0 +1,160 @@
+{
+  "slug": "red-arc-cobrador-e-imprenta",
+  "titulo": "La red del cobrador y la del que imprime el billete",
+  "nivel": "Redes",
+  "descripcion": "Tempo nace de un procesador de pagos; Arc, del emisor de USDC. Dos redes de dólares digitales con dueños muy distintos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Arc.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Tempo y Arc: dos redes de dólares digitales | Cripto desde cero",
+    "descripcion": "COBRADOR E IMPRENTA\n\nEn 2026 nacieron dos redes para dólares digitales. Una la armó quien cobra; la otra, quien emite.\n\nEN ESTE VIDEO\n1. Qué comparten\n2. Qué las diferencia\n3. Qué tienen en común sus riesgos\n\nLA IDEA CLAVE\nUna pone la caja registradora; la otra, el billete.\n\nGLOSARIO\n- Procesador de pagos: empresa que cobra por cuenta de comercios.\n- Emisor: empresa que crea la moneda estable.\n\nOJO CON\nEn las dos, pocas empresas deciden las reglas.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Arc #Tempo #MonedasEstables #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "arc vs tempo",
+      "circle",
+      "stripe",
+      "redes de pagos",
+      "monedas estables",
+      "stablechains",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Cobrador o",
+        "imprenta"
+      ],
+      "sub": "Dos redes de dólares",
+      "icono": "billete",
+      "orbita": [
+        "billetera",
+        "edificio",
+        "red",
+        "balanza"
+      ],
+      "vo": "En 2026 nacieron dos redes para dólares digitales. Una la armó quien cobra; la otra, quien emite."
+    },
+    {
+      "kind": "claves",
+      "badge": "COMPARTEN",
+      "head": [
+        "Lo",
+        "parecido"
+      ],
+      "items": [
+        {
+          "text": "Comisiones en dólares",
+          "cue": "dólares"
+        },
+        {
+          "text": "Final en un segundo",
+          "cue": "segundo"
+        },
+        {
+          "text": "Validadores conocidos",
+          "cue": "conocidos"
+        }
+      ],
+      "vo": "Comparten mucho: comisiones en dólares, pagos finales en menos de un segundo y validadores conocidos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Tempo"
+      ],
+      "icono": "billetera",
+      "etiquetas": [
+        {
+          "text": "De un procesador de pagos",
+          "cue": "procesador"
+        }
+      ],
+      "vo": "Tempo nace de un procesador de pagos con millones de comercios, y acepta varias monedas estables."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Arc"
+      ],
+      "icono": "billete",
+      "etiquetas": [
+        {
+          "text": "Del emisor de USDC",
+          "cue": "emisor"
+        }
+      ],
+      "vo": "Arc nace del emisor de USDC, y pone a su propio dólar digital en el centro de todo."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Caja y",
+        "billete"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "carrito",
+        "label": "La caja registradora",
+        "cue": "caja"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "billete",
+        "label": "El billete",
+        "cue": "billete"
+      },
+      "vo": "Es como si uno pusiera la caja registradora y el otro imprimiera el billete. Los dos quieren tu pago."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El riesgo común",
+      "items": [
+        {
+          "text": "Pocas empresas deciden",
+          "cue": "deciden"
+        },
+        {
+          "text": "Pueden bloquear",
+          "cue": "bloquear"
+        }
+      ],
+      "consejo": {
+        "text": "Cómodas, no neutrales.",
+        "cue": "neutrales"
+      },
+      "vo": "El riesgo común: en las dos, pocas empresas deciden y pueden bloquear. Son cómodas, no neutrales."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Una cobra",
+          "cue": "cobra"
+        },
+        {
+          "text": "Otra emite",
+          "cue": "emite"
+        },
+        {
+          "text": "Las dos deciden",
+          "cue": "deciden"
+        }
+      ],
+      "vo": "Una cobra, otra emite y las dos deciden las reglas. El video completo de Arc está en el canal.",
+      "proximo": "Arc: la red de los creadores de USDC (video completo)"
+    }
+  ]
+}

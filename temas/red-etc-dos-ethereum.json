@@ -1,0 +1,158 @@
+{
+  "slug": "red-etc-dos-ethereum",
+  "titulo": "Dos Ethereum con la misma historia",
+  "nivel": "Redes",
+  "descripcion": "Ethereum y Ethereum Classic comparten todo hasta julio de 2016. Desde ahí, dos redes y dos monedas distintas. Qué tienen en común y en qué difieren.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum Classic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "ETH y ETC: dos Ethereum con la misma historia | Cripto desde cero",
+    "descripcion": "DOS ETHEREUM CON LA MISMA HISTORIA\n\nEthereum y Ethereum Classic comparten los primeros 1.920.000 bloques. Desde ahí, cada una siguió su camino.\n\nEN ESTE VIDEO\n1. La historia común\n2. Dónde se separan\n3. Cómo están hoy\n\nLA IDEA CLAVE\nMismo origen, dos caminos: una cambia mucho, la otra casi nada.\n\nGLOSARIO\n- ETH: la moneda de Ethereum.\n- ETC: la moneda de Ethereum Classic.\n\nOJO CON\nLas direcciones tienen el mismo formato: elegí bien la red antes de mandar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#EthereumClassic #Ethereum #ETC #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "ethereum classic",
+      "eth vs etc",
+      "ethereum",
+      "etc",
+      "diferencias",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Dos",
+        "Ethereum"
+      ],
+      "sub": "ETH y ETC",
+      "icono": "cadena",
+      "orbita": [
+        "red",
+        "candado",
+        "bloques",
+        "pregunta"
+      ],
+      "vo": "Hay dos Ethereum que comparten la misma historia hasta 2016. ¿En qué se diferencian hoy?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Historia",
+        "común"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "1.920.000 bloques",
+          "cue": "1.920.000"
+        }
+      ],
+      "vo": "Las dos comparten los primeros 1.920.000 bloques. Hasta ahí, son la misma red."
+    },
+    {
+      "kind": "concepto",
+      "badge": "JULIO 2016",
+      "head": [
+        "Se",
+        "separan"
+      ],
+      "icono": "cadena",
+      "etiquetas": [
+        {
+          "text": "Por The DAO",
+          "cue": "The DAO"
+        }
+      ],
+      "vo": "En julio de 2016 se separan por el hackeo de The DAO: una cambia la historia y la otra no."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Seguridad",
+        "hoy"
+      ],
+      "a": {
+        "titulo": "Ethereum",
+        "icono": "candado",
+        "items": [
+          {
+            "text": "Participación",
+            "cue": "participación"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Ethereum Classic",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Minería",
+            "cue": "minería"
+          }
+        ]
+      },
+      "vo": "Hoy Ethereum funciona con participación desde 2022, y Ethereum Classic sigue con minería."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "En",
+        "común"
+      ],
+      "items": [
+        {
+          "text": "Contratos compatibles",
+          "cue": "compatibles"
+        },
+        {
+          "text": "Mismo formato de dirección",
+          "cue": "mismo formato"
+        }
+      ],
+      "vo": "En común: contratos compatibles y el mismo formato de dirección."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Ojo al mandar",
+      "items": [
+        {
+          "text": "Direcciones iguales",
+          "cue": "iguales"
+        }
+      ],
+      "consejo": "Elegí bien la red.",
+      "vo": "Ojo al mandar: con direcciones iguales es fácil equivocarse de red. Elegí bien antes de confirmar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Misma historia hasta 2016",
+          "cue": "2016"
+        },
+        {
+          "text": "Participación o minería",
+          "cue": "minería"
+        },
+        {
+          "text": "Elegí bien la red",
+          "cue": "red"
+        }
+      ],
+      "vo": "Misma historia hasta 2016, hoy minería en ETC. Elegí bien la red. El video completo de Ethereum Classic está en el canal.",
+      "proximo": "Ethereum Classic: el Ethereum que no quiso volver atrás (video completo)"
+    }
+  ]
+}

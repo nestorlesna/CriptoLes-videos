@@ -1,0 +1,36 @@
+TÍTULO
+Por qué una blockchain no sabe qué pasa afuera | Cripto desde cero
+
+DESCRIPCIÓN
+LAS BLOCKCHAINS SON CIEGAS
+
+Una blockchain no puede mirar internet. Los datos de afuera tienen que entrar firmados por alguien: un oráculo.
+
+EN ESTE VIDEO
+1. Por qué no consulta una web
+2. Qué es un oráculo
+3. Dónde está el riesgo
+
+LA IDEA CLAVE
+El contrato es perfecto; el problema es quién le cuenta lo que pasa.
+
+GLOSARIO
+- Oráculo: servicio que lleva datos de afuera a una blockchain.
+- Nodo: computadora que repite cada cálculo de la red.
+
+OJO CON
+Un contrato bien escrito puede fallar si los datos que recibe están mal.
+
+SERIE LAS GRANDES REDES · Video completo: Chainlink: el puente entre las blockchains y el mundo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Chainlink #Oraculos #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+oráculos, chainlink, problema del oráculo, blockchain, contratos inteligentes, criptomonedas en español, cripto desde cero, las grandes redes

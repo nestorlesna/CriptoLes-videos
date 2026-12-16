@@ -1,0 +1,151 @@
+{
+  "slug": "red-tao-halving",
+  "titulo": "La otra moneda de 21 millones con halving",
+  "nivel": "Redes",
+  "descripcion": "TAO copió la emisión de Bitcoin: 21 millones y halvings. El primero fue en diciembre de 2025 y bajó la emisión de 7.200 a 3.600 por día.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bittensor.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El halving de Bittensor: TAO, 21 millones como Bitcoin | Cripto desde cero",
+    "descripcion": "21 MILLONES CON HALVING\n\nBittensor tiene un tope de 21 millones de TAO y cortes de emisión a la mitad, como Bitcoin.\n\nEN ESTE VIDEO\n1. El tope\n2. El primer halving\n3. Por qué la fecha se mueve\n\nLA IDEA CLAVE\nEl halving depende de cuánto se emitió, no del calendario.\n\nGLOSARIO\n- Halving: corte a la mitad de la emisión.\n- Emisión: monedas nuevas que crea la red.\n\nOJO CON\nUn halving no garantiza ningún precio.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bittensor #Halving #TAO #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bittensor halving",
+      "tao halving",
+      "bittensor",
+      "21 millones",
+      "tao",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Otra de",
+        "21 millones"
+      ],
+      "sub": "El halving de TAO",
+      "icono": "reloj",
+      "orbita": [
+        "bitcoin",
+        "moneda",
+        "grafico",
+        "foco"
+      ],
+      "vo": "Bitcoin no es la única red con 21 millones de monedas y halving. Bittensor copió la idea."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "tope"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "21 millones de TAO",
+          "cue": "21 millones"
+        }
+      ],
+      "vo": "TAO tiene un tope de 21 millones, igual que Bitcoin, y sin venta previa."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Por",
+        "día"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "7.200 antes",
+          "cue": "7.200"
+        },
+        {
+          "icono": "reloj",
+          "label": "Halving",
+          "cue": "halving"
+        },
+        {
+          "icono": "moneda",
+          "label": "3.600 ahora",
+          "cue": "3.600"
+        }
+      ],
+      "vo": "Se emitían unos 7.200 TAO por día. Con el primer halving, en diciembre de 2025, pasaron a 3.600."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "No es",
+        "por fecha"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Según lo emitido",
+          "cue": "se emitió"
+        }
+      ],
+      "vo": "El halving no tiene fecha fija: llega cuando se emitió cierta cantidad, así que el día se mueve."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "próximo"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "1.800 por día",
+          "cue": "1.800"
+        }
+      ],
+      "vo": "El próximo dejará la emisión en 1.800 por día."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Halving y precio",
+      "items": [
+        {
+          "text": "No garantiza nada",
+          "cue": "no garantiza"
+        }
+      ],
+      "consejo": "Se sabe de antemano.",
+      "vo": "Un halving no garantiza nada sobre el precio: se sabe de antemano."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "21 millones",
+          "cue": "21"
+        },
+        {
+          "text": "De 7.200 a 3.600",
+          "cue": "3.600"
+        },
+        {
+          "text": "No garantiza nada",
+          "cue": "garantiza"
+        }
+      ],
+      "vo": "21 millones, de 7.200 a 3.600 por día, y no garantiza nada. El video completo de Bittensor está en el canal.",
+      "proximo": "Bittensor: un mercado de inteligencia artificial (video completo)"
+    }
+  ]
+}

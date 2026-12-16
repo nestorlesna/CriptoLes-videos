@@ -1,0 +1,153 @@
+{
+  "slug": "red-bch-se-volvio-a-partir",
+  "titulo": "La red que se partió tres veces",
+  "nivel": "Redes",
+  "descripcion": "Bitcoin Cash nació de una división en 2017, y después se volvió a partir: Bitcoin SV en 2018 y eCash en 2020. Qué enseña eso.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin Cash.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Bitcoin Cash, Bitcoin SV y eCash: la red que se partió tres veces | Cripto desde cero",
+    "descripcion": "LA RED QUE SE PARTIÓ TRES VECES\n\nDespués de separarse de Bitcoin, Bitcoin Cash tuvo dos divisiones más. Cada una dejó una red y una moneda nueva.\n\nEN ESTE VIDEO\n1. 2018: Bitcoin SV\n2. 2020: eCash\n3. Qué enseña\n\nLA IDEA CLAVE\nEn una red sin dueño, cada desacuerdo grande puede terminar en una división.\n\nGLOSARIO\n- Bitcoin SV: red separada de Bitcoin Cash en 2018.\n- eCash: red separada de Bitcoin Cash en 2020.\n\nOJO CON\nMuchas monedas con «Bitcoin» en el nombre no son Bitcoin. Mirá el ticker.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#BitcoinCash #BitcoinSV #eCash #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bitcoin cash",
+      "bitcoin sv",
+      "ecash",
+      "hard fork",
+      "craig wright",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tres",
+        "divisiones"
+      ],
+      "sub": "La familia Bitcoin Cash",
+      "icono": "cadena",
+      "orbita": [
+        "bitcoin",
+        "grupo",
+        "cruz",
+        "pregunta"
+      ],
+      "vo": "Bitcoin Cash nació partiendo Bitcoin. Después, ella misma se partió dos veces más. Así fue."
+    },
+    {
+      "kind": "concepto",
+      "badge": "NOV 2018",
+      "head": [
+        "Bitcoin",
+        "SV"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Bloques más grandes",
+          "cue": "más grandes"
+        },
+        {
+          "text": "Craig Wright",
+          "cue": "Craig Wright"
+        }
+      ],
+      "vo": "En 2018, un grupo liderado por Craig Wright quiso bloques todavía más grandes y formó Bitcoin SV."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "No es",
+        "Satoshi"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Fallo de 2024",
+          "cue": "2024"
+        }
+      ],
+      "vo": "Wright decía ser Satoshi. En 2024, un tribunal británico concluyó que no lo es."
+    },
+    {
+      "kind": "concepto",
+      "badge": "NOV 2020",
+      "head": [
+        "eCash"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "8 % para programadores",
+          "cue": "8 %"
+        },
+        {
+          "text": "Rechazado",
+          "cue": "rechazó"
+        }
+      ],
+      "vo": "En 2020, un equipo quiso cobrar un 8 % de lo que ganaban los mineros. La mayoría lo rechazó, y nació eCash."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Qué",
+        "enseña"
+      ],
+      "items": [
+        {
+          "text": "Nadie impone cambios",
+          "cue": "nadie impone"
+        },
+        {
+          "text": "Cada división debilita",
+          "cue": "debilita"
+        }
+      ],
+      "vo": "Enseña que nadie impone cambios, pero cada división debilita: reparte mineros y usuarios."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Nombres",
+      "items": [
+        {
+          "text": "Todas dicen Bitcoin",
+          "cue": "Bitcoin"
+        }
+      ],
+      "consejo": "Mirá el ticker.",
+      "vo": "Muchas monedas dicen Bitcoin en el nombre y no son BTC. Mirá siempre el ticker."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "2017, 2018 y 2020",
+          "cue": "2020"
+        },
+        {
+          "text": "Tres redes",
+          "cue": "tres redes"
+        },
+        {
+          "text": "Mirá el ticker",
+          "cue": "ticker"
+        }
+      ],
+      "vo": "Divisiones en 2017, 2018 y 2020: tres redes, y mirá siempre el ticker. El video completo de Bitcoin Cash está en el canal.",
+      "proximo": "Bitcoin Cash: la pelea por el tamaño del bloque (video completo)"
+    }
+  ]
+}

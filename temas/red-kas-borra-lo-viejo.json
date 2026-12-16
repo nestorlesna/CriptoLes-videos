@@ -1,0 +1,145 @@
+{
+  "slug": "red-kas-borra-lo-viejo",
+  "titulo": "Una red que borra su pasado",
+  "nivel": "Redes",
+  "descripcion": "Con diez bloques por segundo, guardar todo llenaría cualquier disco. Por eso los nodos de Kaspa podan los datos viejos. Qué se pierde y qué no.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Kaspa.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Kaspa y la poda: una red que borra sus datos viejos | Cripto desde cero",
+    "descripcion": "UNA RED QUE BORRA SU PASADO\n\nLos nodos de Kaspa borran los datos viejos después de un tiempo. Igual pueden validar todo lo nuevo.\n\nEN ESTE VIDEO\n1. Por qué borrar\n2. Qué se guarda\n3. Quién guarda la historia\n\nLA IDEA CLAVE\nValidar no exige guardar todo.\n\nGLOSARIO\n- Poda: borrar datos viejos que ya no hacen falta.\n- Nodo de archivo: el que guarda toda la historia.\n\nOJO CON\nSi nadie guarda la historia completa, consultarla después puede ser difícil.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Kaspa #Poda #Nodos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "kaspa pruning",
+      "poda",
+      "kaspa",
+      "nodos",
+      "blockdag",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Borra su",
+        "pasado"
+      ],
+      "sub": "La poda en Kaspa",
+      "icono": "bloques",
+      "orbita": [
+        "computadora",
+        "reloj",
+        "libro",
+        "check"
+      ],
+      "vo": "Bitcoin guarda todo desde 2009. Kaspa borra sus datos viejos. ¿No es peligroso? Te explico."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Demasiados",
+        "datos"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "10 bloques por segundo",
+          "cue": "10 bloques"
+        }
+      ],
+      "vo": "Con 10 bloques por segundo, guardar todo llenaría cualquier disco en poco tiempo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "poda"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Borrar lo viejo",
+          "cue": "borran"
+        }
+      ],
+      "vo": "Por eso los nodos borran los datos viejos después de un tiempo. Se llama poda."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué se",
+        "guarda"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Los saldos actuales",
+          "cue": "saldos"
+        },
+        {
+          "text": "Una prueba del pasado",
+          "cue": "prueba"
+        }
+      ],
+      "vo": "Se guardan los saldos actuales y una prueba de que el pasado fue válido. Con eso alcanza para validar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Nodos de",
+        "archivo"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Guardan todo",
+          "cue": "guardar todo"
+        }
+      ],
+      "vo": "Algunos nodos de archivo eligen guardar todo, para quien quiera consultar la historia."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "La historia",
+      "items": [
+        {
+          "text": "Depende de pocos",
+          "cue": "pocos"
+        }
+      ],
+      "consejo": "Alguien la tiene que guardar.",
+      "vo": "Pero la historia completa depende de pocos nodos. Alguien la tiene que guardar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Demasiados datos",
+          "cue": "datos"
+        },
+        {
+          "text": "Poda",
+          "cue": "poda"
+        },
+        {
+          "text": "Nodos de archivo",
+          "cue": "archivo"
+        }
+      ],
+      "vo": "Demasiados datos, poda, y nodos de archivo que guardan la historia. El video completo de Kaspa está en el canal.",
+      "proximo": "Kaspa: muchos bloques a la vez (video completo)"
+    }
+  ]
+}

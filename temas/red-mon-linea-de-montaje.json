@@ -1,0 +1,154 @@
+{
+  "slug": "red-mon-linea-de-montaje",
+  "titulo": "Primero el orden, después la cuenta",
+  "nivel": "Redes",
+  "descripcion": "En Monad, los validadores acuerdan el orden de las operaciones y las ejecutan después. Así ganan tiempo. Qué es la ejecución diferida.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Monad.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Monad: ejecución diferida explicada | Cripto desde cero",
+    "descripcion": "PRIMERO EL ORDEN\n\nEn Ethereum, primero se ejecuta y después se aprueba. En Monad, al revés.\n\nEN ESTE VIDEO\n1. Cómo es en Ethereum\n2. Qué cambia en Monad\n3. Por qué es más rápido\n\nLA IDEA CLAVE\nUna línea de montaje: cada etapa en una pieza distinta.\n\nGLOSARIO\n- Ejecución diferida: acordar el orden primero y ejecutar después.\n- Línea de montaje: etapas que trabajan a la vez.\n\nOJO CON\nMás velocidad suele pedir computadoras más potentes y menos validadores.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monad #Blockchain #Velocidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "monad",
+      "ejecución diferida",
+      "pipeline",
+      "monadbft",
+      "velocidad",
+      "mon",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Primero el",
+        "orden"
+      ],
+      "sub": "Cómo gana tiempo Monad",
+      "icono": "reloj",
+      "orbita": [
+        "grupo",
+        "computadora",
+        "check",
+        "bloques"
+      ],
+      "vo": "En la mayoría de las redes, primero se hace la cuenta y después se aprueba el bloque. Monad lo da vuelta."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Ethereum"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Ejecutar antes de aprobar",
+          "cue": "aprobar"
+        }
+      ],
+      "vo": "En Ethereum, los validadores tienen que ejecutar todo antes de aprobar un bloque. Eso frena."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Monad"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Acuerdan el orden",
+          "cue": "orden"
+        }
+      ],
+      "vo": "En Monad, primero acuerdan el orden de las operaciones, sin ejecutar todavía."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Después,",
+        "la cuenta"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Mientras acuerdan el siguiente",
+          "cue": "siguiente"
+        }
+      ],
+      "vo": "Después ejecutan, mientras ya se ponen de acuerdo en el bloque siguiente. Nadie espera a nadie."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Línea de",
+        "montaje"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "bloques",
+        "label": "Una etapa",
+        "cue": "etapa"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "bloques",
+        "label": "Otra etapa",
+        "cue": "etapa"
+      },
+      "vo": "Es como una línea de montaje: cada etapa trabaja al mismo tiempo en una pieza distinta."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El costo",
+      "items": [
+        {
+          "text": "Computadoras potentes",
+          "cue": "potentes"
+        },
+        {
+          "text": "Menos validadores",
+          "cue": "validadores"
+        }
+      ],
+      "consejo": {
+        "text": "Velocidad tiene precio.",
+        "cue": "precio"
+      },
+      "vo": "El costo: hacen falta computadoras más potentes, y eso deja menos validadores. La velocidad tiene precio."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Primero el orden",
+          "cue": "orden"
+        },
+        {
+          "text": "Después la cuenta",
+          "cue": "cuenta"
+        },
+        {
+          "text": "Nadie espera",
+          "cue": "espera"
+        }
+      ],
+      "vo": "Primero el orden, después la cuenta, y nadie espera. El video completo de Monad está en el canal.",
+      "proximo": "Monad: Ethereum en paralelo (video completo)"
+    }
+  ]
+}

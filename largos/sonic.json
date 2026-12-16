@@ -1,0 +1,709 @@
+{
+  "slug": "sonic",
+  "titulo": "Sonic: Fantom con otro nombre",
+  "red": "Sonic",
+  "color": "#FE9A4C",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Berachain: liquidez como garantía",
+  "miniatura": {
+    "ticker": "S",
+    "titulo": [
+      "Sonic",
+      "**Fantom**",
+      "**con otro nombre**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Sonic explicada: Fantom con otro nombre | Cripto desde cero",
+    "descripcion": "Sonic — Una red que cambió de nombre para dejar atrás un mal momento. De Fantom a Sonic: nueva tecnología, comisiones que se reparten con los programadores y un giro hacia los mercados de Estados Unidos.\n\nTrigésima segunda entrega de la serie sobre las grandes redes. Con ejemplos claros: qué fue Fantom y qué le pasó con el colapso de un puente en 2023, cómo se cambió una moneda por otra, cómo funciona el consenso por grafos, qué es el reparto de comisiones y qué significa emitir tokens para financiar una expansión.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Cambio de marca: cambiar el nombre de un proyecto para empezar de nuevo.\n• Puente: sistema para pasar fondos entre redes.\n• Reparto de comisiones: dar a los programadores parte de lo que pagan sus usuarios.\n• Emisión: crear monedas nuevas.\n\nOJO CON\nUn nombre nuevo no borra la historia: los riesgos de una red siguen aunque cambie el logo. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Sonic #Fantom #CriptoDesdeCero #Criptomonedas #LasGrandesRedes",
+    "tags": [
+      "sonic",
+      "sonic labs",
+      "fantom",
+      "ftm a s",
+      "qué es sonic",
+      "andre cronje",
+      "multichain",
+      "fee monetization",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 32",
+        "titulo": [
+          "Sonic",
+          "**Fantom**",
+          "**con otro nombre**"
+        ],
+        "sub": "Cambiar de nombre",
+        "ticker": "S",
+        "vo": "Cuando una empresa pasa por un mal momento, a veces cambia de nombre para empezar de nuevo. En cripto también pasa. Fantom fue una red muy popular en 2021, con comisiones bajas y muchas aplicaciones. En 2023 sufrió un golpe fuerte por el colapso de un puente del que dependía. Y a fines de 2024, el equipo lanzó una red nueva, con otro nombre: Sonic. Los poseedores de la moneda vieja pudieron cambiarla por la nueva, uno a uno. En este video vamos a ver qué fue Fantom, qué le pasó, qué cambió con Sonic, cómo reparte sus comisiones con los programadores y por qué en 2025 decidió apostar por los mercados de Estados Unidos. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué le pasó a Fantom?",
+              "cue": "qué le pasó"
+            },
+            {
+              "text": "¿Qué cambia con un nombre nuevo?",
+              "cue": "nombre nuevo"
+            },
+            {
+              "text": "¿Por qué emitir más monedas?",
+              "cue": "emitir más monedas"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué le pasó a Fantom para que su equipo decidiera empezar de nuevo. Segunda: qué cambia de verdad con un nombre nuevo, y qué sigue igual. Tercera: por qué una red decidiría emitir más monedas para financiar una expansión, y qué significa eso para quienes ya las tienen. Vamos por partes."
+        }
+      ]
+    },
+    {
+      "titulo": "La historia de Fantom",
+      "sub": "Del auge al golpe",
+      "icono": "libro",
+      "vo": "Capítulo dos. Antes de Sonic, hubo Fantom.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Los años de Fantom",
+          "eventos": [
+            {
+              "fecha": "2018",
+              "titulo": "Nace Fantom",
+              "detalle": "Una red rápida y barata",
+              "cue": "En 2018"
+            },
+            {
+              "fecha": "2021",
+              "titulo": "El auge",
+              "detalle": "Muchas aplicaciones financieras",
+              "cue": "En 2021"
+            },
+            {
+              "fecha": "2022",
+              "titulo": "Salidas",
+              "detalle": "Figuras clave se alejan",
+              "cue": "En 2022"
+            },
+            {
+              "fecha": "jul 2023",
+              "titulo": "Golpe de un puente",
+              "detalle": "Colapsa el más usado",
+              "cue": "En julio de 2023"
+            },
+            {
+              "fecha": "dic 2024",
+              "titulo": "Sonic",
+              "detalle": "Red nueva, nombre nuevo",
+              "cue": "En diciembre de 2024"
+            }
+          ],
+          "vo": "Fantom nació en 2018 como una red rápida y barata. En 2021 vivió su auge: muchas aplicaciones financieras se instalaron ahí, en buena parte por el trabajo de Andre Cronje, un programador muy conocido en el mundo cripto. En 2022, algunas figuras clave se alejaron por un tiempo, y la actividad bajó. En julio de 2023 llegó el peor golpe: colapsó el puente más usado para traer monedas a Fantom. Y en diciembre de 2024 llegó Sonic, una red nueva con nombre nuevo."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que pasó con el puente",
+          "items": [
+            {
+              "text": "Muchas monedas venían por ese puente",
+              "cue": "ese puente"
+            },
+            {
+              "text": "El puente colapsó",
+              "cue": "colapsó"
+            },
+            {
+              "text": "Las fichas quedaron sin respaldo",
+              "cue": "sin respaldo"
+            }
+          ],
+          "consejo": {
+            "text": "Una ficha puenteada vale lo que vale el puente.",
+            "cue": "lo que vale el puente"
+          },
+          "vo": "Lo del puente merece atención. Muchas monedas en Fantom, como dólares digitales o bitcoin, no eran originales: eran fichas que venían por un puente llamado Multichain. En julio de 2023, ese puente colapsó: su director fue detenido y los fondos que respaldaban esas fichas se movieron de forma irregular. Las fichas quedaron sin respaldo, y perdieron casi todo su valor. Una ficha puenteada vale lo que vale el puente."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Ficha puenteada",
+              "definicion": "Representa una moneda que está guardada en otra red",
+              "cue": "Ficha puenteada"
+            },
+            {
+              "termino": "Respaldo",
+              "definicion": "Lo que hay detrás de una ficha y le da valor",
+              "cue": "Respaldo"
+            }
+          ],
+          "vo": "Dos palabras. Ficha puenteada: una ficha que representa una moneda guardada en otra red, por ejemplo un dólar digital de Ethereum traído a Fantom. Respaldo: lo que hay detrás de una ficha y le da valor. Si el respaldo desaparece, la ficha sigue existiendo, pero ya no vale nada. Lo vimos en Starknet con el bitcoin envuelto: cada vez que usás una moneda que vino de otra red, sumás el riesgo de quien la trajo."
+        }
+      ]
+    },
+    {
+      "titulo": "Por qué cambiar de nombre",
+      "sub": "Empezar de nuevo",
+      "icono": "cohete",
+      "vo": "Capítulo tres. ¿Qué cambia cuando una red cambia de nombre?",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Qué cambió y qué no",
+          "cols": [
+            {
+              "titulo": "Lo que cambió",
+              "icono": "cohete",
+              "items": [
+                {
+                  "text": "Tecnología nueva",
+                  "cue": "tecnología nueva"
+                },
+                {
+                  "text": "Nombre y moneda",
+                  "cue": "nombre"
+                }
+              ]
+            },
+            {
+              "titulo": "Lo que siguió",
+              "icono": "grupo",
+              "items": [
+                {
+                  "text": "El mismo equipo",
+                  "cue": "el mismo equipo"
+                },
+                {
+                  "text": "La misma comunidad",
+                  "cue": "la misma comunidad"
+                }
+              ]
+            }
+          ],
+          "vo": "Lo que cambió: una tecnología nueva, mucho más rápida, y un nombre y una moneda nuevos. Lo que siguió: el mismo equipo, con Andre Cronje como uno de los líderes de la empresa, y buena parte de la misma comunidad. El cambio de nombre buscaba dos cosas: separarse de la mala imagen que había dejado el golpe de 2023, y marcar que la red era técnicamente otra. Pero la historia no se borra, y conviene conocerla."
+        },
+        {
+          "kind": "flujo",
+          "head": "De FTM a S",
+          "nodos": [
+            {
+              "icono": "moneda",
+              "label": "Tenías FTM",
+              "detalle": "La moneda de Fantom",
+              "cue": "tenías FTM"
+            },
+            {
+              "icono": "intercambio",
+              "label": "Cambio uno a uno",
+              "detalle": "Con la herramienta oficial",
+              "cue": "uno a uno"
+            },
+            {
+              "icono": "moneda",
+              "label": "Recibís S",
+              "detalle": "La moneda de Sonic"
+            }
+          ],
+          "vo": "El cambio de moneda fue así. Si tenías FTM, la moneda de Fantom, podías cambiarla por S, la moneda de Sonic, uno a uno, con la herramienta oficial. Las casas de cambio grandes hicieron el cambio automáticamente para sus clientes. Quien tenía FTM en su propia billetera tuvo que hacerlo por su cuenta, con un plazo. Como pasó con Sei, cada cambio así atrae estafas: sitios falsos que piden tus palabras secretas para hacerlo por vos."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona",
+      "sub": "Un consenso por grafos",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cuatro, modo técnico. Sonic heredó una idea poco común de Fantom.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Una red de mensajes",
+          "a": {
+            "icono": "mensaje",
+            "label": "Cada validador manda eventos",
+            "detalle": "Sin esperar turno",
+            "cue": "sin esperar turno"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "red",
+            "label": "Se arma una red de mensajes",
+            "detalle": "Y de ahí sale el orden",
+            "cue": "red de mensajes"
+          },
+          "nota": {
+            "text": "No hay un líder por bloque: el orden surge de la red de mensajes.",
+            "cue": "no hay un líder"
+          },
+          "vo": "En muchas redes, en cada bloque un validador hace de líder y los demás votan. En Sonic, cada validador manda eventos, pequeños paquetes de operaciones, sin esperar turno, y cada evento hace referencia a los que vio antes. Así se arma una red de mensajes, como un gran árbol genealógico. Mirando esa red, todos los validadores llegan al mismo orden, sin necesidad de un líder. No hay un líder por bloque: el orden surge de la red de mensajes."
+        },
+        {
+          "kind": "capas",
+          "head": "Las piezas de Sonic",
+          "capas": [
+            {
+              "titulo": "Consenso por grafos",
+              "detalle": "Finalidad en menos de un segundo",
+              "icono": "red",
+              "cue": "consenso por grafos"
+            },
+            {
+              "titulo": "Máquina de Ethereum",
+              "detalle": "Contratos compatibles",
+              "icono": "codigo",
+              "cue": "máquina de Ethereum"
+            },
+            {
+              "titulo": "Base de datos propia",
+              "detalle": "Más rápida y liviana",
+              "icono": "servidor",
+              "cue": "base de datos"
+            },
+            {
+              "titulo": "Puente con Ethereum",
+              "detalle": "Con salida de emergencia",
+              "icono": "cadena",
+              "cue": "puente"
+            }
+          ],
+          "vo": "Las piezas quedan así. El consenso por grafos, que da finalidad en menos de un segundo. La máquina de Ethereum, para que los contratos y billeteras de ese mundo funcionen. Una base de datos propia, más rápida y liviana que la de Fantom, que permite correr un nodo con menos espacio. Y un puente con Ethereum, con una salida de emergencia que vamos a ver en un rato. Es una capa 1 compatible con Ethereum, como Monad o Sei."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Grafo",
+              "definicion": "Puntos unidos por flechas, como un árbol genealógico",
+              "cue": "Grafo"
+            },
+            {
+              "termino": "Evento",
+              "definicion": "Paquete de operaciones que manda un validador",
+              "cue": "Evento"
+            }
+          ],
+          "vo": "Dos palabras. Grafo: un conjunto de puntos unidos por flechas, como un árbol genealógico o un mapa de rutas; en Sonic, los puntos son los eventos y las flechas dicen qué evento vio a cuál. Evento: un paquete de operaciones que manda un validador, junto con referencias a eventos anteriores. Hedera, otra red de esta serie, usa una idea parecida, y la vamos a ver más adelante."
+        }
+      ]
+    },
+    {
+      "titulo": "Comisiones para los programadores",
+      "sub": "Cobrar por lo que se usa",
+      "icono": "moneda",
+      "vo": "Capítulo cinco. Sonic tiene una idea muy suya: compartir las comisiones con quienes construyen.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "A dónde va una comisión",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Usás una aplicación",
+              "cue": "usás una aplicación"
+            },
+            {
+              "icono": "computadora",
+              "label": "Hasta 90 % al programador",
+              "cue": "90 %"
+            },
+            {
+              "icono": "grupo",
+              "label": "El resto, validadores y quema",
+              "cue": "validadores"
+            }
+          ],
+          "vo": "En la mayoría de las redes, las comisiones que pagás van a los validadores o se queman, y el programador de la aplicación no recibe nada. En Sonic, cuando usás una aplicación inscripta en el sistema de reparto, hasta el 90 % de la comisión va al programador de esa aplicación. El resto va a los validadores y una parte se quema. Es como si una plataforma de videos le pagara a cada creador según cuánto se miran sus videos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que tiene este sistema",
+          "items": [
+            {
+              "text": "Atrae programadores",
+              "cue": "atrae programadores"
+            },
+            {
+              "text": "Menos quema y menos para validadores",
+              "cue": "menos"
+            },
+            {
+              "text": "Incentiva inflar el uso",
+              "cue": "inflar el uso"
+            }
+          ],
+          "consejo": {
+            "text": "Cuando el uso paga, aparece quien fabrica uso.",
+            "cue": "fabrica uso"
+          },
+          "vo": "El sistema tiene sus lados. Atrae programadores, que ven una forma directa de ganar con su aplicación. Pero deja menos para quemar y para los validadores, que son los que aseguran la red. Y crea un incentivo para inflar el uso: si cada operación le paga al programador, alguien podría generar operaciones falsas solo para cobrar. Cuando el uso paga, aparece quien fabrica uso. Por eso Sonic fue ajustando las reglas, y en 2025 presentó una versión nueva."
+        }
+      ]
+    },
+    {
+      "titulo": "El puente con salida de emergencia",
+      "sub": "Aprender del golpe de 2023",
+      "icono": "cadena",
+      "vo": "Capítulo seis. Después de lo que pasó con Fantom, el puente de Sonic se diseñó con una idea clara.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Si el puente se cae",
+          "nodos": [
+            {
+              "icono": "cadena",
+              "label": "El puente deja de responder",
+              "cue": "deja de responder"
+            },
+            {
+              "icono": "reloj",
+              "label": "Pasa un plazo fijo",
+              "cue": "plazo"
+            },
+            {
+              "icono": "billetera",
+              "label": "Recuperás en Ethereum",
+              "detalle": "Sin pedir permiso",
+              "cue": "Ethereum"
+            }
+          ],
+          "vo": "El puente oficial de Sonic con Ethereum tiene una salida de emergencia. Si el puente deja de responder, por ejemplo porque Sonic se frena o porque el equipo desaparece, después de un plazo fijo los usuarios pueden recuperar sus fondos directamente en Ethereum, demostrando lo que tenían, sin pedirle permiso a nadie. Es una respuesta directa a lo que pasó en 2023, cuando un puente colapsó y nadie pudo recuperar nada."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Salida de emergencia",
+              "definicion": "Forma de recuperar fondos si el puente deja de funcionar",
+              "cue": "Salida de emergencia"
+            },
+            {
+              "termino": "Puente oficial",
+              "definicion": "El que mantiene el propio equipo de la red",
+              "cue": "Puente oficial"
+            }
+          ],
+          "vo": "Dos palabras. Salida de emergencia: un mecanismo para recuperar fondos si el puente deja de funcionar, sin depender de quienes lo operan. Puente oficial: el que mantiene el propio equipo de la red, en contraste con puentes de otras empresas. Que exista un puente oficial con salida de emergencia no elimina todos los riesgos, pero cambia mucho respecto de depender de un puente ajeno, como le pasó a Fantom."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Antes de usar un puente",
+          "items": [
+            {
+              "text": "Preferí el oficial",
+              "cue": "preferí el oficial"
+            },
+            {
+              "text": "Mirá si tiene salida de emergencia",
+              "cue": "salida de emergencia"
+            },
+            {
+              "text": "Probá con poco",
+              "cue": "probá con poco"
+            }
+          ],
+          "consejo": {
+            "text": "Un puente es el lugar donde más dinero se perdió en cripto.",
+            "cue": "más dinero se perdió"
+          },
+          "vo": "Antes de usar cualquier puente, en cualquier red, tres consejos. Preferí el oficial, el que mantiene el propio equipo de la red, antes que uno de una empresa desconocida. Mirá si tiene salida de emergencia o algún mecanismo para recuperar fondos si deja de funcionar. Y probá con poco antes de mover montos grandes. Un puente es el lugar donde más dinero se perdió en cripto, por robos y por colapsos como el de 2023."
+        }
+      ]
+    },
+    {
+      "titulo": "El giro hacia Estados Unidos",
+      "sub": "Emitir monedas para crecer",
+      "icono": "edificio",
+      "vo": "Capítulo siete. En 2025, Sonic tomó una decisión que dividió a su comunidad.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "El plan de 2025",
+          "datos": [
+            {
+              "valor": "150 M",
+              "etiqueta": "dólares en tokens S nuevos",
+              "cue": "150 millones"
+            },
+            {
+              "valor": "1",
+              "etiqueta": "empresa en Estados Unidos",
+              "cue": "empresa"
+            },
+            {
+              "valor": "1",
+              "etiqueta": "fondo cotizado que siga a S, como objetivo",
+              "cue": "fondo cotizado"
+            }
+          ],
+          "vo": "En agosto de 2025, los poseedores de S votaron un plan para expandirse en Estados Unidos. El plan autorizó emitir unos 150 millones de dólares en tokens S nuevos, para financiar una empresa en Estados Unidos, una oficina en Nueva York y el objetivo de lanzar un fondo cotizado en bolsa que siga el valor de S. La idea es que inversores tradicionales puedan exponerse a S sin tener cripto, como pasó con bitcoin y ether."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Emitir monedas tiene costo",
+          "items": [
+            {
+              "text": "Más monedas, cada una vale una parte menor",
+              "cue": "parte menor"
+            },
+            {
+              "text": "Un fondo cotizado no está garantizado",
+              "cue": "no está garantizado"
+            },
+            {
+              "text": "La red cambió de estrategia otra vez",
+              "cue": "otra vez"
+            }
+          ],
+          "consejo": {
+            "text": "Cuando una red emite monedas para financiarse, quienes ya las tienen pagan una parte.",
+            "cue": "pagan una parte"
+          },
+          "vo": "Emitir monedas tiene un costo. Más monedas significa que cada una representa una parte menor del total. Un fondo cotizado no está garantizado: depende de reguladores y de que alguien quiera lanzarlo. Y la red cambió de estrategia otra vez, de la velocidad a los negocios. Cuando una red emite monedas para financiarse, quienes ya las tienen pagan una parte, aunque no lo vean en su billetera."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Sonic y Sei",
+          "cols": [
+            {
+              "titulo": "Sei",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Del trading a Ethereum",
+                  "cue": "Ethereum"
+                },
+                {
+                  "text": "Cambió de tecnología",
+                  "cue": "cambió de tecnología"
+                }
+              ]
+            },
+            {
+              "titulo": "Sonic",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "De Fantom a Sonic",
+                  "cue": "Sonic"
+                },
+                {
+                  "text": "Cambió de nombre",
+                  "cue": "cambió de nombre"
+                }
+              ]
+            }
+          ],
+          "vo": "Es interesante compararla con Sei. Las dos redes se reinventaron. Sei cambió de tecnología, pasando del mundo Cosmos al de Ethereum, pero mantuvo su nombre. Sonic cambió de nombre y de tecnología, pero mantuvo su equipo. Las dos muestran algo común en cripto: las redes no son estáticas, y lo que compraste puede terminar siendo algo bastante distinto de lo que era."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en Sonic.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "S",
+              "color": "#FE9A4C",
+              "nombre": "S",
+              "rol": "Comisiones, participación y votos",
+              "cue": "S"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether puenteado",
+              "rol": "Llega desde Ethereum",
+              "cue": "ether"
+            },
+            {
+              "ticker": "FTM",
+              "color": "#1969FF",
+              "nombre": "FTM",
+              "rol": "La moneda vieja",
+              "cue": "FTM"
+            }
+          ],
+          "vo": "S paga comisiones, se usa en la participación y para votar. USDC es el dólar digital principal. El ether puenteado llega desde Ethereum por el puente oficial. Y FTM, la moneda vieja, todavía existe en la red original de Fantom, que siguió funcionando un tiempo. Si todavía tenés FTM, informate en los canales oficiales sobre los plazos del cambio, y desconfiá de cualquier ayuda que te llegue por mensaje."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué se hace en Sonic",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Intercambios y préstamos",
+              "detalle": "Muchos venían de Fantom",
+              "cue": "intercambios"
+            },
+            {
+              "text": "Aplicaciones que cobran por uso",
+              "detalle": "Gracias al reparto",
+              "cue": "cobran por uso"
+            },
+            {
+              "text": "Juegos",
+              "detalle": "Comisiones bajas",
+              "cue": "juegos"
+            }
+          ],
+          "vo": "¿Qué se hace en Sonic? Intercambios y préstamos, muchos de ellos con equipos que venían de Fantom. Aplicaciones que cobran por uso, gracias al reparto de comisiones, que funciona como un sueldo para los programadores. Y juegos, que aprovechan las comisiones bajas y la finalidad rápida. Es una red de tamaño mediano, con una comunidad fiel y menos actividad que las redes más grandes."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Finalidad en menos de un segundo",
+                  "cue": "menos de un segundo"
+                },
+                {
+                  "text": "Programadores que cobran",
+                  "cue": "programadores que cobran"
+                },
+                {
+                  "text": "Puente con salida de emergencia",
+                  "cue": "salida de emergencia"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Historia con golpes",
+                  "cue": "golpes"
+                },
+                {
+                  "text": "Muchos cambios de estrategia",
+                  "cue": "cambios de estrategia"
+                },
+                {
+                  "text": "Emisión de monedas nuevas",
+                  "cue": "emisión"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: finalidad en menos de un segundo, compatibilidad con Ethereum, programadores que cobran por su trabajo y un puente con salida de emergencia. En contra: una historia con golpes fuertes; muchos cambios de estrategia, de la velocidad a los negocios; y la emisión de monedas nuevas para financiar la expansión. Es una red que aprendió de sus errores, pero que todavía tiene que demostrar estabilidad."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Programadores que quieren cobrar",
+                  "cue": "quieren cobrar"
+                },
+                {
+                  "text": "Apps de Ethereum más rápido",
+                  "cue": "más rápido"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Fichas puenteadas de terceros",
+                  "cue": "terceros"
+                },
+                {
+                  "text": "Si buscás reglas estables",
+                  "cue": "reglas estables"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para programadores que quieren cobrar por el uso de su aplicación, y para usar aplicaciones de Ethereum más rápido. Pensalo dos veces si vas a usar fichas puenteadas por terceros, porque ya viste lo que puede pasar, o si buscás reglas estables: esta red cambió mucho en pocos años."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Fantom pasó por un golpe en 2023",
+              "cue": "golpe"
+            },
+            {
+              "text": "Sonic es la red nueva, con nombre nuevo",
+              "cue": "nombre nuevo"
+            },
+            {
+              "text": "El orden sale de una red de mensajes",
+              "cue": "red de mensajes"
+            },
+            {
+              "text": "Los programadores cobran comisiones",
+              "cue": "comisiones"
+            },
+            {
+              "text": "Emitió monedas para crecer en Estados Unidos",
+              "cue": "emitió monedas"
+            }
+          ],
+          "proximoCue": "Berachain",
+          "vo": "Recapitulando: Fantom pasó por un golpe en 2023, cuando colapsó el puente del que dependía. Sonic es la red nueva, con nombre nuevo, tecnología nueva y el mismo equipo. El orden de las operaciones sale de una red de mensajes, sin líder por bloque. Los programadores cobran parte de las comisiones de sus aplicaciones. Y en 2025 emitió monedas para crecer en Estados Unidos. En el próximo video vamos a ver Berachain, una red que nació de una broma con osos y armó un sistema donde la liquidez sirve como garantía. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

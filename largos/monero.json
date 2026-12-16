@@ -1,0 +1,749 @@
+{
+  "slug": "monero",
+  "titulo": "Monero: la moneda que esconde todo",
+  "red": "Monero",
+  "color": "#FF6600",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Zcash: privacidad con pruebas matemáticas",
+  "miniatura": {
+    "ticker": "XMR",
+    "titulo": [
+      "Monero",
+      "**la moneda que**",
+      "**esconde todo**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Monero explicado: cómo funciona la privacidad por defecto | Cripto desde cero",
+    "descripcion": "Monero — En Bitcoin, cualquiera puede ver cuánto tiene cada dirección y a quién le manda. En Monero no: quién manda, quién recibe y cuánto quedan ocultos, siempre. Cómo lo logra y qué costos tiene.\n\nCuadragésima primera entrega de la serie sobre las grandes redes. Con ejemplos claros: por qué Bitcoin no es anónimo, cómo funcionan las firmas en grupo, las direcciones de un solo uso y los montos ocultos, qué es la clave de vista, por qué muchas casas de cambio la sacaron y cómo se mina con una computadora común.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Privacidad por defecto: todas las operaciones son privadas, sin elegirlo.\n• Firma en anillo: firma que prueba que fue alguien de un grupo, sin decir quién.\n• Dirección de un solo uso: dirección nueva que se genera para cada pago.\n• Clave de vista: clave que permite mostrar tus movimientos sin poder gastar.\n\nOJO CON\nLa privacidad no es ilegal, pero las reglas cambian según el país, y muchas casas de cambio no operan Monero. Informate antes de usarla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Monero #XMR #Privacidad #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "monero",
+      "monero explicado",
+      "qué es monero",
+      "xmr",
+      "privacidad cripto",
+      "ring signatures",
+      "randomx",
+      "moneda privada",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 41",
+        "titulo": [
+          "Monero",
+          "**la moneda que**",
+          "**esconde todo**"
+        ],
+        "sub": "Bitcoin no es anónimo",
+        "ticker": "XMR",
+        "vo": "Mucha gente cree que Bitcoin es anónimo. No lo es. Todas las operaciones quedan a la vista para siempre: cuánto mandaste, desde qué dirección y a cuál. Si alguien une tu nombre con una dirección, puede ver toda tu historia. Monero nació en 2014 para resolver eso: en Monero, quién manda, quién recibe y cuánto quedan ocultos, siempre, para todos. Es la moneda privada más usada, y también una de las más perseguidas por las casas de cambio. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Por qué Bitcoin no es privado?",
+              "cue": "no es privado"
+            },
+            {
+              "text": "¿Cómo esconde todo Monero?",
+              "cue": "cómo esconde"
+            },
+            {
+              "text": "¿Qué costos tiene?",
+              "cue": "qué costos"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: por qué Bitcoin no es privado, aunque no tenga nombres. Segunda: cómo esconde todo Monero, con tres técnicas que vamos a ver una por una. Tercera: qué costos tiene la privacidad, porque los tiene: técnicos, legales y de acceso."
+        }
+      ]
+    },
+    {
+      "titulo": "Por qué hace falta",
+      "sub": "Una cadena a la vista",
+      "icono": "lupa",
+      "vo": "Capítulo dos. Por qué una cadena pública es un problema de privacidad.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo te encuentran en Bitcoin",
+          "nodos": [
+            {
+              "icono": "banco",
+              "label": "Comprás en una casa de cambio",
+              "detalle": "Con tu documento",
+              "cue": "con tu documento"
+            },
+            {
+              "icono": "billetera",
+              "label": "Retirás a tu billetera",
+              "detalle": "La dirección queda unida a vos",
+              "cue": "queda unida"
+            },
+            {
+              "icono": "lupa",
+              "label": "Siguen el rastro",
+              "detalle": "Todo lo que hagas después",
+              "cue": "seguir el rastro"
+            }
+          ],
+          "vo": "Así te encuentran en Bitcoin. Comprás en una casa de cambio, con tu documento. Retirás a tu billetera: esa dirección queda unida a tu nombre en los registros de la empresa. Y desde ahí, quien tenga ese dato puede seguir el rastro de todo lo que hagas después. Hay empresas que se dedican a eso, para gobiernos y bancos."
+        },
+        {
+          "kind": "analogia",
+          "head": "Un extracto público",
+          "a": {
+            "icono": "libro",
+            "label": "Tu extracto bancario",
+            "detalle": "Lo ve el banco",
+            "cue": "extracto bancario"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "mundo",
+            "label": "Un extracto público",
+            "detalle": "Lo ve todo el mundo",
+            "cue": "todo el mundo"
+          },
+          "nota": {
+            "text": "Bitcoin es seudónimo, no anónimo.",
+            "cue": "seudónimo"
+          },
+          "vo": "Pensalo así. Tu extracto bancario lo ve el banco, y poco más. En Bitcoin es como si tu extracto lo viera todo el mundo, solo que sin tu nombre arriba. Hasta que alguien descubre que es tuyo. Por eso se dice que Bitcoin es seudónimo, no anónimo: usa un alias, pero el alias deja huellas."
+        },
+        {
+          "kind": "ideas",
+          "head": "Para qué sirve la privacidad",
+          "icono": "escudo",
+          "items": [
+            {
+              "text": "Que tu sueldo no sea público",
+              "detalle": "Ni tus gastos",
+              "cue": "tu sueldo"
+            },
+            {
+              "text": "Que nadie sepa cuánto tenés",
+              "detalle": "Seguridad física",
+              "cue": "cuánto tenés"
+            },
+            {
+              "text": "Que todas las monedas valgan igual",
+              "detalle": "Sin historial sucio",
+              "cue": "valgan igual"
+            }
+          ],
+          "vo": "¿Para qué sirve la privacidad? Para que tu sueldo no sea público, ni tus gastos. Para que nadie sepa cuánto tenés, que también es un tema de seguridad física. Y para que todas las monedas valgan igual: en Bitcoin, una moneda con un pasado sospechoso puede ser rechazada; en Monero, como no hay pasado visible, todas son iguales."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale Monero",
+      "sub": "Una comunidad sin dueño",
+      "icono": "libro",
+      "vo": "Capítulo tres. La historia de Monero.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia",
+          "eventos": [
+            {
+              "fecha": "2012",
+              "titulo": "CryptoNote",
+              "detalle": "Un diseño para privacidad",
+              "cue": "En 2012"
+            },
+            {
+              "fecha": "abr 2014",
+              "titulo": "Nace Monero",
+              "detalle": "La comunidad toma el control",
+              "cue": "En abril de 2014"
+            },
+            {
+              "fecha": "2017",
+              "titulo": "Montos ocultos",
+              "detalle": "Obligatorios",
+              "cue": "En 2017"
+            },
+            {
+              "fecha": "2019",
+              "titulo": "RandomX",
+              "detalle": "Minado con computadoras comunes",
+              "cue": "En 2019"
+            },
+            {
+              "fecha": "2022",
+              "titulo": "Emisión de cola",
+              "detalle": "Premio mínimo para siempre",
+              "cue": "En 2022"
+            }
+          ],
+          "vo": "En 2012 apareció CryptoNote, un diseño pensado para privacidad, firmado con un seudónimo. En abril de 2014, alguien lanzó una moneda basada en ese diseño, y a los pocos días la comunidad tomó el control, porque el creador no la cuidaba: así nació Monero, que en esperanto significa moneda. En 2017 los montos ocultos se volvieron obligatorios. En 2019 adoptó RandomX, para minar con computadoras comunes. Y en 2022 empezó su emisión de cola."
+        },
+        {
+          "kind": "ideas",
+          "head": "Una red sin dueño",
+          "icono": "grupo",
+          "items": [
+            {
+              "text": "Sin venta previa",
+              "detalle": "Ni monedas reservadas",
+              "cue": "sin venta previa"
+            },
+            {
+              "text": "Sin empresa ni fundación que mande",
+              "detalle": "Programadores voluntarios",
+              "cue": "no hay una empresa"
+            },
+            {
+              "text": "Financiada por donaciones",
+              "detalle": "Proyecto por proyecto",
+              "cue": "dona para"
+            }
+          ],
+          "vo": "Una red sin dueño. Monero salió sin venta previa ni monedas reservadas para nadie. No hay una empresa ni una fundación que mande: hay programadores, muchos voluntarios, y un sistema de financiamiento donde la comunidad dona para cada proyecto. Se parece a Bitcoin en ese espíritu, aunque con una actualización de red cada uno o dos años."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo esconde todo",
+      "sub": "Tres técnicas",
+      "icono": "candado",
+      "vo": "Capítulo cuatro. Las tres técnicas de Monero.",
+      "escenas": [
+        {
+          "kind": "tabla",
+          "head": "Qué oculta cada técnica",
+          "cols": [
+            "Qué se oculta",
+            "Técnica",
+            "En pocas palabras"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Quién manda",
+                "Firma en anillo",
+                "Tu firma, mezclada con otras 15"
+              ],
+              "cue": "quién manda"
+            },
+            {
+              "celdas": [
+                "Quién recibe",
+                "Dirección de un solo uso",
+                "Una dirección nueva por pago"
+              ],
+              "cue": "quién recibe"
+            },
+            {
+              "celdas": [
+                "Cuánto",
+                "Montos ocultos",
+                "Se prueba que cuadra, sin mostrar"
+              ],
+              "cue": "cuánto"
+            }
+          ],
+          "vo": "Tres cosas se ocultan, con tres técnicas. Quién manda: con una firma en anillo, que mezcla tu firma con otras 15 de la red. Quién recibe: con direcciones de un solo uso, una dirección nueva para cada pago. Y cuánto: con montos ocultos, donde se prueba que las cuentas cierran sin mostrar los números. Las tres se usan siempre, en todas las operaciones."
+        },
+        {
+          "kind": "analogia",
+          "head": "Firma en anillo",
+          "a": {
+            "icono": "grupo",
+            "label": "16 personas",
+            "detalle": "Una de ellas firmó",
+            "cue": "16 personas"
+          },
+          "simbolo": "=",
+          "b": {
+            "icono": "pregunta",
+            "label": "¿Quién fue?",
+            "detalle": "No se puede saber",
+            "cue": "no se puede saber"
+          },
+          "nota": {
+            "text": "Se prueba que fue alguien del grupo, nada más.",
+            "cue": "alguien del grupo"
+          },
+          "vo": "La firma en anillo, con un ejemplo. Imaginá una carta firmada por un grupo de 16 personas, donde una sola la escribió de verdad. La matemática prueba que fue alguien del grupo, nada más: no se puede saber quién. Tu operación se mezcla con 15 salidas anteriores de otras personas, elegidas al azar, que sirven de señuelo."
+        },
+        {
+          "kind": "flujo",
+          "head": "Dirección de un solo uso",
+          "nodos": [
+            {
+              "icono": "etiqueta",
+              "label": "Publicás una dirección",
+              "detalle": "Siempre la misma",
+              "cue": "publicás"
+            },
+            {
+              "icono": "computadora",
+              "label": "Quien te paga calcula otra",
+              "detalle": "Nueva, solo para ese pago",
+              "cue": "calcula otra"
+            },
+            {
+              "icono": "llave",
+              "label": "Solo vos la reconocés",
+              "detalle": "Con tu clave",
+              "cue": "solo vos"
+            }
+          ],
+          "vo": "Las direcciones de un solo uso. Vos publicás una dirección, siempre la misma, por ejemplo en tu perfil. Quien te paga calcula otra, nueva, solo para ese pago, a partir de la tuya. En la cadena aparece esa dirección nueva, que nadie puede unir con la publicada. Y solo vos la reconocés, revisando la cadena con tu clave."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Montos ocultos y clave de vista",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Cómo se valida lo que no se ve.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Montos ocultos",
+          "nodos": [
+            {
+              "icono": "candado",
+              "label": "Cada monto en un sobre",
+              "detalle": "Cerrado con matemática",
+              "cue": "en un sobre"
+            },
+            {
+              "icono": "balanza",
+              "label": "Entradas igual a salidas",
+              "detalle": "Se puede comprobar",
+              "cue": "lo que entra"
+            },
+            {
+              "icono": "check",
+              "label": "Ninguno negativo",
+              "detalle": "Prueba de rango",
+              "cue": "negativo"
+            }
+          ],
+          "vo": "Los montos ocultos. Cada monto va en un sobre cerrado con matemática, un compromiso, que no se puede abrir pero sí sumar. Los nodos comprueban que lo que entra es igual a lo que sale, más la comisión, sin ver los números. Y una prueba de rango comprueba que ningún monto es negativo: si no, alguien podría crear monedas de la nada."
+        },
+        {
+          "kind": "capas",
+          "head": "Las claves de una billetera",
+          "capas": [
+            {
+              "titulo": "Clave de gasto",
+              "detalle": "Mueve las monedas",
+              "icono": "llave",
+              "cue": "clave de gasto"
+            },
+            {
+              "titulo": "Clave de vista",
+              "detalle": "Solo mira lo que entra",
+              "icono": "lupa",
+              "cue": "clave de vista"
+            },
+            {
+              "titulo": "Prueba de pago",
+              "detalle": "Para una operación",
+              "icono": "check",
+              "cue": "prueba de pago"
+            }
+          ],
+          "vo": "Una billetera de Monero tiene dos claves. La clave de gasto mueve las monedas: nunca se comparte. La clave de vista solo mira lo que entra: podés dársela a un contador o a una autoridad para mostrar tus movimientos, sin que pueda gastar. Y para una sola operación, podés generar una prueba de pago. Privado no significa imposible de auditar: significa que vos decidís quién ve."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que cuesta la privacidad",
+          "items": [
+            {
+              "text": "Operaciones más pesadas",
+              "cue": "más pesadas"
+            },
+            {
+              "text": "Errores difíciles de ver",
+              "cue": "difícil de ver"
+            },
+            {
+              "text": "Señuelos que se pueden descartar",
+              "cue": "señuelos"
+            }
+          ],
+          "consejo": {
+            "text": "La privacidad es fuerte, pero no perfecta: los investigadores siguen buscando fallas.",
+            "cue": "no perfecta"
+          },
+          "vo": "Lo que cuesta. Las operaciones son más pesadas que en Bitcoin, aunque mejoras de 2018 las achicaron mucho. Un error en la emisión sería difícil de ver, porque los montos no se ven: por eso las pruebas importan tanto. Y algunos estudios mostraron que ciertos señuelos se pueden descartar con análisis. La privacidad es fuerte, pero no perfecta: los investigadores siguen buscando fallas, y la red se actualiza."
+        }
+      ]
+    },
+    {
+      "titulo": "Minería y emisión",
+      "sub": "Para computadoras comunes",
+      "icono": "pico",
+      "vo": "Capítulo seis. Cómo se mina Monero y cuántas monedas hay.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos formas de minar",
+          "cols": [
+            {
+              "titulo": "Bitcoin",
+              "icono": "fabrica",
+              "items": [
+                {
+                  "text": "Máquinas especiales",
+                  "cue": "máquinas especiales"
+                },
+                {
+                  "text": "Granjas grandes",
+                  "cue": "granjas"
+                }
+              ]
+            },
+            {
+              "titulo": "Monero",
+              "icono": "computadora",
+              "items": [
+                {
+                  "text": "Procesador común",
+                  "cue": "procesador común"
+                },
+                {
+                  "text": "Muchos mineros chicos",
+                  "cue": "mineros chicos"
+                }
+              ]
+            }
+          ],
+          "vo": "Bitcoin se mina con máquinas especiales, en granjas grandes. Monero eligió otro camino: desde 2019 usa RandomX, una fórmula pensada para el procesador común de una computadora. Las máquinas especiales casi no tienen ventaja. Así, muchos mineros chicos pueden participar, y el minado queda más repartido."
+        },
+        {
+          "kind": "dato",
+          "head": "La emisión",
+          "datos": [
+            {
+              "valor": "2 min",
+              "etiqueta": "un bloque",
+              "cue": "dos minutos"
+            },
+            {
+              "valor": "0,6",
+              "etiqueta": "XMR por bloque, para siempre",
+              "cue": "0,6"
+            },
+            {
+              "valor": "18,1 M",
+              "etiqueta": "emitidos antes de la cola",
+              "cue": "18,1 millones"
+            }
+          ],
+          "vo": "La emisión. Hay un bloque cada dos minutos. Hasta 2022 el premio fue bajando, y se emitieron unos 18,1 millones de monedas. Desde ahí rige la emisión de cola: 0,6 monero por bloque, para siempre. Como con Dogecoin, la idea es que siempre haya premio para los mineros, y en porcentaje la inflación baja sola: hoy es menos de 1 % por año."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Dos riesgos del minado",
+          "items": [
+            {
+              "text": "Programas que minan a escondidas",
+              "cue": "a escondidas"
+            },
+            {
+              "text": "Un grupo que juntó mucha potencia",
+              "cue": "mucha potencia"
+            }
+          ],
+          "consejo": {
+            "text": "Si tu computadora anda lenta y caliente sin motivo, revisá qué está corriendo.",
+            "cue": "lenta y caliente"
+          },
+          "vo": "Dos riesgos. Como se mina con cualquier procesador, hay programas maliciosos que minan Monero a escondidas en computadoras ajenas o en páginas web. Y en 2025, un proyecto llamado Qubic juntó mucha potencia de minado y llegó a reorganizar algunos bloques, lo que encendió alarmas. Un consejo práctico: si tu computadora anda lenta y caliente sin motivo, revisá qué está corriendo."
+        }
+      ]
+    },
+    {
+      "titulo": "Reglas y casas de cambio",
+      "sub": "Por qué cuesta conseguirla",
+      "icono": "banco",
+      "vo": "Capítulo siete. La relación de Monero con las reglas.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Casas de cambio que la sacaron",
+          "eventos": [
+            {
+              "fecha": "2020–2023",
+              "titulo": "Primeras salidas",
+              "detalle": "En Japón, Corea y otras",
+              "cue": "primeras"
+            },
+            {
+              "fecha": "feb 2024",
+              "titulo": "Binance la saca",
+              "detalle": "La más grande",
+              "cue": "2024"
+            },
+            {
+              "fecha": "2024–2026",
+              "titulo": "Más reglas",
+              "detalle": "En Europa y otros lugares",
+              "cue": "Europa"
+            }
+          ],
+          "vo": "Desde hace años, las casas de cambio la sacan de a una. Las primeras fueron en Japón y Corea. En 2024, Binance, la casa de cambio más grande, dejó de operarla. Y las reglas nuevas en Europa y otros lugares, que piden saber de dónde viene cada operación, empujan en la misma dirección. Hoy conseguir Monero es más difícil que otras monedas."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Dos miradas",
+          "cols": [
+            {
+              "titulo": "Quienes la critican",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "La usan delincuentes",
+                  "cue": "delincuentes"
+                },
+                {
+                  "text": "Difícil de rastrear",
+                  "cue": "rastrear"
+                }
+              ]
+            },
+            {
+              "titulo": "Quienes la defienden",
+              "icono": "escudo",
+              "items": [
+                {
+                  "text": "La privacidad es un derecho",
+                  "cue": "un derecho"
+                },
+                {
+                  "text": "El efectivo también es privado",
+                  "cue": "el efectivo"
+                }
+              ]
+            }
+          ],
+          "vo": "Dos miradas. Quienes la critican dicen que la usan delincuentes, por ejemplo en secuestros de datos, porque es difícil de rastrear. Quienes la defienden dicen que la privacidad es un derecho, y que el efectivo también es privado y nadie lo prohíbe por eso. Las dos cosas son ciertas a la vez, y cada país decide sus reglas."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Antes de usarla",
+          "items": [
+            {
+              "text": "Las reglas cambian según el país",
+              "cue": "según el país"
+            },
+            {
+              "text": "Intercambios sin control",
+              "cue": "sin control"
+            }
+          ],
+          "consejo": {
+            "text": "Informate de las reglas de tu país, y desconfiá de quien te la ofrezca por fuera de canales conocidos.",
+            "cue": "informate"
+          },
+          "vo": "Antes de usarla: las reglas cambian según el país, y algunas plataformas te pueden pedir explicaciones si recibís fondos que vienen de Monero. Como pocas casas de cambio la operan, aparecen intercambios sin control, donde las estafas son comunes. Informate de las reglas de tu país, y desconfiá de quien te la ofrezca por fuera de canales conocidos."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula en esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas alrededor de Monero.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "XMR",
+              "color": "#FF6600",
+              "nombre": "Monero",
+              "rol": "La única moneda de la red",
+              "cue": "monero"
+            },
+            {
+              "ticker": "BTC",
+              "color": "#F7931A",
+              "nombre": "Bitcoin",
+              "rol": "Con quien más se intercambia",
+              "cue": "bitcoin"
+            },
+            {
+              "ticker": "ZEC",
+              "color": "#F4B728",
+              "nombre": "Zcash",
+              "rol": "La otra privada famosa",
+              "cue": "zcash"
+            }
+          ],
+          "vo": "En Monero hay una sola moneda: el monero, sin tokens ni contratos encima. Se intercambia mucho con bitcoin, a veces con intercambios directos entre personas o entre redes, sin casa de cambio. Y la otra moneda privada famosa es zcash, que usa una técnica distinta y hace la privacidad opcional. Es el tema del próximo video."
+        },
+        {
+          "kind": "ideas",
+          "head": "Cómo se usa",
+          "icono": "billetera",
+          "items": [
+            {
+              "text": "Billeteras propias",
+              "detalle": "Con nodo propio o remoto",
+              "cue": "billeteras propias"
+            },
+            {
+              "text": "Pagos entre personas",
+              "detalle": "Y algunos comercios",
+              "cue": "entre personas"
+            },
+            {
+              "text": "Intercambios entre redes",
+              "detalle": "Sin casa de cambio",
+              "cue": "intercambios"
+            }
+          ],
+          "vo": "Cómo se usa. Con billeteras propias, que se conectan a un nodo propio o a uno remoto; con uno remoto, ese nodo puede ver tu dirección de internet, otro detalle de privacidad. Para pagos entre personas y algunos comercios. Y con intercambios entre redes, que cambian bitcoin por monero sin casa de cambio, con sus propios riesgos."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Privacidad siempre",
+                  "cue": "siempre"
+                },
+                {
+                  "text": "Minado repartido",
+                  "cue": "repartido"
+                },
+                {
+                  "text": "Sin dueño",
+                  "cue": "sin dueño"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Difícil de conseguir",
+                  "cue": "difícil de conseguir"
+                },
+                {
+                  "text": "Presión de las reglas",
+                  "cue": "presión"
+                },
+                {
+                  "text": "Operaciones más pesadas",
+                  "cue": "más pesadas"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: privacidad siempre, no opcional, lo que protege también a quien no tiene nada que esconder; minado repartido entre muchos; y una red sin dueño, sostenida por su comunidad. En contra: es difícil de conseguir y de cambiar; está bajo la presión de las reglas en muchos países; y sus operaciones son más pesadas que las de otras redes."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo tiene sentido?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Si te importa la privacidad",
+                  "cue": "te importa"
+                },
+                {
+                  "text": "Para entender el tema",
+                  "cue": "entender"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si tu país la restringe",
+                  "cue": "restringe"
+                },
+                {
+                  "text": "Si te la ofrecen por chat",
+                  "cue": "por chat"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido si te importa la privacidad en serio, o para entender qué significa que una cadena sea privada de verdad. Pensalo dos veces si tu país la restringe o si necesitás usarla en casas de cambio, o si alguien te la ofrece por chat: ahí el riesgo de estafa es alto."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Bitcoin no es anónimo",
+              "cue": "no es anónimo"
+            },
+            {
+              "text": "Tres cosas ocultas",
+              "cue": "tres cosas"
+            },
+            {
+              "text": "Clave de vista para mostrar",
+              "cue": "clave de vista"
+            },
+            {
+              "text": "Minado con computadoras comunes",
+              "cue": "computadoras comunes"
+            },
+            {
+              "text": "Presión de las reglas",
+              "cue": "reglas"
+            }
+          ],
+          "proximoCue": "Zcash",
+          "vo": "Recapitulando: Bitcoin no es anónimo, y su historia queda a la vista. Monero oculta tres cosas: quién manda, quién recibe y cuánto. Con la clave de vista podés mostrar tus movimientos a quien elijas. Se mina con computadoras comunes y emite para siempre. Y vive bajo la presión de las reglas. En el próximo video, otra forma de privacidad, opcional y con matemática distinta: Zcash. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

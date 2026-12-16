@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En el equis erre pe léyer, una parte de tus equis erre pe no se puede gastar. Se llama reserva y tiene un motivo."
+    },
+    {
+      "id": "02",
+      "text": "Hoy, cada cuenta tiene que guardar un equis erre pe, más cero coma dos por cada objeto, como una línea de confianza."
+    },
+    {
+      "id": "03",
+      "text": "Evita que alguien llene la red de cuentas basura, porque cada nodo tiene que guardarlas todas."
+    },
+    {
+      "id": "04",
+      "text": "Además, cada operación destruye un poquito de equis erre pe: diez drops, la parte más chica de la moneda."
+    },
+    {
+      "id": "05",
+      "text": "Es como el depósito de un alquiler: queda apartado mientras usás el lugar."
+    },
+    {
+      "id": "06",
+      "text": "Ojo: el saldo que ves incluye la reserva. Si intentás mandar todo, la operación falla."
+    },
+    {
+      "id": "07",
+      "text": "Un detalle que evita sorpresas. Mirá el video completo en el canal."
+    }
+  ]
+}

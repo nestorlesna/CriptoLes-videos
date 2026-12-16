@@ -1,0 +1,36 @@
+TÍTULO
+Cosmos: el internet de las blockchains en 50 segundos | Cripto desde cero
+
+DESCRIPCIÓN
+EL INTERNET DE LAS BLOCKCHAINS
+
+Cosmos no es una sola red: son muchas redes independientes que hablan un idioma común para mandarse monedas y mensajes.
+
+EN ESTE VIDEO
+1. Por qué no una red gigante
+2. El idioma común: IBC
+3. Qué ganás y qué perdés
+
+LA IDEA CLAVE
+Internet no es una computadora gigante: son muchas redes que se entienden. Cosmos copió esa idea.
+
+GLOSARIO
+- IBC: protocolo para que dos blockchains se hablen.
+- Validador: quien produce y firma los bloques de una red.
+
+OJO CON
+Cada red tiene su propia seguridad: que hable el mismo idioma no la hace igual de confiable.
+
+SERIE LAS GRANDES REDES · Video completo: Cosmos: el internet de las blockchains (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Cosmos #ATOM #IBC #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+cosmos, internet de las blockchains, ibc, atom, interoperabilidad, criptomonedas en español, cripto desde cero, las grandes redes

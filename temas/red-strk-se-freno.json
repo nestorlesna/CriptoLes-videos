@@ -1,0 +1,165 @@
+{
+  "slug": "red-strk-se-freno",
+  "titulo": "Una red con pruebas también se frena",
+  "nivel": "Redes",
+  "descripcion": "En enero de 2026 Starknet estuvo más de cuatro horas sin bloques. La prueba evitó que una cuenta mal hecha llegara a Ethereum.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Starknet.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Starknet se frenó: qué protege una prueba y qué no | Cripto desde cero",
+    "descripcion": "LA RED SE FRENÓ\n\nEn enero de 2026 Starknet estuvo horas sin producir bloques. Pero la cuenta mal hecha nunca llegó a Ethereum.\n\nEN ESTE VIDEO\n1. Qué pasó\n2. Qué hizo la prueba\n3. Qué no puede evitar\n\nLA IDEA CLAVE\nSeguridad de los fondos no es lo mismo que disponibilidad.\n\nGLOSARIO\n- Disponibilidad: que la red funcione cuando la necesitás.\n- Ejecutor: parte del software que calcula los nuevos saldos.\n\nOJO CON\nOperaciones que parecían confirmadas pueden descartarse si la red retrocede antes de probarlas.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Starknet #Seguridad #CapasDos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "starknet caída",
+      "starknet outage",
+      "red frenada",
+      "pruebas zk",
+      "disponibilidad",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La red",
+        "se frenó"
+      ],
+      "sub": "Starknet, enero de 2026",
+      "icono": "alerta",
+      "orbita": [
+        "reloj",
+        "bloque",
+        "escudo",
+        "check"
+      ],
+      "vo": "Starknet usa pruebas matemáticas. Y aun así, en enero de 2026, estuvo más de cuatro horas sin bloques."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "pasó"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Una falla en el ejecutor",
+          "cue": "falla"
+        },
+        {
+          "text": "Calculó mal",
+          "cue": "mal"
+        }
+      ],
+      "vo": "Una falla en el software que calcula los saldos hizo que unas operaciones se calcularan mal."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LO BUENO",
+      "head": [
+        "No llegó a",
+        "Ethereum"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "La prueba no cerraba",
+          "cue": "no cerraba"
+        }
+      ],
+      "vo": "Lo bueno: esa cuenta mal hecha nunca llegó a Ethereum, porque la prueba no cerraba. Nadie perdió fondos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Unos minutos",
+        "perdidos"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Operaciones descartadas",
+          "cue": "Operaciones"
+        }
+      ],
+      "vo": "Lo malo: hubo que descartar unos minutos de operaciones que ya parecían confirmadas, y la red paró horas."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos cosas",
+        "distintas"
+      ],
+      "a": {
+        "titulo": "La prueba cuida",
+        "icono": "escudo",
+        "items": [
+          {
+            "text": "Que nadie invente saldos",
+            "cue": "invente"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "No cuida",
+        "icono": "reloj",
+        "items": [
+          {
+            "text": "Que la red funcione"
+          }
+        ]
+      },
+      "vo": "La prueba cuida que nadie invente saldos. No cuida que la red esté funcionando cuando la necesitás."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Qué",
+        "aprender"
+      ],
+      "items": [
+        {
+          "text": "Fondos seguros",
+          "cue": "seguros"
+        },
+        {
+          "text": "Red no siempre disponible"
+        }
+      ],
+      "vo": "Para vos: tus fondos pueden estar seguros y aun así no poder moverlos un rato. Tenelo en cuenta."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Se frenó horas",
+          "cue": "horas"
+        },
+        {
+          "text": "La prueba frenó el error",
+          "cue": "error"
+        },
+        {
+          "text": "Seguro no es disponible",
+          "cue": "disponible"
+        }
+      ],
+      "vo": "Se frenó horas, la prueba frenó el error y seguro no es lo mismo que disponible. El video completo está en el canal.",
+      "proximo": "Starknet: la red de las pruebas STARK (video completo)"
+    }
+  ]
+}

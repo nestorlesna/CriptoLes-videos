@@ -1,0 +1,158 @@
+{
+  "slug": "red-xlm-anclas",
+  "titulo": "Quién convierte la plata en Stellar",
+  "nivel": "Redes",
+  "descripcion": "Mandar dinero por Stellar cuesta casi nada. Pero para entrar y salir hace falta un ancla: una empresa que cambia dinero común por digital.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Stellar.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Stellar: qué es un ancla | Cripto desde cero",
+    "descripcion": "LAS ANCLAS\n\nLa red es barata. Pero alguien tiene que convertir tu efectivo en dinero digital.\n\nEN ESTE VIDEO\n1. Qué es un ancla\n2. Una remesa paso a paso\n3. Qué costo mirar\n\nLA IDEA CLAVE\nLa red es barata; la rampa, no siempre.\n\nGLOSARIO\n- Ancla: empresa que cambia dinero común por su versión digital.\n- Remesa: dinero que se envía a otro país.\n\nOJO CON\nCompará el costo total: a veces la comisión de cambio supera lo que ahorrás.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Stellar #Remesas #Pagos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "stellar",
+      "anclas stellar",
+      "remesas",
+      "moneygram",
+      "xlm",
+      "pagos internacionales",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Quién",
+        "convierte?"
+      ],
+      "sub": "Las anclas de Stellar",
+      "icono": "banco",
+      "orbita": [
+        "billete",
+        "moneda",
+        "mundo",
+        "persona"
+      ],
+      "vo": "Mandar dinero por Stellar cuesta casi nada. Pero alguien tiene que convertir tu efectivo en digital."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Ancla"
+      ],
+      "terminos": [
+        {
+          "termino": "Ancla",
+          "definicion": "Empresa que cambia **efectivo** por dinero digital.",
+          "icono": "banco"
+        }
+      ],
+      "vo": "Esa empresa se llama ancla: recibe dinero común y te entrega su versión digital en la red, y al revés."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Una",
+        "remesa"
+      ],
+      "nodos": [
+        {
+          "icono": "billete",
+          "label": "Entregás efectivo",
+          "cue": "efectivo"
+        },
+        {
+          "icono": "moneda",
+          "label": "Viaja digital",
+          "cue": "viaja"
+        },
+        {
+          "icono": "persona",
+          "label": "Retiran allá",
+          "cue": "retiran"
+        }
+      ],
+      "vo": "Entregás efectivo en un ancla, el dinero viaja digital por Stellar y del otro lado lo retiran en otra ancla."
+    },
+    {
+      "kind": "concepto",
+      "badge": "DESDE 2021",
+      "head": [
+        "Una empresa",
+        "grande"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Envíos de dinero",
+          "cue": "envíos"
+        }
+      ],
+      "vo": "Desde 2021, una de las empresas de envíos de dinero más grandes del mundo funciona así con Stellar."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Mirá el costo total",
+      "items": [
+        {
+          "text": "Comisión de cambio",
+          "cue": "cambio"
+        },
+        {
+          "text": "Identificación"
+        }
+      ],
+      "consejo": {
+        "text": "La rampa puede ser cara.",
+        "cue": "cara"
+      },
+      "vo": "Mirá el costo total: el ancla cobra una comisión de cambio y te pide identificarte. La rampa puede ser cara."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El ancla",
+        "responde"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Si quiebra, hay problema",
+          "cue": "quiebra"
+        }
+      ],
+      "vo": "Además, el ancla responde por lo que emite: si quiebra, ese dinero digital puede quedar sin respaldo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Red barata",
+          "cue": "barata"
+        },
+        {
+          "text": "Anclas para entrar y salir",
+          "cue": "anclas"
+        },
+        {
+          "text": "Compará el total",
+          "cue": "total"
+        }
+      ],
+      "vo": "Una red barata, anclas para entrar y salir y un costo total que hay que comparar. El video completo de Stellar está en el canal.",
+      "proximo": "Stellar: pagos baratos entre países (video completo)"
+    }
+  ]
+}

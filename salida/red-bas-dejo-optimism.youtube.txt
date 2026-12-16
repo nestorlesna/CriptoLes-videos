@@ -1,0 +1,36 @@
+TÍTULO
+Base deja el código de Optimism: qué cambia | Cripto desde cero
+
+DESCRIPCIÓN
+BASE SE VA DE LA SUPERCHAIN
+
+En febrero de 2026, Base anunció que dejaba el código compartido de Optimism para usar uno propio.
+
+EN ESTE VIDEO
+1. Qué es el OP Stack
+2. Por qué se fue Base
+3. Qué cambia para vos
+
+LA IDEA CLAVE
+Compartir código es como una franquicia: cuando el local más grande se va, el resto lo siente.
+
+GLOSARIO
+- OP Stack: el código abierto de Optimism para armar redes.
+- Superchain: redes que comparten ese código.
+
+OJO CON
+Los cambios de código grandes son momentos de riesgo: conviene esperar las versiones oficiales.
+
+SERIE LAS GRANDES REDES · Video completo: Base: la red de una casa de cambio (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Base #Optimism #Superchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+base optimism, base op stack, superchain, base 2026, optimism, capa 2, criptomonedas en español, cripto desde cero, las grandes redes

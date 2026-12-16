@@ -1,0 +1,159 @@
+{
+  "slug": "red-sei-especializada",
+  "titulo": "¿Una red para todo o para una sola cosa?",
+  "nivel": "Redes",
+  "descripcion": "Sei nació para operar en bolsa y terminó siendo una red general. Qué gana y qué pierde una red especializada.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sei.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Red especializada o general: el caso Sei | Cripto desde cero",
+    "descripcion": "ESPECIALIZADA O GENERAL\n\nSei empezó como una red para operar. Después quiso servir para todo.\n\nEN ESTE VIDEO\n1. Qué es una red especializada\n2. Qué gana y qué pierde\n3. Qué hizo Sei\n\nLA IDEA CLAVE\nMuy buena en una cosa, o buena en muchas.\n\nGLOSARIO\n- Red especializada: pensada para un solo uso.\n- Libro de órdenes: lista de ofertas de compra y venta.\n\nOJO CON\nCada cambio de rumbo obliga a usuarios y programadores a adaptarse.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sei #Blockchain #Trading #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "sei",
+      "red especializada",
+      "appchain",
+      "libro de órdenes",
+      "trading cripto",
+      "sei network",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Para todo o",
+        "para una?"
+      ],
+      "sub": "La historia de Sei",
+      "icono": "pregunta",
+      "orbita": [
+        "grafico",
+        "red",
+        "balanza",
+        "foco"
+      ],
+      "vo": "¿Conviene una red que sirve para todo, o una que es la mejor en una sola cosa? Sei probó las dos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2023",
+      "head": [
+        "Para",
+        "operar"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Libro de órdenes incorporado",
+          "cue": "libro"
+        }
+      ],
+      "vo": "Sei nació para operar en bolsa, con un libro de órdenes dentro de la propia red."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Especializada o",
+        "general"
+      ],
+      "a": {
+        "titulo": "Especializada",
+        "icono": "grafico",
+        "items": [
+          {
+            "text": "Muy buena en una cosa",
+            "cue": "una cosa"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "General",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Sirve para todo",
+            "cue": "todo"
+          }
+        ]
+      },
+      "vo": "Una red especializada es muy buena en una cosa. Una general sirve para todo, pero compite con todos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "problema"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Pocas aplicaciones",
+          "cue": "aplicaciones"
+        }
+      ],
+      "vo": "El problema de especializarse: atraés pocas aplicaciones y dependés de un solo público."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "giro"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "Compatible con Ethereum",
+          "cue": "Ethereum"
+        }
+      ],
+      "vo": "Sei giró: sumó compatibilidad con Ethereum y se volvió general, para recibir sus aplicaciones."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El camino",
+        "contrario"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Hyperliquid se quedó",
+          "cue": "Hyperliquid"
+        }
+      ],
+      "vo": "Otras redes hicieron el camino contrario: Hyperliquid se quedó especializada en derivados y le fue bien."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Empezó especializada",
+          "cue": "especializada"
+        },
+        {
+          "text": "Se volvió general",
+          "cue": "general"
+        },
+        {
+          "text": "Sin receta única",
+          "cue": "receta"
+        }
+      ],
+      "vo": "Empezó especializada, se volvió general y no hay una receta única. El video completo de Sei está en el canal.",
+      "proximo": "Sei: de red de trading a red compatible con Ethereum (video completo)"
+    }
+  ]
+}

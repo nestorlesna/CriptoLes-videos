@@ -1,0 +1,153 @@
+{
+  "slug": "red-xpl-premios-y-uso",
+  "titulo": "Cuando terminan los premios",
+  "nivel": "Redes",
+  "descripcion": "Plasma arrancó con miles de millones depositados por premios. Después, la actividad bajó fuerte. Un patrón que se repite.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Plasma.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Lanzamiento con premios: qué pasa después | Cripto desde cero",
+    "descripcion": "CUANDO TERMINAN LOS PREMIOS\n\nUna red arranca con miles de millones depositados. Meses después, la actividad cayó. ¿Qué pasó?\n\nEN ESTE VIDEO\n1. Por qué llegan los depósitos\n2. Qué pasa con el token\n3. Cómo leer un lanzamiento\n\nLA IDEA CLAVE\nEl dinero atraído por premios no es demanda real.\n\nGLOSARIO\n- Campaña de depósitos: premios por dejar dinero en una red.\n- Reparto: entrega de tokens a usuarios.\n\nOJO CON\nLas cifras del primer día suelen ser las más altas.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Plasma #Airdrop #Lanzamientos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "plasma",
+      "lanzamiento cripto",
+      "airdrop",
+      "depósitos",
+      "xpl",
+      "hype",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Cuando terminan",
+        "los premios"
+      ],
+      "sub": "El caso Plasma",
+      "icono": "grafico",
+      "orbita": [
+        "regalo",
+        "moneda",
+        "alerta",
+        "reloj"
+      ],
+      "vo": "Una red arrancó con miles de millones de dólares depositados. Meses después, la actividad había caído fuerte."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Premios",
+        "primero"
+      ],
+      "icono": "regalo",
+      "etiquetas": [
+        {
+          "text": "Depositar por el reparto",
+          "cue": "Depositar"
+        }
+      ],
+      "vo": "Antes del lanzamiento, la red prometía premios a quienes depositaran. El cupo se llenó en minutos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Llega el",
+        "token"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Muchos venden",
+          "cue": "Muchos"
+        }
+      ],
+      "vo": "Cuando llegó el token, muchos vendieron lo que recibieron, y su valor cayó."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Queda el",
+        "uso real"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Mucho menor",
+          "cue": "menor"
+        }
+      ],
+      "vo": "Después se fueron los que vinieron por los premios. Quedó el uso real, mucho menor."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Cómo",
+        "leerlo"
+      ],
+      "items": [
+        {
+          "text": "Separá premios de uso",
+          "cue": "premios"
+        },
+        {
+          "text": "Mirá a los seis meses",
+          "cue": "seis meses"
+        }
+      ],
+      "vo": "Para vos: separá premios de uso, y mirá cómo está una red a los seis meses, no el primer día."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Cifras récord",
+      "items": [
+        {
+          "text": "Las del día uno",
+          "cue": "uno"
+        },
+        {
+          "text": "Suelen bajar",
+          "cue": "bajar"
+        }
+      ],
+      "consejo": {
+        "text": "Premios no son demanda.",
+        "cue": "demanda"
+      },
+      "vo": "Desconfiá de las cifras récord del día uno: suelen bajar. El dinero atraído por premios no es demanda real."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Premios atraen",
+          "cue": "atraen"
+        },
+        {
+          "text": "El token se vende",
+          "cue": "vende"
+        },
+        {
+          "text": "Queda el uso real",
+          "cue": "real"
+        }
+      ],
+      "vo": "Los premios atraen, el token se vende y queda el uso real. El video completo de Plasma está en el canal.",
+      "proximo": "Plasma: una red hecha para dólares digitales (video completo)"
+    }
+  ]
+}

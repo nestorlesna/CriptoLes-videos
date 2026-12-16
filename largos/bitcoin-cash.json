@@ -1,0 +1,758 @@
+{
+  "slug": "bitcoin-cash",
+  "titulo": "Bitcoin Cash: la pelea por el tamaño del bloque",
+  "red": "Bitcoin Cash",
+  "color": "#0AC18E",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Ethereum Classic: el Ethereum que no quiso volver atrás",
+  "miniatura": {
+    "ticker": "BCH",
+    "titulo": [
+      "Bitcoin Cash",
+      "**la pelea por**",
+      "**el tamaño del bloque**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Bitcoin Cash explicado: la pelea que partió Bitcoin en 2017 | Cripto desde cero",
+    "descripcion": "Bitcoin Cash — En agosto de 2017, la comunidad de Bitcoin se dividió por una pregunta: ¿qué tan grandes deben ser los bloques? De esa pelea nació Bitcoin Cash, que después se volvió a partir dos veces.\n\nTrigésima novena entrega de la serie sobre las grandes redes. Con ejemplos claros: qué estaba en juego, cómo se parte una red, qué pasó con quien tenía bitcoins ese día, por qué después nacieron Bitcoin SV y eCash, y qué tiene hoy Bitcoin Cash: bloques grandes, tokens propios y comisiones bajas.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Tamaño del bloque: cuántos datos entran en cada bloque.\n• Bifurcación dura: cambio de reglas que parte la red en dos si no todos lo aceptan.\n• Nodo: computadora que guarda y revisa la cadena.\n• CashTokens: tokens que viven en la propia cadena de Bitcoin Cash.\n\nOJO CON\nQue una moneda tenga «Bitcoin» en el nombre no la hace Bitcoin. Revisá siempre la red antes de mandar. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#BitcoinCash #BCH #Bitcoin #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "bitcoin cash",
+      "bitcoin cash explicado",
+      "qué es bitcoin cash",
+      "bch",
+      "guerra del tamaño del bloque",
+      "bitcoin sv",
+      "ecash",
+      "hard fork",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 39",
+        "titulo": [
+          "Bitcoin Cash",
+          "**la pelea por**",
+          "**el tamaño del bloque**"
+        ],
+        "sub": "Una pelea que partió una red",
+        "ticker": "BCH",
+        "vo": "Durante años, la comunidad de Bitcoin discutió una pregunta que parece técnica: qué tan grandes deben ser los bloques. Un lado quería bloques más grandes, para que entren más operaciones y bajen las comisiones. El otro quería bloques chicos, para que cualquiera pueda revisar la red desde su casa. En agosto de 2017, la pelea terminó con la red partida en dos. Así nació Bitcoin Cash. Y la historia no terminó ahí. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué se discutía?",
+              "cue": "qué se discutía"
+            },
+            {
+              "text": "¿Cómo se parte una red?",
+              "cue": "cómo se parte"
+            },
+            {
+              "text": "¿Qué es hoy Bitcoin Cash?",
+              "cue": "qué es hoy"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué se discutía, y por qué no era solo un detalle técnico. Segunda: cómo se parte una red, y qué pasa con las monedas de cada uno ese día. Tercera: qué es hoy Bitcoin Cash, después de dos divisiones más. Ya lo contamos en el video de historia de Bitcoin; ahora, desde el otro lado."
+        }
+      ]
+    },
+    {
+      "titulo": "La guerra del tamaño del bloque",
+      "sub": "Dos visiones de Bitcoin",
+      "icono": "balanza",
+      "vo": "Capítulo dos. Qué estaba en juego.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos visiones",
+          "cols": [
+            {
+              "titulo": "Bloques grandes",
+              "icono": "billetes",
+              "items": [
+                {
+                  "text": "Efectivo digital",
+                  "cue": "efectivo digital"
+                },
+                {
+                  "text": "Comisiones bajas",
+                  "cue": "comisiones bajas"
+                },
+                {
+                  "text": "Más carga para los nodos",
+                  "cue": "más carga"
+                }
+              ]
+            },
+            {
+              "titulo": "Bloques chicos",
+              "icono": "lingote",
+              "items": [
+                {
+                  "text": "Reserva de valor",
+                  "cue": "reserva de valor"
+                },
+                {
+                  "text": "Nodos baratos",
+                  "cue": "nodos baratos"
+                },
+                {
+                  "text": "Pagos chicos en otra capa",
+                  "cue": "otra capa"
+                }
+              ]
+            }
+          ],
+          "vo": "Dos visiones. Los de bloques grandes veían a Bitcoin como efectivo digital, para pagar un café, con comisiones bajas, aunque eso significara más carga para los nodos. Los de bloques chicos lo veían más como reserva de valor: preferían nodos baratos, que cualquiera pueda correr, y llevar los pagos chicos a otra capa, como la red Lightning."
+        },
+        {
+          "kind": "linea",
+          "head": "Cómo se llegó a la división",
+          "eventos": [
+            {
+              "fecha": "2010",
+              "titulo": "Límite de 1 MB",
+              "detalle": "Puesto como medida temporal",
+              "cue": "En 2010"
+            },
+            {
+              "fecha": "2015–2016",
+              "titulo": "Comisiones altas",
+              "detalle": "Bloques llenos",
+              "cue": "comisiones"
+            },
+            {
+              "fecha": "2017",
+              "titulo": "Acuerdo de Nueva York",
+              "detalle": "SegWit y bloques de 2 MB",
+              "cue": "Nueva York"
+            },
+            {
+              "fecha": "ago 2017",
+              "titulo": "La división",
+              "detalle": "Nace Bitcoin Cash",
+              "cue": "1 de agosto de 2017"
+            }
+          ],
+          "vo": "En 2010, Satoshi puso un límite de un megabyte por bloque, como medida temporal contra ataques. Hacia 2015 y 2016, los bloques se llenaban y las comisiones subían. En 2017, un grupo de empresas firmó el llamado acuerdo de Nueva York: activar SegWit y después duplicar el bloque. Parte de la comunidad no aceptó esperar. El 1 de agosto de 2017, la red se partió y nació Bitcoin Cash, con bloques de 8 megabytes."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Megabyte",
+              "definicion": "Unidad de tamaño de datos",
+              "cue": "Megabyte"
+            },
+            {
+              "termino": "Escalar",
+              "definicion": "Que la red soporte más uso",
+              "cue": "Escalar"
+            }
+          ],
+          "vo": "Dos palabras. Megabyte: una unidad de tamaño de datos; en un bloque de un megabyte entran unas dos o tres mil operaciones comunes. Escalar: que la red soporte más uso sin romperse. La pelea no era sobre si escalar, sino cómo: agrandando los bloques o construyendo capas encima."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo se parte una red",
+      "sub": "Bifurcación dura",
+      "icono": "horquilla",
+      "vo": "Capítulo tres. Qué pasó técnicamente el 1 de agosto de 2017.",
+      "escenas": [
+        {
+          "kind": "fork",
+          "head": "1 de agosto de 2017",
+          "comun": 4,
+          "ramas": [
+            {
+              "nombre": "Bitcoin",
+              "detalle": "Sigue con bloques de 1 MB y activa SegWit",
+              "n": 6,
+              "tono": "gold",
+              "cue": "siguió"
+            },
+            {
+              "nombre": "Bitcoin Cash",
+              "detalle": "Bloques de 8 MB, reglas nuevas",
+              "n": 6,
+              "tono": "leaf",
+              "cue": "Bitcoin Cash"
+            }
+          ],
+          "vo": "Hasta el bloque 478.558, la historia es una sola. Ahí, un grupo de mineros y nodos empezó a usar reglas nuevas, que aceptaban bloques más grandes. Los demás los rechazaron. Desde ese momento hay dos cadenas: Bitcoin siguió con sus reglas y activó SegWit semanas después, y Bitcoin Cash siguió con bloques de 8 megabytes. Cada una con su propia historia desde ahí."
+        },
+        {
+          "kind": "utxo",
+          "head": "Qué pasó con tus monedas",
+          "entradas": [
+            {
+              "monto": "1 BTC",
+              "label": "Lo que tenías antes de la división",
+              "cue": "un bitcoin"
+            }
+          ],
+          "caja": {
+            "cue": "se duplicó"
+          },
+          "cajaTexto": "La división",
+          "salidas": [
+            {
+              "monto": "1 BTC",
+              "label": "En la cadena de Bitcoin",
+              "cue": "en Bitcoin"
+            },
+            {
+              "monto": "1 BCH",
+              "label": "En la cadena de Bitcoin Cash",
+              "tipo": "vuelto",
+              "cue": "en Bitcoin Cash"
+            }
+          ],
+          "vo": "¿Y qué pasó con las monedas? Si tenías un bitcoin antes de la división, la historia se duplicó: seguiste teniendo 1 en Bitcoin y además 1 en Bitcoin Cash, con las mismas claves. Por eso se habla de monedas regaladas por una división. Pero había que tener las claves propias, o que la casa de cambio decidiera entregarlas."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Los riesgos de una división",
+          "items": [
+            {
+              "text": "Repetir una operación en la otra red",
+              "cue": "repetir"
+            },
+            {
+              "text": "Billeteras falsas para reclamar",
+              "cue": "billeteras falsas"
+            },
+            {
+              "text": "Confusión de nombres",
+              "cue": "nombres"
+            }
+          ],
+          "consejo": {
+            "text": "Nunca escribas tu frase semilla en una página para reclamar monedas de una división.",
+            "cue": "frase semilla"
+          },
+          "vo": "Los riesgos. Sin protección, una operación en una red se podía repetir en la otra; Bitcoin Cash agregó una protección para evitarlo. Aparecieron billeteras falsas para reclamar las monedas nuevas, que robaban las claves. Y una confusión de nombres que dura hasta hoy. Nunca escribas tu frase semilla en una página para reclamar monedas de una división."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos tipos de cambio",
+          "terminos": [
+            {
+              "termino": "Bifurcación dura",
+              "definicion": "Reglas nuevas que los nodos viejos rechazan",
+              "cue": "Bifurcación dura"
+            },
+            {
+              "termino": "Bifurcación blanda",
+              "definicion": "Reglas más estrictas que los nodos viejos aceptan",
+              "cue": "Bifurcación blanda"
+            }
+          ],
+          "vo": "Dos tipos de cambio de reglas. Bifurcación dura: reglas nuevas que los nodos viejos rechazan; si no todos actualizan, la red se parte, como pasó con Bitcoin Cash. Bifurcación blanda: reglas más estrictas que los nodos viejos igual aceptan, así que la red no se parte aunque algunos no actualicen. SegWit fue una bifurcación blanda; Bitcoin Cash, una dura."
+        }
+      ]
+    },
+    {
+      "titulo": "Se volvió a partir",
+      "sub": "Bitcoin SV y eCash",
+      "icono": "horquilla",
+      "vo": "Capítulo cuatro. Bitcoin Cash también se partió, dos veces.",
+      "escenas": [
+        {
+          "kind": "fork",
+          "head": "Noviembre de 2018",
+          "comun": 4,
+          "ramas": [
+            {
+              "nombre": "Bitcoin Cash",
+              "detalle": "Con nuevas funciones",
+              "n": 6,
+              "tono": "leaf",
+              "cue": "siguió como Bitcoin Cash"
+            },
+            {
+              "nombre": "Bitcoin SV",
+              "detalle": "Bloques todavía más grandes",
+              "n": 5,
+              "tono": "alert",
+              "cue": "Bitcoin SV"
+            }
+          ],
+          "vo": "En noviembre de 2018, la comunidad de Bitcoin Cash se peleó otra vez. Un grupo quería agregar funciones nuevas; otro, liderado por Craig Wright, que dice ser Satoshi, quería volver al diseño original y agrandar todavía más los bloques. Hubo una competencia de mineros de varios días. La mayoría siguió como Bitcoin Cash, y el otro grupo formó Bitcoin SV. En 2024, un tribunal británico concluyó que Wright no es Satoshi."
+        },
+        {
+          "kind": "fork",
+          "head": "Noviembre de 2020",
+          "comun": 4,
+          "ramas": [
+            {
+              "nombre": "Bitcoin Cash",
+              "detalle": "Sin impuesto a los mineros",
+              "n": 6,
+              "tono": "leaf",
+              "cue": "rechazó"
+            },
+            {
+              "nombre": "eCash",
+              "detalle": "Hoy una red aparte",
+              "n": 4,
+              "tono": "sky",
+              "cue": "eCash"
+            }
+          ],
+          "vo": "En noviembre de 2020 hubo otra división. Un equipo de programadores propuso financiarse con un 8 % de lo que cobraban los mineros. La mayoría lo rechazó, y el equipo se fue con su versión, que hoy es una red aparte llamada eCash. Moraleja: en una red sin dueño, cada desacuerdo grande puede terminar en una división."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué enseñan las divisiones",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Nadie puede imponer cambios",
+              "cue": "nadie puede imponer"
+            },
+            {
+              "text": "Cada división debilita",
+              "cue": "debilita"
+            },
+            {
+              "text": "El nombre no es la red",
+              "cue": "el nombre"
+            }
+          ],
+          "vo": "¿Qué enseñan? Que en estas redes nadie puede imponer cambios: el que no está de acuerdo puede irse con su copia. Que cada división debilita a las partes, porque reparte mineros, programadores y usuarios. Y que el nombre no es la red: Bitcoin, Bitcoin Cash y Bitcoin SV son tres redes distintas, cada una con su moneda."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Bloques grandes hoy",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Cómo funciona hoy Bitcoin Cash.",
+      "escenas": [
+        {
+          "kind": "tabla",
+          "head": "Bitcoin y Bitcoin Cash",
+          "cols": [
+            "",
+            "Bitcoin",
+            "Bitcoin Cash"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Un bloque cada",
+                "10 minutos",
+                "10 minutos"
+              ],
+              "cue": "cada 10 minutos"
+            },
+            {
+              "celdas": [
+                "Tamaño del bloque",
+                "~1 a 4 MB",
+                "32 MB o más, ajustable"
+              ],
+              "cue": "32 megabytes"
+            },
+            {
+              "celdas": [
+                "SegWit",
+                "Sí",
+                "No"
+              ],
+              "cue": "SegWit"
+            },
+            {
+              "celdas": [
+                "Monedas en total",
+                "21 millones",
+                "21 millones"
+              ],
+              "cue": "21 millones"
+            }
+          ],
+          "vo": "Bitcoin Cash sigue muy cerca de Bitcoin. Un bloque cada 10 minutos, como en Bitcoin. Bloques de 32 megabytes, y desde 2024 el límite se ajusta solo según el uso. No tiene SegWit. Y el mismo tope de 21 millones de monedas, con el mismo calendario de halving: el último fue en abril de 2024, días antes que el de Bitcoin."
+        },
+        {
+          "kind": "capas",
+          "head": "Mejoras propias",
+          "capas": [
+            {
+              "titulo": "Límite de bloque adaptable",
+              "detalle": "Crece con el uso, desde 2024",
+              "icono": "bloques",
+              "cue": "adaptable"
+            },
+            {
+              "titulo": "CashTokens",
+              "detalle": "Tokens en la propia cadena, desde 2023",
+              "icono": "moneda",
+              "cue": "CashTokens"
+            },
+            {
+              "titulo": "Contratos más capaces",
+              "detalle": "Actualizaciones cada mayo",
+              "icono": "codigo",
+              "cue": "cada mayo"
+            }
+          ],
+          "vo": "Con los años sumó mejoras propias. Un límite de bloque adaptable, desde 2024, que crece si los bloques se llenan. CashTokens, desde 2023: tokens que viven en la propia cadena, sin otra red encima. Y contratos más capaces, con actualizaciones programadas cada mayo. No son contratos como los de Ethereum, pero permiten más que Bitcoin."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "El costo de los bloques grandes",
+          "items": [
+            {
+              "text": "Nodos más caros",
+              "cue": "nodos más caros"
+            },
+            {
+              "text": "Poco uso real hoy",
+              "cue": "poco uso"
+            },
+            {
+              "text": "Menos mineros que Bitcoin",
+              "cue": "menos mineros"
+            }
+          ],
+          "consejo": {
+            "text": "Una red con poca potencia de minado es más fácil de atacar: esperá más confirmaciones.",
+            "cue": "más confirmaciones"
+          },
+          "vo": "El costo. Bloques grandes significan nodos más caros de mantener, si se llenan. Hoy hay poco uso real y los bloques suelen ir casi vacíos, así que el problema todavía no se nota. Y tiene muchos menos mineros que Bitcoin, con la misma fórmula: un minero grande de Bitcoin podría atacarla. Una red con poca potencia de minado es más fácil de atacar: esperá más confirmaciones."
+        }
+      ]
+    },
+    {
+      "titulo": "Direcciones y confusiones",
+      "sub": "Cómo no mandar a la red equivocada",
+      "icono": "alerta",
+      "vo": "Capítulo seis. El error más común con Bitcoin Cash.",
+      "escenas": [
+        {
+          "kind": "codigo",
+          "head": "Dos formatos de dirección",
+          "titulo": "Direcciones de ejemplo",
+          "lineas": [
+            {
+              "text": "1BvBMSEYstWetqTFn5Au4m4GFg7xJaNVN2",
+              "cue": "formato viejo"
+            },
+            {
+              "text": "bitcoincash:qpm2qsznhks23z7629mms6s4cwef74vcwvy22gdx6a",
+              "cue": "formato nuevo"
+            }
+          ],
+          "vo": "Bitcoin Cash heredó el formato viejo de direcciones de Bitcoin, que empiezan con uno. Como eran iguales, la gente mandaba a la red equivocada. Por eso creó un formato nuevo, que empieza con la palabra bitcoincash y una q o una p. Algunas billeteras todavía muestran los dos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Mandar a la red equivocada",
+          "items": [
+            {
+              "text": "BTC a una dirección de BCH",
+              "cue": "BTC a una dirección"
+            },
+            {
+              "text": "La casa de cambio puede no devolverlo",
+              "cue": "no devolverlo"
+            }
+          ],
+          "consejo": {
+            "text": "Antes de mandar, fijate que la red de destino coincida con la moneda.",
+            "cue": "coincida"
+          },
+          "vo": "El error clásico: mandar BTC a una dirección de BCH, o al revés, que a veces es técnicamente posible. Si la otra parte controla las claves, se puede recuperar; si es una casa de cambio, puede no devolverlo. Antes de mandar, fijate que la red de destino coincida con la moneda."
+        }
+      ]
+    },
+    {
+      "titulo": "Para qué se usa",
+      "sub": "Efectivo digital, versión 2026",
+      "icono": "carrito",
+      "vo": "Capítulo siete. ¿Para qué se usa hoy Bitcoin Cash?",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Usos comunes",
+          "icono": "carrito",
+          "items": [
+            {
+              "text": "Pagos chicos",
+              "detalle": "Con comisiones de centavos",
+              "cue": "pagos chicos"
+            },
+            {
+              "text": "Comercios que la aceptan",
+              "detalle": "Algunas comunidades",
+              "cue": "comercios"
+            },
+            {
+              "text": "Tokens propios",
+              "detalle": "Con CashTokens",
+              "cue": "tokens"
+            }
+          ],
+          "vo": "Sus usos. Pagos chicos, con comisiones de una fracción de centavo, que era la promesa original. Comercios que la aceptan, sobre todo en algunas comunidades que la promueven. Y tokens propios con CashTokens, aunque es un ecosistema chico. La gran pregunta es si las comisiones bajas alcanzan para atraer uso, cuando hay otras redes rápidas y baratas."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Bitcoin Cash o Lightning",
+          "cols": [
+            {
+              "titulo": "Bitcoin Cash",
+              "icono": "billetes",
+              "items": [
+                {
+                  "text": "Pagos en la cadena",
+                  "cue": "en la cadena"
+                },
+                {
+                  "text": "Más simple",
+                  "cue": "más simple"
+                }
+              ]
+            },
+            {
+              "titulo": "Lightning",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Pagos por encima",
+                  "cue": "por encima"
+                },
+                {
+                  "text": "Con la seguridad de Bitcoin",
+                  "cue": "seguridad de Bitcoin"
+                }
+              ]
+            }
+          ],
+          "vo": "Las dos soluciones de 2017, comparadas. Bitcoin Cash hace pagos en la cadena: es más simple, no hay canales ni capas. Lightning hace pagos por encima de Bitcoin, con la seguridad de Bitcoin, pero con más complejidad. Ninguna ganó del todo: los pagos chicos con cripto se fueron, en buena parte, a dólares digitales en otras redes."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "¿Cuál es el Bitcoin verdadero?",
+          "items": [
+            {
+              "text": "Cada lado dice ser el original",
+              "cue": "el original"
+            },
+            {
+              "text": "El nombre se usa como marketing",
+              "cue": "marketing"
+            },
+            {
+              "text": "Lo que cuenta es la red",
+              "cue": "lo que cuenta"
+            }
+          ],
+          "consejo": {
+            "text": "Cuando alguien te dice que su moneda es el verdadero Bitcoin, mirá qué te quiere vender.",
+            "cue": "verdadero Bitcoin"
+          },
+          "vo": "Una discusión que vas a escuchar: cuál es el Bitcoin verdadero. Después de cada división, cada lado dice ser el original, el que sigue la idea de Satoshi. El nombre se usa como marketing. Lo que cuenta es la red: Bitcoin, con el ticker BTC, es la que mantiene la mayoría de los mineros, nodos y usuarios. Cuando alguien te dice que su moneda es el verdadero Bitcoin, mirá qué te quiere vender."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Tres parientes",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas de la familia.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres parientes",
+          "monedas": [
+            {
+              "ticker": "BCH",
+              "color": "#0AC18E",
+              "nombre": "Bitcoin Cash",
+              "rol": "La moneda de esta red",
+              "cue": "bitcoin cash"
+            },
+            {
+              "ticker": "BSV",
+              "color": "#EAB300",
+              "nombre": "Bitcoin SV",
+              "rol": "Separada en 2018",
+              "cue": "bitcoin SV"
+            },
+            {
+              "ticker": "XEC",
+              "color": "#0074C2",
+              "nombre": "eCash",
+              "rol": "Separada en 2020",
+              "cue": "eCash"
+            }
+          ],
+          "vo": "Tres parientes, tres redes. Bitcoin Cash, o BCH, la moneda de esta red, que paga comisiones y premia a los mineros. Bitcoin SV, separada en 2018, con bloques todavía más grandes y mucho menos uso. Y eCash, separada en 2020, que cambió varias reglas y hoy es otra red. Las tres empezaron como Bitcoin, y las tres comparten la historia anterior a 2017."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Nombres que confunden",
+          "items": [
+            {
+              "text": "Todas dicen Bitcoin",
+              "cue": "dicen Bitcoin"
+            },
+            {
+              "text": "Ninguna es BTC",
+              "cue": "ninguna es BTC"
+            }
+          ],
+          "consejo": {
+            "text": "Mirá el ticker y la red, no el nombre.",
+            "cue": "el ticker"
+          },
+          "vo": "Nombres que confunden: todas dicen Bitcoin, y ninguna es BTC. Hubo quien compró Bitcoin Cash creyendo que compraba Bitcoin. Mirá el ticker y la red, no el nombre."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Comisiones muy bajas",
+                  "cue": "comisiones muy bajas"
+                },
+                {
+                  "text": "Diseño de Bitcoin, probado",
+                  "cue": "probado"
+                },
+                {
+                  "text": "Tokens en la cadena",
+                  "cue": "tokens"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Poco uso",
+                  "cue": "poco uso"
+                },
+                {
+                  "text": "Pocos mineros",
+                  "cue": "pocos mineros"
+                },
+                {
+                  "text": "Comunidad dividida",
+                  "cue": "dividida"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: comisiones muy bajas, el diseño de Bitcoin, probado durante años, y tokens en la propia cadena. En contra: poco uso comparado con su espacio, pocos mineros frente a Bitcoin, lo que la hace más fácil de atacar, y una comunidad dividida varias veces, con menos programadores."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo tiene sentido?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Pagos chicos en la cadena",
+                  "cue": "pagos chicos"
+                },
+                {
+                  "text": "Entender la historia de Bitcoin",
+                  "cue": "entender"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si creés que es Bitcoin",
+                  "cue": "creés que es Bitcoin"
+                },
+                {
+                  "text": "Si te piden la frase para reclamar",
+                  "cue": "reclamar"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para pagos chicos en la cadena, o para entender la historia de Bitcoin y sus peleas. Pensalo dos veces si creés que es Bitcoin, o si alguien te pide la frase semilla para reclamar monedas de una división: es siempre una estafa."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Una pelea por el bloque",
+              "cue": "pelea"
+            },
+            {
+              "text": "La división de 2017",
+              "cue": "2017"
+            },
+            {
+              "text": "Monedas duplicadas",
+              "cue": "duplicadas"
+            },
+            {
+              "text": "Dos divisiones más",
+              "cue": "dos divisiones"
+            },
+            {
+              "text": "Bloques grandes, poco uso",
+              "cue": "poco uso"
+            }
+          ],
+          "proximoCue": "Ethereum Classic",
+          "vo": "Recapitulando: Bitcoin Cash nació de una pelea por el tamaño del bloque. La red se partió en agosto de 2017. Quien tenía bitcoins ese día quedó con monedas duplicadas en las dos redes. Después vinieron dos divisiones más: Bitcoin SV y eCash. Y hoy tiene bloques grandes, comisiones bajas y poco uso. En el próximo video, otra red nacida de una división, pero en Ethereum: Ethereum Classic, el Ethereum que no quiso volver atrás. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "slug": "red-uni-sub-bloques",
+  "titulo": "Bloques dentro de bloques",
+  "nivel": "Redes",
+  "descripcion": "Unichain cierra un bloque por segundo, pero te confirma en una fracción de segundo con sub-bloques. Qué son y qué garantizan.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Unichain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Sub-bloques: confirmaciones en una fracción de segundo | Cripto desde cero",
+    "descripcion": "BLOQUES DENTRO DE BLOQUES\n\nEn Unichain, tu cambio se confirma antes de que se cierre el bloque. Son los sub-bloques.\n\nEN ESTE VIDEO\n1. Qué es un sub-bloque\n2. Por qué importa en un cambio\n3. Qué no garantiza\n\nLA IDEA CLAVE\nComo los resultados parciales de una elección: llegan antes que el conteo final.\n\nGLOSARIO\n- Sub-bloque: confirmación parcial antes del bloque completo.\n- Finalidad: cuando una operación ya no se puede deshacer.\n\nOJO CON\nUna confirmación rápida no es lo mismo que una operación final en Ethereum.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Unichain #Bloques #CapasDos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "unichain",
+      "flashblocks",
+      "sub bloques",
+      "velocidad blockchain",
+      "capa 2",
+      "uniswap",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Bloques dentro",
+        "de bloques"
+      ],
+      "sub": "La velocidad de Unichain",
+      "icono": "bloques",
+      "orbita": [
+        "reloj",
+        "cohete",
+        "check",
+        "red"
+      ],
+      "vo": "Unichain cierra un bloque por segundo. Pero tu cambio aparece confirmado mucho antes. ¿Cómo?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Sub-bloque"
+      ],
+      "terminos": [
+        {
+          "termino": "Sub-bloque",
+          "definicion": "Una confirmación **parcial** antes del bloque.",
+          "icono": "bloques"
+        }
+      ],
+      "vo": "Un sub-bloque es una confirmación parcial que llega cada fracción de segundo, antes del bloque completo."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Resultados",
+        "parciales"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grafico",
+        "label": "Parciales",
+        "cue": "parciales"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "check",
+        "label": "Conteo final",
+        "cue": "conteo final"
+      },
+      "vo": "Es como los resultados parciales de una elección: llegan rápido, y después llega el conteo final."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por qué",
+        "importa"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "Precios más frescos"
+        }
+      ],
+      "vo": "En un cambio de monedas importa: cuanto antes entra tu operación, menos se mueve el precio en el medio."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Después,",
+        "Ethereum"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Los datos van a Ethereum",
+          "cue": "Ethereum"
+        }
+      ],
+      "vo": "Después, cada bloque se publica en Ethereum, y recién ahí empieza el camino hacia la finalidad."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Rápido no es final",
+      "items": [
+        {
+          "text": "Confirmado por el secuenciador",
+          "cue": "secuenciador"
+        },
+        {
+          "text": "Final con Ethereum",
+          "cue": "final"
+        }
+      ],
+      "consejo": {
+        "text": "Para montos grandes, esperá.",
+        "cue": "esperá"
+      },
+      "vo": "Rápido no es final: el sub-bloque lo confirma el secuenciador; lo final llega con Ethereum. Para montos grandes, esperá."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Sub-bloques rápidos",
+          "cue": "rápidos"
+        },
+        {
+          "text": "Bloque cada segundo",
+          "cue": "segundo"
+        },
+        {
+          "text": "Final con Ethereum",
+          "cue": "final"
+        }
+      ],
+      "vo": "Sub-bloques rápidos, un bloque cada segundo y lo final con Ethereum. El video completo de Unichain está en el canal.",
+      "proximo": "Unichain: la red de un exchange descentralizado (video completo)"
+    }
+  ]
+}

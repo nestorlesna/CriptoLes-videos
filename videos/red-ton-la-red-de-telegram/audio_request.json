@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Telegram creó TON, la abandonó en dos mil veinte y volvió en dos mil veintiséis. Te cuento esa historia en un minuto."
+    },
+    {
+      "id": "02",
+      "text": "En dos mil dieciocho, Telegram vendió el tóquen Gram por mil setecientos millones de dólares: una de las mayores ventas de la historia."
+    },
+    {
+      "id": "03",
+      "text": "En dos mil diecinueve llegó la demanda de la SEC. En dos mil veinte, el freno judicial. Telegram abandonó el proyecto. Y la comunidad lo rescató."
+    },
+    {
+      "id": "04",
+      "text": "Primero fue Telegram: venta privada y tóquen Gram. Después la comunidad: código abierto y una fundación."
+    },
+    {
+      "id": "05",
+      "text": "En dos mil veintitrés llegó la billetera. En dos mil veinticuatro, u ese de te. Y en dos mil veintiséis, Telegram volvió como el mayor validador de la red."
+    },
+    {
+      "id": "06",
+      "text": "Esa cercanía le da una distribución enorme y también un punto único de falla. Cercanía no es lo mismo que control."
+    },
+    {
+      "id": "07",
+      "text": "dos mil dieciocho: venta de mil setecientos millones. dos mil veinte: abandono. dos mil veintiséis: Telegram vuelve. Mirá el video completo en el canal."
+    }
+  ]
+}

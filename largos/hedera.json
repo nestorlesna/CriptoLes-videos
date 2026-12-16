@@ -1,0 +1,755 @@
+{
+  "slug": "hedera",
+  "titulo": "Hedera: una red gobernada por empresas",
+  "red": "Hedera",
+  "color": "#8259EF",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Algorand: la red del sorteo",
+  "miniatura": {
+    "ticker": "HBAR",
+    "titulo": [
+      "Hedera",
+      "**una red gobernada**",
+      "**por empresas**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Hedera explicada: el hashgraph y el consejo de empresas | Cripto desde cero",
+    "descripcion": "Hedera — Una red pública que no es una cadena de bloques: usa un grafo llamado hashgraph. Y no la gobiernan mineros ni votos de monedas, sino un consejo de grandes empresas. Cómo funciona y qué significa.\n\nCuadragésima tercera entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es el hashgraph y el chisme sobre el chisme, por qué sus comisiones están fijadas en dólares, quiénes forman el consejo, por qué el algoritmo estuvo patentado y qué cambió cuando se liberó, y cómo se usa HBAR.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Hashgraph: estructura de datos que registra quién le contó qué a quién.\n• Consejo de gobierno: grupo de organizaciones que decide sobre la red.\n• Comisión en dólares: costo fijado en dólares y cobrado en HBAR.\n• Red permisionada: red donde solo algunos elegidos pueden validar.\n\nOJO CON\nQue una red tenga empresas famosas en su consejo no la hace segura para tu dinero ni significa que esas empresas la usen mucho. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Hedera #HBAR #Hashgraph #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "hedera",
+      "hedera explicada",
+      "qué es hedera",
+      "hbar",
+      "hashgraph",
+      "consejo de hedera",
+      "hiero",
+      "red empresarial",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 43",
+        "titulo": [
+          "Hedera",
+          "**una red gobernada**",
+          "**por empresas**"
+        ],
+        "sub": "Ni bloques ni mineros",
+        "ticker": "HBAR",
+        "vo": "Todas las redes que vimos hasta ahora guardan sus operaciones en bloques encadenados. Hedera no: usa un grafo llamado hashgraph, donde las computadoras se cuentan todo lo que saben, como en un chisme. Y tiene otra rareza: no la gobiernan mineros ni votos de monedas, sino un consejo de grandes empresas conocidas. Para algunos, eso es seriedad; para otros, lo contrario de lo que busca una red pública. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué es el hashgraph?",
+              "cue": "qué es el hashgraph"
+            },
+            {
+              "text": "¿Quién la gobierna?",
+              "cue": "quién la gobierna"
+            },
+            {
+              "text": "¿Para qué se usa?",
+              "cue": "para qué se usa"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué es el hashgraph, y cómo se ponen de acuerdo las computadoras sin bloques. Segunda: quién la gobierna, y qué cambia que sea un consejo de empresas. Tercera: para qué se usa, más allá de las promesas."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale Hedera",
+      "sub": "Un algoritmo patentado",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia de Hedera.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia",
+          "eventos": [
+            {
+              "fecha": "2016",
+              "titulo": "Hashgraph",
+              "detalle": "Leemon Baird y Swirlds",
+              "cue": "En 2016"
+            },
+            {
+              "fecha": "2018",
+              "titulo": "Nace Hedera",
+              "detalle": "Con un consejo",
+              "cue": "En 2018"
+            },
+            {
+              "fecha": "2019",
+              "titulo": "Abre al público",
+              "detalle": "HBAR empieza a circular",
+              "cue": "En 2019"
+            },
+            {
+              "fecha": "2022",
+              "titulo": "Código abierto",
+              "detalle": "Se libera el algoritmo",
+              "cue": "En 2022"
+            },
+            {
+              "fecha": "2024",
+              "titulo": "Hiero",
+              "detalle": "A la Fundación Linux",
+              "cue": "En 2024"
+            }
+          ],
+          "vo": "En 2016, Leemon Baird, matemático y profesor, publicó el algoritmo hashgraph, con su empresa Swirlds, que lo patentó. En 2018 nació Hedera, una red pública basada en ese algoritmo, gobernada por un consejo. En 2019 abrió al público y HBAR empezó a circular. En 2022 el consejo compró los derechos y liberó el código. Y en 2024 lo entregó a la Fundación Linux, con el nombre Hiero."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Patentado y abierto",
+          "cols": [
+            {
+              "titulo": "Hasta 2022",
+              "icono": "candado",
+              "items": [
+                {
+                  "text": "Algoritmo patentado",
+                  "cue": "patentado"
+                },
+                {
+                  "text": "No se podía copiar",
+                  "cue": "nadie podía copiar"
+                }
+              ]
+            },
+            {
+              "titulo": "Desde 2022",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Código abierto",
+                  "cue": "código abierto"
+                },
+                {
+                  "text": "Cualquiera puede revisarlo",
+                  "cue": "revisarlo"
+                }
+              ]
+            }
+          ],
+          "vo": "Un detalle que la diferencia. Hasta 2022 el algoritmo estaba patentado: nadie podía copiar la red y lanzar otra, como pasa con Bitcoin o Ethereum. Para los críticos, eso era incompatible con la idea de una red abierta. Desde 2022 es código abierto: cualquiera puede revisarlo y usarlo. La patente sigue existiendo, pero el consejo se comprometió a no usarla contra nadie."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona el hashgraph",
+      "sub": "El chisme sobre el chisme",
+      "icono": "red",
+      "vo": "Capítulo tres. Cómo se ponen de acuerdo las computadoras sin bloques.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Chisme sobre el chisme",
+          "nodos": [
+            {
+              "icono": "computadora",
+              "label": "Un nodo elige otro al azar",
+              "detalle": "Y le cuenta todo lo que sabe",
+              "cue": "al azar"
+            },
+            {
+              "icono": "mensaje",
+              "label": "Incluye a quién se lo contó",
+              "detalle": "Y cuándo",
+              "cue": "quién se lo contó"
+            },
+            {
+              "icono": "red",
+              "label": "Todos arman el mismo mapa",
+              "detalle": "De quién supo qué",
+              "cue": "el mismo mapa"
+            }
+          ],
+          "vo": "La idea se llama chisme sobre el chisme. Cada nodo elige otro al azar y le cuenta todo lo que sabe: las operaciones nuevas. Pero además le cuenta quién se lo contó a él, y cuándo. Así, todos los nodos van armando el mismo mapa de quién supo qué y en qué momento. Ese mapa es el hashgraph."
+        },
+        {
+          "kind": "analogia",
+          "head": "Votar sin votar",
+          "a": {
+            "icono": "grupo",
+            "label": "Sabés lo que sabe cada uno",
+            "detalle": "Por el mapa",
+            "cue": "lo que sabe cada uno"
+          },
+          "simbolo": "=",
+          "b": {
+            "icono": "check",
+            "label": "Sabés cómo votaría",
+            "detalle": "Sin preguntarle",
+            "cue": "cómo votaría"
+          },
+          "nota": {
+            "text": "Votación virtual: nadie manda votos.",
+            "cue": "votación virtual"
+          },
+          "vo": "Lo ingenioso viene después. Como cada nodo tiene el mapa completo, sabe lo que sabe cada uno de los demás. Y si sabés todo lo que sabe alguien, podés calcular cómo votaría, sin preguntarle. Eso se llama votación virtual: nadie manda votos, cada uno calcula el resultado por su cuenta, y todos llegan al mismo orden de operaciones."
+        },
+        {
+          "kind": "dato",
+          "head": "Lo que logra",
+          "datos": [
+            {
+              "valor": "3–5 s",
+              "etiqueta": "para que una operación sea final",
+              "cue": "pocos segundos"
+            },
+            {
+              "valor": "2/3",
+              "etiqueta": "de nodos honestos necesarios",
+              "cue": "dos tercios"
+            },
+            {
+              "valor": "sin bloques",
+              "etiqueta": "ni ramas que se descartan",
+              "cue": "sin bloques"
+            }
+          ],
+          "vo": "Lo que logra. Una operación es final en pocos segundos, sin esperar confirmaciones. Funciona mientras más de dos tercios de los nodos sean honestos, como el consenso de Cosmos. Y sin bloques ni ramas que se descartan: el orden es uno solo. Matemáticamente es muy sólido. La pregunta es otra: quién corre esos nodos."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Grafo",
+              "definicion": "Puntos unidos por flechas",
+              "cue": "Grafo"
+            },
+            {
+              "termino": "Chisme",
+              "definicion": "Así se llama, en inglés, la forma de repartir datos",
+              "cue": "Chisme"
+            }
+          ],
+          "vo": "Dos palabras. Grafo: un dibujo de puntos unidos por flechas; en el hashgraph, cada punto es un encuentro entre dos nodos, y las flechas dicen qué sabía cada uno antes. Chisme: así se llama, en inglés técnico, la forma de repartir datos contándoselos a alguien al azar, que a su vez se los cuenta a otro. Es muy rápido para que algo llegue a todos."
+        }
+      ]
+    },
+    {
+      "titulo": "El consejo",
+      "sub": "Empresas que gobiernan",
+      "icono": "edificio",
+      "vo": "Capítulo cuatro. Quién gobierna Hedera.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "El consejo de Hedera",
+          "icono": "edificio",
+          "items": [
+            {
+              "text": "Unas 30 organizaciones",
+              "detalle": "Hasta 39 lugares",
+              "cue": "unas 30"
+            },
+            {
+              "text": "Empresas de muchos rubros",
+              "detalle": "Tecnología, bancos, universidades",
+              "cue": "muchos rubros"
+            },
+            {
+              "text": "Períodos limitados",
+              "detalle": "Se renuevan",
+              "cue": "período limitado"
+            }
+          ],
+          "vo": "El consejo de Hedera tiene unas 30 organizaciones, con lugar para hasta 39. Son empresas de muchos rubros: grandes tecnológicas como Google o IBM, telefónicas, bancos, fabricantes y algunas universidades. Cada una tiene un voto y un período limitado, que se renueva. Deciden las actualizaciones, las comisiones y cómo se usan las monedas de la tesorería."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Dos formas de gobernar",
+          "cols": [
+            {
+              "titulo": "Redes abiertas",
+              "icono": "grupo",
+              "items": [
+                {
+                  "text": "Cualquiera puede validar",
+                  "cue": "cualquiera"
+                },
+                {
+                  "text": "Cambios lentos y discutidos",
+                  "cue": "lentos"
+                }
+              ]
+            },
+            {
+              "titulo": "Hedera",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Validan los del consejo",
+                  "cue": "los del consejo"
+                },
+                {
+                  "text": "Reglas claras, pocos decisores",
+                  "cue": "pocos decisores"
+                }
+              ]
+            }
+          ],
+          "vo": "Dos formas de gobernar. En redes abiertas como Bitcoin o Ethereum, cualquiera puede validar, y los cambios son lentos y discutidos. En Hedera, hasta ahora validan los del consejo: cada miembro corre un nodo. Hay reglas claras y pocos decisores, algo que a las empresas les da tranquilidad. Hedera dice que irá abriendo la validación a cualquiera, de a poco."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que el consejo no garantiza",
+          "items": [
+            {
+              "text": "Que esas empresas la usen",
+              "cue": "la usen"
+            },
+            {
+              "text": "Que no se pongan de acuerdo",
+              "cue": "de acuerdo"
+            },
+            {
+              "text": "Que tu dinero esté protegido",
+              "cue": "protegido"
+            }
+          ],
+          "consejo": {
+            "text": "Un logo famoso en una lista no es una garantía: mirá el uso real.",
+            "cue": "logo famoso"
+          },
+          "vo": "Lo que el consejo no garantiza: que esas empresas la usen mucho; estar en el consejo no obliga a nada más. Que no se pongan de acuerdo para cambiar las reglas: con pocos decisores, es posible. Ni que tu dinero esté protegido. Un logo famoso en una lista no es una garantía: mirá el uso real."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Servicios y comisiones",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Qué ofrece la red.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Tres servicios",
+          "capas": [
+            {
+              "titulo": "Servicio de tokens",
+              "detalle": "Crear monedas sin contratos",
+              "icono": "moneda",
+              "cue": "servicio de tokens"
+            },
+            {
+              "titulo": "Servicio de consenso",
+              "detalle": "Ordenar y sellar mensajes",
+              "icono": "reloj",
+              "cue": "servicio de consenso"
+            },
+            {
+              "titulo": "Contratos inteligentes",
+              "detalle": "Compatibles con Ethereum",
+              "icono": "codigo",
+              "cue": "contratos"
+            }
+          ],
+          "vo": "Hedera ofrece tres servicios. Un servicio de tokens, para crear monedas sin escribir contratos, con reglas como congelar o exigir identificación, que les gustan a las empresas. Un servicio de consenso, para ordenar y sellar mensajes con fecha y hora, sin guardar los datos en la red. Y contratos inteligentes, compatibles con los de Ethereum."
+        },
+        {
+          "kind": "flujo",
+          "head": "Comisiones fijadas en dólares",
+          "nodos": [
+            {
+              "icono": "etiqueta",
+              "label": "Precio en dólares",
+              "detalle": "Por ejemplo, una fracción de centavo",
+              "cue": "precio en dólares"
+            },
+            {
+              "icono": "intercambio",
+              "label": "Se convierte a HBAR",
+              "detalle": "Con una cotización",
+              "cue": "se convierte"
+            },
+            {
+              "icono": "moneda",
+              "label": "Pagás en HBAR",
+              "detalle": "Lo que corresponda",
+              "cue": "pagás en HBAR"
+            }
+          ],
+          "vo": "Las comisiones tienen una particularidad: tienen un precio en dólares, por ejemplo una fracción de centavo por transferencia. Ese precio se convierte a HBAR con una cotización que actualiza la red. Y pagás en HBAR lo que corresponda. Si el HBAR sube, pagás menos HBAR; si baja, más. Para una empresa, eso permite saber cuánto le va a costar usar la red."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Red permisionada",
+              "definicion": "Solo algunos elegidos validan",
+              "cue": "Red permisionada"
+            },
+            {
+              "termino": "Sello de tiempo",
+              "definicion": "Prueba de cuándo existió un dato",
+              "cue": "Sello de tiempo"
+            }
+          ],
+          "vo": "Dos palabras. Red permisionada: una red donde solo algunos elegidos pueden validar; Hedera es pública para usar, pero hoy permisionada para validar. Sello de tiempo: una prueba de que un dato existía en cierto momento, sin publicarlo; se guarda solo su huella, el hash."
+        }
+      ]
+    },
+    {
+      "titulo": "HBAR",
+      "sub": "50.000 millones, de una vez",
+      "icono": "moneda",
+      "vo": "Capítulo seis. La moneda de Hedera.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "HBAR",
+          "datos": [
+            {
+              "valor": "50.000 M",
+              "etiqueta": "creados de una vez, en 2018",
+              "cue": "50.000 millones"
+            },
+            {
+              "valor": "0",
+              "etiqueta": "emisión nueva",
+              "cue": "ninguna moneda nueva"
+            },
+            {
+              "valor": "tesorería",
+              "etiqueta": "libera de a poco",
+              "cue": "tesorería"
+            }
+          ],
+          "vo": "Se crearon 50.000 millones de HBAR de una vez, en 2018, y no se crea ninguna moneda nueva después. Al principio, la mayoría quedó en una tesorería controlada por el consejo, que las libera de a poco: para el desarrollo, para fondos de promoción, para premiar a quienes participan. Con los años, la cantidad en circulación fue creciendo."
+        },
+        {
+          "kind": "ideas",
+          "head": "Para qué sirve HBAR",
+          "icono": "moneda",
+          "items": [
+            {
+              "text": "Pagar comisiones",
+              "detalle": "Calculadas en dólares",
+              "cue": "pagar comisiones"
+            },
+            {
+              "text": "Participar",
+              "detalle": "Delegando a un nodo",
+              "cue": "delegando"
+            },
+            {
+              "text": "Seguridad de la red",
+              "detalle": "Peso del voto de cada nodo",
+              "cue": "peso"
+            }
+          ],
+          "vo": "HBAR sirve para pagar comisiones, calculadas en dólares. Para participar, delegando tus HBAR a un nodo del consejo, sin entregarlos, y recibir premios. Y para la seguridad de la red: el peso del voto de cada nodo depende de cuántos HBAR tiene delegados. Por eso se dice que es una red de prueba de participación, aunque hoy los nodos sean elegidos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Monedas que se liberan",
+          "items": [
+            {
+              "text": "La tesorería decide cuándo",
+              "cue": "decide cuándo"
+            },
+            {
+              "text": "Más en circulación",
+              "cue": "en circulación"
+            }
+          ],
+          "consejo": {
+            "text": "Mirá cuántas monedas faltan liberar y quién lo decide.",
+            "cue": "faltan liberar"
+          },
+          "vo": "El cuidado: la tesorería decide cuándo libera, y cada liberación deja más en circulación. Hedera publica informes de esos movimientos. Mirá cuántas monedas faltan liberar y quién lo decide."
+        }
+      ]
+    },
+    {
+      "titulo": "Para qué se usa",
+      "sub": "Más allá de las promesas",
+      "icono": "carrito",
+      "vo": "Capítulo siete. ¿Quién usa Hedera?",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Usos comunes",
+          "icono": "carrito",
+          "items": [
+            {
+              "text": "Registrar datos con fecha",
+              "detalle": "Cadenas de suministro, certificados",
+              "cue": "registrar datos"
+            },
+            {
+              "text": "Tokens de empresas",
+              "detalle": "Bonos, dinero de prueba",
+              "cue": "tokens de empresas"
+            },
+            {
+              "text": "Créditos de carbono",
+              "detalle": "Seguimiento ambiental",
+              "cue": "carbono"
+            }
+          ],
+          "vo": "Sus usos más comunes. Registrar datos con fecha: por ejemplo, el recorrido de un producto en una cadena de suministro, o certificados. Tokens de empresas: bonos, pruebas de dinero digital de bancos y gobiernos. Y créditos de carbono y seguimiento ambiental, un área donde Hedera puso mucho esfuerzo. Buena parte de la actividad son mensajes del servicio de consenso, más que pagos."
+        },
+        {
+          "kind": "flujo",
+          "head": "Un ejemplo: seguir un producto",
+          "nodos": [
+            {
+              "icono": "fabrica",
+              "label": "Sale de la fábrica",
+              "detalle": "Se registra un mensaje",
+              "cue": "sale de la fábrica"
+            },
+            {
+              "icono": "reloj",
+              "label": "Pasa por el depósito",
+              "detalle": "Otro mensaje, con hora",
+              "cue": "depósito"
+            },
+            {
+              "icono": "carrito",
+              "label": "Llega al comercio",
+              "detalle": "Otro más",
+              "cue": "llega al comercio"
+            },
+            {
+              "icono": "lupa",
+              "label": "Cualquiera revisa",
+              "detalle": "El recorrido completo",
+              "cue": "revisa"
+            }
+          ],
+          "vo": "Un ejemplo de cómo se usa. Un producto sale de la fábrica, y la empresa registra un mensaje en Hedera. Pasa por el depósito: otro mensaje, con fecha y hora. Llega al comercio: otro más. Después, cualquiera revisa el recorrido completo y comprueba que nadie lo cambió. Lo que la red no puede comprobar es que cada mensaje diga la verdad: eso depende de quien lo escribe."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Ojo con los anuncios",
+          "items": [
+            {
+              "text": "Pruebas piloto",
+              "cue": "pruebas piloto"
+            },
+            {
+              "text": "Acuerdos que no se usan",
+              "cue": "no se usan"
+            },
+            {
+              "text": "Un incidente en 2023",
+              "cue": "2023"
+            }
+          ],
+          "consejo": {
+            "text": "Distinguí un anuncio de una prueba de un uso en serio, con volumen real.",
+            "cue": "anuncio"
+          },
+          "vo": "Ojo con los anuncios. Muchos son pruebas piloto que no siguen. Hay acuerdos firmados que no se usan. Y en 2023 hubo un incidente: un atacante aprovechó una falla en el servicio de contratos y sacó fondos de algunas aplicaciones; la red cortó parte del acceso mientras lo arreglaba. Distinguí un anuncio de una prueba de un uso en serio, con volumen real."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula en esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que vas a ver en Hedera.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "HBAR",
+              "color": "#8259EF",
+              "nombre": "HBAR",
+              "rol": "Comisiones, participación y seguridad",
+              "cue": "HBAR"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital nativo",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "HTS",
+              "color": "#555555",
+              "nombre": "Tokens de empresas",
+              "rol": "Con el servicio de tokens",
+              "cue": "tokens de empresas"
+            }
+          ],
+          "vo": "HBAR paga comisiones, se delega para participar y da seguridad a la red. USDC, el dólar digital de Circle, está emitido directamente en Hedera. Y hay muchos tokens de empresas, creados con el servicio de tokens, desde monedas de juegos hasta pruebas de bonos."
+        },
+        {
+          "kind": "ideas",
+          "head": "Las cuentas de Hedera",
+          "icono": "billetera",
+          "items": [
+            {
+              "text": "Un número como 0.0.12345",
+              "detalle": "Además de la dirección",
+              "cue": "un número"
+            },
+            {
+              "text": "Crear una cuenta cuesta",
+              "detalle": "Una comisión chica",
+              "cue": "crear una cuenta"
+            },
+            {
+              "text": "Se puede cambiar la clave",
+              "detalle": "Sin cambiar de cuenta",
+              "cue": "cambiar la clave"
+            }
+          ],
+          "vo": "Las cuentas de Hedera tienen detalles propios. Cada una tiene un número de tres partes separadas por puntos, además de una dirección compatible con Ethereum. Crear una cuenta cuesta una comisión chica, así que alguien tiene que pagarla, en general la billetera o la casa de cambio. Y se puede cambiar la clave sin cambiar de cuenta, algo que en Bitcoin no existe. Si mandás HBAR desde una casa de cambio, a veces te piden además un memo: fijate antes de enviar."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Final en segundos",
+                  "cue": "en segundos"
+                },
+                {
+                  "text": "Comisiones previsibles",
+                  "cue": "previsibles"
+                },
+                {
+                  "text": "Reglas claras para empresas",
+                  "cue": "reglas claras"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Pocos validan",
+                  "cue": "pocos validan"
+                },
+                {
+                  "text": "Consejo de empresas",
+                  "cue": "consejo"
+                },
+                {
+                  "text": "Uso menor al anunciado",
+                  "cue": "menor"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: operaciones finales en segundos, comisiones previsibles en dólares, y reglas claras que les sirven a las empresas. En contra: pocos validan, todos elegidos; el poder está en un consejo de empresas, no en sus usuarios; y un uso real menor al que sugieren los anuncios."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo tiene sentido?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Registrar datos baratos",
+                  "cue": "registrar"
+                },
+                {
+                  "text": "Proyectos con empresas",
+                  "cue": "proyectos"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si buscás una red sin dueños",
+                  "cue": "sin dueños"
+                },
+                {
+                  "text": "Si te la venden por los logos",
+                  "cue": "logos"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para registrar datos baratos con fecha, o para proyectos con empresas que quieren reglas previsibles. Pensalo dos veces si buscás una red sin dueños, porque Hedera es lo contrario, o si alguien te la vende por los logos del consejo."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Hashgraph, sin bloques",
+              "cue": "sin bloques"
+            },
+            {
+              "text": "Chisme y votación virtual",
+              "cue": "votación virtual"
+            },
+            {
+              "text": "Un consejo de empresas",
+              "cue": "consejo"
+            },
+            {
+              "text": "Comisiones en dólares",
+              "cue": "dólares"
+            },
+            {
+              "text": "50.000 millones de HBAR",
+              "cue": "50.000 millones"
+            }
+          ],
+          "proximoCue": "Algorand",
+          "vo": "Recapitulando: Hedera usa un hashgraph, sin bloques. Sus nodos se cuentan todo y calculan el orden con una votación virtual. La gobierna un consejo de empresas, que hoy también valida. Sus comisiones están fijadas en dólares. Y tiene 50.000 millones de HBAR, creados de una vez. En el próximo video, otra red nacida en una universidad, pero con una idea opuesta: Algorand, la red del sorteo. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

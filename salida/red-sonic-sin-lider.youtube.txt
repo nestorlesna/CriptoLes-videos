@@ -1,0 +1,36 @@
+TÍTULO
+Sonic: consenso sin líder | Cripto desde cero
+
+DESCRIPCIÓN
+SIN LÍDER
+
+En muchas redes, alguien propone cada bloque. En Sonic, nadie: el orden surge de los mensajes.
+
+EN ESTE VIDEO
+1. Cómo es con líder
+2. Cómo es en Sonic
+3. Qué gana
+
+LA IDEA CLAVE
+Un árbol genealógico de mensajes del que sale el orden.
+
+GLOSARIO
+- Consenso: cómo se ponen de acuerdo los validadores.
+- Grafo: puntos unidos por flechas.
+
+OJO CON
+Más rápido no significa más repartido: mirá cuántos validadores hay.
+
+SERIE LAS GRANDES REDES · Video completo: Sonic: Fantom con otro nombre (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Sonic #Consenso #Blockchain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+sonic, consenso dag, grafo, lachesis, fantom, finalidad, criptomonedas en español, cripto desde cero, las grandes redes

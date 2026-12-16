@@ -1,0 +1,147 @@
+{
+  "slug": "red-xmr-minar-con-la-compu",
+  "titulo": "Una moneda que se mina con la compu",
+  "nivel": "Redes",
+  "descripcion": "Monero se mina con el procesador de una computadora común. Eso reparte el minado… y también atrae programas que minan a escondidas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Monero.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Minar Monero con una computadora común: lo bueno y lo malo | Cripto desde cero",
+    "descripcion": "UNA MONEDA QUE SE MINA CON LA COMPU\n\nDesde 2019, Monero usa RandomX, una fórmula de minado pensada para procesadores comunes.\n\nEN ESTE VIDEO\n1. Por qué no máquinas especiales\n2. Minado repartido\n3. Programas que minan a escondidas\n\nLA IDEA CLAVE\nMás gente puede minar, y también más gente puede abusar.\n\nGLOSARIO\n- RandomX: la fórmula de minado de Monero.\n- Minado oculto: programas que usan tu computadora para minar sin permiso.\n\nOJO CON\nSi tu computadora anda lenta y caliente sin motivo, puede haber un programa minando a escondidas.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monero #RandomX #Mineria #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "minar monero",
+      "randomx",
+      "cryptojacking",
+      "monero",
+      "minería",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Minar",
+        "en casa"
+      ],
+      "sub": "Monero y RandomX",
+      "icono": "computadora",
+      "orbita": [
+        "moneda",
+        "alerta",
+        "reloj",
+        "grupo"
+      ],
+      "vo": "Bitcoin se mina con máquinas especiales. Monero, con una computadora común. ¿Por qué?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "DESDE 2019",
+      "head": [
+        "Random",
+        "X"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Para procesadores comunes",
+          "cue": "procesadores comunes"
+        }
+      ],
+      "vo": "Desde 2019, Monero usa RandomX: una fórmula de minado pensada para procesadores comunes."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin",
+        "ventaja"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Máquinas especiales",
+          "cue": "máquinas especiales"
+        }
+      ],
+      "vo": "Las máquinas especiales casi no tienen ventaja, así que no conviene fabricarlas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Más",
+        "repartido"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Muchos mineros chicos",
+          "cue": "mineros chicos"
+        }
+      ],
+      "vo": "Resultado: muchos mineros chicos pueden participar, y el minado queda más repartido."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2025",
+      "head": [
+        "Un grupo",
+        "grande"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Qubic",
+          "cue": "Qubic"
+        }
+      ],
+      "vo": "Igual, en 2025 un proyecto llamado Qubic juntó mucha potencia y reorganizó algunos bloques."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Minado a escondidas",
+      "items": [
+        {
+          "text": "Programas maliciosos",
+          "cue": "maliciosos"
+        },
+        {
+          "text": "Páginas web",
+          "cue": "páginas"
+        }
+      ],
+      "consejo": "Si tu compu anda lenta y caliente, revisá.",
+      "vo": "Y hay programas maliciosos y páginas que minan con tu compu sin permiso. Si anda lenta y caliente, revisá."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Procesador común",
+          "cue": "procesador"
+        },
+        {
+          "text": "Minado repartido",
+          "cue": "repartido"
+        },
+        {
+          "text": "Cuidado con tu compu",
+          "cue": "compu"
+        }
+      ],
+      "vo": "Procesador común, minado repartido y cuidado con tu compu. El video completo de Monero está en el canal.",
+      "proximo": "Monero: la moneda que esconde todo (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "slug": "red-etc-mineros-del-merge",
+  "titulo": "Adónde fueron los mineros de Ethereum",
+  "nivel": "Redes",
+  "descripcion": "En 2022, Ethereum dejó la minería. Miles de mineros se quedaron sin trabajo y muchos se mudaron a Ethereum Classic. Qué cambió.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Ethereum Classic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Adónde fueron los mineros de Ethereum después del Merge | Cripto desde cero",
+    "descripcion": "ADÓNDE FUERON LOS MINEROS DE ETHEREUM\n\nCuando Ethereum dejó la minería en septiembre de 2022, muchos mineros se mudaron a Ethereum Classic.\n\nEN ESTE VIDEO\n1. El Merge\n2. La mudanza\n3. Qué cambió\n\nLA IDEA CLAVE\nEthereum Classic pasó a ser la red grande de su fórmula de minado.\n\nGLOSARIO\n- Merge: el paso de Ethereum de minería a participación.\n- Potencia de minado: cuánto cálculo dedica la red a minar.\n\nOJO CON\nLa potencia de minado sube y baja: no es una garantía fija de seguridad.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#EthereumClassic #Merge #Mineria #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "ethereum merge",
+      "ethereum classic",
+      "minería",
+      "mineros ethereum",
+      "etc",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La",
+        "mudanza"
+      ],
+      "sub": "Septiembre de 2022",
+      "icono": "intercambio",
+      "orbita": [
+        "computadora",
+        "red",
+        "bloques",
+        "pregunta"
+      ],
+      "vo": "En 2022, miles de mineros de Ethereum se quedaron sin trabajo de un día para otro. ¿Adónde fueron?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "SEP 2022",
+      "head": [
+        "El",
+        "Merge"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Ethereum deja la minería",
+          "cue": "deja la minería"
+        }
+      ],
+      "vo": "Con el Merge, en septiembre de 2022, Ethereum deja la minería y pasa a la participación."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Máquinas",
+        "encendidas"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Sin trabajo",
+          "cue": "sin trabajo"
+        }
+      ],
+      "vo": "Los mineros quedaron sin trabajo, con miles de máquinas encendidas y sin dónde usarlas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "A Ethereum",
+        "Classic"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "La más parecida",
+          "cue": "más parecida"
+        },
+        {
+          "text": "Potencia multiplicada",
+          "cue": "multiplicó"
+        }
+      ],
+      "vo": "Muchos fueron a Ethereum Classic, la más parecida, y su potencia se multiplicó en días."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Qué",
+        "cambió"
+      ],
+      "items": [
+        {
+          "text": "Más difícil de atacar",
+          "cue": "más difícil"
+        },
+        {
+          "text": "La grande de su fórmula",
+          "cue": "la red grande"
+        }
+      ],
+      "vo": "Cambió algo clave: es más difícil de atacar y pasó a ser la red grande de su fórmula de minado."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Sube y baja",
+      "items": [
+        {
+          "text": "Los mineros se van",
+          "cue": "se van"
+        }
+      ],
+      "consejo": "La potencia no es fija.",
+      "vo": "Pero los mineros se van si el premio no alcanza. La potencia de minado no es una garantía fija."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "El Merge",
+          "cue": "Merge"
+        },
+        {
+          "text": "La mudanza",
+          "cue": "mudanza"
+        },
+        {
+          "text": "Más potencia, no fija",
+          "cue": "potencia"
+        }
+      ],
+      "vo": "El Merge, la mudanza de mineros y más potencia, aunque no fija. El video completo de Ethereum Classic está en el canal.",
+      "proximo": "Ethereum Classic: el Ethereum que no quiso volver atrás (video completo)"
+    }
+  ]
+}

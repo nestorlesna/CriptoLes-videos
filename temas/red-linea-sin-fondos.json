@@ -1,0 +1,156 @@
+{
+  "slug": "red-linea-sin-fondos",
+  "titulo": "Un reparto sin fondos de inversión",
+  "nivel": "Redes",
+  "descripcion": "El token LINEA no reservó parte para fondos de inversión. Consensys tiene el 15 %, bloqueado cinco años. Qué significa y qué no.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Linea.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "LINEA: un reparto sin fondos de inversión | Cripto desde cero",
+    "descripcion": "QUIÉN RECIBIÓ LINEA\n\nMuchos tokens reservan una parte grande para fondos de inversión. LINEA no.\n\nEN ESTE VIDEO\n1. Cómo se repartió\n2. Qué es un bloqueo\n3. Qué sigue concentrado\n\nLA IDEA CLAVE\nSin fondos no es lo mismo que sin concentración.\n\nGLOSARIO\n- Fondos de inversión: empresas que ponen dinero a cambio de tokens baratos.\n- Bloqueo: período en el que unas monedas no se pueden vender.\n\nOJO CON\nUna empresa con el 15 % y un consorcio que administra el resto siguen teniendo mucho poder.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Linea #LINEA #Tokenomics #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "linea token",
+      "reparto linea",
+      "tokenomics",
+      "consensys",
+      "bloqueo tokens",
+      "linea",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin",
+        "fondos"
+      ],
+      "sub": "El reparto de LINEA",
+      "icono": "moneda",
+      "orbita": [
+        "edificio",
+        "grupo",
+        "candado",
+        "reloj"
+      ],
+      "vo": "Muchos tokens guardan una parte grande para fondos de inversión. LINEA eligió no hacerlo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cómo se",
+        "repartió"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Mayoría al ecosistema",
+          "cue": "ecosistema"
+        },
+        {
+          "text": "15 % a Consensys",
+          "cue": "15 %"
+        }
+      ],
+      "vo": "La mayoría quedó para el ecosistema y los usuarios. Consensys, la empresa detrás, recibió el 15 %."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Bloqueo"
+      ],
+      "terminos": [
+        {
+          "termino": "Bloqueo",
+          "definicion": "Monedas que **no se pueden vender** por un tiempo.",
+          "icono": "candado"
+        }
+      ],
+      "vo": "Ese 15 % está bloqueado cinco años: no se puede vender durante ese tiempo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por qué",
+        "importa"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Menos ventas tempranas",
+          "cue": "Menos"
+        }
+      ],
+      "vo": "Importa porque los fondos suelen comprar barato y vender temprano. Sin ellos, hay menos de esa presión."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Igual hay concentración",
+      "items": [
+        {
+          "text": "Una empresa con el 15 %",
+          "cue": "empresa"
+        },
+        {
+          "text": "Un consorcio administra",
+          "cue": "consorcio"
+        }
+      ],
+      "consejo": {
+        "text": "Sin fondos no es sin poder.",
+        "cue": "poder"
+      },
+      "vo": "Igual hay concentración: una empresa con el 15 % y un consorcio que administra el resto. Sin fondos no es sin poder."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Qué",
+        "mirar"
+      ],
+      "items": [
+        {
+          "text": "Quién tiene cuánto",
+          "cue": "cuánto"
+        },
+        {
+          "text": "Cuándo se libera",
+          "cue": "libera"
+        }
+      ],
+      "vo": "Para cualquier token, mirá quién tiene cuánto y cuándo se libera. Eso dice mucho más que el nombre."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Sin fondos",
+          "cue": "fondos"
+        },
+        {
+          "text": "15 % bloqueado",
+          "cue": "bloqueado"
+        },
+        {
+          "text": "Igual hay poder",
+          "cue": "poder"
+        }
+      ],
+      "vo": "Sin fondos, con un 15 % bloqueado y con poder igual concentrado. El video completo de Linea está en el canal.",
+      "proximo": "Linea: la capa 2 de los creadores de MetaMask (video completo)"
+    }
+  ]
+}

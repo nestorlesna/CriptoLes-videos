@@ -1,0 +1,141 @@
+{
+  "slug": "red-pi-circulos-de-confianza",
+  "titulo": "Tu círculo de seguridad",
+  "nivel": "Redes",
+  "descripcion": "En la app de Pi elegís entre 3 y 5 personas de confianza. La empresa dice que esos círculos sirven para el consenso de la red.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Pi Network.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Pi Network: los círculos de seguridad y el consenso | Cripto desde cero",
+    "descripcion": "TU CÍRCULO DE SEGURIDAD\n\nPi Network usa una versión adaptada del consenso de Stellar, y dice apoyarlo en los círculos de confianza de sus usuarios.\n\nEN ESTE VIDEO\n1. Qué es un círculo\n2. El consenso de Stellar\n3. Quién valida de verdad\n\nLA IDEA CLAVE\nMuchos círculos forman una red de confianza, pero validan pocos.\n\nGLOSARIO\n- Círculo de seguridad: lista de personas de confianza en la app.\n- Consenso: forma en que los nodos se ponen de acuerdo.\n\nOJO CON\nDecenas de millones de usuarios no significan decenas de millones de validadores.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#PiNetwork #Consenso #Stellar #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "pi network círculo de seguridad",
+      "pi consenso",
+      "stellar consensus",
+      "pi network",
+      "nodos pi",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tu",
+        "círculo"
+      ],
+      "sub": "Pi Network",
+      "icono": "escudo",
+      "orbita": [
+        "grupo",
+        "persona",
+        "red",
+        "computadora"
+      ],
+      "vo": "La app de Pi te pide que elijas personas de confianza. ¿Para qué sirve esa lista?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Un",
+        "círculo"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "3 a 5 personas",
+          "cue": "3 y 5"
+        }
+      ],
+      "vo": "Elegís entre 3 y 5 personas que conocés y en quienes confiás. Ese es tu círculo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Red de",
+        "confianza"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Muchos círculos",
+          "cue": "muchos círculos"
+        }
+      ],
+      "vo": "Muchos círculos juntos forman una red de confianza."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Consenso",
+        "de Stellar"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Adaptado",
+          "cue": "adaptado"
+        }
+      ],
+      "vo": "La empresa dice usarla para un consenso de Stellar adaptado, donde cada nodo elige en quién confía."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Validan",
+        "pocos"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Pocos nodos",
+          "cue": "pocos nodos"
+        }
+      ],
+      "vo": "Pero en la práctica validan pocos nodos, y el equipo controla mucho."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Usuarios no son validadores",
+      "items": [
+        {
+          "text": "Millones de usuarios",
+          "cue": "millones"
+        }
+      ],
+      "consejo": "Mirá quién valida.",
+      "vo": "Decenas de millones de usuarios no son millones de validadores. Mirá quién valida de verdad."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Círculo de 3 a 5",
+          "cue": "círculo"
+        },
+        {
+          "text": "Consenso de Stellar",
+          "cue": "Stellar"
+        },
+        {
+          "text": "Validan pocos",
+          "cue": "pocos"
+        }
+      ],
+      "vo": "Un círculo de 3 a 5, consenso de Stellar, y validan pocos. El video completo de Pi Network está en el canal.",
+      "proximo": "Pi Network: minar desde el celular (video completo)"
+    }
+  ]
+}

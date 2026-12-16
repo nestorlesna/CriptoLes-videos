@@ -1,0 +1,722 @@
+{
+  "slug": "arc",
+  "titulo": "Arc: la red de los creadores de USDC",
+  "red": "Arc",
+  "color": "#3C5BFF",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Plasma: una red hecha para dólares digitales",
+  "miniatura": {
+    "ticker": "USDC",
+    "titulo": [
+      "Arc",
+      "**la red de los**",
+      "**creadores de USDC**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Arc explicada: la red de los creadores de USDC | Cripto desde cero",
+    "descripcion": "Arc — La empresa que emite USDC, uno de los dólares digitales más usados, armó su propia red. Comisiones en dólares, validadores que son gigantes financieros y un token creado que todavía no salió.\n\nVigésima sexta entrega de la serie sobre las grandes redes. Con ejemplos claros: cómo gana dinero el emisor de una moneda estable, qué pasó en marzo de 2023 cuando USDC dejó de valer un dólar por unos días, por qué Circle quiso una red propia, cómo funciona Arc y qué significa que validen bancos y gestoras.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Emisor: empresa que crea una moneda estable y guarda las reservas.\n• Reservas: el dinero y los bonos que respaldan cada moneda.\n• Prueba de autoridad: consenso donde validan participantes conocidos y aprobados.\n• Desanclaje: cuando una moneda estable deja de valer lo que promete.\n\nOJO CON\nUn dólar digital depende de su emisor y de dónde guarda las reservas: en 2023 USDC lo demostró. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Arc #Circle #USDC #MonedasEstables #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "arc",
+      "arc blockchain",
+      "circle arc",
+      "qué es arc",
+      "usdc",
+      "circle",
+      "monedas estables",
+      "stablecoins",
+      "blackrock blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 26",
+        "titulo": [
+          "Arc",
+          "**la red de los**",
+          "**creadores de USDC**"
+        ],
+        "sub": "El emisor de un dólar digital con red propia",
+        "ticker": "USDC",
+        "vo": "Si alguna vez tuviste dólares digitales, es probable que hayan sido USDT o USDC. El segundo lo emite Circle, una empresa estadounidense que salió a la bolsa en 2025. Durante años, USDC vivió en redes ajenas: Ethereum, Solana, Base y muchas más. En septiembre de 2026, Circle abrió su propia red: Arc. Ahí, las comisiones se pagan en USDC, y entre los primeros validadores hay gigantes financieros, como una de las gestoras de inversión más grandes del mundo y una de las principales redes de tarjetas. En este video vamos a ver cómo funciona un dólar digital por dentro, qué pasó el día que USDC dejó de valer un dólar, por qué Circle quiso su propia red y qué cambia que validen bancos y gestoras. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Cómo gana plata un emisor?",
+              "cue": "cómo gana plata"
+            },
+            {
+              "text": "¿Puede un dólar digital dejar de valer un dólar?",
+              "cue": "dejar de valer"
+            },
+            {
+              "text": "¿Qué cambia que validen gigantes?",
+              "cue": "gigantes"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: cómo gana plata un emisor de dólares digitales, si cada moneda vale siempre un dólar. Segunda: puede un dólar digital dejar de valer un dólar, aunque sea por unos días. Tercera: qué cambia que los validadores de una red sean gigantes financieros y no personas comunes. Las respuestas ayudan a entender no solo Arc, sino cualquier dólar digital que uses."
+        }
+      ]
+    },
+    {
+      "titulo": "Circle y USDC",
+      "sub": "Cómo funciona un dólar digital",
+      "icono": "billete",
+      "vo": "Capítulo dos. Antes de la red, hay que entender la moneda.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia de Circle",
+          "eventos": [
+            {
+              "fecha": "2013",
+              "titulo": "Circle",
+              "detalle": "Nace como empresa de pagos",
+              "cue": "En 2013"
+            },
+            {
+              "fecha": "2018",
+              "titulo": "USDC",
+              "detalle": "El dólar digital",
+              "cue": "En 2018"
+            },
+            {
+              "fecha": "mar 2023",
+              "titulo": "La crisis",
+              "detalle": "USDC pierde el dólar unos días",
+              "cue": "En marzo de 2023"
+            },
+            {
+              "fecha": "jun 2025",
+              "titulo": "A la bolsa",
+              "detalle": "Cotiza en Nueva York",
+              "cue": "En junio de 2025"
+            },
+            {
+              "fecha": "sep 2026",
+              "titulo": "Arc",
+              "detalle": "La red propia",
+              "cue": "En septiembre de 2026"
+            }
+          ],
+          "vo": "Circle nació en 2013 como una empresa de pagos. En 2018 lanzó USDC, al principio junto con una casa de cambio grande de Estados Unidos. Creció hasta ser uno de los dos dólares digitales más usados del mundo. En marzo de 2023 vivió su peor crisis, que vamos a ver en el próximo capítulo. En junio de 2025 salió a la bolsa de Nueva York. Y en septiembre de 2026 abrió Arc, su propia red."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cómo gana un emisor",
+          "nodos": [
+            {
+              "icono": "billete",
+              "label": "Entregás un dólar",
+              "cue": "entregás un dólar"
+            },
+            {
+              "icono": "moneda",
+              "label": "Recibís un USDC",
+              "cue": "recibís un USDC"
+            },
+            {
+              "icono": "edificio",
+              "label": "El dólar se invierte",
+              "detalle": "En bonos del Tesoro",
+              "cue": "bonos del Tesoro"
+            }
+          ],
+          "token": {
+            "ticker": "USDC",
+            "until": "end"
+          },
+          "vo": "Así funciona un dólar digital. Entregás un dólar a Circle, o a una empresa que trabaja con ella, y recibís un USDC. Cuando lo querés devolver, entregás el USDC y recibís tu dólar. Mientras tanto, Circle no deja ese dólar quieto: lo invierte en bonos del Tesoro de Estados Unidos y en depósitos, y se queda con los intereses. Vos no cobrás nada por tener USDC. Ese es el negocio: con muchos miles de millones en reservas, los intereses son enormes."
+        }
+      ]
+    },
+    {
+      "titulo": "El día que USDC tembló",
+      "sub": "Marzo de 2023",
+      "icono": "alerta",
+      "vo": "Capítulo tres. Un fin de semana que todo usuario de dólares digitales debería conocer.",
+      "escenas": [
+        {
+          "kind": "alerta",
+          "titulo": "Reservas en un banco que quebró",
+          "items": [
+            {
+              "text": "Un banco de California quiebra",
+              "cue": "California"
+            },
+            {
+              "text": "Circle tenía reservas ahí",
+              "cue": "reservas"
+            },
+            {
+              "text": "USDC cae por debajo del dólar",
+              "cue": "por debajo del dólar"
+            }
+          ],
+          "consejo": {
+            "text": "Un dólar digital es tan seguro como sus reservas.",
+            "cue": "tan seguro como sus reservas"
+          },
+          "vo": "En marzo de 2023 quebró un banco de California muy usado por empresas de tecnología. Circle tenía ahí una parte de sus reservas: unos 3.300 millones de dólares. Durante un fin de semana, nadie sabía si esa plata se iba a recuperar, y USDC cayó por debajo del dólar: llegó a cotizar cerca de 87 centavos. El lunes, el gobierno garantizó los depósitos de ese banco, y USDC volvió a valer un dólar. Un dólar digital es tan seguro como sus reservas."
+        },
+        {
+          "kind": "ideas",
+          "head": "Lo que enseñó",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Las reservas están en bancos",
+              "detalle": "Y los bancos pueden caer",
+              "cue": "están en bancos"
+            },
+            {
+              "text": "El pánico va más rápido",
+              "detalle": "Las ventas fueron en horas",
+              "cue": "más rápido"
+            },
+            {
+              "text": "El rescate no estaba garantizado",
+              "detalle": "Fue una decisión del gobierno",
+              "cue": "rescate"
+            }
+          ],
+          "vo": "Ese fin de semana enseñó tres cosas. Las reservas de un dólar digital están en bancos, y los bancos pueden caer. El pánico va más rápido que cualquier comunicado: las ventas se hicieron en horas, en todas las redes al mismo tiempo. Y el rescate no estaba garantizado: fue una decisión del gobierno, que podría no repetirse. Después de eso, Circle cambió dónde guardaba sus reservas, pero el riesgo de fondo existe para cualquier emisor."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Desanclaje",
+              "definicion": "Cuando una moneda estable deja de valer lo que promete",
+              "cue": "Desanclaje"
+            },
+            {
+              "termino": "Rescate",
+              "definicion": "Pedirle al emisor tus dólares a cambio de tus monedas",
+              "cue": "Rescate"
+            }
+          ],
+          "vo": "Dos palabras. Desanclaje: cuando una moneda estable deja de valer lo que promete, aunque sea por un rato; en inglés se dice depeg. Rescate, en este contexto: pedirle al emisor que te devuelva dólares a cambio de tus monedas. Si muchas personas piden su rescate al mismo tiempo, el emisor tiene que vender reservas rápido. Por eso importa que esas reservas sean fáciles de vender."
+        }
+      ]
+    },
+    {
+      "titulo": "Por qué Arc",
+      "sub": "Dejar de depender de redes ajenas",
+      "icono": "red",
+      "vo": "Capítulo cuatro. USDC funcionaba en muchas redes. ¿Para qué una propia?",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "En redes ajenas o en la propia",
+          "cols": [
+            {
+              "titulo": "En redes ajenas",
+              "icono": "mundo",
+              "items": [
+                {
+                  "text": "Comisiones en otra ficha",
+                  "cue": "ficha"
+                },
+                {
+                  "text": "Otros deciden las reglas",
+                  "cue": "otros deciden"
+                }
+              ]
+            },
+            {
+              "titulo": "En Arc",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Comisiones en USDC",
+                  "cue": "comisiones"
+                },
+                {
+                  "text": "Reglas pensadas para dólares",
+                  "cue": "para dólares"
+                }
+              ]
+            }
+          ],
+          "vo": "En redes ajenas, para mover USDC necesitás otra ficha para pagar la comisión: ether, SOL o la que sea. Y otros deciden las reglas: si la red se congestiona, si se frena, si cambia algo. En Arc, las comisiones se pagan en USDC, y las reglas están pensadas para dólares digitales: comisiones estables, de alrededor de un centavo, y operaciones que quedan finales en menos de un segundo. Es la misma lógica que vimos en Tempo, desde otro lado: el que emite el dólar, en vez del que procesa los pagos."
+        },
+        {
+          "kind": "ideas",
+          "head": "Lo que gana Circle",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Controlar la experiencia",
+              "detalle": "De punta a punta",
+              "cue": "controlar la experiencia"
+            },
+            {
+              "text": "Atraer a bancos y gestoras",
+              "detalle": "Con validadores que conocen",
+              "cue": "atraer a bancos"
+            },
+            {
+              "text": "Más uso de USDC",
+              "detalle": "Más reservas, más intereses",
+              "cue": "más uso de USDC"
+            }
+          ],
+          "vo": "¿Qué gana Circle? Controlar la experiencia de punta a punta, sin depender de lo que decidan otras redes. Atraer a bancos y gestoras, que prefieren operar en una red donde los bloques los confirman instituciones que conocen. Y, sobre todo, más uso de USDC: cuantos más dólares digitales circulan, más reservas tiene Circle, y más intereses cobra. La red es, en buena parte, una forma de hacer crecer la moneda."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona",
+      "sub": "Una capa 1 para dólares",
+      "icono": "rayo",
+      "vo": "Capítulo cinco. Arc es una red propia, compatible con las herramientas de Ethereum.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "La vida de un pago",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Firmás en USDC",
+              "detalle": "Y pagás la comisión en USDC",
+              "cue": "firmás"
+            },
+            {
+              "icono": "edificio",
+              "label": "Validadores conocidos",
+              "detalle": "Ordenan y confirman",
+              "cue": "validadores"
+            },
+            {
+              "icono": "check",
+              "label": "Final en menos de un segundo",
+              "cue": "final"
+            }
+          ],
+          "vo": "Firmás un pago en USDC, y la comisión también la pagás en USDC: no necesitás ninguna otra moneda. Lo reciben los validadores, instituciones conocidas que ordenan y confirman los bloques. Y el pago queda final en menos de un segundo. Como Tempo, Arc es compatible con las herramientas de Ethereum, así que los programadores usan lo que ya saben, y los contratos de otras redes se pueden adaptar con poco trabajo."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres funciones",
+          "terminos": [
+            {
+              "termino": "Privacidad opcional",
+              "definicion": "Ocultar montos cuando hace falta, con acceso para auditores",
+              "cue": "Privacidad opcional"
+            },
+            {
+              "termino": "Cambio de divisas",
+              "definicion": "Dólares por euros u otras monedas digitales",
+              "cue": "Cambio de divisas"
+            },
+            {
+              "termino": "Comisión estable",
+              "definicion": "Un costo previsible, en dólares",
+              "cue": "Comisión estable"
+            }
+          ],
+          "vo": "Arc suma tres funciones pensadas para empresas. Privacidad opcional: ocultar los montos de ciertas operaciones, por ejemplo un pago de sueldos, manteniendo acceso para auditores y reguladores. Cambio de divisas: un sistema para cambiar dólares digitales por euros u otras monedas digitales, entre empresas. Y comisión estable: un costo previsible, en dólares, que una empresa puede presupuestar. Ninguna es revolucionaria por sí sola, pero juntas apuntan a un público muy claro."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Arc y Tempo",
+          "cols": [
+            {
+              "titulo": "Tempo",
+              "icono": "billetera",
+              "items": [
+                {
+                  "text": "De un procesador de pagos",
+                  "cue": "procesador de pagos"
+                },
+                {
+                  "text": "Varias monedas estables",
+                  "cue": "varias monedas"
+                }
+              ]
+            },
+            {
+              "titulo": "Arc",
+              "icono": "billete",
+              "items": [
+                {
+                  "text": "De un emisor de dólares",
+                  "cue": "emisor de dólares"
+                },
+                {
+                  "text": "USDC en el centro",
+                  "cue": "USDC en el centro"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparémosla con Tempo. Las dos son capas 1 para pagos, compatibles con Ethereum, con comisiones en dólares y validadores conocidos. Tempo nace de un procesador de pagos, que acepta varias monedas estables. Arc nace de un emisor de dólares, y pone a USDC en el centro: es la moneda de las comisiones y la más usada. Si Tempo es la red del cobrador, Arc es la red del que imprime el billete."
+        },
+        {
+          "kind": "ideas",
+          "head": "Cómo empezar a usarla",
+          "icono": "billetera",
+          "items": [
+            {
+              "text": "Una billetera compatible con Ethereum",
+              "detalle": "Agregando la red Arc",
+              "cue": "billetera compatible"
+            },
+            {
+              "text": "USDC en Arc",
+              "detalle": "Por un puente o una casa de cambio",
+              "cue": "USDC en Arc"
+            },
+            {
+              "text": "Probar con poco",
+              "detalle": "Antes de mover montos grandes",
+              "cue": "poco"
+            }
+          ],
+          "vo": "¿Cómo se empieza? Con una billetera compatible con Ethereum, agregando la red Arc en la lista de redes. Después necesitás USDC en Arc: podés traerlo con el puente oficial de Circle, que quema el USDC en una red y lo crea en la otra, o comprarlo en una casa de cambio que permita retirar a Arc. Y, como siempre, probá con poco antes de mover montos grandes. Un detalle práctico: como la comisión se paga en USDC, no necesitás comprar ninguna otra moneda."
+        }
+      ]
+    },
+    {
+      "titulo": "Validadores gigantes",
+      "sub": "Prueba de autoridad",
+      "icono": "edificio",
+      "vo": "Capítulo seis. ¿Quién confirma los bloques en Arc?",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Participación o autoridad",
+          "cols": [
+            {
+              "titulo": "Prueba de participación",
+              "icono": "moneda",
+              "items": [
+                {
+                  "text": "Valida quien bloquea monedas",
+                  "cue": "bloquea monedas"
+                },
+                {
+                  "text": "Abierta a cualquiera",
+                  "cue": "abierta a cualquiera"
+                }
+              ]
+            },
+            {
+              "titulo": "Prueba de autoridad",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Valida quien fue aprobado",
+                  "cue": "fue aprobado"
+                },
+                {
+                  "text": "Pocos y conocidos",
+                  "cue": "pocos y conocidos"
+                }
+              ]
+            }
+          ],
+          "vo": "En la prueba de participación, que usa Ethereum, valida quien bloquea monedas, y está abierta a cualquiera. En la prueba de autoridad, que usa Arc, valida quien fue aprobado: participantes pocos y conocidos, con nombre y apellido. Al lanzar, según los anuncios, Arc tenía once validadores institucionales más Circle, entre ellos una de las gestoras de inversión más grandes del mundo, una gran red de tarjetas y la entidad que liquida buena parte de las operaciones de la bolsa estadounidense."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que implica",
+          "items": [
+            {
+              "text": "Pocos pueden frenar la red",
+              "cue": "frenar la red"
+            },
+            {
+              "text": "Pueden bloquear direcciones",
+              "cue": "bloquear direcciones"
+            },
+            {
+              "text": "USDC ya se podía congelar",
+              "cue": "congelar"
+            }
+          ],
+          "consejo": {
+            "text": "Arc no busca ser neutral: busca ser confiable para bancos.",
+            "cue": "confiable para bancos"
+          },
+          "vo": "Lo que implica: pocas instituciones podrían frenar la red si se pusieran de acuerdo, o si un regulador se lo ordenara. Pueden bloquear direcciones. Y, además, USDC ya se podía congelar en cualquier red: Circle tiene esa función desde siempre y la usó por orden de la justicia. Arc no busca ser neutral: busca ser confiable para bancos. Es una decisión honesta, pero conviene tenerla clara."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Gestora de inversión",
+              "definicion": "Empresa que administra fondos de muchos inversores",
+              "cue": "Gestora de inversión"
+            },
+            {
+              "termino": "Liquidación",
+              "definicion": "El momento en que una operación se completa de verdad",
+              "cue": "Liquidación"
+            },
+            {
+              "termino": "Congelar",
+              "definicion": "Impedir que una dirección mueva sus monedas",
+              "cue": "Congelar"
+            }
+          ],
+          "vo": "Tres palabras de este capítulo. Gestora de inversión: una empresa que administra fondos de muchos inversores, como los fondos que compran acciones o bonos. Liquidación: el momento en que una operación se completa de verdad y la plata cambia de manos; en la bolsa tradicional puede tardar un día o más. Congelar: impedir que una dirección mueva sus monedas. Para una moneda como USDC, congelar es una función prevista desde el principio, no un accidente."
+        }
+      ]
+    },
+    {
+      "titulo": "El token ARC",
+      "sub": "Creado, pero no lanzado",
+      "icono": "moneda",
+      "vo": "Capítulo siete. Arc tiene un token, pero de una forma rara.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "El token ARC",
+          "datos": [
+            {
+              "valor": "10.000 M",
+              "etiqueta": "ARC creados en el bloque inicial",
+              "cue": "10.000 millones"
+            },
+            {
+              "valor": "0",
+              "etiqueta": "ARC lanzados al público",
+              "cue": "ninguno"
+            },
+            {
+              "valor": "0",
+              "etiqueta": "función en las comisiones",
+              "cue": "comisiones"
+            }
+          ],
+          "vo": "En el primer bloque de la red, Circle creó 10.000 millones de ARC. Pero aclaró que eso no es un compromiso de lanzarlos al público, y que ninguno se lanzó. Además, ARC no tiene ninguna función en las comisiones: se pagan en USDC. Algunos análisis dicen que podría usarse más adelante para que la validación se abra con participación, quizás desde 2027, pero no hay nada confirmado."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Cuidado con los ARC falsos",
+          "items": [
+            {
+              "text": "No hay ARC oficial a la venta",
+              "cue": "no hay ARC oficial"
+            },
+            {
+              "text": "Desconfiá de preventas",
+              "cue": "preventas"
+            },
+            {
+              "text": "Mirá solo fuentes oficiales",
+              "cue": "fuentes oficiales"
+            }
+          ],
+          "consejo": {
+            "text": "Si te ofrecen ARC antes del anuncio oficial, es una estafa.",
+            "cue": "es una estafa"
+          },
+          "vo": "Esto tiene una consecuencia práctica. No hay ARC oficial a la venta. Cuando un token famoso todavía no salió, aparecen copias con el mismo nombre, preventas falsas y falsos repartos. Desconfiá de cualquier preventa y mirá solo fuentes oficiales. Si te ofrecen ARC antes del anuncio oficial, es una estafa."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué se hace en Arc",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Pagos y cobros entre empresas",
+              "detalle": "En dólares y euros digitales",
+              "cue": "pagos y cobros"
+            },
+            {
+              "text": "Activos tokenizados",
+              "detalle": "Fondos y bonos",
+              "cue": "activos tokenizados"
+            },
+            {
+              "text": "Préstamos en dólares",
+              "detalle": "Aplicaciones conocidas",
+              "cue": "préstamos"
+            }
+          ],
+          "vo": "¿Qué se hace en Arc? Pagos y cobros entre empresas, en dólares y euros digitales, con cambio de divisas incluido. Activos tokenizados, como fondos y bonos, que tienen sentido en una red donde confirman los bloques las mismas instituciones que los emiten. Y préstamos en dólares, con aplicaciones que ya existían en otras redes. Es una red más de oficina que de calle: pocas aplicaciones llamativas y mucho movimiento entre instituciones."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. En Arc, todo gira alrededor de USDC.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Comisiones y pagos",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "EURC",
+              "color": "#3D7BE0",
+              "nombre": "EURC",
+              "rol": "Euro digital de Circle",
+              "cue": "EURC"
+            },
+            {
+              "ticker": "ARC",
+              "color": "#3C5BFF",
+              "nombre": "ARC",
+              "rol": "Creado, no lanzado",
+              "cue": "ARC"
+            }
+          ],
+          "vo": "USDC paga las comisiones y es la moneda de casi todos los pagos. EURC es el euro digital de Circle, que se usa en el cambio de divisas. Y ARC, por ahora, existe solo en los registros de Circle, sin función ni venta pública. En Arc también pueden circular otras monedas estables y activos tokenizados, pero la red está diseñada para que USDC sea la protagonista."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Comisiones en USDC",
+                  "cue": "comisiones en USDC"
+                },
+                {
+                  "text": "Final en menos de un segundo",
+                  "cue": "menos de un segundo"
+                },
+                {
+                  "text": "Instituciones conocidas",
+                  "cue": "instituciones conocidas"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Pocos validadores aprobados",
+                  "cue": "pocos validadores"
+                },
+                {
+                  "text": "Todo depende de Circle",
+                  "cue": "depende de Circle"
+                },
+                {
+                  "text": "Muy nueva",
+                  "cue": "muy nueva"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: comisiones en USDC, previsibles; pagos finales en menos de un segundo; e instituciones conocidas que confirman los bloques, algo que atrae a bancos y gestoras. En contra: pocos validadores aprobados, que pueden bloquear; todo depende de Circle, que emite la moneda y dirige la red; y es muy nueva, con meses de historia. Es una red diseñada para el sistema financiero, no para escapar de él."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Empresas que ya usan USDC",
+                  "cue": "ya usan USDC"
+                },
+                {
+                  "text": "Pagos y cambio de divisas",
+                  "cue": "cambio de divisas"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si buscás neutralidad",
+                  "cue": "neutralidad"
+                },
+                {
+                  "text": "Si te ofrecen el token",
+                  "cue": "token"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para empresas que ya usan USDC y quieren pagos rápidos, y para pagos con cambio de divisas. Pensalo dos veces si buscás neutralidad, porque los bloques los confirman pocos y conocidos, o si alguien te ofrece el token: no hay ARC a la venta, y cualquier oferta así es sospechosa."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Circle gana con los intereses de las reservas",
+              "cue": "intereses"
+            },
+            {
+              "text": "En 2023, USDC perdió el dólar unos días",
+              "cue": "perdió el dólar"
+            },
+            {
+              "text": "Arc cobra comisiones en USDC",
+              "cue": "comisiones en USDC"
+            },
+            {
+              "text": "Validan gigantes financieros",
+              "cue": "gigantes financieros"
+            },
+            {
+              "text": "ARC existe, pero no se lanzó",
+              "cue": "no se lanzó"
+            }
+          ],
+          "proximoCue": "Plasma",
+          "vo": "Recapitulando: Circle gana con los intereses de las reservas que respaldan USDC. En 2023, USDC perdió el dólar unos días, cuando quebró un banco donde guardaba reservas. Arc cobra comisiones en USDC y confirma en menos de un segundo. Los bloques los confirman gigantes financieros, con prueba de autoridad. Y el token ARC existe, pero no se lanzó: cuidado con las ofertas. En el próximo video vamos a ver Plasma, otra red hecha para dólares digitales, pero con el dólar de Tether en el centro. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

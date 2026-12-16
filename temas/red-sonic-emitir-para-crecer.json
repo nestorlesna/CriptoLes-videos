@@ -1,0 +1,153 @@
+{
+  "slug": "red-sonic-emitir-para-crecer",
+  "titulo": "Emitir monedas para crecer",
+  "nivel": "Redes",
+  "descripcion": "En 2025, Sonic votó emitir unos 150 millones de dólares en tokens nuevos para expandirse en Estados Unidos. Quién paga eso.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sonic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Sonic: emitir monedas para financiar una expansión | Cripto desde cero",
+    "descripcion": "EMITIR PARA CRECER\n\nUna red decidió crear monedas nuevas para financiar su llegada a Estados Unidos.\n\nEN ESTE VIDEO\n1. Qué se votó\n2. Para qué\n3. Quién paga\n\nLA IDEA CLAVE\nCuando se emiten monedas, los que ya las tienen pagan una parte.\n\nGLOSARIO\n- Emisión: crear monedas nuevas.\n- Fondo cotizado: fondo que se compra en la bolsa como una acción.\n\nOJO CON\nUn fondo cotizado anunciado no es un fondo aprobado.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sonic #Tokenomics #ETF #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "sonic",
+      "s token",
+      "sonic etf",
+      "emisión tokens",
+      "dilución",
+      "sonic usa",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Emitir para",
+        "crecer"
+      ],
+      "sub": "Sonic, 2025",
+      "icono": "moneda",
+      "orbita": [
+        "edificio",
+        "mundo",
+        "grafico",
+        "balanza"
+      ],
+      "vo": "En 2025, una red votó crear monedas nuevas para financiar su llegada a Estados Unidos. ¿Quién paga?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "AGOSTO 2025",
+      "head": [
+        "El",
+        "plan"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "150 millones en tokens",
+          "cue": "150"
+        },
+        {
+          "text": "Empresa y oficina",
+          "cue": "oficina"
+        }
+      ],
+      "vo": "El plan: emitir unos 150 millones de dólares en tokens nuevos para una empresa y una oficina en Estados Unidos."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Fondo",
+        "cotizado"
+      ],
+      "terminos": [
+        {
+          "termino": "Fondo cotizado",
+          "definicion": "Un fondo que **se compra en la bolsa**.",
+          "icono": "grafico"
+        }
+      ],
+      "vo": "Uno de los objetivos: un fondo cotizado que siga a S, para comprarlo en la bolsa como una acción."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Quién",
+        "paga?"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "Los que ya tienen",
+          "cue": "tienen"
+        }
+      ],
+      "vo": "¿Quién paga? Los que ya tienen S: con más monedas en total, cada una representa una parte menor."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Anunciado no es aprobado",
+      "items": [
+        {
+          "text": "Depende de reguladores",
+          "cue": "reguladores"
+        },
+        {
+          "text": "Puede no salir",
+          "cue": "salir"
+        }
+      ],
+      "consejo": {
+        "text": "Mirá los hechos."
+      },
+      "vo": "Ojo: un fondo anunciado no es un fondo aprobado. Depende de reguladores y puede no salir."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Otra",
+        "estrategia"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "De la velocidad a los negocios",
+          "cue": "negocios"
+        }
+      ],
+      "vo": "Fue otro cambio de estrategia: de competir por velocidad a buscar negocios en Estados Unidos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Monedas nuevas",
+          "cue": "nuevas"
+        },
+        {
+          "text": "Para crecer",
+          "cue": "crecer"
+        },
+        {
+          "text": "Pagan los que tienen",
+          "cue": "tienen"
+        }
+      ],
+      "vo": "Monedas nuevas, para crecer, pagadas en parte por los que ya tienen. El video completo de Sonic está en el canal.",
+      "proximo": "Sonic: Fantom con otro nombre (video completo)"
+    }
+  ]
+}

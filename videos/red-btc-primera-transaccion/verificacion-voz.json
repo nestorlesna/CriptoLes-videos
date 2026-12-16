@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "ec2e88af979fc94e160d7750197822d71291d28d",
+  "esperado": "Alguien tuvo que recibir el primer envío de Bitcoin. Pasó en enero de 2009, casi sin testigos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "alguien tuvo que recibir el primer envío de Bitcoin. Pasó en enero de 2009, casi sin testigos."
+ },
+ "02": {
+  "sha": "152f1f8ca618c3f2ff12d0bca1523e85ca9524b7",
+  "esperado": "El 9 de enero se publicó el programa. Cualquiera podía instalarlo, pero casi nadie le prestó atención.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El 9 de enero se publicó el programa, cualquiera podía instalarlo, pero casi nadie le prestó atención."
+ },
+ "03": {
+  "sha": "008f7aed896d26632e3b309bdd24b6937a72127b",
+  "esperado": "Uno sí: Hal Finney, un criptógrafo con experiencia. Lo instaló, escribió a Satoshi y reportó errores.",
+  "score": 0.903,
+  "faltan": [],
+  "oido": "Uno sí, Alfini, un criptógrafo con experiencia. Lo instaló, escribió a Satoshi y reportó errores."
+ },
+ "04": {
+  "sha": "69e6630db658ee4bbc64d3de79c921cc0ac9a8d5",
+  "esperado": "El 12 de enero, Satoshi le mandó diez bitcoins a Finney. Fue la primera transacción de la historia.",
+  "score": 0.944,
+  "faltan": [],
+  "oido": "El 12 de enero, Satoshi le mandó 10 bitcoins a Fini. Fue la primera transacción de la historia."
+ },
+ "05": {
+  "sha": "cb18d990ee3d279fe27ddc9ac04d46698f176a95",
+  "esperado": "Durante meses, todo funcionaba con unas pocas computadoras de aficionados que probaban la idea.",
+  "score": 0.929,
+  "faltan": [],
+  "oido": "Durante meses todo funcionaba con unas pocas computadoras y aficionados que probaban la idea."
+ },
+ "06": {
+  "sha": "96172d038cfe7bd004bd0413401fb5b0e96745c3",
+  "esperado": "Cuidado: muchas estafas prometen ser el próximo Bitcoin y te meten apuro para que no pienses.",
+  "score": 0.909,
+  "faltan": [],
+  "oido": "Cuidado, muchas estafas prometen ser el próximo bitcoin y te meten a puro para que no pienses."
+ },
+ "07": {
+  "sha": "7f4f441ac87926a72179288dc44cc86031b0d02b",
+  "esperado": "Así empezó, entre muy pocos. La historia completa está en el video largo de Bitcoin, en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así empezó, entre muy pocos. La historia completa está en el video largo de Bitcoin, en el canal."
+ }
+}

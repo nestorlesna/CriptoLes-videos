@@ -1,0 +1,36 @@
+TÍTULO
+Pruebas de validez explicadas con un sudoku | Cripto desde cero
+
+DESCRIPCIÓN
+DEMOSTRAR EN VEZ DE CONFIAR
+
+zkSync no supone que las cuentas están bien: lo demuestra, y Ethereum lo comprueba en segundos.
+
+EN ESTE VIDEO
+1. Resolver contra comprobar
+2. Qué hace el probador
+3. Qué gana el usuario
+
+LA IDEA CLAVE
+Resolver un sudoku lleva una hora; comprobarlo, segundos.
+
+GLOSARIO
+- Prueba de validez: demostración de que un lote es correcto.
+- Probador: computadora que genera la prueba.
+
+OJO CON
+La prueba protege las cuentas, pero el código de la red todavía se puede cambiar rápido.
+
+SERIE LAS GRANDES REDES · Video completo: zkSync: pruebas matemáticas en vez de confianza (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#zkSync #ConocimientoCero #Ethereum #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+zksync, prueba de validez, rollup zk, conocimiento cero, capa 2, ethereum, criptomonedas en español, cripto desde cero, las grandes redes

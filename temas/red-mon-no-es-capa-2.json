@@ -1,0 +1,147 @@
+{
+  "slug": "red-mon-no-es-capa-2",
+  "titulo": "Compatible con Ethereum, pero no es Ethereum",
+  "nivel": "Redes",
+  "descripcion": "Monad usa las mismas aplicaciones y direcciones que Ethereum, pero tiene su propia seguridad. Por qué no es una capa 2.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Monad.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Monad no es una capa 2: qué cambia | Cripto desde cero",
+    "descripcion": "NO ES CAPA 2\n\nMismas aplicaciones, mismas direcciones. Pero otra red, con otra seguridad.\n\nEN ESTE VIDEO\n1. Qué es una capa 2\n2. Qué es Monad\n3. Qué cambia para vos\n\nLA IDEA CLAVE\nTu dirección es la misma; la red, no.\n\nGLOSARIO\n- Capa 2: red que se apoya en Ethereum.\n- Puente: sistema para pasar fondos entre redes.\n\nOJO CON\nAntes de enviar, confirmá que quien recibe esté en la misma red.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monad #CapasDos #Ethereum #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "monad",
+      "capa 1",
+      "capa 2",
+      "evm compatible",
+      "puentes",
+      "ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "No es",
+        "Ethereum"
+      ],
+      "sub": "Monad",
+      "icono": "red",
+      "orbita": [
+        "cadena",
+        "billetera",
+        "alerta",
+        "pregunta"
+      ],
+      "vo": "Monad usa las mismas aplicaciones y direcciones que Ethereum. Y sin embargo, no es Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una",
+        "capa 2"
+      ],
+      "icono": "cadena",
+      "etiquetas": [
+        {
+          "text": "Se apoya en Ethereum",
+          "cue": "apoya"
+        }
+      ],
+      "vo": "Una capa 2, como Arbitrum o Base, se apoya en Ethereum: si algo sale mal, podés salir a Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Monad"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Seguridad propia",
+          "cue": "propia"
+        }
+      ],
+      "vo": "Monad es una capa 1 compatible: tiene su propia seguridad, con sus propios validadores."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Entrar y",
+        "salir"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "Por puentes",
+          "cue": "puentes"
+        }
+      ],
+      "vo": "Para entrar y salir usás puentes, como con cualquier otra red. Y los puentes suman riesgo."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Misma dirección, otra red",
+      "items": [
+        {
+          "text": "Fácil confundirse",
+          "cue": "confundirse"
+        },
+        {
+          "text": "Confirmá la red",
+          "cue": "Confirmá"
+        }
+      ],
+      "consejo": {
+        "text": "Probá con poco."
+      },
+      "vo": "Como tu dirección es la misma, es fácil confundirse. Confirmá la red y que quien recibe esté ahí."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Para el",
+        "programador"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Sin reescribir",
+          "cue": "reescribir"
+        }
+      ],
+      "vo": "La gran ventaja es para el programador: el mismo código de Ethereum funciona sin reescribir nada."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Mismas apps",
+          "cue": "Mismas"
+        },
+        {
+          "text": "Otra seguridad",
+          "cue": "seguridad"
+        },
+        {
+          "text": "Confirmá la red",
+          "cue": "red"
+        }
+      ],
+      "vo": "Mismas aplicaciones, otra seguridad y siempre confirmar la red. El video completo de Monad está en el canal.",
+      "proximo": "Monad: Ethereum en paralelo (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "slug": "red-trx-misma-moneda-otra-red",
+  "titulo": "La misma moneda, otra red",
+  "nivel": "Redes",
+  "descripcion": "El mismo dólar digital existe en varias redes y mandarlo por la equivocada puede hacer que lo pierdas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Tron.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La misma moneda, otra red: el error que te puede costar todo | Cripto desde cero",
+    "descripcion": "LA MISMA MONEDA, OTRA RED\n\nUSDT existe en Tron, en Ethereum y en muchas otras redes. La dirección se parece, pero el formato y el estándar son distintos. Mandarlo por la red equivocada puede hacerte perder todo.\n\nEN ESTE VIDEO\n1. Por qué la misma moneda vive en varias redes\n2. Cómo distinguir TRC-20 de ERC-20\n3. Los tres chequeos antes de enviar\n\nLA IDEA CLAVE\nLa dirección no avisa. Antes de enviar, revisá red, estándar y dirección.\n\nGLOSARIO\n- TRC-20: estándar de tokens de Tron.\n- ERC-20: estándar de tokens de Ethereum.\n\nOJO CON\nLo perdido no vuelve. Ningún canje necesita tu frase semilla.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tron #USDT #TRC20 #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "misma moneda otra red",
+      "usdt trc20",
+      "trc20 vs erc20",
+      "error al enviar usdt",
+      "seguridad cripto",
+      "red equivocada",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Misma",
+        "moneda"
+      ],
+      "sub": "Otra red puede ser un error",
+      "icono": "alerta",
+      "orbita": [
+        "moneda",
+        "red",
+        "alerta",
+        "billetera"
+      ],
+      "vo": "El mismo dólar digital existe en Tron, en Ethereum y en otras redes. Mandarlo por la equivocada puede hacerte perder todo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una moneda,",
+        "varias redes"
+      ],
+      "sub": "Cada una con su formato",
+      "icono": "red",
+      "orbita": [
+        "red",
+        "moneda",
+        "mundo",
+        "billetera"
+      ],
+      "vo": "USDT no vive en un solo lugar: hay una versión en cada red, con su propio formato y su propio estándar."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El viaje",
+        "correcto"
+      ],
+      "nodos": [
+        {
+          "icono": "red",
+          "label": "Elegís la red",
+          "cue": "Elegís la red"
+        },
+        {
+          "icono": "lupa",
+          "label": "Revisás el estándar",
+          "cue": "Revisás el estándar"
+        },
+        {
+          "icono": "billetera",
+          "label": "Copiás la dirección",
+          "cue": "Copiás la dirección"
+        },
+        {
+          "icono": "mensaje",
+          "label": "Enviás",
+          "cue": "Enviás"
+        }
+      ],
+      "vo": "Elegís la red. Revisás el estándar. Copiás la dirección. Enviás."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "TRC-20",
+        "o ERC-20"
+      ],
+      "a": {
+        "titulo": "Tron",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Dirección TRC-20",
+            "cue": "TRC-20"
+          },
+          {
+            "text": "Comisiones bajas",
+            "cue": "comisiones bajas"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Ethereum",
+        "icono": "cadena",
+        "items": [
+          {
+            "text": "Dirección ERC-20",
+            "cue": "ERC-20"
+          },
+          {
+            "text": "Otra red",
+            "cue": "otra red"
+          }
+        ]
+      },
+      "vo": "La red Tron usa direcciones TRC-20, con comisiones bajas. Ethereum usa ERC-20, otra red y otro formato."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "El",
+        "error"
+      ],
+      "titulo": "La dirección no avisa",
+      "items": [
+        {
+          "text": "Misma moneda, otra red",
+          "cue": "misma moneda"
+        },
+        {
+          "text": "La billetera no siempre frena",
+          "cue": "no siempre frena"
+        },
+        {
+          "text": "Lo perdido no vuelve",
+          "cue": "lo perdido no vuelve"
+        }
+      ],
+      "consejo": "Antes de enviar, revisá red, estándar y dirección.",
+      "vo": "El error clásico: misma moneda, otra red. La billetera no siempre frena y lo perdido no vuelve."
+    },
+    {
+      "kind": "claves",
+      "badge": "ANTES DE ENVIAR",
+      "head": [
+        "Tres",
+        "chequeos"
+      ],
+      "items": [
+        {
+          "text": "Red correcta",
+          "cue": "red correcta"
+        },
+        {
+          "text": "Estándar correcto",
+          "cue": "estándar correcto"
+        },
+        {
+          "text": "Dirección completa",
+          "cue": "dirección completa"
+        }
+      ],
+      "vo": "Antes de enviar, chequeá tres cosas: red correcta, estándar correcto y dirección completa."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "La misma moneda vive en varias redes",
+        "Revisá red y estándar",
+        "Lo perdido no vuelve"
+      ],
+      "proximo": "Tron: la ruta del dólar digital (video completo)",
+      "vo": "La misma moneda puede vivir en varias redes. Revisá siempre. Mirá el video completo en el canal."
+    }
+  ]
+}

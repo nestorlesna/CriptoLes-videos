@@ -1,0 +1,157 @@
+{
+  "slug": "red-doge-mensajes-famosos",
+  "titulo": "Cuando un famoso mueve una moneda",
+  "nivel": "Redes",
+  "descripcion": "En 2021, mensajes de Elon Musk y otros famosos movieron el precio de Dogecoin de un día para otro. Qué enseña una moneda que depende de la fama.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Dogecoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Dogecoin y los mensajes de famosos: qué enseñó 2021 | Cripto desde cero",
+    "descripcion": "CUANDO UN FAMOSO MUEVE UNA MONEDA\n\nEn 2021, Dogecoin subía y bajaba con mensajes de famosos en redes sociales. Lo que eso enseña.\n\nEN ESTE VIDEO\n1. Qué pasó en 2021\n2. Por qué un mensaje mueve tanto\n3. Qué preguntarte\n\nLA IDEA CLAVE\nLo que sube con un mensaje puede bajar con otro.\n\nGLOSARIO\n- Volatilidad: cuánto y qué tan rápido cambia un precio.\n- Conflicto de interés: cuando quien recomienda gana con tu decisión.\n\nOJO CON\nSi alguien con muchos seguidores te dice que algo va a subir, preguntate qué gana con eso.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Dogecoin #ElonMusk #DOGE #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "dogecoin",
+      "elon musk dogecoin",
+      "doge",
+      "volatilidad",
+      "famosos cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un",
+        "mensaje"
+      ],
+      "sub": "Dogecoin en 2021",
+      "icono": "mensaje",
+      "orbita": [
+        "persona",
+        "grafico",
+        "alerta",
+        "celular"
+      ],
+      "vo": "En 2021, un solo mensaje en una red social podía mover una moneda entera. Pasó con Dogecoin."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2021",
+      "head": [
+        "Mensajes",
+        "de famosos"
+      ],
+      "icono": "celular",
+      "etiquetas": [
+        {
+          "text": "Elon Musk",
+          "cue": "Elon Musk"
+        },
+        {
+          "text": "Olas de compras",
+          "cue": "olas"
+        }
+      ],
+      "vo": "Mensajes de Elon Musk y otros famosos provocaron olas de compras de dogecoin."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Y",
+        "después"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Caídas fuertes",
+          "cue": "caídas"
+        }
+      ],
+      "vo": "Y después llegaron caídas fuertes, a veces apenas días más tarde. Muchos compraron arriba."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Por qué",
+        "mueve tanto"
+      ],
+      "items": [
+        {
+          "text": "No tiene ingresos que medir",
+          "cue": "ingresos"
+        },
+        {
+          "text": "Mucha gente nueva",
+          "cue": "gente nueva"
+        },
+        {
+          "text": "Compras por impulso",
+          "cue": "impulso"
+        }
+      ],
+      "vo": "Mueve tanto porque no tiene ingresos que medir, entra mucha gente nueva y se compra por impulso."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "preguntarte"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "¿Qué gana quien escribe?",
+          "cue": "qué gana"
+        }
+      ],
+      "vo": "La pregunta clave: ¿qué gana quien escribe el mensaje? Puede tener monedas o intereses propios."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Sube y baja",
+      "items": [
+        {
+          "text": "Sube con un mensaje",
+          "cue": "sube"
+        },
+        {
+          "text": "Baja con otro",
+          "cue": "baja"
+        }
+      ],
+      "consejo": "No decidas por un mensaje.",
+      "vo": "Lo que sube con un mensaje puede bajar con otro. No decidas por un mensaje de nadie."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Fama en 2021",
+          "cue": "2021"
+        },
+        {
+          "text": "Subas y caídas",
+          "cue": "caídas"
+        },
+        {
+          "text": "¿Qué gana quien escribe?",
+          "cue": "quien escribe"
+        }
+      ],
+      "vo": "Fama en 2021, subas y caídas: preguntate qué gana quien escribe. El video completo de Dogecoin está en el canal.",
+      "proximo": "Dogecoin: la moneda que empezó como un chiste (video completo)"
+    }
+  ]
+}

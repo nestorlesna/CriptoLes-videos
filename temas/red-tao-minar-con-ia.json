@@ -1,0 +1,151 @@
+{
+  "slug": "red-tao-minar-con-ia",
+  "titulo": "Minar haciendo inteligencia artificial",
+  "nivel": "Redes",
+  "descripcion": "En Bitcoin, los mineros resuelven acertijos sin otro uso. En Bittensor, hacen trabajos de inteligencia artificial y otros los califican.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bittensor.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Bittensor: minar haciendo inteligencia artificial | Cripto desde cero",
+    "descripcion": "MINAR HACIENDO INTELIGENCIA ARTIFICIAL\n\nEn Bittensor, el trabajo de los mineros es inteligencia artificial: responder, generar o predecir. Otros lo califican.\n\nEN ESTE VIDEO\n1. La diferencia con Bitcoin\n2. Quién califica\n3. El gran problema\n\nLA IDEA CLAVE\nTrabajo útil, pero difícil de calificar.\n\nGLOSARIO\n- Minero: quien hace el trabajo de IA.\n- Validador: quien lo califica.\n\nOJO CON\nQue algo diga «inteligencia artificial» no dice nada de su calidad.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bittensor #TAO #IA #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bittensor",
+      "tao",
+      "minería ia",
+      "inteligencia artificial",
+      "subnets",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Minar",
+        "con IA"
+      ],
+      "sub": "El caso Bittensor",
+      "icono": "foco",
+      "orbita": [
+        "computadora",
+        "moneda",
+        "balanza",
+        "bitcoin"
+      ],
+      "vo": "¿Y si en vez de resolver acertijos inútiles, los mineros hicieran algo útil? Eso propone Bittensor."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Bitcoin"
+      ],
+      "icono": "bitcoin",
+      "etiquetas": [
+        {
+          "text": "Acertijos sin otro uso",
+          "cue": "acertijos"
+        }
+      ],
+      "vo": "En Bitcoin, los mineros resuelven acertijos que solo sirven para asegurar la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Bittensor"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Tareas de IA",
+          "cue": "inteligencia artificial"
+        }
+      ],
+      "vo": "En Bittensor hacen tareas de inteligencia artificial: responder preguntas, generar imágenes, predecir."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo se",
+        "premia"
+      ],
+      "nodos": [
+        {
+          "icono": "computadora",
+          "label": "Mineros trabajan",
+          "cue": "trabajan"
+        },
+        {
+          "icono": "balanza",
+          "label": "Validadores califican",
+          "cue": "califican"
+        },
+        {
+          "icono": "moneda",
+          "label": "Premio según nota",
+          "cue": "nota"
+        }
+      ],
+      "vo": "Los mineros trabajan, los validadores califican, y la red premia según la nota."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El gran",
+        "problema"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "¿Qué es mejor?",
+          "cue": "qué es mejor"
+        }
+      ],
+      "vo": "El gran problema: un acertijo se verifica fácil. Una respuesta de IA, no: ¿qué es mejor?"
+    },
+    {
+      "kind": "alerta",
+      "titulo": "La palabra IA",
+      "items": [
+        {
+          "text": "No dice nada de la calidad",
+          "cue": "calidad"
+        }
+      ],
+      "consejo": "Mirá qué produce.",
+      "vo": "Que algo diga inteligencia artificial no dice nada de su calidad. Mirá qué produce de verdad."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Trabajo de IA",
+          "cue": "IA"
+        },
+        {
+          "text": "Notas de validadores",
+          "cue": "notas"
+        },
+        {
+          "text": "Difícil de calificar",
+          "cue": "calificar"
+        }
+      ],
+      "vo": "Trabajo de IA, notas de validadores, y es difícil de calificar. El video completo de Bittensor está en el canal.",
+      "proximo": "Bittensor: un mercado de inteligencia artificial (video completo)"
+    }
+  ]
+}

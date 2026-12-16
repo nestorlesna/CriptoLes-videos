@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "7ef6b971975e35f8c11329d81bc6e14865f0c882",
+  "esperado": "TON lleva la cripto dentro de Telegram: billetera, mini apps y pagos sin salir del chat. Te explico cómo.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "Tom lleva la cripto dentro de Telegram, billetera, mini apps y pagos sin salir del chat. Te explico cómo."
+ },
+ "02": {
+  "sha": "291394fc84824fa5b3d04746141da6421900f407",
+  "esperado": "Una mini app es una aplicación que vive dentro de Telegram. No se instala: se abre como una conversación.",
+  "score": 0.919,
+  "faltan": [],
+  "oido": "Una MiniApp es una aplicación que vive dentro de Telegram. No se instala, se abre como una conversación."
+ },
+ "03": {
+  "sha": "b9f6fcc244f7c7fb5001db4279857e7a6bdbd75b",
+  "esperado": "Abrís la mini app. Se conecta a tu billetera con TON Connect. Vos firmás. Y el pago se liquida en la red.",
+  "score": 0.933,
+  "faltan": [],
+  "oido": "Abrís la Mini App Store. Se conecta a tu billetera con Tone Connect. Vos firmas. Y el pago se liquida en la red."
+ },
+ "04": {
+  "sha": "e3cc7b65f0b3b8de30bceeb9b2d0459600d3e527",
+  "esperado": "Es como una tienda dentro de tu app de mensajes: todo pasa en la misma ventana. No cambiás de aplicación.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una tienda dentro de tu app de mensajes. Todo pasa en la misma ventana, no cambias de aplicación."
+ },
+ "05": {
+  "sha": "070f939e530f13fdd82f311d55259d1b231ff4a4",
+  "esperado": "Tres ventajas: no instalar nada, billetera integrada y firma simple. Todo en una interfaz que ya conocés.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tres ventajas, no instalar nada, billetera integrada y firma simple, todo en una interfaz que ya conoces."
+ },
+ "06": {
+  "sha": "26452a199dba5ae769fefa58f9f8f07a9ca1dcff",
+  "esperado": "Telegram puede cambiar las reglas y tu acceso pasa por tu cuenta. Simple no es lo mismo que neutral.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Telegram puede cambiar las reglas y tu acceso pasa por tu cuenta. Simple no es lo mismo que neutral."
+ },
+ "07": {
+  "sha": "8e03dd95b7575ae20ce663a0f94d7c4ecd49ebf7",
+  "esperado": "Mini apps dentro del chat, billetera con TON Connect y pagos sin salir. Mirá el video completo en el canal.",
+  "score": 0.923,
+  "faltan": [],
+  "oido": "Mini apps dentro del chat, billetera con TonConnect y pagos sin salir. Mira el video completo en el canal."
+ }
+}

@@ -1,0 +1,36 @@
+TÍTULO
+Stripe y cripto: las piezas antes de Tempo | Cripto desde cero
+
+DESCRIPCIÓN
+LAS PIEZAS DE STRIPE
+
+Una empresa de pagos compró dólares digitales, billeteras y, al final, armó su red.
+
+EN ESTE VIDEO
+1. Qué compró
+2. Qué le faltaba
+3. Qué significa
+
+LA IDEA CLAVE
+Dinero digital, billeteras y red: el circuito completo.
+
+GLOSARIO
+- Moneda estable: cripto que busca valer un dólar.
+- Billetera: aplicación que guarda tus claves.
+
+OJO CON
+Una empresa con todas las piezas tiene mucho poder sobre cómo pagás.
+
+SERIE LAS GRANDES REDES · Video completo: Tempo: la red de pagos de Stripe (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Tempo #Stripe #Pagos #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+stripe, stripe cripto, bridge stablecoin, privy, tempo, pagos, criptomonedas en español, cripto desde cero, las grandes redes

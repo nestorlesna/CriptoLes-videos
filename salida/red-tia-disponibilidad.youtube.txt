@@ -1,0 +1,36 @@
+TÍTULO
+Disponibilidad de datos: por qué las capas 2 necesitan publicar todo | Cripto desde cero
+
+DESCRIPCIÓN
+QUÉ ES LA DISPONIBILIDAD DE DATOS
+
+La disponibilidad de datos es la garantía de que lo que hizo una red está publicado y cualquiera puede revisarlo.
+
+EN ESTE VIDEO
+1. El problema del acta escondida
+2. Por qué un rollup necesita publicar
+3. Dónde se publican
+
+LA IDEA CLAVE
+Si no podés leer los datos, no podés reclamar.
+
+GLOSARIO
+- Disponibilidad de datos: garantía de que los datos se publicaron.
+- Rollup: red que ejecuta aparte y publica en otra.
+
+OJO CON
+Hay redes que guardan sus datos en un comité chico: ahí confiás en ese grupo.
+
+SERIE LAS GRANDES REDES · Video completo: Celestia: una red que solo guarda datos (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Celestia #DataAvailability #Rollups #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+disponibilidad de datos, data availability, celestia, rollups, capa 2, criptomonedas en español, cripto desde cero, las grandes redes

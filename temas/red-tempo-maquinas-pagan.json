@@ -1,0 +1,159 @@
+{
+  "slug": "red-tempo-maquinas-pagan",
+  "titulo": "Cuando los programas se pagan entre sí",
+  "nivel": "Redes",
+  "descripcion": "Tempo presentó un protocolo para que agentes de IA paguen servicios solos, con centavos en dólares digitales. Qué habilita y qué riesgos tiene.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Tempo.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Pagos entre máquinas: agentes de IA que pagan solos | Cripto desde cero",
+    "descripcion": "LAS MÁQUINAS PAGAN\n\nUn programa necesita un servicio, lo paga solo y sigue. Eso ya funciona en Tempo.\n\nEN ESTE VIDEO\n1. Qué es un agente\n2. Por qué con tarjeta no se puede\n3. Qué cuidar\n\nLA IDEA CLAVE\nPagos de centavos, sin personas en el medio.\n\nGLOSARIO\n- Agente de IA: programa que hace tareas por su cuenta.\n- Micropago: pago muy chico, de centavos o menos.\n\nOJO CON\nUn programa con tu billetera necesita un límite de gasto: los errores se repiten rápido.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tempo #IA #Pagos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "agentes ia",
+      "pagos ia",
+      "tempo",
+      "micropagos",
+      "stripe",
+      "machine payments",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Las máquinas",
+        "pagan"
+      ],
+      "sub": "Pagos entre programas",
+      "icono": "computadora",
+      "orbita": [
+        "moneda",
+        "nube",
+        "reloj",
+        "persona"
+      ],
+      "vo": "Un programa necesita un servicio, lo paga solo y sigue trabajando. Sin una persona en el medio."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Agente",
+        "de IA"
+      ],
+      "terminos": [
+        {
+          "termino": "Agente de IA",
+          "definicion": "Un programa que **actúa por su cuenta**.",
+          "icono": "computadora"
+        }
+      ],
+      "vo": "Un agente de inteligencia artificial es un programa que hace tareas por su cuenta, como buscar o reservar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Con tarjeta,",
+        "imposible"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Comisión mínima alta",
+          "cue": "mínima"
+        }
+      ],
+      "vo": "Con tarjeta, pagar unos centavos es imposible: la comisión mínima es más alta que el pago."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "En",
+        "Tempo"
+      ],
+      "nodos": [
+        {
+          "icono": "computadora",
+          "label": "Pide el servicio",
+          "cue": "Pide"
+        },
+        {
+          "icono": "moneda",
+          "label": "Paga centavos",
+          "cue": "centavos"
+        },
+        {
+          "icono": "check",
+          "label": "Recibe al instante",
+          "cue": "instante"
+        }
+      ],
+      "vo": "En Tempo, el programa pide el servicio, paga unos centavos en dólares digitales y lo recibe al instante."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cobrar por",
+        "uso"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Sin suscripción",
+          "cue": "suscripción"
+        }
+      ],
+      "vo": "Eso permite cobrar por uso, consulta por consulta, sin suscripciones ni registros."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Si le das tu billetera",
+      "items": [
+        {
+          "text": "Límite de gasto",
+          "cue": "Límite"
+        },
+        {
+          "text": "Los errores se repiten",
+          "cue": "errores"
+        }
+      ],
+      "consejo": {
+        "text": "Delegar pagos es delegar riesgo.",
+        "cue": "riesgo"
+      },
+      "vo": "Si algún día le das tu billetera a un agente, ponele un límite: los errores se repiten rápido. Delegar pagos es delegar riesgo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Programas que pagan",
+          "cue": "pagan"
+        },
+        {
+          "text": "Centavos al instante",
+          "cue": "centavos"
+        },
+        {
+          "text": "Con límites",
+          "cue": "límites"
+        }
+      ],
+      "vo": "Programas que pagan, centavos al instante y siempre con límites. El video completo de Tempo está en el canal.",
+      "proximo": "Tempo: la red de pagos de Stripe (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "slug": "red-uni-quema-uni",
+  "titulo": "Cinco años para que el token cobre",
+  "nivel": "Redes",
+  "descripcion": "UNI nació en 2020 solo para votar. En diciembre de 2025 se activó el cobro de comisiones y la quema. Qué cambió.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Unichain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "UNI: cinco años hasta activar el cobro y la quema | Cripto desde cero",
+    "descripcion": "EL TOKEN QUE ESPERÓ\n\nDurante cinco años, UNI solo sirvió para votar. En 2025, la comunidad decidió que el protocolo cobrara.\n\nEN ESTE VIDEO\n1. Qué hacía UNI\n2. Qué se votó\n3. De dónde sale la quema\n\nLA IDEA CLAVE\nLa quema ata el token al uso, pero puede cambiar por voto.\n\nGLOSARIO\n- Comisión del protocolo: parte de cada cambio que va al protocolo.\n- Quema: destruir monedas para siempre.\n\nOJO CON\nUna quema no es un motivo para comprar: depende del uso y de votos futuros.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Uniswap #UNI #Quema #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "uni token",
+      "uniswap fee switch",
+      "quema uni",
+      "uniswap",
+      "unichain",
+      "gobernanza",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Cinco años",
+        "de espera"
+      ],
+      "sub": "El token de Uniswap",
+      "icono": "moneda",
+      "orbita": [
+        "reloj",
+        "grupo",
+        "alerta",
+        "balanza"
+      ],
+      "vo": "El token de Uniswap pasó cinco años sin recibir nada de las comisiones. En 2025, eso cambió."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2020",
+      "head": [
+        "Solo",
+        "votaba"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Sin ingresos"
+        }
+      ],
+      "vo": "UNI nació en 2020 solo para votar. Las comisiones de cada cambio iban a quienes ponían monedas en los pozos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "DICIEMBRE 2025",
+      "head": [
+        "Se activó",
+        "el cobro"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Casi por unanimidad",
+          "cue": "unanimidad"
+        },
+        {
+          "text": "100 millones quemados",
+          "cue": "100 millones"
+        }
+      ],
+      "vo": "En diciembre de 2025, la comunidad votó casi por unanimidad activar el cobro y quemar 100 millones de UNI."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "De dónde",
+        "sale"
+      ],
+      "nodos": [
+        {
+          "icono": "intercambio",
+          "label": "Parte de cada cambio",
+          "cue": "cambio"
+        },
+        {
+          "icono": "red",
+          "label": "Ingresos de Unichain",
+          "cue": "Unichain"
+        },
+        {
+          "icono": "moneda",
+          "label": "Se quema UNI",
+          "cue": "quema"
+        }
+      ],
+      "vo": "Una parte de cada cambio y los ingresos de Unichain se usan para comprar UNI y quemarlo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Quién",
+        "cobra menos"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Los que ponen monedas",
+          "cue": "ponen"
+        }
+      ],
+      "vo": "A cambio, los que ponen monedas en los pozos cobran un poco menos de cada comisión."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No es una promesa",
+      "items": [
+        {
+          "text": "Depende del uso",
+          "cue": "uso"
+        },
+        {
+          "text": "Puede cambiar por voto",
+          "cue": "voto"
+        }
+      ],
+      "consejo": {
+        "text": "No es un motivo para comprar.",
+        "cue": "motivo"
+      },
+      "vo": "No es una promesa: depende del uso y puede cambiar por voto. No es un motivo para comprar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Cinco años votando",
+          "cue": "votando"
+        },
+        {
+          "text": "Cobro activado en 2025",
+          "cue": "activado"
+        },
+        {
+          "text": "Quema que puede cambiar",
+          "cue": "cambiar"
+        }
+      ],
+      "vo": "Cinco años votando, un cobro activado en 2025 y una quema que puede cambiar. El video completo de Unichain está en el canal.",
+      "proximo": "Unichain: la red de un exchange descentralizado (video completo)"
+    }
+  ]
+}

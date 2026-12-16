@@ -1,0 +1,37 @@
+TÍTULO
+Cómo Arbitrum resuelve una pelea: partir la cuenta | Cripto desde cero
+
+DESCRIPCIÓN
+UN ÁRBITRO QUE PARTE LA CUENTA
+
+Arbitrum no rehace todo cuando hay una disputa: parte la cuenta hasta encontrar el error.
+
+EN ESTE VIDEO
+1. Qué es impugnar
+2. Cómo se parte la cuenta
+3. Quién pierde
+
+LA IDEA CLAVE
+Es como buscar una palabra en el diccionario: abrís a la mitad y descartás la mitad que no sirve.
+
+GLOSARIO
+- Impugnar: demostrar que un resultado está mal.
+- Rollup optimista: capa 2 que confía y deja un plazo para reclamar.
+- Depósito: dinero que se pierde si se miente.
+
+OJO CON
+La protección funciona si al menos una persona honesta revisa los resultados.
+
+SERIE LAS GRANDES REDES · Video completo: Arbitrum: el rollup que nació en Princeton (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Arbitrum #Rollups #Ethereum #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+arbitrum, cómo funciona arbitrum, rollup optimista, prueba de fraude, impugnación, capa 2, criptomonedas en español, cripto desde cero, las grandes redes

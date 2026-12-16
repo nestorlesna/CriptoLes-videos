@@ -1,0 +1,36 @@
+TÍTULO
+Silvio Micali: el premio Turing que creó Algorand | Cripto desde cero
+
+DESCRIPCIÓN
+EL PREMIO TURING DETRÁS DE UNA RED
+
+Algorand la fundó Silvio Micali, profesor del MIT y uno de los inventores de las pruebas de conocimiento cero.
+
+EN ESTE VIDEO
+1. Quién es Micali
+2. Qué inventó
+3. Qué trajo a Algorand
+
+LA IDEA CLAVE
+Un diseño que sale de la investigación académica.
+
+GLOSARIO
+- Premio Turing: el premio más importante de la informática.
+- Conocimiento cero: probar algo sin revelar datos.
+
+OJO CON
+Un creador famoso no garantiza el éxito ni el valor de una red.
+
+SERIE LAS GRANDES REDES · Video completo: Algorand: la red del sorteo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Algorand #SilvioMicali #Criptografia #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+silvio micali, algorand, premio turing, conocimiento cero, mit, criptomonedas en español, cripto desde cero, las grandes redes

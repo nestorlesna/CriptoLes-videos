@@ -1,0 +1,156 @@
+{
+  "slug": "red-doge-salvada-por-litecoin",
+  "titulo": "La red que Litecoin salvó",
+  "nivel": "Redes",
+  "descripcion": "En 2014, Dogecoin tenía tan pocos mineros que era fácil de atacar. La salvó un acuerdo para minarla junto con Litecoin.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Dogecoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cómo Litecoin salvó a Dogecoin: el minado conjunto | Cripto desde cero",
+    "descripcion": "LA RED QUE LITECOIN SALVÓ\n\nEn 2014, Dogecoin corría peligro: pocos mineros. El minado conjunto con Litecoin le prestó seguridad.\n\nEN ESTE VIDEO\n1. El problema de 2014\n2. La solución\n3. El costo\n\nLA IDEA CLAVE\nSeguridad prestada de los mineros de otra red.\n\nGLOSARIO\n- Ataque del 51 %: controlar la mayoría del minado para reescribir bloques.\n- Minado conjunto: minar dos redes con el mismo trabajo.\n\nOJO CON\nUna red chica con pocos mineros puede ser atacada: mirá quién la asegura.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Dogecoin #Litecoin #Mineria #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "dogecoin",
+      "litecoin",
+      "minado conjunto",
+      "ataque 51",
+      "seguridad blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Salvada",
+        "por otra"
+      ],
+      "sub": "Dogecoin en 2014",
+      "icono": "escudo",
+      "orbita": [
+        "moneda",
+        "computadora",
+        "alerta",
+        "apreton"
+      ],
+      "vo": "En 2014, Dogecoin estaba en peligro de ser atacada. La salvó otra red. ¿Cuál y cómo?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Pocos",
+        "mineros"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Fácil de atacar",
+          "cue": "fácil de atacar"
+        }
+      ],
+      "vo": "Dogecoin tenía pocos mineros. Con poco poder de cálculo, era fácil de atacar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "riesgo"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Controlar la mayoría",
+          "cue": "la mayoría"
+        },
+        {
+          "text": "Reescribir bloques",
+          "cue": "reescribir"
+        }
+      ],
+      "vo": "El riesgo: alguien podía controlar la mayoría del minado y reescribir bloques recientes."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "solución"
+      ],
+      "nodos": [
+        {
+          "icono": "computadora",
+          "label": "Mineros de Litecoin",
+          "cue": "mineros de Litecoin"
+        },
+        {
+          "icono": "bloques",
+          "label": "Minan Dogecoin también",
+          "cue": "también"
+        },
+        {
+          "icono": "escudo",
+          "label": "Más seguridad",
+          "cue": "más seguridad"
+        }
+      ],
+      "vo": "La solución: los mineros de Litecoin minan Dogecoin también, con el mismo trabajo. Más seguridad."
+    },
+    {
+      "kind": "concepto",
+      "badge": "DESDE 2014",
+      "head": [
+        "Hasta",
+        "hoy"
+      ],
+      "icono": "apreton",
+      "etiquetas": [
+        {
+          "text": "La mayor parte",
+          "cue": "la mayor parte"
+        }
+      ],
+      "vo": "Desde 2014 y hasta hoy, la mayor parte del minado de Dogecoin funciona así."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El costo",
+      "items": [
+        {
+          "text": "Depende de otros mineros",
+          "cue": "depende"
+        }
+      ],
+      "consejo": "Mirá quién asegura cada red.",
+      "vo": "El costo: depende de los mineros de otra red y de pocas empresas. Mirá siempre quién asegura cada red."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Pocos mineros",
+          "cue": "pocos mineros"
+        },
+        {
+          "text": "Minado con Litecoin",
+          "cue": "Litecoin"
+        },
+        {
+          "text": "Seguridad prestada",
+          "cue": "prestada"
+        }
+      ],
+      "vo": "Pocos mineros, minado con Litecoin y seguridad prestada. El video completo de Dogecoin está en el canal.",
+      "proximo": "Dogecoin: la moneda que empezó como un chiste (video completo)"
+    }
+  ]
+}

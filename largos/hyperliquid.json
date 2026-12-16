@@ -5,7 +5,7 @@
   "color": "#97FCE4",
   "revisado": false,
   "musicVolume": 0.09,
-  "proximo": "La próxima red de la serie",
+  "proximo": "Base: la red de una casa de cambio",
   "miniatura": {
     "ticker": "HYPE",
     "titulo": [
@@ -690,7 +690,7 @@
             }
           ],
           "proximoCue": "En el próximo video",
-          "vo": "Recapitulando: un perpetuo es una apuesta al precio sin fecha de vencimiento; Hyperliquid es una cadena construida para que un libro de órdenes viva dentro de ella; HLP absorbe las liquidaciones y comparte el riesgo con quienes depositan; los validadores pueden intervenir en una crisis, como mostraron JELLY y USDH; y el riesgo de liquidación es real. No es una red para apostar sin entender. Es una de las infraestructuras más ambiciosas de las finanzas onchain, y también una de las más delicadas. En el próximo video seguimos con otra red. Si te sirvió, compartilo con alguien que quiera entender qué hay debajo de un exchange."
+          "vo": "Recapitulando: un perpetuo es una apuesta al precio sin fecha de vencimiento; Hyperliquid es una cadena construida para que un libro de órdenes viva dentro de ella; HLP absorbe las liquidaciones y comparte el riesgo con quienes depositan; los validadores pueden intervenir en una crisis, como mostraron JELLY y USDH; y el riesgo de liquidación es real. No es una red para apostar sin entender. Es una de las infraestructuras más ambiciosas de las finanzas onchain, y también una de las más delicadas. En el próximo video vamos a ver Base, la red que armó una casa de cambio sobre Ethereum. Si te sirvió, compartilo con alguien que quiera entender qué hay debajo de un exchange."
         }
       ]
     }

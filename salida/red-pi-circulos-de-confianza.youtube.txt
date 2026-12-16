@@ -1,0 +1,36 @@
+TÍTULO
+Pi Network: los círculos de seguridad y el consenso | Cripto desde cero
+
+DESCRIPCIÓN
+TU CÍRCULO DE SEGURIDAD
+
+Pi Network usa una versión adaptada del consenso de Stellar, y dice apoyarlo en los círculos de confianza de sus usuarios.
+
+EN ESTE VIDEO
+1. Qué es un círculo
+2. El consenso de Stellar
+3. Quién valida de verdad
+
+LA IDEA CLAVE
+Muchos círculos forman una red de confianza, pero validan pocos.
+
+GLOSARIO
+- Círculo de seguridad: lista de personas de confianza en la app.
+- Consenso: forma en que los nodos se ponen de acuerdo.
+
+OJO CON
+Decenas de millones de usuarios no significan decenas de millones de validadores.
+
+SERIE LAS GRANDES REDES · Video completo: Pi Network: minar desde el celular (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#PiNetwork #Consenso #Stellar #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+pi network círculo de seguridad, pi consenso, stellar consensus, pi network, nodos pi, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,152 @@
+{
+  "slug": "red-bch-direcciones",
+  "titulo": "Mandé bitcoins a la red equivocada",
+  "nivel": "Redes",
+  "descripcion": "Bitcoin y Bitcoin Cash usaban direcciones iguales, y mucha gente mandó a la red equivocada. Por qué pasa y cómo evitarlo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin Cash.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Mandar a la red equivocada: el caso Bitcoin y Bitcoin Cash | Cripto desde cero",
+    "descripcion": "MANDÉ BITCOINS A LA RED EQUIVOCADA\n\nBitcoin Cash heredó el formato de direcciones de Bitcoin, y eso causó envíos a la red equivocada.\n\nEN ESTE VIDEO\n1. Direcciones iguales\n2. El formato nuevo\n3. Cómo evitarlo\n\nLA IDEA CLAVE\nUna dirección puede servir en dos redes: lo que manda es la red elegida.\n\nGLOSARIO\n- Dirección: a donde se manda cripto.\n- Red de destino: la cadena por la que viaja el envío.\n\nOJO CON\nSi mandás a una casa de cambio por la red equivocada, puede que no te lo devuelvan.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#BitcoinCash #Direcciones #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bitcoin cash",
+      "red equivocada",
+      "dirección bitcoin cash",
+      "cashaddr",
+      "errores cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Red",
+        "equivocada"
+      ],
+      "sub": "Un error clásico",
+      "icono": "alerta",
+      "orbita": [
+        "bitcoin",
+        "moneda",
+        "cruz",
+        "pregunta"
+      ],
+      "vo": "Mandar a la red equivocada es uno de los errores más caros. Con Bitcoin Cash pasaba muy seguido."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Direcciones",
+        "iguales"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Mismo formato",
+          "cue": "mismo formato"
+        },
+        {
+          "text": "Empiezan con 1",
+          "cue": "con 1"
+        }
+      ],
+      "vo": "Bitcoin Cash heredó el mismo formato de direcciones de Bitcoin: las que empiezan con 1."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "error"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "BTC a una dirección de BCH",
+          "cue": "BTC"
+        }
+      ],
+      "vo": "Entonces la gente mandaba BTC a una dirección de BCH, o al revés, sin darse cuenta."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Formato",
+        "nuevo"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "bitcoincash:",
+          "cue": "bitcoincash"
+        },
+        {
+          "text": "Con q o p",
+          "cue": "q"
+        }
+      ],
+      "vo": "Por eso creó un formato nuevo: empieza con la palabra bitcoincash y sigue con una q o una p."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Si te",
+        "pasa"
+      ],
+      "items": [
+        {
+          "text": "Si tenés las claves, se recupera",
+          "cue": "se recupera"
+        },
+        {
+          "text": "Si es una empresa, depende",
+          "cue": "depende"
+        }
+      ],
+      "vo": "Si te pasa y tenés las claves, se recupera. Si mandaste a una empresa, depende de ella."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Antes de mandar",
+      "items": [
+        {
+          "text": "Mirá la red",
+          "cue": "la red"
+        }
+      ],
+      "consejo": "Que coincida con la moneda.",
+      "vo": "Antes de mandar, mirá la red de destino. Tiene que coincidir con la moneda."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Direcciones iguales",
+          "cue": "iguales"
+        },
+        {
+          "text": "Formato nuevo",
+          "cue": "nuevo"
+        },
+        {
+          "text": "Mirá la red",
+          "cue": "red"
+        }
+      ],
+      "vo": "Direcciones iguales, un formato nuevo, y mirá siempre la red. El video completo de Bitcoin Cash está en el canal.",
+      "proximo": "Bitcoin Cash: la pelea por el tamaño del bloque (video completo)"
+    }
+  ]
+}

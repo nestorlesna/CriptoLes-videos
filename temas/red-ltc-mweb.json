@@ -1,0 +1,177 @@
+{
+  "slug": "red-ltc-mweb",
+  "titulo": "Privacidad opcional en Litecoin",
+  "nivel": "Redes",
+  "descripcion": "Desde 2022, Litecoin permite ocultar montos y direcciones si querés. Se llama MWEB. Cómo funciona y por qué algunas casas de cambio la sacaron.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Litecoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "MWEB: la privacidad opcional de Litecoin | Cripto desde cero",
+    "descripcion": "PRIVACIDAD OPCIONAL EN LITECOIN\n\nMWEB permite pasar litecoins a una parte privada de la red, donde montos y direcciones no se ven.\n\nEN ESTE VIDEO\n1. Qué oculta\n2. Cómo se entra y se sale\n3. Qué problemas trajo\n\nLA IDEA CLAVE\nPrivacidad que elegís, no que viene puesta.\n\nGLOSARIO\n- MWEB: extensión de Litecoin con operaciones privadas.\n- Casa de cambio: empresa donde se compra y vende cripto.\n\nOJO CON\nAlgunas casas de cambio no aceptan envíos desde la parte privada.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Litecoin #MWEB #Privacidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "litecoin mweb",
+      "mimblewimble",
+      "privacidad cripto",
+      "litecoin",
+      "ltc",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Privacidad",
+        "opcional"
+      ],
+      "sub": "MWEB en Litecoin",
+      "icono": "candado",
+      "orbita": [
+        "lupa",
+        "moneda",
+        "banco",
+        "alerta"
+      ],
+      "vo": "Desde 2022, en Litecoin podés esconder cuánto mandás y a quién. Pero solo si querés. Te explico."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Normalmente",
+        "todo se ve"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Montos",
+          "cue": "montos"
+        },
+        {
+          "text": "Direcciones",
+          "cue": "direcciones"
+        }
+      ],
+      "vo": "Normalmente, en Litecoin todo se ve, como en Bitcoin: montos y direcciones a la vista de todos."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "Parte pública",
+          "cue": "pública"
+        },
+        {
+          "icono": "candado",
+          "label": "Pasás a MWEB",
+          "cue": "pasás"
+        },
+        {
+          "icono": "moneda",
+          "label": "Volvés si querés",
+          "cue": "volvés"
+        }
+      ],
+      "vo": "Desde la parte pública pasás tus monedas a MWEB, operás en privado y volvés si querés."
+    },
+    {
+      "kind": "concepto",
+      "badge": "MAYO 2022",
+      "head": [
+        "Qué",
+        "oculta"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Montos",
+          "cue": "montos"
+        },
+        {
+          "text": "Direcciones",
+          "cue": "direcciones"
+        }
+      ],
+      "vo": "MWEB se activó en mayo de 2022 y oculta montos y direcciones dentro de esa parte de la red."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que trajo",
+      "items": [
+        {
+          "text": "Casas de cambio que la sacaron",
+          "cue": "la sacaron"
+        },
+        {
+          "text": "Reglas más estrictas",
+          "cue": "reglas"
+        }
+      ],
+      "consejo": "Fijate si tu casa de cambio lo acepta.",
+      "vo": "Algunas casas de cambio de Corea la sacaron, por reglas más estrictas. Fijate si tu casa de cambio lo acepta."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Opcional",
+        "u obligatoria"
+      ],
+      "a": {
+        "titulo": "Litecoin",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "Opcional",
+            "cue": "opcional"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Monero",
+        "icono": "candado",
+        "items": [
+          {
+            "text": "Siempre",
+            "cue": "siempre"
+          }
+        ]
+      },
+      "vo": "En Litecoin la privacidad es opcional. En Monero, que veremos más adelante, es siempre."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Privacidad si querés",
+          "cue": "si querés"
+        },
+        {
+          "text": "Montos y direcciones",
+          "cue": "montos"
+        },
+        {
+          "text": "Ojo con las casas de cambio",
+          "cue": "casas de cambio"
+        }
+      ],
+      "vo": "Privacidad si querés, para montos y direcciones. Ojo con las casas de cambio. El video completo de Litecoin está en el canal.",
+      "proximo": "Litecoin: la plata digital (video completo)"
+    }
+  ]
+}

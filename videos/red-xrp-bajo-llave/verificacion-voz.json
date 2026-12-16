@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "9b86b076547943481531186d7858fdfb99ab7fad",
+  "esperado": "En 2017, Ripple encerró bajo llave más de cincuenta mil millones de XRP. Te cuento por qué.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2017, Ripple encerró bajo llave más de 50 mil millones de XRP, te cuento por qué."
+ },
+ "02": {
+  "sha": "6c375ac9d3b150c4c23318606ca2056caa059ca2",
+  "esperado": "Todos los XRP se crearon de entrada: cien mil millones. Ochenta mil millones quedaron en la empresa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Todos los XRP se crearon de entrada, 100.000 millones, 80.000 millones quedaron en la empresa."
+ },
+ "03": {
+  "sha": "52bc445b0c57acfeb3eb5a022763589e7e08da21",
+  "esperado": "El miedo era obvio: tanta moneda en una sola mano podía venderse de golpe.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El miedo era obvio, tanta moneda en una sola mano podía venderse de golpe."
+ },
+ "04": {
+  "sha": "33a1f636376058ff47a298db26cf65f19d638b4b",
+  "esperado": "Se pusieron en depósitos de garantía que liberan mil millones por mes. Lo que no se usa, vuelve a encerrarse.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Se pusieron en depósitos de garantía que liberan 1.000 millones por mes. Lo que no se usa vuelve a encerrarse."
+ },
+ "05": {
+  "sha": "c466e8ca977221d115fd4f46fda77e3f696c3917",
+  "esperado": "Es como una alcancía que se abre sola de a poco, en fechas fijas: nadie puede romperla de golpe.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una alcancía que se abre sola de a poco, en fechas fijas, nadie puede romperla de golpe."
+ },
+ "06": {
+  "sha": "dcfb798f62331747bea3f2591da3569aa0710fbb",
+  "esperado": "Saber cuánto se libera no te dice qué va a pasar con el precio. Información no es consejo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Saber cuánto se libera no te dice qué va a pasar con el precio. Información no es consejo."
+ },
+ "07": {
+  "sha": "92b832d8e33209579a099d638fecaef1b22f0f9b",
+  "esperado": "Transparencia, no promesa. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Transparencia no promesa. Mira el video completo en el canal."
+ }
+}

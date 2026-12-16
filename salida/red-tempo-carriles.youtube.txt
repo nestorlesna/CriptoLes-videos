@@ -1,0 +1,36 @@
+TÍTULO
+Tempo: un carril exclusivo para pagos | Cripto desde cero
+
+DESCRIPCIÓN
+CARRIL EXCLUSIVO
+
+En muchas redes, cuando hay furor por una aplicación, todos pagan más. Tempo reserva lugar para los pagos.
+
+EN ESTE VIDEO
+1. Por qué suben las comisiones
+2. Qué es un carril reservado
+3. Otras funciones para pagos
+
+LA IDEA CLAVE
+Como un carril exclusivo para colectivos.
+
+GLOSARIO
+- Congestión: mucha demanda de lugar en los bloques.
+- Pago en lote: muchos pagos en una sola operación.
+
+OJO CON
+Un carril reservado lo diseña quien controla la red: las reglas pueden cambiar.
+
+SERIE LAS GRANDES REDES · Video completo: Tempo: la red de pagos de Stripe (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Tempo #Pagos #Comisiones #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+tempo, carriles de pago, comisiones blockchain, congestión, stripe, pagos, criptomonedas en español, cripto desde cero, las grandes redes

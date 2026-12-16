@@ -1,0 +1,170 @@
+{
+  "slug": "red-atom-una-cadena-por-app",
+  "titulo": "Una blockchain para una sola aplicación",
+  "nivel": "Redes",
+  "descripcion": "En Cosmos, un intercambio o un juego puede tener su propia cadena. Qué gana con eso y qué tiene que resolver solo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cosmos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Una blockchain para una sola app? Las cadenas de aplicación | Cripto desde cero",
+    "descripcion": "UNA CADENA PARA CADA APLICACIÓN\n\nEn Cosmos, una aplicación puede tener su propia blockchain en vez de compartir una red con miles de otras.\n\nEN ESTE VIDEO\n1. Qué es una cadena de aplicación\n2. Qué se gana\n3. Qué hay que resolver solo\n\nLA IDEA CLAVE\nCasa propia: más libertad, pero la cuidás vos.\n\nGLOSARIO\n- Cadena de aplicación: una blockchain hecha para una sola aplicación.\n- Cosmos SDK: la caja de herramientas para armarla.\n\nOJO CON\nUna cadena con pocos validadores es más fácil de atacar o de frenar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Cosmos #AppChain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cosmos",
+      "app chain",
+      "cadena de aplicación",
+      "cosmos sdk",
+      "dydx",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una red",
+        "para una app"
+      ],
+      "sub": "Cadenas de aplicación",
+      "icono": "celular",
+      "orbita": [
+        "red",
+        "edificio",
+        "llave",
+        "grupo"
+      ],
+      "vo": "¿Para qué querría una sola aplicación su propia blockchain? En Cosmos es lo más común. Te explico por qué."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Casa",
+        "propia"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "Edificio compartido",
+        "cue": "edificio"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "llave",
+        "label": "Casa propia",
+        "cue": "casa propia"
+      },
+      "nota": {
+        "text": "Nadie te ocupa el ascensor.",
+        "cue": "ascensor"
+      },
+      "vo": "Compartir una red es vivir en un edificio: si hay mucha gente, esperás el ascensor. Una casa propia no se llena."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Qué",
+        "gana"
+      ],
+      "items": [
+        {
+          "text": "Comisiones que no suben por otros",
+          "cue": "comisiones"
+        },
+        {
+          "text": "Reglas a medida",
+          "cue": "reglas"
+        },
+        {
+          "text": "Decide su propio rumbo",
+          "cue": "rumbo"
+        }
+      ],
+      "vo": "Qué gana: comisiones que no suben por culpa de otros, reglas a medida y la libertad de decidir su propio rumbo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Piezas",
+        "listas"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "Cosmos SDK",
+          "cue": "Cosmos SDK"
+        },
+        {
+          "text": "Cuentas, monedas, votos",
+          "cue": "cuentas"
+        }
+      ],
+      "vo": "No empieza de cero: el Cosmos SDK trae piezas listas para cuentas, monedas, votos y participación."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EN 2023",
+      "head": [
+        "Un caso",
+        "real"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Dejó Ethereum",
+          "cue": "dejó Ethereum"
+        },
+        {
+          "text": "Cadena propia",
+          "cue": "cadena propia"
+        }
+      ],
+      "vo": "En 2023, dYdX, una plataforma de derivados, dejó Ethereum para tener su cadena propia hecha con Cosmos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que tiene que resolver",
+      "items": [
+        {
+          "text": "Conseguir validadores",
+          "cue": "validadores"
+        },
+        {
+          "text": "Cuidar su seguridad",
+          "cue": "seguridad"
+        }
+      ],
+      "consejo": "Más libertad, más responsabilidad.",
+      "vo": "Pero tiene que conseguir validadores y cuidar su seguridad sola. Más libertad, más responsabilidad."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Una red para una app",
+          "cue": "una red"
+        },
+        {
+          "text": "Reglas y comisiones propias",
+          "cue": "reglas"
+        },
+        {
+          "text": "Seguridad a cargo propio",
+          "cue": "seguridad"
+        }
+      ],
+      "vo": "Una red para una app, con reglas propias y la seguridad a su cargo. El video completo de Cosmos está en el canal.",
+      "proximo": "Cosmos: el internet de las blockchains (video completo)"
+    }
+  ]
+}

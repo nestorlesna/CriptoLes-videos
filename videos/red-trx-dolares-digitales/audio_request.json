@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Cerca de la mitad de los dólares digitales de Téder viven en Tron. No fue casualidad."
+    },
+    {
+      "id": "02",
+      "text": "Tron es una red de pagos barata y rápida. Y llegó antes que las demás a los dólares digitales."
+    },
+    {
+      "id": "03",
+      "text": "Téder emite el dólar en Tron. Entra a la red, llega a tu billetera y lo enviás a otra persona en segundos."
+    },
+    {
+      "id": "04",
+      "text": "En otras cadenas las comisiones son más altas y las transferencias, más lentas. En Tron, centavos y segundos."
+    },
+    {
+      "id": "05",
+      "text": "La ventaja se retroalimenta: la mitad de los dólares de Téder vive en Tron, llegó primero y los exchéinches ya la aceptaban."
+    },
+    {
+      "id": "06",
+      "text": "Pero la fama depende de Téder, y el emisor puede congelar fondos por orden legal. Barato no significa sin riesgo."
+    },
+    {
+      "id": "07",
+      "text": "Tron mueve dólares porque es barato, rápido y llegó primero. Mirá el video completo en el canal."
+    }
+  ]
+}

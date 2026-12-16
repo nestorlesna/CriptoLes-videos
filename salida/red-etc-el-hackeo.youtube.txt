@@ -1,0 +1,36 @@
+TÍTULO
+The DAO: el hackeo que partió Ethereum en 2016 | Cripto desde cero
+
+DESCRIPCIÓN
+EL HACKEO QUE PARTIÓ ETHEREUM
+
+The DAO era un fondo manejado por un contrato. En junio de 2016, un error permitió vaciarlo.
+
+EN ESTE VIDEO
+1. Qué era The DAO
+2. El error
+3. La respuesta
+
+LA IDEA CLAVE
+Un error de código terminó en dos redes distintas.
+
+GLOSARIO
+- DAO: organización manejada por contratos y votos.
+- Reentrada: volver a llamar a un contrato antes de que termine.
+
+OJO CON
+Un contrato puede tener errores aunque lo hayan revisado. Nunca pongas lo que no podés perder.
+
+SERIE LAS GRANDES REDES · Video completo: Ethereum Classic: el Ethereum que no quiso volver atrás (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#EthereumClassic #TheDAO #Ethereum #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+the dao, hackeo the dao, ethereum classic, ethereum 2016, reentrada, criptomonedas en español, cripto desde cero, las grandes redes

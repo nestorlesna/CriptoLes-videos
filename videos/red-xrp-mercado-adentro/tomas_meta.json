@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.73,
+    "score": 0.958,
+    "faltan": [],
+    "oido": "El XRP Leisure tiene un mercado de cambio incorporado desde 2012. Podés cambiar una moneda por otra sin salir de la red."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.221,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Una línea de confianza es el permiso para recibir un token de otro. Sin esa línea, el token no aparece en tu cuenta."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.547,
+    "score": 0.955,
+    "faltan": [],
+    "oido": "Abrís una línea, pones una orden, entra el libro y se cruza. Cuando hay coincidencia, el pago se liquida en la red."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.245,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como una feria, gente que compra y vende en el mismo lugar. Acá el lugar es la red."
+  },
+  {
+    "id": "05",
+    "duration_s": 8.983,
+    "score": 0.96,
+    "faltan": [],
+    "oido": "El libro de órdenes existe desde 2012. El AMM llegó en 2024 con Pulse automáticos que compiten por el mejor precio."
+  },
+  {
+    "id": "06",
+    "duration_s": 7.946,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Línea de confianza es permiso, libro de órdenes abiertas y AMM es precio automático. Tres piezas, un solo mercado."
+  },
+  {
+    "id": "07",
+    "duration_s": 7.253,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Exchange incorporado desde 2012 con líneas Libro y AMM, todo dentro de la red. Mira el video completo en el canal."
+  }
+]

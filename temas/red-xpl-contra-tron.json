@@ -1,0 +1,148 @@
+{
+  "slug": "red-xpl-contra-tron",
+  "titulo": "La pelea por el dólar de Tether",
+  "nivel": "Redes",
+  "descripcion": "Hoy la mayor parte del USDT circula por Tron. Plasma quiere quedarse con ese uso ofreciendo envíos gratis. Qué tan fácil es.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Plasma.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Plasma contra Tron: la pelea por el USDT | Cripto desde cero",
+    "descripcion": "LA PELEA POR EL USDT\n\nEl dólar digital más usado circula sobre todo por una red. Otra quiere quitarle ese lugar.\n\nEN ESTE VIDEO\n1. Dónde circula hoy USDT\n2. Qué ofrece Plasma\n3. Por qué es difícil cambiar\n\nLA IDEA CLAVE\nCambiar una costumbre cuesta más que ofrecer algo gratis.\n\nGLOSARIO\n- USDT: el dólar digital de Tether.\n- Efecto red: cuanta más gente usa algo, más útil es.\n\nOJO CON\nAntes de mandar USDT, revisá que el destinatario use la misma red.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Plasma #Tron #USDT #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "plasma vs tron",
+      "usdt",
+      "tron",
+      "plasma",
+      "tether",
+      "envíos usdt",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La pelea",
+        "por el USDT"
+      ],
+      "sub": "Plasma contra Tron",
+      "icono": "balanza",
+      "orbita": [
+        "moneda",
+        "red",
+        "grupo",
+        "mundo"
+      ],
+      "vo": "El dólar digital más usado del mundo circula, sobre todo, por una red. Otra quiere quitarle ese lugar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Hoy:",
+        "Tron"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Pagos entre personas",
+          "cue": "personas"
+        }
+      ],
+      "vo": "Hoy, buena parte del USDT circula por Tron, sobre todo en pagos entre personas y en países con monedas débiles."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La oferta de",
+        "Plasma"
+      ],
+      "icono": "regalo",
+      "etiquetas": [
+        {
+          "text": "Envíos simples gratis",
+          "cue": "gratis"
+        }
+      ],
+      "vo": "Plasma ofrece envíos simples de USDT gratis, en una red hecha solo para eso."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Efecto",
+        "red"
+      ],
+      "terminos": [
+        {
+          "termino": "Efecto red",
+          "definicion": "Cuanta más gente lo usa, **más útil** es.",
+          "icono": "grupo"
+        }
+      ],
+      "vo": "El problema es el efecto red: cuanta más gente usa algo, más útil es, y más difícil es cambiarlo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Años de",
+        "ventaja"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "En todas las casas de cambio",
+          "cue": "casas"
+        }
+      ],
+      "vo": "Tron tiene años de ventaja y está en todas las casas de cambio. Gratis no alcanza para mover a todos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Antes de mandar",
+      "items": [
+        {
+          "text": "Misma red que el destinatario",
+          "cue": "destinatario"
+        },
+        {
+          "text": "Probá con poco",
+          "cue": "poco"
+        }
+      ],
+      "consejo": {
+        "text": "Red equivocada, dinero perdido."
+      },
+      "vo": "Antes de mandar USDT, revisá que el destinatario use la misma red y probá con poco."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Tron manda hoy",
+          "cue": "Tron"
+        },
+        {
+          "text": "Plasma ofrece gratis",
+          "cue": "gratis"
+        },
+        {
+          "text": "Cambiar cuesta",
+          "cue": "cuesta"
+        }
+      ],
+      "vo": "Tron manda hoy, Plasma ofrece envíos gratis y cambiar una costumbre cuesta. El video completo de Plasma está en el canal.",
+      "proximo": "Plasma: una red hecha para dólares digitales (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "slug": "internet-computer",
+  "titulo": "Internet Computer: una nube en la blockchain",
+  "red": "Internet Computer",
+  "color": "#29ABE2",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Bittensor: un mercado de inteligencia artificial",
+  "miniatura": {
+    "ticker": "ICP",
+    "titulo": [
+      "Internet Computer",
+      "**una nube**",
+      "**en la blockchain**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Internet Computer (ICP) explicada: una nube que funciona como blockchain | Cripto desde cero",
+    "descripcion": "Internet Computer — En casi todas las redes, una aplicación tiene sus contratos en la blockchain y su página en servidores comunes. Internet Computer quiere que todo viva en la red: los datos, la lógica y hasta la página web.\n\nCuadragésima sexta entrega de la serie sobre las grandes redes. Con ejemplos claros: qué son los canisters, por qué paga el programa y no el usuario, cómo se gobierna con neuronas, cómo maneja bitcoins sin puentes, quién corre los nodos y qué cambió con las herramientas de inteligencia artificial.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Canister: programa de Internet Computer que guarda datos y sirve páginas.\n• Ciclos: el combustible que pagan los programas.\n• Neurona: ICP bloqueados para votar en la gobernanza.\n• Subred: grupo de nodos que corre una parte de la red.\n\nOJO CON\nBloquear ICP en una neurona puede dejarte sin acceso a tus monedas durante años. Leé el plazo antes de confirmar. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#InternetComputer #ICP #DFINITY #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "internet computer",
+      "icp",
+      "qué es internet computer",
+      "dfinity",
+      "canisters",
+      "nns",
+      "ckbtc",
+      "nube descentralizada",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 46",
+        "titulo": [
+          "Internet Computer",
+          "**una nube**",
+          "**en la blockchain**"
+        ],
+        "sub": "Todo en la red",
+        "ticker": "ICP",
+        "vo": "Cuando usás una aplicación cripto, el contrato vive en la blockchain, pero la página que ves suele estar en un servidor común, de una empresa de nube. Si ese servidor se cae o lo bloquean, la aplicación deja de verse. Internet Computer quiere resolver eso: que todo viva en la red, los datos, la lógica y hasta la página web. Es una idea ambiciosa, con un diseño muy distinto al de las otras redes. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué es un canister?",
+              "cue": "canister"
+            },
+            {
+              "text": "¿Quién paga?",
+              "cue": "quién paga"
+            },
+            {
+              "text": "¿Quién corre la red?",
+              "cue": "quién corre"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué es un canister, la pieza básica de Internet Computer. Segunda: quién paga por usarla, porque acá no paga el usuario. Tercera: quién corre la red y quién la gobierna, que es donde están sus mayores debates."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale",
+      "sub": "DFINITY y un lanzamiento ruidoso",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia de Internet Computer.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia",
+          "eventos": [
+            {
+              "fecha": "2016",
+              "titulo": "DFINITY",
+              "detalle": "Dominic Williams",
+              "cue": "En 2016"
+            },
+            {
+              "fecha": "2018",
+              "titulo": "Reparto y fondos",
+              "detalle": "Inversores y participantes",
+              "cue": "En 2018"
+            },
+            {
+              "fecha": "may 2021",
+              "titulo": "Red principal",
+              "detalle": "Y un derrumbe de ICP",
+              "cue": "En mayo de 2021"
+            },
+            {
+              "fecha": "2023",
+              "titulo": "Bitcoin sin puentes",
+              "detalle": "ckBTC",
+              "cue": "En 2023"
+            },
+            {
+              "fecha": "2025",
+              "titulo": "Apps con IA",
+              "detalle": "Escritas por chat",
+              "cue": "En 2025"
+            }
+          ],
+          "vo": "En 2016, Dominic Williams armó DFINITY, una fundación con sede en Suiza. En 2018 hizo un reparto a participantes y juntó fondos de inversores. En mayo de 2021 abrió la red principal, con mucha expectativa, y la moneda ICP se derrumbó en pocas semanas, con muchas críticas por cómo se repartieron las monedas. En 2023 empezó a manejar bitcoins sin puentes. Y en 2025 sumó herramientas para crear aplicaciones escribiendo en un chat con inteligencia artificial."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Otra forma de pensar una red",
+          "cols": [
+            {
+              "titulo": "Redes comunes",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Contratos chicos",
+                  "cue": "contratos son chicos"
+                },
+                {
+                  "text": "Página afuera",
+                  "cue": "la página queda afuera"
+                }
+              ]
+            },
+            {
+              "titulo": "Internet Computer",
+              "icono": "servidor",
+              "items": [
+                {
+                  "text": "Programas grandes",
+                  "cue": "programas pueden ser grandes"
+                },
+                {
+                  "text": "Página adentro",
+                  "cue": "página adentro"
+                }
+              ]
+            }
+          ],
+          "vo": "Otra forma de pensar una red. En las redes comunes, los contratos son chicos y caros, y la página queda afuera, en servidores de empresas. En Internet Computer, los programas pueden ser grandes, guardar muchos datos y servir la página adentro de la red. Se parece más a una nube, como las de las grandes empresas, pero repartida entre muchos."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Nube",
+              "definicion": "Computadoras ajenas que alquilás por internet",
+              "cue": "Nube"
+            },
+            {
+              "termino": "Servidor",
+              "definicion": "Computadora que entrega páginas y datos",
+              "cue": "Servidor"
+            }
+          ],
+          "vo": "Dos palabras. Nube: computadoras ajenas que alquilás por internet, en lugar de tener las tuyas; casi todas las aplicaciones del mundo funcionan así, en pocas empresas grandes. Servidor: una computadora que entrega páginas y datos a quien los pide. Internet Computer quiere ser una nube donde los servidores no son de una sola empresa."
+        }
+      ]
+    },
+    {
+      "titulo": "Canisters",
+      "sub": "Programas que sirven páginas",
+      "icono": "servidor",
+      "vo": "Capítulo tres. La pieza básica de Internet Computer.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Qué tiene un canister",
+          "capas": [
+            {
+              "titulo": "Código",
+              "detalle": "La lógica de la aplicación",
+              "icono": "codigo",
+              "cue": "código"
+            },
+            {
+              "titulo": "Datos",
+              "detalle": "Gigas guardados en la red",
+              "icono": "bloques",
+              "cue": "datos"
+            },
+            {
+              "titulo": "Página web",
+              "detalle": "Servida directo al navegador",
+              "icono": "mundo",
+              "cue": "página web"
+            },
+            {
+              "titulo": "Saldo de ciclos",
+              "detalle": "Para pagar lo que usa",
+              "icono": "moneda",
+              "cue": "saldo de ciclos"
+            }
+          ],
+          "vo": "Un canister es un programa de Internet Computer. Tiene código, con la lógica de la aplicación. Datos, que pueden ser muchos gigas guardados en la red. Puede servir una página web directo al navegador, sin un servidor aparte. Y tiene un saldo de ciclos, el combustible con el que paga lo que usa. Si el saldo se acaba, el canister se congela."
+        },
+        {
+          "kind": "analogia",
+          "head": "Un local con caja propia",
+          "a": {
+            "icono": "edificio",
+            "label": "Un local",
+            "detalle": "Con mostrador y depósito",
+            "cue": "un local"
+          },
+          "simbolo": "+",
+          "b": {
+            "icono": "alcancia",
+            "label": "Una caja propia",
+            "detalle": "Que paga la luz",
+            "cue": "caja propia"
+          },
+          "nota": {
+            "text": "Si la caja se vacía, se corta la luz.",
+            "cue": "se corta la luz"
+          },
+          "vo": "Pensalo como un local en un centro comercial. Tiene mostrador, donde atiende a los clientes, y depósito, donde guarda las cosas. Y una caja propia, con la que paga la luz y el alquiler. Los clientes entran gratis. Si la caja se vacía, se corta la luz, y el local cierra hasta que alguien la recargue."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Canister",
+              "definicion": "Programa con código, datos y página",
+              "cue": "Canister"
+            },
+            {
+              "termino": "Ciclos",
+              "definicion": "El combustible de los canisters",
+              "cue": "Ciclos"
+            }
+          ],
+          "vo": "Dos palabras. Canister: en inglés, un recipiente; es el programa de Internet Computer, con su código, sus datos y su página. Ciclos: el combustible de los canisters, que se compra quemando ICP y tiene un precio estable, atado a una canasta de monedas del mundo."
+        }
+      ]
+    },
+    {
+      "titulo": "Paga el programa",
+      "sub": "Gas al revés",
+      "icono": "moneda",
+      "vo": "Capítulo cuatro. Quién paga por usar la red.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Quién paga",
+          "cols": [
+            {
+              "titulo": "Ethereum",
+              "icono": "persona",
+              "items": [
+                {
+                  "text": "Paga el usuario",
+                  "cue": "paga el usuario"
+                },
+                {
+                  "text": "Necesitás la moneda",
+                  "cue": "necesitás la moneda"
+                }
+              ]
+            },
+            {
+              "titulo": "Internet Computer",
+              "icono": "servidor",
+              "items": [
+                {
+                  "text": "Paga el programa",
+                  "cue": "paga el programa"
+                },
+                {
+                  "text": "El usuario entra gratis",
+                  "cue": "entra gratis"
+                }
+              ]
+            }
+          ],
+          "vo": "En Ethereum, paga el usuario: para hacer cualquier cosa necesitás la moneda de la red, y eso asusta a la gente nueva. En Internet Computer, paga el programa, con sus ciclos. El usuario entra gratis, como a cualquier página web. Se lo llama gas al revés."
+        },
+        {
+          "kind": "flujo",
+          "head": "De ICP a ciclos",
+          "nodos": [
+            {
+              "icono": "moneda",
+              "label": "El creador tiene ICP",
+              "detalle": "La moneda de la red",
+              "cue": "tiene ICP"
+            },
+            {
+              "icono": "cruz",
+              "label": "Los quema",
+              "detalle": "Desaparecen",
+              "cue": "los quema"
+            },
+            {
+              "icono": "rayo",
+              "label": "Recibe ciclos",
+              "detalle": "A precio estable",
+              "cue": "recibe ciclos"
+            },
+            {
+              "icono": "servidor",
+              "label": "Carga su canister",
+              "detalle": "Que los va gastando",
+              "cue": "carga"
+            }
+          ],
+          "vo": "Cómo se consiguen los ciclos. El creador de la aplicación tiene ICP. Los quema: esas monedas desaparecen para siempre. A cambio, recibe ciclos, a un precio estable. Y carga su canister, que los va gastando a medida que lo usan. Así, el uso de la red quema ICP, mientras que los premios de la gobernanza crean ICP nuevos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Gratis para el usuario, no para el creador",
+          "items": [
+            {
+              "text": "Aplicaciones que se congelan",
+              "cue": "se congelan"
+            },
+            {
+              "text": "Ataques que gastan ciclos",
+              "cue": "gaste sus ciclos"
+            }
+          ],
+          "consejo": {
+            "text": "Una aplicación gratis depende de que alguien siga pagando: preguntá quién la mantiene.",
+            "cue": "quién la mantiene"
+          },
+          "vo": "Gratis para el usuario, no para el creador. Si nadie recarga, las aplicaciones se congelan, y tus datos quedan inaccesibles hasta que alguien pague. Y un atacante podría hacer muchas consultas para que una aplicación gaste sus ciclos. Una aplicación gratis depende de que alguien siga pagando: preguntá quién la mantiene."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Subredes y claves de cadena",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Cómo está armada la red.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cómo está armada",
+          "capas": [
+            {
+              "titulo": "Nodos en centros de datos",
+              "detalle": "Con equipos definidos",
+              "icono": "servidor",
+              "cue": "centros de datos"
+            },
+            {
+              "titulo": "Subredes",
+              "detalle": "Grupos de nodos",
+              "icono": "grupo",
+              "cue": "subredes"
+            },
+            {
+              "titulo": "Canisters",
+              "detalle": "Repartidos entre subredes",
+              "icono": "bloques",
+              "cue": "repartidos"
+            },
+            {
+              "titulo": "Una clave para toda la red",
+              "detalle": "Claves de cadena",
+              "icono": "llave",
+              "cue": "una clave"
+            }
+          ],
+          "vo": "Abajo hay nodos en centros de datos de distintos países, con equipos definidos por la red: no se corre desde una computadora de casa. Esos nodos se agrupan en subredes, cada una como una blockchain chica. Los canisters están repartidos entre subredes, y las subredes se hablan entre sí. Y todo se firma con una clave para toda la red, gracias a lo que llaman claves de cadena."
+        },
+        {
+          "kind": "flujo",
+          "head": "Bitcoin sin puentes",
+          "nodos": [
+            {
+              "icono": "llave",
+              "label": "La red tiene una dirección de Bitcoin",
+              "detalle": "Firmada entre muchos nodos",
+              "cue": "dirección de Bitcoin"
+            },
+            {
+              "icono": "bitcoin",
+              "label": "Recibe bitcoins reales",
+              "detalle": "En la red de Bitcoin",
+              "cue": "bitcoins reales"
+            },
+            {
+              "icono": "moneda",
+              "label": "Emite ckBTC",
+              "detalle": "Uno por uno",
+              "cue": "ckBTC"
+            }
+          ],
+          "vo": "Con esas claves pasa algo interesante. La red tiene una dirección de Bitcoin propia, cuya clave no la tiene nadie entero: la firman entre muchos nodos, cada uno con un pedazo. Así recibe bitcoins reales, en la red de Bitcoin. Y emite ckBTC, uno por uno, para usarlos rápido dentro de Internet Computer. No hay una empresa custodia en el medio, aunque sí hay que confiar en los nodos de esa subred."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Firma de umbral",
+              "definicion": "Una firma que se arma entre muchos",
+              "cue": "Firma de umbral"
+            },
+            {
+              "termino": "Proveedor de nodos",
+              "definicion": "Quien pone equipos en centros de datos",
+              "cue": "Proveedor de nodos"
+            }
+          ],
+          "vo": "Dos palabras. Firma de umbral: una firma que se arma entre muchos, donde hace falta que una cantidad mínima participe y ninguno tiene la clave completa. Proveedor de nodos: quien pone equipos en centros de datos para la red, aprobado por la gobernanza y pagado con ICP."
+        }
+      ]
+    },
+    {
+      "titulo": "Gobernanza con neuronas",
+      "sub": "Votar con monedas bloqueadas",
+      "icono": "grupo",
+      "vo": "Capítulo seis. Quién decide en Internet Computer.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo se vota",
+          "nodos": [
+            {
+              "icono": "candado",
+              "label": "Bloqueás ICP",
+              "detalle": "En una neurona",
+              "cue": "en una neurona"
+            },
+            {
+              "icono": "reloj",
+              "label": "Elegís un plazo",
+              "detalle": "De meses a 8 años",
+              "cue": "8 años"
+            },
+            {
+              "icono": "check",
+              "label": "Votás o seguís a otros",
+              "detalle": "Y cobrás premios",
+              "cue": "seguís a otros"
+            }
+          ],
+          "vo": "La gobernanza se llama Sistema Nervioso de la Red. Para votar, bloqueás ICP en una neurona. Elegís un plazo para desbloquearlos, de meses a 8 años: cuanto más largo, más peso y más premios. Y votás vos, o seguís a otros, que votan por vos, y cobrás premios. Esas votaciones deciden casi todo: actualizaciones, nuevos nodos, subredes y premios."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Antes de crear una neurona",
+          "items": [
+            {
+              "text": "Plazos de años",
+              "cue": "pueden ser de años"
+            },
+            {
+              "text": "No se puede deshacer rápido",
+              "cue": "deshacer"
+            },
+            {
+              "text": "Mucho peso en pocos",
+              "cue": "pocos"
+            }
+          ],
+          "consejo": {
+            "text": "Leé el plazo antes de confirmar: tus ICP pueden quedar bloqueados por años.",
+            "cue": "leé el plazo"
+          },
+          "vo": "Antes de crear una neurona: los plazos pueden ser de años, y no se puede deshacer rápido; para sacar las monedas, hay que esperar todo el plazo que elegiste. Y mucho del peso de voto está en pocos, incluida la fundación, que sigue el voto de muchas neuronas. Leé el plazo antes de confirmar: tus ICP pueden quedar bloqueados por años."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cómo se actualiza la red",
+          "nodos": [
+            {
+              "icono": "mensaje",
+              "label": "Alguien propone",
+              "detalle": "Una versión nueva",
+              "cue": "alguien propone"
+            },
+            {
+              "icono": "grupo",
+              "label": "Las neuronas votan",
+              "detalle": "Durante unos días",
+              "cue": "las neuronas votan"
+            },
+            {
+              "icono": "servidor",
+              "label": "Los nodos se actualizan solos",
+              "detalle": "Sin intervención",
+              "cue": "se actualizan solos"
+            }
+          ],
+          "vo": "Cómo se actualiza la red. Alguien propone una versión nueva del software. Las neuronas votan, en general durante unos días. Y si se aprueba, los nodos se actualizan solos, sin que nadie tenga que instalar nada a mano. Es rápido y ordenado, pero significa que una votación puede cambiar cualquier cosa de la red."
+        }
+      ]
+    },
+    {
+      "titulo": "Para qué se usa",
+      "sub": "Apps, chat e identidad",
+      "icono": "carrito",
+      "vo": "Capítulo siete. ¿Para qué se usa Internet Computer?",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Usos comunes",
+          "icono": "carrito",
+          "items": [
+            {
+              "text": "Aplicaciones completas",
+              "detalle": "Redes sociales, juegos",
+              "cue": "aplicaciones completas"
+            },
+            {
+              "text": "Apps creadas por chat",
+              "detalle": "Con inteligencia artificial",
+              "cue": "por chat"
+            },
+            {
+              "text": "Bitcoin y Ethereum rápidos",
+              "detalle": "Con versiones ck",
+              "cue": "versiones ck"
+            }
+          ],
+          "vo": "Sus usos. Aplicaciones completas en la red, como redes sociales, chats o juegos, con su página incluida. Desde 2025, apps creadas por chat: una herramienta llamada Caffeine permite describir una aplicación con palabras y la arma con inteligencia artificial, ya alojada en la red. Y bitcoin y ether rápidos, con sus versiones ck. Su uso es menor que el de las redes grandes, pero muy distinto."
+        },
+        {
+          "kind": "flujo",
+          "head": "Entrar sin contraseña",
+          "nodos": [
+            {
+              "icono": "celular",
+              "label": "Tu huella o tu cara",
+              "detalle": "En tu dispositivo",
+              "cue": "tu huella"
+            },
+            {
+              "icono": "llave",
+              "label": "Una llave de acceso",
+              "detalle": "Que nunca sale de ahí",
+              "cue": "llave de acceso"
+            },
+            {
+              "icono": "check",
+              "label": "Entrás a la app",
+              "detalle": "Con otra identidad por app",
+              "cue": "otra identidad"
+            }
+          ],
+          "vo": "Un detalle que la diferencia: Internet Identity, para entrar sin contraseña. Usás tu huella o tu cara en tu dispositivo, que guarda una llave de acceso que nunca sale de ahí. Y entrás a la aplicación con otra identidad por app, para que las aplicaciones no puedan cruzar tus datos. Es parecido a lo que vimos con las billeteras de Base."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula en esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas de Internet Computer.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "ICP",
+              "color": "#29ABE2",
+              "nombre": "ICP",
+              "rol": "Ciclos, gobernanza y nodos",
+              "cue": "ICP"
+            },
+            {
+              "ticker": "ckBTC",
+              "color": "#F7931A",
+              "nombre": "ckBTC",
+              "rol": "Bitcoin respaldado uno a uno",
+              "cue": "ckBTC"
+            },
+            {
+              "ticker": "ckUSDC",
+              "color": "#2775CA",
+              "nombre": "ckUSDC",
+              "rol": "Dólar digital traído de Ethereum",
+              "cue": "ckUSDC"
+            }
+          ],
+          "vo": "ICP se quema para hacer ciclos, se bloquea para votar y paga a los proveedores de nodos. ckBTC es bitcoin respaldado uno a uno por bitcoins reales que guarda la red. Y ckUSDC es el dólar digital traído de Ethereum con el mismo mecanismo."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "ck",
+              "definicion": "Versión de una moneda de otra red, guardada por Internet Computer",
+              "cue": "ck"
+            },
+            {
+              "termino": "Canasta de monedas",
+              "definicion": "Un promedio de varias monedas del mundo",
+              "cue": "canasta de monedas"
+            }
+          ],
+          "vo": "Dos palabras. ck: viene de clave de cadena, en inglés, y marca la versión de una moneda de otra red, guardada por la propia Internet Computer. Canasta de monedas: un promedio de varias monedas del mundo, como el dólar, el euro y el yuan; a ella está atado el precio de los ciclos, para que no suba y baje con el ICP."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "ICP no es solo una moneda",
+          "items": [
+            {
+              "text": "Se crea por premios",
+              "cue": "se crea"
+            },
+            {
+              "text": "Se quema por uso",
+              "cue": "se quema"
+            },
+            {
+              "text": "El saldo depende del uso real",
+              "cue": "uso real"
+            }
+          ],
+          "consejo": {
+            "text": "Si alguien te dice que se quema mucho, preguntá cuánto se crea.",
+            "cue": "cuánto se crea"
+          },
+          "vo": "ICP tiene dos fuerzas opuestas: se crea por premios a quienes votan y a los nodos, y se quema por uso, al hacer ciclos. Si la cantidad total sube o baja depende del uso real. En los últimos años se crearon más de los que se quemaron, y la comunidad discute cómo bajar los premios. Si alguien te dice que se quema mucho, preguntá cuánto se crea."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Aplicaciones completas en la red",
+                  "cue": "completas"
+                },
+                {
+                  "text": "Gratis para el usuario",
+                  "cue": "gratis"
+                },
+                {
+                  "text": "Bitcoin sin custodio",
+                  "cue": "sin custodio"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Nodos en centros de datos aprobados",
+                  "cue": "aprobados"
+                },
+                {
+                  "text": "Mucho peso de la fundación",
+                  "cue": "fundación"
+                },
+                {
+                  "text": "Diseño complejo",
+                  "cue": "complejo"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: aplicaciones completas en la red, con su página incluida; gratis para el usuario; y bitcoin manejado sin custodio. En contra: nodos en centros de datos aprobados por la gobernanza, lejos de una red donde cualquiera valida; mucho peso de la fundación en las votaciones; y un diseño complejo, difícil de revisar para alguien de afuera."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo tiene sentido?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Probar apps sin servidores",
+                  "cue": "sin servidores"
+                },
+                {
+                  "text": "Entrar sin contraseña",
+                  "cue": "sin contraseña"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Bloquear por años",
+                  "cue": "por años"
+                },
+                {
+                  "text": "Si nadie mantiene la app",
+                  "cue": "nadie mantiene"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para probar aplicaciones sin servidores, o entrar a servicios sin contraseña. Pensalo dos veces antes de bloquear ICP por años, o de guardar datos importantes en una aplicación que nadie mantiene."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Todo en la red",
+              "cue": "esté en la red"
+            },
+            {
+              "text": "Canisters con ciclos",
+              "cue": "canisters"
+            },
+            {
+              "text": "Paga el programa",
+              "cue": "paga el programa"
+            },
+            {
+              "text": "Neuronas para votar",
+              "cue": "neuronas"
+            },
+            {
+              "text": "Bitcoin sin puentes",
+              "cue": "sin puentes"
+            }
+          ],
+          "proximoCue": "Bittensor",
+          "vo": "Recapitulando: Internet Computer quiere que todo esté en la red, incluso la página. Sus programas son canisters, que se pagan con ciclos. Paga el programa, no el usuario. Se gobierna con neuronas, con ICP bloqueados. Y maneja bitcoin sin puentes, con firmas entre muchos nodos. En el próximo video, una red que junta cripto con inteligencia artificial de otra forma: Bittensor, un mercado de inteligencia artificial. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

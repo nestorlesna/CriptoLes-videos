@@ -1,0 +1,36 @@
+TÍTULO
+Velocidad o descentralización: el caso Monad | Cripto desde cero
+
+DESCRIPCIÓN
+MÁS VELOCIDAD, MENOS VALIDADORES
+
+Para ir más rápido, Monad pide computadoras más potentes. Eso deja menos gente validando.
+
+EN ESTE VIDEO
+1. Qué pide Ethereum
+2. Qué pide Monad
+3. Por qué importa
+
+LA IDEA CLAVE
+Más velocidad suele significar menos participantes.
+
+GLOSARIO
+- Validador: quien confirma los bloques.
+- Descentralización: que el control esté repartido entre muchos.
+
+OJO CON
+Con pocos validadores, ponerse de acuerdo para frenar o censurar es más fácil.
+
+SERIE LAS GRANDES REDES · Video completo: Monad: Ethereum en paralelo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Monad #Validadores #Descentralizacion #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+monad, validadores, descentralización, hardware nodos, trilema, mon, criptomonedas en español, cripto desde cero, las grandes redes

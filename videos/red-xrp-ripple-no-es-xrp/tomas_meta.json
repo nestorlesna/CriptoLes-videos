@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.879,
+    "score": 0.903,
+    "faltan": [],
+    "oido": "La empresa Ripple, la moneda X, RP y la red se confunden. Son tres cosas distintas."
+  },
+  {
+    "id": "02",
+    "duration_s": 8.688,
+    "score": 0.71,
+    "faltan": [],
+    "oido": "La empresa Ripple, la moneda SXRP, la red SXRP Leisure, tres nombres, tres funciones."
+  },
+  {
+    "id": "03",
+    "duration_s": 8.843,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Ripple vende software y recibió 80.000 millones de XRP, pero no controla la red, XRP es la moneda, no una acción."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.361,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como un banco, y el dinero que guarda. El banco no es el billete. La empresa Ripple no es la moneda XRP."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.971,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Ripple es una empresa, XRP es una moneda y la red no pertenece a Ripple. Si mezclas los tres te vas a confundir."
+  },
+  {
+    "id": "06",
+    "duration_s": 8.833,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "XRP no da derechos societarios, ni la red paga dividendos. No confundas empresa con moneda, son cosas distintas."
+  },
+  {
+    "id": "07",
+    "duration_s": 7.244,
+    "score": 0.917,
+    "faltan": [],
+    "oido": "La empresa Ripple. La moneda es XRP y la red no es la empresa. Mira el video de XRP LeShare en el canal."
+  }
+]

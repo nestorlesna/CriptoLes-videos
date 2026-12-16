@@ -1,0 +1,36 @@
+TÍTULO
+Fondos tokenizados en Stellar | Cripto desde cero
+
+DESCRIPCIÓN
+UN FONDO EN LA RED
+
+Una gestora de fondos tradicional registra las cuotas de uno de sus fondos en Stellar.
+
+EN ESTE VIDEO
+1. Qué es un fondo del mercado de dinero
+2. Qué cambia en la red
+3. Qué sigue igual
+
+LA IDEA CLAVE
+La blockchain cambia el registro, no las reglas.
+
+GLOSARIO
+- Fondo tokenizado: fondo cuyas cuotas se registran en una blockchain.
+- Bono del Tesoro: deuda del gobierno de Estados Unidos.
+
+OJO CON
+Solo cuentas autorizadas pueden tener esas cuotas, y el emisor puede congelarlas.
+
+SERIE LAS GRANDES REDES · Video completo: Stellar: pagos baratos entre países (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Stellar #Tokenizacion #Fondos #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+tokenización, fondos tokenizados, stellar, franklin templeton, rwa, activos reales, criptomonedas en español, cripto desde cero, las grandes redes

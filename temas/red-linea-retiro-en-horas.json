@@ -1,0 +1,163 @@
+{
+  "slug": "red-linea-retiro-en-horas",
+  "titulo": "Retirar en horas y no en una semana",
+  "nivel": "Redes",
+  "descripcion": "En las redes optimistas, retirar a Ethereum tarda una semana. En las de pruebas, como Linea, horas. Por qué la diferencia.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Linea.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Por qué en Linea retirar tarda horas y no una semana | Cripto desde cero",
+    "descripcion": "RETIROS RÁPIDOS\n\nEn una capa 2 optimista, retirar tarda una semana. En una de pruebas, horas.\n\nEN ESTE VIDEO\n1. Por qué esperan las optimistas\n2. Qué cambia con una prueba\n3. Qué otra cosa demora\n\nLA IDEA CLAVE\nSi ya demostraste que está bien, no hace falta esperar reclamos.\n\nGLOSARIO\n- Retiro: pasar fondos de la capa 2 a Ethereum.\n- Plazo de impugnación: tiempo para reclamar en una red optimista.\n\nOJO CON\nLos puentes rápidos de terceros adelantan el pago, pero suman otro riesgo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Linea #Retiros #CapasDos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "retiro capa 2",
+      "linea retiro",
+      "rollup zk",
+      "rollup optimista",
+      "puente",
+      "ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Horas, no",
+        "una semana"
+      ],
+      "sub": "Retirar desde Linea",
+      "icono": "reloj",
+      "orbita": [
+        "billetera",
+        "check",
+        "red",
+        "bloque"
+      ],
+      "vo": "Retirar de una capa 2 optimista a Ethereum tarda una semana. Desde Linea, horas. ¿Por qué?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Las",
+        "optimistas"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Suponen que está bien",
+          "cue": "suponen"
+        },
+        {
+          "text": "Esperan reclamos",
+          "cue": "Esperan"
+        }
+      ],
+      "vo": "Las redes optimistas suponen que todo está bien y esperan una semana por si alguien reclama."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Las de",
+        "pruebas"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Demuestran antes",
+          "cue": "demuestran"
+        }
+      ],
+      "vo": "Las de pruebas, como Linea, demuestran antes que todo está bien. No hay reclamos que esperar."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Un",
+        "retiro"
+      ],
+      "nodos": [
+        {
+          "icono": "billetera",
+          "label": "Pedís el retiro",
+          "cue": "Pedís"
+        },
+        {
+          "icono": "computadora",
+          "label": "Llega la prueba",
+          "cue": "prueba"
+        },
+        {
+          "icono": "check",
+          "label": "Cobrás en Ethereum",
+          "cue": "Cobrás"
+        }
+      ],
+      "vo": "Pedís el retiro, esperás que llegue la prueba de ese lote y cobrás en Ethereum, en horas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que",
+        "demora"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Generar la prueba",
+          "cue": "generar"
+        }
+      ],
+      "vo": "Lo que demora es generar la prueba, que exige mucho cálculo. Cada año se hace más rápido."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Puentes rápidos",
+      "items": [
+        {
+          "text": "Te adelantan el pago",
+          "cue": "adelantan"
+        },
+        {
+          "text": "Suman otro riesgo",
+          "cue": "riesgo"
+        }
+      ],
+      "consejo": {
+        "text": "Rápido no siempre es gratis.",
+        "cue": "gratis"
+      },
+      "vo": "Existen puentes rápidos de terceros que te adelantan el pago, pero suman otro riesgo. Rápido no siempre es gratis."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Optimistas: una semana",
+          "cue": "semana"
+        },
+        {
+          "text": "Pruebas: horas",
+          "cue": "horas"
+        },
+        {
+          "text": "La prueba es la clave",
+          "cue": "clave"
+        }
+      ],
+      "vo": "Optimistas, una semana; pruebas, horas; y la prueba es la clave. El video completo de Linea está en el canal.",
+      "proximo": "Linea: la capa 2 de los creadores de MetaMask (video completo)"
+    }
+  ]
+}

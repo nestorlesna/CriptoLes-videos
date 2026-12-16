@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "6ff7dcb6abee148da6c298d9811fe28747edc6c9",
+  "esperado": "En 2026, la moneda de TON cambió de nombre. Y volvió a llamarse Gram.",
+  "score": 0.938,
+  "faltan": [],
+  "oido": "En 2026 la moneda de Tom cambió de nombre y volvió a llamarse Gram."
+ },
+ "02": {
+  "sha": "b1bfaa1906ca0d432094f4b3b3126271210fd7d0",
+  "esperado": "En 2018, Telegram la llamó Gram. En 2020 abandonó el proyecto y la comunidad la rebautizó Toncoin.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2018 Telegram la llamó Gram, en 2020 abandonó el proyecto y la comunidad la rebautizó Toncoin."
+ },
+ "03": {
+  "sha": "eeb777b517352ffa1db6d17de138e8dbf7ef32e4",
+  "esperado": "En junio de 2026 se votó el cambio, con un ochenta y uno por ciento a favor. Volvió el nombre Gram.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En junio de 2026 se votó el cambio con un 81% a favor, volvió el nombre GRAM."
+ },
+ "04": {
+  "sha": "7d16c73864118e5cd9549c471c811220079734f7",
+  "esperado": "Cambia el nombre y cómo se muestra. Tus monedas siguen siendo las mismas, en la misma red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cambia el nombre y cómo se muestra, tus monedas siguen siendo las mismas en la misma red."
+ },
+ "05": {
+  "sha": "65f55b95273964c02ddfbd01f19519ffa291e6c4",
+  "esperado": "Es una señal de cercanía: en 2026, Telegram ya figuraba como el mayor validador de la red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es una señal de cercanía. En 2026, Telegram ya figuraba como el mayor validador de la red."
+ },
+ "06": {
+  "sha": "b1cd6c56778f5fb05ff32b637d6b9610750715b0",
+  "esperado": "Los cambios de nombre atraen estafas. Si alguien te pide canjear tus monedas por un enlace, desconfiá.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Los cambios de nombre atraen estafas. Si alguien te pide canjear tus monedas por un enlace, desconfía."
+ },
+ "07": {
+  "sha": "fd23367f7093938dff8b4a0ea5c7416bc72db750",
+  "esperado": "Un nombre con historia. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un nombre con historia, mira el video completo en el canal."
+ }
+}

@@ -1,0 +1,157 @@
+{
+  "slug": "red-mega-un-chef",
+  "titulo": "Un chef que cocina todo",
+  "nivel": "Redes",
+  "descripcion": "En MegaETH una sola máquina muy potente ejecuta todo y las demás copian el resultado. Cómo funciona y qué riesgo tiene.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · MegaETH.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "MegaETH: una máquina ejecuta, las demás copian | Cripto desde cero",
+    "descripcion": "UN CHEF QUE COCINA TODO\n\nEn una blockchain clásica, todas las computadoras hacen todo. En MegaETH, una sola cocina y el resto controla.\n\nEN ESTE VIDEO\n1. Cómo se reparte el trabajo\n2. Por qué es tan rápido\n3. Qué riesgo tiene\n\nLA IDEA CLAVE\nFunciona mientras el chef esté y se porte bien.\n\nGLOSARIO\n- Secuenciador: quien ordena y ejecuta las operaciones.\n- Nodo: computadora que sigue la red.\n\nOJO CON\nSi una sola máquina hace el trabajo, la red depende mucho de quien la opera.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#MegaETH #Nodos #CapasDos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "megaeth",
+      "secuenciador",
+      "nodos especializados",
+      "centralización",
+      "capa 2",
+      "ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un chef",
+        "que cocina todo"
+      ],
+      "sub": "Cómo funciona MegaETH",
+      "icono": "computadora",
+      "orbita": [
+        "grupo",
+        "reloj",
+        "lupa",
+        "cohete"
+      ],
+      "vo": "La mayoría de las blockchains reparten el trabajo entre todos. MegaETH hace lo contrario. ¿Por qué?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo",
+        "clásico"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Todos ejecutan todo"
+        }
+      ],
+      "vo": "En una blockchain clásica, cada computadora ejecuta todas las operaciones. Es lento, pero nadie depende de nadie."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "MegaETH"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Una máquina potente",
+          "cue": "potente"
+        },
+        {
+          "text": "El resto copia",
+          "cue": "copia"
+        }
+      ],
+      "vo": "En MegaETH, una máquina muy potente ejecuta todo al instante, y las demás copian el resultado."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Un chef",
+        "y ayudantes"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Un chef cocina",
+        "cue": "chef"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "lupa",
+        "label": "Otros controlan",
+        "cue": "controlan"
+      },
+      "vo": "Es como una cocina con un chef rapidísimo que cocina todo, mientras otros controlan que el plato salga bien."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Nodos",
+        "livianos"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Computadoras comunes",
+          "cue": "comunes"
+        }
+      ],
+      "vo": "La ventaja: para seguir la red alcanza con computadoras comunes, porque solo copian y revisan."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El riesgo",
+      "items": [
+        {
+          "text": "Si el chef falla",
+          "cue": "falla"
+        },
+        {
+          "text": "Si el chef censura",
+          "cue": "chef"
+        }
+      ],
+      "consejo": {
+        "text": "Todo depende de una máquina.",
+        "cue": "máquina"
+      },
+      "vo": "El riesgo: si el chef falla o decide no atender a alguien, todo depende de una sola máquina."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Uno ejecuta",
+          "cue": "ejecuta"
+        },
+        {
+          "text": "El resto copia",
+          "cue": "copia"
+        },
+        {
+          "text": "Rápido pero concentrado",
+          "cue": "concentrado"
+        }
+      ],
+      "vo": "Uno ejecuta, el resto copia y todo es rápido pero concentrado. El video completo de MegaETH está en el canal.",
+      "proximo": "MegaETH: la apuesta por el tiempo real (video completo)"
+    }
+  ]
+}

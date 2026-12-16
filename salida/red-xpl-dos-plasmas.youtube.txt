@@ -1,0 +1,36 @@
+TÍTULO
+Plasma: dos cosas con el mismo nombre | Cripto desde cero
+
+DESCRIPCIÓN
+DOS PLASMAS
+
+Si buscás Plasma, vas a encontrar dos cosas distintas. Conviene no mezclarlas.
+
+EN ESTE VIDEO
+1. El Plasma de 2017
+2. El Plasma de 2025
+3. Cómo no confundirlas
+
+LA IDEA CLAVE
+Mismo nombre, nada en común.
+
+GLOSARIO
+- Rollup: capa 2 que publica sus datos en Ethereum.
+- Capa 1: red propia, con su propia seguridad.
+
+OJO CON
+Un nombre conocido puede hacerte creer que un proyecto tiene una historia que no tiene.
+
+SERIE LAS GRANDES REDES · Video completo: Plasma: una red hecha para dólares digitales (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Plasma #Ethereum #CapasDos #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+plasma, plasma ethereum, plasma xpl, escalabilidad, rollups, nombres cripto, criptomonedas en español, cripto desde cero, las grandes redes

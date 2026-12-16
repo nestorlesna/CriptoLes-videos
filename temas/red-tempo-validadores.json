@@ -1,0 +1,170 @@
+{
+  "slug": "red-tempo-validadores",
+  "titulo": "Una red donde solo validan empresas",
+  "nivel": "Redes",
+  "descripcion": "Tempo arrancó como una red con permiso: solo validan empresas aprobadas. Qué gana y qué pierde frente a una red abierta.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Tempo.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Red con permiso: solo validan empresas | Cripto desde cero",
+    "descripcion": "RED CON PERMISO\n\nEn Ethereum cualquiera puede validar. En Tempo, solo empresas aprobadas.\n\nEN ESTE VIDEO\n1. Red abierta y red con permiso\n2. Qué gana\n3. Qué pierde\n\nLA IDEA CLAVE\nCómoda y regulada, pero no neutral.\n\nGLOSARIO\n- Validador: quien produce y confirma los bloques.\n- Red con permiso: solo validan participantes aprobados.\n\nOJO CON\nLa apertura futura de una red con permiso es una promesa, no un hecho.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tempo #Validadores #Stripe #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "red con permiso",
+      "permissioned",
+      "validadores",
+      "tempo",
+      "stripe",
+      "descentralización",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Solo",
+        "empresas"
+      ],
+      "sub": "Los validadores de Tempo",
+      "icono": "edificio",
+      "orbita": [
+        "grupo",
+        "candado",
+        "mundo",
+        "balanza"
+      ],
+      "vo": "En Ethereum, cualquiera puede ayudar a validar. En la red de Stripe, solo empresas aprobadas."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Abierta o",
+        "con permiso"
+      ],
+      "a": {
+        "titulo": "Abierta",
+        "icono": "mundo",
+        "items": [
+          {
+            "text": "Cualquiera valida",
+            "cue": "Cualquiera"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Con permiso",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Solo aprobados",
+            "cue": "aprobados"
+          }
+        ]
+      },
+      "vo": "En una red abierta, cualquiera valida. En una red con permiso, solo los participantes aprobados."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "gana"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Cumple reglas",
+          "cue": "reglas"
+        },
+        {
+          "text": "Previsible",
+          "cue": "Previsible"
+        }
+      ],
+      "vo": "Gana que cumple reglas fácilmente y es previsible: los validadores son empresas conocidas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "pierde"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Pocos deciden",
+          "cue": "deciden"
+        },
+        {
+          "text": "Pueden bloquear",
+          "cue": "bloquear"
+        }
+      ],
+      "vo": "Pierde neutralidad: pocos deciden qué entra en cada bloque y pueden bloquear operaciones."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una",
+        "promesa"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Planea abrirse",
+          "cue": "abrirse"
+        }
+      ],
+      "vo": "La red dice que planea abrirse con el tiempo. Hasta que pase, es una promesa."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Qué",
+        "preguntar"
+      ],
+      "items": [
+        {
+          "text": "¿Quién valida?",
+          "cue": "valida"
+        },
+        {
+          "text": "¿Puede bloquearme?",
+          "cue": "Puede"
+        }
+      ],
+      "vo": "Para vos: en cada red, preguntá quién valida y si alguien puede bloquear tus operaciones."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Validan empresas",
+          "cue": "empresas"
+        },
+        {
+          "text": "Cómoda y regulada",
+          "cue": "regulada"
+        },
+        {
+          "text": "No neutral",
+          "cue": "neutral"
+        }
+      ],
+      "vo": "Bloques confirmados por empresas; es cómoda y regulada, pero no neutral. El video completo de Tempo está en el canal.",
+      "proximo": "Tempo: la red de pagos de Stripe (video completo)"
+    }
+  ]
+}

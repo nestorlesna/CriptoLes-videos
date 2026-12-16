@@ -1,0 +1,150 @@
+{
+  "slug": "red-bera-moneda-que-no-se-vende",
+  "titulo": "Una moneda que no se podía vender",
+  "nivel": "Redes",
+  "descripcion": "Berachain premiaba con BGT, una moneda intransferible que solo servía para votar. Por qué se diseñó así y por qué se retiró.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Berachain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "BGT: la moneda de Berachain que no se podía vender | Cripto desde cero",
+    "descripcion": "UNA MONEDA INTRANSFERIBLE\n\nUn premio que no se puede vender. ¿Para qué sirve?\n\nEN ESTE VIDEO\n1. Qué era BGT\n2. Para qué servía\n3. Por qué se retiró\n\nLA IDEA CLAVE\nQue el premio se use para votar, no para vender.\n\nGLOSARIO\n- Moneda intransferible: no se puede vender ni enviar.\n- Delegar: prestar tu voto a otro.\n\nOJO CON\nLas reglas cambian: en 2026 esa moneda dejó de emitirse.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Berachain #BGT #Tokenomics #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "berachain",
+      "bgt",
+      "token intransferible",
+      "proof of liquidity",
+      "bera",
+      "pol next",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "No se",
+        "podía vender"
+      ],
+      "sub": "BGT en Berachain",
+      "icono": "candado",
+      "orbita": [
+        "moneda",
+        "grupo",
+        "pregunta",
+        "regalo"
+      ],
+      "vo": "Una red premiaba con una moneda que no se podía vender ni enviar. ¿Para qué sirve un premio así?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Moneda",
+        "intransferible"
+      ],
+      "terminos": [
+        {
+          "termino": "Intransferible",
+          "definicion": "Queda **atada a tu cuenta**.",
+          "icono": "candado"
+        }
+      ],
+      "vo": "Una moneda intransferible queda atada a tu cuenta: no la podés vender ni mandarle a nadie."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Para qué",
+        "servía"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Votar",
+          "cue": "Votar"
+        },
+        {
+          "text": "Delegar a validadores",
+          "cue": "Delegar"
+        }
+      ],
+      "vo": "Servía para votar y para delegarla a un validador, que así podía dirigir más premios."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "idea"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Que nadie venda el premio",
+          "cue": "premio"
+        }
+      ],
+      "vo": "La idea: que nadie vendiera el premio apenas lo recibía, y que la liquidez se quedara."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En la",
+        "práctica"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Otros premios sí se vendían",
+          "cue": "vendían"
+        }
+      ],
+      "vo": "En la práctica, las aplicaciones pagaban incentivos con otras monedas, y esas sí se vendían."
+    },
+    {
+      "kind": "concepto",
+      "badge": "JULIO 2026",
+      "head": [
+        "Se",
+        "retiró"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Premios en BERA",
+          "cue": "BERA"
+        }
+      ],
+      "vo": "En julio de 2026, la red dejó de emitirla y pasó a premiar con su moneda principal, BERA."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "No se vendía",
+          "cue": "vendía"
+        },
+        {
+          "text": "Servía para votar",
+          "cue": "votar"
+        },
+        {
+          "text": "Se retiró en 2026",
+          "cue": "retiró"
+        }
+      ],
+      "vo": "No se vendía, servía para votar y se retiró en 2026. El video completo de Berachain está en el canal.",
+      "proximo": "Berachain: liquidez como garantía (video completo)"
+    }
+  ]
+}

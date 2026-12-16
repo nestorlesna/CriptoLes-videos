@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil diecisiete, Rípol encerró bajo llave más de cincuenta mil millones de equis erre pe. Te cuento por qué."
+    },
+    {
+      "id": "02",
+      "text": "Todos los equis erre pe se crearon de entrada: cien mil millones. Ochenta mil millones quedaron en la empresa."
+    },
+    {
+      "id": "03",
+      "text": "El miedo era obvio: tanta moneda en una sola mano podía venderse de golpe."
+    },
+    {
+      "id": "04",
+      "text": "Se pusieron en depósitos de garantía que liberan mil millones por mes. Lo que no se usa, vuelve a encerrarse."
+    },
+    {
+      "id": "05",
+      "text": "Es como una alcancía que se abre sola de a poco, en fechas fijas: nadie puede romperla de golpe."
+    },
+    {
+      "id": "06",
+      "text": "Saber cuánto se libera no te dice qué va a pasar con el precio. Información no es consejo."
+    },
+    {
+      "id": "07",
+      "text": "Transparencia, no promesa. Mirá el video completo en el canal."
+    }
+  ]
+}

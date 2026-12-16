@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "La SEC demandó a Rípol en dos mil veinte y el caso duró casi cinco años. Te explico qué se decidió y qué no, sin tecnicismos."
+    },
+    {
+      "id": "02",
+      "text": "La SEC acusó a Rípol de vender equis erre pe sin registrarlo como valor. Rípol dijo que equis erre pe no era un valor. El caso terminó en dos mil veinticinco."
+    },
+    {
+      "id": "03",
+      "text": "La demanda llegó en dos mil veinte. El fallo dividido, en dos mil veintitrés. Hubo apelaciones en dos mil veinticuatro. Y el cierre, en agosto de dos mil veinticinco."
+    },
+    {
+      "id": "04",
+      "text": "El fallo dijo que las ventas a instituciones eran contratos de inversión. No dijo que equis erre pe fuera un valor siempre."
+    },
+    {
+      "id": "05",
+      "text": "Quedó una multa de ciento veinticinco millones, una orden judicial vigente y las apelaciones retiradas."
+    },
+    {
+      "id": "06",
+      "text": "El fallo no declaró legal todo ni absolvió a Rípol. La orden sigue vigente. Leé el fallo completo, no el titular."
+    },
+    {
+      "id": "07",
+      "text": "Demanda en dos mil veinte, fallo dividido en dos mil veintitrés y cierre en dos mil veinticinco. Mirá el video completo en el canal."
+    }
+  ]
+}

@@ -1,0 +1,779 @@
+{
+  "slug": "pi-network",
+  "titulo": "Pi Network: minar desde el celular",
+  "red": "Pi Network",
+  "color": "#8C3FD1",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Repasá la serie completa en el canal",
+  "miniatura": {
+    "ticker": "PI",
+    "titulo": [
+      "Pi Network",
+      "**minar desde**",
+      "**el celular**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Pi Network explicada: ¿se puede minar desde el celular? | Cripto desde cero",
+    "descripcion": "Pi Network — Pi Network prometió algo que sonaba imposible: minar una criptomoneda tocando un botón en el celular, una vez por día. Juntó decenas de millones de usuarios y tardó seis años en abrir su red. Qué es de verdad ese «minado», cómo funciona la red y qué hay que cuidar.\n\nCuadragésima novena entrega de la serie sobre las grandes redes. Con ejemplos claros: por qué tocar un botón no es minar, qué son los círculos de seguridad, por qué hay que verificar la identidad, cómo fue la migración a la red principal, qué pasó cuando se abrió en 2025 y cuáles son las estafas más comunes con su nombre. Último video de la serie.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Pionero: usuario de Pi Network.\n• KYC: verificación de identidad con documentos.\n• Migración: pasar el saldo de la app a la red principal.\n• Frase de recuperación: las palabras que dan acceso total a una billetera.\n\nOJO CON\nNadie de Pi Network te va a pedir tu frase de recuperación. Quien la tenga se lleva todo. Y tocar un botón no es lo mismo que minar. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#PiNetwork #Pi #MinarDesdeElCelular #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "pi network",
+      "pi coin",
+      "qué es pi network",
+      "minar desde el celular",
+      "pi network kyc",
+      "pi migración",
+      "pi network estafa",
+      "pioneros",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 49",
+        "titulo": [
+          "Pi Network",
+          "**minar desde**",
+          "**el celular**"
+        ],
+        "sub": "Un botón por día",
+        "ticker": "PI",
+        "vo": "Seguramente alguien te habló de Pi. Una app que te deja minar una criptomoneda tocando un botón en el celular, una vez por día, sin gastar batería ni plata. Juntó decenas de millones de usuarios en todo el mundo, muchos en países donde casi nadie había tenido cripto. Y tardó seis años en abrir su red. En este último video de la serie vamos a ver qué es de verdad ese minado, cómo funciona la red y qué hay que cuidar. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Tocar un botón es minar?",
+              "cue": "tocar un botón"
+            },
+            {
+              "text": "¿Por qué tardó tanto?",
+              "cue": "tardó tanto"
+            },
+            {
+              "text": "¿Qué hay que cuidar?",
+              "cue": "cuidar"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: si tocar un botón es minar, o es otra cosa con el mismo nombre. Segunda: por qué tardó tanto en abrir su red, cuando otras lo hacen en meses. Tercera: qué hay que cuidar, porque pocas redes tienen tantas estafas usando su nombre."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale",
+      "sub": "Stanford y el Día de Pi",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia de Pi Network.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia",
+          "eventos": [
+            {
+              "fecha": "14 mar 2019",
+              "titulo": "La app",
+              "detalle": "El Día de Pi",
+              "cue": "el 14 de marzo de 2019"
+            },
+            {
+              "fecha": "2021",
+              "titulo": "Red cerrada",
+              "detalle": "Sin salida al exterior",
+              "cue": "red cerrada"
+            },
+            {
+              "fecha": "20 feb 2025",
+              "titulo": "Red abierta",
+              "detalle": "Se puede cambiar",
+              "cue": "En febrero de 2025"
+            },
+            {
+              "fecha": "2025–2026",
+              "titulo": "Migración",
+              "detalle": "Millones de pioneros",
+              "cue": "migración"
+            }
+          ],
+          "vo": "Pi Network la crearon Nicolas Kokkalis y Chengdiao Fan, dos doctores de la Universidad de Stanford. La app salió el 14 de marzo de 2019, el Día de Pi, por el número 3,14. Fines de 2021 abrió una red cerrada: las monedas existían, pero no se podían sacar a otras redes ni cambiar. En febrero de 2025 la red se abrió por fin. Y entre 2025 y 2026 siguió la migración de millones de usuarios."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué creció tanto",
+          "icono": "grupo",
+          "items": [
+            {
+              "text": "Gratis",
+              "detalle": "Sin equipos ni electricidad",
+              "cue": "gratis"
+            },
+            {
+              "text": "Invitaciones",
+              "detalle": "Más ganancia por invitar",
+              "cue": "invitaciones"
+            },
+            {
+              "text": "Promesa a futuro",
+              "detalle": "Algún día va a valer",
+              "cue": "promesa"
+            }
+          ],
+          "vo": "¿Por qué creció tanto? Era gratis: no hacían falta equipos ni electricidad, solo el celular. Crecía por invitaciones: quien invitaba a otros sumaba más monedas, y por eso se habló de Pi en todos lados. Y había una promesa a futuro: algún día esas monedas iban a valer algo. Esa mezcla juntó decenas de millones de personas."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Crecer por invitaciones",
+          "items": [
+            {
+              "text": "Ganás por los que sumás",
+              "cue": "ganás por los que sumás"
+            },
+            {
+              "text": "Promesas de valor futuro",
+              "cue": "valor futuro"
+            }
+          ],
+          "consejo": {
+            "text": "Cuando un proyecto paga más por invitar que por usarlo, mirá con lupa qué hay detrás.",
+            "cue": "mirá con lupa"
+          },
+          "vo": "Un cuidado general con crecer por invitaciones. Cuando ganás por los que sumás, cada usuario se vuelve vendedor, aunque no sepa bien qué vende. Y si además hay promesas de valor futuro, la mezcla se parece a esquemas que terminaron mal. En Pi no se pagaba con plata de los nuevos, pero el patrón de crecimiento es parecido. Cuando un proyecto paga más por invitar que por usarlo, mirá con lupa qué hay detrás."
+        }
+      ]
+    },
+    {
+      "titulo": "¿Es minar?",
+      "sub": "Tocar un botón",
+      "icono": "celular",
+      "vo": "Capítulo tres. Lo que pasa cuando tocás el botón.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos cosas con el mismo nombre",
+          "cols": [
+            {
+              "titulo": "Minar en Bitcoin",
+              "icono": "pico",
+              "items": [
+                {
+                  "text": "Trabajo de computadoras",
+                  "cue": "trabajo de computadoras"
+                },
+                {
+                  "text": "Asegura la red",
+                  "cue": "asegura la red"
+                }
+              ]
+            },
+            {
+              "titulo": "Minar en Pi",
+              "icono": "celular",
+              "items": [
+                {
+                  "text": "Confirmar que seguís activo",
+                  "cue": "seguís activo"
+                },
+                {
+                  "text": "No asegura nada",
+                  "cue": "no asegura nada"
+                }
+              ]
+            }
+          ],
+          "vo": "Dos cosas con el mismo nombre. Minar en Bitcoin es trabajo de computadoras: gastan electricidad en un acertijo, y ese trabajo asegura la red. Minar en Pi es confirmar que seguís activo: tocás el botón y la app te anota monedas. El celular no calcula nada, y no asegura nada. Es más parecido a un programa de puntos que a la minería."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cómo se ganaba Pi",
+          "nodos": [
+            {
+              "icono": "celular",
+              "label": "Tocás el botón",
+              "detalle": "Cada 24 horas",
+              "cue": "cada 24 horas"
+            },
+            {
+              "icono": "grupo",
+              "label": "Sumás por tu equipo",
+              "detalle": "Invitados activos",
+              "cue": "tu equipo"
+            },
+            {
+              "icono": "escudo",
+              "label": "Sumás por tu círculo",
+              "detalle": "Gente de confianza",
+              "cue": "tu círculo"
+            },
+            {
+              "icono": "moneda",
+              "label": "Se anota en la app",
+              "detalle": "No en una blockchain",
+              "cue": "en la app"
+            }
+          ],
+          "vo": "Cómo se ganaba Pi. Tocás el botón cada 24 horas. Sumás por tu equipo, si tus invitados también tocan el botón. Sumás por tu círculo de seguridad, que es una lista de gente de confianza. Y el saldo se anota en la app, en una base de datos de la empresa, no en una blockchain. Para pasarlo a la red, hay que migrar."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Pionero",
+              "definicion": "Así llama Pi a sus usuarios",
+              "cue": "Pionero"
+            },
+            {
+              "termino": "Tasa de minado",
+              "definicion": "Cuántos Pi te anota por hora",
+              "cue": "Tasa de minado"
+            }
+          ],
+          "vo": "Dos palabras. Pionero: así llama Pi Network a sus usuarios. Tasa de minado: cuántos Pi te anota la app por hora, que fue bajando a medida que creció la cantidad de usuarios, parecido a un halving, pero decidido por la empresa."
+        }
+      ]
+    },
+    {
+      "titulo": "KYC y migración",
+      "sub": "Del saldo de la app a la red",
+      "icono": "persona",
+      "vo": "Capítulo cuatro. El paso más difícil: pasar a la red principal.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Del saldo a la red",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Verificás tu identidad",
+              "detalle": "Documento y foto",
+              "cue": "verificás tu identidad"
+            },
+            {
+              "icono": "grupo",
+              "label": "Otros pioneros revisan",
+              "detalle": "Junto con sistemas automáticos",
+              "cue": "otros pioneros revisan"
+            },
+            {
+              "icono": "billetera",
+              "label": "Creás tu billetera",
+              "detalle": "Con 24 palabras",
+              "cue": "24 palabras"
+            },
+            {
+              "icono": "moneda",
+              "label": "Migrás tu saldo",
+              "detalle": "A la red principal",
+              "cue": "migrás tu saldo"
+            }
+          ],
+          "vo": "Del saldo de la app a la red. Primero verificás tu identidad, con un documento y una foto de tu cara. Otros pioneros revisan esos datos, junto con sistemas automáticos. Después creás tu billetera de Pi, que se protege con 24 palabras. Y migrás tu saldo a la red principal. Solo lo que migra se puede usar de verdad."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que generó quejas",
+          "items": [
+            {
+              "text": "Verificaciones demoradas",
+              "cue": "demoradas"
+            },
+            {
+              "text": "Saldos que no migran",
+              "cue": "no migran"
+            },
+            {
+              "text": "Datos en manos de otros",
+              "cue": "en manos de otros"
+            }
+          ],
+          "consejo": {
+            "text": "Antes de subir tu documento, sabé quién lo va a ver y para qué.",
+            "cue": "quién lo va a ver"
+          },
+          "vo": "Lo que generó quejas. Verificaciones demoradas durante meses o años. Saldos que no migran del todo, por reglas que cambian. Y datos en manos de otros: tu documento lo revisan personas que no conocés. La empresa dice que muestra solo partes de cada dato. Antes de subir tu documento, sabé quién lo va a ver y para qué."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "KYC",
+              "definicion": "Conocé a tu cliente: verificar identidad",
+              "cue": "KYC"
+            },
+            {
+              "termino": "Migración",
+              "definicion": "Pasar el saldo de la app a la red",
+              "cue": "Migración"
+            }
+          ],
+          "vo": "Dos palabras. KYC: viene del inglés, conocé a tu cliente, y es la verificación de identidad que piden bancos y casas de cambio. Migración: pasar el saldo de la app, que es solo un número de la empresa, a la red principal, donde queda en tu billetera. Para Pi, sin KYC no hay migración."
+        },
+        {
+          "kind": "flujo",
+          "head": "Si sos pionero",
+          "nodos": [
+            {
+              "icono": "celular",
+              "label": "Revisá tu estado en la app",
+              "detalle": "KYC y migración",
+              "cue": "revisá tu estado"
+            },
+            {
+              "icono": "libro",
+              "label": "Anotá tus 24 palabras en papel",
+              "detalle": "Y guardalas bien",
+              "cue": "en papel"
+            },
+            {
+              "icono": "escudo",
+              "label": "Usá solo la app oficial",
+              "detalle": "Y el sitio oficial",
+              "cue": "app oficial"
+            }
+          ],
+          "vo": "Si sos pionero, tres pasos sencillos. Revisá tu estado en la app, para saber si tu KYC está aprobado y cuánto migraste. Anotá tus 24 palabras en papel, y guardalas en un lugar seguro, nunca en una foto ni en un chat. Y usá solo la app oficial y el sitio oficial, aunque alguien te mande un enlace que parece más rápido."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Círculos de confianza",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Cómo se ponen de acuerdo los nodos.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cómo está armada",
+          "capas": [
+            {
+              "titulo": "La app",
+              "detalle": "Donde está la mayoría",
+              "icono": "celular",
+              "cue": "la app"
+            },
+            {
+              "titulo": "Nodos en computadoras",
+              "detalle": "Corridos por pioneros",
+              "icono": "computadora",
+              "cue": "nodos en computadoras"
+            },
+            {
+              "titulo": "Consenso de Stellar",
+              "detalle": "Adaptado",
+              "icono": "grupo",
+              "cue": "Stellar"
+            },
+            {
+              "titulo": "La red principal",
+              "detalle": "Con su libro de cuentas",
+              "icono": "bloques",
+              "cue": "red principal"
+            }
+          ],
+          "vo": "Abajo de todo está la app, donde está la mayoría de los usuarios, que no corre nada de la red. Más adentro hay nodos en computadoras, corridos por algunos pioneros. Esos nodos usan un consenso de Stellar, adaptado, como el que vimos en el video de Stellar: cada nodo elige en qué otros nodos confía. Y todo termina en la red principal, con su libro de cuentas."
+        },
+        {
+          "kind": "analogia",
+          "head": "Los círculos de seguridad",
+          "a": {
+            "icono": "persona",
+            "label": "Vos",
+            "detalle": "Elegís 3 a 5 personas",
+            "cue": "elegís"
+          },
+          "simbolo": "+",
+          "b": {
+            "icono": "grupo",
+            "label": "Tu círculo",
+            "detalle": "Gente de confianza",
+            "cue": "tu círculo"
+          },
+          "nota": {
+            "text": "Muchos círculos juntos forman una red de confianza.",
+            "cue": "red de confianza"
+          },
+          "vo": "La idea viene de los círculos de seguridad de la app. Vos elegís entre 3 y 5 personas que conocés y en quienes confiás, y esa lista es tu círculo. Muchos círculos juntos forman una red de confianza, que la empresa dice usar para el consenso de Stellar. En la práctica, los nodos que validan son pocos, y los primeros los corrió el propio equipo."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que pocos saben",
+          "items": [
+            {
+              "text": "Pocos nodos validan",
+              "cue": "pocos nodos"
+            },
+            {
+              "text": "El equipo controla mucho",
+              "cue": "controla mucho"
+            },
+            {
+              "text": "Código abierto con demoras",
+              "cue": "código abierto"
+            }
+          ],
+          "consejo": {
+            "text": "Una red con decenas de millones de usuarios puede estar en manos de muy pocos.",
+            "cue": "muy pocos"
+          },
+          "vo": "Lo que pocos saben. Pocos nodos validan de verdad, y el equipo controla mucho de la red y de las reglas. Durante años, el código abierto se publicó con demoras o en partes. Una red con decenas de millones de usuarios puede estar en manos de muy pocos."
+        }
+      ]
+    },
+    {
+      "titulo": "La moneda PI",
+      "sub": "100.000 millones",
+      "icono": "moneda",
+      "vo": "Capítulo seis. Cuántas monedas hay y quién las tiene.",
+      "escenas": [
+        {
+          "kind": "barras",
+          "head": "El reparto planeado",
+          "barras": [
+            {
+              "label": "Pioneros",
+              "valor": 65,
+              "texto": "65 %",
+              "cue": "65 %"
+            },
+            {
+              "label": "Equipo",
+              "valor": 20,
+              "texto": "20 %",
+              "cue": "20 %"
+            },
+            {
+              "label": "Fundación",
+              "valor": 10,
+              "texto": "10 %",
+              "cue": "10 %"
+            },
+            {
+              "label": "Liquidez",
+              "valor": 5,
+              "texto": "5 %",
+              "cue": "5 %"
+            }
+          ],
+          "vo": "Pi tiene un tope de 100.000 millones de monedas. El reparto planeado es así: el 65 % para pioneros, a lo largo de los años. El 20 % para el equipo. El 10 % para la fundación. Y el 5 % para liquidez, para que se pueda cambiar. Gran parte todavía no circula, y se libera de a poco, lo que pesa sobre el mercado."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que pasó al abrirse",
+          "items": [
+            {
+              "text": "Muchos vendieron enseguida",
+              "cue": "vendieron"
+            },
+            {
+              "text": "Grandes casas no la listaron",
+              "cue": "no la listaron"
+            },
+            {
+              "text": "Monedas bloqueadas por años",
+              "cue": "bloqueadas"
+            }
+          ],
+          "consejo": {
+            "text": "Años de tocar un botón no garantizan que algo valga lo que esperabas.",
+            "cue": "no garantizan"
+          },
+          "vo": "Lo que pasó al abrirse, en febrero de 2025. Muchos vendieron enseguida, después de años de espera, y la moneda bajó mucho en pocas semanas. Algunas grandes casas de cambio no la listaron, por dudas sobre la red. Y muchos pioneros tienen monedas bloqueadas por años, porque eligieron bloquearlas para minar más. Años de tocar un botón no garantizan que algo valga lo que esperabas."
+        }
+      ]
+    },
+    {
+      "titulo": "Para qué se usa",
+      "sub": "Apps, pagos y publicidad",
+      "icono": "carrito",
+      "vo": "Capítulo siete. ¿Para qué se usa Pi?",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Usos que propone",
+          "icono": "carrito",
+          "items": [
+            {
+              "text": "Apps dentro de Pi",
+              "detalle": "Con su navegador propio",
+              "cue": "navegador propio"
+            },
+            {
+              "text": "Pagos entre pioneros",
+              "detalle": "Comercios que aceptan Pi",
+              "cue": "comercios"
+            },
+            {
+              "text": "Publicidad en la app",
+              "detalle": "Que paga en Pi",
+              "cue": "publicidad"
+            }
+          ],
+          "vo": "Usos que propone. Apps dentro de Pi, que se abren con su navegador propio, el Pi Browser. Pagos entre pioneros, y comercios que aceptan Pi, sobre todo en grupos locales. Y publicidad en la app, que según la empresa ayuda a sostener el proyecto y a pagar a desarrolladores. El uso real fuera de la comunidad de Pi es todavía chico."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Abierta o cerrada",
+          "cols": [
+            {
+              "titulo": "Red cerrada (2021–2025)",
+              "icono": "candado",
+              "items": [
+                {
+                  "text": "Solo dentro de Pi",
+                  "cue": "se movía dentro de Pi"
+                },
+                {
+                  "text": "Sin casas de cambio",
+                  "cue": "sin casas de cambio"
+                }
+              ]
+            },
+            {
+              "titulo": "Red abierta (2025)",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Conexión con otras redes",
+                  "cue": "otras redes"
+                },
+                {
+                  "text": "Se puede cambiar",
+                  "cue": "se puede cambiar"
+                }
+              ]
+            }
+          ],
+          "vo": "La diferencia entre abierta o cerrada. Durante la red cerrada, de 2021 a 2025, Pi solo se movía dentro de Pi, sin casas de cambio oficiales: cualquier precio que circulaba era inventado o de mercados dudosos. Con la red abierta, desde 2025, hay conexión con otras redes y se puede cambiar en algunas casas."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Listar",
+              "definicion": "Que una casa de cambio sume una moneda",
+              "cue": "Listar"
+            },
+            {
+              "termino": "Desbloqueo",
+              "definicion": "Cuando monedas bloqueadas se liberan",
+              "cue": "Desbloqueo"
+            }
+          ],
+          "vo": "Dos palabras de este mundo. Listar: que una casa de cambio sume una moneda para comprar y vender; que no la liste no dice que sea mala, pero sí que tuvo dudas. Desbloqueo: cuando monedas que estaban bloqueadas se liberan y pueden venderse; en Pi, como en otras redes, hay desbloqueos programados durante años."
+        }
+      ]
+    },
+    {
+      "titulo": "Estafas con el nombre Pi",
+      "sub": "Lo más importante del video",
+      "icono": "alerta",
+      "vo": "Capítulo ocho. Las estafas más comunes.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "La estafa más común",
+          "nodos": [
+            {
+              "icono": "mensaje",
+              "label": "Te escriben",
+              "detalle": "Soporte, ayuda, premio",
+              "cue": "te escriben"
+            },
+            {
+              "icono": "llave",
+              "label": "Te piden las 24 palabras",
+              "detalle": "Para verificar o migrar",
+              "cue": "te piden las 24 palabras"
+            },
+            {
+              "icono": "cruz",
+              "label": "Vacían tu billetera",
+              "detalle": "En segundos",
+              "cue": "vacían tu billetera"
+            }
+          ],
+          "vo": "La estafa más común. Te escriben por redes o mensajes, diciendo que son soporte, que te ayudan a migrar o que ganaste un premio. Te piden las 24 palabras de tu billetera, para verificar o para destrabar tu saldo. Y con eso vacían tu billetera en segundos. Nadie de Pi Network te va a pedir esas palabras, nunca."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Otras estafas",
+          "items": [
+            {
+              "text": "Billeteras y apps falsas",
+              "cue": "apps falsas"
+            },
+            {
+              "text": "Comprar Pi antes de tiempo",
+              "cue": "antes de tiempo"
+            },
+            {
+              "text": "Te cobran por migrar",
+              "cue": "cobran por migrar"
+            }
+          ],
+          "consejo": {
+            "text": "Tus 24 palabras son tu billetera: el que las tiene, tiene tus monedas.",
+            "cue": "tus 24 palabras"
+          },
+          "vo": "Otras estafas: billeteras y apps falsas que copian el diseño de Pi. Gente que vendía Pi antes de tiempo, cuando la red estaba cerrada, prometiendo entregarlas después. Y los que te cobran por migrar o por acelerar tu verificación. Tus 24 palabras son tu billetera: el que las tiene, tiene tus monedas."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Frase de recuperación",
+              "definicion": "Las palabras que dan acceso total",
+              "cue": "Frase de recuperación"
+            },
+            {
+              "termino": "Suplantación",
+              "definicion": "Hacerse pasar por otro",
+              "cue": "Suplantación"
+            }
+          ],
+          "vo": "Dos palabras para cerrar este capítulo. Frase de recuperación: las palabras que dan acceso total a una billetera, como vimos al principio del curso; en Pi son 24. Suplantación: hacerse pasar por otro, como una empresa o un soporte técnico, para que confíes. Casi todas las estafas con cripto mezclan las dos."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Acercó cripto a millones",
+                  "cue": "acercó"
+                },
+                {
+                  "text": "Fácil de usar",
+                  "cue": "fácil de usar"
+                },
+                {
+                  "text": "Sin gastar plata para empezar",
+                  "cue": "sin gastar"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Minar es solo un nombre",
+                  "cue": "solo un nombre"
+                },
+                {
+                  "text": "Muy centralizada",
+                  "cue": "centralizada"
+                },
+                {
+                  "text": "Muchas estafas alrededor",
+                  "cue": "estafas"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: acercó cripto a millones de personas que nunca habían usado una billetera; es fácil de usar; y se empieza sin gastar plata. En contra: minar es solo un nombre, no hay trabajo que asegure la red; es muy centralizada, con pocos nodos y mucho poder del equipo; y hay muchas estafas alrededor de su comunidad."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo tiene sentido?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Entender lo que ya tenés",
+                  "cue": "lo que ya tenés"
+                },
+                {
+                  "text": "Aprender a cuidar una billetera",
+                  "cue": "aprender"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Pagar para conseguir Pi",
+                  "cue": "pagar"
+                },
+                {
+                  "text": "Invitar a otros con promesas",
+                  "cue": "invitar"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para entender lo que ya tenés, si sos pionero, o para aprender a cuidar una billetera. Pensalo dos veces antes de pagar para conseguir Pi, o de invitar a otros con promesas de que van a ganar."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y cierre de la serie",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos, y cerramos la serie.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Tocar no es minar",
+              "cue": "no es minar"
+            },
+            {
+              "text": "Saldo en la app",
+              "cue": "saldo"
+            },
+            {
+              "text": "KYC para migrar",
+              "cue": "migrar"
+            },
+            {
+              "text": "Pocos controlan la red",
+              "cue": "pocos"
+            },
+            {
+              "text": "Nunca des tus 24 palabras",
+              "cue": "24 palabras"
+            }
+          ],
+          "proximoCue": "repasar",
+          "vo": "Recapitulando: tocar un botón no es minar, es confirmar que seguís activo. El saldo vive en la app hasta que migra. Para migrar hace falta KYC. Pocos controlan la red. Y nunca des tus 24 palabras. Con este video termina la serie de las grandes redes, que fue de Bitcoin a Pi. Si te perdiste alguna, podés repasar la serie completa en el canal. Gracias por llegar hasta acá."
+        }
+      ]
+    }
+  ]
+}

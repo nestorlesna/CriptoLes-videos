@@ -1,0 +1,149 @@
+{
+  "slug": "red-hbar-50-mil-millones",
+  "titulo": "50.000 millones creados de una vez",
+  "nivel": "Redes",
+  "descripcion": "Todos los HBAR que van a existir se crearon en 2018. La mayoría quedó en una tesorería que los libera de a poco. Qué mirar.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hedera.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "HBAR: 50.000 millones creados de una vez | Cripto desde cero",
+    "descripcion": "50.000 MILLONES CREADOS DE UNA VEZ\n\nNo hay HBAR nuevos: los 50.000 millones se crearon en 2018 y una tesorería los libera de a poco.\n\nEN ESTE VIDEO\n1. Sin emisión nueva\n2. La tesorería\n3. Qué mirar\n\nLA IDEA CLAVE\nSin inflación de la red, pero con liberaciones.\n\nGLOSARIO\n- Tesorería: monedas guardadas por quien gobierna la red.\n- Circulación: monedas que ya se pueden mover.\n\nOJO CON\nQue no se creen monedas nuevas no impide que aumenten las que circulan.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hedera #HBAR #Tokenomics #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "hbar",
+      "hbar supply",
+      "hedera",
+      "tesorería",
+      "50 mil millones",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "50.000",
+        "millones"
+      ],
+      "sub": "La moneda de Hedera",
+      "icono": "moneda",
+      "orbita": [
+        "candado",
+        "edificio",
+        "reloj",
+        "grafico"
+      ],
+      "vo": "En la mayoría de las redes se crean monedas nuevas todo el tiempo. En Hedera, ninguna. Te cuento."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2018",
+      "head": [
+        "De una",
+        "vez"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "50.000 millones",
+          "cue": "50.000 millones"
+        }
+      ],
+      "vo": "En 2018 se crearon de una vez 50.000 millones de HBAR. Son todos los que van a existir."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "tesorería"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Controlada por el consejo",
+          "cue": "consejo"
+        }
+      ],
+      "vo": "La mayoría quedó en una tesorería controlada por el consejo, que los libera de a poco."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Para",
+        "qué"
+      ],
+      "items": [
+        {
+          "text": "Desarrollo",
+          "cue": "desarrollo"
+        },
+        {
+          "text": "Promoción",
+          "cue": "promoción"
+        },
+        {
+          "text": "Premios",
+          "cue": "premios"
+        }
+      ],
+      "vo": "Se liberan para el desarrollo, fondos de promoción y premios a quienes participan."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Más en",
+        "circulación"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Crece con los años",
+          "cue": "crece"
+        }
+      ],
+      "vo": "Así, la cantidad en circulación crece con los años, aunque no se creen monedas nuevas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Qué mirar",
+      "items": [
+        {
+          "text": "Cuánto falta liberar",
+          "cue": "cuánto falta"
+        }
+      ],
+      "consejo": "Y quién lo decide.",
+      "vo": "Mirá cuánto falta liberar y quién lo decide. En Hedera, el consejo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "50.000 millones",
+          "cue": "50.000"
+        },
+        {
+          "text": "Una tesorería",
+          "cue": "tesorería"
+        },
+        {
+          "text": "Liberación de a poco",
+          "cue": "de a poco"
+        }
+      ],
+      "vo": "50.000 millones, una tesorería, y liberación de a poco. El video completo de Hedera está en el canal.",
+      "proximo": "Hedera: una red gobernada por empresas (video completo)"
+    }
+  ]
+}

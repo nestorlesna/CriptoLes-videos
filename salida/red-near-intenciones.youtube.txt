@@ -1,0 +1,36 @@
+TÍTULO
+Near Intents: decí qué querés, no cómo | Cripto desde cero
+
+DESCRIPCIÓN
+INTENCIONES
+
+En vez de armar cada paso de un cambio entre redes, decís qué querés lograr.
+
+EN ESTE VIDEO
+1. Qué es una intención
+2. Quién la cumple
+3. Qué mirar
+
+LA IDEA CLAVE
+Como pedir un viaje: decís adónde, no por qué calles.
+
+GLOSARIO
+- Intención: el resultado que querés lograr.
+- Resolvedor: quien compite por cumplirla.
+
+OJO CON
+Compará el resultado final: lo que recibís es lo que importa.
+
+SERIE LAS GRANDES REDES · Video completo: Near: una red pensada para ser fácil (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Near #Intents #DeFi #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+near intents, intenciones, cross-chain, near, solvers, intercambio entre redes, criptomonedas en español, cripto desde cero, las grandes redes

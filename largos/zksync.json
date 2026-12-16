@@ -1,0 +1,736 @@
+{
+  "slug": "zksync",
+  "titulo": "zkSync: pruebas matemáticas en vez de confianza",
+  "red": "zkSync",
+  "color": "#8C8DFC",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Starknet: la red de las pruebas STARK",
+  "miniatura": {
+    "ticker": "ZK",
+    "titulo": [
+      "zkSync",
+      "**pruebas en vez**",
+      "**de confianza**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "zkSync explicado: pruebas matemáticas en vez de confianza | Cripto desde cero",
+    "descripcion": "zkSync — La capa 2 que, en vez de confiar y dejar una semana para reclamar, demuestra con matemática que cada lote de operaciones es correcto. Historia, cuentas inteligentes, el token ZK y los bancos.\n\nDecimonovena entrega de la serie sobre las grandes redes. Con ejemplos claros: cómo se demuestra algo sin rehacer el trabajo, por qué una billetera puede pagar comisiones con dólares digitales, qué salió mal en el reparto del token y por qué, aun con pruebas matemáticas, la red todavía depende mucho de su equipo.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Prueba de validez: demostración matemática de que un lote de operaciones es correcto.\n• Probador: computadora que genera esa prueba.\n• Abstracción de cuentas: billeteras que son contratos con reglas propias.\n• ZK Stack: el código de zkSync para armar otras redes.\n\nOJO CON\nLas pruebas matemáticas protegen las cuentas, no te protegen de un equipo que puede actualizar el código sin aviso largo. zkSync Era sigue en la etapa cero. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#zkSync #ZK #ConocimientoCero #CapasDos #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "zksync",
+      "zksync explicado",
+      "qué es zksync",
+      "zk token",
+      "zksync era",
+      "rollup zk",
+      "conocimiento cero",
+      "abstracción de cuentas",
+      "capa 2 ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 19",
+        "titulo": [
+          "zkSync",
+          "**pruebas en vez**",
+          "**de confianza**"
+        ],
+        "sub": "Demostrar en vez de confiar",
+        "ticker": "ZK",
+        "vo": "En los videos de Base, Arbitrum y Optimism vimos redes optimistas: suponen que todo está bien y dejan una semana para que alguien reclame. zkSync hace lo contrario. No supone nada: cada lote de operaciones viene con una prueba matemática de que las cuentas están bien, y Ethereum la revisa en segundos. Si la prueba es correcta, no hace falta esperar a que nadie reclame. En este video vamos a ver quién creó zkSync, cómo se demuestra algo sin rehacer el trabajo, por qué sus billeteras son inteligentes de fábrica, qué salió mal con su token y por qué, a pesar de tanta matemática, la red todavía depende mucho de su equipo. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Cómo se demuestra sin rehacer?",
+              "cue": "cómo se demuestra"
+            },
+            {
+              "text": "¿Qué tiene de especial su billetera?",
+              "cue": "billetera"
+            },
+            {
+              "text": "¿Quién manda todavía?",
+              "cue": "quién manda"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: cómo se demuestra que miles de operaciones están bien sin que Ethereum tenga que rehacerlas. Segunda: qué tiene de especial una billetera en zkSync, que puede pagar comisiones con otra moneda o recuperarse sin frase. Tercera: quién manda todavía, si la seguridad es matemática. Las tres respuestas muestran por qué estas redes se ven como el futuro de Ethereum, y también por qué todavía no llegaron."
+        }
+      ]
+    },
+    {
+      "titulo": "Matter Labs y los primeros años",
+      "sub": "Una empresa obsesionada con las pruebas",
+      "icono": "edificio",
+      "vo": "Capítulo dos. zkSync es obra de una empresa llamada Matter Labs.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De la primera red a Era",
+          "eventos": [
+            {
+              "fecha": "2018",
+              "titulo": "Matter Labs",
+              "detalle": "Alex Gluchowski y su equipo",
+              "cue": "Matter Labs"
+            },
+            {
+              "fecha": "jun 2020",
+              "titulo": "La primera red",
+              "detalle": "Solo pagos, luego llamada Lite",
+              "cue": "En junio de 2020"
+            },
+            {
+              "fecha": "mar 2023",
+              "titulo": "zkSync Era",
+              "detalle": "Con contratos",
+              "cue": "En marzo de 2023"
+            },
+            {
+              "fecha": "jun 2024",
+              "titulo": "Token ZK",
+              "detalle": "Y su gobierno",
+              "cue": "En junio de 2024"
+            },
+            {
+              "fecha": "may 2026",
+              "titulo": "Cierra Lite",
+              "detalle": "Queda Era",
+              "cue": "En mayo de 2026"
+            }
+          ],
+          "vo": "Matter Labs nació hacia 2018, con Alex Gluchowski al frente, un programador nacido en Ucrania, con la idea de llevar a la práctica las pruebas de conocimiento cero. En junio de 2020 lanzó su primera red, que solo servía para pagos y envíos, y que después se llamó Lite. En marzo de 2023 abrió zkSync Era, la red con contratos, compatible con las aplicaciones de Ethereum. En junio de 2024 llegó el token ZK. Y en mayo de 2026 cerró Lite, la red original, para concentrar todo en Era y en las redes nuevas."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Optimista contra conocimiento cero",
+          "cols": [
+            {
+              "titulo": "Optimista",
+              "icono": "reloj",
+              "items": [
+                {
+                  "text": "Supone que está bien",
+                  "cue": "supone"
+                },
+                {
+                  "text": "Una semana para reclamar",
+                  "cue": "una semana"
+                }
+              ]
+            },
+            {
+              "titulo": "Conocimiento cero",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Demuestra que está bien",
+                  "cue": "demuestra"
+                },
+                {
+                  "text": "Retiro en horas",
+                  "cue": "horas"
+                }
+              ]
+            }
+          ],
+          "vo": "La diferencia con las redes optimistas es de filosofía. Una red optimista supone que todo está bien y deja una semana para que alguien reclame. Una red de conocimiento cero demuestra que está bien antes de aceptar el resultado. Por eso, cuando todo funciona, retirar a Ethereum desde zkSync lleva horas, no una semana. El costo es otro: generar esas pruebas exige computadoras potentes y una matemática mucho más difícil de revisar."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona una prueba de validez",
+      "sub": "Demostrar sin rehacer",
+      "icono": "lupa",
+      "vo": "Capítulo tres. Lo más difícil de explicar, con un ejemplo cotidiano.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "El sudoku",
+          "a": {
+            "icono": "libro",
+            "label": "Resolver un sudoku",
+            "detalle": "Lleva mucho tiempo",
+            "cue": "Resolver"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "check",
+            "label": "Comprobar la solución",
+            "detalle": "Lleva segundos",
+            "cue": "comprobar que una solución"
+          },
+          "nota": {
+            "text": "La prueba hace que comprobar sea barato, aunque calcular sea caro.",
+            "cue": "comprobar sea barato"
+          },
+          "vo": "Pensá en un sudoku difícil. Resolverlo puede llevarte una hora. Pero comprobar que una solución está bien lleva segundos: mirás filas, columnas y cuadros. Las pruebas de validez explotan esa diferencia, llevada al extremo. Una computadora potente hace todo el trabajo y genera una prueba corta. Ethereum, en vez de rehacer el trabajo, solo comprueba la prueba. La prueba hace que comprobar sea barato, aunque calcular sea caro."
+        },
+        {
+          "kind": "flujo",
+          "head": "La vida de un lote",
+          "nodos": [
+            {
+              "icono": "servidor",
+              "label": "Secuenciador",
+              "detalle": "Ordena las operaciones",
+              "cue": "secuenciador"
+            },
+            {
+              "icono": "chip",
+              "label": "Probador",
+              "detalle": "Genera la prueba",
+              "cue": "probador"
+            },
+            {
+              "icono": "diario",
+              "label": "Verificador",
+              "detalle": "Un contrato en Ethereum",
+              "cue": "verificador"
+            },
+            {
+              "icono": "check",
+              "label": "Final",
+              "detalle": "Sin esperar reclamos",
+              "cue": "queda final"
+            }
+          ],
+          "vo": "Así vive un lote. El secuenciador recibe y ordena las operaciones, y te confirma en segundos. Después, el probador, una computadora muy potente, toma ese lote y genera la prueba de que cada operación siguió las reglas. Esa prueba, junto con los datos necesarios, se manda a un contrato verificador en Ethereum. Si la prueba es válida, el lote queda final, sin esperar reclamos. Si es falsa, Ethereum la rechaza: no hay forma de hacer pasar una cuenta mal hecha."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Conocimiento cero",
+              "definicion": "Probar algo sin mostrar todos los detalles",
+              "cue": "Conocimiento cero"
+            },
+            {
+              "termino": "Probador",
+              "definicion": "La computadora que genera la prueba",
+              "cue": "Probador"
+            },
+            {
+              "termino": "Verificador",
+              "definicion": "El contrato en Ethereum que la comprueba",
+              "cue": "Verificador"
+            }
+          ],
+          "vo": "Tres palabras. Conocimiento cero significa poder probar algo sin mostrar todos los detalles, aunque en estas redes la idea más usada es la de la prueba corta, no tanto la de esconder. Probador es la computadora que genera la prueba: hoy suele ser de la propia empresa. Verificador es el contrato en Ethereum que la comprueba. El probador puede ser lento o caro, pero no puede mentir: si la prueba no cierra, el verificador la rechaza."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué no todas son así",
+          "icono": "pregunta",
+          "items": [
+            {
+              "text": "Generar pruebas es caro",
+              "detalle": "Necesita equipos potentes",
+              "cue": "Generar pruebas es caro"
+            },
+            {
+              "text": "La matemática es nueva",
+              "detalle": "Pocos pueden revisarla",
+              "cue": "La matemática es nueva"
+            },
+            {
+              "text": "Copiar a Ethereum fue difícil",
+              "detalle": "Llevó años",
+              "cue": "Copiar a Ethereum"
+            }
+          ],
+          "vo": "Si es tan bueno, ¿por qué no todas las capas 2 son así? Tres motivos. Generar pruebas es caro: necesita equipos potentes, aunque cada año se abarata. La matemática es nueva: pocas personas en el mundo pueden revisar a fondo un sistema así, y un error en el probador o en el verificador podría pasar inadvertido. Y copiar a Ethereum fue difícil: hacer que las aplicaciones de Ethereum funcionen igual dentro de una prueba llevó años de trabajo."
+        }
+      ]
+    },
+    {
+      "titulo": "Cuentas inteligentes de fábrica",
+      "sub": "La billetera es un programa",
+      "icono": "billetera",
+      "vo": "Capítulo cuatro. zkSync tiene otra diferencia que se nota más en el día a día: sus cuentas.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos tipos de cuenta",
+          "cols": [
+            {
+              "titulo": "Cuenta común",
+              "icono": "llave",
+              "items": [
+                {
+                  "text": "Una clave, una firma",
+                  "cue": "clave"
+                },
+                {
+                  "text": "Comisión en ether",
+                  "cue": "comisión"
+                }
+              ]
+            },
+            {
+              "titulo": "Cuenta inteligente",
+              "icono": "codigo",
+              "items": [
+                {
+                  "text": "Reglas a medida",
+                  "cue": "reglas a medida"
+                },
+                {
+                  "text": "Comisión con otra moneda",
+                  "cue": "otra moneda"
+                }
+              ]
+            }
+          ],
+          "vo": "En Ethereum, una cuenta común depende de una sola clave: quien la tiene, firma. Y la comisión se paga en ether. En zkSync, todas las cuentas pueden ser inteligentes desde el principio: son pequeños programas con reglas a medida. Eso se llama abstracción de cuentas. En la práctica, permite pagar la comisión con otra moneda, como un dólar digital, o que una aplicación la pague por vos. Para alguien nuevo, es la diferencia entre poder usar la red enseguida o tener que conseguir ether primero."
+        },
+        {
+          "kind": "ideas",
+          "head": "Lo que permite",
+          "icono": "billetera",
+          "items": [
+            {
+              "text": "Recuperar el acceso",
+              "detalle": "Con personas de confianza",
+              "cue": "Recuperar el acceso"
+            },
+            {
+              "text": "Límites de gasto",
+              "detalle": "Como en una tarjeta",
+              "cue": "Límites de gasto"
+            },
+            {
+              "text": "Varias firmas",
+              "detalle": "Para cuentas compartidas",
+              "cue": "Varias firmas"
+            }
+          ],
+          "vo": "Además, permite cosas que en una cuenta común no existen. Recuperar el acceso con ayuda de personas de confianza, si perdés tu clave. Poner límites de gasto diarios, como en una tarjeta. O pedir varias firmas para mover fondos, algo útil en cuentas compartidas o de empresas. Ojo: cada regla es código, y un error en ese código es un riesgo nuevo. Más funciones también significa más cosas que pueden salir mal."
+        }
+      ]
+    },
+    {
+      "titulo": "El token ZK y su reparto",
+      "sub": "Votos, polémica y una llave robada",
+      "icono": "moneda",
+      "vo": "Capítulo cinco. El token llegó tarde y con ruido.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "El token ZK",
+          "datos": [
+            {
+              "valor": "jun 2024",
+              "etiqueta": "lanzamiento",
+              "cue": "junio de 2024"
+            },
+            {
+              "valor": "21.000 M",
+              "etiqueta": "ZK en total",
+              "cue": "21.000 millones"
+            },
+            {
+              "valor": "ETH",
+              "etiqueta": "paga las comisiones",
+              "cue": "se siguen pagando en ether"
+            }
+          ],
+          "vo": "El token ZK se lanzó en junio de 2024, con un total de 21.000 millones de unidades. Como en las otras capas 2, las comisiones se siguen pagando en ether: ZK sirve para votar en el gobierno de la red. Una parte se repartió entre usuarios, y ahí empezó el problema. Durante 2025 y 2026 hubo propuestas para que el token tuviera más funciones, como un piloto en el que quienes lo bloqueaban recibían recompensas, pero su papel siguió siendo discutido."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Un reparto con muchos enojados",
+          "items": [
+            {
+              "text": "Filtros contra cuentas falsas",
+              "cue": "cuentas falsas"
+            },
+            {
+              "text": "Muchos usuarios quedaron afuera",
+              "cue": "quedaron afuera"
+            },
+            {
+              "text": "Otros se llevaron mucho con poco uso",
+              "cue": "poco uso"
+            }
+          ],
+          "consejo": {
+            "text": "Usar una red esperando un reparto es una apuesta, no un ingreso.",
+            "cue": "una apuesta"
+          },
+          "vo": "El reparto dejó muchos enojados. Para frenar a quienes creaban cientos de cuentas falsas para cobrar más veces, se aplicaron filtros. Algunos usuarios reales quedaron afuera, y otros, con poco uso, se llevaron bastante. Durante meses, miles de personas habían usado la red solo esperando el premio. La lección sirve para cualquier red: usar una red esperando un reparto es una apuesta, no un ingreso."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "La llave del administrador",
+          "items": [
+            {
+              "text": "Una cuenta de administración comprometida",
+              "cue": "cuenta de administración"
+            },
+            {
+              "text": "Emitió tokens del reparto no reclamados",
+              "cue": "reparto"
+            },
+            {
+              "text": "Se recuperó la mayor parte",
+              "cue": "mayor parte"
+            }
+          ],
+          "consejo": {
+            "text": "Las pruebas matemáticas no protegen las llaves de las personas.",
+            "cue": "llaves de las personas"
+          },
+          "vo": "En abril de 2025 hubo otro problema. Alguien comprometió una cuenta de administración del contrato del reparto y emitió tokens que nadie había reclamado, por unos cinco millones de dólares. La red en sí no falló: las cuentas de los usuarios estaban a salvo, y después se recuperó la mayor parte. Pero mostró algo importante: las pruebas matemáticas no protegen las llaves de las personas que administran."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Probador, verificador y etapa cero",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo seis, modo técnico. Qué protege a tus fondos y qué no.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cuatro piezas",
+          "capas": [
+            {
+              "titulo": "Secuenciador",
+              "detalle": "Uno solo, de la empresa",
+              "icono": "servidor",
+              "cue": "secuenciador"
+            },
+            {
+              "titulo": "Probador",
+              "detalle": "Nuevas versiones más rápidas y baratas",
+              "icono": "chip",
+              "cue": "probador"
+            },
+            {
+              "titulo": "Verificador en Ethereum",
+              "detalle": "Rechaza pruebas falsas",
+              "icono": "diario",
+              "cue": "verificador"
+            },
+            {
+              "titulo": "Llaves de actualización",
+              "detalle": "Pueden cambiar el código",
+              "icono": "llave",
+              "cue": "llaves de actualización"
+            }
+          ],
+          "vo": "Por dentro hay cuatro piezas. El secuenciador, que es uno solo y lo opera la empresa. El probador, que fue cambiando: en 2023 llegó una versión más eficiente y en 2025 otra mucho más rápida, capaz de generar pruebas con equipos comunes. El verificador en Ethereum, que rechaza cualquier prueba falsa. Y las llaves de actualización: un grupo que puede cambiar el código de la red. Esa última pieza es la que define cuánto confiás en el equipo."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "¿Por qué etapa cero?",
+          "items": [
+            {
+              "text": "El código se puede cambiar rápido",
+              "cue": "cambiar rápido"
+            },
+            {
+              "text": "No hay tiempo para salir antes",
+              "cue": "tiempo"
+            },
+            {
+              "text": "Un solo secuenciador"
+            }
+          ],
+          "consejo": {
+            "text": "Matemática fuerte, gobierno todavía centralizado.",
+            "cue": "todavía centralizado"
+          },
+          "vo": "Parece raro, pero a fines de 2026 la escala pública de capas 2 ponía a zkSync Era en la etapa cero, por debajo de Arbitrum y Optimism. ¿Por qué? Porque el código de la red se puede cambiar rápido, sin dar a los usuarios tiempo suficiente para salir si no están de acuerdo. Si alguien cambiara el verificador por uno que acepte cualquier cosa, la prueba dejaría de proteger. Matemática fuerte, gobierno todavía centralizado."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos términos",
+          "terminos": [
+            {
+              "termino": "Etapa cero",
+              "definicion": "La capa 2 todavía depende del todo de su equipo",
+              "cue": "Etapa cero"
+            },
+            {
+              "termino": "Ventana de salida",
+              "definicion": "Tiempo para retirarte antes de un cambio de código",
+              "cue": "ventana de salida"
+            }
+          ],
+          "vo": "Dos términos para cerrar el capítulo. Etapa cero significa que la capa 2 todavía depende del todo de su equipo: si el equipo quisiera hacer algo malo, el sistema no te protegería. Ventana de salida es el tiempo que te dan para retirarte antes de que entre en vigor un cambio de código. Cuanto más larga, más protegido estás, porque podés irte si no te gusta lo que viene."
+        }
+      ]
+    },
+    {
+      "titulo": "Una red de redes y los bancos",
+      "sub": "ZK Stack y cadenas privadas",
+      "icono": "red",
+      "vo": "Capítulo siete. Como Optimism y Arbitrum, zkSync también ofrece su código para armar otras redes.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Muchas redes, una prueba",
+          "nodos": [
+            {
+              "icono": "bloques",
+              "label": "Cadenas con ZK Stack",
+              "cue": "ZK Stack"
+            },
+            {
+              "icono": "chip",
+              "label": "Pruebas",
+              "detalle": "Cada una genera la suya",
+              "cue": "cada una genera"
+            },
+            {
+              "icono": "diario",
+              "label": "Ethereum",
+              "detalle": "Las verifica",
+              "cue": "Ethereum las verifica"
+            }
+          ],
+          "vo": "El código se llama ZK Stack. Con él, empresas y proyectos arman cadenas propias, y cada una genera sus pruebas. Ethereum las verifica, y las cadenas se pueden conectar entre sí con menos puentes de terceros. La idea es una red de redes, donde moverse de una cadena a otra sea casi como moverse dentro de una sola. Varias redes la usan, aunque ninguna creció tanto como las de la familia de Optimism o de Arbitrum."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Pública o privada",
+          "cols": [
+            {
+              "titulo": "Cadena pública",
+              "icono": "mundo",
+              "items": [
+                {
+                  "text": "Cualquiera ve y usa",
+                  "cue": "cualquiera ve"
+                },
+                {
+                  "text": "Datos a la vista",
+                  "cue": "a la vista"
+                }
+              ]
+            },
+            {
+              "titulo": "Cadena privada para bancos",
+              "icono": "banco",
+              "items": [
+                {
+                  "text": "Solo entran autorizados",
+                  "cue": "autorizados"
+                },
+                {
+                  "text": "La prueba llega a Ethereum",
+                  "cue": "la prueba llega"
+                }
+              ]
+            }
+          ],
+          "vo": "Una novedad de 2025 y 2026 son las cadenas privadas para bancos. En una cadena pública, cualquiera ve y usa todo, con los datos a la vista. En una cadena privada, solo entran participantes autorizados y los datos no se publican. Pero la prueba llega a Ethereum: así el banco puede mostrar que sus cuentas están bien sin mostrar quién le pagó a quién. Matter Labs firmó acuerdos con bancos para esto. Una crítica: esos acuerdos no le dejaban nada claro al token ZK."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cuando una red cierra",
+          "nodos": [
+            {
+              "icono": "mensaje",
+              "label": "Aviso",
+              "detalle": "Meses antes",
+              "cue": "aviso"
+            },
+            {
+              "icono": "billetera",
+              "label": "Retirás",
+              "detalle": "A Ethereum o a Era",
+              "cue": "retirar"
+            },
+            {
+              "icono": "candado",
+              "label": "Se apaga",
+              "detalle": "Mayo de 2026",
+              "cue": "se apagó"
+            }
+          ],
+          "vo": "La red original, Lite, cerró en mayo de 2026. ¿Cómo se cierra una red sin que la gente pierda su plata? Primero, un aviso con meses de anticipación, en febrero de ese año. Después, un plazo para retirar los fondos, hacia Ethereum o hacia Era. Y al final, la red se apagó. Como era un rollup, los datos estaban guardados en Ethereum, y eso permite reconstruir quién tenía qué. Es una de las ventajas de este diseño: una red puede terminar sin que los saldos se pierdan con ella."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en zkSync.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "Paga las comisiones",
+              "cue": "ether"
+            },
+            {
+              "ticker": "ZK",
+              "color": "#8C8DFC",
+              "nombre": "ZK",
+              "rol": "Votos del gobierno de la red",
+              "cue": "ZK"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital; también puede pagar comisiones",
+              "cue": "USDC"
+            }
+          ],
+          "vo": "El ether es la moneda para comisiones por defecto. ZK sirve para votar en el gobierno de la red. Y USDC es el dólar digital más usado; gracias a las cuentas inteligentes, en muchas aplicaciones también puede pagar las comisiones. zkSync no tiene grandes aplicaciones propias tan conocidas como las de otras redes: su apuesta está más en la tecnología y en las cadenas para empresas que en el uso diario."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Seguridad con pruebas",
+                  "cue": "seguridad"
+                },
+                {
+                  "text": "Retiros más rápidos",
+                  "cue": "retiros más rápidos"
+                },
+                {
+                  "text": "Cuentas inteligentes",
+                  "cue": "cuentas inteligentes"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Todavía en etapa cero",
+                  "cue": "etapa cero"
+                },
+                {
+                  "text": "Poco uso frente a otras",
+                  "cue": "poco uso"
+                },
+                {
+                  "text": "Un token con papel dudoso",
+                  "cue": "papel dudoso"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: seguridad basada en pruebas, retiros más rápidos que en las redes optimistas y cuentas inteligentes de fábrica. En contra: todavía en etapa cero, con un equipo que puede cambiar el código rápido; poco uso frente a otras capas 2; y un token con papel dudoso, que vota pero no está claro qué gana con el éxito de la red. La tecnología es de punta; el gobierno, todavía no."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Probar cuentas inteligentes",
+                  "cue": "probar cuentas"
+                },
+                {
+                  "text": "Retirar rápido a Ethereum",
+                  "cue": "retirar rápido"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Guardar mucho por largo tiempo",
+                  "cue": "guardar mucho"
+                },
+                {
+                  "text": "Usarla esperando repartos",
+                  "cue": "esperando repartos"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para probar cuentas inteligentes, con recuperación o comisiones en dólares digitales, y si necesitás retirar rápido a Ethereum. Pensalo dos veces antes de guardar mucho por largo tiempo, mientras el código se pueda cambiar tan rápido, y no la uses esperando repartos: ya viste cómo terminó el último."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Demuestra en vez de suponer",
+              "cue": "demuestra en vez de suponer"
+            },
+            {
+              "text": "Comprobar es barato, calcular es caro",
+              "cue": "comprobar es barato"
+            },
+            {
+              "text": "Las cuentas son inteligentes de fábrica",
+              "cue": "inteligentes de fábrica"
+            },
+            {
+              "text": "El reparto de ZK dejó enojados",
+              "cue": "dejó enojados"
+            },
+            {
+              "text": "Sigue en la etapa cero",
+              "cue": "etapa cero"
+            }
+          ],
+          "proximoCue": "Starknet",
+          "vo": "Recapitulando: zkSync demuestra en vez de suponer. Su secreto es que comprobar es barato, aunque calcular sea caro. Las cuentas son inteligentes de fábrica, y pueden pagar comisiones con otras monedas. El reparto de ZK dejó enojados y una llave robada. Y aunque la matemática es fuerte, la red sigue en la etapa cero. En el próximo video vamos a ver Starknet, otra red de pruebas, con una matemática distinta y un lenguaje propio. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

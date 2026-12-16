@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Una estable promete valer un dólar. En dos mil veintidós, la estable propia de Tron dejó de valerlo por un tiempo."
+    },
+    {
+      "id": "02",
+      "text": "u ese de de nació en mayo de dos mil veintidós como estable algorítmica: no tenía dólares guardados, sino reglas de un programa."
+    },
+    {
+      "id": "03",
+      "text": "Un mes después cayó otra estable algorítmica muy grande, y u ese de de perdió la paridad con el dólar."
+    },
+    {
+      "id": "04",
+      "text": "Después cambió: pasó a respaldarse con más valor en otras criptomonedas que el que emite."
+    },
+    {
+      "id": "05",
+      "text": "Unas guardan dólares o bonos. Otras dependen de reglas y de que la gente confíe. No son lo mismo."
+    },
+    {
+      "id": "06",
+      "text": "Estable no significa sin riesgo. Preguntá qué hay detrás y quién controla las reservas."
+    },
+    {
+      "id": "07",
+      "text": "Cada stéibolcoin depende de algo. Mirá el video completo de Tron en el canal."
+    }
+  ]
+}

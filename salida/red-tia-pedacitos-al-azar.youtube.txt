@@ -1,0 +1,36 @@
+TÍTULO
+Verificar un bloque sin descargarlo: el muestreo de Celestia | Cripto desde cero
+
+DESCRIPCIÓN
+VERIFICAR SIN DESCARGAR TODO
+
+En Celestia, un nodo liviano comprueba que un bloque está completo pidiendo pedacitos al azar.
+
+EN ESTE VIDEO
+1. El problema de descargar todo
+2. Pedacitos al azar
+3. Por qué funciona
+
+LA IDEA CLAVE
+Para esconder algo habría que esconder más de la mitad, y eso se nota.
+
+GLOSARIO
+- Nodo liviano: programa que verifica sin guardar todo.
+- Codificación de borrado: datos de sobra para reconstruir lo que falta.
+
+OJO CON
+El muestreo funciona si hay muchos nodos livianos revisando, no solo uno.
+
+SERIE LAS GRANDES REDES · Video completo: Celestia: una red que solo guarda datos (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Celestia #DAS #NodoLiviano #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+celestia, data availability sampling, muestreo, nodo liviano, tia, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,36 @@
+TÍTULO
+Cómo Litecoin salvó a Dogecoin: el minado conjunto | Cripto desde cero
+
+DESCRIPCIÓN
+LA RED QUE LITECOIN SALVÓ
+
+En 2014, Dogecoin corría peligro: pocos mineros. El minado conjunto con Litecoin le prestó seguridad.
+
+EN ESTE VIDEO
+1. El problema de 2014
+2. La solución
+3. El costo
+
+LA IDEA CLAVE
+Seguridad prestada de los mineros de otra red.
+
+GLOSARIO
+- Ataque del 51 %: controlar la mayoría del minado para reescribir bloques.
+- Minado conjunto: minar dos redes con el mismo trabajo.
+
+OJO CON
+Una red chica con pocos mineros puede ser atacada: mirá quién la asegura.
+
+SERIE LAS GRANDES REDES · Video completo: Dogecoin: la moneda que empezó como un chiste (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Dogecoin #Litecoin #Mineria #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+dogecoin, litecoin, minado conjunto, ataque 51, seguridad blockchain, criptomonedas en español, cripto desde cero, las grandes redes

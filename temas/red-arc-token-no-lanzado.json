@@ -1,0 +1,152 @@
+{
+  "slug": "red-arc-token-no-lanzado",
+  "titulo": "Un token creado que nadie puede comprar",
+  "nivel": "Redes",
+  "descripcion": "Circle creó 10.000 millones de ARC pero no lanzó ninguno. Por qué eso atrae estafas y cómo evitarlas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Arc.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "ARC: el token creado que nadie puede comprar | Cripto desde cero",
+    "descripcion": "UN TOKEN SIN LANZAR\n\nExisten 10.000 millones de ARC. Ninguno está a la venta.\n\nEN ESTE VIDEO\n1. Qué creó Circle\n2. Qué dijo\n3. Por qué atrae estafas\n\nLA IDEA CLAVE\nSi te lo ofrecen antes del anuncio oficial, es una estafa.\n\nGLOSARIO\n- Preventa: venta de un token antes de que se lance.\n- Bloque inicial: el primer bloque de una red.\n\nOJO CON\nLos tokens famosos que todavía no salieron son el blanco favorito de las estafas.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Arc #Estafas #Circle #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "arc token",
+      "circle token",
+      "preventa falsa",
+      "estafa cripto",
+      "airdrop falso",
+      "arc",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Nadie lo",
+        "puede comprar"
+      ],
+      "sub": "El token ARC",
+      "icono": "moneda",
+      "orbita": [
+        "candado",
+        "alerta",
+        "anzuelo",
+        "pregunta"
+      ],
+      "vo": "Existen 10.000 millones de unidades de un token. Ninguna está a la venta. ¿Cómo es eso?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Creados en el",
+        "primer bloque"
+      ],
+      "icono": "bloque",
+      "etiquetas": [
+        {
+          "text": "10.000 millones",
+          "cue": "10.000"
+        }
+      ],
+      "vo": "Circle creó 10.000 millones de ARC en el primer bloque de su red, Arc."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Pero no",
+        "lanzados"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Sin venta pública"
+        }
+      ],
+      "vo": "Pero aclaró que no se comprometía a lanzarlos, y que ninguno se lanzó al público."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin",
+        "función"
+      ],
+      "icono": "billete",
+      "etiquetas": [
+        {
+          "text": "Comisiones en USDC",
+          "cue": "USDC"
+        }
+      ],
+      "vo": "Además, ARC no sirve para pagar comisiones: en Arc se pagan en USDC."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Imán de estafas",
+      "items": [
+        {
+          "text": "Preventas falsas",
+          "cue": "Preventas"
+        },
+        {
+          "text": "Repartos falsos",
+          "cue": "Repartos"
+        }
+      ],
+      "consejo": {
+        "text": "Solo fuentes oficiales.",
+        "cue": "oficiales"
+      },
+      "vo": "Un token famoso sin lanzar es un imán de estafas: preventas y repartos falsos. Confiá solo en fuentes oficiales."
+    },
+    {
+      "kind": "claves",
+      "badge": "REGLA",
+      "head": [
+        "Si te lo",
+        "ofrecen"
+      ],
+      "items": [
+        {
+          "text": "Antes del anuncio oficial",
+          "cue": "anuncio"
+        },
+        {
+          "text": "Es una estafa",
+          "cue": "estafa"
+        }
+      ],
+      "vo": "Una regla simple: si te ofrecen ARC antes de un anuncio oficial, es una estafa."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Creado",
+          "cue": "Creado"
+        },
+        {
+          "text": "No lanzado",
+          "cue": "lanzado"
+        },
+        {
+          "text": "Cuidado con ofertas",
+          "cue": "Cuidado"
+        }
+      ],
+      "vo": "Creado, no lanzado y con cuidado ante cualquier oferta. El video completo de Arc está en el canal.",
+      "proximo": "Arc: la red de los creadores de USDC (video completo)"
+    }
+  ]
+}

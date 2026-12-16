@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.667,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En Tron no compiten miles de mineros, 27 elegidos producen todos los bloques."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.191,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Se llama participación delegada, congelas TRX, votas y elegís a los que producen bloques."
+  },
+  {
+    "id": "03",
+    "duration_s": 9.588,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "congelas TRX, votas. Quedan los 27 más votados. Ellos producen los bloques."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.846,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Tron tiene 27 validadores y bloques de 3 segundos, Ethereum tiene cientos de miles y es más lento."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.834,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como una junta de 27 contra una asamblea enorme, decide rápido, pero pocos pueden parar todo."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.841,
+    "score": 0.941,
+    "faltan": [],
+    "oido": "En riesgo, pocos validadores pueden censurar o pausar la red. Rápido no es lo mismo que descentralizado."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.291,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Tron elige 27 validadores por voto. Mira el video completo en el canal."
+  }
+]

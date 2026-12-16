@@ -1,0 +1,36 @@
+TÍTULO
+¿Qué es una acción tokenizada? Explicado fácil | Cripto desde cero
+
+DESCRIPCIÓN
+UNA ACCIÓN EN LA RED
+
+Una acción tokenizada es una ficha que sigue el precio de una acción. Pero la acción real la guarda otro.
+
+EN ESTE VIDEO
+1. Qué es la ficha
+2. Quién guarda la acción
+3. Qué tenés vos
+
+LA IDEA CLAVE
+Como el recibo del guardarropa: no es el abrigo, es la promesa de devolverlo.
+
+GLOSARIO
+- Tokenizar: crear una ficha en una red que representa algo de afuera.
+- Custodio: quien guarda el activo real.
+
+OJO CON
+La ficha vale lo que vale la promesa de quien guarda la acción.
+
+SERIE LAS GRANDES REDES · Video completo: Robinhood Chain: acciones en una blockchain (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Tokenizacion #Acciones #RobinhoodChain #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+acción tokenizada, qué es una acción tokenizada, tokenización, stock tokens, robinhood chain, activos tokenizados, criptomonedas en español, cripto desde cero, las grandes redes

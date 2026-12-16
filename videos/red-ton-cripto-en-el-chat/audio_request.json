@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "TON lleva la cripto dentro de Telegram: billetera, mini aps y pagos sin salir del chat. Te explico cómo."
+    },
+    {
+      "id": "02",
+      "text": "Una mini ap es una aplicación que vive dentro de Telegram. No se instala: se abre como una conversación."
+    },
+    {
+      "id": "03",
+      "text": "Abrís la mini ap. Se conecta a tu billetera con Ton Conect. Vos firmás. Y el pago se liquida en la red."
+    },
+    {
+      "id": "04",
+      "text": "Es como una tienda dentro de tu app de mensajes: todo pasa en la misma ventana. No cambiás de aplicación."
+    },
+    {
+      "id": "05",
+      "text": "Tres ventajas: no instalar nada, billetera integrada y firma simple. Todo en una interfaz que ya conocés."
+    },
+    {
+      "id": "06",
+      "text": "Telegram puede cambiar las reglas y tu acceso pasa por tu cuenta. Simple no es lo mismo que neutral."
+    },
+    {
+      "id": "07",
+      "text": "Mini apps dentro del chat, billetera con Ton Conect y pagos sin salir. Mirá el video completo en el canal."
+    }
+  ]
+}

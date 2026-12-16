@@ -1,0 +1,766 @@
+{
+  "slug": "kaspa",
+  "titulo": "Kaspa: muchos bloques a la vez",
+  "red": "Kaspa",
+  "color": "#70C7BA",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Internet Computer: una nube en la blockchain",
+  "miniatura": {
+    "ticker": "KAS",
+    "titulo": [
+      "Kaspa",
+      "**muchos bloques**",
+      "**a la vez**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Kaspa explicada: minería, blockDAG y diez bloques por segundo | Cripto desde cero",
+    "descripcion": "Kaspa — Una red minada, como Bitcoin, pero que no descarta bloques: si dos mineros encuentran uno a la vez, se quedan los dos. Con esa idea, llamada blockDAG, Kaspa produce diez bloques por segundo.\n\nCuadragésima quinta entrega de la serie sobre las grandes redes. Con ejemplos claros: por qué Bitcoin descarta bloques, qué es un grafo de bloques, cómo se ordenan las operaciones, qué cambió en 2025, cómo es su emisión que baja todos los meses y por qué sus nodos borran los datos viejos.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• BlockDAG: estructura donde un bloque puede apuntar a varios anteriores.\n• GHOSTDAG: el protocolo que ordena esos bloques.\n• Lanzamiento justo: sin venta previa ni monedas reservadas.\n• Poda: borrar datos viejos que ya no hacen falta.\n\nOJO CON\nQue una red sea rápida y minada no la hace segura por sí sola: mirá cuánta potencia tiene y quién la controla. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Kaspa #KAS #BlockDAG #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "kaspa",
+      "kaspa explicada",
+      "qué es kaspa",
+      "kas",
+      "blockdag",
+      "ghostdag",
+      "proof of work",
+      "crescendo",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 45",
+        "titulo": [
+          "Kaspa",
+          "**muchos bloques**",
+          "**a la vez**"
+        ],
+        "sub": "Minería sin descartar bloques",
+        "ticker": "KAS",
+        "vo": "En Bitcoin, si dos mineros encuentran un bloque al mismo tiempo, uno gana y el otro se descarta. Ese desperdicio es una de las razones por las que Bitcoin hace un bloque cada diez minutos: si fueran más seguidos, habría demasiados choques. Kaspa propone otra cosa: que no se descarte ninguno. Si dos bloques llegan a la vez, se quedan los dos, y después se ordenan. Con esa idea, desde 2025 produce diez bloques por segundo, con minería. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué es un grafo de bloques?",
+              "cue": "grafo de bloques"
+            },
+            {
+              "text": "¿Cómo se ordenan?",
+              "cue": "cómo se ordenan"
+            },
+            {
+              "text": "¿Qué precio paga?",
+              "cue": "qué precio paga"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué es un grafo de bloques, la estructura que reemplaza a la cadena. Segunda: cómo se ordenan los bloques que llegan a la vez, para que nadie gaste dos veces. Tercera: qué precio paga por ser tan rápida, porque todo diseño paga algo."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale Kaspa",
+      "sub": "De un paper de 2013",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia de Kaspa.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia",
+          "eventos": [
+            {
+              "fecha": "2013",
+              "titulo": "GHOST",
+              "detalle": "Sompolinsky y Zohar",
+              "cue": "En 2013"
+            },
+            {
+              "fecha": "2018",
+              "titulo": "PHANTOM y GHOSTDAG",
+              "detalle": "Bloques en grafo",
+              "cue": "En 2018"
+            },
+            {
+              "fecha": "nov 2021",
+              "titulo": "Nace Kaspa",
+              "detalle": "Sin venta previa",
+              "cue": "En noviembre de 2021"
+            },
+            {
+              "fecha": "may 2025",
+              "titulo": "Crescendo",
+              "detalle": "10 bloques por segundo",
+              "cue": "En mayo de 2025"
+            }
+          ],
+          "vo": "En 2013, Yonatan Sompolinsky y Aviv Zohar, investigadores en Israel, publicaron GHOST, una idea para aprovechar los bloques descartados; una versión se usó en el primer diseño de Ethereum. En 2018, Sompolinsky y otros publicaron PHANTOM y GHOSTDAG, que llevan la idea a un grafo de bloques. En noviembre de 2021 nació Kaspa, sin venta previa. Y en mayo de 2025, la actualización Crescendo la llevó a 10 bloques por segundo."
+        },
+        {
+          "kind": "ideas",
+          "head": "Un lanzamiento justo",
+          "icono": "apreton",
+          "items": [
+            {
+              "text": "Sin venta previa",
+              "detalle": "Nadie compró antes",
+              "cue": "sin venta previa"
+            },
+            {
+              "text": "Sin monedas reservadas",
+              "detalle": "Ni para el equipo",
+              "cue": "sin monedas reservadas"
+            },
+            {
+              "text": "Todo por minería",
+              "detalle": "Desde el primer bloque",
+              "cue": "minería"
+            }
+          ],
+          "vo": "Kaspa salió con lo que se llama un lanzamiento justo: sin venta previa, sin monedas reservadas para el equipo ni para inversores, y con todas las monedas creadas por minería desde el primer bloque, como Bitcoin. El desarrollo se financió con donaciones y con el trabajo voluntario de la comunidad. Es raro entre las redes nuevas."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Venta previa",
+              "definicion": "Vender monedas antes de que exista la red",
+              "cue": "Venta previa"
+            },
+            {
+              "termino": "Lanzamiento justo",
+              "definicion": "Sin venta previa ni reservas",
+              "cue": "Lanzamiento justo"
+            }
+          ],
+          "vo": "Dos palabras. Venta previa: vender monedas antes de que exista la red, en general a inversores y a precios más bajos; muchas redes de esta serie lo hicieron. Lanzamiento justo: sin venta previa ni monedas reservadas, donde todos arrancan en las mismas condiciones. Justo no significa parejo: quien minó al principio juntó mucho más."
+        }
+      ]
+    },
+    {
+      "titulo": "El grafo de bloques",
+      "sub": "Que no se pierda ninguno",
+      "icono": "red",
+      "vo": "Capítulo tres. La idea central de Kaspa.",
+      "escenas": [
+        {
+          "kind": "fork",
+          "head": "En Bitcoin: uno se descarta",
+          "comun": 4,
+          "ramas": [
+            {
+              "nombre": "Bloque A",
+              "detalle": "Le agregan el siguiente: gana",
+              "n": 3,
+              "tono": "gold",
+              "cue": "uno gana"
+            },
+            {
+              "nombre": "Bloque B",
+              "detalle": "Se descarta, y el trabajo se pierde",
+              "n": 1,
+              "tono": "alert",
+              "muere": true,
+              "cue": "se pierde"
+            }
+          ],
+          "vo": "Primero, el problema. En Bitcoin, cuando dos mineros encuentran un bloque a la vez, la red queda un momento con dos versiones. Cuando llega el bloque siguiente, uno gana y el otro se descarta, y el trabajo del minero que lo encontró se pierde. Con bloques cada diez minutos pasa poco. Con un bloque por segundo, pasaría todo el tiempo."
+        },
+        {
+          "kind": "flujo",
+          "head": "En Kaspa: se quedan los dos",
+          "nodos": [
+            {
+              "icono": "bloques",
+              "label": "Llegan dos bloques a la vez",
+              "detalle": "A y B",
+              "cue": "llegan dos"
+            },
+            {
+              "icono": "red",
+              "label": "El siguiente apunta a los dos",
+              "detalle": "Varios padres",
+              "cue": "apunta a los dos"
+            },
+            {
+              "icono": "check",
+              "label": "Ninguno se descarta",
+              "detalle": "Todo cuenta",
+              "cue": "ninguno se descarta"
+            }
+          ],
+          "vo": "En Kaspa, llegan dos bloques a la vez, A y B. El bloque siguiente apunta a los dos: puede tener varios padres, no uno solo como en Bitcoin. Así ninguno se descarta, y el trabajo de los dos mineros cuenta para la seguridad. La estructura deja de ser una cadena y pasa a ser un grafo: muchos bloques entrelazados."
+        },
+        {
+          "kind": "analogia",
+          "head": "Una ruta o una autopista",
+          "a": {
+            "icono": "persona",
+            "label": "Una ruta de un carril",
+            "detalle": "Si dos llegan juntos, uno espera",
+            "cue": "un carril"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "grupo",
+            "label": "Una autopista ancha",
+            "detalle": "Pasan juntos y después se ordenan",
+            "cue": "autopista"
+          },
+          "nota": {
+            "text": "Nadie tiene que volver atrás.",
+            "cue": "volver atrás"
+          },
+          "vo": "Pensalo como tránsito. Bitcoin es una ruta de un carril: si dos autos llegan juntos al mismo punto, uno tiene que retroceder. Kaspa es una autopista ancha: pasan juntos, y en la salida se ordenan según una regla conocida. Nadie tiene que volver atrás, y entra mucho más tránsito por minuto."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "BlockDAG",
+              "definicion": "Grafo de bloques con varios padres",
+              "cue": "BlockDAG"
+            },
+            {
+              "termino": "Padre",
+              "definicion": "Bloque anterior al que apunta uno nuevo",
+              "cue": "Padre"
+            }
+          ],
+          "vo": "Dos palabras. BlockDAG: un grafo de bloques, donde cada bloque puede apuntar a varios anteriores; DAG es una sigla en inglés para un grafo con flechas que nunca forman un círculo. Padre: el bloque anterior al que apunta uno nuevo. En Bitcoin cada bloque tiene un padre; en Kaspa, varios."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo se ordenan",
+      "sub": "GHOSTDAG",
+      "icono": "reloj",
+      "vo": "Capítulo cuatro. Si llegan bloques a la vez, ¿cuál va primero?",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Ordenar el grafo",
+          "nodos": [
+            {
+              "icono": "grupo",
+              "label": "Bloques bien conectados",
+              "detalle": "Los que vieron a los demás",
+              "cue": "bien conectados"
+            },
+            {
+              "icono": "alerta",
+              "label": "Bloques aislados",
+              "detalle": "Sospechosos, van al final",
+              "cue": "aislados"
+            },
+            {
+              "icono": "reloj",
+              "label": "Un solo orden",
+              "detalle": "Igual para todos",
+              "cue": "un solo orden"
+            }
+          ],
+          "vo": "Para ordenar el grafo, GHOSTDAG separa los bloques bien conectados, los que vieron y fueron vistos por la mayoría, de los bloques aislados, que se publicaron como escondidos y son sospechosos: esos van al final. Con eso, todos los nodos calculan un solo orden, igual para todos. Si dos operaciones gastan lo mismo, vale la primera en ese orden."
+        },
+        {
+          "kind": "analogia",
+          "head": "Una conversación en grupo",
+          "a": {
+            "icono": "grupo",
+            "label": "Mensajes que se cruzan",
+            "detalle": "Todos a la vez",
+            "cue": "se cruzan"
+          },
+          "simbolo": "+",
+          "b": {
+            "icono": "reloj",
+            "label": "Una regla para ordenarlos",
+            "detalle": "Igual para todos",
+            "cue": "una regla"
+          },
+          "nota": {
+            "text": "Nadie se pierde un mensaje.",
+            "cue": "nadie se pierde"
+          },
+          "vo": "Pensalo como un grupo de mensajes donde todos escriben a la vez y los mensajes se cruzan. En vez de borrar los que llegaron juntos, se usa una regla para ordenarlos, igual para todos los que leen. Nadie se pierde un mensaje, y todos ven la misma conversación."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que todavía es igual a Bitcoin",
+          "items": [
+            {
+              "text": "Hace falta la mayoría honesta",
+              "cue": "mayoría honesta"
+            },
+            {
+              "text": "Un ataque del 51 % sigue siendo posible",
+              "cue": "sigue siendo posible"
+            }
+          ],
+          "consejo": {
+            "text": "Más bloques no es más seguridad: la seguridad sigue dependiendo de la potencia honesta.",
+            "cue": "potencia honesta"
+          },
+          "vo": "Lo que no cambia. Como en Bitcoin, hace falta la mayoría honesta de la potencia de minado. Un ataque del 51 % sigue siendo posible si alguien junta más potencia que el resto. Kaspa es rápida, pero no mágica. Más bloques no es más seguridad: la seguridad sigue dependiendo de la potencia honesta."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Diez bloques por segundo",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Cómo funciona hoy.",
+      "escenas": [
+        {
+          "kind": "tabla",
+          "head": "Bitcoin y Kaspa",
+          "cols": [
+            "",
+            "Bitcoin",
+            "Kaspa"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Bloques",
+                "1 cada 10 minutos",
+                "10 por segundo"
+              ],
+              "cue": "10 por segundo"
+            },
+            {
+              "celdas": [
+                "Estructura",
+                "Cadena",
+                "Grafo"
+              ],
+              "cue": "grafo"
+            },
+            {
+              "celdas": [
+                "Minería",
+                "SHA-256",
+                "kHeavyHash"
+              ],
+              "cue": "kHeavyHash"
+            },
+            {
+              "celdas": [
+                "Datos viejos",
+                "Se guardan",
+                "Se podan"
+              ],
+              "cue": "se podan"
+            }
+          ],
+          "vo": "Comparada con Bitcoin: 10 por segundo en lugar de uno cada diez minutos. Un grafo en lugar de una cadena. Otra fórmula de minado, llamada kHeavyHash, que hoy se mina con máquinas especiales. Y los datos viejos se podan: los nodos los borran después de un tiempo, en lugar de guardar todo desde el principio."
+        },
+        {
+          "kind": "capas",
+          "head": "La actualización Crescendo",
+          "capas": [
+            {
+              "titulo": "Software reescrito",
+              "detalle": "En el lenguaje Rust",
+              "icono": "codigo",
+              "cue": "Rust"
+            },
+            {
+              "titulo": "De 1 a 10 bloques por segundo",
+              "detalle": "Mayo de 2025",
+              "icono": "rayo",
+              "cue": "de 1 a 10"
+            },
+            {
+              "titulo": "Base para contratos",
+              "detalle": "Que vendrán después",
+              "icono": "bloques",
+              "cue": "contratos"
+            }
+          ],
+          "vo": "La actualización Crescendo, de mayo de 2025, tuvo tres partes. El software se reescribió en Rust, un lenguaje más rápido y seguro. La red pasó de 1 a 10 bloques por segundo. Y se sentaron bases para contratos que vendrán después, con más capacidad que los simples pagos actuales. Por ahora, Kaspa es sobre todo una red de pagos."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Poda",
+              "definicion": "Borrar datos viejos que ya no hacen falta",
+              "cue": "Poda"
+            },
+            {
+              "termino": "Nodo de archivo",
+              "definicion": "El que decide guardar todo",
+              "cue": "Nodo de archivo"
+            }
+          ],
+          "vo": "Dos palabras. Poda: borrar datos viejos que ya no hacen falta para validar lo nuevo; sin poda, diez bloques por segundo llenarían cualquier disco. Nodo de archivo: el que decide guardar todo igual, para quien quiera consultar la historia. La red funciona sin ellos, pero la historia completa depende de que alguien la guarde."
+        }
+      ]
+    },
+    {
+      "titulo": "Emisión",
+      "sub": "Un halving que se reparte en el año",
+      "icono": "moneda",
+      "vo": "Capítulo seis. Cómo se emiten las monedas de Kaspa.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos formas de bajar la emisión",
+          "cols": [
+            {
+              "titulo": "Bitcoin",
+              "icono": "bitcoin",
+              "items": [
+                {
+                  "text": "A la mitad de golpe",
+                  "cue": "de golpe"
+                },
+                {
+                  "text": "Cada cuatro años",
+                  "cue": "cuatro años"
+                }
+              ]
+            },
+            {
+              "titulo": "Kaspa",
+              "icono": "moneda",
+              "items": [
+                {
+                  "text": "Un poco cada mes",
+                  "cue": "cada mes"
+                },
+                {
+                  "text": "Mitad en un año",
+                  "cue": "al cabo de un año"
+                }
+              ]
+            }
+          ],
+          "vo": "Bitcoin baja la emisión a la mitad de golpe, cada cuatro años. Kaspa la baja un poco cada mes, de forma que al cabo de un año queda a la mitad. Es un halving repartido en doce pasos chicos. Algunos lo llaman halving cromático, porque los doce pasos se parecen a las doce notas de una escala musical."
+        },
+        {
+          "kind": "dato",
+          "head": "KAS",
+          "datos": [
+            {
+              "valor": "≈28.700 M",
+              "etiqueta": "tope total de monedas",
+              "cue": "28.700 millones"
+            },
+            {
+              "valor": "mensual",
+              "etiqueta": "baja la emisión",
+              "cue": "todos los meses"
+            },
+            {
+              "valor": "0",
+              "etiqueta": "monedas reservadas",
+              "cue": "ninguna reservada"
+            }
+          ],
+          "vo": "El tope total es de unos 28.700 millones de monedas. La emisión baja todos los meses, y la mayor parte ya fue emitida. Ninguna reservada para el equipo ni para inversores: todas salieron de la minería. Por eso, buena parte está en manos de quienes minaron al principio."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Minería y moneda nueva",
+          "items": [
+            {
+              "text": "Máquinas que quedan viejas",
+              "cue": "quedan viejas"
+            },
+            {
+              "text": "Promesas de minería fácil",
+              "cue": "minería fácil"
+            }
+          ],
+          "consejo": {
+            "text": "Antes de comprar un equipo de minería, calculá la luz y cómo baja el premio cada mes.",
+            "cue": "calculá la luz"
+          },
+          "vo": "Un cuidado. Como la emisión baja todos los meses, las máquinas quedan viejas rápido y ganan cada vez menos. Y abundan las promesas de minería fácil, con equipos o alquileres que nunca recuperan lo que cuestan. Antes de comprar un equipo de minería, calculá la luz y cómo baja el premio cada mes."
+        }
+      ]
+    },
+    {
+      "titulo": "Para qué se usa",
+      "sub": "Pagos rápidos con minería",
+      "icono": "carrito",
+      "vo": "Capítulo siete. ¿Para qué se usa Kaspa?",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Usos y planes",
+          "icono": "carrito",
+          "items": [
+            {
+              "text": "Pagos rápidos",
+              "detalle": "Confirmados en segundos",
+              "cue": "pagos rápidos"
+            },
+            {
+              "text": "Tokens en pruebas",
+              "detalle": "Estándares de la comunidad",
+              "cue": "tokens"
+            },
+            {
+              "text": "Contratos en el futuro",
+              "detalle": "Todavía en desarrollo",
+              "cue": "en desarrollo"
+            }
+          ],
+          "vo": "Hoy se usa sobre todo para pagos rápidos: una operación aparece confirmada en segundos, con la seguridad de la minería. Hay tokens creados con estándares de la comunidad, todavía en una etapa temprana. Y contratos que están en desarrollo, con fechas que cambian. Antes de creer un anuncio, mirá si ya funciona en la red principal."
+        },
+        {
+          "kind": "flujo",
+          "head": "Un pago en Kaspa",
+          "nodos": [
+            {
+              "icono": "celular",
+              "label": "Mandás KAS",
+              "detalle": "Desde tu billetera",
+              "cue": "mandás"
+            },
+            {
+              "icono": "bloques",
+              "label": "Entra en un bloque",
+              "detalle": "En menos de un segundo",
+              "cue": "menos de un segundo"
+            },
+            {
+              "icono": "check",
+              "label": "Se confirma",
+              "detalle": "En pocos segundos",
+              "cue": "pocos segundos"
+            }
+          ],
+          "vo": "Así es un pago en Kaspa. Mandás KAS desde tu billetera. La operación entra en un bloque en menos de un segundo, porque hay diez por segundo. Y se confirma en pocos segundos, cuando muchos bloques ya la tienen detrás. Para montos grandes, como en toda red minada, conviene esperar un poco más."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Kaspa y Bitcoin",
+          "cols": [
+            {
+              "titulo": "Bitcoin",
+              "icono": "lingote",
+              "items": [
+                {
+                  "text": "Más potencia y más historia",
+                  "cue": "más historia"
+                },
+                {
+                  "text": "Lento pero probado",
+                  "cue": "probado"
+                }
+              ]
+            },
+            {
+              "titulo": "Kaspa",
+              "icono": "rayo",
+              "items": [
+                {
+                  "text": "Mucho más rápida",
+                  "cue": "más rápida"
+                },
+                {
+                  "text": "Joven y con menos potencia",
+                  "cue": "menos potencia"
+                }
+              ]
+            }
+          ],
+          "vo": "Kaspa y Bitcoin, comparadas. Bitcoin tiene más potencia de minado y más historia: es lento, pero probado durante más de quince años. Kaspa es mucho más rápida, con la misma idea de minería, pero es joven y con mucha menos potencia detrás. Una no reemplaza a la otra: son apuestas distintas."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula en esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas alrededor de Kaspa.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Dos nombres",
+          "monedas": [
+            {
+              "ticker": "KAS",
+              "color": "#70C7BA",
+              "nombre": "Kaspa",
+              "rol": "Comisiones y premio a mineros",
+              "cue": "KAS"
+            },
+            {
+              "ticker": "KRC20",
+              "color": "#555555",
+              "nombre": "Tokens de la comunidad",
+              "rol": "Estándares en prueba",
+              "cue": "tokens de la comunidad"
+            }
+          ],
+          "vo": "En Kaspa hay una moneda principal, KAS, que paga las comisiones y premia a los mineros. Y tokens de la comunidad, creados con estándares que todavía están en prueba. No hay dólares digitales importantes emitidos en Kaspa, a diferencia de las redes con contratos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Copias y nombres parecidos",
+          "items": [
+            {
+              "text": "Tokens con el nombre Kaspa",
+              "cue": "nombre Kaspa"
+            },
+            {
+              "text": "En otras redes",
+              "cue": "otras redes"
+            }
+          ],
+          "consejo": {
+            "text": "KAS real vive en la red de Kaspa: fijate la red al mandar.",
+            "cue": "red de Kaspa"
+          },
+          "vo": "Un cuidado: hay tokens con el nombre Kaspa en otras redes, como Ethereum, que representan KAS o se hacen pasar por él. KAS real vive en la red de Kaspa: fijate la red al mandar."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Minería y rapidez",
+                  "cue": "minería y rapidez"
+                },
+                {
+                  "text": "Lanzamiento justo",
+                  "cue": "lanzamiento justo"
+                },
+                {
+                  "text": "Diseño académico",
+                  "cue": "académico"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Joven y con menos potencia",
+                  "cue": "menos potencia"
+                },
+                {
+                  "text": "Pocas aplicaciones",
+                  "cue": "pocas aplicaciones"
+                },
+                {
+                  "text": "Historia podada",
+                  "cue": "podada"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: combina minería y rapidez, algo que parecía imposible; tuvo un lanzamiento justo, sin reservas; y un diseño académico, con años de investigación. En contra: es joven y con menos potencia que Bitcoin; tiene pocas aplicaciones todavía; y una historia podada, que depende de que algunos nodos de archivo la guarden."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo tiene sentido?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Pagos rápidos con minería",
+                  "cue": "pagos rápidos"
+                },
+                {
+                  "text": "Entender los grafos de bloques",
+                  "cue": "entender"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si te prometen minería rentable",
+                  "cue": "rentable"
+                },
+                {
+                  "text": "Si buscás contratos hoy",
+                  "cue": "contratos hoy"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para pagos rápidos con la seguridad de la minería, o para entender los grafos de bloques. Pensalo dos veces si te prometen minería rentable sin hacer cuentas, o si buscás contratos hoy: todavía están en desarrollo."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "No descarta bloques",
+              "cue": "no descarta"
+            },
+            {
+              "text": "Un grafo, no una cadena",
+              "cue": "grafo"
+            },
+            {
+              "text": "Diez por segundo desde 2025",
+              "cue": "diez por segundo"
+            },
+            {
+              "text": "Emisión que baja cada mes",
+              "cue": "cada mes"
+            },
+            {
+              "text": "Lanzamiento justo",
+              "cue": "justo"
+            }
+          ],
+          "proximoCue": "Internet Computer",
+          "vo": "Recapitulando: Kaspa es una red minada que no descarta bloques. Usa un grafo, no una cadena, y los ordena con GHOSTDAG. Produce diez por segundo desde 2025. Su emisión baja cada mes, hasta un tope. Y tuvo un lanzamiento justo, sin reservas. En el próximo video, una red que quiere reemplazar a la nube: Internet Computer, donde hasta las páginas web viven en la blockchain. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

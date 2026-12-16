@@ -1,0 +1,171 @@
+{
+  "slug": "red-tia-blobs",
+  "titulo": "Blobs: paquetes de datos baratos",
+  "nivel": "Redes",
+  "descripcion": "Los rollups publican sus datos en paquetes llamados blobs. Ethereum los tiene desde 2024 y Celestia los ofrece más grandes. Qué cambia.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Celestia.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Blobs: los paquetes de datos que abarataron las capas 2 | Cripto desde cero",
+    "descripcion": "BLOBS: PAQUETES DE DATOS BARATOS\n\nUn blob es un paquete de datos que una red publica en otra. Ethereum y Celestia compiten por ofrecerlos.\n\nEN ESTE VIDEO\n1. Qué es un blob\n2. Los blobs de Ethereum\n3. Los de Celestia\n\nLA IDEA CLAVE\nMás barato o más ligado a Ethereum: esa es la elección de cada rollup.\n\nGLOSARIO\n- Blob: paquete de datos que una red publica en otra.\n- Rollup: red que ejecuta aparte.\n\nOJO CON\nComisiones bajas no quieren decir que la red sea gratis de asegurar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Blobs #Celestia #Ethereum #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "blobs",
+      "celestia",
+      "ethereum",
+      "rollups",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Paquetes",
+        "de datos"
+      ],
+      "sub": "Qué es un blob",
+      "icono": "regalo",
+      "orbita": [
+        "red",
+        "bloques",
+        "moneda",
+        "intercambio"
+      ],
+      "vo": "Las capas 2 se abarataron mucho gracias a una palabra rara: blob. ¿Qué es y quién los ofrece?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "un blob"
+      ],
+      "icono": "regalo",
+      "etiquetas": [
+        {
+          "text": "Un paquete de datos",
+          "cue": "paquete de datos"
+        },
+        {
+          "text": "Se paga por tamaño",
+          "cue": "por tamaño"
+        }
+      ],
+      "vo": "Un blob es un paquete de datos que un rollup publica en otra red. Se paga por tamaño."
+    },
+    {
+      "kind": "concepto",
+      "badge": "MARZO 2024",
+      "head": [
+        "Blobs de",
+        "Ethereum"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Espacio aparte",
+          "cue": "espacio aparte"
+        },
+        {
+          "text": "Comisiones más bajas",
+          "cue": "más bajas"
+        }
+      ],
+      "vo": "En marzo de 2024, Ethereum sumó blobs: un espacio aparte para datos, con comisiones mucho más bajas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Blobs de",
+        "Celestia"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Más espacio",
+          "cue": "más espacio"
+        },
+        {
+          "text": "Se pagan en TIA",
+          "cue": "en TIA"
+        }
+      ],
+      "vo": "Celestia ofrece blobs con más espacio y comisiones aún menores. Se pagan en TIA."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "La",
+        "elección"
+      ],
+      "a": {
+        "titulo": "Ethereum",
+        "icono": "escudo",
+        "items": [
+          {
+            "text": "Su seguridad",
+            "cue": "su seguridad"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Celestia",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "Más barato",
+            "cue": "más barato"
+          }
+        ]
+      },
+      "vo": "Cada rollup elige: Ethereum, con su seguridad, o Celestia, más barato y con seguridad propia."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Barato no es gratis",
+      "items": [
+        {
+          "text": "La red cobra poco",
+          "cue": "cobra poco"
+        },
+        {
+          "text": "Igual hay que asegurarla",
+          "cue": "asegurarla"
+        }
+      ],
+      "consejo": "Alguien paga la seguridad.",
+      "vo": "Barato no es gratis: si la red cobra poco, igual hay que asegurarla. Alguien paga esa seguridad."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Paquetes de datos",
+          "cue": "paquetes"
+        },
+        {
+          "text": "Ethereum o Celestia",
+          "cue": "Ethereum o Celestia"
+        },
+        {
+          "text": "Barato no es gratis",
+          "cue": "gratis"
+        }
+      ],
+      "vo": "Paquetes de datos, en Ethereum o Celestia, y barato no es gratis. El video completo de Celestia está en el canal.",
+      "proximo": "Celestia: una red que solo guarda datos (video completo)"
+    }
+  ]
+}

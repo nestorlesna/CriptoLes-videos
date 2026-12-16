@@ -1,0 +1,37 @@
+TÍTULO
+Billeteras sin frase semilla: las llaves de acceso | Cripto desde cero
+
+DESCRIPCIÓN
+ENTRAR CON LA HUELLA
+
+Algunas billeteras en Base se abren con la huella o la cara, sin anotar doce palabras.
+
+EN ESTE VIDEO
+1. Qué es una llave de acceso
+2. Qué cambia frente a la frase
+3. Qué riesgo queda
+
+LA IDEA CLAVE
+No desaparece el riesgo: cambia de lugar, de un papel a tu celular y tu cuenta.
+
+GLOSARIO
+- Llave de acceso: clave guardada en tu dispositivo que se desbloquea con huella o cara.
+- Frase semilla: palabras que recuperan una billetera.
+- Billetera inteligente: billetera que es un contrato y puede tener reglas propias.
+
+OJO CON
+Si perdés el dispositivo y la cuenta donde se sincroniza la llave, podés perder el acceso.
+
+SERIE LAS GRANDES REDES · Video completo: Base: la red de una casa de cambio (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Base #Billeteras #Passkeys #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+billetera sin frase semilla, passkey cripto, llave de acceso, base wallet, smart wallet, billetera inteligente, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,36 @@
+TÍTULO
+Optimism: un gobierno con dos cámaras | Cripto desde cero
+
+DESCRIPCIÓN
+DOS CÁMARAS
+
+Optimism no deja que el dinero decida todo: suma una cámara de ciudadanos con un voto por persona.
+
+EN ESTE VIDEO
+1. La cámara de tokens
+2. La cámara de ciudadanos
+3. Por qué separarlas
+
+LA IDEA CLAVE
+Como un congreso con dos casas: una mide el peso y la otra cuenta personas.
+
+GLOSARIO
+- DAO: organización que decide con votos.
+- Voto delegado: prestarle tu voto a otra persona.
+
+OJO CON
+En la práctica, la fundación sigue teniendo mucho peso en las decisiones.
+
+SERIE LAS GRANDES REDES · Video completo: Optimism: el código que comparten muchas redes (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Optimism #Gobernanza #DAO #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+optimism gobernanza, optimism collective, token house, citizens house, dao, votación cripto, criptomonedas en español, cripto desde cero, las grandes redes

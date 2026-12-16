@@ -1,0 +1,169 @@
+{
+  "slug": "red-bas-sin-frase-semilla",
+  "titulo": "Una billetera sin frase semilla",
+  "nivel": "Redes",
+  "descripcion": "En Base hay billeteras que se abren con la huella o la cara del celular. Qué es una llave de acceso y qué riesgo cambia.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Base.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Billeteras sin frase semilla: las llaves de acceso | Cripto desde cero",
+    "descripcion": "ENTRAR CON LA HUELLA\n\nAlgunas billeteras en Base se abren con la huella o la cara, sin anotar doce palabras.\n\nEN ESTE VIDEO\n1. Qué es una llave de acceso\n2. Qué cambia frente a la frase\n3. Qué riesgo queda\n\nLA IDEA CLAVE\nNo desaparece el riesgo: cambia de lugar, de un papel a tu celular y tu cuenta.\n\nGLOSARIO\n- Llave de acceso: clave guardada en tu dispositivo que se desbloquea con huella o cara.\n- Frase semilla: palabras que recuperan una billetera.\n- Billetera inteligente: billetera que es un contrato y puede tener reglas propias.\n\nOJO CON\nSi perdés el dispositivo y la cuenta donde se sincroniza la llave, podés perder el acceso.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Base #Billeteras #Passkeys #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "billetera sin frase semilla",
+      "passkey cripto",
+      "llave de acceso",
+      "base wallet",
+      "smart wallet",
+      "billetera inteligente",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin frase",
+        "semilla"
+      ],
+      "sub": "Entrar con la huella",
+      "icono": "llave",
+      "orbita": [
+        "celular",
+        "candado",
+        "billetera",
+        "persona"
+      ],
+      "vo": "¿Una billetera cripto sin anotar doce palabras? En Base existen, y se abren con la huella o la cara."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Llave de",
+        "acceso"
+      ],
+      "terminos": [
+        {
+          "termino": "Llave de acceso",
+          "definicion": "Una clave que vive en tu celular y se abre con **tu huella**.",
+          "icono": "llave"
+        }
+      ],
+      "vo": "La llave de acceso es una clave que vive en tu celular y se desbloquea con tu huella, como al entrar a una app."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Billetera",
+        "inteligente"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "La billetera es un contrato",
+          "cue": "contrato"
+        },
+        {
+          "text": "Acepta esa llave como firma",
+          "cue": "firma"
+        }
+      ],
+      "vo": "Funciona porque la billetera es un contrato en la red, un pequeño programa que acepta esa llave como firma."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos formas"
+      ],
+      "a": {
+        "titulo": "Frase semilla",
+        "icono": "libro",
+        "items": [
+          {
+            "text": "Un papel que cuidás",
+            "cue": "papel"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Llave de acceso",
+        "icono": "celular",
+        "items": [
+          {
+            "text": "Tu celular y tu cuenta",
+            "cue": "cuidás tu celular"
+          }
+        ]
+      },
+      "vo": "Con frase semilla, cuidás un papel. Con llave de acceso, cuidás tu celular y la cuenta donde se copia la llave."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El riesgo cambia de lugar",
+      "items": [
+        {
+          "text": "Si perdés celular y cuenta",
+          "cue": "perdés"
+        },
+        {
+          "text": "Si te roban la cuenta",
+          "cue": "roban"
+        }
+      ],
+      "consejo": {
+        "text": "Prepará una forma de recuperación.",
+        "cue": "recuperación"
+      },
+      "vo": "El riesgo no desaparece: si perdés el celular y la cuenta, o te la roban, podés perder todo. Prepará una recuperación."
+    },
+    {
+      "kind": "claves",
+      "badge": "SIRVE PARA",
+      "head": [
+        "Empezar",
+        "más fácil"
+      ],
+      "items": [
+        {
+          "text": "Menos pasos",
+          "cue": "pasos"
+        },
+        {
+          "text": "Menos errores al anotar",
+          "cue": "anotar"
+        }
+      ],
+      "vo": "Sirve para empezar más fácil: menos pasos y menos errores al anotar palabras en un papel que después se pierde."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "La llave vive en tu celular",
+          "cue": "celular"
+        },
+        {
+          "text": "La billetera es un contrato",
+          "cue": "contrato"
+        },
+        {
+          "text": "El riesgo cambia de lugar",
+          "cue": "riesgo"
+        }
+      ],
+      "vo": "La llave vive en tu celular, la billetera es un contrato y el riesgo cambia de lugar. El video completo está en el canal.",
+      "proximo": "Base: la red de una casa de cambio (video completo)"
+    }
+  ]
+}

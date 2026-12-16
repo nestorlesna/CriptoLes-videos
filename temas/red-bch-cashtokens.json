@@ -1,0 +1,158 @@
+{
+  "slug": "red-bch-cashtokens",
+  "titulo": "Tokens sin contratos como Ethereum",
+  "nivel": "Redes",
+  "descripcion": "Desde 2023, Bitcoin Cash permite crear tokens dentro de su propia cadena, con el modelo de Bitcoin. Qué son los CashTokens.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bitcoin Cash.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "CashTokens: tokens en Bitcoin Cash sin contratos como Ethereum | Cripto desde cero",
+    "descripcion": "TOKENS SIN CONTRATOS COMO ETHEREUM\n\nDesde mayo de 2023, Bitcoin Cash permite crear tokens que viven en su propia cadena: los CashTokens.\n\nEN ESTE VIDEO\n1. Qué es un token\n2. Cómo funcionan acá\n3. Para qué sirven\n\nLA IDEA CLAVE\nTokens que viajan pegados a las monedas, como en Bitcoin.\n\nGLOSARIO\n- Token: una moneda o ficha creada dentro de otra red.\n- CashTokens: los tokens de Bitcoin Cash.\n\nOJO CON\nQue crear un token sea fácil significa que hay muchos sin valor ni respaldo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#BitcoinCash #CashTokens #Tokens #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cashtokens",
+      "bitcoin cash",
+      "tokens",
+      "bch",
+      "utxo",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tokens",
+        "en BCH"
+      ],
+      "sub": "CashTokens",
+      "icono": "moneda",
+      "orbita": [
+        "bloques",
+        "etiqueta",
+        "red",
+        "check"
+      ],
+      "vo": "Bitcoin Cash no tiene contratos como Ethereum, pero desde 2023 permite crear tokens. ¿Cómo?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "un token"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Una ficha",
+          "cue": "ficha"
+        },
+        {
+          "text": "Dentro de otra red",
+          "cue": "dentro"
+        }
+      ],
+      "vo": "Un token es una ficha creada dentro de otra red: puede representar un premio, un voto o un dólar."
+    },
+    {
+      "kind": "concepto",
+      "badge": "MAYO 2023",
+      "head": [
+        "Cash",
+        "Tokens"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "En la propia cadena",
+          "cue": "propia cadena"
+        }
+      ],
+      "vo": "En mayo de 2023, Bitcoin Cash sumó CashTokens: tokens que viven en su propia cadena."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Pegados",
+        "al billete"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "billete",
+        "label": "Un billete",
+        "cue": "un billete"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "etiqueta",
+        "label": "Una etiqueta",
+        "cue": "etiqueta"
+      },
+      "nota": {
+        "text": "Viajan juntos.",
+        "cue": "viaja junto"
+      },
+      "vo": "Es como un billete con una etiqueta pegada: cuando lo mandás, la etiqueta viaja junto."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Para qué",
+        "sirven"
+      ],
+      "items": [
+        {
+          "text": "Monedas propias",
+          "cue": "monedas propias"
+        },
+        {
+          "text": "Coleccionables",
+          "cue": "coleccionables"
+        }
+      ],
+      "vo": "Sirven para crear monedas propias o coleccionables, sin depender de otra red encima."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Fácil de crear",
+      "items": [
+        {
+          "text": "Muchos sin valor",
+          "cue": "sin valor"
+        }
+      ],
+      "consejo": "Mirá quién lo emite.",
+      "vo": "Pero si crear un token es fácil, hay muchos sin valor ni respaldo. Mirá siempre quién lo emite."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Tokens desde 2023",
+          "cue": "2023"
+        },
+        {
+          "text": "En la propia cadena",
+          "cue": "cadena"
+        },
+        {
+          "text": "Mirá quién lo emite",
+          "cue": "emite"
+        }
+      ],
+      "vo": "Tokens desde 2023, en la propia cadena. Mirá quién los emite. El video completo de Bitcoin Cash está en el canal.",
+      "proximo": "Bitcoin Cash: la pelea por el tamaño del bloque (video completo)"
+    }
+  ]
+}

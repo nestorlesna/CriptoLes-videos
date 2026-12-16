@@ -1,0 +1,161 @@
+{
+  "slug": "red-near-llaves-con-permiso",
+  "titulo": "Una llave que solo sirve para una app",
+  "nivel": "Redes",
+  "descripcion": "En Near podés darle a una aplicación una llave limitada: puede operar, pero no vaciarte la cuenta. Cómo funciona.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Near.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Near: llaves con permisos limitados | Cripto desde cero",
+    "descripcion": "LLAVES CON PERMISO\n\nImaginá darle a un juego una llave que solo abre su puerta, y no tu caja fuerte.\n\nEN ESTE VIDEO\n1. Llave total y limitada\n2. Para qué sirve\n3. Qué cuidar\n\nLA IDEA CLAVE\nCada aplicación, solo lo que necesita.\n\nGLOSARIO\n- Llave de acceso total: puede hacer cualquier cosa con tu cuenta.\n- Llave limitada: solo puede usar una aplicación y gastar poco.\n\nOJO CON\nLa llave de acceso total es la que hay que guardar como oro.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Near #Seguridad #Billeteras #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "near",
+      "access keys",
+      "llaves near",
+      "seguridad billetera",
+      "permisos",
+      "near protocol",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una llave",
+        "limitada"
+      ],
+      "sub": "Las llaves de Near",
+      "icono": "llave",
+      "orbita": [
+        "candado",
+        "celular",
+        "escudo",
+        "billetera"
+      ],
+      "vo": "¿Le darías a un juego la llave de tu caja fuerte? En Near no hace falta: existe la llave limitada."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos tipos",
+        "de llave"
+      ],
+      "a": {
+        "titulo": "Total",
+        "icono": "llave",
+        "items": [
+          {
+            "text": "Hace cualquier cosa",
+            "cue": "cualquier"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Limitada",
+        "icono": "candado",
+        "items": [
+          {
+            "text": "Una app, poco gasto",
+            "cue": "poco"
+          }
+        ]
+      },
+      "vo": "La llave total hace cualquier cosa con tu cuenta. La limitada solo usa una aplicación y gasta poco."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Para qué",
+        "sirve"
+      ],
+      "icono": "celular",
+      "etiquetas": [
+        {
+          "text": "Sin pedirte permiso a cada rato",
+          "cue": "permiso"
+        }
+      ],
+      "vo": "Sirve para que un juego opere sin pedirte permiso a cada rato, como en cualquier aplicación."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Si se",
+        "filtra"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "No te vacían la cuenta",
+          "cue": "cuenta"
+        }
+      ],
+      "vo": "Si esa llave limitada se filtra, no pueden vaciarte la cuenta: solo usar esa aplicación."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "La llave total",
+      "items": [
+        {
+          "text": "Guardala como oro",
+          "cue": "oro"
+        },
+        {
+          "text": "Revisá qué llaves tenés",
+          "cue": "llaves"
+        }
+      ],
+      "consejo": {
+        "text": "Borrá las que no uses."
+      },
+      "vo": "La llave total hay que guardarla como oro. Y revisá de vez en cuando qué llaves tiene tu cuenta."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cada app,",
+        "lo justo"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Solo lo necesario",
+          "cue": "Solo"
+        }
+      ],
+      "vo": "La idea es simple: cada aplicación recibe solo lo que necesita, y nada más."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Llave total",
+          "cue": "total"
+        },
+        {
+          "text": "Llave limitada",
+          "cue": "limitada"
+        },
+        {
+          "text": "Lo justo",
+          "cue": "justo"
+        }
+      ],
+      "vo": "Una llave total, otra limitada y cada app con lo justo. El video completo de Near está en el canal.",
+      "proximo": "Near: una red pensada para ser fácil (video completo)"
+    }
+  ]
+}

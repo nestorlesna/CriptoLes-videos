@@ -1,0 +1,36 @@
+TÍTULO
+Algorand: finalidad instantánea y una red que nunca se partió | Cripto desde cero
+
+DESCRIPCIÓN
+UNA RED QUE NUNCA SE PARTIÓ
+
+En Algorand cada bloque aprobado es final en unos 3 segundos. No hay dos ramas posibles.
+
+EN ESTE VIDEO
+1. Final por probabilidad
+2. Final al aprobarse
+3. Frenar o partirse
+
+LA IDEA CLAVE
+Prefiere frenar antes que dividirse.
+
+GLOSARIO
+- Finalidad: cuando una operación ya no se puede deshacer.
+- Bifurcación: cuando la cadena se parte en dos ramas.
+
+OJO CON
+Que una red no se parta no la hace inmune a frenarse.
+
+SERIE LAS GRANDES REDES · Video completo: Algorand: la red del sorteo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Algorand #Finalidad #ALGO #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+algorand, finalidad instantánea, bifurcación, algo, consenso, criptomonedas en español, cripto desde cero, las grandes redes

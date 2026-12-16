@@ -1,0 +1,36 @@
+TÍTULO
+Terra: la red que funcionaba bien y cayó por su dólar digital | Cripto desde cero
+
+DESCRIPCIÓN
+LA RED QUE CAYÓ POR SU DÓLAR
+
+Terra, una red hecha con Cosmos, se derrumbó en mayo de 2022. La tecnología funcionaba: falló el diseño de su dólar digital.
+
+EN ESTE VIDEO
+1. Qué era Terra
+2. Un dólar sin respaldo real
+3. La lección
+
+LA IDEA CLAVE
+Una red puede funcionar perfecto y su moneda, igual, desplomarse.
+
+GLOSARIO
+- Paridad: que un dólar digital valga un dólar.
+- Estable algorítmica: dólar digital sostenido por un mecanismo, no por reservas.
+
+OJO CON
+Un rendimiento alto y fijo en dólares digitales es una señal de alerta, no de seguridad.
+
+SERIE LAS GRANDES REDES · Video completo: Cosmos: el internet de las blockchains (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Terra #Cosmos #Stablecoin #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+terra, luna, ust, cosmos, stablecoin algorítmica, criptomonedas en español, cripto desde cero, las grandes redes

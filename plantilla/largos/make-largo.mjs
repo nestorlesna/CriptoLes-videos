@@ -382,8 +382,16 @@ html, body { width: 1280px; height: 720px; }</style></head><body>
   return true;
 }
 
+// publicacion.csv (slug;fecha;hora;youtube;publico): fecha de publicación e id de YouTube de cada video subido.
+function publicacion() {
+  const f = join(ROOT, "publicacion.csv");
+  if (!existsSync(f)) return {};
+  return Object.fromEntries(readFileSync(f, "utf8").trim().split(/\r?\n/).slice(1).map((l) => l.split(";")).map((c) => [c[0], { fecha: c[1], hora: c[2], youtube: c[3] }]));
+}
+
 function checklist() {
   const specDir = join(ROOT, "largos");
+  const pub = publicacion();
   const files = readdirSync(specDir).filter((f) => f.endsWith(".json")).sort();
   const rows = files.map((f) => {
     const s = JSON.parse(readFileSync(join(specDir, f), "utf8"));
@@ -393,9 +401,11 @@ function checklist() {
       const p = spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", found], { encoding: "utf8" });
       dur = clock(Number(p.stdout.trim()));
     }
-    return `| ${s.red} | ${s.titulo} | ${s.parte || ""} | ${dur} | ${existsSync(found) ? "✅" : "⬜"} | ${s.revisado ? "✅" : "⬜"} | ${existsSync(sub) ? "✅" : "⬜"} |`;
+    const p = pub[s.slug];
+    const yt = p?.youtube ? `${p.fecha}${p.hora ? ` ${p.hora}` : ""} · [${p.youtube}](https://www.youtube.com/watch?v=${p.youtube})` : "—";
+    return `| ${s.red} | ${s.titulo} | ${s.parte || ""} | ${dur} | ${existsSync(found) ? "✅" : "⬜"} | ${s.revisado ? "✅" : "⬜"} | ${existsSync(sub) ? "✅" : "⬜"} | ${yt} |`;
   });
-  writeFileSync(join(ROOT, "CHECKLIST-LARGOS.md"), `# Checklist — videos largos por red\n\nGenerado por \`node plantilla/largos/make-largo.mjs --checklist\`. Plan de la serie: \`PLAN-REDES.md\`.\n\n**Listas de reproducción de YouTube:** cada red tiene su lista «<Red> a fondo», en orden fijo (manual): primero los largos (parte 1, parte 2) y después sus Shorts en el orden de \`temas/temas.csv\`. Al subir un video nuevo hay que sumarlo a la lista de su red en ese lugar. Ids y reglas: \`SUBIR-A-YOUTUBE.md\` → «Listas de reproducción».\n\n| Red | Video | Parte | Duración | Render | Revisado | Subido |\n|---|---|---|---|---|---|---|\n${rows.join("\n")}\n`);
+  writeFileSync(join(ROOT, "CHECKLIST-LARGOS.md"), `# Checklist — videos largos por red\n\nGenerado por \`node plantilla/largos/make-largo.mjs --checklist\`. Plan de la serie: \`PLAN-REDES.md\`.\n\n**Listas de reproducción de YouTube:** cada red tiene su lista «<Red> a fondo», en orden fijo (manual): primero los largos (parte 1, parte 2) y después sus Shorts en el orden de \`temas/temas.csv\`. Al subir un video nuevo hay que sumarlo a la lista de su red en ese lugar. Ids y reglas: \`SUBIR-A-YOUTUBE.md\` → «Listas de reproducción».\n\n**Publicación en YouTube** (fecha y id): sale de \`publicacion.csv\`. Al subir un video se agrega ahí su fila con el id.\n\n| Red | Video | Parte | Duración | Render | Revisado | Subido | Publicación en YouTube |\n|---|---|---|---|---|---|---|---|\n${rows.join("\n")}\n`);
   console.log("✓ CHECKLIST-LARGOS.md");
 }
 

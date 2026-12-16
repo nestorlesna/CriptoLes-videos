@@ -1,0 +1,163 @@
+{
+  "slug": "red-link-azar",
+  "titulo": "Sacar un número al azar en una blockchain",
+  "nivel": "Redes",
+  "descripcion": "En una blockchain todo es predecible, así que un sorteo justo es difícil. Cómo se genera un número al azar con prueba de que nadie lo eligió.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Chainlink.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cómo se hace un sorteo justo en una blockchain | Cripto desde cero",
+    "descripcion": "UN NÚMERO AL AZAR EN UNA BLOCKCHAIN\n\nEn una blockchain todo se puede predecir. Para un sorteo justo hace falta azar verificable.\n\nEN ESTE VIDEO\n1. Por qué es difícil\n2. Cómo se genera afuera\n3. La prueba\n\nLA IDEA CLAVE\nNo alcanza con que sea al azar: hay que poder probarlo.\n\nGLOSARIO\n- Azar verificable: número al azar con prueba de que no se manipuló.\n- Predecible: que se puede saber antes.\n\nOJO CON\nUn sorteo cripto sin forma de verificar el azar es un sorteo en el que confiás a ciegas.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Chainlink #VRF #Azar #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "chainlink vrf",
+      "azar verificable",
+      "sorteos cripto",
+      "nft",
+      "juegos blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un sorteo",
+        "justo"
+      ],
+      "sub": "Azar en una blockchain",
+      "icono": "regalo",
+      "orbita": [
+        "pregunta",
+        "check",
+        "candado",
+        "red"
+      ],
+      "vo": "Hacer un sorteo justo en una blockchain es más difícil de lo que parece. ¿Por qué? Te cuento."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Todo es",
+        "predecible"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Todos ven todo",
+          "cue": "ven todo"
+        },
+        {
+          "text": "Todos calculan igual",
+          "cue": "calculan igual"
+        }
+      ],
+      "vo": "En una blockchain todos ven todo y calculan igual. Si un número sale de ahí, alguien lo puede predecir."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Quien hace",
+        "el bloque"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Podría elegir",
+          "cue": "elegir"
+        }
+      ],
+      "vo": "Y quien produce el bloque podría elegir cuándo publicarlo para que le toque un número favorable."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "solución"
+      ],
+      "nodos": [
+        {
+          "icono": "computadora",
+          "label": "Se genera afuera",
+          "cue": "afuera"
+        },
+        {
+          "icono": "candado",
+          "label": "Con una clave secreta",
+          "cue": "clave secreta"
+        },
+        {
+          "icono": "check",
+          "label": "Con prueba",
+          "cue": "prueba"
+        }
+      ],
+      "vo": "La solución: el número se genera afuera, con una clave secreta, y viene con una prueba matemática."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "prueba"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "El contrato la revisa",
+          "cue": "revisa"
+        },
+        {
+          "text": "Si no cierra, se rechaza",
+          "cue": "rechaza"
+        }
+      ],
+      "vo": "El contrato revisa la prueba: si no cierra, rechaza el número. Así nadie puede elegir el resultado."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Sorteos sin prueba",
+      "items": [
+        {
+          "text": "Juegos y colecciones",
+          "cue": "juegos"
+        },
+        {
+          "text": "Confiás a ciegas",
+          "cue": "a ciegas"
+        }
+      ],
+      "consejo": "Preguntá cómo se elige el ganador.",
+      "vo": "En juegos y colecciones sin azar verificable, confiás a ciegas. Preguntá cómo se elige el ganador."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "La red es predecible",
+          "cue": "predecible"
+        },
+        {
+          "text": "Azar generado afuera",
+          "cue": "afuera"
+        },
+        {
+          "text": "Con una prueba",
+          "cue": "prueba"
+        }
+      ],
+      "vo": "La red es predecible: el azar se genera afuera, con una prueba. El video completo de Chainlink está en el canal.",
+      "proximo": "Chainlink: el puente entre las blockchains y el mundo (video completo)"
+    }
+  ]
+}

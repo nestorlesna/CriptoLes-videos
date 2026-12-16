@@ -1,0 +1,198 @@
+{
+  "slug": "red-xrp-mercado-adentro",
+  "titulo": "Un mercado de cambio dentro de la red",
+  "nivel": "Redes",
+  "descripcion": "El XRP Ledger trae un exchange incorporado desde 2012: libro de órdenes, líneas de confianza y pools automáticos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · XRP Ledger.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Un mercado de cambio dentro de XRP | Cripto desde cero",
+    "descripcion": "UN MERCADO DENTRO DE XRP\n\nEl XRP Ledger trae un exchange incorporado desde 2012: libro de órdenes, líneas de confianza y pools automáticos.\n\nEN ESTE VIDEO\n1. Qué es una línea de confianza\n2. Cómo funciona el libro\n3. Qué agregó el AMM\n\nLA IDEA CLAVE\nNo necesitás salir de la red para cambiar una moneda por otra.\n\nGLOSARIO\n- Línea de confianza: permiso para recibir un token.\n- Libro de órdenes: lista de compras y ventas abiertas.\n- AMM: pool automático que pone precio.\n\nOJO CON\nUna línea de confianza te ata al emisor: si el emisor falla, el token puede perder valor.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#XRP #XRPLedger #DeFi #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "mercado xrp",
+      "exchange xrp",
+      "amm xrp",
+      "linea de confianza xrp",
+      "libro de ordenes xrp",
+      "xrp ledger",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un mercado",
+        "adentro"
+      ],
+      "sub": "Sin salir de la red",
+      "icono": "intercambio",
+      "orbita": [
+        "intercambio",
+        "libro",
+        "llave",
+        "moneda"
+      ],
+      "vo": "El XRP Ledger tiene un mercado de cambio incorporado desde 2012. Podés cambiar una moneda por otra sin salir de la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "una línea"
+      ],
+      "sub": "Permiso para un token",
+      "icono": "llave",
+      "orbita": [
+        "llave",
+        "moneda",
+        "candado",
+        "check"
+      ],
+      "vo": "Una línea de confianza es el permiso para recibir un token de otro. Sin esa línea, el token no aparece en tu cuenta."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "llave",
+          "label": "Línea",
+          "cue": "línea"
+        },
+        {
+          "icono": "etiqueta",
+          "label": "Orden",
+          "cue": "orden"
+        },
+        {
+          "icono": "libro",
+          "label": "Libro",
+          "cue": "libro"
+        },
+        {
+          "icono": "check",
+          "label": "Pago",
+          "cue": "pago"
+        }
+      ],
+      "vo": "Abrís una línea, ponés una orden, entra al libro y se cruza. Cuando hay coincidencia, el pago se liquida en la red."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como una",
+        "feria"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grupo",
+        "label": "Feria",
+        "cue": "feria"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "intercambio",
+        "label": "Compra y venta",
+        "cue": "compra y vende"
+      },
+      "nota": {
+        "text": "Todo en el mismo lugar.",
+        "cue": "mismo lugar"
+      },
+      "vo": "Es como una feria: gente que compra y vende en el mismo lugar. Acá, el lugar es la red."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Libro",
+        "o pool"
+      ],
+      "a": {
+        "titulo": "Libro",
+        "icono": "libro",
+        "items": [
+          {
+            "text": "Libro de órdenes",
+            "cue": "libro de órdenes"
+          },
+          {
+            "text": "Desde 2012",
+            "cue": "2012"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "AMM",
+        "icono": "intercambio",
+        "items": [
+          {
+            "text": "Pools automáticos",
+            "cue": "pools"
+          },
+          {
+            "text": "Desde 2024",
+            "cue": "2024"
+          }
+        ]
+      },
+      "vo": "El libro de órdenes existe desde 2012. El AMM llegó en 2024 con pools automáticos que compiten por el mejor precio."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Tres",
+        "piezas"
+      ],
+      "items": [
+        {
+          "text": "Línea de confianza: permiso",
+          "cue": "permiso"
+        },
+        {
+          "text": "Libro: órdenes abiertas",
+          "cue": "libro"
+        },
+        {
+          "text": "AMM: precio automático",
+          "cue": "precio automático"
+        }
+      ],
+      "vo": "Línea de confianza es permiso, libro de órdenes abiertas y AMM es precio automático. Tres piezas, un solo mercado."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Exchange incorporado desde 2012",
+          "cue": "2012"
+        },
+        {
+          "text": "Líneas, libro y AMM",
+          "cue": "líneas"
+        },
+        {
+          "text": "Todo dentro de la red",
+          "cue": "dentro de la red"
+        }
+      ],
+      "proximo": "XRP Ledger: pagos sin minería (video completo)",
+      "vo": "Exchange incorporado desde 2012, con líneas, libro y AMM. Todo dentro de la red. Mirá el video completo en el canal."
+    }
+  ]
+}

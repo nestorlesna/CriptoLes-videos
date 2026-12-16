@@ -1,0 +1,166 @@
+{
+  "slug": "red-ltc-plata-digital",
+  "titulo": "Litecoin: la plata digital",
+  "nivel": "Redes",
+  "descripcion": "En 2011, Charlie Lee copió Bitcoin, le cambió tres cosas y la presentó como la plata, si Bitcoin era el oro. Qué cambió y qué significa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Litecoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Litecoin, la «plata digital»: qué cambió de Bitcoin | Cripto desde cero",
+    "descripcion": "LITECOIN: LA PLATA DIGITAL\n\nLitecoin es una copia de Bitcoin de 2011 con tres cambios. Su creador la presentó como la plata, si Bitcoin era el oro.\n\nEN ESTE VIDEO\n1. De dónde salió\n2. Los tres cambios\n3. Qué no significa\n\nLA IDEA CLAVE\nCasi el mismo diseño, pensado para pagos más rápidos.\n\nGLOSARIO\n- Copia del código: usar el mismo programa para empezar una red nueva.\n- Bloque: paquete de operaciones que se suma a la cadena.\n\nOJO CON\nQue una moneda tenga un precio unitario más bajo no la hace «más barata»: depende de cuántas haya.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Litecoin #LTC #Bitcoin #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "litecoin",
+      "ltc",
+      "qué es litecoin",
+      "charlie lee",
+      "bitcoin",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La plata",
+        "digital"
+      ],
+      "sub": "El caso Litecoin",
+      "icono": "moneda",
+      "orbita": [
+        "lingote",
+        "bitcoin",
+        "reloj",
+        "bloques"
+      ],
+      "vo": "Si Bitcoin es el oro, alguien dijo que Litecoin es la plata. ¿Qué quiere decir eso? Te explico."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2011",
+      "head": [
+        "Una",
+        "copia"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Charlie Lee",
+          "cue": "Charlie Lee"
+        },
+        {
+          "text": "Código de Bitcoin",
+          "cue": "código de Bitcoin"
+        }
+      ],
+      "vo": "En 2011, Charlie Lee, ingeniero de Google, tomó el código de Bitcoin y le cambió algunas cosas."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Tres",
+        "cambios"
+      ],
+      "items": [
+        {
+          "text": "Un bloque cada 2,5 minutos",
+          "cue": "minutos"
+        },
+        {
+          "text": "84 millones de monedas",
+          "cue": "84 millones"
+        },
+        {
+          "text": "Otra forma de minar",
+          "cue": "minar"
+        }
+      ],
+      "vo": "Tres cambios: un bloque cada 2,5 minutos, 84 millones de monedas en total y otra forma de minar."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Oro y",
+        "plata"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "lingote",
+        "label": "Oro: guardar",
+        "cue": "guardar"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "moneda",
+        "label": "Plata: gastar",
+        "cue": "gastar"
+      },
+      "nota": {
+        "text": "Una idea, no una regla.",
+        "cue": "no una regla"
+      },
+      "vo": "La idea: el oro para guardar, la plata para gastar en pagos chicos. Es una idea de marketing, no una regla."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sigue",
+        "funcionando"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Desde 2011",
+          "cue": "desde 2011"
+        },
+        {
+          "text": "Sin venta previa",
+          "cue": "sin venta previa"
+        }
+      ],
+      "vo": "Casi todas las copias de esa época desaparecieron. Litecoin sigue desde 2011, y salió sin venta previa."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No es Bitcoin barato",
+      "items": [
+        {
+          "text": "Cuatro veces más monedas",
+          "cue": "cuatro veces más"
+        }
+      ],
+      "consejo": "El precio por unidad no dice nada.",
+      "vo": "Pero no es un Bitcoin barato: hay cuatro veces más monedas. El precio por unidad, solo, no dice nada."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Copia de 2011",
+          "cue": "copia"
+        },
+        {
+          "text": "Tres cambios",
+          "cue": "cambios"
+        },
+        {
+          "text": "No es Bitcoin barato",
+          "cue": "barato"
+        }
+      ],
+      "vo": "Una copia de 2011, con tres cambios, que no es un Bitcoin barato. El video completo de Litecoin está en el canal.",
+      "proximo": "Litecoin: la plata digital (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "slug": "red-xmr-clave-de-vista",
+  "titulo": "Privado, pero se puede mostrar",
+  "nivel": "Redes",
+  "descripcion": "Una billetera de Monero tiene una clave para gastar y otra solo para mirar. Con la clave de vista podés mostrar tus movimientos a quien elijas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Monero.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La clave de vista de Monero: privado, pero se puede mostrar | Cripto desde cero",
+    "descripcion": "PRIVADO, PERO SE PUEDE MOSTRAR\n\nEn Monero, la privacidad no impide auditar: la clave de vista permite mostrar lo que recibiste, sin poder gastar.\n\nEN ESTE VIDEO\n1. Clave de gasto\n2. Clave de vista\n3. Prueba de pago\n\nLA IDEA CLAVE\nPrivado no es imposible de auditar: vos decidís quién ve.\n\nGLOSARIO\n- Clave de vista: permite ver lo que entra, no gastar.\n- Clave de gasto: la que mueve las monedas.\n\nOJO CON\nLa clave de gasto y la frase semilla no se comparten con nadie, nunca.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monero #ClaveDeVista #Privacidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "clave de vista monero",
+      "view key",
+      "monero",
+      "auditoría",
+      "privacidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Privado",
+        "y auditable"
+      ],
+      "sub": "La clave de vista",
+      "icono": "llave",
+      "orbita": [
+        "lupa",
+        "candado",
+        "persona",
+        "check"
+      ],
+      "vo": "Si Monero oculta todo, ¿cómo demostrás lo que recibiste? Con una clave especial. Te explico."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Dos",
+        "claves"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Gasto",
+          "cue": "gasto"
+        },
+        {
+          "text": "Vista",
+          "cue": "vista"
+        }
+      ],
+      "vo": "Una billetera de Monero tiene dos claves: una de gasto y una de vista."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Clave de",
+        "gasto"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Mueve las monedas",
+          "cue": "mueve"
+        },
+        {
+          "text": "Nunca se comparte",
+          "cue": "nunca"
+        }
+      ],
+      "vo": "La clave de gasto mueve las monedas. Nunca se comparte con nadie."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Clave de",
+        "vista"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Solo mira",
+          "cue": "solo mira"
+        },
+        {
+          "text": "No puede gastar",
+          "cue": "no puede gastar"
+        }
+      ],
+      "vo": "La clave de vista solo mira lo que entra. Quien la tenga no puede gastar nada."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Para",
+        "quién"
+      ],
+      "items": [
+        {
+          "text": "Un contador",
+          "cue": "contador"
+        },
+        {
+          "text": "Una autoridad",
+          "cue": "autoridad"
+        },
+        {
+          "text": "Una prueba de pago",
+          "cue": "prueba de pago"
+        }
+      ],
+      "vo": "Se la podés dar a un contador o a una autoridad. Para un solo pago, hay una prueba de pago."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Nunca",
+      "items": [
+        {
+          "text": "La frase semilla",
+          "cue": "frase semilla"
+        }
+      ],
+      "consejo": "Ni la clave de gasto.",
+      "vo": "Pero nunca compartas la frase semilla ni la clave de gasto: con eso te vacían la billetera."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Gasto y vista",
+          "cue": "gasto"
+        },
+        {
+          "text": "Mostrar sin gastar",
+          "cue": "sin gastar"
+        },
+        {
+          "text": "Vos decidís quién ve",
+          "cue": "quién ve"
+        }
+      ],
+      "vo": "Clave de gasto y de vista: mostrar sin gastar. Vos decidís quién ve. El video completo de Monero está en el canal.",
+      "proximo": "Monero: la moneda que esconde todo (video completo)"
+    }
+  ]
+}

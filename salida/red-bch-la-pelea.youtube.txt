@@ -1,0 +1,36 @@
+TÍTULO
+La pelea que partió Bitcoin en 2017 | Cripto desde cero
+
+DESCRIPCIÓN
+LA PELEA QUE PARTIÓ BITCOIN
+
+La guerra del tamaño del bloque enfrentó dos visiones de Bitcoin y terminó con la red partida en agosto de 2017.
+
+EN ESTE VIDEO
+1. Qué se discutía
+2. Las dos visiones
+3. Cómo terminó
+
+LA IDEA CLAVE
+No era un detalle técnico: era qué debía ser Bitcoin.
+
+GLOSARIO
+- Tamaño del bloque: cuántos datos entran en cada bloque.
+- Nodo: computadora que guarda y revisa la cadena.
+
+OJO CON
+Bitcoin Cash no es Bitcoin: son dos redes con monedas distintas.
+
+SERIE LAS GRANDES REDES · Video completo: Bitcoin Cash: la pelea por el tamaño del bloque (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#BitcoinCash #Bitcoin #BCH #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+bitcoin cash, guerra del tamaño del bloque, blocksize war, bitcoin 2017, bch, criptomonedas en español, cripto desde cero, las grandes redes

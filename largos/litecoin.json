@@ -1,0 +1,773 @@
+{
+  "slug": "litecoin",
+  "titulo": "Litecoin: la plata digital",
+  "red": "Litecoin",
+  "color": "#4A7BD0",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Dogecoin: la moneda que empezó como un chiste",
+  "miniatura": {
+    "ticker": "LTC",
+    "titulo": [
+      "Litecoin",
+      "**la plata**",
+      "**digital**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Litecoin explicado: la «plata» de Bitcoin, de 2011 a hoy | Cripto desde cero",
+    "descripcion": "Litecoin — Una de las primeras copias de Bitcoin, lanzada en 2011, que sigue funcionando: bloques cada dos minutos y medio, otra forma de minar, 84 millones de monedas y una privacidad opcional.\n\nTrigésima séptima entrega de la serie sobre las grandes redes. Con ejemplos claros: por qué se la llamó la plata de Bitcoin, qué cambió del código original, cómo es su halving, cómo se mina junto con Dogecoin, qué es MWEB y por qué algunas casas de cambio la sacaron.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Halving: momento en que se reduce a la mitad la emisión de monedas nuevas.\n• Scrypt: la fórmula de minado de Litecoin.\n• Minado conjunto: minar dos redes a la vez con el mismo trabajo.\n• MWEB: extensión que permite operaciones privadas opcionales.\n\nOJO CON\nQue una red sea vieja y funcione no dice nada de su futuro ni de su precio. Y las operaciones privadas pueden traerte problemas en algunas casas de cambio. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Litecoin #LTC #Bitcoin #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "litecoin",
+      "litecoin explicado",
+      "qué es litecoin",
+      "ltc",
+      "halving litecoin",
+      "mweb",
+      "scrypt",
+      "charlie lee",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 37",
+        "titulo": [
+          "Litecoin",
+          "**la plata**",
+          "**digital**"
+        ],
+        "sub": "Una copia de Bitcoin que sobrevivió",
+        "ticker": "LTC",
+        "vo": "En 2011, cuando Bitcoin tenía apenas dos años, aparecieron decenas de copias. Casi todas desaparecieron. Una sigue funcionando, sin pausas, desde entonces: Litecoin. Su creador la presentó como la plata, si Bitcoin era el oro. Es casi el mismo código, con algunos cambios: bloques más rápidos, otra forma de minar y más monedas en total. Y sirvió de campo de pruebas para mejoras que después llegaron a Bitcoin. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué cambió del código de Bitcoin?",
+              "cue": "qué cambió"
+            },
+            {
+              "text": "¿Para qué sirve hoy?",
+              "cue": "para qué sirve"
+            },
+            {
+              "text": "¿Qué es MWEB?",
+              "cue": "MWEB"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué cambió del código de Bitcoin, y por qué esos cambios. Segunda: para qué sirve hoy una red que hace casi lo mismo que Bitcoin. Tercera: qué es MWEB, la privacidad opcional que agregó en 2022, y qué problemas le trajo. Si viste los videos de Bitcoin, vas a reconocer casi todo."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale Litecoin",
+      "sub": "Charlie Lee y la plata digital",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia de Litecoin.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia",
+          "eventos": [
+            {
+              "fecha": "oct 2011",
+              "titulo": "Lanzamiento",
+              "detalle": "Charlie Lee copia y cambia Bitcoin",
+              "cue": "En octubre de 2011"
+            },
+            {
+              "fecha": "2017",
+              "titulo": "SegWit",
+              "detalle": "Antes que Bitcoin",
+              "cue": "En 2017"
+            },
+            {
+              "fecha": "dic 2017",
+              "titulo": "El creador vende",
+              "detalle": "Para evitar conflictos",
+              "cue": "diciembre de ese año"
+            },
+            {
+              "fecha": "2022",
+              "titulo": "MWEB",
+              "detalle": "Privacidad opcional",
+              "cue": "En 2022"
+            }
+          ],
+          "vo": "En octubre de 2011, Charlie Lee, que trabajaba como ingeniero en Google, copió el código de Bitcoin, le hizo algunos cambios y lanzó Litecoin, sin venta previa ni monedas reservadas. En 2017 activó SegWit, una mejora que Bitcoin todavía discutía. En diciembre de ese año, Lee anunció que había vendido o donado sus litecoins, para que nadie pensara que hablaba por interés. Y en 2022 sumó MWEB, una privacidad opcional."
+        },
+        {
+          "kind": "analogia",
+          "head": "Oro y plata",
+          "a": {
+            "icono": "lingote",
+            "label": "Bitcoin, el oro",
+            "detalle": "Para guardar",
+            "cue": "el oro"
+          },
+          "simbolo": "+",
+          "b": {
+            "icono": "moneda",
+            "label": "Litecoin, la plata",
+            "detalle": "Para gastar",
+            "cue": "la plata"
+          },
+          "nota": {
+            "text": "Una idea de marketing, no una regla técnica.",
+            "cue": "marketing"
+          },
+          "vo": "La comparación que usó Lee: si Bitcoin es el oro, para guardar valor, Litecoin sería la plata, más liviana y pensada para pagos chicos y frecuentes. Es una idea de marketing, no una regla técnica: nada obliga a nadie a usarlas así. Pero explica sus cambios: todos apuntan a pagos más rápidos."
+        },
+        {
+          "kind": "fork",
+          "head": "Copiar el código no es partir la red",
+          "comun": 4,
+          "ramas": [
+            {
+              "nombre": "Bitcoin",
+              "detalle": "Su propia cadena, desde 2009",
+              "n": 6,
+              "tono": "gold",
+              "cue": "Bitcoin sigue"
+            },
+            {
+              "nombre": "Litecoin",
+              "detalle": "Una cadena nueva, desde cero",
+              "n": 6,
+              "tono": "sky",
+              "cue": "cadena nueva"
+            }
+          ],
+          "vo": "Un detalle importante. Litecoin copió el código, pero no partió la red de Bitcoin: Bitcoin sigue con su cadena y Litecoin empezó una cadena nueva, desde cero, con su primer bloque en 2011. Nadie que tenía bitcoins recibió litecoins. Es distinto de lo que vamos a ver con Bitcoin Cash, que sí nació partiendo la cadena."
+        }
+      ]
+    },
+    {
+      "titulo": "Qué cambió de Bitcoin",
+      "sub": "Tres cambios",
+      "icono": "bloques",
+      "vo": "Capítulo tres. Los tres cambios principales.",
+      "escenas": [
+        {
+          "kind": "tabla",
+          "head": "Bitcoin y Litecoin",
+          "cols": [
+            "",
+            "Bitcoin",
+            "Litecoin"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Un bloque cada",
+                "10 minutos",
+                "2,5 minutos"
+              ],
+              "cue": "un bloque"
+            },
+            {
+              "celdas": [
+                "Monedas en total",
+                "21 millones",
+                "84 millones"
+              ],
+              "cue": "84 millones"
+            },
+            {
+              "celdas": [
+                "Fórmula de minado",
+                "SHA-256",
+                "Scrypt"
+              ],
+              "cue": "fórmula de minado"
+            }
+          ],
+          "vo": "Los tres cambios. Un bloque cada dos minutos y medio, en lugar de diez: cuatro veces más seguido. Como hay cuatro veces más bloques, también hay cuatro veces más monedas: 84 millones en total, contra 21 millones de Bitcoin. Y otra fórmula de minado, llamada Scrypt, en vez de la que usa Bitcoin. Todo lo demás, las direcciones, las transacciones y el halving, funciona casi igual."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Bloques más rápidos",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Primera confirmación antes",
+                  "cue": "primera confirmación"
+                },
+                {
+                  "text": "Mejor para pagos chicos",
+                  "cue": "pagos chicos"
+                }
+              ]
+            },
+            {
+              "titulo": "Cuidado",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Más bloques descartados",
+                  "cue": "descartados"
+                },
+                {
+                  "text": "Cada bloque, menos trabajo",
+                  "cue": "menos trabajo"
+                }
+              ]
+            }
+          ],
+          "vo": "¿Bloques más rápidos son mejores? Tienen ventajas: la primera confirmación llega antes, y eso sirve para pagos chicos. Pero también cuidados: con bloques más seguidos hay más bloques descartados, cuando dos mineros encuentran uno a la vez. Y cada bloque tiene menos trabajo encima, así que para la misma seguridad conviene esperar más confirmaciones."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Confirmación",
+              "definicion": "Cada bloque que se suma encima del tuyo",
+              "cue": "Confirmación"
+            },
+            {
+              "termino": "Bloque descartado",
+              "definicion": "Uno válido que pierde la carrera",
+              "cue": "Bloque descartado"
+            }
+          ],
+          "vo": "Dos palabras. Confirmación: cada bloque que se suma encima del que tiene tu operación; cuantas más, más difícil es deshacerla. Bloque descartado: un bloque válido que pierde la carrera contra otro encontrado casi al mismo tiempo. Sus operaciones vuelven a la espera, como vimos en el video técnico de Bitcoin."
+        }
+      ]
+    },
+    {
+      "titulo": "Minado y halving",
+      "sub": "Scrypt y 84 millones",
+      "icono": "pico",
+      "vo": "Capítulo cuatro. Cómo se mina Litecoin y cómo se emiten sus monedas.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Scrypt: la idea original",
+          "nodos": [
+            {
+              "icono": "computadora",
+              "label": "Usa mucha memoria",
+              "detalle": "No solo cálculo",
+              "cue": "mucha memoria"
+            },
+            {
+              "icono": "persona",
+              "label": "Para minar en casa",
+              "detalle": "Con computadoras comunes",
+              "cue": "en casa"
+            },
+            {
+              "icono": "fabrica",
+              "label": "Llegaron las máquinas",
+              "detalle": "Especiales, desde 2014",
+              "cue": "llegaron"
+            }
+          ],
+          "vo": "Scrypt es una fórmula de minado que usa mucha memoria, no solo cálculo. La idea era que se pudiera minar en casa, con computadoras comunes, y que no la dominaran máquinas especiales. No duró: desde 2014 llegaron las máquinas especiales para Scrypt, y hoy Litecoin se mina, como Bitcoin, en granjas con equipos dedicados."
+        },
+        {
+          "kind": "barras",
+          "head": "El halving de Litecoin: monedas nuevas por bloque",
+          "barras": [
+            {
+              "label": "2011",
+              "valor": 50,
+              "cue": "Empezó en 50"
+            },
+            {
+              "label": "2015",
+              "valor": 25,
+              "cue": "25"
+            },
+            {
+              "label": "2019",
+              "valor": 12.5,
+              "texto": "12,5",
+              "cue": "12,5"
+            },
+            {
+              "label": "2023",
+              "valor": 6.25,
+              "texto": "6,25",
+              "actual": true,
+              "cue": "agosto de 2023"
+            },
+            {
+              "label": "≈2027",
+              "valor": 3.125,
+              "texto": "3,125",
+              "futuro": true,
+              "cue": "a mediados de 2027"
+            }
+          ],
+          "vo": "Como en Bitcoin, la emisión se corta a la mitad cada cierto tiempo, en Litecoin cada 840.000 bloques, unos cuatro años. Empezó en 50 litecoins por bloque. Bajó a 25 en 2015, a 12,5 en 2019 y a 6,25 en agosto de 2023. El próximo halving se espera para a mediados de 2027, y deja 3,125 por bloque. Así se llega de a poco al tope de 84 millones."
+        },
+        {
+          "kind": "flujo",
+          "head": "Minado conjunto con Dogecoin",
+          "nodos": [
+            {
+              "icono": "pico",
+              "label": "Un minero trabaja",
+              "detalle": "Con Scrypt",
+              "cue": "un minero"
+            },
+            {
+              "icono": "bloques",
+              "label": "Sirve para las dos",
+              "detalle": "Litecoin y Dogecoin",
+              "cue": "las dos"
+            },
+            {
+              "icono": "moneda",
+              "label": "Cobra en ambas",
+              "detalle": "Sin trabajo extra",
+              "cue": "ambas"
+            }
+          ],
+          "vo": "Un detalle curioso: desde 2014, la mayoría de los mineros de Litecoin mina también Dogecoin, que usa la misma fórmula. Un minero trabaja una vez con Scrypt, y ese trabajo sirve para las dos redes. Cobra en ambas monedas sin trabajo extra. A Dogecoin le dio seguridad, y a los mineros de Litecoin, un ingreso más. Lo vamos a ver en el próximo video."
+        }
+      ]
+    },
+    {
+      "titulo": "Campo de pruebas",
+      "sub": "SegWit y Lightning primero",
+      "icono": "atomo",
+      "vo": "Capítulo cinco. Litecoin probó mejoras antes que Bitcoin.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Primero en Litecoin",
+          "eventos": [
+            {
+              "fecha": "may 2017",
+              "titulo": "SegWit en Litecoin",
+              "detalle": "Se activa sin pelea",
+              "cue": "mayo de 2017"
+            },
+            {
+              "fecha": "ago 2017",
+              "titulo": "SegWit en Bitcoin",
+              "detalle": "Tras una gran pelea",
+              "cue": "agosto"
+            },
+            {
+              "fecha": "2017",
+              "titulo": "Pagos Lightning de prueba",
+              "detalle": "Entre las dos redes",
+              "cue": "Lightning"
+            }
+          ],
+          "vo": "En mayo de 2017, Litecoin activó SegWit, una mejora que separa las firmas de las transacciones y abre la puerta a la red Lightning. En Bitcoin, la misma mejora llegó recién en agosto, después de una pelea que partió la red. Y ese mismo año se hicieron pagos de prueba con Lightning, incluso intercambios entre Bitcoin y Litecoin. Una red más chica y con menos en juego sirvió para probar."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué sirve una red de pruebas",
+          "icono": "atomo",
+          "items": [
+            {
+              "text": "Menos en juego",
+              "detalle": "Un error cuesta menos",
+              "cue": "menos en juego"
+            },
+            {
+              "text": "El mismo código",
+              "detalle": "Lo aprendido se traslada",
+              "cue": "el mismo código"
+            },
+            {
+              "text": "Uso real",
+              "detalle": "No solo laboratorio",
+              "cue": "uso real"
+            }
+          ],
+          "vo": "¿Por qué sirve? Porque hay menos en juego: un error en una red más chica cuesta menos. Porque comparte casi el mismo código: lo que se aprende se traslada. Y porque es uso real, con dinero real, no solo un laboratorio. Esa fue durante años una de las razones de ser de Litecoin."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "SegWit",
+              "definicion": "Separa las firmas y hace lugar en cada bloque",
+              "cue": "SegWit"
+            },
+            {
+              "termino": "Lightning",
+              "definicion": "Pagos rápidos por fuera de la cadena",
+              "cue": "Lightning"
+            }
+          ],
+          "vo": "Dos palabras que ya vimos con Bitcoin. SegWit: una mejora que separa las firmas del resto de la operación, hace lugar en cada bloque y corrige un defecto que impedía construir encima. Lightning: una red de pagos rápidos por fuera de la cadena, donde dos personas abren un canal y se mandan pagos sin esperar bloques, y solo el saldo final vuelve a la cadena."
+        }
+      ]
+    },
+    {
+      "titulo": "MWEB: privacidad opcional",
+      "sub": "Por dentro",
+      "icono": "candado",
+      "nerd": true,
+      "vo": "Capítulo seis, modo técnico. La mejora más grande de Litecoin.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo funciona MWEB",
+          "nodos": [
+            {
+              "icono": "moneda",
+              "label": "Litecoin común",
+              "detalle": "Todo a la vista",
+              "cue": "común"
+            },
+            {
+              "icono": "candado",
+              "label": "Pasás a MWEB",
+              "detalle": "Montos y direcciones ocultos",
+              "cue": "pasás"
+            },
+            {
+              "icono": "moneda",
+              "label": "Volvés si querés",
+              "detalle": "A la parte pública",
+              "cue": "volvés"
+            }
+          ],
+          "vo": "MWEB es una extensión que corre al lado de la cadena normal. Con litecoin común, todo está a la vista: montos y direcciones, como en Bitcoin. Si pasás tus monedas a MWEB, los montos y las direcciones quedan ocultos para el resto. Y si querés, volvés a la parte pública. Se activó en mayo de 2022, y es opcional: nadie está obligado a usarla."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "MWEB",
+              "definicion": "Bloques de extensión con MimbleWimble",
+              "cue": "MWEB"
+            },
+            {
+              "termino": "MimbleWimble",
+              "definicion": "Forma de ocultar montos y achicar la cadena",
+              "cue": "MimbleWimble"
+            },
+            {
+              "termino": "Opcional",
+              "definicion": "La privacidad no es la norma",
+              "cue": "Opcional"
+            }
+          ],
+          "vo": "Tres palabras. MWEB: bloques de extensión con MimbleWimble, así se abrevia el nombre en inglés. MimbleWimble: una forma de ocultar montos y, de paso, achicar la cadena, borrando datos que ya no hacen falta. Y opcional: en Litecoin la privacidad no es la norma, a diferencia de Monero, que vamos a ver más adelante."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que trajo MWEB",
+          "items": [
+            {
+              "text": "Casas de cambio que la sacaron",
+              "cue": "la sacaron"
+            },
+            {
+              "text": "Reglas que piden saber de dónde viene",
+              "cue": "de dónde viene"
+            },
+            {
+              "text": "Código nuevo, riesgos nuevos",
+              "cue": "código nuevo"
+            }
+          ],
+          "consejo": {
+            "text": "Antes de mandar desde MWEB a una casa de cambio, fijate si lo acepta.",
+            "cue": "si lo acepta"
+          },
+          "vo": "Lo que trajo MWEB. En 2022, algunas casas de cambio grandes de Corea del Sur la sacaron de su lista, por reglas que piden saber de dónde viene cada operación. Y todo código nuevo trae riesgos nuevos: es una parte más compleja de la red. Antes de mandar desde MWEB a una casa de cambio, fijate si lo acepta: a veces conviene volver primero a la parte pública."
+        }
+      ]
+    },
+    {
+      "titulo": "Para qué se usa hoy",
+      "sub": "Pagos y casas de cambio",
+      "icono": "carrito",
+      "vo": "Capítulo siete. ¿Quién usa Litecoin hoy?",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Usos comunes",
+          "icono": "carrito",
+          "items": [
+            {
+              "text": "Pagos en comercios",
+              "detalle": "Con procesadores de pago",
+              "cue": "pagos"
+            },
+            {
+              "text": "Mover valor entre casas de cambio",
+              "detalle": "Rápido y con comisión baja",
+              "cue": "entre casas de cambio"
+            },
+            {
+              "text": "Una moneda conocida",
+              "detalle": "Está en casi todas partes",
+              "cue": "casi todas partes"
+            }
+          ],
+          "vo": "Tres usos comunes. Pagos en comercios que aceptan cripto, a través de procesadores de pago: es de las monedas más aceptadas después de Bitcoin. Mover valor entre casas de cambio, porque es rápida y la comisión es baja. Y ser una moneda conocida, que está en casi todas partes desde hace más de diez años. No tiene contratos inteligentes complejos ni un ecosistema de aplicaciones como Ethereum."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Lo que no tiene",
+          "cols": [
+            {
+              "titulo": "Litecoin",
+              "icono": "moneda",
+              "items": [
+                {
+                  "text": "Pagos simples",
+                  "cue": "pagos simples"
+                },
+                {
+                  "text": "Pocas novedades por año",
+                  "cue": "pocas novedades"
+                }
+              ]
+            },
+            {
+              "titulo": "Redes con contratos",
+              "icono": "codigo",
+              "items": [
+                {
+                  "text": "Aplicaciones de todo tipo",
+                  "cue": "aplicaciones"
+                },
+                {
+                  "text": "Más riesgos",
+                  "cue": "más riesgos"
+                }
+              ]
+            }
+          ],
+          "vo": "La comparación con redes como Ethereum. Litecoin hace pagos simples y tiene pocas novedades por año: es una red conservadora. Las redes con contratos tienen aplicaciones de todo tipo, pero también más riesgos y más cosas que pueden fallar. Para algunos, que Litecoin cambie poco es un defecto; para otros, una virtud."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Estafas con minería",
+          "items": [
+            {
+              "text": "Minería en la nube con ganancia fija",
+              "cue": "en la nube"
+            },
+            {
+              "text": "Aplicaciones que minan desde el celular",
+              "cue": "desde el celular"
+            },
+            {
+              "text": "Te piden un depósito para retirar",
+              "cue": "un depósito"
+            }
+          ],
+          "consejo": {
+            "text": "Ninguna minería real paga una ganancia fija y garantizada.",
+            "cue": "ganancia fija y garantizada"
+          },
+          "vo": "Una advertencia, porque Litecoin y Dogecoin son los nombres favoritos de una estafa: la minería en la nube con ganancia fija. Te ofrecen alquilar equipos que nunca ves, o aplicaciones que minan desde el celular, y muestran un saldo que crece. Cuando querés sacar, te piden un depósito para retirar. Ninguna minería real paga una ganancia fija y garantizada: depende de la dificultad, del costo de la luz y del precio."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula en esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que vas a ver alrededor de Litecoin.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "LTC",
+              "color": "#4A7BD0",
+              "nombre": "Litecoin",
+              "rol": "La única moneda de la red",
+              "cue": "litecoin"
+            },
+            {
+              "ticker": "BTC",
+              "color": "#F7931A",
+              "nombre": "Bitcoin",
+              "rol": "El original, mismo diseño",
+              "cue": "bitcoin"
+            },
+            {
+              "ticker": "DOGE",
+              "color": "#C2A633",
+              "nombre": "Dogecoin",
+              "rol": "Se mina junto con Litecoin",
+              "cue": "dogecoin"
+            }
+          ],
+          "vo": "En Litecoin hay una sola moneda importante: el litecoin, que paga las comisiones y premia a los mineros. No tiene dólares digitales propios de peso ni otras monedas encima. Las otras dos que vas a ver al lado: bitcoin, el original, con el mismo diseño. Y dogecoin, que se mina junto con Litecoin y es el tema del próximo video."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Mismo nombre, otra red",
+          "items": [
+            {
+              "text": "Copias de LTC en otras redes",
+              "cue": "copias"
+            },
+            {
+              "text": "No son litecoin real",
+              "cue": "no son litecoin"
+            }
+          ],
+          "consejo": {
+            "text": "Si mandás LTC, que la red de destino sea Litecoin.",
+            "cue": "red de destino"
+          },
+          "vo": "Un cuidado: hay copias de LTC en otras redes, como BNB Chain, que circulan con el mismo nombre. No son litecoin real, sino un comprobante emitido por una empresa. Si mandás LTC, que la red de destino sea Litecoin: si elegís mal en la casa de cambio, el envío puede perderse."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Más de 15 años funcionando",
+                  "cue": "15 años"
+                },
+                {
+                  "text": "Sin venta previa",
+                  "cue": "sin venta previa"
+                },
+                {
+                  "text": "Rápida y barata",
+                  "cue": "rápida"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Pocos cambios y poco uso nuevo",
+                  "cue": "pocos cambios"
+                },
+                {
+                  "text": "Minado concentrado",
+                  "cue": "concentrado"
+                },
+                {
+                  "text": "MWEB complica en algunos lugares",
+                  "cue": "complica"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: más de 15 años funcionando sin interrupciones, sin venta previa ni monedas reservadas para nadie, y una red rápida y barata. En contra: pocos cambios y poco uso nuevo, porque casi todo lo que inventa el mundo cripto pasa en otras redes; minado concentrado en pocas empresas, como en Bitcoin; y MWEB complica en algunos lugares."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Para mandar valor rápido",
+                  "cue": "mandar valor"
+                },
+                {
+                  "text": "Para aprender cómo es Bitcoin",
+                  "cue": "aprender"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si esperás novedades técnicas",
+                  "cue": "novedades"
+                },
+                {
+                  "text": "Si te la venden como Bitcoin barato",
+                  "cue": "bitcoin barato"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para mandar valor rápido y barato, o para aprender cómo es Bitcoin por dentro con una red casi igual. Pensalo dos veces si esperás novedades técnicas, porque cambia poco, o si te la venden como un Bitcoin barato: que una unidad cueste menos no significa nada, porque hay cuatro veces más monedas."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Una copia de 2011 que sigue",
+              "cue": "2011"
+            },
+            {
+              "text": "Bloques de 2,5 minutos",
+              "cue": "minutos"
+            },
+            {
+              "text": "84 millones y halving",
+              "cue": "84 millones"
+            },
+            {
+              "text": "Campo de pruebas",
+              "cue": "pruebas"
+            },
+            {
+              "text": "MWEB: privacidad opcional",
+              "cue": "privacidad"
+            }
+          ],
+          "proximoCue": "Dogecoin",
+          "vo": "Recapitulando: Litecoin es una copia de Bitcoin de 2011 que sigue funcionando. Tiene bloques cada 2,5 minutos y otra fórmula de minado. Tendrá 84 millones de monedas, con un halving cada cuatro años. Sirvió de campo de pruebas para SegWit y Lightning. Y suma MWEB, una privacidad opcional. En el próximo video, la red que se mina junto con Litecoin: Dogecoin, la moneda que empezó como un chiste. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

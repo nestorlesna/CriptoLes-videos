@@ -1,0 +1,176 @@
+{
+  "slug": "red-link-mediana",
+  "titulo": "Cómo se arma un precio confiable",
+  "nivel": "Redes",
+  "descripcion": "Chainlink no le pregunta el precio a uno solo: consulta muchas fuentes con muchos nodos y usa el valor del medio. Por qué eso protege.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Chainlink.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cómo se arma un precio confiable en una blockchain | Cripto desde cero",
+    "descripcion": "CÓMO SE ARMA UN PRECIO CONFIABLE\n\nUn feed de precios junta muchas fuentes y muchos nodos y publica el valor del medio, para que nadie pueda mentir solo.\n\nEN ESTE VIDEO\n1. Muchas fuentes\n2. Muchos nodos\n3. Por qué la mediana\n\nLA IDEA CLAVE\nUno que miente no mueve el valor del medio.\n\nGLOSARIO\n- Mediana: el valor del medio de una lista ordenada.\n- Feed de precios: precio publicado por un grupo de nodos.\n\nOJO CON\nUna aplicación que toma el precio de una sola fuente es fácil de engañar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Chainlink #Oraculos #DeFi #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "chainlink",
+      "feed de precios",
+      "oráculo",
+      "mediana",
+      "defi",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un precio",
+        "confiable"
+      ],
+      "sub": "Sin confiar en uno solo",
+      "icono": "balanza",
+      "orbita": [
+        "grupo",
+        "mundo",
+        "grafico",
+        "check"
+      ],
+      "vo": "¿Cómo se pone un precio en una blockchain sin confiar en una sola persona? Así lo hace Chainlink."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cuatro",
+        "pasos"
+      ],
+      "nodos": [
+        {
+          "icono": "mundo",
+          "label": "Muchas fuentes",
+          "cue": "muchas fuentes"
+        },
+        {
+          "icono": "grupo",
+          "label": "Muchos nodos",
+          "cue": "muchos nodos"
+        },
+        {
+          "icono": "balanza",
+          "label": "La mediana",
+          "cue": "mediana"
+        },
+        {
+          "icono": "red",
+          "label": "Se publica",
+          "cue": "se publica"
+        }
+      ],
+      "vo": "Muchas fuentes, muchos nodos que consultan, se toma la mediana y se publica en la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es la",
+        "mediana"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "El valor del medio",
+          "cue": "valor del medio"
+        }
+      ],
+      "vo": "La mediana es el valor del medio cuando ordenás todas las respuestas, de la más baja a la más alta."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Varios",
+        "testigos"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Un testigo",
+        "cue": "un testigo"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "grupo",
+        "label": "Muchos testigos",
+        "cue": "muchos testigos"
+      },
+      "nota": {
+        "text": "El que exagera no cuenta.",
+        "cue": "exagera"
+      },
+      "vo": "Con un testigo, si miente, perdiste. Con muchos testigos, el que exagera queda en una punta y no cuenta."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Para",
+        "mentir"
+      ],
+      "items": [
+        {
+          "text": "Corromper a la mayoría",
+          "cue": "la mayoría"
+        },
+        {
+          "text": "A la vez",
+          "cue": "a la vez"
+        },
+        {
+          "text": "Y sin que se note",
+          "cue": "se note"
+        }
+      ],
+      "vo": "Para mentir habría que corromper a la mayoría de los nodos, a la vez y sin que se note."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Precios de una sola fuente",
+      "items": [
+        {
+          "text": "Fáciles de mover",
+          "cue": "fáciles de mover"
+        },
+        {
+          "text": "Robos reales",
+          "cue": "robos"
+        }
+      ],
+      "consejo": "Preguntá de dónde sale el precio.",
+      "vo": "Las apps que usan una sola fuente tienen precios fáciles de mover, y hubo robos reales así. Preguntá de dónde sale el precio."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Muchas fuentes",
+          "cue": "fuentes"
+        },
+        {
+          "text": "La mediana",
+          "cue": "mediana"
+        },
+        {
+          "text": "Uno solo no alcanza",
+          "cue": "no alcanza"
+        }
+      ],
+      "vo": "Muchas fuentes, la mediana, y para mentir uno solo no alcanza. El video completo de Chainlink está en el canal.",
+      "proximo": "Chainlink: el puente entre las blockchains y el mundo (video completo)"
+    }
+  ]
+}

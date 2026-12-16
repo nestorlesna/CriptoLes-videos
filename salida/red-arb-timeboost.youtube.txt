@@ -1,0 +1,37 @@
+TÍTULO
+Timeboost: pagar para pasar primero en Arbitrum | Cripto desde cero
+
+DESCRIPCIÓN
+UNA FILA RÁPIDA
+
+En Arbitrum, alguien puede pagar para que sus operaciones entren un poquito antes. Se llama Timeboost.
+
+EN ESTE VIDEO
+1. Por qué importa el orden
+2. Cómo es la subasta
+3. Quién cobra
+
+LA IDEA CLAVE
+Como la fila rápida de un parque de diversiones: pagás y entrás antes, y el parque cobra.
+
+GLOSARIO
+- Secuenciador: quien ordena las operaciones.
+- Subasta: gana quien más paga.
+- MEV: ganancia que se obtiene por elegir el orden de las operaciones.
+
+OJO CON
+Para un usuario común la diferencia es de fracciones de segundo, pero favorece a operadores profesionales.
+
+SERIE LAS GRANDES REDES · Video completo: Arbitrum: el rollup que nació en Princeton (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Arbitrum #Timeboost #MEV #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+timeboost, arbitrum timeboost, mev, secuenciador, arbitrum dao, capa 2, criptomonedas en español, cripto desde cero, las grandes redes

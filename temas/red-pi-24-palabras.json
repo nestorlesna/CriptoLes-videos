@@ -1,0 +1,154 @@
+{
+  "slug": "red-pi-24-palabras",
+  "titulo": "Las 24 palabras que nadie te tiene que pedir",
+  "nivel": "Redes",
+  "descripcion": "La estafa más común con Pi: alguien que se hace pasar por soporte y te pide las 24 palabras de tu billetera. Cómo reconocerla.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Pi Network.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Pi Network: la estafa de las 24 palabras | Cripto desde cero",
+    "descripcion": "LAS 24 PALABRAS QUE NADIE TE TIENE QUE PEDIR\n\nTu billetera de Pi se protege con 24 palabras. Quien las tenga, tiene tus monedas. Nadie de Pi te las va a pedir.\n\nEN ESTE VIDEO\n1. Qué son las 24 palabras\n2. Cómo es la estafa\n3. Cómo protegerte\n\nLA IDEA CLAVE\nEl que tiene las palabras tiene las monedas.\n\nGLOSARIO\n- Frase de recuperación: palabras que dan acceso total a una billetera.\n- Suplantación: hacerse pasar por otro.\n\nOJO CON\nNadie de Pi Network, ni ningún soporte, te va a pedir tus 24 palabras. Nunca.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#PiNetwork #Estafas #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "pi network estafa",
+      "pi 24 palabras",
+      "frase de recuperación",
+      "pi wallet",
+      "estafas cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "24",
+        "palabras"
+      ],
+      "sub": "La estafa de Pi",
+      "icono": "llave",
+      "orbita": [
+        "alerta",
+        "mensaje",
+        "billetera",
+        "candado"
+      ],
+      "vo": "Te escribe alguien de soporte de Pi y te pide tus 24 palabras. Pará. Es la estafa más común."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Las 24",
+        "palabras"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Acceso total",
+          "cue": "acceso total"
+        }
+      ],
+      "vo": "Tu billetera de Pi se protege con 24 palabras que dan acceso total a tus monedas."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "estafa"
+      ],
+      "nodos": [
+        {
+          "icono": "mensaje",
+          "label": "Te escriben",
+          "cue": "te escriben"
+        },
+        {
+          "icono": "llave",
+          "label": "Te piden las palabras",
+          "cue": "te piden"
+        },
+        {
+          "icono": "cruz",
+          "label": "Vacían todo",
+          "cue": "vacían"
+        }
+      ],
+      "vo": "Te escriben como soporte, te piden las palabras para ayudarte, y vacían tu billetera."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Las",
+        "excusas"
+      ],
+      "items": [
+        {
+          "text": "Migrar",
+          "cue": "migrar"
+        },
+        {
+          "text": "Un premio",
+          "cue": "premio"
+        }
+      ],
+      "vo": "Las excusas: ayudarte a migrar, destrabar tu saldo o darte un premio."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Nadie te",
+        "las pide"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Nunca",
+          "cue": "nunca"
+        }
+      ],
+      "vo": "Nadie de Pi Network te las va a pedir, nunca. Ni por mensaje ni por llamada."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Regla de oro",
+      "items": [
+        {
+          "text": "No se comparten",
+          "cue": "no se comparten"
+        }
+      ],
+      "consejo": "Ni con soporte.",
+      "vo": "La regla de oro: tus 24 palabras no se comparten, con nadie, ni con soporte."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Acceso total",
+          "cue": "acceso"
+        },
+        {
+          "text": "Falso soporte",
+          "cue": "soporte"
+        },
+        {
+          "text": "No se comparten",
+          "cue": "comparten"
+        }
+      ],
+      "vo": "Acceso total, falso soporte, y las palabras no se comparten. El video completo de Pi Network está en el canal.",
+      "proximo": "Pi Network: minar desde el celular (video completo)"
+    }
+  ]
+}

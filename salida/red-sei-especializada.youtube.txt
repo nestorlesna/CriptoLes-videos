@@ -1,0 +1,36 @@
+TÍTULO
+Red especializada o general: el caso Sei | Cripto desde cero
+
+DESCRIPCIÓN
+ESPECIALIZADA O GENERAL
+
+Sei empezó como una red para operar. Después quiso servir para todo.
+
+EN ESTE VIDEO
+1. Qué es una red especializada
+2. Qué gana y qué pierde
+3. Qué hizo Sei
+
+LA IDEA CLAVE
+Muy buena en una cosa, o buena en muchas.
+
+GLOSARIO
+- Red especializada: pensada para un solo uso.
+- Libro de órdenes: lista de ofertas de compra y venta.
+
+OJO CON
+Cada cambio de rumbo obliga a usuarios y programadores a adaptarse.
+
+SERIE LAS GRANDES REDES · Video completo: Sei: de red de trading a red compatible con Ethereum (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Sei #Blockchain #Trading #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+sei, red especializada, appchain, libro de órdenes, trading cripto, sei network, criptomonedas en español, cripto desde cero, las grandes redes

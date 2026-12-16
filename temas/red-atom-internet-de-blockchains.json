@@ -1,0 +1,175 @@
+{
+  "slug": "red-atom-internet-de-blockchains",
+  "titulo": "El internet de las blockchains",
+  "nivel": "Redes",
+  "descripcion": "Cosmos no es una red: son muchas redes independientes que hablan un idioma común. Qué quiere decir eso y por qué importa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cosmos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cosmos: el internet de las blockchains en 50 segundos | Cripto desde cero",
+    "descripcion": "EL INTERNET DE LAS BLOCKCHAINS\n\nCosmos no es una sola red: son muchas redes independientes que hablan un idioma común para mandarse monedas y mensajes.\n\nEN ESTE VIDEO\n1. Por qué no una red gigante\n2. El idioma común: IBC\n3. Qué ganás y qué perdés\n\nLA IDEA CLAVE\nInternet no es una computadora gigante: son muchas redes que se entienden. Cosmos copió esa idea.\n\nGLOSARIO\n- IBC: protocolo para que dos blockchains se hablen.\n- Validador: quien produce y firma los bloques de una red.\n\nOJO CON\nCada red tiene su propia seguridad: que hable el mismo idioma no la hace igual de confiable.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Cosmos #ATOM #IBC #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cosmos",
+      "internet de las blockchains",
+      "ibc",
+      "atom",
+      "interoperabilidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Muchas redes,",
+        "un idioma"
+      ],
+      "sub": "La idea de Cosmos",
+      "icono": "mundo",
+      "orbita": [
+        "red",
+        "intercambio",
+        "mensaje",
+        "cadena"
+      ],
+      "vo": "¿Y si en vez de una red gigante para todo hubiera muchas redes chicas que se hablan? Esa es la idea de Cosmos."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como",
+        "internet"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "computadora",
+        "label": "Muchas redes",
+        "cue": "muchas redes distintas"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "mensaje",
+        "label": "Un idioma común",
+        "cue": "idioma común"
+      },
+      "nota": {
+        "text": "No es una computadora gigante.",
+        "cue": "computadora gigante"
+      },
+      "vo": "Internet no es una computadora gigante: son muchas redes distintas que usan un idioma común para mandarse datos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cada red,",
+        "sus reglas"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Su moneda",
+          "cue": "su moneda"
+        },
+        {
+          "text": "Sus validadores",
+          "cue": "sus validadores"
+        }
+      ],
+      "vo": "En Cosmos pasa lo mismo: cada red tiene su moneda, sus validadores y sus reglas, y no depende de las demás."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El idioma:",
+        "IBC"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "Mensajes entre redes",
+          "cue": "mensajes"
+        },
+        {
+          "text": "Cada red verifica",
+          "cue": "verifica"
+        }
+      ],
+      "vo": "El idioma común se llama IBC. Sirve para mandar monedas y mensajes, y cada red verifica lo que recibe por su cuenta."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Qué",
+        "cambia"
+      ],
+      "a": {
+        "titulo": "Una red gigante",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Todos comparten",
+            "cue": "todos comparten"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Muchas redes",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Cada una a medida",
+            "cue": "a medida"
+          }
+        ]
+      },
+      "vo": "En una red gigante todos comparten espacio y comisiones. En muchas redes, cada una se arma a medida de su aplicación."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "La seguridad no se comparte",
+      "items": [
+        {
+          "text": "Cada red se cuida sola",
+          "cue": "se cuida sola"
+        },
+        {
+          "text": "Pocos validadores, más riesgo",
+          "cue": "más riesgo"
+        }
+      ],
+      "consejo": "Mirá cuántos validadores tiene.",
+      "vo": "Ojo: cada red se cuida sola. Si tiene pocos validadores, hay más riesgo de ataque. Mirá cuántos validadores tiene."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Muchas redes independientes",
+          "cue": "independientes"
+        },
+        {
+          "text": "Un idioma común: IBC",
+          "cue": "idioma común"
+        },
+        {
+          "text": "Seguridad de cada una",
+          "cue": "seguridad"
+        }
+      ],
+      "vo": "Muchas redes independientes, un idioma común y la seguridad de cada una. El video completo de Cosmos está en el canal.",
+      "proximo": "Cosmos: el internet de las blockchains (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+TÍTULO
+GHOST: la idea de 2013 detrás de Kaspa | Cripto desde cero
+
+DESCRIPCIÓN
+UNA IDEA DE 2013
+
+GHOST, de Yonatan Sompolinsky y Aviv Zohar, propuso contar los bloques descartados. De ahí salió Kaspa.
+
+EN ESTE VIDEO
+1. El paper de 2013
+2. Su paso por Ethereum
+3. La versión de Kaspa
+
+LA IDEA CLAVE
+Que el trabajo de todos los mineros cuente.
+
+GLOSARIO
+- Paper: trabajo de investigación publicado.
+- GHOST: idea para contar bloques descartados.
+
+OJO CON
+Que una idea venga de la academia no garantiza que la red funcione igual en la práctica.
+
+SERIE LAS GRANDES REDES · Video completo: Kaspa: muchos bloques a la vez (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Kaspa #GHOST #Investigacion #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+ghost protocol, ghostdag, kaspa, sompolinsky, ethereum, criptomonedas en español, cripto desde cero, las grandes redes

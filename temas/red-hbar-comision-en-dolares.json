@@ -1,0 +1,159 @@
+{
+  "slug": "red-hbar-comision-en-dolares",
+  "titulo": "Comisiones que se fijan en dólares",
+  "nivel": "Redes",
+  "descripcion": "En Hedera, cada operación tiene un precio en dólares que se cobra en HBAR. Si HBAR sube, pagás menos HBAR. Por qué lo eligieron así.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hedera.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Hedera: comisiones fijadas en dólares, cobradas en HBAR | Cripto desde cero",
+    "descripcion": "COMISIONES EN DÓLARES\n\nLas comisiones de Hedera tienen un precio en dólares, que se convierte a HBAR al momento de pagar.\n\nEN ESTE VIDEO\n1. Precio en dólares\n2. Cobro en HBAR\n3. Para quién sirve\n\nLA IDEA CLAVE\nCostos previsibles para quien usa la red.\n\nGLOSARIO\n- Comisión: lo que se paga por usar la red.\n- Cotización: cuánto vale una moneda en otra.\n\nOJO CON\nUna comisión fija no significa que la red sea gratis para siempre: el consejo puede cambiarla.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hedera #HBAR #Comisiones #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "hedera comisiones",
+      "hbar",
+      "hedera",
+      "fees en dólares",
+      "red empresarial",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "En",
+        "dólares"
+      ],
+      "sub": "Las comisiones de Hedera",
+      "icono": "etiqueta",
+      "orbita": [
+        "moneda",
+        "billete",
+        "intercambio",
+        "edificio"
+      ],
+      "vo": "En casi todas las redes, la comisión depende de la congestión. En Hedera, tiene un precio fijo en dólares."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Precio",
+        "fijo"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "En dólares",
+          "cue": "en dólares"
+        },
+        {
+          "text": "Fracción de centavo",
+          "cue": "fracción de centavo"
+        }
+      ],
+      "vo": "Cada operación tiene un precio en dólares, por ejemplo una fracción de centavo por transferencia."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo se",
+        "paga"
+      ],
+      "nodos": [
+        {
+          "icono": "etiqueta",
+          "label": "Precio en dólares",
+          "cue": "precio"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Se convierte",
+          "cue": "se convierte"
+        },
+        {
+          "icono": "moneda",
+          "label": "Pagás en HBAR",
+          "cue": "en HBAR"
+        }
+      ],
+      "vo": "El precio en dólares se convierte a HBAR con una cotización, y pagás en HBAR."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Si sube",
+        "o baja"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Sube: pagás menos HBAR",
+          "cue": "menos"
+        },
+        {
+          "text": "Baja: pagás más",
+          "cue": "más"
+        }
+      ],
+      "vo": "Si HBAR sube, pagás menos HBAR. Si baja, pagás más. El costo en dólares es el mismo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Para",
+        "empresas"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Costos previsibles",
+          "cue": "previsibles"
+        }
+      ],
+      "vo": "Para una empresa, eso da costos previsibles: sabe cuánto le va a salir usar la red."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Fijo, pero no eterno",
+      "items": [
+        {
+          "text": "El consejo lo decide",
+          "cue": "el consejo"
+        }
+      ],
+      "consejo": "Puede cambiar.",
+      "vo": "Fijo, pero no eterno: el consejo decide las comisiones y puede cambiarlas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Precio en dólares",
+          "cue": "dólares"
+        },
+        {
+          "text": "Cobro en HBAR",
+          "cue": "HBAR"
+        },
+        {
+          "text": "Previsible",
+          "cue": "previsible"
+        }
+      ],
+      "vo": "Precio en dólares, cobro en HBAR y costos previsibles. El video completo de Hedera está en el canal.",
+      "proximo": "Hedera: una red gobernada por empresas (video completo)"
+    }
+  ]
+}

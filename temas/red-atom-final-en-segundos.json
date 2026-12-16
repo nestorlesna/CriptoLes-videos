@@ -1,0 +1,175 @@
+{
+  "slug": "red-atom-final-en-segundos",
+  "titulo": "Final en segundos, o frenada",
+  "nivel": "Redes",
+  "descripcion": "El consenso de Cosmos deja cada bloque final en segundos. A cambio, si faltan validadores, la red se detiene. Por qué es una elección.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cosmos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Final en segundos: el consenso de Cosmos y su contracara | Cripto desde cero",
+    "descripcion": "FINAL EN SEGUNDOS, O FRENADA\n\nEn las cadenas de Cosmos, un bloque queda final cuando lo firman dos tercios de los validadores. Eso tiene una contracara.\n\nEN ESTE VIDEO\n1. Qué es la finalidad\n2. Dos tercios que firman\n3. Por qué puede frenarse\n\nLA IDEA CLAVE\nUna red prefiere no equivocarse; otra prefiere no detenerse.\n\nGLOSARIO\n- Finalidad: momento en que una operación ya no se puede deshacer.\n- CometBFT: el consenso de Cosmos, antes llamado Tendermint.\n\nOJO CON\nUna red frenada no pierde tus fondos, pero no podés moverlos hasta que vuelva.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Cosmos #Consenso #CometBFT #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cosmos",
+      "tendermint",
+      "cometbft",
+      "finalidad",
+      "consenso",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Final",
+        "en segundos"
+      ],
+      "sub": "El consenso de Cosmos",
+      "icono": "reloj",
+      "orbita": [
+        "escudo",
+        "grupo",
+        "check",
+        "alerta"
+      ],
+      "vo": "En Bitcoin esperás varios bloques para estar seguro. En las cadenas de Cosmos, en segundos ya es final. ¿Cómo?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "final"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "No se puede deshacer",
+          "cue": "deshacer"
+        }
+      ],
+      "vo": "Una operación es final cuando ya no se puede deshacer, pase lo que pase en la red."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo se",
+        "decide"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Uno propone",
+          "cue": "propone"
+        },
+        {
+          "icono": "grupo",
+          "label": "Votan dos veces",
+          "cue": "votan"
+        },
+        {
+          "icono": "check",
+          "label": "Dos tercios firman",
+          "cue": "dos tercios"
+        }
+      ],
+      "vo": "Un validador propone un bloque, los demás votan en dos rondas y cuando firman dos tercios, el bloque es final."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "estilos"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Nunca frena",
+            "cue": "nunca frena"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Cosmos",
+        "icono": "escudo",
+        "items": [
+          {
+            "text": "Final al instante",
+            "cue": "al instante"
+          }
+        ]
+      },
+      "vo": "Bitcoin nunca frena, pero la seguridad crece con el tiempo. Cosmos es final al instante."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "La contracara",
+      "items": [
+        {
+          "text": "Si falta un tercio, se detiene",
+          "cue": "un tercio"
+        },
+        {
+          "text": "Espera a que vuelvan",
+          "cue": "espera"
+        }
+      ],
+      "consejo": "Prefiere frenar antes que equivocarse.",
+      "vo": "La contracara: si falta un tercio de los validadores, la red se detiene y espera. Prefiere frenar antes que equivocarse."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Para",
+        "recordar"
+      ],
+      "items": [
+        {
+          "text": "Final no es instantáneo en todas",
+          "cue": "no está en todas"
+        },
+        {
+          "text": "Frenar no borra fondos",
+          "cue": "no borra"
+        },
+        {
+          "text": "Cada diseño elige",
+          "cue": "elige"
+        }
+      ],
+      "vo": "La finalidad rápida no está en todas las redes. Frenar no borra fondos. Y cada diseño elige qué priorizar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Dos tercios firman",
+          "cue": "dos tercios"
+        },
+        {
+          "text": "Final en segundos",
+          "cue": "segundos"
+        },
+        {
+          "text": "Puede detenerse",
+          "cue": "detenerse"
+        }
+      ],
+      "vo": "Firman dos tercios, es final en segundos, pero puede detenerse. El video completo de Cosmos está en el canal.",
+      "proximo": "Cosmos: el internet de las blockchains (video completo)"
+    }
+  ]
+}

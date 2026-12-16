@@ -1,0 +1,771 @@
+{
+  "slug": "dogecoin",
+  "titulo": "Dogecoin: la moneda que empezó como un chiste",
+  "red": "Dogecoin",
+  "color": "#C2A633",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Bitcoin Cash: la pelea por el tamaño del bloque",
+  "miniatura": {
+    "ticker": "DOGE",
+    "titulo": [
+      "Dogecoin",
+      "**empezó como**",
+      "**un chiste**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Dogecoin explicado: de chiste a una de las redes más conocidas | Cripto desde cero",
+    "descripcion": "Dogecoin — Una moneda creada en 2013 para reírse de la fiebre cripto, con la cara de un perro, que terminó siendo una de las más conocidas del mundo. Sin tope de monedas, con bloques de un minuto y minada junto con Litecoin.\n\nTrigésima octava entrega de la serie sobre las grandes redes. Con ejemplos claros: cómo nació, por qué no tiene límite de monedas, cómo se mina, qué hizo su comunidad, qué pasó cuando se volvió famosa y qué son las memecoins que la imitan.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Meme: imagen o idea graciosa que se copia y se comparte.\n• Memecoin: moneda cuyo atractivo es un chiste o una comunidad, no una función.\n• Inflación de una moneda: cuánto crece por año la cantidad de monedas.\n• Propina: pago chico que se manda para agradecer.\n\nOJO CON\nUna moneda que se mueve por mensajes de famosos puede subir y bajar muy rápido. Y las copias que prometen ser «el próximo Dogecoin» suelen ser estafas. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Dogecoin #DOGE #Memecoins #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "dogecoin",
+      "dogecoin explicado",
+      "qué es dogecoin",
+      "doge",
+      "memecoins",
+      "shiba inu",
+      "minado conjunto",
+      "litecoin",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 38",
+        "titulo": [
+          "Dogecoin",
+          "**empezó como**",
+          "**un chiste**"
+        ],
+        "sub": "Un chiste que salió en serio",
+        "ticker": "DOGE",
+        "vo": "En diciembre de 2013, dos programadores crearon una moneda para burlarse de la fiebre cripto. Le pusieron la cara de un perro que era un meme famoso en internet. Esperaban que durara unas semanas. Más de diez años después, Dogecoin sigue funcionando, es una de las monedas más conocidas del mundo y abrió el camino a miles de imitaciones. Técnicamente es casi un pariente de Litecoin, pero con una diferencia enorme: no tiene tope de monedas. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Cómo nació?",
+              "cue": "cómo nació"
+            },
+            {
+              "text": "¿Por qué no tiene tope?",
+              "cue": "no tiene tope"
+            },
+            {
+              "text": "¿Qué es una memecoin?",
+              "cue": "memecoin"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: cómo nació, y por qué un chiste no se apagó. Segunda: por qué no tiene tope de monedas, cuando casi todas las redes que vimos sí lo tienen. Tercera: qué es una memecoin, la familia de monedas que Dogecoin inauguró sin querer, y qué riesgos traen."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo nació",
+      "sub": "Un perro, dos programadores",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia de Dogecoin.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia",
+          "eventos": [
+            {
+              "fecha": "dic 2013",
+              "titulo": "Nace Dogecoin",
+              "detalle": "Billy Markus y Jackson Palmer",
+              "cue": "En diciembre de 2013"
+            },
+            {
+              "fecha": "2014",
+              "titulo": "Colectas famosas",
+              "detalle": "Trineo y agua potable",
+              "cue": "En 2014"
+            },
+            {
+              "fecha": "2014",
+              "titulo": "Minado con Litecoin",
+              "detalle": "Para sobrevivir",
+              "cue": "minado conjunto"
+            },
+            {
+              "fecha": "2015",
+              "titulo": "Los creadores se alejan",
+              "detalle": "La red sigue sola",
+              "cue": "En 2015"
+            }
+          ],
+          "vo": "En diciembre de 2013, Billy Markus, programador en Estados Unidos, y Jackson Palmer, que trabajaba en marketing en Australia, crearon Dogecoin a partir del código de una copia de Litecoin. En 2014, su comunidad juntó dinero para causas que se hicieron famosas, como un equipo olímpico de trineo y pozos de agua. Ese año empezó el minado conjunto con Litecoin, que la salvó. En 2015 los dos creadores se alejaron, y la red siguió sin ellos."
+        },
+        {
+          "kind": "analogia",
+          "head": "El chiste",
+          "a": {
+            "icono": "persona",
+            "label": "Un meme de un perro",
+            "detalle": "Que hablaba con faltas",
+            "cue": "un perro"
+          },
+          "simbolo": "+",
+          "b": {
+            "icono": "moneda",
+            "label": "Una moneda",
+            "detalle": "Que no se tomaba en serio",
+            "cue": "no se tomaba en serio"
+          },
+          "nota": {
+            "text": "Lo amistoso atrajo a gente nueva.",
+            "cue": "gente nueva"
+          },
+          "vo": "El chiste era así: un meme de un perro de raza shiba, con frases en inglés llenas de faltas, como cara de una moneda que no se tomaba en serio a sí misma. Justo eso le jugó a favor. En un mundo cripto lleno de promesas solemnes, lo amistoso atrajo a gente nueva, que la usaba para mandarse propinas en redes sociales."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Meme",
+              "definicion": "Imagen o idea graciosa que se copia y comparte",
+              "cue": "Meme"
+            },
+            {
+              "termino": "Propina",
+              "definicion": "Un pago chico para agradecer",
+              "cue": "Propina"
+            }
+          ],
+          "vo": "Dos palabras. Meme: una imagen o idea graciosa que se copia y se comparte en internet, cambiando un poco cada vez. Propina: un pago chico para agradecer algo. En los primeros años, mucha gente conoció las criptomonedas recibiendo unos dogecoins de propina por un comentario."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona",
+      "sub": "Un pariente de Litecoin",
+      "icono": "bloques",
+      "vo": "Capítulo tres. Cómo funciona Dogecoin.",
+      "escenas": [
+        {
+          "kind": "tabla",
+          "head": "Tres redes parecidas",
+          "cols": [
+            "",
+            "Bitcoin",
+            "Litecoin",
+            "Dogecoin"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Un bloque cada",
+                "10 min",
+                "2,5 min",
+                "1 min"
+              ],
+              "cue": "un bloque"
+            },
+            {
+              "celdas": [
+                "Minado",
+                "SHA-256",
+                "Scrypt",
+                "Scrypt"
+              ],
+              "cue": "misma fórmula"
+            },
+            {
+              "celdas": [
+                "Tope de monedas",
+                "21 millones",
+                "84 millones",
+                "Sin tope"
+              ],
+              "cue": "no tiene tope"
+            }
+          ],
+          "vo": "Comparala con sus parientes. Dogecoin hace un bloque cada minuto, más rápido que Bitcoin y que Litecoin. Usa la misma fórmula de minado que Litecoin, Scrypt. Y la gran diferencia: no tiene tope de monedas. Por lo demás, funciona como Bitcoin: mineros, bloques, direcciones públicas y monedas que se gastan enteras y dan vuelto."
+        },
+        {
+          "kind": "flujo",
+          "head": "Minado conjunto",
+          "nodos": [
+            {
+              "icono": "pico",
+              "label": "Un minero de Litecoin",
+              "detalle": "Trabaja una vez",
+              "cue": "un minero de Litecoin"
+            },
+            {
+              "icono": "bloques",
+              "label": "Vale para Dogecoin",
+              "detalle": "Sin trabajo extra",
+              "cue": "vale también"
+            },
+            {
+              "icono": "escudo",
+              "label": "Más seguridad",
+              "detalle": "Para una red chica",
+              "cue": "más seguridad"
+            }
+          ],
+          "vo": "En 2014, Dogecoin tenía un problema: pocos mineros, y por lo tanto era fácil de atacar. La solución fue el minado conjunto. Un minero de Litecoin trabaja una vez, y ese trabajo vale también para Dogecoin, sin esfuerzo extra. Así, una red chica ganó más seguridad, prestada de los mineros de otra. Hasta hoy, la mayor parte del minado de Dogecoin funciona así."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Seguridad prestada",
+          "items": [
+            {
+              "text": "Los mismos mineros",
+              "cue": "los mismos mineros"
+            },
+            {
+              "text": "Pocas empresas grandes",
+              "cue": "pocas empresas"
+            }
+          ],
+          "consejo": {
+            "text": "Una red es tan descentralizada como quienes producen sus bloques.",
+            "cue": "tan descentralizada"
+          },
+          "vo": "La otra cara: los mismos mineros aseguran las dos redes, y en la práctica son pocas empresas grandes con granjas de máquinas especiales. Si se pusieran de acuerdo, afectarían a Dogecoin y a Litecoin a la vez. Una red es tan descentralizada como quienes producen sus bloques."
+        }
+      ]
+    },
+    {
+      "titulo": "Sin tope de monedas",
+      "sub": "10.000 por bloque, para siempre",
+      "icono": "moneda",
+      "vo": "Capítulo cuatro. La decisión más particular de Dogecoin.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Del tope a la emisión fija",
+          "eventos": [
+            {
+              "fecha": "2013",
+              "titulo": "Premios al azar",
+              "detalle": "Y un tope previsto",
+              "cue": "Al principio"
+            },
+            {
+              "fecha": "2014",
+              "titulo": "Cambio de reglas",
+              "detalle": "Se quita el tope",
+              "cue": "En 2014"
+            },
+            {
+              "fecha": "2015",
+              "titulo": "10.000 por bloque",
+              "detalle": "Fijo, para siempre",
+              "cue": "10.000"
+            }
+          ],
+          "vo": "Al principio, Dogecoin daba premios al azar por bloque, que iban bajando, y tenía un tope previsto. En 2014 la comunidad cambió las reglas y quitó el tope. Desde 2015, cada bloque crea 10.000 dogecoins, siempre la misma cantidad, para siempre. Un bloque por minuto: unos 14 millones por día, y más de 5.000 millones por año."
+        },
+        {
+          "kind": "barras",
+          "head": "La inflación baja sola, en porcentaje",
+          "small": "Monedas nuevas por año sobre el total (aproximado)",
+          "barras": [
+            {
+              "label": "2016",
+              "valor": 5,
+              "texto": "≈5 %",
+              "cue": "5 %"
+            },
+            {
+              "label": "2021",
+              "valor": 4,
+              "texto": "≈4 %",
+              "cue": "4 %"
+            },
+            {
+              "label": "2026",
+              "valor": 3.4,
+              "texto": "≈3,4 %",
+              "actual": true,
+              "cue": "hoy"
+            },
+            {
+              "label": "Futuro",
+              "valor": 2,
+              "texto": "baja",
+              "futuro": true,
+              "cue": "cada año"
+            }
+          ],
+          "vo": "La cantidad nueva por año es siempre la misma, pero el total crece. Entonces, en porcentaje, la inflación baja sola. Cerca de 2016 era de un 5 % por año; hacia 2021, un 4 %; hoy, algo más de 3 %. Y cada año un poco menos, sin llegar nunca a cero. Hoy hay más de 150.000 millones de dogecoins en circulación."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Tope o emisión fija?",
+          "cols": [
+            {
+              "titulo": "Con tope",
+              "icono": "candado",
+              "items": [
+                {
+                  "text": "Escasez conocida",
+                  "cue": "escasez"
+                },
+                {
+                  "text": "Después, solo comisiones",
+                  "cue": "solo de comisiones"
+                }
+              ]
+            },
+            {
+              "titulo": "Emisión fija",
+              "icono": "moneda",
+              "items": [
+                {
+                  "text": "Siempre hay premio",
+                  "cue": "siempre hay premio"
+                },
+                {
+                  "text": "Repone monedas perdidas",
+                  "cue": "perdidas"
+                }
+              ]
+            }
+          ],
+          "vo": "¿Qué es mejor? Con tope, como Bitcoin, la escasez es conocida, pero cuando termine la emisión los mineros vivirán solo de comisiones, y no se sabe si alcanzará. Con emisión fija, siempre hay premio para los mineros, y las monedas nuevas reponen las perdidas por claves olvidadas. Es una discusión abierta, y Dogecoin eligió el segundo camino."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Bloques, comisiones y quién decide",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Lo que hay debajo del perro.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cómo está armada",
+          "capas": [
+            {
+              "titulo": "Código de Bitcoin",
+              "detalle": "Vía Litecoin y Luckycoin",
+              "icono": "codigo",
+              "cue": "código de Bitcoin"
+            },
+            {
+              "titulo": "Scrypt y minado conjunto",
+              "detalle": "Seguridad compartida",
+              "icono": "pico",
+              "cue": "Scrypt"
+            },
+            {
+              "titulo": "Bloques de un minuto",
+              "detalle": "10.000 por bloque",
+              "icono": "reloj",
+              "cue": "un minuto"
+            },
+            {
+              "titulo": "Comisiones bajas",
+              "detalle": "Pagos chicos",
+              "icono": "moneda",
+              "cue": "comisiones"
+            }
+          ],
+          "vo": "Por dentro, Dogecoin es código de Bitcoin, que llegó a través de Litecoin y de una copia llamada Luckycoin. Usa Scrypt y minado conjunto, con seguridad compartida. Tiene bloques de un minuto, con 10.000 monedas nuevas cada uno. Y comisiones bajas, pensadas para pagos chicos. No tiene contratos inteligentes como Ethereum."
+        },
+        {
+          "kind": "ideas",
+          "head": "Quién decide los cambios",
+          "icono": "grupo",
+          "items": [
+            {
+              "text": "Un grupo chico de programadores",
+              "detalle": "Mayormente voluntarios",
+              "cue": "voluntarios"
+            },
+            {
+              "text": "Una fundación",
+              "detalle": "Revivida en 2021",
+              "cue": "fundación"
+            },
+            {
+              "text": "Los mineros y nodos",
+              "detalle": "Aceptan o no",
+              "cue": "aceptan"
+            }
+          ],
+          "vo": "¿Quién decide los cambios? Un grupo chico de programadores, mayormente voluntarios, que mantiene el código. Una fundación, la Dogecoin Foundation, revivida en 2021 con apoyo de figuras conocidas. Y los mineros y nodos, que aceptan o no cada versión nueva. Las actualizaciones son pocas y lentas: es una red muy conservadora."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Comisión mínima",
+              "definicion": "Lo menos que se paga por operación",
+              "cue": "Comisión mínima"
+            },
+            {
+              "termino": "Polvo",
+              "definicion": "Montos tan chicos que no vale la pena mover",
+              "cue": "Polvo"
+            }
+          ],
+          "vo": "Dos palabras. Comisión mínima: lo menos que se paga por operación; en Dogecoin la fijan los programadores y ha bajado varias veces. Polvo: montos tan chicos que mover cuesta más de lo que valen. Las redes los limitan para que nadie llene los bloques con millones de operaciones de nada."
+        }
+      ]
+    },
+    {
+      "titulo": "Fama y mensajes",
+      "sub": "Cuando un famoso escribe",
+      "icono": "mensaje",
+      "vo": "Capítulo seis. Cómo un chiste se volvió famoso.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Los años de fama",
+          "eventos": [
+            {
+              "fecha": "2021",
+              "titulo": "Mensajes de Elon Musk",
+              "detalle": "Y una ola de compras",
+              "cue": "En 2021"
+            },
+            {
+              "fecha": "may 2021",
+              "titulo": "Un programa de televisión",
+              "detalle": "Y una caída fuerte",
+              "cue": "mayo de 2021"
+            },
+            {
+              "fecha": "2022–2025",
+              "titulo": "Pagos en algunas empresas",
+              "detalle": "Pocas y simbólicas",
+              "cue": "algunas empresas"
+            }
+          ],
+          "vo": "En 2021, mensajes de Elon Musk y de otros famosos en redes sociales provocaron olas de compras de dogecoin. En mayo de 2021, Musk habló de Dogecoin en un programa de televisión muy visto, y después llegó una caída fuerte. En los años siguientes, algunas empresas aceptaron pagos en dogecoin, en general de forma simbólica."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Una moneda que depende de mensajes",
+          "items": [
+            {
+              "text": "Sube con un mensaje",
+              "cue": "sube"
+            },
+            {
+              "text": "Baja con otro",
+              "cue": "baja"
+            },
+            {
+              "text": "Quien escribe puede tener intereses",
+              "cue": "intereses"
+            }
+          ],
+          "consejo": {
+            "text": "Si un famoso te dice que algo va a subir, preguntate qué gana él.",
+            "cue": "qué gana"
+          },
+          "vo": "La lección. Una moneda que depende de mensajes sube con un mensaje y baja con otro. Y quien escribe puede tener intereses propios: en Estados Unidos hubo demandas contra Musk por esos mensajes, que no prosperaron. Si un famoso te dice que algo va a subir, preguntate qué gana él con eso."
+        }
+      ]
+    },
+    {
+      "titulo": "Las memecoins",
+      "sub": "El chiste se copió",
+      "icono": "regalo",
+      "vo": "Capítulo siete. Dogecoin abrió una puerta que después se llenó de copias.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Qué es una memecoin",
+          "icono": "regalo",
+          "items": [
+            {
+              "text": "Un chiste o una comunidad",
+              "detalle": "No una función",
+              "cue": "un chiste"
+            },
+            {
+              "text": "Creada en minutos",
+              "detalle": "En redes como Solana o Base",
+              "cue": "en minutos"
+            },
+            {
+              "text": "Miles por día",
+              "detalle": "La mayoría desaparece",
+              "cue": "miles por día"
+            }
+          ],
+          "vo": "Una memecoin es una moneda cuyo atractivo es un chiste o una comunidad, no una función. Dogecoin fue la primera famosa. Hoy, en redes como Solana o Base, se crea una en minutos, sin saber programar, y aparecen miles por día. La mayoría desaparece en horas. Dogecoin es la excepción: tiene su propia red, de 2013, y no es una moneda emitida por alguien dentro de otra red."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "El próximo Dogecoin",
+          "items": [
+            {
+              "text": "Creadores que venden todo",
+              "cue": "venden todo"
+            },
+            {
+              "text": "Grupos que inflan el precio",
+              "cue": "inflan"
+            },
+            {
+              "text": "Nombres parecidos",
+              "cue": "nombres parecidos"
+            }
+          ],
+          "consejo": {
+            "text": "Nadie sabe cuál será el próximo Dogecoin; quien te lo asegura, te está vendiendo algo.",
+            "cue": "nadie sabe"
+          },
+          "vo": "La promesa más repetida: encontrar el próximo Dogecoin. Detrás suele haber creadores que se guardan muchas monedas y venden todo cuando entra gente, grupos que inflan el precio para salir antes, y nombres parecidos a los famosos para confundir. Nadie sabe cuál será el próximo Dogecoin; quien te lo asegura, te está vendiendo algo."
+        },
+        {
+          "kind": "flujo",
+          "head": "Cómo es un tirón de alfombra",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Crean la moneda",
+              "detalle": "Y se guardan muchas",
+              "cue": "crea una moneda"
+            },
+            {
+              "icono": "mensaje",
+              "label": "La promocionan",
+              "detalle": "Con famosos o grupos",
+              "cue": "promocionan"
+            },
+            {
+              "icono": "grafico",
+              "label": "Entra gente",
+              "detalle": "El precio sube",
+              "cue": "entra gente"
+            },
+            {
+              "icono": "cruz",
+              "label": "Venden todo",
+              "detalle": "Y desaparecen",
+              "cue": "venden todo de golpe"
+            }
+          ],
+          "vo": "Así es un tirón de alfombra, la estafa más común con memecoins. Alguien crea una moneda y se guarda una parte grande. La promocionan con famosos pagos o grupos de mensajes. Entra gente, el precio sube y parece que todos ganan. Y los creadores venden todo de golpe y desaparecen, dejando a los demás con monedas que nadie quiere comprar. El nombre viene de tirar de la alfombra que otros pisan."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula alrededor",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que vas a ver alrededor de Dogecoin.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "DOGE",
+              "color": "#C2A633",
+              "nombre": "Dogecoin",
+              "rol": "La única moneda de su red",
+              "cue": "dogecoin"
+            },
+            {
+              "ticker": "LTC",
+              "color": "#4A7BD0",
+              "nombre": "Litecoin",
+              "rol": "Se mina junto",
+              "cue": "litecoin"
+            },
+            {
+              "ticker": "SHIB",
+              "color": "#E42D04",
+              "nombre": "Shiba Inu",
+              "rol": "Una imitación, dentro de Ethereum",
+              "cue": "Shiba Inu"
+            }
+          ],
+          "vo": "En la red de Dogecoin hay una sola moneda importante: el dogecoin, que paga comisiones y premia a los mineros. Litecoin se mina junto, como vimos en el video anterior. Y Shiba Inu, de 2020, es una de sus imitaciones más conocidas, con el mismo perro, pero es una moneda dentro de Ethereum, no una red propia."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Dogecoin en otras redes",
+          "items": [
+            {
+              "text": "Copias en BNB Chain y otras",
+              "cue": "copias"
+            },
+            {
+              "text": "No son la red original",
+              "cue": "red original"
+            }
+          ],
+          "consejo": {
+            "text": "Si mandás DOGE, que la red de destino sea Dogecoin.",
+            "cue": "red de destino"
+          },
+          "vo": "Igual que con Litecoin, hay copias de dogecoin en BNB Chain y otras redes, emitidas por empresas. No son la red original. Si mandás DOGE desde una casa de cambio, que la red de destino sea Dogecoin, salvo que sepas exactamente lo que hacés."
+        },
+        {
+          "kind": "ideas",
+          "head": "Cómo se usa DOGE hoy",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Propinas y pagos chicos",
+              "detalle": "Comisiones bajas",
+              "cue": "propinas"
+            },
+            {
+              "text": "Comercios que la aceptan",
+              "detalle": "Con procesadores de pago",
+              "cue": "comercios"
+            },
+            {
+              "text": "Mover valor",
+              "detalle": "Entre casas de cambio",
+              "cue": "mover valor"
+            }
+          ],
+          "vo": "Cómo se usa hoy. Para propinas y pagos chicos, porque las comisiones son bajas. En comercios que la aceptan, casi siempre a través de procesadores de pago que la convierten al instante. Y para mover valor entre casas de cambio. Como Litecoin, no tiene aplicaciones ni contratos: es una moneda para mandar y recibir."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Más de diez años funcionando",
+                  "cue": "diez años"
+                },
+                {
+                  "text": "Comisiones bajas",
+                  "cue": "comisiones bajas"
+                },
+                {
+                  "text": "Muy conocida",
+                  "cue": "muy conocida"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Pocos cambios técnicos",
+                  "cue": "pocos cambios"
+                },
+                {
+                  "text": "Depende de la fama",
+                  "cue": "fama"
+                },
+                {
+                  "text": "Muchas monedas en pocas direcciones",
+                  "cue": "pocas direcciones"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: más de diez años funcionando, comisiones bajas y una moneda muy conocida, aceptada en muchas casas de cambio. En contra: pocos cambios técnicos y pocos programadores; un valor que depende mucho de la fama y de los mensajes; y muchas monedas en pocas direcciones, aunque algunas son de casas de cambio que guardan las de sus clientes."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo tiene sentido?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Propinas y pagos chicos",
+                  "cue": "propinas"
+                },
+                {
+                  "text": "Entender las memecoins",
+                  "cue": "entender"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si comprás por un mensaje",
+                  "cue": "por un mensaje"
+                },
+                {
+                  "text": "Si te ofrecen minarla",
+                  "cue": "minarla"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para propinas y pagos chicos, o para entender el fenómeno de las memecoins desde su origen. Pensalo dos veces si comprás por un mensaje de alguien famoso, o si te ofrecen minarla desde el celular o en la nube con ganancia fija: eso, como vimos con Litecoin, es una estafa."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Un chiste de 2013",
+              "cue": "chiste"
+            },
+            {
+              "text": "Pariente de Litecoin",
+              "cue": "pariente"
+            },
+            {
+              "text": "10.000 por bloque, sin tope",
+              "cue": "sin tope"
+            },
+            {
+              "text": "Fama por mensajes",
+              "cue": "mensajes"
+            },
+            {
+              "text": "La primera memecoin",
+              "cue": "memecoin"
+            }
+          ],
+          "proximoCue": "Bitcoin Cash",
+          "vo": "Recapitulando: Dogecoin nació como un chiste en 2013. Es un pariente de Litecoin, con el que se mina junto. Crea 10.000 monedas por bloque, sin tope. Se volvió famosa por mensajes de famosos, para bien y para mal. Y es la primera memecoin conocida, madre de miles de copias. En el próximo video, una red que nació de una pelea: Bitcoin Cash, y la discusión por el tamaño del bloque. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

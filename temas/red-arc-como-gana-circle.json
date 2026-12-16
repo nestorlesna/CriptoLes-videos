@@ -1,0 +1,162 @@
+{
+  "slug": "red-arc-como-gana-circle",
+  "titulo": "Cómo gana plata un dólar digital",
+  "nivel": "Redes",
+  "descripcion": "USDC siempre vale un dólar. Entonces, ¿cómo gana dinero quien lo emite? Las reservas, los bonos y los intereses.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Arc.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cómo gana plata el emisor de un dólar digital | Cripto desde cero",
+    "descripcion": "EL NEGOCIO DEL DÓLAR DIGITAL\n\nCada USDC vale un dólar. Pero quien lo emite gana muchísimo dinero. ¿Cómo?\n\nEN ESTE VIDEO\n1. Qué pasa con tu dólar\n2. Dónde se invierte\n3. Quién cobra los intereses\n\nLA IDEA CLAVE\nVos tenés la moneda; el emisor, los intereses.\n\nGLOSARIO\n- Emisor: empresa que crea la moneda estable.\n- Reservas: lo que respalda cada moneda.\n\nOJO CON\nTener un dólar digital no te paga intereses: los cobra el emisor.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Circle #USDC #MonedasEstables #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "usdc",
+      "circle",
+      "stablecoin negocio",
+      "reservas",
+      "monedas estables",
+      "arc",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Cómo",
+        "gana?"
+      ],
+      "sub": "El negocio de USDC",
+      "icono": "billete",
+      "orbita": [
+        "edificio",
+        "moneda",
+        "grafico",
+        "pregunta"
+      ],
+      "vo": "Cada USDC vale un dólar, siempre. Entonces, ¿cómo gana plata la empresa que lo emite?"
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Tu dólar"
+      ],
+      "nodos": [
+        {
+          "icono": "billete",
+          "label": "Entregás un dólar",
+          "cue": "Entregás"
+        },
+        {
+          "icono": "moneda",
+          "label": "Recibís un USDC",
+          "cue": "Recibís"
+        },
+        {
+          "icono": "edificio",
+          "label": "El dólar se invierte",
+          "cue": "invierte"
+        }
+      ],
+      "vo": "Entregás un dólar, recibís un USDC, y el emisor invierte ese dólar mientras vos tenés la moneda."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Dónde",
+        "se invierte?"
+      ],
+      "icono": "banco",
+      "etiquetas": [
+        {
+          "text": "Bonos del Tesoro",
+          "cue": "Bonos"
+        },
+        {
+          "text": "Depósitos",
+          "cue": "Depósitos"
+        }
+      ],
+      "vo": "Lo invierte en bonos del Tesoro de Estados Unidos y en depósitos en bancos, que pagan intereses."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Quién",
+        "cobra?"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "El emisor",
+          "cue": "emisor"
+        }
+      ],
+      "vo": "Esos intereses los cobra el emisor. Vos no recibís nada por tener USDC en tu billetera."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Miles de",
+        "millones"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Intereses enormes",
+          "cue": "enormes"
+        }
+      ],
+      "vo": "Con muchos miles de millones en reservas, los intereses son enormes. Ese es el negocio."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que conviene saber",
+      "items": [
+        {
+          "text": "No te paga intereses",
+          "cue": "intereses"
+        },
+        {
+          "text": "Depende de las reservas",
+          "cue": "reservas"
+        }
+      ],
+      "consejo": {
+        "text": "Mirá dónde están las reservas.",
+        "cue": "dónde"
+      },
+      "vo": "Lo que conviene saber: no te paga intereses y depende de las reservas. Mirá dónde están guardadas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Vos tenés la moneda",
+          "cue": "moneda"
+        },
+        {
+          "text": "Ellos, los intereses",
+          "cue": "intereses"
+        },
+        {
+          "text": "Mirá las reservas",
+          "cue": "reservas"
+        }
+      ],
+      "vo": "Vos tenés la moneda, ellos cobran los intereses y las reservas importan. El video completo de Arc está en el canal.",
+      "proximo": "Arc: la red de los creadores de USDC (video completo)"
+    }
+  ]
+}

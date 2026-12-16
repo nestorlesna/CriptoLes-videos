@@ -1,0 +1,144 @@
+{
+  "slug": "red-icp-neuronas",
+  "titulo": "Votar con monedas bloqueadas por años",
+  "nivel": "Redes",
+  "descripcion": "En Internet Computer se vota bloqueando ICP en una neurona, con plazos de hasta 8 años. Cómo funciona y qué hay que mirar antes.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Internet Computer.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Neuronas de ICP: votar con monedas bloqueadas por años | Cripto desde cero",
+    "descripcion": "VOTAR CON MONEDAS BLOQUEADAS POR AÑOS\n\nLa gobernanza de Internet Computer funciona con neuronas: ICP bloqueados para votar y cobrar premios.\n\nEN ESTE VIDEO\n1. Qué es una neurona\n2. El plazo\n3. Quién tiene el peso\n\nLA IDEA CLAVE\nMás plazo, más peso y más premios.\n\nGLOSARIO\n- Neurona: ICP bloqueados para votar.\n- Plazo de disolución: lo que tarda en liberarse.\n\nOJO CON\nTus ICP pueden quedar bloqueados por años: leé el plazo antes de confirmar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#InternetComputer #ICP #Gobernanza #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "neuronas icp",
+      "nns",
+      "internet computer",
+      "gobernanza",
+      "staking icp",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Votar",
+        "por años"
+      ],
+      "sub": "Neuronas de ICP",
+      "icono": "candado",
+      "orbita": [
+        "reloj",
+        "grupo",
+        "moneda",
+        "check"
+      ],
+      "vo": "En Internet Computer, para votar tenés que bloquear tus monedas, a veces durante años. Así funciona."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una",
+        "neurona"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "ICP bloqueados",
+          "cue": "bloqueados"
+        }
+      ],
+      "vo": "Una neurona son ICP bloqueados para votar en la gobernanza de la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "plazo"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Hasta 8 años",
+          "cue": "8 años"
+        }
+      ],
+      "vo": "Elegís cuánto tardan en liberarse: de meses hasta 8 años."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Más",
+        "plazo"
+      ],
+      "items": [
+        {
+          "text": "Más peso",
+          "cue": "más peso"
+        },
+        {
+          "text": "Más premios",
+          "cue": "más premios"
+        }
+      ],
+      "vo": "Más plazo da más peso en los votos y más premios."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Seguir a",
+        "otros"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Votan por vos",
+          "cue": "votan por vos"
+        }
+      ],
+      "vo": "Podés seguir a otros, que votan por vos. Muchos siguen a la fundación."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Leé el plazo",
+      "items": [
+        {
+          "text": "No se deshace rápido",
+          "cue": "no se deshace"
+        }
+      ],
+      "consejo": "Pueden ser años.",
+      "vo": "Leé el plazo antes de confirmar: no se deshace rápido, y pueden ser años sin acceso a tus monedas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "ICP bloqueados",
+          "cue": "bloqueados"
+        },
+        {
+          "text": "Más plazo, más peso",
+          "cue": "peso"
+        },
+        {
+          "text": "Leé el plazo",
+          "cue": "plazo"
+        }
+      ],
+      "vo": "ICP bloqueados, más plazo y más peso. Leé el plazo. El video completo de Internet Computer está en el canal.",
+      "proximo": "Internet Computer: una nube en la blockchain (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "4e29a515b31e390340edafa52ce5c8223647121d",
+  "esperado": "En TON, tu billetera no es solo una dirección: es un pequeño programa que vive en la red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Ton, tu billetera no es solo una dirección, es un pequeño programa que vive en la red."
+ },
+ "02": {
+  "sha": "30e94ace126883943e99a077a9489680717e6c50",
+  "esperado": "En Ethereum, una cuenta común es una clave. En TON, cada billetera es un contrato con su propio código.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "En Ethereum una cuenta común es una clave, en Tone cada billetera es un contrato con su propio código."
+ },
+ "03": {
+  "sha": "b40dd303ad4612e900cb6060015482d7510389c8",
+  "esperado": "Por eso hay versiones de billetera. Con la misma frase semilla, cada versión puede mostrar otra dirección.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Por eso hay versiones de billetera. Con la misma frase semilla, cada versión puede mostrar otra dirección."
+ },
+ "04": {
+  "sha": "dd4d574e7e7f7abdcba895fb0e4e1d0928646a31",
+  "esperado": "Además, el contrato se instala la primera vez que la usás para enviar, y eso paga una comisión.",
+  "score": 0.944,
+  "faltan": [],
+  "oido": "Además, el contrato se instala la primera vez que lo usas para enviar y eso paga una comisión."
+ },
+ "05": {
+  "sha": "ecdb58fade1d82dd41ed52116be8055b974bb978",
+  "esperado": "Es como una caja con cerradura programable: da más opciones, como pagos en lote, pero hay que entenderla.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una caja con cerradura programable, da más opciones, como pagos en lote, pero hay que entenderla."
+ },
+ "06": {
+  "sha": "3705fe833dc4bdf8203add33c44a0def648e764b",
+  "esperado": "Si no ves tus fondos, revisá la versión de billetera. Y nunca escribas tu frase en sitios que te la pidan.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si no ves tus fondos, revisá la versión de billetera y nunca escribas tu frase en sitios que te la pidan."
+ },
+ "07": {
+  "sha": "0ac517ccdda49dafec270409f6550d7d2f1be0ed",
+  "esperado": "Un detalle que confunde a muchos. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un detalle que confunde a muchos, mira el video completo en el canal."
+ }
+}

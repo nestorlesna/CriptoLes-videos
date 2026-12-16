@@ -1,0 +1,181 @@
+{
+  "slug": "red-arb-timeboost",
+  "titulo": "Pagar para pasar primero",
+  "nivel": "Redes",
+  "descripcion": "En Arbitrum existe una fila rápida que se subasta: Timeboost. Quién gana, quién cobra y por qué genera debate.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Arbitrum.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Timeboost: pagar para pasar primero en Arbitrum | Cripto desde cero",
+    "descripcion": "UNA FILA RÁPIDA\n\nEn Arbitrum, alguien puede pagar para que sus operaciones entren un poquito antes. Se llama Timeboost.\n\nEN ESTE VIDEO\n1. Por qué importa el orden\n2. Cómo es la subasta\n3. Quién cobra\n\nLA IDEA CLAVE\nComo la fila rápida de un parque de diversiones: pagás y entrás antes, y el parque cobra.\n\nGLOSARIO\n- Secuenciador: quien ordena las operaciones.\n- Subasta: gana quien más paga.\n- MEV: ganancia que se obtiene por elegir el orden de las operaciones.\n\nOJO CON\nPara un usuario común la diferencia es de fracciones de segundo, pero favorece a operadores profesionales.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Arbitrum #Timeboost #MEV #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "timeboost",
+      "arbitrum timeboost",
+      "mev",
+      "secuenciador",
+      "arbitrum dao",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Pagar para",
+        "pasar primero"
+      ],
+      "sub": "Timeboost en Arbitrum",
+      "icono": "reloj",
+      "orbita": [
+        "moneda",
+        "persona",
+        "grupo",
+        "etiqueta"
+      ],
+      "vo": "En Arbitrum podés pagar para que tus operaciones entren un poquito antes que las demás. ¿Es justo?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El orden",
+        "vale plata"
+      ],
+      "icono": "billetes",
+      "etiquetas": [
+        {
+          "text": "Llegar primero a un cambio",
+          "cue": "primero"
+        },
+        {
+          "text": "Puede dar ganancia",
+          "cue": "ganancia"
+        }
+      ],
+      "vo": "El orden vale plata: llegar primero a un cambio de precio puede dar ganancia. Siempre alguien busca esa ventaja."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "La fila",
+        "rápida"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grupo",
+        "label": "Fila común",
+        "cue": "fila común"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "etiqueta",
+        "label": "Fila rápida paga",
+        "cue": "fila rápida"
+      },
+      "vo": "Es como un parque de diversiones: hay fila común y fila rápida. Pagás y entrás antes, y el parque cobra."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "Se subasta",
+          "cue": "subasta"
+        },
+        {
+          "icono": "persona",
+          "label": "Gana uno",
+          "cue": "gana"
+        },
+        {
+          "icono": "reloj",
+          "label": "Entra antes",
+          "cue": "antes"
+        }
+      ],
+      "vo": "Se subasta un turno corto, gana quien más paga y sus operaciones entran unas décimas de segundo antes."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Quién",
+        "cobra?"
+      ],
+      "icono": "alcancia",
+      "etiquetas": [
+        {
+          "text": "La DAO",
+          "cue": "DAO"
+        },
+        {
+          "text": "Más de seis millones en 2025",
+          "cue": "seis millones"
+        }
+      ],
+      "vo": "Lo cobra la DAO de Arbitrum. En 2025 recibió más de seis millones de dólares por esta subasta."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "El",
+        "debate"
+      ],
+      "a": {
+        "titulo": "A favor",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Reglas públicas",
+            "cue": "públicas"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "En contra",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Favorece a profesionales",
+            "cue": "profesionales"
+          }
+        ]
+      },
+      "vo": "A favor: las reglas son públicas y cobra la comunidad. En contra: favorece a operadores profesionales."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "El orden vale plata",
+          "cue": "orden"
+        },
+        {
+          "text": "Se subasta",
+          "cue": "subasta"
+        },
+        {
+          "text": "Cobra la DAO",
+          "cue": "DAO"
+        }
+      ],
+      "vo": "El orden vale plata, el turno se subasta y cobra la DAO. El video completo de Arbitrum está en el canal.",
+      "proximo": "Arbitrum: el rollup que nació en Princeton (video completo)"
+    }
+  ]
+}

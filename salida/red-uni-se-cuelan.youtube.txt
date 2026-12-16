@@ -1,0 +1,36 @@
+TÍTULO
+MEV: cuando alguien se cuela antes que vos | Cripto desde cero
+
+DESCRIPCIÓN
+EL QUE SE CUELA
+
+Pedís un cambio, alguien lo ve, se cuela antes y vos pagás un poco más.
+
+EN ESTE VIDEO
+1. Qué es el MEV
+2. Cómo te afecta
+3. Cómo protegerte
+
+LA IDEA CLAVE
+En la fila de un bloque, ir antes que otro puede valer plata.
+
+GLOSARIO
+- MEV: ganancia por elegir el orden de las operaciones.
+- Deslizamiento: diferencia entre el precio que viste y el que te tocó.
+
+OJO CON
+Poné siempre un deslizamiento máximo bajo en tus cambios.
+
+SERIE LAS GRANDES REDES · Video completo: Unichain: la red de un exchange descentralizado (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#MEV #Unichain #DeFi #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+mev, qué es mev, sandwich attack, deslizamiento, uniswap, unichain, criptomonedas en español, cripto desde cero, las grandes redes

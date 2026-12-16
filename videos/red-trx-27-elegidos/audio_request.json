@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En Tron no compiten miles de mineros. Veintisiete elegidos producen todos los bloques."
+    },
+    {
+      "id": "02",
+      "text": "Se llama participación delegada: congelás te erre equis, votás y elegís a los que producen bloques."
+    },
+    {
+      "id": "03",
+      "text": "Congelás te erre equis. Votás. Quedan los veintisiete más votados. Ellos producen los bloques."
+    },
+    {
+      "id": "04",
+      "text": "Tron tiene veintisiete validadores y bloques de tres segundos. Etérium tiene cientos de miles y es más lento."
+    },
+    {
+      "id": "05",
+      "text": "Es como una junta de veintisiete contra una asamblea enorme. Decide rápido, pero pocos pueden parar todo."
+    },
+    {
+      "id": "06",
+      "text": "El riesgo: pocos validadores pueden censurar o pausar la red. Rápido no es lo mismo que descentralizado."
+    },
+    {
+      "id": "07",
+      "text": "Tron elige veintisiete validadores por voto. Mirá el video completo en el canal."
+    }
+  ]
+}

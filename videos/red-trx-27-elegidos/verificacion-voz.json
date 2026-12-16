@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "c582521865fff1064e38572dde15c62fa4043172",
+  "esperado": "En Tron no compiten miles de mineros. Veintisiete elegidos producen todos los bloques.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Tron no compiten miles de mineros, 27 elegidos producen todos los bloques."
+ },
+ "02": {
+  "sha": "33fc658d677386fd173855551d86cf44a314b779",
+  "esperado": "Se llama participación delegada: congelás TRX, votás y elegís a los que producen bloques.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Se llama participación delegada, congelas TRX, votas y elegís a los que producen bloques."
+ },
+ "03": {
+  "sha": "4be6bd46e7b7b465040e8baea883866315a19c22",
+  "esperado": "Congelás TRX. Votás. Quedan los veintisiete más votados. Ellos producen los bloques.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "congelas TRX, votas. Quedan los 27 más votados. Ellos producen los bloques."
+ },
+ "04": {
+  "sha": "37662aebc10d17e69b988627bbb16d395cc19bdc",
+  "esperado": "Tron tiene veintisiete validadores y bloques de tres segundos. Ethereum tiene cientos de miles y es más lento.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tron tiene 27 validadores y bloques de 3 segundos, Ethereum tiene cientos de miles y es más lento."
+ },
+ "05": {
+  "sha": "dbe0785b44a4288fd0892344a0d5b83169bbbdfa",
+  "esperado": "Es como una junta de veintisiete contra una asamblea enorme. Decide rápido, pero pocos pueden parar todo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una junta de 27 contra una asamblea enorme, decide rápido, pero pocos pueden parar todo."
+ },
+ "06": {
+  "sha": "596bbbaaa9b5361dc45d891066cda36ed29b0425",
+  "esperado": "El riesgo: pocos validadores pueden censurar o pausar la red. Rápido no es lo mismo que descentralizado.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "En riesgo, pocos validadores pueden censurar o pausar la red. Rápido no es lo mismo que descentralizado."
+ },
+ "07": {
+  "sha": "998186e3c51ad3ec59ce8d8c56446bbc148f87b2",
+  "esperado": "Tron elige veintisiete validadores por voto. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tron elige 27 validadores por voto. Mira el video completo en el canal."
+ }
+}

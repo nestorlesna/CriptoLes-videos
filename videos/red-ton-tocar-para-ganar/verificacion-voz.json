@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "ab109fefd6e49258c2b4ea321f240aa914bf5179",
+  "esperado": "En 2024, millones de personas entraron a TON por juegos que consistían en tocar la pantalla. Te cuento qué pasó.",
+  "score": 0.955,
+  "faltan": [],
+  "oido": "En 2024 millones de personas entraron a Tom por juegos que consistían en tocar la pantalla. Te cuento que pasó."
+ },
+ "02": {
+  "sha": "75be01207f0938195db764a7b1e6f19ecba7f2ef",
+  "esperado": "Eran juegos simples: tocabas para acumular puntos y esos puntos prometían convertirse en tokens.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "eran juegos simples, tocabas para acumular puntos, y esos puntos prometían convertirse en tokens."
+ },
+ "03": {
+  "sha": "115e63ca19ccae44d9068a9e7ba6d2a1ceee9068",
+  "esperado": "Notcoin tuvo cuarenta millones de jugadores y Hamster Kombat, trescientos. Ciento treinta y un millones quedaron habilitados.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "Notcoin tuvo 40 millones de jugadores y Hamster Combat, 300-131 millones quedaron habilitados."
+ },
+ "04": {
+  "sha": "e4e4cf2feecc9c1b11d7eed3f0d8287ff1f3b575",
+  "esperado": "El ciclo fue siempre el mismo: crecimiento explosivo, reparto de tokens, decepción y caída de la actividad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El ciclo fue siempre el mismo, crecimiento explosivo, reparto de tokens, decepción y caída de la actividad."
+ },
+ "05": {
+  "sha": "e1f86e80549fb2ce8bc5de0ffb9631884b4db8f9",
+  "esperado": "Antes: millones de jugadores y expectativa alta. Después: muchos se fueron y los premios fueron chicos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Antes millones de jugadores y expectativa alta, después muchos se fueron y los premios fueron chicos."
+ },
+ "06": {
+  "sha": "e853dcd9ae51f1e2f443f376a35fbb20a660509b",
+  "esperado": "La retención cayó y los tokens perdieron valor. Tocar no es lo mismo que usar: un juego puede traer gente sin retenerla.",
+  "score": 0.955,
+  "faltan": [],
+  "oido": "La retención cayó y los token perdieron valor. Tocar no es lo mismo que usar, un juego puede traer gente sin retenerla."
+ },
+ "07": {
+  "sha": "7d31df2b02c9711f440a834690276139007b83c8",
+  "esperado": "Notcoin cuarenta millones, Hamster trescientos millones y después la actividad cayó. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Notcoin 40 millones, Hamster 300 millones y después la actividad cayó. Mira el video completo en el canal."
+ }
+}

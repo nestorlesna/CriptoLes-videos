@@ -1,0 +1,158 @@
+{
+  "slug": "red-op-numero-raro",
+  "titulo": "El número raro del token OP",
+  "nivel": "Redes",
+  "descripcion": "El token OP empezó con 4.294.967.296 unidades. No es casual: es dos elevado a treinta y dos, un guiño para programadores.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Optimism.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Por qué hay 4.294.967.296 OP | Cripto desde cero",
+    "descripcion": "UN NÚMERO DE PROGRAMADOR\n\nEl token OP arrancó con un número raro de monedas. Tiene una explicación.\n\nEN ESTE VIDEO\n1. De dónde sale el número\n2. Qué es un bit\n3. Para qué sirve OP\n\nLA IDEA CLAVE\nDos elevado a treinta y dos es cuántos valores distintos entran en treinta y dos casillas de unos y ceros.\n\nGLOSARIO\n- Bit: la unidad mínima de información: un uno o un cero.\n- Suministro: cantidad de monedas que existen.\n\nOJO CON\nUn número curioso no dice nada sobre el valor de una moneda.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Optimism #OP #Curiosidades #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "op token",
+      "suministro op",
+      "optimism curiosidades",
+      "dos elevado a 32",
+      "bits",
+      "optimism",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un número",
+        "raro"
+      ],
+      "sub": "El token de Optimism",
+      "icono": "pregunta",
+      "orbita": [
+        "moneda",
+        "computadora",
+        "foco",
+        "libro"
+      ],
+      "vo": "El token OP empezó con 4.294.967.296 unidades. ¿Por qué un número tan raro?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Dos elevado",
+        "a 32"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Dos por dos, 32 veces",
+          "cue": "32 veces"
+        }
+      ],
+      "vo": "Es dos elevado a 32: multiplicar dos por dos, 32 veces seguidas. Un número muy conocido para programadores."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Un",
+        "bit"
+      ],
+      "terminos": [
+        {
+          "termino": "Bit",
+          "definicion": "Una casilla que vale **uno o cero**.",
+          "icono": "computadora"
+        }
+      ],
+      "vo": "Un bit es una casilla que vale uno o cero. Con 32 casillas, entran exactamente esa cantidad de combinaciones."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Combinar",
+        "casillas"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "candado",
+        "label": "Un candado de números",
+        "cue": "candado"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "computadora",
+        "label": "Combinaciones",
+        "cue": "combinaciones"
+      },
+      "vo": "Es como un candado de números: cuantas más ruedas, más combinaciones posibles. Con 32 ruedas de dos posiciones, esas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Un",
+        "guiño"
+      ],
+      "icono": "corazon",
+      "etiquetas": [
+        {
+          "text": "Hecho por programadores",
+          "cue": "programadores"
+        },
+        {
+          "text": "Para programadores",
+          "cue": "programadores"
+        }
+      ],
+      "vo": "Fue un guiño: un proyecto hecho por programadores, eligiendo un número que solo ellos reconocen al instante."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Para qué",
+        "sirve OP?"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Votar",
+          "cue": "votar"
+        },
+        {
+          "text": "Las comisiones son en ether",
+          "cue": "ether"
+        }
+      ],
+      "vo": "OP sirve para votar en el colectivo de Optimism. Las comisiones de la red se pagan en ether."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Dos elevado a 32",
+          "cue": "32"
+        },
+        {
+          "text": "Un guiño para programadores",
+          "cue": "guiño"
+        },
+        {
+          "text": "OP sirve para votar",
+          "cue": "votar"
+        }
+      ],
+      "vo": "Dos elevado a 32, un guiño para programadores y un token para votar. El video completo de Optimism está en el canal.",
+      "proximo": "Optimism: el código que comparten muchas redes (video completo)"
+    }
+  ]
+}

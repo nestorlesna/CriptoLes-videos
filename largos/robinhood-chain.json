@@ -1,0 +1,750 @@
+{
+  "slug": "robinhood-chain",
+  "titulo": "Robinhood Chain: acciones en una blockchain",
+  "red": "Robinhood Chain",
+  "color": "#CCFF00",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "zkSync: pruebas matemáticas en vez de confianza",
+  "miniatura": {
+    "ticker": "HOOD",
+    "titulo": [
+      "Robinhood Chain",
+      "**acciones en**",
+      "**una blockchain**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Robinhood Chain explicada: acciones en una blockchain | Cripto desde cero",
+    "descripcion": "Robinhood Chain — Una casa de bolsa armó su propia blockchain con el código de Arbitrum para que fichas que siguen el precio de acciones se muevan como cripto, todos los días y a toda hora.\n\nDecimoctava entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es una acción tokenizada, quién guarda la acción de verdad, qué derechos te da y cuáles no, por qué una empresa salió a decir que esas fichas no eran sus acciones y qué cambia cuando el mercado no cierra nunca.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Acción tokenizada: ficha en una blockchain que sigue el precio de una acción.\n• Custodio: quien guarda el activo real que respalda la ficha.\n• Cadena Orbit: red propia construida con el código de Arbitrum.\n• Sociedad vehículo: empresa creada solo para tener un activo y emitir algo sobre él.\n\nOJO CON\nUna ficha que sigue el precio de una acción no siempre es una acción: puede no darte voto, depende de quien la emite y cambia según tu país. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#RobinhoodChain #Tokenizacion #Acciones #Arbitrum #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "robinhood chain",
+      "robinhood blockchain",
+      "acciones tokenizadas",
+      "stock tokens",
+      "tokenización",
+      "arbitrum orbit",
+      "capa 2 ethereum",
+      "acciones en blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 18",
+        "titulo": [
+          "Robinhood Chain",
+          "**acciones en**",
+          "**una blockchain**"
+        ],
+        "sub": "Una casa de bolsa con red propia",
+        "ticker": "HOOD",
+        "vo": "Es domingo a la noche. La bolsa de Nueva York está cerrada desde el viernes. Pero en una blockchain, alguien vende una ficha que sigue el precio de una acción conocida, y otra persona, del otro lado del mundo, la compra en segundos. Eso es lo que propone Robinhood Chain, la red que armó una casa de bolsa de Estados Unidos con el código de Arbitrum, y que abrió al público en julio de 2026. En este video vamos a ver quién es Robinhood, qué es exactamente una acción tokenizada, quién guarda la acción de verdad, qué derechos te da la ficha y cuáles no, y por qué una empresa salió a decir que esas fichas no eran sus acciones. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué es una acción tokenizada?",
+              "cue": "qué es una acción tokenizada"
+            },
+            {
+              "text": "¿Quién guarda la acción real?",
+              "cue": "quién guarda"
+            },
+            {
+              "text": "¿Qué derechos tenés?",
+              "cue": "qué derechos"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué es una acción tokenizada, y en qué se diferencia de una acción común. Segunda: quién guarda la acción real, porque una ficha en una red no aparece de la nada. Tercera: qué derechos tenés cuando comprás esa ficha. Las respuestas cambian mucho lo que estás comprando. Y como verás, la tecnología es la parte fácil: lo difícil son las reglas."
+        }
+      ]
+    },
+    {
+      "titulo": "Quién es Robinhood",
+      "sub": "De la app sin comisiones a la blockchain",
+      "icono": "celular",
+      "vo": "Capítulo dos. Para entender esta red, hay que conocer a la empresa que la armó.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "La historia corta",
+          "eventos": [
+            {
+              "fecha": "2013",
+              "titulo": "Nace Robinhood",
+              "detalle": "Una app para invertir sin comisiones",
+              "cue": "En 2013"
+            },
+            {
+              "fecha": "ene 2021",
+              "titulo": "La restricción",
+              "detalle": "Limita compras de acciones de moda",
+              "cue": "En enero de 2021"
+            },
+            {
+              "fecha": "jun 2025",
+              "titulo": "Fichas de acciones",
+              "detalle": "En Europa, sobre Arbitrum",
+              "cue": "En junio de 2025"
+            },
+            {
+              "fecha": "feb 2026",
+              "titulo": "Red de prueba",
+              "detalle": "Robinhood Chain",
+              "cue": "En febrero de 2026"
+            },
+            {
+              "fecha": "jul 2026",
+              "titulo": "Red abierta",
+              "detalle": "Para todos",
+              "cue": "en julio"
+            }
+          ],
+          "vo": "En 2013, Vlad Tenev y Baiju Bhatt fundaron Robinhood, una aplicación para invertir en acciones sin pagar comisión por operación. Se volvió muy popular entre gente joven. En enero de 2021 vivió su peor momento: en plena locura por unas acciones de moda, limitó las compras y miles de usuarios se enojaron. En junio de 2025 empezó a ofrecer, en Europa, fichas que siguen el precio de acciones de Estados Unidos, emitidas sobre Arbitrum. En febrero de 2026 abrió la red de prueba de su propia cadena, y en julio la abrió para todos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "La lección de enero de 2021",
+          "items": [
+            {
+              "text": "Un intermediario limitó las compras",
+              "cue": "limitó las compras"
+            },
+            {
+              "text": "Por exigencias de garantías",
+              "cue": "garantías"
+            },
+            {
+              "text": "Los usuarios no pudieron operar",
+              "cue": "no pudieron operar"
+            }
+          ],
+          "consejo": {
+            "text": "Un intermediario siempre puede frenarte.",
+            "cue": "siempre puede frenarte"
+          },
+          "vo": "Vale la pena recordar enero de 2021. En plena subida de unas acciones de moda, Robinhood limitó las compras. La empresa explicó que la cámara que liquida las operaciones le exigía más garantías de golpe. Para los usuarios, el efecto fue simple: no pudieron operar cuando querían. No es una crítica a una sola empresa: es lo que pasa con cualquier intermediario. Y en esta red, la empresa sigue siendo el intermediario principal. Un intermediario siempre puede frenarte."
+        }
+      ]
+    },
+    {
+      "titulo": "Qué es una acción tokenizada",
+      "sub": "Una ficha que sigue un precio",
+      "icono": "etiqueta",
+      "vo": "Capítulo tres. Lo más importante del video: qué estás comprando cuando comprás una ficha de acción.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "El recibo y el abrigo",
+          "a": {
+            "icono": "etiqueta",
+            "label": "La ficha",
+            "detalle": "El recibo del guardarropa",
+            "cue": "la ficha"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "candado",
+            "label": "La acción real",
+            "detalle": "Guardada por alguien",
+            "cue": "acción real"
+          },
+          "nota": {
+            "text": "La ficha vale lo que vale la promesa de quien guarda la acción.",
+            "cue": "promesa"
+          },
+          "vo": "Pensá en el guardarropa de un teatro. Dejás tu abrigo y te dan un recibo. El recibo no es el abrigo: es una promesa de que te lo van a devolver. Una acción tokenizada funciona parecido. La ficha es el recibo, que vive en una blockchain y se puede mover. La acción real queda guardada por alguien, en una cuenta de una casa de bolsa o de una sociedad creada para eso. La ficha vale lo que vale la promesa de quien guarda la acción. Si esa promesa falla, el recibo no sirve de mucho."
+        },
+        {
+          "kind": "flujo",
+          "head": "De la bolsa a la red",
+          "nodos": [
+            {
+              "icono": "edificio",
+              "label": "Se compra la acción",
+              "detalle": "En la bolsa",
+              "cue": "se compra la acción"
+            },
+            {
+              "icono": "candado",
+              "label": "Se guarda",
+              "detalle": "Un custodio",
+              "cue": "se guarda"
+            },
+            {
+              "icono": "moneda",
+              "label": "Se emite la ficha",
+              "detalle": "En la red",
+              "cue": "se emite una ficha"
+            },
+            {
+              "icono": "intercambio",
+              "label": "Circula",
+              "detalle": "Todos los días",
+              "cue": "circula"
+            }
+          ],
+          "vo": "Así nace una ficha. Primero, se compra la acción en la bolsa, de verdad. Después, se guarda en manos de un custodio, que la mantiene bloqueada. Contra esa acción, se emite una ficha en la red, que sigue su precio. Y la ficha circula: se compra y se vende entre billeteras, todos los días y a toda hora, aunque la bolsa esté cerrada. Cuando alguien quiere salir, el proceso se invierte: la ficha se destruye y la acción se libera o se vende."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Tokenizar",
+              "definicion": "Crear una ficha en una red que representa algo de afuera",
+              "cue": "Tokenizar"
+            },
+            {
+              "termino": "Custodio",
+              "definicion": "Quien guarda el activo real",
+              "cue": "custodio"
+            },
+            {
+              "termino": "Sociedad vehículo",
+              "definicion": "Empresa creada solo para tener un activo",
+              "cue": "sociedad vehículo"
+            }
+          ],
+          "vo": "Tres palabras. Tokenizar es crear una ficha en una red que representa algo de afuera, como una acción, un bono o un lingote. El custodio es quien guarda el activo real que respalda la ficha. Y una sociedad vehículo es una empresa creada solo para tener un activo y emitir algo sobre él. En varias fichas de acciones, lo que tenés no es la acción, sino un derecho frente a esa sociedad. Parece un detalle, pero cambia mucho."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué más se tokeniza",
+          "icono": "etiqueta",
+          "items": [
+            {
+              "text": "Bonos del Estado",
+              "detalle": "Los más tokenizados hasta ahora",
+              "cue": "bonos del Estado"
+            },
+            {
+              "text": "Fondos de inversión",
+              "detalle": "Cuotas en forma de ficha",
+              "cue": "fondos de inversión"
+            },
+            {
+              "text": "Oro y materias primas",
+              "detalle": "Una ficha por cada gramo guardado",
+              "cue": "oro"
+            }
+          ],
+          "vo": "Las acciones no son lo único que se tokeniza. Antes que ellas llegaron los bonos del Estado: fichas que representan deuda de Estados Unidos y pagan un interés, muy usadas por empresas cripto para guardar reservas. También hay fondos de inversión, con cuotas en forma de ficha, como vimos en el video de Avalanche. Y hay oro y otras materias primas, con una ficha por cada cantidad guardada en una bóveda. En todos los casos la pregunta es la misma: quién guarda lo de verdad y qué derecho te da la ficha."
+        }
+      ]
+    },
+    {
+      "titulo": "El caso de las empresas privadas",
+      "sub": "Cuando la empresa dice que no",
+      "icono": "alerta",
+      "vo": "Capítulo cuatro. Un episodio de 2025 mostró la diferencia entre una ficha y una acción.",
+      "escenas": [
+        {
+          "kind": "alerta",
+          "titulo": "Fichas de empresas que no cotizan",
+          "items": [
+            {
+              "text": "Se ofrecieron fichas de empresas privadas",
+              "cue": "empresas privadas"
+            },
+            {
+              "text": "Una de ellas dijo que no eran sus acciones",
+              "cue": "no eran sus acciones"
+            },
+            {
+              "text": "La casa de bolsa admitió que eran contratos",
+              "cue": "contratos"
+            }
+          ],
+          "consejo": {
+            "text": "Leé qué te da la ficha, no solo qué nombre lleva.",
+            "cue": "qué nombre lleva"
+          },
+          "vo": "A fines de junio de 2025, junto con las fichas de acciones, Robinhood ofreció en Europa fichas de empresas privadas, que no cotizan en bolsa, como OpenAI y SpaceX. A los pocos días, OpenAI dijo públicamente que esas fichas no eran sus acciones, que no había participado y que no lo aprobaba. El director de Robinhood admitió que técnicamente no eran acciones: eran contratos que daban exposición a través de una sociedad vehículo. Leé qué te da la ficha, no solo qué nombre lleva."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Acción contra ficha",
+          "cols": [
+            {
+              "titulo": "Una acción",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Sos dueño de una parte",
+                  "cue": "dueño de una parte"
+                },
+                {
+                  "text": "Podés votar",
+                  "cue": "votar en la asamblea"
+                }
+              ]
+            },
+            {
+              "titulo": "Una ficha de acción",
+              "icono": "etiqueta",
+              "items": [
+                {
+                  "text": "Seguís el precio",
+                  "cue": "seguís el precio"
+                },
+                {
+                  "text": "En general, sin voto"
+                }
+              ]
+            }
+          ],
+          "vo": "La diferencia en una frase: con una acción, sos dueño de una parte de la empresa y en general podés votar en la asamblea. Con una ficha de acción, seguís el precio, pero en general no votás, y tu derecho es frente a quien emitió la ficha, no frente a la empresa. Sobre los dividendos, las condiciones cambian según el producto, y en este caso las fuentes no coinciden. Por eso, antes de comprar, hay que leer el documento del emisor."
+        }
+      ]
+    },
+    {
+      "titulo": "Por qué una cadena propia",
+      "sub": "De Arbitrum One a Robinhood Chain",
+      "icono": "red",
+      "vo": "Capítulo cinco. Las primeras fichas vivían en Arbitrum One. ¿Para qué armar otra red?",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Red compartida o propia",
+          "cols": [
+            {
+              "titulo": "Arbitrum One",
+              "icono": "mundo",
+              "items": [
+                {
+                  "text": "Compartida con miles de aplicaciones",
+                  "cue": "compartida"
+                },
+                {
+                  "text": "Reglas de la DAO",
+                  "cue": "reglas"
+                }
+              ]
+            },
+            {
+              "titulo": "Robinhood Chain",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Una red para sus productos",
+                  "cue": "para sus productos"
+                },
+                {
+                  "text": "Reglas de la empresa",
+                  "cue": "reglas de la empresa"
+                }
+              ]
+            }
+          ],
+          "vo": "Las primeras fichas se emitieron en Arbitrum One, una red compartida con miles de aplicaciones, donde las reglas las vota la DAO. Robinhood Chain es una red armada con el mismo código, pero pensada para sus productos, con reglas de la empresa. Sigue siendo pública: cualquiera puede crear aplicaciones y usarla. Pero quien ordena las operaciones y decide los cambios es la casa de bolsa. Es el mismo camino que siguió Coinbase con Base."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué gana la empresa",
+          "icono": "edificio",
+          "items": [
+            {
+              "text": "Control del ritmo",
+              "detalle": "Actualiza cuando necesita",
+              "cue": "control del ritmo"
+            },
+            {
+              "text": "Costos y velocidad",
+              "detalle": "Bloques muy rápidos",
+              "cue": "bloques mucho más rápidos"
+            },
+            {
+              "text": "Cumplir reglas",
+              "detalle": "Cada país pide algo distinto",
+              "cue": "cumplir las reglas"
+            }
+          ],
+          "vo": "¿Qué gana la empresa? Primero, control del ritmo: puede actualizar la red cuando necesita, sin esperar a una comunidad. Segundo, costos y velocidad: su red produce bloques mucho más rápidos que Ethereum, en fracciones de segundo, y las comisiones son bajas. Tercero, poder cumplir las reglas de cada país, que en acciones son muy estrictas. A cambio, le paga una licencia a la DAO de Arbitrum, que en pocos meses pasó a tener en Robinhood una de sus fuentes de ingresos importantes."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Una cadena Orbit sobre Ethereum",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo seis, modo técnico. Cómo está armada la red.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cuatro capas",
+          "capas": [
+            {
+              "titulo": "Ethereum",
+              "detalle": "Guarda los datos y hace de juez",
+              "icono": "diario",
+              "cue": "Ethereum guarda"
+            },
+            {
+              "titulo": "Código de Arbitrum",
+              "detalle": "Cadena Orbit, rollup optimista",
+              "icono": "codigo",
+              "cue": "cadena Orbit"
+            },
+            {
+              "titulo": "Secuenciador",
+              "detalle": "Lo opera la empresa",
+              "icono": "servidor",
+              "cue": "secuenciador"
+            },
+            {
+              "titulo": "Fichas",
+              "detalle": "Acciones tokenizadas y otras monedas",
+              "icono": "etiqueta",
+              "cue": "las fichas"
+            }
+          ],
+          "vo": "Desde abajo: Ethereum guarda los datos y hace de juez, como en todas las capas 2 que vimos. Arriba corre el código de Arbitrum, en forma de cadena Orbit, con el mismo esquema de rollup optimista. El secuenciador, que ordena las operaciones, lo opera la empresa. Y arriba de todo, las fichas: acciones tokenizadas, dólares digitales y cualquier moneda que alguien cree. Las comisiones se pagan en ether, no en una moneda propia de la red."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que puede hacer el emisor",
+          "items": [
+            {
+              "text": "Bloquear una ficha",
+              "cue": "bloquear"
+            },
+            {
+              "text": "Limitar quién la recibe",
+              "cue": "limitar quién"
+            },
+            {
+              "text": "Cambiar condiciones",
+              "cue": "cambiar condiciones"
+            }
+          ],
+          "consejo": {
+            "text": "Una ficha de acción tiene dueño, como un dólar digital.",
+            "cue": "tiene dueño"
+          },
+          "vo": "Hay algo que no cambia por estar en una blockchain. El emisor de una ficha regulada, como una acción tokenizada, en general puede bloquearla, limitar quién la recibe según el país, o cambiar condiciones si una ley lo obliga. Es igual que con los dólares digitales: hay alguien detrás que responde ante un regulador. Que la red sea pública no hace que la ficha sea libre. Una ficha de acción tiene dueño, como un dólar digital."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres términos técnicos",
+          "terminos": [
+            {
+              "termino": "Cadena Orbit",
+              "definicion": "Red propia hecha con el código de Arbitrum",
+              "cue": "Una cadena Orbit"
+            },
+            {
+              "termino": "Bloque",
+              "definicion": "Paquete de operaciones; acá, cada fracción de segundo",
+              "cue": "Un bloque"
+            },
+            {
+              "termino": "Liquidación",
+              "definicion": "Momento en que la operación queda saldada",
+              "cue": "La liquidación"
+            }
+          ],
+          "vo": "Tres términos técnicos. Una cadena Orbit es una red propia hecha con el código de Arbitrum, que publica sus resultados en otra red. Un bloque es un paquete de operaciones: en esta red se arma uno cada fracción de segundo. La liquidación es el momento en que una operación queda saldada, con el dinero y la ficha cambiando de manos. En la bolsa tradicional tarda un día hábil. En la red, segundos."
+        }
+      ]
+    },
+    {
+      "titulo": "Qué derechos tenés",
+      "sub": "Precio sí, empresa no siempre",
+      "icono": "balanza",
+      "vo": "Capítulo siete. Volvamos a lo práctico: qué tenés en la mano.",
+      "escenas": [
+        {
+          "kind": "tabla",
+          "head": "Tres formas de tener una acción",
+          "cols": [
+            "Forma",
+            "Qué tenés",
+            "Votás"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "En la bolsa",
+                "La acción, a tu nombre o en tu cuenta",
+                "Sí"
+              ],
+              "cue": "En la bolsa"
+            },
+            {
+              "celdas": [
+                "Ficha de acción",
+                "Un derecho frente al emisor",
+                "En general, no"
+              ],
+              "cue": "Con una ficha de acción"
+            },
+            {
+              "celdas": [
+                "Ficha de empresa privada",
+                "Exposición a través de otra sociedad",
+                "No"
+              ],
+              "cue": "empresa privada"
+            }
+          ],
+          "vo": "Comparemos tres formas. En la bolsa, tenés la acción en tu cuenta, y en general votás. Con una ficha de acción, tenés un derecho frente al emisor que guarda la acción, y en general no votás. Con una ficha de empresa privada, tenés exposición a través de otra sociedad, sin relación directa con la empresa. Las tres siguen el precio de algo parecido, pero lo que tenés es muy distinto."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Mercado que no cierra",
+          "cols": [
+            {
+              "titulo": "Ventaja",
+              "icono": "check",
+              "items": [
+                {
+                  "text": "Operar cuando querés",
+                  "cue": "cuando querés"
+                },
+                {
+                  "text": "Liquidación en segundos",
+                  "cue": "en segundos"
+                }
+              ]
+            },
+            {
+              "titulo": "Riesgo",
+              "icono": "alerta",
+              "items": [
+                {
+                  "text": "Precios sin la bolsa abierta",
+                  "cue": "bolsa abierta"
+                },
+                {
+                  "text": "Menos liquidez de noche",
+                  "cue": "de noche"
+                }
+              ]
+            }
+          ],
+          "vo": "El mercado que no cierra tiene ventaja y riesgo. La ventaja: operar cuando querés, aunque sea domingo, y con liquidación en segundos. El riesgo: cuando la bolsa está cerrada, el precio de la ficha se forma sin la bolsa abierta como referencia, y puede separarse del precio real. Además, de noche y los fines de semana suele haber menos liquidez, es decir, menos gente comprando y vendiendo, y los precios saltan más."
+        },
+        {
+          "kind": "dato",
+          "head": "La red en 2026",
+          "datos": [
+            {
+              "valor": "jul 2026",
+              "etiqueta": "apertura al público",
+              "cue": "julio de 2026"
+            },
+            {
+              "valor": "+120",
+              "etiqueta": "países con acceso, según reglas locales",
+              "cue": "más de 120 países"
+            },
+            {
+              "valor": "ETH",
+              "etiqueta": "paga las comisiones",
+              "cue": "se pagan en ether"
+            }
+          ],
+          "vo": "Algunos datos de la red. Abrió al público en julio de 2026, después de unos meses de prueba. La empresa ofrece sus fichas de acciones en más de 120 países, pero el acceso depende de las reglas de cada lugar: en algunos se puede, en otros no, y en otros con límites. Y las comisiones se pagan en ether. Sobre cuánto dinero se mueve, las cifras cambian mucho según la fuente y la fecha, así que no las vamos a dar: lo importante es entender el mecanismo."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Qué vas a ver en Robinhood Chain.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres tipos",
+          "monedas": [
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "Paga las comisiones",
+              "cue": "ether"
+            },
+            {
+              "ticker": "USD",
+              "color": "#2775CA",
+              "nombre": "Dólares digitales",
+              "rol": "Para comprar y vender fichas",
+              "cue": "dólares digitales"
+            },
+            {
+              "ticker": "STK",
+              "color": "#CCFF00",
+              "nombre": "Fichas de acciones",
+              "rol": "Siguen el precio de acciones de Estados Unidos",
+              "cue": "fichas de acciones"
+            }
+          ],
+          "vo": "Hay tres tipos de monedas. El ether paga las comisiones. Los dólares digitales sirven para comprar y vender fichas sin pasar por un banco. Y las fichas de acciones siguen el precio de acciones y fondos de Estados Unidos, emitidas por la empresa. No hay una moneda propia de la red, por ahora. Y como en cualquier red abierta, también aparecieron memecoins: en los primeros meses, buena parte del movimiento en los intercambios fue de esas monedas, no de acciones."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Una red de empresa no revisa todo",
+          "items": [
+            {
+              "text": "Cualquiera crea una moneda",
+              "cue": "crea una moneda"
+            },
+            {
+              "text": "Una marca conocida no la respalda",
+              "cue": "no la respalda"
+            },
+            {
+              "text": "Copias con nombres parecidos",
+              "cue": "nombres parecidos"
+            }
+          ],
+          "consejo": {
+            "text": "Comprobá quién emite cada ficha antes de comprarla.",
+            "cue": "Comprobá quién emite"
+          },
+          "vo": "Ojo con esto. Que la red sea de una empresa conocida no significa que la empresa revise todo lo que circula. Cualquiera crea una moneda en minutos, y una marca conocida no la respalda por estar en su red. También aparecen copias con nombres parecidos a fichas de acciones reales, para confundir. Comprobá quién emite cada ficha antes de comprarla, mirando la dirección oficial y no solo el nombre."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Acceso desde muchos países",
+                  "cue": "muchos países"
+                },
+                {
+                  "text": "Mercado abierto siempre",
+                  "cue": "abierto siempre"
+                },
+                {
+                  "text": "Liquidación en segundos",
+                  "cue": "liquidación en segundos"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Dependés del emisor",
+                  "cue": "dependés del emisor"
+                },
+                {
+                  "text": "Sin voto en general",
+                  "cue": "voto"
+                },
+                {
+                  "text": "Una empresa ordena todo",
+                  "cue": "ordena todo"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: acceso desde muchos países a precios de acciones que antes eran difíciles de tocar, un mercado abierto siempre y liquidación en segundos. En contra: dependés del emisor y del custodio, en general no tenés voto, y una empresa ordena todo en la red y puede limitar operaciones, como ya hizo en 2021. Es una puerta nueva a un activo viejo, con un intermediario en el medio."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Seguir el precio de una acción desde otro país",
+                  "cue": "desde otro país"
+                },
+                {
+                  "text": "Entender la tokenización",
+                  "cue": "tokenización"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si querés ser dueño de verdad",
+                  "cue": "dueño de verdad"
+                },
+                {
+                  "text": "Fichas de empresas privadas",
+                  "cue": "empresas privadas"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para seguir el precio de una acción desde otro país, donde no hay acceso fácil a la bolsa, y para entender en la práctica cómo funciona la tokenización. Pensalo dos veces si querés ser dueño de verdad de una parte de la empresa, con voto, o si te ofrecen fichas de empresas privadas, donde la relación con la empresa puede no existir. Y siempre revisá si en tu país está permitido."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Una casa de bolsa armó su red con Arbitrum",
+              "cue": "armó su red"
+            },
+            {
+              "text": "Una ficha de acción es un recibo",
+              "cue": "es un recibo"
+            },
+            {
+              "text": "Alguien guarda la acción real",
+              "cue": "guarda la acción real"
+            },
+            {
+              "text": "En general no da voto",
+              "cue": "no da voto"
+            },
+            {
+              "text": "El mercado no cierra nunca",
+              "cue": "no cierra nunca"
+            }
+          ],
+          "proximoCue": "zkSync",
+          "vo": "Recapitulando: una casa de bolsa armó su red con el código de Arbitrum y la abrió en julio de 2026. Una ficha de acción es un recibo: sigue el precio, pero no siempre es la acción. Alguien guarda la acción real, y de esa promesa depende todo. En general no da voto. Y el mercado no cierra nunca, con lo bueno y lo malo que eso tiene. En el próximo video vamos a ver zkSync, la capa 2 que reemplaza la confianza por pruebas matemáticas. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

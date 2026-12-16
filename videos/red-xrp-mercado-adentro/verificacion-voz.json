@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "00c236db9ee021685745133dbc9f57b0d9b12dd1",
+  "esperado": "El XRP Ledger tiene un mercado de cambio incorporado desde 2012. Podés cambiar una moneda por otra sin salir de la red.",
+  "score": 0.958,
+  "faltan": [],
+  "oido": "El XRP Leisure tiene un mercado de cambio incorporado desde 2012. Podés cambiar una moneda por otra sin salir de la red."
+ },
+ "02": {
+  "sha": "7d4392c92d705c204acd96d8286e9ffc4c5079d2",
+  "esperado": "Una línea de confianza es el permiso para recibir un token de otro. Sin esa línea, el token no aparece en tu cuenta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una línea de confianza es el permiso para recibir un token de otro. Sin esa línea, el token no aparece en tu cuenta."
+ },
+ "03": {
+  "sha": "f1bf05150ff4ab4a22ca9bf81c321957b5cba6f7",
+  "esperado": "Abrís una línea, ponés una orden, entra al libro y se cruza. Cuando hay coincidencia, el pago se liquida en la red.",
+  "score": 0.955,
+  "faltan": [],
+  "oido": "Abrís una línea, pones una orden, entra el libro y se cruza. Cuando hay coincidencia, el pago se liquida en la red."
+ },
+ "04": {
+  "sha": "dce083cf2eb178b2837eca40e8b2b5a26bca579c",
+  "esperado": "Es como una feria: gente que compra y vende en el mismo lugar. Acá, el lugar es la red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una feria, gente que compra y vende en el mismo lugar. Acá el lugar es la red."
+ },
+ "05": {
+  "sha": "35d53cc70a602fc70cdd9cb4dfa0ce98734cc02e",
+  "esperado": "El libro de órdenes existe desde 2012. El AMM llegó en 2024 con pools automáticos que compiten por el mejor precio.",
+  "score": 0.96,
+  "faltan": [],
+  "oido": "El libro de órdenes existe desde 2012. El AMM llegó en 2024 con Pulse automáticos que compiten por el mejor precio."
+ },
+ "06": {
+  "sha": "8cc2aaeee564c5dee9bc6c59817ab31710ea952d",
+  "esperado": "Línea de confianza es permiso, libro de órdenes abiertas y AMM es precio automático. Tres piezas, un solo mercado.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Línea de confianza es permiso, libro de órdenes abiertas y AMM es precio automático. Tres piezas, un solo mercado."
+ },
+ "07": {
+  "sha": "ac7d6a4e657f7d55efd819a0f13c8dec2e5a364c",
+  "esperado": "Exchange incorporado desde 2012, con líneas, libro y AMM. Todo dentro de la red. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Exchange incorporado desde 2012 con líneas Libro y AMM, todo dentro de la red. Mira el video completo en el canal."
+ }
+}

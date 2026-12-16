@@ -1,0 +1,145 @@
+{
+  "slug": "red-algo-nunca-se-parte",
+  "titulo": "Una red que nunca se partió",
+  "nivel": "Redes",
+  "descripcion": "En Algorand, un bloque aprobado es final: no hay ramas ni confirmaciones que esperar. Si no hay acuerdo, la red se frena en lugar de partirse.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Algorand.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Algorand: finalidad instantánea y una red que nunca se partió | Cripto desde cero",
+    "descripcion": "UNA RED QUE NUNCA SE PARTIÓ\n\nEn Algorand cada bloque aprobado es final en unos 3 segundos. No hay dos ramas posibles.\n\nEN ESTE VIDEO\n1. Final por probabilidad\n2. Final al aprobarse\n3. Frenar o partirse\n\nLA IDEA CLAVE\nPrefiere frenar antes que dividirse.\n\nGLOSARIO\n- Finalidad: cuando una operación ya no se puede deshacer.\n- Bifurcación: cuando la cadena se parte en dos ramas.\n\nOJO CON\nQue una red no se parta no la hace inmune a frenarse.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Algorand #Finalidad #ALGO #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "algorand",
+      "finalidad instantánea",
+      "bifurcación",
+      "algo",
+      "consenso",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Nunca se",
+        "partió"
+      ],
+      "sub": "Finalidad en Algorand",
+      "icono": "check",
+      "orbita": [
+        "cadena",
+        "reloj",
+        "bitcoin",
+        "alerta"
+      ],
+      "vo": "En Bitcoin hay que esperar confirmaciones. En Algorand, no. ¿Por qué? Te explico."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Bitcoin"
+      ],
+      "icono": "bitcoin",
+      "etiquetas": [
+        {
+          "text": "Final por probabilidad",
+          "cue": "probabilidad"
+        }
+      ],
+      "vo": "En Bitcoin, un bloque es final por probabilidad: cuantas más confirmaciones, más seguro."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Algorand"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Final al aprobarse",
+          "cue": "al aprobarse"
+        },
+        {
+          "text": "Unos 3 segundos",
+          "cue": "3 segundos"
+        }
+      ],
+      "vo": "En Algorand, un bloque es final al aprobarse, en unos 3 segundos. No hay nada que esperar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin",
+        "ramas"
+      ],
+      "icono": "cadena",
+      "etiquetas": [
+        {
+          "text": "Una sola cadena",
+          "cue": "una sola"
+        }
+      ],
+      "vo": "Hay una sola cadena: dos ramas a la vez no pueden existir."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Frenar o",
+        "partirse"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Se frena",
+          "cue": "se frena"
+        }
+      ],
+      "vo": "Si no hay acuerdo, en vez de partirse, la red se frena hasta recuperarse."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "La condición",
+      "items": [
+        {
+          "text": "Dos tercios honestos",
+          "cue": "dos tercios"
+        }
+      ],
+      "consejo": "Del dinero que participa.",
+      "vo": "La condición: más de dos tercios honestos, del dinero que participa. Si no, nada de esto vale."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Final al aprobarse",
+          "cue": "final"
+        },
+        {
+          "text": "Sin ramas",
+          "cue": "ramas"
+        },
+        {
+          "text": "Se frena, no se parte",
+          "cue": "se frena"
+        }
+      ],
+      "vo": "Final al aprobarse, sin ramas: se frena, no se parte. El video completo de Algorand está en el canal.",
+      "proximo": "Algorand: la red del sorteo (video completo)"
+    }
+  ]
+}

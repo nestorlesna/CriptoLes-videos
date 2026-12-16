@@ -1,0 +1,141 @@
+{
+  "slug": "red-algo-aceptar-tokens",
+  "titulo": "Para recibir un token, primero aceptalo",
+  "nivel": "Redes",
+  "descripcion": "En Algorand no podés recibir cualquier token: primero tenés que aceptarlo. Por qué existe esa regla y la trampa que la aprovecha.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Algorand.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Algorand: por qué hay que aceptar un token antes de recibirlo | Cripto desde cero",
+    "descripcion": "PARA RECIBIR UN TOKEN, PRIMERO ACEPTALO\n\nEn Algorand, cada cuenta acepta los tokens que quiere recibir. Eso evita basura, pero abre una trampa.\n\nEN ESTE VIDEO\n1. La regla\n2. El saldo mínimo\n3. La trampa\n\nLA IDEA CLAVE\nNadie puede llenarte la cuenta de tokens sin permiso.\n\nGLOSARIO\n- Aceptar un token: autorizar a tu cuenta a recibirlo.\n- Saldo mínimo: lo que una cuenta debe tener para existir.\n\nOJO CON\nLeé qué firmás: aceptar un token desconocido no tiene premio.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Algorand #Tokens #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "algorand opt in",
+      "aceptar token",
+      "algorand",
+      "estafas cripto",
+      "asa",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Primero",
+        "aceptalo"
+      ],
+      "sub": "Tokens en Algorand",
+      "icono": "check",
+      "orbita": [
+        "moneda",
+        "billetera",
+        "alerta",
+        "candado"
+      ],
+      "vo": "En Algorand no te pueden mandar cualquier token. Primero tenés que aceptarlo. ¿Por qué?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "regla"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Aceptar antes de recibir",
+          "cue": "aceptar"
+        }
+      ],
+      "vo": "La regla: para recibir un token, tu cuenta primero tiene que aceptarlo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Saldo",
+        "mínimo"
+      ],
+      "icono": "billetera",
+      "etiquetas": [
+        {
+          "text": "0,1 ALGO por token",
+          "cue": "0,1"
+        }
+      ],
+      "vo": "Cada token aceptado sube tu saldo mínimo en 0,1 ALGO, que quedan reservados."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Para",
+        "qué"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Sin basura",
+          "cue": "basura"
+        }
+      ],
+      "vo": "Así nadie puede llenarte la cuenta de tokens basura sin tu permiso."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "trampa"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Aceptá para cobrar",
+          "cue": "cobrar"
+        }
+      ],
+      "vo": "La trampa: te piden aceptar un token para cobrar un premio, y en el camino firmás otra cosa."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Leé qué firmás",
+      "items": [
+        {
+          "text": "Autorizaciones ocultas",
+          "cue": "autorizaciones"
+        }
+      ],
+      "consejo": "No hay premio por aceptar.",
+      "vo": "Leé qué firmás: puede haber autorizaciones ocultas. No hay premio por aceptar tokens desconocidos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Aceptar antes",
+          "cue": "aceptar"
+        },
+        {
+          "text": "Sin basura",
+          "cue": "basura"
+        },
+        {
+          "text": "Leé qué firmás",
+          "cue": "firmás"
+        }
+      ],
+      "vo": "Aceptar antes de recibir, sin basura, y leé qué firmás. El video completo de Algorand está en el canal.",
+      "proximo": "Algorand: la red del sorteo (video completo)"
+    }
+  ]
+}

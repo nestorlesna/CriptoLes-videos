@@ -1,0 +1,36 @@
+TÍTULO
+Stellar: aceptar cada moneda antes de recibirla | Cripto desde cero
+
+DESCRIPCIÓN
+LÍNEAS DE CONFIANZA
+
+En Stellar no te pueden mandar cualquier moneda: primero tenés que aceptarla.
+
+EN ESTE VIDEO
+1. Qué es una línea de confianza
+2. Qué protege
+3. Qué cuesta
+
+LA IDEA CLAVE
+Decir que sí antes de recibir.
+
+GLOSARIO
+- Línea de confianza: permiso que das para recibir un activo.
+- Reserva mínima: saldo que la cuenta tiene que mantener.
+
+OJO CON
+Aceptá solo activos de emisores que conozcas: cualquiera puede crear uno con cualquier nombre.
+
+SERIE LAS GRANDES REDES · Video completo: Stellar: pagos baratos entre países (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Stellar #XLM #Seguridad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+stellar, trustline, línea de confianza, xlm reserva, stellar activos, seguridad cripto, criptomonedas en español, cripto desde cero, las grandes redes

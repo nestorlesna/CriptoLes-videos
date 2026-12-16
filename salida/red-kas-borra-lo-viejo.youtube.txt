@@ -1,0 +1,36 @@
+TÍTULO
+Kaspa y la poda: una red que borra sus datos viejos | Cripto desde cero
+
+DESCRIPCIÓN
+UNA RED QUE BORRA SU PASADO
+
+Los nodos de Kaspa borran los datos viejos después de un tiempo. Igual pueden validar todo lo nuevo.
+
+EN ESTE VIDEO
+1. Por qué borrar
+2. Qué se guarda
+3. Quién guarda la historia
+
+LA IDEA CLAVE
+Validar no exige guardar todo.
+
+GLOSARIO
+- Poda: borrar datos viejos que ya no hacen falta.
+- Nodo de archivo: el que guarda toda la historia.
+
+OJO CON
+Si nadie guarda la historia completa, consultarla después puede ser difícil.
+
+SERIE LAS GRANDES REDES · Video completo: Kaspa: muchos bloques a la vez (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Kaspa #Poda #Nodos #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+kaspa pruning, poda, kaspa, nodos, blockdag, criptomonedas en español, cripto desde cero, las grandes redes

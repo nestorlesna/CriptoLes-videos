@@ -1,0 +1,155 @@
+{
+  "slug": "red-sonic-comisiones-programadores",
+  "titulo": "Una red que le paga a los programadores",
+  "nivel": "Redes",
+  "descripcion": "En Sonic, hasta el 90 % de la comisión puede ir al programador de la aplicación que usás. Cómo funciona y qué riesgo crea.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sonic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Sonic: comisiones que van a los programadores | Cripto desde cero",
+    "descripcion": "COBRAR POR USO\n\nEn casi todas las redes, el programador no cobra nada de las comisiones. En Sonic, sí.\n\nEN ESTE VIDEO\n1. A dónde va una comisión\n2. Qué cambia en Sonic\n3. Qué riesgo crea\n\nLA IDEA CLAVE\nComo una plataforma que le paga a cada creador según el uso.\n\nGLOSARIO\n- Comisión: lo que pagás por usar la red.\n- Reparto de comisiones: dar a los programadores parte de lo que pagan sus usuarios.\n\nOJO CON\nCuando el uso paga, aparece quien fabrica uso falso.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sonic #Programadores #Comisiones #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "sonic",
+      "fee monetization",
+      "feem",
+      "comisiones",
+      "programadores",
+      "sonic labs",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "El programador",
+        "cobra"
+      ],
+      "sub": "Comisiones en Sonic",
+      "icono": "computadora",
+      "orbita": [
+        "moneda",
+        "persona",
+        "grupo",
+        "grafico"
+      ],
+      "vo": "Cuando pagás una comisión en una red, el programador de la app casi nunca recibe nada. En Sonic, sí."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo",
+        "habitual"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Validadores o quema",
+          "cue": "quema"
+        }
+      ],
+      "vo": "Lo habitual: la comisión va a los validadores o se quema. El que hizo la aplicación no cobra."
+    },
+    {
+      "kind": "concepto",
+      "badge": "HASTA 90 %",
+      "head": [
+        "En",
+        "Sonic"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Al programador",
+          "cue": "programador"
+        }
+      ],
+      "vo": "En Sonic, hasta el 90 % de la comisión puede ir al programador de la aplicación que usaste."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como los",
+        "creadores"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "play",
+        "label": "Videos que se miran",
+        "cue": "videos"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "moneda",
+        "label": "El creador cobra",
+        "cue": "creador"
+      },
+      "vo": "Es como una plataforma de videos que le paga a cada creador según cuánto se miran sus videos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Atrae",
+        "programadores"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Un sueldo por uso",
+          "cue": "sueldo"
+        }
+      ],
+      "vo": "Atrae programadores: es una forma directa de ganar con su aplicación, como un sueldo por uso."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El riesgo",
+      "items": [
+        {
+          "text": "Fabricar uso falso",
+          "cue": "falso"
+        },
+        {
+          "text": "Menos para validadores",
+          "cue": "validadores"
+        }
+      ],
+      "consejo": {
+        "text": "Mirá el uso real.",
+        "cue": "real"
+      },
+      "vo": "El riesgo: alguien puede fabricar uso falso para cobrar, y queda menos para los validadores. Mirá el uso real."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "El programador cobra",
+          "cue": "cobra"
+        },
+        {
+          "text": "Hasta 90 %",
+          "cue": "90"
+        },
+        {
+          "text": "Ojo con el uso falso",
+          "cue": "falso"
+        }
+      ],
+      "vo": "El programador cobra hasta el 90 % y hay que cuidarse del uso falso. El video completo de Sonic está en el canal.",
+      "proximo": "Sonic: Fantom con otro nombre (video completo)"
+    }
+  ]
+}

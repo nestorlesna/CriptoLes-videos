@@ -1,0 +1,777 @@
+{
+  "slug": "ethereum-classic",
+  "titulo": "Ethereum Classic: el Ethereum que no quiso volver atrás",
+  "red": "Ethereum Classic",
+  "color": "#3AB83A",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Monero: la moneda que esconde todo",
+  "miniatura": {
+    "ticker": "ETC",
+    "titulo": [
+      "Ethereum Classic",
+      "**el Ethereum que**",
+      "**no quiso volver atrás**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Ethereum Classic explicado: el hackeo de 2016 y la red que no volvió atrás | Cripto desde cero",
+    "descripcion": "Ethereum Classic — En 2016, un hackeo vació un fondo gigante dentro de Ethereum. La comunidad decidió cambiar la historia para devolver la plata. Un grupo se negó, y siguió con la cadena original: Ethereum Classic.\n\nCuadragésima entrega de la serie sobre las grandes redes. Con ejemplos claros: qué fue The DAO, por qué se discutía si el código es ley, cómo quedaron dos Ethereum, por qué Ethereum Classic sigue con minería, qué pasó con los ataques de 2019 y 2020, y cómo es su emisión.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• The DAO: fondo de inversión manejado por un contrato en Ethereum, en 2016.\n• Inmutabilidad: que la historia de la cadena no se cambia.\n• Ataque del 51 %: controlar la mayoría del minado para reescribir bloques.\n• Prueba de trabajo: seguridad basada en minería.\n\nOJO CON\nUna red con poca potencia de minado puede sufrir reescrituras: para montos grandes, esperá muchas confirmaciones. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#EthereumClassic #ETC #Ethereum #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "ethereum classic",
+      "ethereum classic explicado",
+      "qué es ethereum classic",
+      "etc",
+      "the dao",
+      "hackeo the dao",
+      "ataque 51",
+      "código es ley",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 40",
+        "titulo": [
+          "Ethereum Classic",
+          "**el Ethereum que**",
+          "**no quiso volver atrás**"
+        ],
+        "sub": "Dos Ethereum",
+        "ticker": "ETC",
+        "vo": "En 2016, Ethereum tenía apenas un año, y un contrato llamado The DAO juntaba una parte enorme de todos los ethers que existían. Un atacante encontró un error y empezó a vaciarlo. La comunidad tuvo que decidir algo inédito: cambiar la historia de la cadena para devolver la plata, o respetar lo que había pasado. La mayoría cambió la historia, y esa es la red que hoy llamamos Ethereum. Una minoría se negó y siguió con la cadena original: Ethereum Classic. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué pasó con The DAO?",
+              "cue": "The DAO"
+            },
+            {
+              "text": "¿Se puede cambiar la historia?",
+              "cue": "cambiar la historia"
+            },
+            {
+              "text": "¿Cómo sigue Ethereum Classic?",
+              "cue": "cómo sigue"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué pasó con The DAO, y por qué era tan grave. Segunda: si se puede cambiar la historia de una blockchain, y si se debe. Tercera: cómo sigue Ethereum Classic diez años después, con minería, ataques y su propia política de emisión. Algo de esto lo contamos en la historia de Ethereum; ahora lo vemos desde el otro lado."
+        }
+      ]
+    },
+    {
+      "titulo": "El hackeo de The DAO",
+      "sub": "Junio de 2016",
+      "icono": "alerta",
+      "vo": "Capítulo dos. El hackeo que partió Ethereum.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Cómo pasó",
+          "eventos": [
+            {
+              "fecha": "abr 2016",
+              "titulo": "Nace The DAO",
+              "detalle": "Un fondo manejado por un contrato",
+              "cue": "En abril de 2016"
+            },
+            {
+              "fecha": "may 2016",
+              "titulo": "Junta muchísimo",
+              "detalle": "Cerca del 14 % de los ethers",
+              "cue": "14 %"
+            },
+            {
+              "fecha": "17 jun 2016",
+              "titulo": "El ataque",
+              "detalle": "Unos 3,6 millones de ether",
+              "cue": "17 de junio"
+            },
+            {
+              "fecha": "20 jul 2016",
+              "titulo": "La división",
+              "detalle": "Ethereum cambia la historia",
+              "cue": "20 de julio"
+            }
+          ],
+          "vo": "En abril de 2016 nació The DAO: un fondo de inversión manejado por un contrato, donde los participantes votarían en qué invertir. En pocas semanas juntó cerca del 14 % de todos los ethers que existían. El 17 de junio, un atacante aprovechó un error del contrato y empezó a sacar fondos: unos 3,6 millones de ether. El 20 de julio, Ethereum cambió sus reglas para devolverlos, y la red se partió."
+        },
+        {
+          "kind": "flujo",
+          "head": "El error, simplificado",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Pide retirar",
+              "detalle": "Su parte del fondo",
+              "cue": "pide retirar"
+            },
+            {
+              "icono": "codigo",
+              "label": "El contrato le paga",
+              "detalle": "Antes de anotar",
+              "cue": "antes de anotar"
+            },
+            {
+              "icono": "intercambio",
+              "label": "Vuelve a pedir",
+              "detalle": "Una y otra vez",
+              "cue": "vuelve a pedir"
+            }
+          ],
+          "vo": "El error, simplificado. El atacante pide retirar su parte. El contrato le paga, pero antes de anotar que ya le pagó. Y en ese hueco, el atacante vuelve a pedir, una y otra vez, como un cajero que entrega billetes sin descontar del saldo hasta el final. Hoy este error tiene nombre, reentrada, y se enseña en cualquier curso de contratos."
+        },
+        {
+          "kind": "dato",
+          "head": "Por qué era tan grave",
+          "datos": [
+            {
+              "valor": "≈14 %",
+              "etiqueta": "de todos los ethers, en un solo contrato",
+              "cue": "un solo contrato"
+            },
+            {
+              "valor": "28 días",
+              "etiqueta": "de espera para sacar lo robado",
+              "cue": "28 días"
+            },
+            {
+              "valor": "1 año",
+              "etiqueta": "de vida tenía Ethereum",
+              "cue": "un año"
+            }
+          ],
+          "vo": "¿Por qué era tan grave? Porque cerca del 14 % de todos los ethers estaba en un solo contrato: si el atacante se quedaba con todo, tendría un poder enorme sobre una red joven. El contrato tenía una regla que daba tiempo: lo sacado quedaba trabado 28 días antes de poder usarse. Y Ethereum tenía apenas un año. Esos 28 días fueron los de la gran discusión."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "DAO",
+              "definicion": "Organización manejada por contratos y votos",
+              "cue": "DAO"
+            },
+            {
+              "termino": "Reentrada",
+              "definicion": "Volver a llamar a un contrato antes de que termine",
+              "cue": "Reentrada"
+            }
+          ],
+          "vo": "Dos palabras. DAO: una organización manejada por contratos y votos de sus miembros, sin un jefe; The DAO fue la primera grande, y por eso el nombre con artículo. Reentrada: volver a llamar a un contrato antes de que termine lo anterior. Es el error que permitió el ataque, y sigue causando robos hoy."
+        }
+      ]
+    },
+    {
+      "titulo": "Volver atrás o no",
+      "sub": "¿El código es ley?",
+      "icono": "balanza",
+      "vo": "Capítulo tres. La gran discusión.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos posturas",
+          "cols": [
+            {
+              "titulo": "Devolver la plata",
+              "icono": "apreton",
+              "items": [
+                {
+                  "text": "Fue un robo",
+                  "cue": "fue un robo"
+                },
+                {
+                  "text": "Ethereum estaba empezando",
+                  "cue": "empezando"
+                }
+              ]
+            },
+            {
+              "titulo": "No tocar la historia",
+              "icono": "candado",
+              "items": [
+                {
+                  "text": "El código es ley",
+                  "cue": "el código es ley"
+                },
+                {
+                  "text": "Si se cambia una vez, se puede cambiar siempre",
+                  "cue": "una vez"
+                }
+              ]
+            }
+          ],
+          "vo": "Dos posturas. Los que querían devolver la plata decían: fue un robo, y Ethereum estaba empezando; dejar al atacante con tanto podía matar la red. Los que no querían tocar la historia decían: el código es ley; el contrato hizo lo que estaba escrito, aunque fuera un error. Y si la historia se cambia una vez, se puede cambiar siempre, por presión de quien sea."
+        },
+        {
+          "kind": "fork",
+          "head": "20 de julio de 2016",
+          "comun": 4,
+          "ramas": [
+            {
+              "nombre": "Ethereum (ETH)",
+              "detalle": "Cambia la historia y devuelve los fondos",
+              "n": 6,
+              "tono": "sky",
+              "cue": "la mayoría"
+            },
+            {
+              "nombre": "Ethereum Classic (ETC)",
+              "detalle": "Sigue con la historia original",
+              "n": 5,
+              "tono": "leaf",
+              "cue": "la cadena original"
+            }
+          ],
+          "vo": "El 20 de julio de 2016, en el bloque 1.920.000, la mayoría de los mineros y usuarios adoptó un cambio que movía los fondos del atacante a un contrato de devolución. Una minoría siguió minando la cadena original, sin ese cambio. Días después, una casa de cambio empezó a operarla, y tomó el nombre de Ethereum Classic."
+        },
+        {
+          "kind": "cita",
+          "head": "El lema",
+          "estilo": "oscura",
+          "fuente": "La postura de Ethereum Classic",
+          "texto": "**El código es ley**: la historia de la cadena no se cambia",
+          "vo": "El lema de Ethereum Classic: el código es ley; la historia de la cadena no se cambia, aunque lo que pasó sea injusto. Es una postura de principio, la misma que defiende Bitcoin. La paradoja: el atacante de The DAO se quedó con sus monedas en la cadena clásica, y en 2022 una investigación periodística dijo haber identificado a quien sería el responsable, que lo negó."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona",
+      "sub": "El Ethereum de antes, con minería",
+      "icono": "bloques",
+      "vo": "Capítulo cuatro. Cómo funciona hoy Ethereum Classic.",
+      "escenas": [
+        {
+          "kind": "tabla",
+          "head": "ETH y ETC hoy",
+          "cols": [
+            "",
+            "Ethereum",
+            "Ethereum Classic"
+          ],
+          "filas": [
+            {
+              "celdas": [
+                "Seguridad",
+                "Participación (desde 2022)",
+                "Minería"
+              ],
+              "cue": "minería"
+            },
+            {
+              "celdas": [
+                "Contratos",
+                "Sí",
+                "Sí, compatibles"
+              ],
+              "cue": "contratos"
+            },
+            {
+              "celdas": [
+                "Emisión",
+                "Variable, sin tope",
+                "Baja cada 5 M de bloques"
+              ],
+              "cue": "emisión"
+            }
+          ],
+          "vo": "La diferencia más grande hoy: Ethereum dejó la minería en 2022 y pasó a la participación con monedas bloqueadas. Ethereum Classic siguió con minería, prueba de trabajo. Las dos tienen contratos, y los de Ethereum Classic son compatibles: muchas herramientas sirven en las dos. Y la emisión es distinta: Ethereum Classic tiene un tope y una regla fija para bajar el premio."
+        },
+        {
+          "kind": "barras",
+          "head": "Premio por bloque, por era",
+          "small": "Cada era dura 5 millones de bloques (unos dos años)",
+          "barras": [
+            {
+              "label": "Era 1",
+              "valor": 5,
+              "cue": "Empezó en 5"
+            },
+            {
+              "label": "Era 2",
+              "valor": 4,
+              "cue": "4"
+            },
+            {
+              "label": "Era 3",
+              "valor": 3.2,
+              "texto": "3,2",
+              "cue": "3,2"
+            },
+            {
+              "label": "Era 4",
+              "valor": 2.56,
+              "texto": "2,56",
+              "cue": "2,56"
+            },
+            {
+              "label": "Era 5",
+              "valor": 2.048,
+              "texto": "2,048",
+              "cue": "2,048"
+            },
+            {
+              "label": "Siguientes",
+              "valor": 1.6384,
+              "texto": "−20 %",
+              "futuro": true,
+              "cue": "y así"
+            }
+          ],
+          "vo": "La regla de emisión, adoptada en 2017: cada 5 millones de bloques, unos dos años, el premio de los mineros baja un 20 %. Empezó en 5 monedas por bloque. Después 4, 3,2, 2,56, 2,048, y así. Por eso el total tiene un tope, cerca de 210 millones de monedas. Se parece al halving de Bitcoin, pero en escalones más chicos."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Era",
+              "definicion": "Período de 5 millones de bloques con el mismo premio",
+              "cue": "Era"
+            },
+            {
+              "termino": "Compatible",
+              "definicion": "Que el mismo código funciona en las dos",
+              "cue": "Compatible"
+            }
+          ],
+          "vo": "Dos palabras. Era: el período de 5 millones de bloques en que el premio se mantiene igual. Compatible: que el mismo código o las mismas herramientas funcionan en las dos redes. Una billetera de Ethereum puede usar Ethereum Classic cambiando la red, igual que con las redes compatibles que vimos antes."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Minería y ataques",
+      "icono": "pico",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. El punto débil de una red minada chica.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Cómo es un ataque del 51 %",
+          "nodos": [
+            {
+              "icono": "fabrica",
+              "label": "Alquila potencia",
+              "detalle": "Más que el resto",
+              "cue": "alquila"
+            },
+            {
+              "icono": "moneda",
+              "label": "Paga en una casa de cambio",
+              "detalle": "Y retira otra moneda",
+              "cue": "deposita"
+            },
+            {
+              "icono": "bloques",
+              "label": "Mina una cadena oculta",
+              "detalle": "Sin ese depósito",
+              "cue": "en secreto"
+            },
+            {
+              "icono": "cruz",
+              "label": "La publica",
+              "detalle": "El depósito desaparece",
+              "cue": "la publica"
+            }
+          ],
+          "vo": "Así es un ataque del 51 %. El atacante alquila potencia de minado, más que el resto de la red. Deposita monedas en una casa de cambio, las cambia y retira otra moneda. Mientras tanto, mina en secreto una cadena alternativa donde ese depósito nunca existió. Cuando su cadena es más larga, la publica: la red la acepta, y el depósito desaparece. Gastó dos veces lo mismo."
+        },
+        {
+          "kind": "linea",
+          "head": "Los ataques",
+          "eventos": [
+            {
+              "fecha": "ene 2019",
+              "titulo": "Primer ataque grande",
+              "detalle": "Gastos dobles detectados",
+              "cue": "En enero de 2019"
+            },
+            {
+              "fecha": "ago 2020",
+              "titulo": "Tres ataques en un mes",
+              "detalle": "Miles de bloques reescritos",
+              "cue": "En agosto de 2020"
+            },
+            {
+              "fecha": "2020–2021",
+              "titulo": "Defensas nuevas",
+              "detalle": "Y más confirmaciones exigidas",
+              "cue": "defensas"
+            }
+          ],
+          "vo": "En enero de 2019, Ethereum Classic sufrió su primer ataque grande: una casa de cambio detectó gastos dobles. En agosto de 2020 hubo tres ataques en un mes, uno de ellos reescribió miles de bloques. Después llegaron defensas nuevas, y las casas de cambio empezaron a exigir muchas más confirmaciones antes de acreditar."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Gasto doble",
+              "definicion": "Gastar dos veces las mismas monedas",
+              "cue": "Gasto doble"
+            },
+            {
+              "termino": "Reorganización",
+              "definicion": "Cuando la red cambia bloques recientes por otra cadena",
+              "cue": "Reorganización"
+            }
+          ],
+          "vo": "Dos palabras. Gasto doble: gastar dos veces las mismas monedas, el problema que Bitcoin vino a resolver, y que un ataque del 51 % vuelve posible. Reorganización: cuando la red reemplaza bloques recientes por los de otra cadena más larga. Pasa a veces con uno o dos bloques, sin mala intención; con miles, es un ataque."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Por qué le pasó",
+          "items": [
+            {
+              "text": "Poca potencia propia",
+              "cue": "poca potencia"
+            },
+            {
+              "text": "Potencia alquilable",
+              "cue": "alquilable"
+            },
+            {
+              "text": "Misma fórmula que otras",
+              "cue": "misma fórmula"
+            }
+          ],
+          "consejo": {
+            "text": "En redes minadas chicas, esperá muchas confirmaciones antes de dar algo por hecho.",
+            "cue": "muchas confirmaciones"
+          },
+          "vo": "¿Por qué le pasó? Porque tenía poca potencia propia comparada con Ethereum, que usaba la misma fórmula. Esa potencia era alquilable por horas. Y con la misma fórmula que otras redes más grandes, un atacante podía traer máquinas de otro lado. En redes minadas chicas, esperá muchas confirmaciones antes de dar algo por hecho."
+        }
+      ]
+    },
+    {
+      "titulo": "Después del Merge",
+      "sub": "Cuando Ethereum dejó la minería",
+      "icono": "intercambio",
+      "vo": "Capítulo seis. Lo que pasó en 2022.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Septiembre de 2022",
+          "nodos": [
+            {
+              "icono": "red",
+              "label": "Ethereum deja la minería",
+              "detalle": "El Merge",
+              "cue": "deja la minería"
+            },
+            {
+              "icono": "fabrica",
+              "label": "Mineros sin trabajo",
+              "detalle": "Con máquinas encendidas",
+              "cue": "sin trabajo"
+            },
+            {
+              "icono": "pico",
+              "label": "Muchos van a ETC",
+              "detalle": "La potencia se multiplica",
+              "cue": "muchos fueron"
+            }
+          ],
+          "vo": "En septiembre de 2022, Ethereum deja la minería con el cambio llamado Merge. De un día para otro, miles de mineros quedaron sin trabajo, con sus máquinas encendidas. Muchos fueron a Ethereum Classic, la red más parecida que seguía minando, y su potencia se multiplicó en pocos días. Después parte se fue, porque el premio no alcanzaba para todos."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Lo que cambió",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Más potencia",
+                  "cue": "más potencia"
+                },
+                {
+                  "text": "Más difícil de atacar",
+                  "cue": "más difícil"
+                }
+              ]
+            },
+            {
+              "titulo": "Pero",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Premios repartidos entre más",
+                  "cue": "se repartieron"
+                },
+                {
+                  "text": "Ahora es la grande de su fórmula",
+                  "cue": "la red grande"
+                }
+              ]
+            }
+          ],
+          "vo": "Lo que cambió. A favor: más potencia de minado, lo que la hace más difícil de atacar. Pero los premios se repartieron entre más mineros. Y algo importante: ahora Ethereum Classic es la red grande de su fórmula de minado, así que ya no hay otra red mucho más grande de donde traer máquinas para atacarla."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula en esta red",
+      "icono": "moneda",
+      "vo": "Capítulo siete. Las monedas alrededor de Ethereum Classic.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "ETC",
+              "color": "#3AB83A",
+              "nombre": "Ethereum Classic",
+              "rol": "Comisiones y premio a mineros",
+              "cue": "ETC"
+            },
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "La otra rama, desde 2016",
+              "cue": "ether"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "Dólares digitales",
+              "rol": "Casi ausentes acá",
+              "cue": "dólares digitales"
+            }
+          ],
+          "vo": "ETC es la moneda de la red: paga las comisiones y premia a los mineros. El ether es la otra rama, desde 2016: misma historia hasta el bloque 1.920.000, monedas distintas desde ahí. Y los dólares digitales, que son el motor de otras redes, casi no están en Ethereum Classic: tiene pocas aplicaciones y poca actividad de contratos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "ETH no es ETC",
+          "items": [
+            {
+              "text": "Direcciones con el mismo formato",
+              "cue": "mismo formato"
+            },
+            {
+              "text": "Envíos a la red equivocada",
+              "cue": "red equivocada"
+            }
+          ],
+          "consejo": {
+            "text": "Elegí la red correcta: una dirección que empieza igual no garantiza nada.",
+            "cue": "red correcta"
+          },
+          "vo": "Como las dos usan direcciones con el mismo formato, es fácil mandar a la red equivocada. Si tenés las claves, se puede recuperar; si mandaste a una casa de cambio, depende de ella. Elegí la red correcta: una dirección que empieza igual no garantiza nada."
+        }
+      ]
+    },
+    {
+      "titulo": "Quién la sostiene",
+      "sub": "Una red chica y conservadora",
+      "icono": "grupo",
+      "vo": "Capítulo ocho. ¿Quién mantiene Ethereum Classic?",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Quién la sostiene",
+          "icono": "grupo",
+          "items": [
+            {
+              "text": "Pocos equipos de programadores",
+              "detalle": "Algunos financiados por empresas",
+              "cue": "pocos equipos"
+            },
+            {
+              "text": "Mineros",
+              "detalle": "Que eligen qué software correr",
+              "cue": "mineros"
+            },
+            {
+              "text": "Propuestas públicas",
+              "detalle": "Llamadas ECIP",
+              "cue": "ECIP"
+            }
+          ],
+          "vo": "La sostienen pocos equipos de programadores, algunos financiados por empresas con intereses en la red. Los mineros, que eligen qué software correr. Y un sistema de propuestas públicas, llamadas ECIP, por donde pasan los cambios. Su postura es conservadora: copia algunas mejoras de Ethereum para mantener la compatibilidad, pero rechaza los grandes cambios de diseño."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Dos caminos desde 2016",
+          "cols": [
+            {
+              "titulo": "Ethereum",
+              "icono": "cohete",
+              "items": [
+                {
+                  "text": "Cambia mucho",
+                  "cue": "cambia mucho"
+                },
+                {
+                  "text": "Capas 2 y participación",
+                  "cue": "capas 2"
+                }
+              ]
+            },
+            {
+              "titulo": "Ethereum Classic",
+              "icono": "candado",
+              "items": [
+                {
+                  "text": "Cambia poco",
+                  "cue": "cambia poco"
+                },
+                {
+                  "text": "Minería y tope",
+                  "cue": "tope"
+                }
+              ]
+            }
+          ],
+          "vo": "Dos caminos desde 2016. Ethereum cambia mucho: pasó a la participación, sumó capas 2 y sigue con un plan largo. Ethereum Classic cambia poco: mantiene la minería, un tope de monedas y la historia original. Uno apuesta a evolucionar; el otro, a no tocar lo básico."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Historia nunca cambiada",
+                  "cue": "nunca cambiada"
+                },
+                {
+                  "text": "Emisión con tope",
+                  "cue": "tope"
+                },
+                {
+                  "text": "Compatible con Ethereum",
+                  "cue": "compatible"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Sufrió ataques",
+                  "cue": "sufrió ataques"
+                },
+                {
+                  "text": "Poco uso de aplicaciones",
+                  "cue": "poco uso"
+                },
+                {
+                  "text": "Pocos programadores",
+                  "cue": "pocos programadores"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: una historia nunca cambiada desde el bloque cero, una emisión con tope y reglas conocidas, y contratos compatibles con Ethereum. En contra: sufrió ataques del 51 % que reescribieron bloques; tiene poco uso de aplicaciones; y pocos programadores, para una red que necesita mantenimiento constante."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo tiene sentido?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Entender el debate de 2016",
+                  "cue": "entender"
+                },
+                {
+                  "text": "Si te importa la minería",
+                  "cue": "minería"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si buscás aplicaciones",
+                  "cue": "aplicaciones"
+                },
+                {
+                  "text": "Si la confundís con ETH",
+                  "cue": "confundís"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para entender el debate de 2016 sobre si se puede cambiar la historia, o si te importa la minería como forma de seguridad. Pensalo dos veces si buscás aplicaciones, que están casi todas en otras redes, o si la confundís con ETH: son monedas distintas desde 2016."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "El hackeo de The DAO",
+              "cue": "The DAO"
+            },
+            {
+              "text": "Volver atrás o no",
+              "cue": "volver atrás"
+            },
+            {
+              "text": "La cadena original",
+              "cue": "original"
+            },
+            {
+              "text": "Minería y ataques",
+              "cue": "ataques"
+            },
+            {
+              "text": "Premio que baja 20 %",
+              "cue": "20 %"
+            }
+          ],
+          "proximoCue": "Monero",
+          "vo": "Recapitulando: el hackeo de The DAO, en 2016, obligó a Ethereum a decidir. La mayoría eligió volver atrás y devolver los fondos. Ethereum Classic es la cadena original, la que no aceptó el cambio. Sigue con minería, y sufrió ataques por tener poca potencia. Y su premio baja un 20 % cada era. Con esto cerramos las clásicas. En el próximo video empezamos con la privacidad: Monero, la moneda que esconde todo. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

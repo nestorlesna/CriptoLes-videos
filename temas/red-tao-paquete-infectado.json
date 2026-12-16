@@ -1,0 +1,145 @@
+{
+  "slug": "red-tao-paquete-infectado",
+  "titulo": "El robo que no rompió la blockchain",
+  "nivel": "Redes",
+  "descripcion": "En julio de 2024, un paquete de software infectado robó claves de billeteras de Bittensor. La red se pausó. Qué pasó y qué enseña.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bittensor.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Bittensor 2024: el robo con un paquete de software infectado | Cripto desde cero",
+    "descripcion": "EL ROBO QUE NO ROMPIÓ LA BLOCKCHAIN\n\nEn julio de 2024, una versión infectada de un paquete de Bittensor robó claves y vació billeteras. La red se pausó.\n\nEN ESTE VIDEO\n1. Cómo fue el ataque\n2. Por qué se pausó\n3. Cómo protegerte\n\nLA IDEA CLAVE\nNo hace falta romper la cadena si se pueden infectar las herramientas.\n\nGLOSARIO\n- Paquete de software: pieza de código que otros programas descargan.\n- Ataque a la cadena de suministro: infectar algo que muchos descargan.\n\nOJO CON\nDescargá billeteras y herramientas solo de fuentes oficiales.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bittensor #Seguridad #TAO #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bittensor hack",
+      "bittensor 2024",
+      "seguridad cripto",
+      "paquete infectado",
+      "tao",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un robo",
+        "sin romper nada"
+      ],
+      "sub": "Bittensor, 2024",
+      "icono": "alerta",
+      "orbita": [
+        "computadora",
+        "llave",
+        "cruz",
+        "reloj"
+      ],
+      "vo": "En 2024 robaron millones en Bittensor sin romper la blockchain. ¿Cómo? Infectando una herramienta."
+    },
+    {
+      "kind": "concepto",
+      "badge": "JUL 2024",
+      "head": [
+        "Un paquete",
+        "infectado"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Muchos lo descargaron",
+          "cue": "descargaron"
+        }
+      ],
+      "vo": "Alguien publicó una versión infectada de un paquete de software que muchos descargaron."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Robaba",
+        "claves"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "De las billeteras",
+          "cue": "billeteras"
+        }
+      ],
+      "vo": "Ese paquete robaba las claves de las billeteras de quienes lo usaban."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La red",
+        "se pausó"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Durante días",
+          "cue": "días"
+        }
+      ],
+      "vo": "Para frenar el robo, la fundación pausó la red durante días."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Dos",
+        "lecciones"
+      ],
+      "items": [
+        {
+          "text": "Las herramientas se atacan",
+          "cue": "herramientas"
+        },
+        {
+          "text": "Pocos pudieron pausar",
+          "cue": "pausar"
+        }
+      ],
+      "vo": "Dos lecciones: las herramientas también se atacan, y pocos pudieron pausar toda la red."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Protegete",
+      "items": [
+        {
+          "text": "Solo fuentes oficiales",
+          "cue": "oficiales"
+        }
+      ],
+      "consejo": "Billeteras y herramientas.",
+      "vo": "Protegete: descargá billeteras y herramientas solo de fuentes oficiales."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Paquete infectado",
+          "cue": "infectado"
+        },
+        {
+          "text": "Claves robadas",
+          "cue": "claves"
+        },
+        {
+          "text": "Red pausada",
+          "cue": "pausada"
+        }
+      ],
+      "vo": "Un paquete infectado, claves robadas y una red pausada. El video completo de Bittensor está en el canal.",
+      "proximo": "Bittensor: un mercado de inteligencia artificial (video completo)"
+    }
+  ]
+}

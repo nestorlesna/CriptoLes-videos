@@ -1,0 +1,148 @@
+{
+  "slug": "red-sei-delegar",
+  "titulo": "Prestarle tus monedas a un validador",
+  "nivel": "Redes",
+  "descripcion": "En Sei podés delegar SEI a un validador y recibir recompensas sin entregarle la propiedad. Cómo funciona y qué riesgos tiene.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sei.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Delegar monedas a un validador: cómo funciona | Cripto desde cero",
+    "descripcion": "DELEGAR\n\nNo necesitás ser validador para participar: podés prestarle tus monedas a uno.\n\nEN ESTE VIDEO\n1. Qué es delegar\n2. Qué ganás\n3. Qué riesgos hay\n\nLA IDEA CLAVE\nDelegás el voto, no la propiedad.\n\nGLOSARIO\n- Delegar: prestarle tus monedas a un validador para que vote.\n- Plazo de salida: días que esperás para retirar lo delegado.\n\nOJO CON\nSi el validador se porta mal, parte de lo delegado puede perderse.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sei #Staking #Validadores #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "delegar",
+      "staking",
+      "sei staking",
+      "validadores",
+      "recompensas",
+      "sei",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Prestar tus",
+        "monedas"
+      ],
+      "sub": "Delegar en Sei",
+      "icono": "apreton",
+      "orbita": [
+        "moneda",
+        "grupo",
+        "reloj",
+        "escudo"
+      ],
+      "vo": "No hace falta ser validador para ayudar a una red. Podés prestarle tus monedas a uno. ¿Cómo?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Delegar"
+      ],
+      "terminos": [
+        {
+          "termino": "Delegar",
+          "definicion": "Prestar tus monedas para que **un validador vote**.",
+          "icono": "apreton"
+        }
+      ],
+      "vo": "Delegar es prestarle tus monedas a un validador para que vote con ellas. Siguen siendo tuyas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "ganás"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Parte de las recompensas",
+          "cue": "recompensas"
+        }
+      ],
+      "vo": "A cambio, recibís parte de las recompensas que gana ese validador, menos una comisión."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Plazo de",
+        "salida"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Días sin poder mover",
+          "cue": "días"
+        }
+      ],
+      "vo": "Si querés retirarlas, hay un plazo de salida: varios días en que no podés moverlas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "El riesgo",
+      "items": [
+        {
+          "text": "Validador que se porta mal",
+          "cue": "mal"
+        },
+        {
+          "text": "Parte se puede perder",
+          "cue": "perder"
+        }
+      ],
+      "consejo": {
+        "text": "Elegí validadores confiables.",
+        "cue": "confiables"
+      },
+      "vo": "El riesgo: si el validador se porta mal, parte de lo delegado puede perderse. Elegí validadores confiables."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "No es",
+        "plazo fijo"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Valor variable",
+          "cue": "Valor"
+        }
+      ],
+      "vo": "Y no es un plazo fijo: las recompensas se pagan en SEI, y su valor cambia."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Prestás el voto",
+          "cue": "voto"
+        },
+        {
+          "text": "Recibís recompensas",
+          "cue": "recompensas"
+        },
+        {
+          "text": "Con riesgos",
+          "cue": "riesgos"
+        }
+      ],
+      "vo": "Prestás el voto, recibís recompensas y asumís riesgos. El video completo de Sei está en el canal.",
+      "proximo": "Sei: de red de trading a red compatible con Ethereum (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "slug": "red-bas-red-sin-moneda",
+  "titulo": "Una red sin moneda propia",
+  "nivel": "Redes",
+  "descripcion": "Base no tiene token: las comisiones se pagan en ether. Por qué una red puede funcionar así y qué cambia para vos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Base.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Base: una red sin moneda propia | Cripto desde cero",
+    "descripcion": "UNA RED SIN TOKEN\n\nBase, la red de Coinbase, no tiene moneda propia: las comisiones se pagan en ether.\n\nEN ESTE VIDEO\n1. Qué paga la comisión\n2. Quién decide sin token\n3. Por qué se habla de un token\n\nLA IDEA CLAVE\nUna red puede funcionar con la moneda de otra: lo que cambia es quién manda.\n\nGLOSARIO\n- Token: moneda creada sobre una red.\n- Ether: la moneda de Ethereum.\n- Comisión: lo que pagás para que tu operación entre a la red.\n\nOJO CON\nLos falsos repartos de un token de Base piden conectar tu billetera. Solo la fuente oficial anuncia algo así.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Base #Coinbase #Ethereum #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "base",
+      "base token",
+      "base coinbase",
+      "red sin token",
+      "capa 2",
+      "ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una red",
+        "sin moneda"
+      ],
+      "sub": "El caso Base",
+      "icono": "red",
+      "orbita": [
+        "moneda",
+        "edificio",
+        "pregunta",
+        "cadena"
+      ],
+      "vo": "Casi todas las redes tienen su propia moneda. Base, la red de Coinbase, no tiene ninguna. ¿Cómo funciona entonces?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Se paga",
+        "en ether"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Ether para las comisiones",
+          "cue": "ether"
+        },
+        {
+          "text": "La moneda de Ethereum",
+          "cue": "moneda de Ethereum"
+        }
+      ],
+      "vo": "En Base las comisiones se pagan en ether, la moneda de Ethereum. Con ether alcanza para usar toda la red."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Un local",
+        "en otra ciudad"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "Un local nuevo",
+        "cue": "local nuevo"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "billetes",
+        "label": "Moneda de siempre",
+        "cue": "moneda de siempre"
+      },
+      "nota": {
+        "text": "La red es nueva, la moneda no.",
+        "cue": "moneda no"
+      },
+      "vo": "Es como un local nuevo que cobra con la moneda de siempre. La red es nueva, la moneda no. Nadie tiene que comprar fichas propias."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Quién",
+        "decide"
+      ],
+      "a": {
+        "titulo": "Con token",
+        "icono": "grupo",
+        "items": [
+          {
+            "text": "Los poseedores votan",
+            "cue": "votan"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Base",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Decide la empresa",
+            "cue": "decide la empresa"
+          }
+        ]
+      },
+      "vo": "En otras redes, los poseedores del token votan cambios. En Base, sin token, decide la empresa, con un consejo para emergencias."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EN 2025",
+      "head": [
+        "¿Va a tener",
+        "un token?"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "Solo lo estaba explorando",
+          "cue": "explorando"
+        },
+        {
+          "text": "Sin fecha ni reglas",
+          "cue": "sin fecha"
+        }
+      ],
+      "vo": "En 2025, Base dijo que estaba explorando un token propio. A fines de 2026, todavía sin fecha ni reglas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Falsos repartos",
+      "items": [
+        {
+          "text": "Te piden conectar la billetera",
+          "cue": "conectar la billetera"
+        },
+        {
+          "text": "Te piden firmar algo",
+          "cue": "firmar"
+        }
+      ],
+      "consejo": {
+        "text": "Solo la fuente oficial lo anuncia.",
+        "cue": "fuente oficial"
+      },
+      "vo": "Esa espera atrae estafas: falsos repartos que te piden conectar la billetera o firmar algo. Solo la fuente oficial lo anuncia."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Sin moneda propia",
+          "cue": "no tiene moneda propia"
+        },
+        {
+          "text": "Comisiones en ether",
+          "cue": "en ether"
+        },
+        {
+          "text": "Decide la empresa",
+          "cue": "decide la empresa"
+        }
+      ],
+      "vo": "Base no tiene moneda propia, cobra en ether y decide la empresa. El video completo de Base está en el canal.",
+      "proximo": "Base: la red de una casa de cambio (video completo)"
+    }
+  ]
+}

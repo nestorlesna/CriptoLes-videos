@@ -1,0 +1,36 @@
+TÍTULO
+Bloques más rápidos: qué gana y qué pierde Litecoin | Cripto desde cero
+
+DESCRIPCIÓN
+BLOQUES CUATRO VECES MÁS SEGUIDOS
+
+Litecoin hace un bloque cada 2,5 minutos. La primera confirmación llega antes, pero no todo es ganancia.
+
+EN ESTE VIDEO
+1. 2,5 contra 10 minutos
+2. Qué se gana
+3. Qué se pierde
+
+LA IDEA CLAVE
+Más rápido no siempre es más seguro: cuentan las confirmaciones.
+
+GLOSARIO
+- Confirmación: cada bloque que se suma encima del tuyo.
+- Bloque descartado: bloque válido que pierde la carrera.
+
+OJO CON
+Para montos grandes, esperá más confirmaciones, en cualquier red.
+
+SERIE LAS GRANDES REDES · Video completo: Litecoin: la plata digital (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Litecoin #LTC #Bloques #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+litecoin, tiempo de bloque, confirmaciones, ltc, bitcoin, criptomonedas en español, cripto desde cero, las grandes redes

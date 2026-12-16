@@ -1,0 +1,36 @@
+TÍTULO
+IBC: cómo dos blockchains se pasan monedas sin intermediario | Cripto desde cero
+
+DESCRIPCIÓN
+CÓMO SE PASAN MONEDAS DOS BLOCKCHAINS
+
+Con IBC, dos cadenas se mandan monedas y cada una verifica a la otra, sin un custodio en el medio.
+
+EN ESTE VIDEO
+1. El recorrido de un envío
+2. Quién lleva el mensaje
+3. Qué no resuelve
+
+LA IDEA CLAVE
+El mensajero solo lleva papeles: la firma la revisa el destino.
+
+GLOSARIO
+- Relayer: programa que lleva mensajes entre cadenas.
+- Cliente liviano: programa que sigue a otra cadena sin guardar todo.
+
+OJO CON
+Una misma moneda puede tener varias versiones según el camino que hizo. Mirá de qué cadena viene.
+
+SERIE LAS GRANDES REDES · Video completo: Cosmos: el internet de las blockchains (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Cosmos #IBC #Puentes #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+ibc, cosmos, puentes cripto, interoperabilidad, relayer, criptomonedas en español, cripto desde cero, las grandes redes

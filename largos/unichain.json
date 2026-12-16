@@ -1,0 +1,767 @@
+{
+  "slug": "unichain",
+  "titulo": "Unichain: la red de un exchange descentralizado",
+  "red": "Unichain",
+  "color": "#F50DB4",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "MegaETH: la apuesta por el tiempo real",
+  "miniatura": {
+    "ticker": "UNI",
+    "titulo": [
+      "Unichain",
+      "**la red de un**",
+      "**exchange descentralizado**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Unichain explicada: la red de Uniswap | Cripto desde cero",
+    "descripcion": "Unichain — El intercambio descentralizado más grande de Ethereum armó su propia capa 2. Por qué lo hizo, cómo intenta que el orden de las operaciones sea más justo y qué tiene que ver con la quema de UNI.\n\nVigésima segunda entrega de la serie sobre las grandes redes. Con ejemplos claros: cómo funciona un intercambio sin empresa en el medio, qué es el MEV y por qué te puede costar plata, qué cambia con bloques cada fracción de segundo y cómo los ingresos de la red terminaron conectados con su token.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Fondo de liquidez: pozo de dos monedas que permite cambiar una por otra sin un comprador del otro lado.\n• MEV: ganancia que se obtiene eligiendo el orden de las operaciones.\n• Sub-bloque: confirmación parcial que llega antes del bloque completo.\n• Quema: destruir monedas enviándolas a un lugar sin salida.\n\nOJO CON\nCambiar monedas en un intercambio descentralizado tiene riesgos: precios que se mueven mientras confirmás y tokens falsos con nombres parecidos. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Unichain #Uniswap #UNI #CapasDos #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "unichain",
+      "unichain explicada",
+      "qué es unichain",
+      "uniswap",
+      "uni token",
+      "mev",
+      "fee switch uniswap",
+      "op stack",
+      "capa 2 ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 22",
+        "titulo": [
+          "Unichain",
+          "**la red de un**",
+          "**exchange descentralizado**"
+        ],
+        "sub": "Un intercambio que se armó su propia red",
+        "ticker": "UNI",
+        "vo": "Imaginá una casa de cambio sin empleados, sin oficina y sin dueño que te guarde la plata. Solo un programa en Ethereum que cambia una moneda por otra, a cualquier hora, para cualquiera. Eso es Uniswap, el intercambio descentralizado más grande de Ethereum. Durante años funcionó dentro de redes ajenas. En 2025 abrió la suya: Unichain, una capa 2 hecha con el código de Optimism. ¿Para qué necesita una red propia un programa que ya funcionaba en todas? En este video vamos a ver cómo funciona Uniswap, por qué el orden de las operaciones vale plata, cómo Unichain intenta repartir ese valor de forma más justa y qué tiene que ver todo eso con la quema de su token, UNI. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Cómo cambia monedas un programa?",
+              "cue": "cómo cambia monedas"
+            },
+            {
+              "text": "¿Por qué el orden vale plata?",
+              "cue": "orden"
+            },
+            {
+              "text": "¿Qué tiene que ver la quema de UNI?",
+              "cue": "quema de UNI"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: cómo cambia monedas un programa sin nadie del otro lado que te compre o te venda. Segunda: por qué el orden de las operaciones en un bloque vale plata, y quién se queda con esa plata. Tercera: qué tiene que ver la quema de UNI con una red. Las tres se conectan, y al final vas a entender por qué cada vez más aplicaciones grandes quieren su propia cadena."
+        }
+      ]
+    },
+    {
+      "titulo": "Qué es Uniswap",
+      "sub": "Un intercambio sin empresa en el medio",
+      "icono": "intercambio",
+      "vo": "Capítulo dos. Antes de la red, hay que entender la aplicación.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Un pozo de dos monedas",
+          "a": {
+            "icono": "alcancia",
+            "label": "Un pozo con dos monedas",
+            "cue": "un pozo"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "intercambio",
+            "label": "Ponés una, sacás la otra",
+            "cue": "ponés"
+          },
+          "nota": {
+            "text": "Cuanto más sacás de una moneda, más cara se pone.",
+            "cue": "más cara"
+          },
+          "vo": "Uniswap funciona con pozos de dos monedas, llamados fondos de liquidez. Imaginá un pozo con ether y dólares digitales. Si querés dólares, ponés ether y sacás dólares. Una fórmula fija el precio según cuánto hay de cada moneda: cuanto más sacás de una moneda, más cara se pone. No hay un comprador del otro lado: está el pozo. Y quienes ponen monedas en el pozo cobran una pequeña comisión por cada cambio. Así, cualquiera puede ser, a la vez, la casa de cambio."
+        },
+        {
+          "kind": "linea",
+          "head": "De un proyecto chico a gigante",
+          "eventos": [
+            {
+              "fecha": "nov 2018",
+              "titulo": "Nace Uniswap",
+              "detalle": "Creado por Hayden Adams",
+              "cue": "En noviembre de 2018"
+            },
+            {
+              "fecha": "sep 2020",
+              "titulo": "Token UNI",
+              "detalle": "Repartido a usuarios",
+              "cue": "En septiembre de 2020"
+            },
+            {
+              "fecha": "ene 2025",
+              "titulo": "Versión 4",
+              "detalle": "Fondos programables",
+              "cue": "En enero de 2025"
+            },
+            {
+              "fecha": "feb 2025",
+              "titulo": "Unichain",
+              "detalle": "La red propia",
+              "cue": "En febrero de 2025"
+            }
+          ],
+          "vo": "En noviembre de 2018, Hayden Adams, un ingeniero que había perdido su trabajo, lanzó Uniswap después de leer una idea de Vitalik Buterin. Creció sin parar. En septiembre de 2020 repartió su token, UNI, a quienes habían usado la aplicación: cada usuario recibió una cantidad igual, algo muy recordado. En enero de 2025 llegó la versión cuatro, con fondos programables por terceros. Y en febrero de 2025, abrió Unichain, su propia capa 2."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Intercambio descentralizado",
+              "definicion": "Programa que cambia monedas sin empresa que guarde tu plata",
+              "cue": "Intercambio descentralizado"
+            },
+            {
+              "termino": "Fondo de liquidez",
+              "definicion": "Pozo de dos monedas que permite cambiar",
+              "cue": "Fondo de liquidez"
+            },
+            {
+              "termino": "Deslizamiento",
+              "definicion": "Diferencia entre el precio que viste y el que te tocó",
+              "cue": "Deslizamiento"
+            }
+          ],
+          "vo": "Tres palabras. Intercambio descentralizado: un programa que cambia monedas sin una empresa que guarde tu plata; vos firmás desde tu billetera. Fondo de liquidez: el pozo de dos monedas del que hablamos. Deslizamiento: la diferencia entre el precio que viste al apretar el botón y el que te tocó al final, porque otras operaciones entraron antes que la tuya. Esa última palabra es clave para entender por qué Uniswap armó una red."
+        }
+      ]
+    },
+    {
+      "titulo": "Por qué una red propia",
+      "sub": "El valor que se iba a otros",
+      "icono": "red",
+      "vo": "Capítulo tres. Uniswap funcionaba bien en muchas redes. ¿Qué le faltaba?",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "En redes ajenas o en la propia",
+          "cols": [
+            {
+              "titulo": "En redes ajenas",
+              "icono": "mundo",
+              "items": [
+                {
+                  "text": "Otros cobran las comisiones",
+                  "cue": "otros"
+                },
+                {
+                  "text": "Otros eligen el orden",
+                  "cue": "otros"
+                }
+              ]
+            },
+            {
+              "titulo": "En Unichain",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "La red cobra para su comunidad",
+                  "cue": "cobra para su comunidad"
+                },
+                {
+                  "text": "Reglas de orden propias",
+                  "cue": "propias"
+                }
+              ]
+            }
+          ],
+          "vo": "En redes ajenas, Uniswap generaba muchísima actividad, pero otros cobraban las comisiones de la red y otros elegían el orden de las operaciones. En Unichain, la red cobra para su comunidad, y puede fijar reglas propias sobre cómo se ordena cada bloque. Era una cuenta simple: si buena parte de lo que pasa en una red son cambios en Uniswap, ¿por qué dejar que otro se quede con lo que generan?"
+        },
+        {
+          "kind": "ideas",
+          "head": "Lo que buscaba",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Cambios más baratos",
+              "detalle": "Comisiones de centavos",
+              "cue": "cambios más baratos"
+            },
+            {
+              "text": "Bloques más rápidos",
+              "detalle": "Precios más frescos",
+              "cue": "bloques más rápidos"
+            },
+            {
+              "text": "Un orden más justo",
+              "detalle": "Menos ganancia para los que se adelantan",
+              "cue": "un orden más justo"
+            }
+          ],
+          "vo": "Buscaba tres cosas. Cambios más baratos, con comisiones de centavos. Bloques más rápidos, para que los precios estén más frescos y haya menos diferencia entre lo que ves y lo que te toca. Y un orden más justo, que deje menos ganancia a quienes se adelantan a tus operaciones. Esa última es la más difícil, y la más interesante."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona",
+      "sub": "OP Stack y bloques rápidos",
+      "icono": "rayo",
+      "vo": "Capítulo cuatro. Unichain no inventó todo de cero.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "La vida de un cambio",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Firmás el cambio",
+              "cue": "Firmás un cambio"
+            },
+            {
+              "icono": "servidor",
+              "label": "Sub-bloque",
+              "detalle": "Fracción de segundo",
+              "cue": "sub-bloque"
+            },
+            {
+              "icono": "bloques",
+              "label": "Bloque",
+              "detalle": "Cada segundo",
+              "cue": "cada segundo"
+            },
+            {
+              "icono": "diario",
+              "label": "Ethereum",
+              "detalle": "Guarda los datos",
+              "cue": "Ethereum"
+            }
+          ],
+          "token": {
+            "ticker": "ETH",
+            "until": "end"
+          },
+          "vo": "Unichain usa el OP Stack, el código de Optimism, y es parte de la Superchain. Firmás un cambio desde tu billetera. En una fracción de segundo, tu operación entra en un sub-bloque, una confirmación parcial que llega antes del bloque completo. Cada segundo se cierra un bloque con todos los sub-bloques. Y, como en las otras redes optimistas, los datos se guardan en Ethereum, con un plazo para que cualquiera pueda reclamar si algo está mal."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Sub-bloque",
+              "definicion": "Confirmación parcial cada fracción de segundo",
+              "cue": "Sub-bloque"
+            },
+            {
+              "termino": "Superchain",
+              "definicion": "Redes que comparten el código de Optimism",
+              "cue": "Superchain"
+            },
+            {
+              "termino": "Hooks",
+              "definicion": "Programas que se enganchan a un fondo de Uniswap",
+              "cue": "Hooks"
+            }
+          ],
+          "vo": "Tres palabras. Sub-bloque: una confirmación parcial que llega cada fracción de segundo; en Unichain, mucho antes que el bloque de un segundo. Superchain: la familia de redes que comparten el código de Optimism, de la que Unichain siguió siendo parte cuando Base se fue. Hooks: en la versión cuatro de Uniswap, programas que alguien engancha a un fondo para cambiar su comportamiento, como cobrar distinto o dar descuentos."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Unichain y Base",
+          "cols": [
+            {
+              "titulo": "Base",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Red de una casa de cambio",
+                  "cue": "casa de cambio"
+                },
+                {
+                  "text": "Dejó la Superchain",
+                  "cue": "dejó la Superchain"
+                }
+              ]
+            },
+            {
+              "titulo": "Unichain",
+              "icono": "intercambio",
+              "items": [
+                {
+                  "text": "Red de una aplicación",
+                  "cue": "una aplicación"
+                },
+                {
+                  "text": "Sigue en la Superchain",
+                  "cue": "sigue en la Superchain"
+                }
+              ]
+            }
+          ],
+          "vo": "Es útil compararla con Base. Base es la red de una casa de cambio con millones de clientes, y en 2026 dejó la Superchain para usar un código propio. Unichain es la red de una aplicación, pensada alrededor de los cambios de monedas, y sigue en la Superchain. Las dos muestran la misma tendencia: empresas y aplicaciones grandes que prefieren tener su propia cadena antes que depender de una ajena."
+        }
+      ]
+    },
+    {
+      "titulo": "El orden justo",
+      "sub": "Quién se adelanta a quién",
+      "icono": "reloj",
+      "vo": "Capítulo cinco. El problema de fondo: el orden de las operaciones vale plata.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "El que se cuela en la fila",
+          "a": {
+            "icono": "persona",
+            "label": "Vos pedís un cambio",
+            "cue": "cambio"
+          },
+          "simbolo": "→",
+          "b": {
+            "icono": "alerta",
+            "label": "Alguien se cuela antes",
+            "cue": "se cuela antes"
+          },
+          "nota": {
+            "text": "Esa ganancia por elegir el orden se llama MEV.",
+            "cue": "MEV"
+          },
+          "vo": "Imaginá que pedís cambiar muchos dólares por ether. Alguien ve tu pedido antes de que entre, se cuela antes y compra ether, que sube un poco. Tu cambio se hace a un precio peor. Y enseguida, esa persona vende el ether que compró, ganando la diferencia. Vos perdiste un poco, sin enterarte. Esa ganancia por elegir el orden se llama MEV. En Ethereum mueve mucho dinero, y casi siempre sale del bolsillo de usuarios comunes."
+        },
+        {
+          "kind": "flujo",
+          "head": "Armar el bloque a ciegas",
+          "nodos": [
+            {
+              "icono": "candado",
+              "label": "Entorno seguro",
+              "detalle": "Hardware que no deja mirar",
+              "cue": "entorno seguro"
+            },
+            {
+              "icono": "reloj",
+              "label": "Orden por llegada",
+              "detalle": "Y por comisión",
+              "cue": "orden de llegada"
+            },
+            {
+              "icono": "check",
+              "label": "Prueba del armado",
+              "detalle": "Se puede verificar",
+              "cue": "verificar"
+            }
+          ],
+          "vo": "La respuesta de Unichain es armar los bloques a ciegas. El armado ocurre dentro de un entorno seguro de hardware, un chip que hace su trabajo sin dejar que ni el operador mire adentro. Ahí, las operaciones se ordenan según reglas públicas, como el orden de llegada y la comisión pagada. Y el armado genera una constancia que cualquiera puede verificar. La idea es que nadie pueda espiar tu pedido para colarse antes."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que no resuelve del todo",
+          "items": [
+            {
+              "text": "Confiás en el fabricante del chip",
+              "cue": "fabricante del chip"
+            },
+            {
+              "text": "Hay formas de colarse igual",
+              "cue": "colarse igual"
+            },
+            {
+              "text": "Los cambios grandes siguen expuestos",
+              "cue": "cambios grandes"
+            }
+          ],
+          "consejo": {
+            "text": "Fijá un deslizamiento máximo bajo en cada cambio.",
+            "cue": "deslizamiento máximo"
+          },
+          "vo": "No es perfecto. Confiás en el fabricante del chip, que podría tener fallas. Hay formas de colarse igual, por ejemplo mirando operaciones ya confirmadas en sub-bloques. Y los cambios grandes siguen expuestos a precios que se mueven. Por eso, en cualquier intercambio, conviene fijar un deslizamiento máximo bajo en cada cambio: si el precio se mueve más de lo que aceptaste, la operación no se hace."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Dos formas de ordenar",
+          "cols": [
+            {
+              "titulo": "Subasta abierta",
+              "icono": "grafico",
+              "items": [
+                {
+                  "text": "Gana quien paga más",
+                  "cue": "quien paga más"
+                },
+                {
+                  "text": "Se ve todo",
+                  "cue": "ver los pedidos"
+                }
+              ]
+            },
+            {
+              "titulo": "Orden a ciegas",
+              "icono": "candado",
+              "items": [
+                {
+                  "text": "Reglas públicas",
+                  "cue": "reglas son públicas"
+                },
+                {
+                  "text": "Nadie espía antes",
+                  "cue": "nadie espía"
+                }
+              ]
+            }
+          ],
+          "vo": "Hay dos grandes formas de ordenar un bloque. En una subasta abierta, gana quien paga más por ir primero, y todos pueden ver los pedidos de los demás: es rápida, pero premia a quien tiene mejores computadoras y más información. En un orden a ciegas, como el que busca Unichain, las reglas son públicas y nadie espía los pedidos antes de que entren. Ninguna elimina del todo el problema, pero la segunda intenta que la ventaja no sea solo de los más rápidos."
+        }
+      ]
+    },
+    {
+      "titulo": "UNI y la quema",
+      "sub": "Cuando la red empezó a pagarle al token",
+      "icono": "moneda",
+      "vo": "Capítulo seis. Durante años, UNI solo servía para votar. En diciembre de 2025 eso cambió.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "El token que esperaba",
+          "eventos": [
+            {
+              "fecha": "2020",
+              "titulo": "Nace UNI",
+              "detalle": "Solo para votar",
+              "cue": "En 2020"
+            },
+            {
+              "fecha": "2020–2025",
+              "titulo": "La espera",
+              "detalle": "Debates sin cambios",
+              "cue": "Durante cinco años"
+            },
+            {
+              "fecha": "dic 2025",
+              "titulo": "Se activa el cobro",
+              "detalle": "Y se queman 100 millones",
+              "cue": "En diciembre de 2025"
+            }
+          ],
+          "vo": "UNI nació en 2020 solo para votar. Los fondos de Uniswap ya cobraban comisiones a cada cambio, pero todo iba a quienes ponían monedas en los pozos. Durante cinco años se discutió si el protocolo debía quedarse con una parte, y nunca se aprobó, en parte por miedo a problemas legales. En diciembre de 2025, la comunidad votó casi por unanimidad activar ese cobro, y quemar 100 millones de UNI que tenía la tesorería."
+        },
+        {
+          "kind": "flujo",
+          "head": "De dónde sale la quema",
+          "nodos": [
+            {
+              "icono": "intercambio",
+              "label": "Comisiones del protocolo",
+              "detalle": "Una parte de cada cambio",
+              "cue": "comisiones del protocolo"
+            },
+            {
+              "icono": "red",
+              "label": "Ingresos de Unichain",
+              "detalle": "Lo que cobra el secuenciador",
+              "cue": "ingresos de Unichain"
+            },
+            {
+              "icono": "moneda",
+              "label": "Se quema UNI",
+              "cue": "se quema UNI"
+            }
+          ],
+          "vo": "Desde entonces, la quema tiene dos fuentes. Las comisiones del protocolo: una pequeña parte de cada cambio en ciertos fondos de Uniswap. Y los ingresos de Unichain: lo que cobra el secuenciador, después de pagarle a Ethereum y a la Superchain. Con esas dos fuentes se compra y se quema UNI. Así, la red y la aplicación quedan conectadas con el token: si hay más uso, hay más quema."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Quema no es promesa",
+          "items": [
+            {
+              "text": "Depende del uso",
+              "cue": "depende del uso"
+            },
+            {
+              "text": "Puede cambiar por voto",
+              "cue": "cambiar por voto"
+            },
+            {
+              "text": "Quien pone monedas cobra menos",
+              "cue": "cobra"
+            }
+          ],
+          "consejo": {
+            "text": "Un mecanismo de quema no es un motivo para comprar.",
+            "cue": "no es un motivo"
+          },
+          "vo": "Tres aclaraciones. La quema depende del uso: si bajan los cambios, baja la quema. Puede cambiar por voto, como ya pasó en diciembre de 2026, cuando se subió la comisión en algunos fondos. Y quien pone monedas en los pozos cobra un poco menos, porque una parte va al protocolo. Un mecanismo de quema no es un motivo para comprar: es una regla que puede cambiar."
+        }
+      ]
+    },
+    {
+      "titulo": "Por dentro",
+      "sub": "Secuenciador, pruebas y validadores",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo siete, modo técnico. Qué protege a tus fondos en Unichain.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cuatro piezas",
+          "capas": [
+            {
+              "titulo": "Secuenciador",
+              "detalle": "Uno solo, con armado en hardware seguro",
+              "icono": "servidor",
+              "cue": "secuenciador"
+            },
+            {
+              "titulo": "Pruebas de fallas",
+              "detalle": "Cualquiera puede impugnar",
+              "icono": "balanza",
+              "cue": "pruebas de fallas"
+            },
+            {
+              "titulo": "Red de validación",
+              "detalle": "Participantes que revisan los bloques",
+              "icono": "grupo",
+              "cue": "red de validación"
+            },
+            {
+              "titulo": "Consejo de seguridad",
+              "detalle": "El de la Superchain",
+              "icono": "escudo",
+              "cue": "consejo de seguridad"
+            }
+          ],
+          "vo": "Por dentro hay cuatro piezas. Un secuenciador, uno solo, con el armado de bloques dentro de hardware seguro. Pruebas de fallas, heredadas del código de Optimism: cualquiera puede impugnar un resultado falso ante Ethereum. Una red de validación, pensada para que participantes con UNI revisen los bloques y avisen rápido si algo no coincide. Y un consejo de seguridad, el de la Superchain, que puede actuar en emergencias. Por eso figura en la etapa uno, como OP Mainnet."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que todavía depende de pocos",
+          "items": [
+            {
+              "text": "Un solo secuenciador",
+              "cue": "un solo secuenciador"
+            },
+            {
+              "text": "Confianza en el hardware",
+              "cue": "confianza en el hardware"
+            },
+            {
+              "text": "Retiros de una semana",
+              "cue": "una semana"
+            }
+          ],
+          "consejo": {
+            "text": "Etapa uno: protegida, todavía no autónoma.",
+            "cue": "todavía no autónoma"
+          },
+          "vo": "Lo que todavía depende de pocos: un solo secuenciador, que puede frenarse; la confianza en el hardware seguro y en quien lo opera; y los retiros directos a Ethereum, que tardan alrededor de una semana, como en todas las redes optimistas. Etapa uno significa protegida, pero todavía no autónoma. Para cambios chicos, alcanza; para guardar mucho tiempo, conviene saberlo."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en Unichain.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether",
+              "rol": "Paga las comisiones",
+              "cue": "ether"
+            },
+            {
+              "ticker": "UNI",
+              "color": "#F50DB4",
+              "nombre": "UNI",
+              "rol": "Votos y quema",
+              "cue": "UNI"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "USDT0",
+              "color": "#26A17B",
+              "nombre": "USDT0",
+              "rol": "Versión del dólar de Tether entre redes",
+              "cue": "USDT0"
+            }
+          ],
+          "vo": "El ether paga las comisiones. UNI sirve para votar y es el token que se quema con los ingresos. USDC es el dólar digital principal. Y USDT0 es una versión del dólar digital de Tether pensada para moverse entre redes sin puentes tradicionales. Casi todo lo que pasa en Unichain son cambios entre estas monedas y muchas otras. Recordá: en un intercambio abierto, cualquiera crea un token con el nombre que quiera."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué se hace en Unichain",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Cambios de monedas",
+              "detalle": "Casi todo el movimiento",
+              "cue": "cambios de monedas"
+            },
+            {
+              "text": "Fondos con reglas propias",
+              "detalle": "Gracias a los hooks",
+              "cue": "reglas propias"
+            },
+            {
+              "text": "Aplicaciones que necesitan velocidad",
+              "detalle": "Como el comercio de derivados",
+              "cue": "velocidad"
+            }
+          ],
+          "vo": "¿Qué se hace en Unichain? Sobre todo, cambios de monedas: es una red diseñada alrededor de Uniswap, y casi todo su movimiento pasa por ahí. También fondos con reglas propias, gracias a los hooks: por ejemplo, fondos que cobran menos a ciertos usuarios o que cambian la comisión según el momento. Y otras aplicaciones que necesitan velocidad, como el comercio de derivados. Para usarla, alcanza con una billetera de Ethereum y elegir Unichain en la lista de redes."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Cambios baratos y rápidos",
+                  "cue": "baratos y rápidos"
+                },
+                {
+                  "text": "Un intento de orden justo",
+                  "cue": "orden justo"
+                },
+                {
+                  "text": "Etapa uno",
+                  "cue": "etapa uno"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Un solo secuenciador",
+                  "cue": "un solo secuenciador"
+                },
+                {
+                  "text": "Confianza en hardware",
+                  "cue": "confianza en hardware"
+                },
+                {
+                  "text": "Liquidez repartida",
+                  "cue": "liquidez repartida"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: cambios baratos y rápidos, un intento serio de orden justo y la etapa uno, con pruebas de fallas abiertas. En contra: un solo secuenciador, confianza en hardware especial y liquidez repartida, porque los mismos fondos de Uniswap existen en muchas redes, y a veces el mejor precio está en otra. Es una red muy enfocada: ideal para lo que hace, menos para el resto."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Cambios chicos y frecuentes",
+                  "cue": "chicos y frecuentes"
+                },
+                {
+                  "text": "Probar los fondos nuevos",
+                  "cue": "fondos nuevos"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Cambios muy grandes",
+                  "cue": "muy grandes"
+                },
+                {
+                  "text": "Tokens desconocidos",
+                  "cue": "desconocidos"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para cambios chicos y frecuentes, donde las comisiones bajas y los bloques rápidos se notan, y para probar los fondos nuevos con hooks. Pensalo dos veces para cambios muy grandes, donde conviene comparar precios entre redes, y con tokens desconocidos: en un intercambio abierto abundan las copias y las trampas."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Uniswap cambia monedas con pozos",
+              "cue": "con pozos"
+            },
+            {
+              "text": "El orden de las operaciones vale plata",
+              "cue": "vale plata"
+            },
+            {
+              "text": "Unichain arma los bloques a ciegas",
+              "cue": "a ciegas"
+            },
+            {
+              "text": "Sus ingresos queman UNI",
+              "cue": "queman UNI"
+            },
+            {
+              "text": "Sigue en la Superchain",
+              "cue": "Superchain"
+            }
+          ],
+          "proximoCue": "MegaETH",
+          "vo": "Recapitulando: Uniswap cambia monedas con pozos, sin nadie del otro lado. El orden de las operaciones vale plata, y casi siempre sale de usuarios comunes. Unichain arma los bloques a ciegas, en hardware seguro, para que sea más difícil colarse. Sus ingresos queman UNI desde que la comunidad activó el cobro en 2025. Y sigue en la Superchain, aunque Base se haya ido. En el próximo video vamos a ver MegaETH, una capa 2 que apuesta todo a la velocidad: bloques cada pocos milisegundos. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

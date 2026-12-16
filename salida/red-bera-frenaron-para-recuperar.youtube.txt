@@ -1,0 +1,36 @@
+TÍTULO
+Berachain frenó su red para recuperar fondos | Cripto desde cero
+
+DESCRIPCIÓN
+FRENAR PARA RECUPERAR
+
+Un robo en otro lado expuso fondos en Berachain. Los validadores frenaron la red.
+
+EN ESTE VIDEO
+1. Qué pasó
+2. Qué hicieron
+3. Qué pregunta deja
+
+LA IDEA CLAVE
+Si pueden frenar para recuperar, pueden frenar por otros motivos.
+
+GLOSARIO
+- Bifurcación de emergencia: cambio de reglas urgente.
+- Validadores: quienes confirman los bloques.
+
+OJO CON
+En redes jóvenes, un grupo chico puede tomar decisiones grandes rápido.
+
+SERIE LAS GRANDES REDES · Video completo: Berachain: liquidez como garantía (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Berachain #Seguridad #Hackeo #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+berachain, hard fork, hackeo, balancer, red frenada, bera, criptomonedas en español, cripto desde cero, las grandes redes

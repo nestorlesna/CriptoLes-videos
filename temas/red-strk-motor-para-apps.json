@@ -1,0 +1,175 @@
+{
+  "slug": "red-strk-motor-para-apps",
+  "titulo": "Antes de la red, un motor para aplicaciones",
+  "nivel": "Redes",
+  "descripcion": "Antes de Starknet, StarkWare vendió StarkEx: un motor que usaron intercambios y juegos para procesar afuera y probar en Ethereum.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Starknet.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "StarkEx: el motor antes de Starknet | Cripto desde cero",
+    "descripcion": "PRIMERO EL MOTOR\n\nAntes de su red, StarkWare vendió un motor que usaron aplicaciones grandes para escalar.\n\nEN ESTE VIDEO\n1. Qué es StarkEx\n2. Quiénes lo usaron\n3. Motor contra red\n\nLA IDEA CLAVE\nPrimero vender el motor a otros autos; después armar la ruta.\n\nGLOSARIO\n- Motor de escalado: sistema que procesa operaciones de una aplicación afuera de Ethereum.\n- Red general: donde cualquiera puede programar.\n\nOJO CON\nEn un motor de una sola empresa, esa empresa controla mucho más que en una red abierta.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Starknet #StarkEx #Escalado #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "starkex",
+      "starkware",
+      "starknet historia",
+      "escalado ethereum",
+      "dydx",
+      "pruebas stark",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Primero",
+        "el motor"
+      ],
+      "sub": "La historia de StarkWare",
+      "icono": "cohete",
+      "orbita": [
+        "edificio",
+        "computadora",
+        "red",
+        "libro"
+      ],
+      "vo": "Antes de crear Starknet, la empresa detrás vendió otra cosa: un motor para que otros escalaran."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2020",
+      "head": [
+        "StarkEx"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Un motor para una app",
+          "cue": "motor"
+        },
+        {
+          "text": "Prueba en Ethereum",
+          "cue": "Ethereum"
+        }
+      ],
+      "vo": "Se llamaba StarkEx: un motor que procesaba las operaciones de una aplicación afuera y las probaba en Ethereum."
+    },
+    {
+      "kind": "claves",
+      "badge": "LO USARON",
+      "head": [
+        "Aplicaciones",
+        "grandes"
+      ],
+      "items": [
+        {
+          "text": "Intercambios de derivados",
+          "cue": "derivados"
+        },
+        {
+          "text": "Juegos de cartas digitales",
+          "cue": "juegos"
+        }
+      ],
+      "vo": "Lo usaron aplicaciones grandes, como intercambios de derivados y juegos de cartas digitales coleccionables."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Motor y",
+        "red"
+      ],
+      "a": {
+        "titulo": "Motor",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Una sola app",
+            "cue": "sola"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Red",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Muchas apps juntas",
+            "cue": "muchas"
+          }
+        ]
+      },
+      "vo": "El motor sirve a una sola aplicación, que lo opera. La red junta muchas aplicaciones y cualquiera programa."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Motores",
+        "y rutas"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "cohete",
+        "label": "Vender motores",
+        "cue": "motores"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "mundo",
+        "label": "Construir la ruta",
+        "cue": "ruta"
+      },
+      "vo": "Es como vender motores a otras marcas para probarlos, y recién después construir una ruta propia."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que",
+        "ganaron"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Años de práctica",
+          "cue": "práctica"
+        },
+        {
+          "text": "Ingresos",
+          "cue": "ingresos"
+        }
+      ],
+      "vo": "Así ganaron años de práctica con dinero real y además ingresos, antes de abrir la red a todos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Primero el motor",
+          "cue": "motor"
+        },
+        {
+          "text": "Para apps grandes",
+          "cue": "grandes"
+        },
+        {
+          "text": "Después la red",
+          "cue": "red"
+        }
+      ],
+      "vo": "Primero el motor, para aplicaciones grandes, y después la red. El video completo de Starknet está en el canal.",
+      "proximo": "Starknet: la red de las pruebas STARK (video completo)"
+    }
+  ]
+}

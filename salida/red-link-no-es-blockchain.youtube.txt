@@ -1,0 +1,36 @@
+TÍTULO
+Chainlink no es una blockchain: qué es y para qué sirve LINK | Cripto desde cero
+
+DESCRIPCIÓN
+CHAINLINK NO ES UNA BLOCKCHAIN
+
+Chainlink no tiene una blockchain propia: es una red de nodos que trabaja para muchas redes. LINK es una moneda dentro de Ethereum.
+
+EN ESTE VIDEO
+1. Qué es Chainlink
+2. Dónde vive LINK
+3. Para qué sirve
+
+LA IDEA CLAVE
+Una red de servicios, no una cadena de bloques.
+
+GLOSARIO
+- LINK: la moneda de Chainlink, emitida en Ethereum.
+- Reserva: contrato que acumula LINK comprado con ingresos.
+
+OJO CON
+LINK vive en varias redes: si lo mandás, fijate en cuál está.
+
+SERIE LAS GRANDES REDES · Video completo: Chainlink: el puente entre las blockchains y el mundo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Chainlink #LINK #Ethereum #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+chainlink, link, para qué sirve link, oráculos, ethereum, criptomonedas en español, cripto desde cero, las grandes redes

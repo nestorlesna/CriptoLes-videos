@@ -1,0 +1,36 @@
+TÍTULO
+Litecoin, el campo de pruebas de Bitcoin | Cripto desde cero
+
+DESCRIPCIÓN
+LA RED QUE PROBÓ PRIMERO
+
+Litecoin activó SegWit en mayo de 2017, meses antes que Bitcoin, y sirvió para probar pagos con Lightning.
+
+EN ESTE VIDEO
+1. Qué es SegWit
+2. Por qué primero en Litecoin
+3. Qué se aprendió
+
+LA IDEA CLAVE
+Una red con menos en juego puede probar lo que otra no se anima.
+
+GLOSARIO
+- SegWit: mejora que separa las firmas de las operaciones.
+- Lightning: red de pagos rápidos por encima de la cadena.
+
+OJO CON
+Que algo funcione en una red chica no garantiza que funcione igual en una grande.
+
+SERIE LAS GRANDES REDES · Video completo: Litecoin: la plata digital (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Litecoin #SegWit #Lightning #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+litecoin, segwit, lightning network, bitcoin, ltc, criptomonedas en español, cripto desde cero, las grandes redes

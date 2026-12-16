@@ -1,0 +1,155 @@
+{
+  "slug": "red-xmr-sin-casas-de-cambio",
+  "titulo": "La moneda que las casas de cambio sacan",
+  "nivel": "Redes",
+  "descripcion": "Binance y muchas otras casas de cambio dejaron de operar Monero. Por qué pasa, qué dicen quienes la critican y quienes la defienden.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Monero.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Por qué las casas de cambio sacan a Monero | Cripto desde cero",
+    "descripcion": "LA MONEDA QUE LAS CASAS DE CAMBIO SACAN\n\nCada vez menos casas de cambio operan Monero. Las reglas que piden rastrear operaciones chocan con una moneda privada.\n\nEN ESTE VIDEO\n1. Quiénes la sacaron\n2. Por qué\n3. Las dos miradas\n\nLA IDEA CLAVE\nLa privacidad choca con las reglas que piden saber de dónde viene cada peso.\n\nGLOSARIO\n- Deslistar: dejar de operar una moneda en una casa de cambio.\n- Reglas de rastreo: normas que piden saber el origen de los fondos.\n\nOJO CON\nDonde no hay casas de cambio, aparecen intermediarios sin control: más riesgo de estafa.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monero #Regulacion #Privacidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "monero deslistado",
+      "binance monero",
+      "monero",
+      "regulación cripto",
+      "privacidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Fuera de",
+        "la lista"
+      ],
+      "sub": "Monero y las reglas",
+      "icono": "banco",
+      "orbita": [
+        "candado",
+        "alerta",
+        "balanza",
+        "mundo"
+      ],
+      "vo": "Cada año, menos casas de cambio operan Monero. ¿Por qué la sacan? Te cuento."
+    },
+    {
+      "kind": "concepto",
+      "badge": "FEB 2024",
+      "head": [
+        "Binance",
+        "la saca"
+      ],
+      "icono": "banco",
+      "etiquetas": [
+        {
+          "text": "La más grande",
+          "cue": "más grande"
+        }
+      ],
+      "vo": "En 2024, Binance, la casa de cambio más grande, dejó de operarla. Antes, otras en Japón y Corea."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por",
+        "qué"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Reglas de rastreo",
+          "cue": "de dónde viene"
+        }
+      ],
+      "vo": "Las reglas piden saber de dónde viene cada operación. Con Monero, eso no se puede ver."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "miradas"
+      ],
+      "a": {
+        "titulo": "Críticos",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "La usan delincuentes",
+            "cue": "delincuentes"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Defensores",
+        "icono": "escudo",
+        "items": [
+          {
+            "text": "Privacidad es un derecho",
+            "cue": "derecho"
+          }
+        ]
+      },
+      "vo": "Unos dicen que la usan delincuentes. Otros, que la privacidad es un derecho, como el efectivo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cada",
+        "país"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Reglas distintas",
+          "cue": "distintas"
+        }
+      ],
+      "vo": "Cada país tiene reglas distintas. Algunas plataformas te pueden pedir explicaciones."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Intermediarios",
+      "items": [
+        {
+          "text": "Sin control",
+          "cue": "sin control"
+        }
+      ],
+      "consejo": "Más riesgo de estafa.",
+      "vo": "Y donde no hay casas de cambio, aparecen intermediarios sin control, con más riesgo de estafa."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Menos casas de cambio",
+          "cue": "casas de cambio"
+        },
+        {
+          "text": "Reglas de rastreo",
+          "cue": "rastreo"
+        },
+        {
+          "text": "Cuidado con intermediarios",
+          "cue": "intermediarios"
+        }
+      ],
+      "vo": "Menos casas de cambio, reglas de rastreo y cuidado con intermediarios. El video completo de Monero está en el canal.",
+      "proximo": "Monero: la moneda que esconde todo (video completo)"
+    }
+  ]
+}

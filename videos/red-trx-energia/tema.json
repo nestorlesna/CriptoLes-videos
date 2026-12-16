@@ -1,0 +1,187 @@
+{
+  "slug": "red-trx-energia",
+  "titulo": "Energía en lugar de gas",
+  "nivel": "Redes",
+  "descripcion": "Congelás monedas y a cambio podés usar la red: otra forma de cobrar comisiones.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Tron.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Energía en lugar de gas: cómo cobra Tron | Cripto desde cero",
+    "descripcion": "ENERGÍA EN LUGAR DE GAS\n\nEn Tron no pagás una tarifa por cada operación como en Ethereum. Congelás TRX, recibís energía y usás la red. Si se acaba, pagás de nuevo.\n\nEN ESTE VIDEO\n1. Los dos recursos de Tron\n2. Cómo se obtiene energía\n3. Qué costo tiene inmovilizar monedas\n\nLA IDEA CLAVE\nTron cobra con tiempo inmovilizado, no con una tarifa directa.\n\nGLOSARIO\n- Energía: recurso para ejecutar contratos inteligentes.\n- Ancho de banda: recurso para transferencias simples.\n\nOJO CON\nBarato no es lo mismo que gratis: si congelás TRX, tardás catorce días en recuperarlo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tron #TRX #Energía #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "energía tron",
+      "tron gas",
+      "cómo funciona tron",
+      "trx congelado",
+      "ancho de banda tron",
+      "comisiones tron",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin gas:",
+        "energía"
+      ],
+      "sub": "Congelás TRX y usás la red",
+      "icono": "moneda",
+      "orbita": [
+        "moneda",
+        "reloj",
+        "red",
+        "candado"
+      ],
+      "vo": "En Tron no pagás gas como en Ethereum. Congelás TRX y recibís energía para usar la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Dos",
+        "recursos"
+      ],
+      "sub": "Energía y ancho de banda",
+      "icono": "red",
+      "orbita": [
+        "red",
+        "reloj",
+        "billetera",
+        "computadora"
+      ],
+      "vo": "Tron te da dos recursos: energía para contratos y ancho de banda para transferencias."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "abono"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "moneda",
+        "label": "Un abono",
+        "cue": "un abono"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "reloj",
+        "label": "Se recarga cada día",
+        "cue": "cada día"
+      },
+      "nota": {
+        "text": "Si usás más, **pagás** aparte.",
+        "cue": "pagás aparte"
+      },
+      "vo": "Es como un abono que se recarga: cada día volvés a tener energía. Si usás más de la que tenés, pagás aparte."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "Se congela TRX",
+          "cue": "congela TRX"
+        },
+        {
+          "icono": "red",
+          "label": "Se recibe energía",
+          "cue": "recibe energía"
+        },
+        {
+          "icono": "check",
+          "label": "Usar la red",
+          "cue": "usar la red"
+        },
+        {
+          "icono": "alerta",
+          "label": "Si falta, se quema",
+          "cue": "Si falta"
+        }
+      ],
+      "vo": "Se congela TRX y se recibe energía para usar la red. Si falta, se quema TRX de tu saldo."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Gas",
+        "o energía"
+      ],
+      "a": {
+        "titulo": "Ethereum",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Pagás por operación",
+            "cue": "pagás por operación"
+          },
+          {
+            "text": "Precio variable",
+            "cue": "precio variable"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Tron",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Congelás y usás",
+            "cue": "congelás y usás"
+          },
+          {
+            "text": "Cuota gratis diaria",
+            "cue": "cuota gratis"
+          }
+        ]
+      },
+      "vo": "En Ethereum pagás por operación, con precio variable. En Tron congelás y usás, con una cuota gratis diaria."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "No es gratis",
+      "items": [
+        {
+          "text": "Inmovilizás monedas",
+          "cue": "inmovilizás monedas"
+        },
+        {
+          "text": "Tardás 14 días en recuperarlas",
+          "cue": "catorce días"
+        }
+      ],
+      "consejo": "Barato no es lo mismo que gratis.",
+      "vo": "No es gratis: inmovilizás monedas y tardás catorce días en recuperarlas. Barato no es lo mismo que gratis."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Energía en vez de gas",
+        "Congelás TRX",
+        "14 días para recuperar"
+      ],
+      "proximo": "Tron: la ruta del dólar digital (video completo)",
+      "vo": "Tron cobra con energía, no con gas. Mirá el video completo en el canal."
+    }
+  ]
+}

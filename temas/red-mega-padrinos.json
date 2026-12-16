@@ -1,0 +1,164 @@
+{
+  "slug": "red-mega-padrinos",
+  "titulo": "Padrinos famosos no son garantía",
+  "nivel": "Redes",
+  "descripcion": "MegaETH tuvo inversores conocidos y una venta con mucha más demanda que oferta. Por qué eso no dice nada de su seguridad.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · MegaETH.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Inversores famosos no son garantía | Cripto desde cero",
+    "descripcion": "PADRINOS FAMOSOS\n\nUna red con inversores conocidos y una venta agotada. ¿Eso la hace segura?\n\nEN ESTE VIDEO\n1. Quién invirtió\n2. Qué no significa\n3. Cómo juzgar una red\n\nLA IDEA CLAVE\nInvertir no es avalar.\n\nGLOSARIO\n- Venta pública: venta de un token a cualquier interesado antes de que cotice.\n- Inversor: quien pone dinero a cambio de una parte.\n\nOJO CON\nLa demanda en una venta mide el entusiasmo, no la seguridad.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#MegaETH #Inversion #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "megaeth",
+      "venta pública",
+      "inversores",
+      "hype cripto",
+      "seguridad",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Padrinos",
+        "famosos"
+      ],
+      "sub": "La historia de MegaETH",
+      "icono": "persona",
+      "orbita": [
+        "grupo",
+        "moneda",
+        "pregunta",
+        "alerta"
+      ],
+      "vo": "Una red nueva con inversores famosos y una venta con muchísima demanda. ¿Eso la hace segura?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "2024",
+      "head": [
+        "Inversores",
+        "conocidos"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Figuras de Ethereum",
+          "cue": "Ethereum"
+        }
+      ],
+      "vo": "En 2024, MegaETH sumó inversores conocidos, entre ellos figuras de Ethereum a título personal."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2025",
+      "head": [
+        "Venta",
+        "agotada"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Más demanda que oferta",
+          "cue": "demanda"
+        }
+      ],
+      "vo": "En 2025 hizo una venta pública del token, con mucha más demanda que monedas disponibles."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Lo que",
+        "significa"
+      ],
+      "a": {
+        "titulo": "Sí dice",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Hay entusiasmo",
+            "cue": "entusiasmo"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "No dice",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Que sea segura",
+            "cue": "segura"
+          }
+        ]
+      },
+      "vo": "Eso dice que hay entusiasmo. No dice que la red sea segura, ni que vaya a funcionar bien."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Invertir no es",
+        "avalar"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Apuestas, no garantías",
+          "cue": "apuestas"
+        }
+      ],
+      "vo": "Invertir no es avalar: los inversores hacen muchas apuestas, sabiendo que varias van a salir mal."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Cómo",
+        "juzgar"
+      ],
+      "items": [
+        {
+          "text": "Cómo funciona",
+          "cue": "funciona"
+        },
+        {
+          "text": "Quién la controla",
+          "cue": "controla"
+        }
+      ],
+      "vo": "Para vos: juzgá una red por cómo funciona y quién la controla, no por quién puso dinero."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Inversores famosos",
+          "cue": "famosos"
+        },
+        {
+          "text": "Mucha demanda",
+          "cue": "demanda"
+        },
+        {
+          "text": "Nada garantizado",
+          "cue": "garantizado"
+        }
+      ],
+      "vo": "Inversores famosos, mucha demanda y nada garantizado. El video completo de MegaETH está en el canal.",
+      "proximo": "MegaETH: la apuesta por el tiempo real (video completo)"
+    }
+  ]
+}

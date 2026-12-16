@@ -1,0 +1,170 @@
+{
+  "slug": "red-atom-terra",
+  "titulo": "La red que cayó por su dólar",
+  "nivel": "Redes",
+  "descripcion": "Terra estaba hecha con la tecnología de Cosmos y se derrumbó en 2022. La red funcionaba: lo que falló fue su dólar digital.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cosmos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Terra: la red que funcionaba bien y cayó por su dólar digital | Cripto desde cero",
+    "descripcion": "LA RED QUE CAYÓ POR SU DÓLAR\n\nTerra, una red hecha con Cosmos, se derrumbó en mayo de 2022. La tecnología funcionaba: falló el diseño de su dólar digital.\n\nEN ESTE VIDEO\n1. Qué era Terra\n2. Un dólar sin respaldo real\n3. La lección\n\nLA IDEA CLAVE\nUna red puede funcionar perfecto y su moneda, igual, desplomarse.\n\nGLOSARIO\n- Paridad: que un dólar digital valga un dólar.\n- Estable algorítmica: dólar digital sostenido por un mecanismo, no por reservas.\n\nOJO CON\nUn rendimiento alto y fijo en dólares digitales es una señal de alerta, no de seguridad.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Terra #Cosmos #Stablecoin #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "terra",
+      "luna",
+      "ust",
+      "cosmos",
+      "stablecoin algorítmica",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La red",
+        "que cayó"
+      ],
+      "sub": "El caso Terra",
+      "icono": "alerta",
+      "orbita": [
+        "billete",
+        "grafico",
+        "red",
+        "cruz"
+      ],
+      "vo": "En mayo de 2022, una red hecha con Cosmos se derrumbó en días. Y la tecnología no tuvo la culpa."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué era",
+        "Terra"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Hecha con Cosmos",
+          "cue": "hecha con Cosmos"
+        },
+        {
+          "text": "Con un dólar digital",
+          "cue": "dólar digital"
+        }
+      ],
+      "vo": "Terra era una red hecha con Cosmos, famosa por su dólar digital, que prometía valer siempre un dólar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin",
+        "reservas"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "No guardaba dólares",
+          "cue": "no guardaba"
+        },
+        {
+          "text": "Dependía de otra moneda",
+          "cue": "otra moneda"
+        }
+      ],
+      "vo": "Pero no guardaba dólares de respaldo: dependía de otra moneda de la misma red para sostener el precio."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "caída"
+      ],
+      "nodos": [
+        {
+          "icono": "grafico",
+          "label": "Pierde el dólar",
+          "cue": "perdió"
+        },
+        {
+          "icono": "moneda",
+          "label": "Se emite más",
+          "cue": "emitió"
+        },
+        {
+          "icono": "cruz",
+          "label": "Todo se desploma",
+          "cue": "desplomó"
+        }
+      ],
+      "vo": "Cuando perdió el dólar, el sistema emitió más de la otra moneda para sostenerlo, y todo se desplomó."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "La",
+        "lección"
+      ],
+      "items": [
+        {
+          "text": "La red funcionó",
+          "cue": "funcionó"
+        },
+        {
+          "text": "Falló el diseño económico",
+          "cue": "diseño"
+        },
+        {
+          "text": "Pasó a ser un caso de estudio",
+          "cue": "caso"
+        }
+      ],
+      "vo": "La red funcionó hasta el final. Falló el diseño económico, y hoy es el caso de estudio más citado."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Señales que había",
+      "items": [
+        {
+          "text": "Rendimiento alto y fijo",
+          "cue": "alto y fijo"
+        },
+        {
+          "text": "Sin reservas verificables",
+          "cue": "reservas"
+        }
+      ],
+      "consejo": "Si no ves de dónde sale, desconfiá.",
+      "vo": "Había señales: un rendimiento alto y fijo, sin reservas verificables. Si no ves de dónde sale la ganancia, desconfiá."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Hecha con Cosmos",
+          "cue": "Cosmos"
+        },
+        {
+          "text": "Un dólar sin respaldo",
+          "cue": "sin respaldo"
+        },
+        {
+          "text": "La tecnología no salva",
+          "cue": "no salva"
+        }
+      ],
+      "vo": "Hecha con Cosmos, sin respaldo real: la tecnología no salva un mal diseño. El video completo de Cosmos está en el canal.",
+      "proximo": "Cosmos: el internet de las blockchains (video completo)"
+    }
+  ]
+}

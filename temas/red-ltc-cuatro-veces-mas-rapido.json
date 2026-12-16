@@ -1,0 +1,169 @@
+{
+  "slug": "red-ltc-cuatro-veces-mas-rapido",
+  "titulo": "Bloques cuatro veces más seguidos",
+  "nivel": "Redes",
+  "descripcion": "Litecoin hace un bloque cada dos minutos y medio, cuatro veces más seguido que Bitcoin. Qué gana y qué pierde con eso.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Litecoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Bloques más rápidos: qué gana y qué pierde Litecoin | Cripto desde cero",
+    "descripcion": "BLOQUES CUATRO VECES MÁS SEGUIDOS\n\nLitecoin hace un bloque cada 2,5 minutos. La primera confirmación llega antes, pero no todo es ganancia.\n\nEN ESTE VIDEO\n1. 2,5 contra 10 minutos\n2. Qué se gana\n3. Qué se pierde\n\nLA IDEA CLAVE\nMás rápido no siempre es más seguro: cuentan las confirmaciones.\n\nGLOSARIO\n- Confirmación: cada bloque que se suma encima del tuyo.\n- Bloque descartado: bloque válido que pierde la carrera.\n\nOJO CON\nPara montos grandes, esperá más confirmaciones, en cualquier red.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Litecoin #LTC #Bloques #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "litecoin",
+      "tiempo de bloque",
+      "confirmaciones",
+      "ltc",
+      "bitcoin",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "2,5",
+        "minutos"
+      ],
+      "sub": "Bloques de Litecoin",
+      "icono": "reloj",
+      "orbita": [
+        "bloques",
+        "bitcoin",
+        "check",
+        "alerta"
+      ],
+      "vo": "Bitcoin hace un bloque cada 10 minutos. Litecoin, cada 2,5. ¿Eso la hace mejor? Depende."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Cada",
+        "cuánto"
+      ],
+      "a": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "10 minutos",
+            "cue": "10 minutos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Litecoin",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "2,5 minutos",
+            "cue": "2,5 minutos"
+          }
+        ]
+      },
+      "vo": "Bitcoin: un bloque cada 10 minutos. Litecoin: cada 2,5 minutos, cuatro veces más seguido."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que",
+        "se gana"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Primera confirmación antes",
+          "cue": "primera confirmación"
+        },
+        {
+          "text": "Pagos chicos",
+          "cue": "pagos chicos"
+        }
+      ],
+      "vo": "Lo que se gana: la primera confirmación llega antes, y eso sirve para pagos chicos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que",
+        "se pierde"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Más bloques descartados",
+          "cue": "descartados"
+        },
+        {
+          "text": "Menos trabajo por bloque",
+          "cue": "menos trabajo"
+        }
+      ],
+      "vo": "Lo que se pierde: hay más bloques descartados, y cada bloque tiene menos trabajo encima."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Qué",
+        "cuenta"
+      ],
+      "items": [
+        {
+          "text": "Las confirmaciones",
+          "cue": "confirmaciones"
+        },
+        {
+          "text": "El trabajo acumulado",
+          "cue": "acumulado"
+        },
+        {
+          "text": "El monto en juego",
+          "cue": "monto"
+        }
+      ],
+      "vo": "Lo que cuenta son las confirmaciones, el trabajo acumulado encima y el monto que está en juego."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Montos grandes",
+      "items": [
+        {
+          "text": "Esperá más bloques",
+          "cue": "más bloques"
+        }
+      ],
+      "consejo": "En cualquier red.",
+      "vo": "Para montos grandes, esperá más bloques antes de darlo por hecho. Vale en Litecoin y en cualquier red."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Cuatro veces más seguido",
+          "cue": "seguido"
+        },
+        {
+          "text": "Confirma antes",
+          "cue": "antes"
+        },
+        {
+          "text": "Esperá más para montos grandes",
+          "cue": "montos grandes"
+        }
+      ],
+      "vo": "Cuatro veces más seguido, confirma antes: esperá más para montos grandes. El video completo de Litecoin está en el canal.",
+      "proximo": "Litecoin: la plata digital (video completo)"
+    }
+  ]
+}

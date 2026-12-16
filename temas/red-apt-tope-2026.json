@@ -1,0 +1,157 @@
+{
+  "slug": "red-apt-tope-2026",
+  "titulo": "Una red que cambió las reglas de su moneda",
+  "nivel": "Redes",
+  "descripcion": "En 2026, Aptos anunció un tope para APT y comisiones más altas para quemar monedas. Qué cambia y qué no garantiza.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Aptos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Aptos 2026: tope de suministro y comisiones más altas | Cripto desde cero",
+    "descripcion": "NUEVAS REGLAS\n\nEn 2026, Aptos anunció un tope a su moneda y comisiones más altas.\n\nEN ESTE VIDEO\n1. Cómo era antes\n2. Qué cambió\n3. Qué no garantiza\n\nLA IDEA CLAVE\nQuemar más de lo que se crea, si hay uso.\n\nGLOSARIO\n- Tope de suministro: cantidad máxima que puede existir.\n- Quema: destruir monedas para siempre.\n\nOJO CON\nLas reglas de un token pueden volver a cambiar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Aptos #APT #Tokenomics #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "apt",
+      "aptos tokenomics",
+      "tope suministro",
+      "quema",
+      "aptos 2026",
+      "deflación",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Nuevas",
+        "reglas"
+      ],
+      "sub": "APT en 2026",
+      "icono": "moneda",
+      "orbita": [
+        "candado",
+        "grafico",
+        "balanza",
+        "reloj"
+      ],
+      "vo": "En 2026, una red decidió cambiar las reglas de su propia moneda. ¿Qué cambió y para qué?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cómo era",
+        "antes"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Monedas nuevas",
+          "cue": "nuevas"
+        },
+        {
+          "text": "Comisiones bajísimas",
+          "cue": "bajísimas"
+        }
+      ],
+      "vo": "Antes, se creaban monedas nuevas para pagar a los validadores, y las comisiones eran bajísimas."
+    },
+    {
+      "kind": "claves",
+      "badge": "FEBRERO 2026",
+      "head": [
+        "Qué",
+        "cambió"
+      ],
+      "items": [
+        {
+          "text": "Tope máximo",
+          "cue": "Tope"
+        },
+        {
+          "text": "Comisiones más altas",
+          "cue": "altas"
+        }
+      ],
+      "vo": "En febrero de 2026, la fundación anunció un tope máximo de monedas y comisiones más altas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "objetivo"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Quemar más de lo que se crea",
+          "cue": "crea"
+        }
+      ],
+      "vo": "El objetivo: que una parte de las comisiones se queme, y que se quemen más monedas de las que se crean."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que no garantiza",
+      "items": [
+        {
+          "text": "Depende del uso",
+          "cue": "uso"
+        },
+        {
+          "text": "Siguen liberaciones",
+          "cue": "liberaciones"
+        }
+      ],
+      "consejo": {
+        "text": "No es motivo para comprar.",
+        "cue": "motivo"
+      },
+      "vo": "No garantiza nada: depende del uso, y siguen las liberaciones de monedas bloqueadas. No es motivo para comprar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Pueden",
+        "volver a cambiar"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Decisiones, no leyes",
+          "cue": "Decisiones"
+        }
+      ],
+      "vo": "Además, las reglas de un token son decisiones, no leyes: pueden volver a cambiar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Tope nuevo",
+          "cue": "Tope"
+        },
+        {
+          "text": "Más comisiones",
+          "cue": "comisiones"
+        },
+        {
+          "text": "Nada garantizado",
+          "cue": "garantizado"
+        }
+      ],
+      "vo": "Un tope nuevo, comisiones más altas y nada garantizado. El video completo de Aptos está en el canal.",
+      "proximo": "Aptos: la otra hija de Diem (video completo)"
+    }
+  ]
+}

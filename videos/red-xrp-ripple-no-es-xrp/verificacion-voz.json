@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "a8391516efc83c3a6d19214e9a3aa4b6e8f258e4",
+  "esperado": "La empresa Ripple, la moneda XRP y la red se confunden. Son tres cosas distintas.",
+  "score": 0.903,
+  "faltan": [],
+  "oido": "La empresa Ripple, la moneda X, RP y la red se confunden. Son tres cosas distintas."
+ },
+ "02": {
+  "sha": "30886d128a89a14a19ef02bf4fd48094be8b3263",
+  "esperado": "La empresa es Ripple. La moneda es XRP. La red es XRP Ledger. Tres nombres, tres funciones.",
+  "score": 0.71,
+  "faltan": [],
+  "oido": "La empresa Ripple, la moneda SXRP, la red SXRP Leisure, tres nombres, tres funciones."
+ },
+ "03": {
+  "sha": "8fe0c8ed329e95086168da58173572bf7444af96",
+  "esperado": "Ripple vende software y recibió ochenta mil millones de XRP, pero no controla la red. XRP es la moneda, no una acción.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ripple vende software y recibió 80.000 millones de XRP, pero no controla la red, XRP es la moneda, no una acción."
+ },
+ "04": {
+  "sha": "1d3149450d344d3ba38081ee1205b829c87cc418",
+  "esperado": "Es como un banco y el dinero que guarda: el banco no es el billete. La empresa Ripple no es la moneda XRP.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un banco, y el dinero que guarda. El banco no es el billete. La empresa Ripple no es la moneda XRP."
+ },
+ "05": {
+  "sha": "b73ad9b9873c777ddbb41049a6a5e4c50b16681b",
+  "esperado": "Ripple es una empresa, XRP es una moneda y la red no pertenece a Ripple. Si mezclás los tres, te vas a confundir.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ripple es una empresa, XRP es una moneda y la red no pertenece a Ripple. Si mezclas los tres te vas a confundir."
+ },
+ "06": {
+  "sha": "83518ec184c955b336adad7be08b0b2b7ccb331e",
+  "esperado": "XRP no da derechos societarios ni la red paga dividendos. No confundas empresa con moneda: son cosas distintas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "XRP no da derechos societarios, ni la red paga dividendos. No confundas empresa con moneda, son cosas distintas."
+ },
+ "07": {
+  "sha": "06609557eb5a32e39edd1af3f632979af5a05728",
+  "esperado": "La empresa es Ripple, la moneda es XRP y la red no es de la empresa. Mirá el video de XRP Ledger en el canal.",
+  "score": 0.917,
+  "faltan": [],
+  "oido": "La empresa Ripple. La moneda es XRP y la red no es la empresa. Mira el video de XRP LeShare en el canal."
+ }
+}

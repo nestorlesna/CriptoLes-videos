@@ -1,0 +1,158 @@
+{
+  "slug": "red-xmr-firma-en-grupo",
+  "titulo": "Una firma que no dice quién firmó",
+  "nivel": "Redes",
+  "descripcion": "En Monero, tu firma se mezcla con otras 15. Se prueba que fue alguien del grupo, pero no quién. Cómo funciona la firma en anillo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Monero.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Firmas en anillo: cómo Monero esconde quién manda | Cripto desde cero",
+    "descripcion": "UNA FIRMA QUE NO DICE QUIÉN FIRMÓ\n\nLa firma en anillo prueba que una operación la firmó alguien de un grupo de 16, sin decir quién.\n\nEN ESTE VIDEO\n1. El grupo de 16\n2. Los señuelos\n3. Qué no oculta\n\nLA IDEA CLAVE\nSe prueba que fue alguien del grupo, nada más.\n\nGLOSARIO\n- Firma en anillo: firma que prueba que fue alguien de un grupo.\n- Señuelo: salida de otra persona usada para mezclar.\n\nOJO CON\nNinguna técnica es perfecta: los investigadores siguen buscando formas de descartar señuelos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monero #RingSignatures #Privacidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "ring signatures",
+      "firma en anillo",
+      "monero",
+      "privacidad",
+      "xmr",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Quién",
+        "firmó?"
+      ],
+      "sub": "Firmas en anillo",
+      "icono": "grupo",
+      "orbita": [
+        "candado",
+        "persona",
+        "pregunta",
+        "llave"
+      ],
+      "vo": "¿Se puede probar que alguien firmó, sin decir quién? En Monero, sí. Así funciona."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Un grupo",
+        "de 16"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Tu firma",
+          "cue": "tu firma"
+        },
+        {
+          "text": "Y otras 15",
+          "cue": "otras 15"
+        }
+      ],
+      "vo": "Tu firma se mezcla con otras 15 salidas de la red, elegidas al azar. Un grupo de 16."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Una carta",
+        "grupal"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "mensaje",
+        "label": "Carta firmada por 16",
+        "cue": "16"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "pregunta",
+        "label": "¿Quién la escribió?",
+        "cue": "quién la escribió"
+      },
+      "nota": {
+        "text": "No se puede saber.",
+        "cue": "no se puede saber"
+      },
+      "vo": "Es como una carta firmada por 16: ¿quién la escribió? No se puede saber."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que",
+        "se prueba"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Fue alguien del grupo",
+          "cue": "alguien del grupo"
+        },
+        {
+          "text": "No gastó dos veces",
+          "cue": "dos veces"
+        }
+      ],
+      "vo": "Se prueba que fue alguien del grupo, y que esa moneda no se gastó dos veces. Nada más."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Los",
+        "señuelos"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Salidas de otros",
+          "cue": "salidas de otros"
+        }
+      ],
+      "vo": "Las otras 15 son señuelos: salidas de otros que no gastan nada, solo sirven para confundir."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No es perfecta",
+      "items": [
+        {
+          "text": "Algunos señuelos se descartan",
+          "cue": "se descartan"
+        }
+      ],
+      "consejo": "La privacidad se sigue mejorando.",
+      "vo": "No es perfecta: con análisis, algunos señuelos se descartan. Por eso la privacidad se sigue mejorando."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Grupo de 16",
+          "cue": "16"
+        },
+        {
+          "text": "Fue alguien del grupo",
+          "cue": "grupo"
+        },
+        {
+          "text": "Señuelos",
+          "cue": "señuelos"
+        }
+      ],
+      "vo": "Un grupo de 16, se prueba que fue alguien de ahí, con señuelos. El video completo de Monero está en el canal.",
+      "proximo": "Monero: la moneda que esconde todo (video completo)"
+    }
+  ]
+}

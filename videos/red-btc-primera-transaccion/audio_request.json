@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Alguien tuvo que recibir el primer envío de Bitcoin. Pasó en enero de dos mil nueve, casi sin testigos."
+    },
+    {
+      "id": "02",
+      "text": "El nueve de enero se publicó el programa. Cualquiera podía instalarlo, pero casi nadie le prestó atención."
+    },
+    {
+      "id": "03",
+      "text": "Uno sí: Hal Finney, un criptógrafo con experiencia. Lo instaló, escribió a Satoshi y reportó errores."
+    },
+    {
+      "id": "04",
+      "text": "El doce de enero, Satoshi le mandó diez bitcoins a Finney. Fue la primera transacción de la historia."
+    },
+    {
+      "id": "05",
+      "text": "Durante meses, todo funcionaba con unas pocas computadoras de aficionados que probaban la idea."
+    },
+    {
+      "id": "06",
+      "text": "Cuidado: muchas estafas prometen ser el próximo Bitcoin y te meten apuro para que no pienses."
+    },
+    {
+      "id": "07",
+      "text": "Así empezó, entre muy pocos. La historia completa está en el video largo de Bitcoin, en el canal."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "slug": "red-strk-paga-con-strk",
+  "titulo": "Una capa 2 que cobra con su propia moneda",
+  "nivel": "Redes",
+  "descripcion": "En Arbitrum, Optimism y zkSync las comisiones se pagan en ether. En Starknet se puede pagar con STRK. Qué cambia.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Starknet.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Starknet: comisiones con su propia moneda | Cripto desde cero",
+    "descripcion": "PAGAR CON STRK\n\nCasi todas las capas 2 de Ethereum cobran en ether. Starknet también acepta su propia moneda.\n\nEN ESTE VIDEO\n1. Quién cobra en ether\n2. Qué hace STRK\n3. La participación\n\nLA IDEA CLAVE\nUna moneda que se usa para pagar tiene una función más que una que solo vota.\n\nGLOSARIO\n- Comisión: lo que pagás para operar.\n- Participación: bloquear monedas para apoyar a la red a cambio de recompensas.\n\nOJO CON\nLas recompensas se pagan en STRK y su valor cambia: no es un plazo fijo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Starknet #STRK #Comisiones #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "strk",
+      "starknet comisiones",
+      "staking strk",
+      "starknet token",
+      "capa 2",
+      "ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Pagar",
+        "con STRK"
+      ],
+      "sub": "La moneda de Starknet",
+      "icono": "moneda",
+      "orbita": [
+        "billetera",
+        "red",
+        "grupo",
+        "escudo"
+      ],
+      "vo": "En casi todas las capas 2 de Ethereum, las comisiones se pagan en ether. Starknet es una excepción."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Ether o",
+        "moneda propia"
+      ],
+      "a": {
+        "titulo": "Otras capas 2",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Comisión en ether",
+            "cue": "ether"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Starknet",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "También en STRK",
+            "cue": "STRK"
+          }
+        ]
+      },
+      "vo": "En Arbitrum, Optimism o zkSync pagás en ether. En Starknet podés pagar también con su moneda, STRK."
+    },
+    {
+      "kind": "claves",
+      "badge": "STRK SIRVE",
+      "head": [
+        "Tres",
+        "usos"
+      ],
+      "items": [
+        {
+          "text": "Pagar comisiones",
+          "cue": "comisiones"
+        },
+        {
+          "text": "Votar",
+          "cue": "votar"
+        },
+        {
+          "text": "Participar",
+          "cue": "participar"
+        }
+      ],
+      "vo": "STRK tiene tres usos: pagar comisiones, votar cambios en la red y participar para apoyarla."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Participación"
+      ],
+      "terminos": [
+        {
+          "termino": "Participación",
+          "definicion": "Bloquear monedas para **apoyar a la red**.",
+          "icono": "escudo"
+        }
+      ],
+      "vo": "Participar es bloquear monedas para apoyar a la red. A cambio, se reciben recompensas en STRK."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El objetivo"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Repartir el orden",
+          "cue": "orden"
+        }
+      ],
+      "vo": "El objetivo: que esos participantes ayuden, con el tiempo, a ordenar las operaciones en vez del equipo."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No es un plazo fijo",
+      "items": [
+        {
+          "text": "Te pagan en STRK",
+          "cue": "pagan"
+        },
+        {
+          "text": "El valor cambia",
+          "cue": "cambia"
+        }
+      ],
+      "consejo": {
+        "text": "Recompensa no es ganancia segura.",
+        "cue": "segura"
+      },
+      "vo": "Ojo: no es un plazo fijo. Te pagan en STRK y su valor cambia. Recompensa no es ganancia segura."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Comisiones en STRK",
+          "cue": "comisiones"
+        },
+        {
+          "text": "También vota y participa",
+          "cue": "participa"
+        },
+        {
+          "text": "No es plazo fijo",
+          "cue": "plazo fijo"
+        }
+      ],
+      "vo": "Comisiones en STRK, votos, participación y nada de plazo fijo. El video completo de Starknet está en el canal.",
+      "proximo": "Starknet: la red de las pruebas STARK (video completo)"
+    }
+  ]
+}

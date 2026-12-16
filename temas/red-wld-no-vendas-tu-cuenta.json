@@ -1,0 +1,141 @@
+{
+  "slug": "red-wld-no-vendas-tu-cuenta",
+  "titulo": "No vendas tu cuenta verificada",
+  "nivel": "Redes",
+  "descripcion": "Hubo reportes de personas que venden su cuenta de World a otros. Por qué es peligroso y cómo te pueden usar.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · World Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "No vendas tu cuenta verificada de World | Cripto desde cero",
+    "descripcion": "NO VENDAS TU CUENTA VERIFICADA\n\nUna cuenta verificada de World vale para quien quiere hacerse pasar por humano. Venderla te expone.\n\nEN ESTE VIDEO\n1. Por qué alguien la compra\n2. Qué te puede pasar\n3. Cómo protegerte\n\nLA IDEA CLAVE\nLa prueba dice que la cuenta la abrió un humano, no quién la usa.\n\nGLOSARIO\n- Cuenta verificada: cuenta que pasó por el orbe.\n- Fraude de identidad: usar tu identidad para engañar a otros.\n\nOJO CON\nTu iris no se cambia: si vendés la cuenta, no podés abrir otra limpia.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#World #Estafas #Identidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "world app",
+      "vender cuenta worldcoin",
+      "estafas",
+      "identidad digital",
+      "world id",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "No la",
+        "vendas"
+      ],
+      "sub": "Cuentas de World",
+      "icono": "alerta",
+      "orbita": [
+        "celular",
+        "persona",
+        "billetes",
+        "candado"
+      ],
+      "vo": "Te ofrecen plata por tu cuenta verificada de World. Parece fácil. No lo es. Te explico por qué."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por qué",
+        "la compran"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Hacerse pasar por humano",
+          "cue": "pasar por humano"
+        }
+      ],
+      "vo": "Una cuenta verificada sirve para hacerse pasar por humano: votar, cobrar repartos o abrir servicios."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "prueba"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Quién la abrió",
+          "cue": "abrió"
+        }
+      ],
+      "vo": "La prueba dice que la cuenta la abrió un humano. No dice quién la usa después."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué te",
+        "puede pasar"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Fraudes en tu nombre",
+          "cue": "en tu nombre"
+        }
+      ],
+      "vo": "Si la vendés, pueden usarla para fraudes en tu nombre."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "No hay",
+        "otra"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Tu iris es uno",
+          "cue": "uno solo"
+        }
+      ],
+      "vo": "Y tu iris es uno solo: no podés abrir otra cuenta limpia después."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Nunca",
+      "items": [
+        {
+          "text": "Vender ni prestar",
+          "cue": "prestes"
+        }
+      ],
+      "consejo": "Ni entregar el acceso.",
+      "vo": "Nunca vendas ni prestes tu cuenta, ni entregues el acceso a tu World App."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Te la quieren comprar",
+          "cue": "comprar"
+        },
+        {
+          "text": "Fraudes en tu nombre",
+          "cue": "fraudes"
+        },
+        {
+          "text": "Un solo iris",
+          "cue": "iris"
+        }
+      ],
+      "vo": "Te la quieren comprar para fraudes en tu nombre, y tenés un solo iris. El video completo de World Chain está en el canal.",
+      "proximo": "World Chain: probar que sos humano (video completo)"
+    }
+  ]
+}

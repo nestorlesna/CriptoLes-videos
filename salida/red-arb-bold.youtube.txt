@@ -1,0 +1,37 @@
+TÍTULO
+BoLD: cualquiera puede defender Arbitrum | Cripto desde cero
+
+DESCRIPCIÓN
+DEFENSA SIN PERMISO
+
+Antes, solo una lista aprobada podía disputar en Arbitrum. Desde 2025, cualquiera.
+
+EN ESTE VIDEO
+1. Cómo era antes
+2. Qué cambió con BoLD
+3. Qué falta
+
+LA IDEA CLAVE
+Es pasar de un guardia contratado a una plaza donde cualquier vecino puede llamar a la policía.
+
+GLOSARIO
+- BoLD: sistema de disputas abierto a cualquiera, con tiempo máximo.
+- Validador: quien revisa resultados y puede impugnar.
+- Etapa: nivel de independencia de una capa 2 frente a su equipo.
+
+OJO CON
+Un consejo de seguridad todavía puede actuar en emergencias: la red no es autónoma del todo.
+
+SERIE LAS GRANDES REDES · Video completo: Arbitrum: el rollup que nació en Princeton (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Arbitrum #BoLD #Seguridad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+arbitrum bold, bold, validación sin permiso, arbitrum seguridad, capa 2, rollup, criptomonedas en español, cripto desde cero, las grandes redes

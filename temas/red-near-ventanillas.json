@@ -1,0 +1,158 @@
+{
+  "slug": "red-near-ventanillas",
+  "titulo": "Una red partida en pedazos",
+  "nivel": "Redes",
+  "descripcion": "Near se divide en fragmentos que trabajan en paralelo, como abrir más ventanillas. Qué es la fragmentación.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Near.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Near: qué es la fragmentación | Cripto desde cero",
+    "descripcion": "MÁS VENTANILLAS\n\nPara atender más gente, Near abre más ventanillas: parte la red en pedazos.\n\nEN ESTE VIDEO\n1. Qué es un fragmento\n2. Cómo viaja un pago\n3. Qué cambia para programar\n\nLA IDEA CLAVE\nCada fragmento atiende a una parte de las cuentas.\n\nGLOSARIO\n- Fragmento: pedazo de la red que procesa parte de las cuentas.\n- Paralelo: al mismo tiempo.\n\nOJO CON\nMás piezas también significa más cosas que coordinar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Near #Sharding #Escalabilidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "near",
+      "sharding",
+      "fragmentación",
+      "nightshade",
+      "escalabilidad",
+      "near protocol",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una red en",
+        "pedazos"
+      ],
+      "sub": "Near por dentro",
+      "icono": "bloques",
+      "orbita": [
+        "edificio",
+        "grupo",
+        "reloj",
+        "red"
+      ],
+      "vo": "¿Cómo atiende una red a millones de personas sin congestionarse? Near la parte en pedazos."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Más",
+        "ventanillas"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "Una ventanilla",
+        "cue": "Una ventanilla"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "grupo",
+        "label": "Muchas ventanillas",
+        "cue": "Muchas"
+      },
+      "vo": "Es como una oficina: con una ventanilla, todos hacen la fila. Con muchas, cada una atiende a algunos."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Fragmento"
+      ],
+      "terminos": [
+        {
+          "termino": "Fragmento",
+          "definicion": "Un pedazo de la red con **parte de las cuentas**.",
+          "icono": "bloques"
+        }
+      ],
+      "vo": "Cada pedazo se llama fragmento: procesa solo una parte de las cuentas, en paralelo con los demás."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Un pago",
+        "entre pedazos"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Se descuenta acá",
+          "cue": "descuenta"
+        },
+        {
+          "icono": "mensaje",
+          "label": "Viaja un aviso",
+          "cue": "aviso"
+        },
+        {
+          "icono": "persona",
+          "label": "Se suma allá",
+          "cue": "suma"
+        }
+      ],
+      "vo": "Si pagás a alguien de otro fragmento, se descuenta acá, viaja un aviso y se suma allá. Uno o dos segundos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2026",
+      "head": [
+        "Fragmentos",
+        "dinámicos"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Según la demanda"
+        }
+      ],
+      "vo": "En 2026, Near avanzó con fragmentos dinámicos: abrir ventanillas cuando se arma fila."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Más piezas",
+      "items": [
+        {
+          "text": "Más cosas que coordinar",
+          "cue": "coordinar"
+        }
+      ],
+      "consejo": {
+        "text": "Escalar tiene costo."
+      },
+      "vo": "Ojo: más piezas también significa más cosas que coordinar, y más difícil para los programadores."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Red en pedazos",
+          "cue": "pedazos"
+        },
+        {
+          "text": "Trabajan en paralelo",
+          "cue": "paralelo"
+        },
+        {
+          "text": "Más ventanillas",
+          "cue": "ventanillas"
+        }
+      ],
+      "vo": "Una red en pedazos, que trabajan en paralelo, como más ventanillas. El video completo de Near está en el canal.",
+      "proximo": "Near: una red pensada para ser fácil (video completo)"
+    }
+  ]
+}

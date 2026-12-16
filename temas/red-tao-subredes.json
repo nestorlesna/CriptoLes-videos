@@ -1,0 +1,161 @@
+{
+  "slug": "red-tao-subredes",
+  "titulo": "Más de cien concursos de inteligencia artificial",
+  "nivel": "Redes",
+  "descripcion": "Bittensor se divide en subredes: cada una es una competencia para una tarea, con sus mineros, su jurado y su premio.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Bittensor.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Las subredes de Bittensor: concursos de inteligencia artificial | Cripto desde cero",
+    "descripcion": "MÁS DE CIEN CONCURSOS DE IA\n\nCada subred de Bittensor es un concurso permanente para una tarea, con mineros que compiten y validadores que califican.\n\nEN ESTE VIDEO\n1. Qué es una subred\n2. Quién la arma\n3. Qué producen\n\nLA IDEA CLAVE\nUn concurso permanente, uno por tarea.\n\nGLOSARIO\n- Subred: competencia para una tarea.\n- Dueño de subred: quien define la tarea y la forma de calificar.\n\nOJO CON\nLas subredes se cierran y se reemplazan: lo que hoy existe puede no estar mañana.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Bittensor #Subredes #TAO #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "bittensor subnets",
+      "subredes",
+      "bittensor",
+      "tao",
+      "ia",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Cien",
+        "concursos"
+      ],
+      "sub": "Subredes de Bittensor",
+      "icono": "red",
+      "orbita": [
+        "grupo",
+        "balanza",
+        "moneda",
+        "foco"
+      ],
+      "vo": "Bittensor no es una sola competencia: son más de cien, a la vez. Se llaman subredes."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una",
+        "subred"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Una tarea",
+          "cue": "una tarea"
+        }
+      ],
+      "vo": "Cada subred es una competencia para una tarea: traducir, generar texto, predecir el clima."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "dueño"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Define la tarea",
+          "cue": "define"
+        },
+        {
+          "text": "Y cómo calificar",
+          "cue": "calificar"
+        }
+      ],
+      "vo": "Su dueño define la tarea y cómo calificar el trabajo."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Un",
+        "concurso"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grupo",
+        "label": "Concursantes",
+        "cue": "concursantes"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "balanza",
+        "label": "Jurado",
+        "cue": "jurado"
+      },
+      "nota": {
+        "text": "Premio todo el tiempo.",
+        "cue": "todo el tiempo"
+      },
+      "vo": "Es como un concurso: los mineros son concursantes, los validadores el jurado, y hay premio todo el tiempo."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Qué",
+        "producen"
+      ],
+      "items": [
+        {
+          "text": "Texto",
+          "cue": "texto"
+        },
+        {
+          "text": "Cálculo",
+          "cue": "cálculo"
+        },
+        {
+          "text": "Predicciones",
+          "cue": "predicciones"
+        }
+      ],
+      "vo": "Producen texto, cálculo para entrenar modelos y predicciones. La calidad varía mucho."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Van y vienen",
+      "items": [
+        {
+          "text": "Subredes que se cierran",
+          "cue": "se cierran"
+        }
+      ],
+      "consejo": "No es para siempre.",
+      "vo": "Y van y vienen: hay subredes que se cierran y son reemplazadas por otras."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Una tarea por subred",
+          "cue": "tarea"
+        },
+        {
+          "text": "Concurso permanente",
+          "cue": "concurso"
+        },
+        {
+          "text": "Van y vienen",
+          "cue": "vienen"
+        }
+      ],
+      "vo": "Una tarea por subred, un concurso permanente, y van y vienen. El video completo de Bittensor está en el canal.",
+      "proximo": "Bittensor: un mercado de inteligencia artificial (video completo)"
+    }
+  ]
+}

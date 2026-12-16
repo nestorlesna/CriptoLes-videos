@@ -1,0 +1,148 @@
+{
+  "slug": "red-apt-billete-o-foto",
+  "titulo": "Una moneda que no se puede copiar",
+  "nivel": "Redes",
+  "descripcion": "En Move, el lenguaje de Aptos, una moneda se comporta como un billete: no se puede copiar ni perder por accidente.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Aptos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Move: monedas que no se pueden copiar | Cripto desde cero",
+    "descripcion": "BILLETE O FOTO\n\nEn muchos lenguajes, un dato se copia como una foto. En Move, una moneda es como un billete.\n\nEN ESTE VIDEO\n1. El problema de copiar\n2. Qué hace Move\n3. Qué no evita\n\nLA IDEA CLAVE\nSi la entregás, ya no la tenés.\n\nGLOSARIO\n- Move: lenguaje de programación de Aptos y Sui.\n- Recurso: valor que no se puede copiar ni perder.\n\nOJO CON\nUn buen lenguaje evita algunos errores, no todos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Aptos #Move #Programacion #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "move",
+      "move lenguaje",
+      "aptos",
+      "sui",
+      "seguridad contratos",
+      "programación blockchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Billete o",
+        "foto"
+      ],
+      "sub": "El lenguaje Move",
+      "icono": "billete",
+      "orbita": [
+        "celular",
+        "candado",
+        "computadora",
+        "moneda"
+      ],
+      "vo": "¿Una moneda digital se parece más a un billete o a una foto? La respuesta cambia todo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Como",
+        "una foto"
+      ],
+      "icono": "celular",
+      "etiquetas": [
+        {
+          "text": "Se copia sin límite",
+          "cue": "copia"
+        }
+      ],
+      "vo": "En muchos lenguajes, un dato es como una foto: se copia sin límite. Un error puede crear monedas de la nada."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Como un",
+        "billete"
+      ],
+      "icono": "billete",
+      "etiquetas": [
+        {
+          "text": "Si lo das, no lo tenés",
+          "cue": "tenés"
+        }
+      ],
+      "vo": "En Move, una moneda se comporta como un billete: si la entregás, ya no la tenés."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Recurso"
+      ],
+      "terminos": [
+        {
+          "termino": "Recurso",
+          "definicion": "Un valor que **no se copia** ni se pierde.",
+          "icono": "candado"
+        }
+      ],
+      "vo": "Move las llama recursos: valores que el propio lenguaje impide copiar o borrar por accidente."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "De",
+        "Facebook"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Pensado para miles de millones",
+          "cue": "millones"
+        }
+      ],
+      "vo": "Lo diseñaron en Facebook, para una moneda que iban a usar miles de millones. Hoy lo usan Aptos y Sui."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No evita todo",
+      "items": [
+        {
+          "text": "Errores de lógica",
+          "cue": "lógica"
+        },
+        {
+          "text": "Estafas",
+          "cue": "Estafas"
+        }
+      ],
+      "consejo": {
+        "text": "Mejor lenguaje, mismos cuidados.",
+        "cue": "cuidados"
+      },
+      "vo": "Ojo: no evita todo. Siguen los errores de lógica y las estafas. Mejor lenguaje, mismos cuidados."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "No es una foto",
+          "cue": "foto"
+        },
+        {
+          "text": "Es un billete",
+          "cue": "billete"
+        },
+        {
+          "text": "Igual cuidate",
+          "cue": "Igual"
+        }
+      ],
+      "vo": "No es una foto, es un billete, y igual hay que cuidarse. El video completo de Aptos está en el canal.",
+      "proximo": "Aptos: la otra hija de Diem (video completo)"
+    }
+  ]
+}

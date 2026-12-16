@@ -1,0 +1,743 @@
+{
+  "slug": "tempo",
+  "titulo": "Tempo: la red de pagos de Stripe",
+  "red": "Tempo",
+  "color": "#7C6BF2",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Arc: la red de los creadores de USDC",
+  "miniatura": {
+    "ticker": "USD",
+    "titulo": [
+      "Tempo",
+      "**la red de pagos**",
+      "**de Stripe**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Tempo explicada: la red de pagos de Stripe | Cripto desde cero",
+    "descripcion": "Tempo — Una de las empresas de cobros online más grandes del mundo armó su propia blockchain. No tiene moneda propia, cobra comisiones en dólares digitales y quiere que hasta los programas se paguen entre sí.\n\nVigésima quinta entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es Stripe y por qué le interesan los dólares digitales, cómo funciona una red sin token, quién valida los bloques, qué son los pagos entre máquinas y qué se gana y se resigna cuando una red nace de una empresa.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Procesador de pagos: empresa que cobra con tarjeta por cuenta de los comercios.\n• Moneda estable: cripto que busca valer un dólar u otra moneda.\n• Red con permiso: red donde solo validan participantes aprobados.\n• Agente de IA: programa que hace tareas por su cuenta, como pagar un servicio.\n\nOJO CON\nUna red de una empresa puede ser muy cómoda, pero las reglas las pone esa empresa y sus socios. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Tempo #Stripe #MonedasEstables #Pagos #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "tempo",
+      "tempo blockchain",
+      "stripe blockchain",
+      "qué es tempo",
+      "paradigm",
+      "stablecoins",
+      "pagos con cripto",
+      "agentes ia pagos",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 25",
+        "titulo": [
+          "Tempo",
+          "**la red de pagos**",
+          "**de Stripe**"
+        ],
+        "sub": "Un procesador de pagos con red propia",
+        "ticker": "USD",
+        "vo": "Cada vez que pagás algo online con tarjeta, hay muchas probabilidades de que por detrás esté Stripe, una empresa que procesa cobros para millones de comercios. En marzo de 2026, Stripe y un fondo de inversión muy conocido en cripto, Paradigm, abrieron Tempo: una blockchain pensada solo para pagos. No tiene una moneda propia para pagar comisiones: se paga en dólares digitales. Sus primeros validadores son empresas con nombre y apellido. Y junto con la red presentó algo nuevo: un sistema para que programas y agentes de inteligencia artificial se paguen entre sí. En este video vamos a ver por qué una empresa de pagos tradicional armó una red, cómo funciona y qué se resigna a cambio. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Por qué Stripe quiere una red?",
+              "cue": "por qué Stripe"
+            },
+            {
+              "text": "¿Cómo es una red sin moneda propia?",
+              "cue": "sin moneda propia"
+            },
+            {
+              "text": "¿Para qué se pagan las máquinas?",
+              "cue": "se pagan las máquinas"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: por qué Stripe quiere una red, si ya mueve dinero con tarjetas y bancos. Segunda: cómo es una red sin moneda propia, cuando casi todas las que vimos tienen una. Tercera: para qué se pagan las máquinas entre sí, y por qué eso podría importarte. Es una red muy distinta a las de la primera parte de la serie, y muestra hacia dónde va una parte del mundo de los pagos."
+        }
+      ]
+    },
+    {
+      "titulo": "Stripe y el camino a Tempo",
+      "sub": "De las tarjetas a los dólares digitales",
+      "icono": "edificio",
+      "vo": "Capítulo dos. Stripe no llegó a Tempo de un día para el otro.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Los pasos de Stripe",
+          "eventos": [
+            {
+              "fecha": "2024",
+              "titulo": "Compra Bridge",
+              "detalle": "Una empresa de monedas estables",
+              "cue": "En 2024"
+            },
+            {
+              "fecha": "2025",
+              "titulo": "Compra Privy",
+              "detalle": "Billeteras para aplicaciones",
+              "cue": "Privy"
+            },
+            {
+              "fecha": "sep 2025",
+              "titulo": "Anuncia Tempo",
+              "detalle": "Con Paradigm",
+              "cue": "En septiembre de 2025"
+            },
+            {
+              "fecha": "dic 2025",
+              "titulo": "Red de prueba",
+              "detalle": "Abierta al público",
+              "cue": "En diciembre de 2025"
+            },
+            {
+              "fecha": "mar 2026",
+              "titulo": "Red principal",
+              "detalle": "En funcionamiento",
+              "cue": "En marzo de 2026"
+            }
+          ],
+          "vo": "En 2024, Stripe anunció la compra de Bridge, una empresa que ayuda a otras a usar monedas estables. En 2025 sumó Privy, que hace billeteras para aplicaciones. Con esas dos piezas tenía el dinero digital y las billeteras; le faltaba la red. En septiembre de 2025 anunció Tempo, junto con Paradigm. En diciembre de 2025 abrió la red de prueba, donde grandes empresas de pagos y bancos hicieron ensayos. Y en marzo de 2026 llegó la red principal."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Tarjeta o dólar digital",
+          "cols": [
+            {
+              "titulo": "Pago con tarjeta",
+              "icono": "billetera",
+              "items": [
+                {
+                  "text": "Varios intermediarios",
+                  "cue": "varios intermediarios"
+                },
+                {
+                  "text": "Se liquida en días",
+                  "cue": "en días"
+                }
+              ]
+            },
+            {
+              "titulo": "Dólar digital",
+              "icono": "moneda",
+              "items": [
+                {
+                  "text": "De billetera a billetera",
+                  "cue": "de billetera a billetera"
+                },
+                {
+                  "text": "Se liquida en segundos",
+                  "cue": "en segundos"
+                }
+              ]
+            }
+          ],
+          "vo": "¿Por qué le interesa? Un pago con tarjeta pasa por varios intermediarios: el banco del comprador, la red de la tarjeta, el banco del comercio. Cada uno cobra, y el comercio recibe la plata en días. Un pago con dólar digital va de billetera a billetera, y se liquida en segundos. Para pagos entre países, la diferencia es enorme. Stripe no quiere reemplazar las tarjetas de un día para el otro, pero sí ofrecer las dos cosas."
+        },
+        {
+          "kind": "ideas",
+          "head": "Quién es Paradigm",
+          "icono": "grupo",
+          "items": [
+            {
+              "text": "Un fondo de inversión cripto",
+              "detalle": "De los más conocidos",
+              "cue": "fondo de inversión"
+            },
+            {
+              "text": "Con equipo técnico propio",
+              "detalle": "Escribe software para Ethereum",
+              "cue": "software"
+            },
+            {
+              "text": "Socio en el diseño",
+              "detalle": "No solo pone dinero",
+              "cue": "socio"
+            }
+          ],
+          "vo": "¿Y quién es Paradigm? Es un fondo de inversión cripto de los más conocidos, que invirtió en muchas de las empresas grandes del sector. Pero tiene algo poco común: un equipo técnico propio, que escribe software para Ethereum muy usado, como uno de los programas que corren los nodos. En Tempo no es solo un inversor: es socio en el diseño de la red. Por eso Tempo usa herramientas que ese equipo ya conocía. Stripe aporta los comercios; Paradigm, la ingeniería."
+        }
+      ]
+    },
+    {
+      "titulo": "Una red sin moneda propia",
+      "sub": "Comisiones en dólares",
+      "icono": "moneda",
+      "vo": "Capítulo tres. La decisión más llamativa de Tempo: no tener un token para pagar comisiones.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Pagar el peaje con la misma plata",
+          "a": {
+            "icono": "moneda",
+            "label": "Otras redes",
+            "detalle": "Necesitás su ficha para el peaje",
+            "cue": "su ficha"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "billete",
+            "label": "Tempo",
+            "detalle": "Pagás el peaje en dólares",
+            "cue": "en dólares"
+          },
+          "nota": {
+            "text": "Para una empresa, tener que comprar una ficha volátil para operar es un problema.",
+            "cue": "ficha volátil"
+          },
+          "vo": "En casi todas las redes que vimos, para usar la red necesitás su ficha: ether en Ethereum, SOL en Solana. Es como una ruta donde el peaje solo se paga con una ficha especial que cambia de precio todos los días. En Tempo, pagás el peaje en dólares, con la misma moneda estable que estás enviando. Para una empresa, tener que comprar una ficha volátil para operar es un problema contable y de riesgo. Tempo lo saca del medio."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Moneda estable",
+              "definicion": "Cripto que busca valer un dólar u otra moneda",
+              "cue": "Moneda estable"
+            },
+            {
+              "termino": "Comisión en monedas estables",
+              "definicion": "El costo de usar la red se paga en dólares digitales",
+              "cue": "Comisión en monedas estables"
+            },
+            {
+              "termino": "Claridad regulatoria",
+              "definicion": "Reglas claras sobre qué se puede hacer",
+              "cue": "Claridad regulatoria"
+            }
+          ],
+          "vo": "Tres palabras. Moneda estable: una cripto que busca valer siempre un dólar, o un euro. Comisión en monedas estables: el costo de usar la red se paga en dólares digitales, de varios emisores. Claridad regulatoria: tener reglas claras sobre qué se puede hacer. El equipo de Tempo dijo que no lanzó un token, en parte, por falta de esa claridad. No descartó tenerlo en el futuro, y conviene no dar por hecho nada."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Con token o sin token",
+          "cols": [
+            {
+              "titulo": "Red con token",
+              "icono": "moneda",
+              "items": [
+                {
+                  "text": "Los validadores cobran en esa ficha",
+                  "cue": "cobran en esa ficha"
+                },
+                {
+                  "text": "El precio de la ficha afecta todo",
+                  "cue": "afecta todo"
+                }
+              ]
+            },
+            {
+              "titulo": "Red sin token",
+              "icono": "billete",
+              "items": [
+                {
+                  "text": "Los validadores cobran en dólares",
+                  "cue": "cobran en dólares"
+                },
+                {
+                  "text": "Menos incentivo para sumarse",
+                  "cue": "menos incentivo"
+                }
+              ]
+            }
+          ],
+          "vo": "Esta decisión tiene dos caras. En una red con token, los validadores cobran en esa ficha, y el precio de la ficha afecta todo: la seguridad, las comisiones, el interés de la gente. En una red sin token, los validadores cobran en dólares, y nada depende de una cotización. Pero hay menos incentivo para sumarse: sin una ficha que pueda subir, validar es un servicio, no una inversión. Por eso las redes sin token suelen tener validadores que son empresas interesadas en usarlas."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona",
+      "sub": "Una capa 1 hecha para pagos",
+      "icono": "rayo",
+      "vo": "Capítulo cuatro. Tempo no es una capa 2 de Ethereum: es una red propia.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "La vida de un pago",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Firmás el pago",
+              "detalle": "En dólares digitales",
+              "cue": "firmás"
+            },
+            {
+              "icono": "servidor",
+              "label": "Carril de pagos",
+              "detalle": "Lugar reservado",
+              "cue": "carril"
+            },
+            {
+              "icono": "check",
+              "label": "Final en menos de un segundo",
+              "cue": "final"
+            }
+          ],
+          "token": {
+            "ticker": "USD",
+            "until": "end"
+          },
+          "vo": "Firmás un pago en dólares digitales, desde una billetera común. El pago entra en un carril reservado para pagos, separado del resto de la actividad, para que no se encarezca cuando hay mucho movimiento en otras aplicaciones. Y queda final en menos de un segundo: no se puede deshacer. Tempo es compatible con las herramientas de Ethereum, así que los programadores usan lo que ya conocen, pero es una red propia, con sus propias reglas."
+        },
+        {
+          "kind": "capas",
+          "head": "Las piezas de Tempo",
+          "capas": [
+            {
+              "titulo": "Validadores aprobados",
+              "detalle": "Empresas que producen bloques",
+              "icono": "edificio",
+              "cue": "validadores aprobados"
+            },
+            {
+              "titulo": "Carriles de pago",
+              "detalle": "Espacio reservado",
+              "icono": "intercambio",
+              "cue": "carriles"
+            },
+            {
+              "titulo": "Comisiones en dólares",
+              "detalle": "Varias monedas estables",
+              "icono": "billete",
+              "cue": "comisiones en dólares"
+            },
+            {
+              "titulo": "Herramientas de Ethereum",
+              "detalle": "Contratos y billeteras conocidas",
+              "icono": "codigo",
+              "cue": "herramientas de Ethereum"
+            }
+          ],
+          "vo": "Las piezas quedan así. Validadores aprobados, empresas que producen los bloques. Carriles de pago, con espacio reservado. Comisiones en dólares, aceptando varias monedas estables. Y herramientas de Ethereum, para que contratos y billeteras conocidas funcionen. Además, Tempo agrega funciones que los pagos necesitan y otras redes no traen: notas con el motivo del pago, operaciones en lote para pagar muchos sueldos juntos y cuentas manejadas por empresas."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Capa 1",
+              "definicion": "Red propia, no apoyada en otra",
+              "cue": "Capa 1"
+            },
+            {
+              "termino": "Finalidad",
+              "definicion": "Cuando un pago ya no se puede deshacer",
+              "cue": "Finalidad"
+            },
+            {
+              "termino": "Pago en lote",
+              "definicion": "Muchos pagos en una sola operación",
+              "cue": "Pago en lote"
+            }
+          ],
+          "vo": "Tres palabras. Capa 1: una red propia, que no se apoya en otra para su seguridad, a diferencia de las capas 2 de Ethereum. Finalidad: el momento en que un pago ya no se puede deshacer; en Tempo llega en menos de un segundo, algo clave para un comercio que tiene que entregar el producto. Pago en lote: muchos pagos en una sola operación, como cuando una empresa paga cien sueldos juntos. Parece un detalle, pero ahorra mucho tiempo y comisiones."
+        }
+      ]
+    },
+    {
+      "titulo": "Validadores con nombre y apellido",
+      "sub": "Una red con permiso",
+      "icono": "grupo",
+      "vo": "Capítulo cinco. ¿Quién produce los bloques en Tempo?",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Abierta o con permiso",
+          "cols": [
+            {
+              "titulo": "Red abierta",
+              "icono": "mundo",
+              "items": [
+                {
+                  "text": "Cualquiera puede validar",
+                  "cue": "cualquiera puede validar"
+                },
+                {
+                  "text": "Difícil de censurar",
+                  "cue": "difícil de censurar"
+                }
+              ]
+            },
+            {
+              "titulo": "Red con permiso",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Solo empresas aprobadas",
+                  "cue": "empresas aprobadas"
+                },
+                {
+                  "text": "Más fácil de controlar",
+                  "cue": "más fácil de controlar"
+                }
+              ]
+            }
+          ],
+          "vo": "En una red abierta, como Ethereum, cualquiera puede validar si cumple las reglas, y por eso es difícil de censurar. En una red con permiso, solo confirman bloques las empresas aprobadas. Tempo arrancó así: según los anuncios, las primeras validadoras fueron empresas conocidas de pagos y custodia, y la red dice que planea abrirse con el tiempo. Una red con permiso es más fácil de controlar, para bien y para mal: cumple reglas, pero depende de pocos."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que implica una red con permiso",
+          "items": [
+            {
+              "text": "Pocas empresas deciden",
+              "cue": "pocas empresas"
+            },
+            {
+              "text": "Pueden bloquear operaciones",
+              "cue": "bloquear"
+            },
+            {
+              "text": "La apertura es una promesa",
+              "cue": "una promesa"
+            }
+          ],
+          "consejo": {
+            "text": "Cómoda y regulada, pero no neutral.",
+            "cue": "no neutral"
+          },
+          "vo": "Lo que implica: pocas empresas deciden qué entra en cada bloque. Pueden bloquear operaciones, por orden de un juez o por sus propias reglas. Y la apertura futura es una promesa, no un hecho. Para muchos comercios eso está bien: quieren cumplir la ley y no les importa la descentralización. Para quien busca una red que nadie pueda frenar, no es el lugar. Cómoda y regulada, pero no neutral."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Custodia",
+              "definicion": "Guardar activos por cuenta de otros",
+              "cue": "Custodia"
+            },
+            {
+              "termino": "Red con permiso",
+              "definicion": "Solo participan validadores aprobados",
+              "cue": "Red con permiso"
+            }
+          ],
+          "vo": "Dos palabras. Custodia: el servicio de guardar activos por cuenta de otros, como hacen los bancos con las acciones; varias empresas de custodia participan en redes como Tempo. Red con permiso: una red en la que solo participan validadores aprobados por alguien. En inglés se dice permissioned, y vas a leerlo seguido en las redes que arman empresas grandes."
+        }
+      ]
+    },
+    {
+      "titulo": "Pagos entre máquinas",
+      "sub": "Cuando los programas pagan",
+      "icono": "computadora",
+      "vo": "Capítulo seis. Tempo presentó una idea que suena a ciencia ficción, pero ya funciona.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Un agente que paga",
+          "nodos": [
+            {
+              "icono": "persona",
+              "label": "Le pedís una tarea",
+              "detalle": "A un agente de IA",
+              "cue": "le pedís una tarea"
+            },
+            {
+              "icono": "computadora",
+              "label": "El agente usa un servicio",
+              "detalle": "Y lo paga solo",
+              "cue": "lo paga solo"
+            },
+            {
+              "icono": "check",
+              "label": "Pago de centavos",
+              "detalle": "Al instante",
+              "cue": "centavos"
+            }
+          ],
+          "vo": "Imaginá que le pedís una tarea a un agente de inteligencia artificial, un programa que actúa por su cuenta. Para cumplirla, necesita consultar un servicio que cobra por uso: por ejemplo, datos del clima o una traducción. Con el protocolo que presentó Tempo, el agente lo paga solo, en dólares digitales, sin que una persona complete un formulario ni cargue una tarjeta. Pagos de centavos, o menos, al instante. Con tarjeta, un pago así sería imposible: la comisión mínima sería mayor que el pago."
+        },
+        {
+          "kind": "ideas",
+          "head": "Lo que habilita",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Cobrar por uso, no por mes",
+              "detalle": "Centavos por consulta",
+              "cue": "cobrar por uso"
+            },
+            {
+              "text": "Servicios sin registro",
+              "detalle": "Paga el programa",
+              "cue": "sin registro"
+            },
+            {
+              "text": "Un directorio de servicios",
+              "detalle": "Más de cien al lanzar",
+              "cue": "directorio"
+            }
+          ],
+          "vo": "Esto habilita tres cosas. Cobrar por uso, no por mes: un servicio puede cobrar centavos por consulta en vez de pedir una suscripción. Servicios sin registro: no hace falta crear una cuenta, porque paga el programa. Y un directorio: al lanzar, Tempo mostró más de 100 servicios que ya aceptaban estos pagos. Es una apuesta a que, en unos años, buena parte de los pagos los hagan programas, no personas."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Un agente con tu billetera",
+          "items": [
+            {
+              "text": "Ponele un límite de gasto",
+              "cue": "límite de gasto"
+            },
+            {
+              "text": "Revisá qué puede pagar",
+              "cue": "qué puede pagar"
+            },
+            {
+              "text": "Un error se repite rápido",
+              "cue": "se repite rápido"
+            }
+          ],
+          "consejo": {
+            "text": "Delegar pagos es delegar riesgo.",
+            "cue": "delegar riesgo"
+          },
+          "vo": "Si algún día le das una billetera a un agente, tené cuidado. Ponele un límite de gasto, como harías con una tarjeta adicional. Revisá qué puede pagar y a quién. Y recordá que un error de un programa se repite rápido: puede hacer mil pagos equivocados en un minuto. Delegar pagos es delegar riesgo, y las operaciones en una blockchain no se deshacen."
+        }
+      ]
+    },
+    {
+      "titulo": "Para qué la usan las empresas",
+      "sub": "Pagos de todos los días",
+      "icono": "billete",
+      "vo": "Capítulo siete. Más allá de los agentes, ¿qué se hace en Tempo?",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Usos de empresa",
+          "icono": "edificio",
+          "items": [
+            {
+              "text": "Pagos a proveedores en otros países",
+              "detalle": "Sin esperar días",
+              "cue": "pagos a proveedores"
+            },
+            {
+              "text": "Sueldos en dólares digitales",
+              "detalle": "Para equipos repartidos por el mundo",
+              "cue": "sueldos"
+            },
+            {
+              "text": "Monedas estables propias",
+              "detalle": "Empresas que emiten su dólar",
+              "cue": "monedas estables propias"
+            }
+          ],
+          "vo": "Los usos son muy de empresa. Pagos a proveedores en otros países, sin esperar días ni pagar varias comisiones. Sueldos en dólares digitales, para equipos repartidos por el mundo. Y monedas estables propias: una fintech de pagos en cuotas muy conocida anunció que emitiría su propio dólar digital en Tempo. Es un mundo menos llamativo que el de las monedas especulativas, pero mueve mucho dinero."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Tempo y Stellar",
+          "cols": [
+            {
+              "titulo": "Stellar",
+              "icono": "persona",
+              "items": [
+                {
+                  "text": "Fundación, desde 2014",
+                  "cue": "desde 2014"
+                },
+                {
+                  "text": "Remesas y efectivo",
+                  "cue": "efectivo"
+                }
+              ]
+            },
+            {
+              "titulo": "Tempo",
+              "icono": "edificio",
+              "items": [
+                {
+                  "text": "Empresa, desde 2026",
+                  "cue": "desde"
+                },
+                {
+                  "text": "Comercios y programas",
+                  "cue": "comercios"
+                }
+              ]
+            }
+          ],
+          "vo": "Comparada con Stellar, la red del video anterior, las dos son redes de pagos. Stellar tiene una fundación, existe desde 2014 y se enfoca en remesas y en conectar con efectivo. Tempo nace de una empresa en 2026, y se enfoca en comercios, empresas y programas que pagan. Stellar tiene su moneda, XLM; Tempo no. Dos generaciones distintas con un objetivo parecido: que mover dinero sea tan fácil como mandar un mensaje."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. En Tempo casi todo son dólares digitales.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres tipos",
+          "monedas": [
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital de Circle",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "USDB",
+              "color": "#635BFF",
+              "nombre": "Dólares de Bridge",
+              "rol": "Emitidos para empresas",
+              "cue": "Bridge"
+            },
+            {
+              "ticker": "USD",
+              "color": "#7C6BF2",
+              "nombre": "Dólares de empresas",
+              "rol": "Monedas estables propias",
+              "cue": "empresas"
+            }
+          ],
+          "vo": "En Tempo, casi todo son dólares digitales. Está USDC, el de Circle. Están las monedas que emite Bridge, la empresa que compró Stripe, que permite a otras empresas tener su propio dólar digital. Y están los dólares de empresas que emiten su propia moneda estable. Con tantos dólares distintos, la pregunta es siempre la misma: quién emite cada uno y qué lo respalda. No son todos iguales, aunque digan dólar."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Comisiones en dólares",
+                  "cue": "comisiones en dólares"
+                },
+                {
+                  "text": "Pagos finales en menos de un segundo",
+                  "cue": "menos de un segundo"
+                },
+                {
+                  "text": "Una empresa enorme detrás",
+                  "cue": "empresa enorme"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Red con permiso",
+                  "cue": "red con permiso"
+                },
+                {
+                  "text": "Depende de Stripe y sus socios",
+                  "cue": "depende de Stripe"
+                },
+                {
+                  "text": "Muy nueva",
+                  "cue": "muy nueva"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: comisiones en dólares, sin fichas volátiles; pagos finales en menos de un segundo; y una empresa enorme detrás, con millones de comercios que podrían usarla. En contra: es una red con permiso, con validadores elegidos; depende de Stripe y sus socios; y es muy nueva, sin historia de crisis. Es, probablemente, el ejemplo más claro de una blockchain hecha por y para empresas."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Cobrar y pagar en dólares digitales",
+                  "cue": "cobrar y pagar"
+                },
+                {
+                  "text": "Pagos automáticos entre programas",
+                  "cue": "entre programas"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si buscás neutralidad",
+                  "cue": "neutralidad"
+                },
+                {
+                  "text": "Si esperás un token",
+                  "cue": "token"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para cobrar y pagar en dólares digitales, sobre todo para empresas, y para pagos automáticos entre programas. Pensalo dos veces si buscás neutralidad, porque las reglas las ponen una empresa y sus socios, o si la usás esperando un token futuro: no hay ninguno anunciado, y usar una red solo por esa esperanza es una apuesta."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Stripe armó su red de pagos",
+              "cue": "red de pagos"
+            },
+            {
+              "text": "No tiene moneda propia",
+              "cue": "moneda propia"
+            },
+            {
+              "text": "Validan empresas aprobadas",
+              "cue": "empresas aprobadas"
+            },
+            {
+              "text": "Las máquinas también pagan",
+              "cue": "también pagan"
+            },
+            {
+              "text": "Hecha para empresas",
+              "cue": "para empresas"
+            }
+          ],
+          "proximoCue": "Arc",
+          "vo": "Recapitulando: Stripe, junto con Paradigm, armó Tempo, una red de pagos. No tiene moneda propia: las comisiones se pagan en dólares digitales. Los bloques los confirman empresas aprobadas, al menos por ahora. Las máquinas también pagan: programas y agentes pueden pagar servicios por su cuenta. Y es una red hecha para empresas, cómoda y regulada, pero no neutral. En el próximo video vamos a ver Arc, la red que armó la empresa que emite USDC, uno de los dólares digitales más usados. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+TÍTULO
+Superchain: la familia de redes de Optimism | Cripto desde cero
+
+DESCRIPCIÓN
+LA SUPERCHAIN
+
+Optimism publicó su código y muchas redes lo usan juntas. Esa familia se llama Superchain.
+
+EN ESTE VIDEO
+1. Qué es el OP Stack
+2. Qué comparte la familia
+3. Por qué se fue Base
+
+LA IDEA CLAVE
+Como una franquicia: misma receta, muchos locales, y una parte vuelve a la casa central.
+
+GLOSARIO
+- OP Stack: el código abierto de Optimism.
+- Superchain: las redes que lo comparten con reglas comunes.
+
+OJO CON
+Una familia que depende de un solo miembro grande es frágil.
+
+SERIE LAS GRANDES REDES · Video completo: Optimism: el código que comparten muchas redes (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Optimism #Superchain #OPStack #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+superchain, op stack, optimism, base, world chain, unichain, criptomonedas en español, cripto desde cero, las grandes redes

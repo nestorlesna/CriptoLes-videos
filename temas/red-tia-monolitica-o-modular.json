@@ -1,0 +1,167 @@
+{
+  "slug": "red-tia-monolitica-o-modular",
+  "titulo": "Blockchain monolítica o modular",
+  "nivel": "Redes",
+  "descripcion": "Una blockchain hace cuatro tareas: ejecutar, ordenar, guardar datos y resolver. Algunas las hacen todas juntas; otras las reparten.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Celestia.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Blockchain monolítica o modular: la diferencia en 50 segundos | Cripto desde cero",
+    "descripcion": "MONOLÍTICA O MODULAR\n\nToda blockchain hace cuatro tareas. Algunas las hacen todas en la misma red; otras las reparten en capas.\n\nEN ESTE VIDEO\n1. Las cuatro tareas\n2. Todo junto\n3. Repartido en capas\n\nLA IDEA CLAVE\nRepartir escala mejor, pero suma piezas que pueden fallar.\n\nGLOSARIO\n- Monolítica: red que hace todas las tareas.\n- Modular: red que reparte sus tareas en capas.\n\nOJO CON\nEn una red modular, la seguridad es la de su pieza más débil.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Blockchain #Modular #Celestia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "blockchain modular",
+      "blockchain monolítica",
+      "celestia",
+      "rollups",
+      "escalabilidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Todo junto",
+        "o por partes"
+      ],
+      "sub": "Monolítica o modular",
+      "icono": "bloques",
+      "orbita": [
+        "edificio",
+        "grupo",
+        "red",
+        "balanza"
+      ],
+      "vo": "Escuchás que una red es monolítica y otra modular. ¿Qué quiere decir? Es más simple de lo que parece."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Cuatro",
+        "tareas"
+      ],
+      "items": [
+        {
+          "text": "Ejecutar y ordenar",
+          "cue": "ejecutar"
+        },
+        {
+          "text": "Guardar datos",
+          "cue": "guardar datos"
+        },
+        {
+          "text": "Resolver disputas",
+          "cue": "resolver"
+        }
+      ],
+      "vo": "Toda red hace cuatro tareas: ejecutar, ordenar, guardar datos y resolver disputas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Monolítica"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Todo en una red",
+          "cue": "todo en una red"
+        },
+        {
+          "text": "Como Solana",
+          "cue": "Solana"
+        }
+      ],
+      "vo": "Monolítica es hacer todo en una red, como Bitcoin o Solana. Más simple, y todo comparte la seguridad."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Modular"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "Cada tarea, una capa",
+          "cue": "cada tarea"
+        },
+        {
+          "text": "Rollup más Celestia",
+          "cue": "Celestia"
+        }
+      ],
+      "vo": "Modular es repartir: cada tarea en una capa. Por ejemplo, un rollup que ejecuta y Celestia que guarda."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Una",
+        "cocina"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Un cocinero",
+        "cue": "un cocinero"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "grupo",
+        "label": "Cocina por puestos",
+        "cue": "por puestos"
+      },
+      "nota": {
+        "text": "Más rápido, más coordinación.",
+        "cue": "coordinación"
+      },
+      "vo": "Es la diferencia entre un cocinero que hace todo y una cocina por puestos: más rápido, pero exige coordinación."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "La pieza más débil",
+      "items": [
+        {
+          "text": "Más piezas",
+          "cue": "más piezas"
+        },
+        {
+          "text": "Más reglas distintas",
+          "cue": "reglas"
+        }
+      ],
+      "consejo": "La seguridad es la del eslabón más débil.",
+      "vo": "Más piezas, más reglas distintas. En una red modular, la seguridad es la del eslabón más débil."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Cuatro tareas",
+          "cue": "cuatro tareas"
+        },
+        {
+          "text": "Juntas o repartidas",
+          "cue": "repartidas"
+        },
+        {
+          "text": "Ojo con el eslabón débil",
+          "cue": "eslabón"
+        }
+      ],
+      "vo": "Cuatro tareas, juntas o repartidas, y ojo con el eslabón débil. El video completo de Celestia está en el canal.",
+      "proximo": "Celestia: una red que solo guarda datos (video completo)"
+    }
+  ]
+}

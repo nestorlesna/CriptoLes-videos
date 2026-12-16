@@ -1,0 +1,166 @@
+{
+  "slug": "red-link-blockchain-ciega",
+  "titulo": "Las blockchains no saben qué pasa afuera",
+  "nivel": "Redes",
+  "descripcion": "Una blockchain no puede consultar el precio del dólar ni el resultado de un partido. Por qué, y quién le lleva esos datos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Chainlink.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Por qué una blockchain no sabe qué pasa afuera | Cripto desde cero",
+    "descripcion": "LAS BLOCKCHAINS SON CIEGAS\n\nUna blockchain no puede mirar internet. Los datos de afuera tienen que entrar firmados por alguien: un oráculo.\n\nEN ESTE VIDEO\n1. Por qué no consulta una web\n2. Qué es un oráculo\n3. Dónde está el riesgo\n\nLA IDEA CLAVE\nEl contrato es perfecto; el problema es quién le cuenta lo que pasa.\n\nGLOSARIO\n- Oráculo: servicio que lleva datos de afuera a una blockchain.\n- Nodo: computadora que repite cada cálculo de la red.\n\nOJO CON\nUn contrato bien escrito puede fallar si los datos que recibe están mal.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Chainlink #Oraculos #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "oráculos",
+      "chainlink",
+      "problema del oráculo",
+      "blockchain",
+      "contratos inteligentes",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una red",
+        "ciega"
+      ],
+      "sub": "El problema del oráculo",
+      "icono": "pregunta",
+      "orbita": [
+        "mundo",
+        "red",
+        "lupa",
+        "mensaje"
+      ],
+      "vo": "Una blockchain no sabe cuánto vale el dólar ni quién ganó el partido de ayer. ¿Por qué? Te explico."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Todos",
+        "repiten"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Miles de nodos",
+          "cue": "miles de nodos"
+        },
+        {
+          "text": "Mismo resultado",
+          "cue": "mismo resultado"
+        }
+      ],
+      "vo": "En una blockchain, miles de nodos repiten cada cálculo y tienen que llegar al mismo resultado."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Si miraran",
+        "una web"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Cada uno vería otra cosa",
+          "cue": "otra cosa"
+        },
+        {
+          "text": "No habría acuerdo",
+          "cue": "no habría acuerdo"
+        }
+      ],
+      "vo": "Si cada uno mirara una web en otro momento, cada uno vería otra cosa. No habría acuerdo."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Un árbitro",
+        "encerrado"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Árbitro sin ventana",
+        "cue": "sin ventana"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "mensaje",
+        "label": "Alguien le cuenta",
+        "cue": "le cuenta"
+      },
+      "nota": {
+        "text": "¿Y si le mienten?",
+        "cue": "le mienten"
+      },
+      "vo": "Es como un árbitro perfecto en una sala sin ventana: alguien le cuenta el partido. ¿Y si le mienten?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "oráculo"
+      ],
+      "icono": "mensaje",
+      "etiquetas": [
+        {
+          "text": "Lleva el dato adentro",
+          "cue": "lleva"
+        },
+        {
+          "text": "Firmado",
+          "cue": "firmado"
+        }
+      ],
+      "vo": "Ese alguien es un oráculo: lleva el dato de afuera hacia adentro, firmado, como una operación más."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Ahí está el riesgo",
+      "items": [
+        {
+          "text": "Un dato falso",
+          "cue": "dato falso"
+        },
+        {
+          "text": "Un contrato que cumple igual",
+          "cue": "cumple igual"
+        }
+      ],
+      "consejo": "Mirá de dónde salen los datos.",
+      "vo": "Ahí está el riesgo: con un dato falso, el contrato cumple igual y hace algo mal. Mirá de dónde salen los datos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "La red no ve afuera",
+          "cue": "no ve"
+        },
+        {
+          "text": "Un oráculo le cuenta",
+          "cue": "oráculo"
+        },
+        {
+          "text": "El dato es el riesgo",
+          "cue": "riesgo"
+        }
+      ],
+      "vo": "La red no ve afuera, un oráculo le cuenta y el dato es el riesgo. El video completo de Chainlink está en el canal.",
+      "proximo": "Chainlink: el puente entre las blockchains y el mundo (video completo)"
+    }
+  ]
+}

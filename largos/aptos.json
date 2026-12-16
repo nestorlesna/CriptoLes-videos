@@ -1,0 +1,714 @@
+{
+  "slug": "aptos",
+  "titulo": "Aptos: la otra hija de Diem",
+  "red": "Aptos",
+  "color": "#3DDBD9",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Monad: Ethereum en paralelo",
+  "miniatura": {
+    "ticker": "APT",
+    "titulo": [
+      "Aptos",
+      "**la otra hija**",
+      "**de Diem**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Aptos explicada: la otra hija de Diem | Cripto desde cero",
+    "descripcion": "Aptos — Cuando Facebook abandonó su moneda, dos grupos de ingenieros se fueron a armar sus propias redes. Una fue Sui. La otra, Aptos: mismo lenguaje, otra forma de ejecutar y una apuesta por los fondos de gestoras tradicionales.\n\nVigésima octava entrega de la serie sobre las grandes redes. Con ejemplos claros: qué fue Libra y por qué se cerró, cómo ejecuta Aptos en paralelo sin que le avisen, por qué sus bloques salen cada 60 milisegundos, qué tropiezos tuvo y qué cambió en su token en 2026.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Move: lenguaje de programación que nació en Diem.\n• Ejecución optimista: ejecutar todo a la vez y rehacer solo lo que choca.\n• Tope de suministro: cantidad máxima de monedas que puede existir.\n• Fondo tokenizado: fondo cuyas cuotas se registran en una blockchain.\n\nOJO CON\nUna red rápida y con grandes gestoras no está libre de frenadas ni de liberaciones de monedas. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Aptos #APT #Move #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "aptos",
+      "aptos explicada",
+      "qué es aptos",
+      "apt token",
+      "move lenguaje",
+      "diem",
+      "libra facebook",
+      "block-stm",
+      "aptos vs sui",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 28",
+        "titulo": [
+          "Aptos",
+          "**la otra hija**",
+          "**de Diem**"
+        ],
+        "sub": "Dos redes hermanas",
+        "ticker": "APT",
+        "vo": "En 2019, Facebook anunció que iba a crear su propia moneda digital. El proyecto se llamó Libra, después Diem, y nunca salió. Pero dejó algo: un equipo de ingenieros, un lenguaje de programación y muchas ideas. De ahí salieron dos redes. Una es Sui, que ya vimos en esta serie. La otra es Aptos, que abrió en octubre de 2022. Usan el mismo lenguaje, pero eligieron caminos distintos para ejecutar las operaciones. En este video vamos a ver qué pasó con la moneda de Facebook, cómo funciona Aptos por dentro, por qué sus bloques salen cada pocos milisegundos, qué tropiezos tuvo y por qué grandes gestoras de fondos registran ahí sus inversiones. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Qué quedó de la moneda de Facebook?",
+              "cue": "moneda de Facebook"
+            },
+            {
+              "text": "¿En qué se diferencia de Sui?",
+              "cue": "diferencia"
+            },
+            {
+              "text": "¿Qué cambió en su token en 2026?",
+              "cue": "cambió en su token"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: qué quedó de la moneda de Facebook, si nunca llegó a funcionar. Segunda: en qué se diferencia Aptos de Sui, si nacieron del mismo equipo y usan el mismo lenguaje. Tercera: qué cambió en su token en 2026, cuando la fundación decidió poner un tope y subir las comisiones. Vamos por partes."
+        }
+      ]
+    },
+    {
+      "titulo": "De Libra a Aptos",
+      "sub": "La moneda que Facebook no pudo lanzar",
+      "icono": "libro",
+      "vo": "Capítulo dos. La historia empieza en una de las empresas más grandes del mundo.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "De Facebook a dos redes",
+          "eventos": [
+            {
+              "fecha": "jun 2019",
+              "titulo": "Libra",
+              "detalle": "Facebook anuncia su moneda",
+              "cue": "En junio de 2019"
+            },
+            {
+              "fecha": "dic 2020",
+              "titulo": "Diem",
+              "detalle": "Cambia el nombre y se achica",
+              "cue": "En diciembre de 2020"
+            },
+            {
+              "fecha": "ene 2022",
+              "titulo": "Cierre",
+              "detalle": "Se venden los restos",
+              "cue": "En enero de 2022"
+            },
+            {
+              "fecha": "oct 2022",
+              "titulo": "Aptos",
+              "detalle": "Abre la red principal",
+              "cue": "En octubre de 2022"
+            }
+          ],
+          "vo": "En junio de 2019, Facebook anunció Libra, una moneda digital respaldada por varias monedas, que iba a usar una red propia. Gobiernos y bancos centrales reaccionaron muy mal: temían que una empresa con miles de millones de usuarios creara su propio dinero. En diciembre de 2020 el proyecto cambió de nombre a Diem y se achicó. En enero de 2022 se cerró y se vendieron sus restos. Meses antes, dos de sus ingenieros, Mo Shaikh y Avery Ching, habían fundado Aptos. En octubre de 2022 abrió la red principal."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Aptos y Sui",
+          "cols": [
+            {
+              "titulo": "Sui",
+              "icono": "bloques",
+              "items": [
+                {
+                  "text": "Todo es un objeto",
+                  "cue": "todo es un objeto"
+                },
+                {
+                  "text": "Las operaciones avisan qué tocan"
+                }
+              ]
+            },
+            {
+              "titulo": "Aptos",
+              "icono": "billetera",
+              "items": [
+                {
+                  "text": "Cuentas con recursos",
+                  "cue": "recursos"
+                },
+                {
+                  "text": "Ejecuta y después revisa",
+                  "cue": "después revisa"
+                }
+              ]
+            }
+          ],
+          "vo": "Aptos y Sui son hermanas, pero distintas. En Sui, todo es un objeto, y cada operación avisa qué objetos va a tocar, para que la red sepa qué puede hacer en paralelo. Aptos se quedó más cerca del diseño original de Diem: hay cuentas que guardan recursos, y la red ejecuta todo a la vez y después revisa si algo chocó. Las dos usan Move, pero lo usan de forma diferente, y un programa de una no funciona directo en la otra."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué no salió Libra",
+          "icono": "banco",
+          "items": [
+            {
+              "text": "Miedo a una moneda privada global",
+              "detalle": "Más usuarios que cualquier país",
+              "cue": "moneda privada"
+            },
+            {
+              "text": "Desconfianza por la privacidad",
+              "detalle": "La empresa ya tenía escándalos",
+              "cue": "privacidad"
+            },
+            {
+              "text": "Socios que se fueron",
+              "detalle": "Empresas de pagos abandonaron",
+              "cue": "socios"
+            }
+          ],
+          "vo": "¿Por qué no salió Libra? Por tres motivos. El miedo a una moneda privada global: una empresa con más usuarios que cualquier país podía crear un dinero que compitiera con el de los gobiernos. La desconfianza por la privacidad: la empresa venía de escándalos por el uso de datos de sus usuarios. Y los socios que se fueron: varias empresas grandes de pagos que habían firmado al principio abandonaron el proyecto a los pocos meses. Sin socios ni permiso de los reguladores, no había forma de lanzar."
+        }
+      ]
+    },
+    {
+      "titulo": "Move y las cuentas",
+      "sub": "Monedas que no se pueden copiar",
+      "icono": "candado",
+      "vo": "Capítulo tres. El lenguaje Move nació en Diem, y Aptos lo heredó.",
+      "escenas": [
+        {
+          "kind": "analogia",
+          "head": "Un billete o una foto",
+          "a": {
+            "icono": "billete",
+            "label": "Un billete",
+            "detalle": "Si lo das, ya no lo tenés",
+            "cue": "un billete"
+          },
+          "simbolo": "≠",
+          "b": {
+            "icono": "celular",
+            "label": "Una foto",
+            "detalle": "Se copia sin límite",
+            "cue": "una foto"
+          },
+          "nota": {
+            "text": "En Move, una moneda se comporta como un billete, no como una foto.",
+            "cue": "como un billete"
+          },
+          "vo": "En la mayoría de los lenguajes, un dato es como una foto: se puede copiar sin límite. Por eso, en otras redes, un error de programación puede crear monedas de la nada. En Move, una moneda se comporta como un billete, no como una foto: si la entregás, ya no la tenés, y el propio lenguaje impide copiarla o borrarla por accidente. Esa es la idea central de Move, y la razón por la que Facebook la diseñó para una moneda que iban a usar miles de millones."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Recurso",
+              "definicion": "En Move, un valor que no se puede copiar ni perder",
+              "cue": "Recurso"
+            },
+            {
+              "termino": "Cuenta sin frase semilla",
+              "definicion": "Entrar con una cuenta de Google o Apple",
+              "cue": "Cuenta sin frase semilla"
+            },
+            {
+              "termino": "Rotar la llave",
+              "definicion": "Cambiar la clave de una cuenta sin cambiar la dirección",
+              "cue": "Rotar la llave"
+            }
+          ],
+          "vo": "Tres palabras. Recurso: en Move, un valor que no se puede copiar ni perder, como una moneda. Cuenta sin frase semilla: Aptos permite crear una cuenta entrando con una cuenta de Google o Apple, sin anotar doce palabras; es más fácil, pero dependés de esa cuenta. Rotar la llave: cambiar la clave de una cuenta sin cambiar la dirección, algo útil si sospechás que te la robaron, y que en otras redes no se puede."
+        }
+      ]
+    },
+    {
+      "titulo": "Ejecutar en paralelo sin avisar",
+      "sub": "Hacer todo a la vez y corregir",
+      "icono": "chip",
+      "vo": "Capítulo cuatro. El corazón técnico de Aptos: cómo ejecuta muchas operaciones a la vez.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Ejecución optimista",
+          "nodos": [
+            {
+              "icono": "bloques",
+              "label": "Todo a la vez",
+              "detalle": "Sin saber qué choca",
+              "cue": "todo"
+            },
+            {
+              "icono": "lupa",
+              "label": "Se revisan choques",
+              "detalle": "Dos que tocaron lo mismo"
+            },
+            {
+              "icono": "check",
+              "label": "Se rehace solo eso",
+              "detalle": "En orden",
+              "cue": "rehace"
+            }
+          ],
+          "vo": "Aptos usa ejecución optimista. Toma un bloque lleno de operaciones y las ejecuta todas a la vez, en muchos procesadores, sin saber de antemano cuáles van a chocar. Después revisa: si dos operaciones tocaron el mismo saldo, por ejemplo dos pagos desde la misma cuenta, hay un choque. Y rehace solo esas, en orden. Como la mayoría de las operaciones no tienen nada que ver entre sí, casi todo sale bien a la primera, y el resultado es mucho más rápido que ejecutar de a una."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Dos formas de ir en paralelo",
+          "cols": [
+            {
+              "titulo": "Avisar antes",
+              "icono": "etiqueta",
+              "items": [
+                {
+                  "text": "Cada operación dice qué toca",
+                  "cue": "dice"
+                },
+                {
+                  "text": "Más trabajo para el programador",
+                  "cue": "más trabajo"
+                }
+              ]
+            },
+            {
+              "titulo": "Revisar después",
+              "icono": "lupa",
+              "items": [
+                {
+                  "text": "Nadie avisa nada",
+                  "cue": "nadie avisa"
+                },
+                {
+                  "text": "Se rehace lo que choca",
+                  "cue": "lo que choca"
+                }
+              ]
+            }
+          ],
+          "vo": "Hay dos formas de ir en paralelo. Avisar antes, como Solana y Sui: cada operación dice qué va a tocar, y la red ordena el trabajo. Es eficiente, pero da más trabajo al programador. O revisar después, como Aptos: nadie avisa nada, y se rehace lo que choca. Es más cómodo, pero si muchas operaciones tocan lo mismo, por ejemplo durante un lanzamiento muy esperado, hay muchos reintentos y se pierde velocidad. La próxima red de la serie, Monad, usa una idea muy parecida."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Procesador",
+              "definicion": "La parte de la computadora que hace los cálculos",
+              "cue": "Procesador"
+            },
+            {
+              "termino": "Reintento",
+              "definicion": "Volver a ejecutar una operación que chocó",
+              "cue": "Reintento"
+            },
+            {
+              "termino": "Orden del bloque",
+              "definicion": "El orden en que quedan anotadas las operaciones",
+              "cue": "Orden del bloque"
+            }
+          ],
+          "vo": "Tres palabras. Procesador: la parte de la computadora que hace los cálculos; las computadoras modernas tienen muchos, y Aptos los usa todos a la vez. Reintento: volver a ejecutar una operación que chocó con otra, ahora con el dato correcto. Orden del bloque: el orden en que quedan anotadas las operaciones. Aunque se ejecuten en paralelo, el resultado final tiene que ser el mismo que si se hubieran hecho de a una, en ese orden. Esa es la regla que garantiza que todos los validadores lleguen al mismo resultado."
+        }
+      ]
+    },
+    {
+      "titulo": "Bloques cada vez más rápidos",
+      "sub": "De 100 a 60 milisegundos",
+      "icono": "reloj",
+      "vo": "Capítulo cinco. Ejecutar rápido no alcanza: también hay que ponerse de acuerdo rápido.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "La carrera de Aptos",
+          "datos": [
+            {
+              "valor": "20 %",
+              "etiqueta": "menos espera por finalidad en 2025",
+              "cue": "20 %"
+            },
+            {
+              "valor": "100 → 60",
+              "etiqueta": "milisegundos por bloque",
+              "cue": "60 milisegundos"
+            },
+            {
+              "valor": "dic 2025",
+              "etiqueta": "llegó a 60 milisegundos",
+              "cue": "diciembre de 2025"
+            }
+          ],
+          "vo": "Aptos viene acelerando su consenso, la forma en que los validadores se ponen de acuerdo. En junio de 2025, una primera parte de un nuevo sistema redujo cerca de un 20 % el tiempo hasta la finalidad, quitando pasos de comunicación entre validadores. Y en diciembre de 2025, otra mejora bajó el tiempo de bloque de unos 100 milisegundos a 60 milisegundos. Para comparar: Ethereum produce un bloque cada doce segundos."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Tiempo de bloque",
+              "definicion": "Cada cuánto se produce un bloque nuevo",
+              "cue": "Tiempo de bloque"
+            },
+            {
+              "termino": "Finalidad",
+              "definicion": "Cuándo una operación ya no se puede deshacer",
+              "cue": "Finalidad"
+            }
+          ],
+          "vo": "Dos palabras para no confundir. Tiempo de bloque: cada cuánto se produce un bloque nuevo. Finalidad: cuándo una operación ya no se puede deshacer. No son lo mismo: una red puede producir bloques muy seguido y tardar más en darlos por finales. En Aptos, los dos números son bajos, y la finalidad llega en menos de un segundo. Para un pago, eso se siente instantáneo."
+        }
+      ]
+    },
+    {
+      "titulo": "Tropiezos",
+      "sub": "Un lanzamiento criticado y frenadas",
+      "icono": "alerta",
+      "vo": "Capítulo seis. Aptos tuvo un comienzo difícil y algunas frenadas.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Momentos difíciles",
+          "eventos": [
+            {
+              "fecha": "oct 2022",
+              "titulo": "Lanzamiento",
+              "detalle": "Poca actividad y reparto poco claro",
+              "cue": "En octubre de 2022"
+            },
+            {
+              "fecha": "oct 2023",
+              "titulo": "Frenada",
+              "detalle": "Unas cinco horas sin bloques",
+              "cue": "En octubre de 2023"
+            },
+            {
+              "fecha": "2024–2026",
+              "titulo": "Arreglos urgentes",
+              "detalle": "Actualizaciones de emergencia",
+              "cue": "arreglos urgentes"
+            }
+          ],
+          "vo": "El lanzamiento, en octubre de 2022, fue muy criticado: la red tenía muy poca actividad comparada con lo que prometía, y el reparto del token no se había explicado bien antes de que empezara a cotizar. En octubre de 2023, la red estuvo unas cinco horas sin producir bloques por un problema de software. Y en los años siguientes hubo varios arreglos urgentes, actualizaciones que los validadores tuvieron que instalar rápido para mantener la red estable."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que enseñan las frenadas",
+          "items": [
+            {
+              "text": "Rápida no es infalible",
+              "cue": "no es infalible"
+            },
+            {
+              "text": "Pocos programas, un solo error",
+              "cue": "un solo error"
+            },
+            {
+              "text": "Los fondos no se perdieron",
+              "cue": "no se perdieron"
+            }
+          ],
+          "consejo": {
+            "text": "Si necesitás mover dinero en un momento exacto, tené un plan B.",
+            "cue": "plan B"
+          },
+          "vo": "Las frenadas enseñan algo que vimos en varias redes. Rápida no es infalible. Cuando todos los validadores corren el mismo programa, un solo error puede frenar a todos. En los casos de Aptos, los fondos no se perdieron: la red se detuvo y después siguió. Pero durante esas horas nadie podía operar. Si necesitás mover dinero en un momento exacto, tené un plan B."
+        }
+      ]
+    },
+    {
+      "titulo": "El token APT",
+      "sub": "El cambio de 2026",
+      "icono": "moneda",
+      "vo": "Capítulo siete. En 2026, Aptos cambió las reglas de su moneda.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "APT en el tiempo",
+          "datos": [
+            {
+              "valor": "1.000 M",
+              "etiqueta": "APT al inicio",
+              "cue": "1.000 millones"
+            },
+            {
+              "valor": "mensual",
+              "etiqueta": "liberación durante años",
+              "cue": "cada mes"
+            },
+            {
+              "valor": "feb 2026",
+              "etiqueta": "anuncio de tope y comisiones más altas",
+              "cue": "febrero de 2026"
+            }
+          ],
+          "vo": "APT empezó con 1.000 millones de unidades, y una parte grande, de equipo, inversores y fundación, se fue liberando cada mes durante años. Además, como en muchas redes de participación, se crean monedas nuevas para pagar a los validadores. En febrero de 2026, la fundación anunció un cambio: poner un tope máximo de suministro y subir las comisiones, que eran muy bajas, para que una parte se queme. El objetivo es que, con suficiente uso, se quemen más monedas de las que se crean."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Un tope no es una garantía",
+          "items": [
+            {
+              "text": "Depende del uso",
+              "cue": "depende del uso"
+            },
+            {
+              "text": "Comisiones más altas espantan",
+              "cue": "Comisiones"
+            },
+            {
+              "text": "Siguen las liberaciones",
+              "cue": "siguen las liberaciones"
+            }
+          ],
+          "consejo": {
+            "text": "Los cambios de reglas de un token no son motivo para comprar.",
+            "cue": "no son motivo"
+          },
+          "vo": "Un tope no es una garantía. Que se quemen más monedas de las que se crean depende del uso: con poco uso, no pasa. Las comisiones más altas pueden espantar a algunos usuarios, aunque sigan siendo bajas comparadas con Ethereum. Y siguen las liberaciones de monedas bloqueadas. Los cambios de reglas de un token no son motivo para comprar: son decisiones que pueden volver a cambiar."
+        }
+      ]
+    },
+    {
+      "titulo": "Fondos de gestoras tradicionales",
+      "sub": "Wall Street en Aptos",
+      "icono": "edificio",
+      "vo": "Capítulo ocho. Uno de los usos que más creció en Aptos no es cripto.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Fondos en la red",
+          "icono": "edificio",
+          "items": [
+            {
+              "text": "Grandes gestoras",
+              "detalle": "Fondos del mercado de dinero",
+              "cue": "grandes gestoras"
+            },
+            {
+              "text": "Más de 700 millones",
+              "detalle": "En activos tokenizados",
+              "cue": "700 millones"
+            },
+            {
+              "text": "Futuros regulados",
+              "detalle": "Contratos sobre APT en Estados Unidos",
+              "cue": "futuros regulados"
+            }
+          ],
+          "vo": "Varias grandes gestoras, entre ellas la más grande del mundo, registran fondos en Aptos. Son fondos del mercado de dinero, que invierten en bonos del Tesoro de Estados Unidos, y sus cuotas se pueden transferir en la red. En 2026, esos activos tokenizados superaban los 700 millones de dólares. También aparecieron futuros regulados sobre APT en Estados Unidos, una señal de que el token entró al radar de inversores tradicionales."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que no significa",
+          "items": [
+            {
+              "text": "No es un aval a APT",
+              "cue": "aval"
+            },
+            {
+              "text": "Las cuotas tienen sus propias reglas",
+              "cue": "propias reglas"
+            },
+            {
+              "text": "Las gestoras usan varias redes",
+              "cue": "varias redes"
+            }
+          ],
+          "consejo": {
+            "text": "Que una gestora use una red no dice nada del valor de su token.",
+            "cue": "no dice nada"
+          },
+          "vo": "Conviene no sacar conclusiones apuradas. Que una gestora registre un fondo en Aptos no es un aval a APT. Las cuotas tienen sus propias reglas: solo cuentas autorizadas, emisores que pueden congelar. Y las mismas gestoras usan varias redes a la vez, como Ethereum, Solana o Stellar. Que una gestora use una red no dice nada del valor de su token."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué más se hace en Aptos",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Pagos y monedas estables",
+              "detalle": "Envíos casi instantáneos",
+              "cue": "pagos"
+            },
+            {
+              "text": "Préstamos y cambios",
+              "detalle": "Aplicaciones propias en Move",
+              "cue": "préstamos"
+            },
+            {
+              "text": "Cuentas fáciles",
+              "detalle": "Entrar con Google o Apple",
+              "cue": "cuentas fáciles"
+            }
+          ],
+          "vo": "¿Qué más se hace en Aptos? Pagos con monedas estables, que aprovechan la finalidad en menos de un segundo. Préstamos y cambios, con aplicaciones escritas en Move, distintas de las de Ethereum. Y cuentas fáciles, donde entrás con una cuenta de Google o Apple, sin frase semilla; ideales para probar, aunque para montos grandes conviene una billetera con frase propia."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo nueve. Las monedas que más vas a ver en Aptos.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "APT",
+              "color": "#3DDBD9",
+              "nombre": "APT",
+              "rol": "Comisiones y participación",
+              "cue": "APT"
+            },
+            {
+              "ticker": "USDT",
+              "color": "#26A17B",
+              "nombre": "USDT",
+              "rol": "Dólar digital",
+              "cue": "USDT"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "FND",
+              "color": "#888888",
+              "nombre": "Fondos tokenizados",
+              "rol": "Solo cuentas autorizadas",
+              "cue": "fondos tokenizados"
+            }
+          ],
+          "vo": "APT paga las comisiones y se usa en la participación que sostiene la red. USDT y USDC son los dólares digitales más usados, emitidos directamente en Aptos. Y los fondos tokenizados, que solo pueden tener cuentas autorizadas, son una parte grande del valor registrado en la red. Como siempre, revisá que una moneda sea la emitida oficialmente en Aptos y no una copia con el mismo nombre."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo diez. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Muy rápida, finalidad en menos de un segundo",
+                  "cue": "muy rápida"
+                },
+                {
+                  "text": "Move evita errores de monedas",
+                  "cue": "evita errores"
+                },
+                {
+                  "text": "Gestoras grandes usándola",
+                  "cue": "gestoras grandes"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Frenadas en su historia",
+                  "cue": "frenadas"
+                },
+                {
+                  "text": "Liberaciones de monedas",
+                  "cue": "liberaciones"
+                },
+                {
+                  "text": "Menos aplicaciones que Ethereum",
+                  "cue": "menos aplicaciones"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: es muy rápida, con finalidad en menos de un segundo; Move evita errores típicos con monedas; y tiene gestoras grandes usándola. En contra: tuvo frenadas en su historia; hubo y hay liberaciones de monedas; y tiene menos aplicaciones y usuarios que Ethereum o Solana. Además, su hermana Sui compite por el mismo público, y en varios momentos le sacó ventaja en actividad."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Pagos rápidos con dólares digitales",
+                  "cue": "pagos rápidos"
+                },
+                {
+                  "text": "Explorar Move",
+                  "cue": "explorar Move"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si necesitás cero frenadas",
+                  "cue": "cero frenadas"
+                },
+                {
+                  "text": "Si buscás las apps de Ethereum",
+                  "cue": "Ethereum"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para pagos rápidos con dólares digitales y para programadores que quieren explorar Move. Pensalo dos veces si necesitás cero frenadas, porque las tuvo, o si buscás las aplicaciones de Ethereum: acá son otras, escritas en otro lenguaje, y necesitás una billetera que soporte Aptos."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo once. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Nació de la moneda que Facebook no lanzó",
+              "cue": "Facebook"
+            },
+            {
+              "text": "Move trata a las monedas como billetes",
+              "cue": "como billetes"
+            },
+            {
+              "text": "Ejecuta todo a la vez y corrige",
+              "cue": "corrige"
+            },
+            {
+              "text": "Bloques cada 60 milisegundos",
+              "cue": "60 milisegundos"
+            },
+            {
+              "text": "En 2026 puso tope a su token",
+              "cue": "tope"
+            }
+          ],
+          "proximoCue": "Monad",
+          "vo": "Recapitulando: Aptos nació de Diem, la moneda que Facebook no pudo lanzar, igual que Sui. Move trata a las monedas como billetes, no como fotos. La red ejecuta todo a la vez y corrige lo que choca. Sus bloques salen cada 60 milisegundos desde fines de 2025. Y en 2026 puso un tope a su token y subió las comisiones. En el próximo video vamos a ver Monad, una red que toma la idea de ejecutar en paralelo y la aplica a las aplicaciones de Ethereum. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

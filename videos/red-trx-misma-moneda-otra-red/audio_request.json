@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "El mismo dólar digital existe en Tron, en Etérium y en otras redes. Mandarlo por la equivocada puede hacerte perder todo."
+    },
+    {
+      "id": "02",
+      "text": "u ese de te no vive en un solo lugar: hay una versión en cada red, con su propio formato y su propio estándar."
+    },
+    {
+      "id": "03",
+      "text": "Elegís la red. Revisás el estándar. Copiás la dirección. Enviás."
+    },
+    {
+      "id": "04",
+      "text": "La red Tron usa direcciones te erre ce veinte, con comisiones bajas. Etérium usa e erre ce veinte, otra red y otro formato."
+    },
+    {
+      "id": "05",
+      "text": "El error clásico: misma moneda, otra red. La billetera no siempre frena y lo perdido no vuelve."
+    },
+    {
+      "id": "06",
+      "text": "Antes de enviar, chequeá tres cosas: red correcta, estándar correcto y dirección completa."
+    },
+    {
+      "id": "07",
+      "text": "La misma moneda puede vivir en varias redes. Revisá siempre. Mirá el video completo en el canal."
+    }
+  ]
+}

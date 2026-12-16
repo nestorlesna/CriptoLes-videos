@@ -1,0 +1,158 @@
+{
+  "slug": "red-near-firmar-en-bitcoin",
+  "titulo": "Manejar bitcoin desde otra red",
+  "nivel": "Redes",
+  "descripcion": "Con las firmas en cadena, una cuenta de Near puede firmar operaciones en Bitcoin o Ethereum. Cómo funciona y en quién confiás.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Near.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Near: firmar en Bitcoin desde otra red | Cripto desde cero",
+    "descripcion": "FIRMAS EN CADENA\n\nUna cuenta de Near puede controlar bitcoin real, sin una billetera de Bitcoin aparte.\n\nEN ESTE VIDEO\n1. Cómo se firma\n2. Quién tiene la llave\n3. En quién confiás\n\nLA IDEA CLAVE\nNadie tiene la llave entera: la firman entre todos.\n\nGLOSARIO\n- Firma: lo que autoriza una operación.\n- Llave repartida: llave dividida en pedazos entre varios.\n\nOJO CON\nConfiás en que los validadores de Near no se pongan de acuerdo para firmar algo indebido.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Near #Bitcoin #Firmas #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "near chain signatures",
+      "firmas en cadena",
+      "near bitcoin",
+      "multichain",
+      "mpc",
+      "near",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Bitcoin desde",
+        "otra red"
+      ],
+      "sub": "Firmas en cadena",
+      "icono": "bitcoin",
+      "orbita": [
+        "llave",
+        "grupo",
+        "red",
+        "candado"
+      ],
+      "vo": "¿Se puede manejar bitcoin real desde una cuenta de otra red? En Near, sí. Así funciona."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Pedís una firma",
+          "cue": "firma"
+        },
+        {
+          "icono": "grupo",
+          "label": "Firman entre todos",
+          "cue": "Firman"
+        },
+        {
+          "icono": "bitcoin",
+          "label": "Operación en Bitcoin",
+          "cue": "Bitcoin"
+        }
+      ],
+      "vo": "Tu cuenta de Near pide una firma, los validadores firman juntos y sale una operación válida en Bitcoin."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Llave",
+        "repartida"
+      ],
+      "terminos": [
+        {
+          "termino": "Llave repartida",
+          "definicion": "Una llave dividida **en pedazos** entre varios.",
+          "icono": "llave"
+        }
+      ],
+      "vo": "Nadie tiene la llave entera: está repartida en pedazos entre los validadores, y firman juntos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Bitcoin",
+        "real"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "No envuelto"
+        }
+      ],
+      "vo": "La ventaja: es bitcoin real, en la red de Bitcoin, no una ficha envuelta que lo representa."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "En quién confiás",
+      "items": [
+        {
+          "text": "En los validadores de Near",
+          "cue": "validadores"
+        },
+        {
+          "text": "Que no se pongan de acuerdo",
+          "cue": "acuerdo"
+        }
+      ],
+      "consejo": {
+        "text": "Más redes, más piezas.",
+        "cue": "piezas"
+      },
+      "vo": "Confiás en que los validadores de Near no se pongan de acuerdo para firmar algo indebido. Más redes, más piezas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una sola",
+        "cuenta"
+      ],
+      "icono": "billetera",
+      "etiquetas": [
+        {
+          "text": "Para varias redes",
+          "cue": "redes"
+        }
+      ],
+      "vo": "La idea final: una sola cuenta para operar en muchas redes, sin una billetera distinta para cada una."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Firma en Bitcoin",
+          "cue": "Firma"
+        },
+        {
+          "text": "Llave repartida",
+          "cue": "repartida"
+        },
+        {
+          "text": "Confianza en validadores",
+          "cue": "Confianza"
+        }
+      ],
+      "vo": "Firma en Bitcoin, llave repartida y confianza en los validadores. El video completo de Near está en el canal.",
+      "proximo": "Near: una red pensada para ser fácil (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "slug": "red-strk-cairo",
+  "titulo": "Una red que no copió a Ethereum",
+  "nivel": "Redes",
+  "descripcion": "Starknet eligió un lenguaje propio, Cairo, en vez de ser compatible con Ethereum. Qué gana y qué pierde con esa decisión.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Starknet.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cairo: por qué Starknet no copió a Ethereum | Cripto desde cero",
+    "descripcion": "UN LENGUAJE PROPIO\n\nCasi todas las capas 2 copian a Ethereum. Starknet eligió otro lenguaje: Cairo.\n\nEN ESTE VIDEO\n1. Qué es ser compatible\n2. Qué gana con Cairo\n3. Qué pierde\n\nLA IDEA CLAVE\nUn idioma hecho a medida para demostrar, a cambio de traducir todo.\n\nGLOSARIO\n- Cairo: lenguaje de programación de Starknet.\n- Compatible con Ethereum: mismas aplicaciones y direcciones que Ethereum.\n\nOJO CON\nTus billeteras de Ethereum no sirven directo en Starknet: necesitás una propia.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Starknet #Cairo #Programacion #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cairo lenguaje",
+      "starknet",
+      "compatible con ethereum",
+      "evm",
+      "programación blockchain",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "No copió",
+        "a Ethereum"
+      ],
+      "sub": "El lenguaje Cairo",
+      "icono": "computadora",
+      "orbita": [
+        "libro",
+        "red",
+        "pregunta",
+        "foco"
+      ],
+      "vo": "Casi todas las capas 2 copian a Ethereum para recibir sus aplicaciones listas. Starknet hizo otra cosa."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Cairo"
+      ],
+      "terminos": [
+        {
+          "termino": "Cairo",
+          "definicion": "Un lenguaje hecho para **demostrar**.",
+          "icono": "computadora"
+        }
+      ],
+      "vo": "Starknet usa Cairo, un lenguaje propio hecho para que todo lo que se programa se pueda demostrar fácil."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Un idioma",
+        "propio"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "Traducir todo",
+        "cue": "traducir"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "foco",
+        "label": "Idioma a medida",
+        "cue": "a medida"
+      },
+      "vo": "Es como inventar un idioma a medida: dice todo más claro, pero hay que traducir los libros de antes."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Gana y",
+        "pierde"
+      ],
+      "a": {
+        "titulo": "Gana",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Pruebas más eficientes",
+            "cue": "eficientes"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Pierde",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Aplicaciones listas",
+            "cue": "listas"
+          }
+        ]
+      },
+      "vo": "Gana pruebas más eficientes y cálculos pesados más baratos. Pierde las aplicaciones listas de Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Otra",
+        "billetera"
+      ],
+      "icono": "billetera",
+      "etiquetas": [
+        {
+          "text": "Direcciones distintas",
+          "cue": "Direcciones"
+        },
+        {
+          "text": "Billetera de Starknet",
+          "cue": "Starknet"
+        }
+      ],
+      "vo": "Para vos: las direcciones tienen otro formato y necesitás una billetera hecha para Starknet."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Al enviar",
+      "items": [
+        {
+          "text": "No mandes a una dirección de Ethereum",
+          "cue": "dirección de Ethereum"
+        },
+        {
+          "text": "Revisá la red",
+          "cue": "red"
+        }
+      ],
+      "consejo": {
+        "text": "Probá con poco.",
+        "cue": "poco"
+      },
+      "vo": "Al enviar, no mandes a una dirección de Ethereum pensando que es lo mismo. Revisá la red y probá con poco."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un lenguaje propio",
+          "cue": "propio"
+        },
+        {
+          "text": "Pruebas eficientes",
+          "cue": "eficientes"
+        },
+        {
+          "text": "Otra billetera",
+          "cue": "billetera"
+        }
+      ],
+      "vo": "Un lenguaje propio, pruebas eficientes y otra billetera. El video completo de Starknet está en el canal.",
+      "proximo": "Starknet: la red de las pruebas STARK (video completo)"
+    }
+  ]
+}

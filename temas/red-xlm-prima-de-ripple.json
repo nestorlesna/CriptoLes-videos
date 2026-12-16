@@ -1,0 +1,170 @@
+{
+  "slug": "red-xlm-prima-de-ripple",
+  "titulo": "La prima de Ripple",
+  "nivel": "Redes",
+  "descripcion": "Stellar y el XRP Ledger tienen el mismo cofundador y objetivos parecidos. En qué se parecen y en qué se separaron.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Stellar.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Stellar y Ripple: dos redes primas | Cripto desde cero",
+    "descripcion": "LA PRIMA DE RIPPLE\n\nEl mismo programador cofundó Ripple y, dos años después, Stellar.\n\nEN ESTE VIDEO\n1. Qué comparten\n2. En qué se separan\n3. Cómo están hoy\n\nLA IDEA CLAVE\nMismo origen, públicos distintos.\n\nGLOSARIO\n- Fundación sin fines de lucro: organización que no reparte ganancias.\n- Remesa: dinero enviado a otro país.\n\nOJO CON\nUn fundador famoso no garantiza nada sobre una red.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Stellar #Ripple #XRP #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "stellar vs ripple",
+      "stellar",
+      "xrp",
+      "jed mccaleb",
+      "xlm",
+      "pagos",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Dos redes",
+        "primas"
+      ],
+      "sub": "Stellar y Ripple",
+      "icono": "red",
+      "orbita": [
+        "persona",
+        "banco",
+        "mundo",
+        "cadena"
+      ],
+      "vo": "Dos redes de pagos muy conocidas tienen el mismo cofundador. Una es Ripple. La otra, Stellar."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2012 → 2014",
+      "head": [
+        "Un",
+        "fundador"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Cofunda Ripple",
+          "cue": "Ripple"
+        },
+        {
+          "text": "Se va y crea Stellar",
+          "cue": "Stellar"
+        }
+      ],
+      "vo": "Un programador cofundó Ripple en 2012. Por diferencias con sus socios se fue, y en 2014 creó Stellar."
+    },
+    {
+      "kind": "claves",
+      "badge": "COMPARTEN",
+      "head": [
+        "Lo",
+        "parecido"
+      ],
+      "items": [
+        {
+          "text": "Pagos baratos",
+          "cue": "baratos"
+        },
+        {
+          "text": "Intercambio incorporado",
+          "cue": "intercambio"
+        },
+        {
+          "text": "Sin minería",
+          "cue": "minería"
+        }
+      ],
+      "vo": "Comparten mucho: pagos rápidos y baratos, un intercambio incorporado en la red y nada de minería."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Distinto",
+        "público"
+      ],
+      "a": {
+        "titulo": "Ripple",
+        "icono": "banco",
+        "items": [
+          {
+            "text": "Bancos",
+            "cue": "Bancos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Stellar",
+        "icono": "persona",
+        "items": [
+          {
+            "text": "Personas",
+            "cue": "Personas"
+          }
+        ]
+      },
+      "vo": "Pero apuntaron a públicos distintos: Ripple, a bancos; Stellar, a personas sin banco y remesas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Empresa o",
+        "fundación"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Sin fines de lucro",
+          "cue": "lucro"
+        }
+      ],
+      "vo": "Detrás de Ripple hay una empresa. Detrás de Stellar, una fundación sin fines de lucro, con muchas monedas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Hoy"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Las dos con empresas grandes",
+          "cue": "grandes"
+        }
+      ],
+      "vo": "Hoy las dos trabajan con empresas grandes. Pero aquel origen distinto todavía se nota."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Mismo fundador",
+          "cue": "fundador"
+        },
+        {
+          "text": "Ideas parecidas",
+          "cue": "parecidas"
+        },
+        {
+          "text": "Públicos distintos",
+          "cue": "distintos"
+        }
+      ],
+      "vo": "Mismo fundador, ideas parecidas y públicos distintos. El video completo de Stellar está en el canal.",
+      "proximo": "Stellar: pagos baratos entre países (video completo)"
+    }
+  ]
+}

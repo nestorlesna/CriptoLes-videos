@@ -1,0 +1,36 @@
+TÍTULO
+Tarjeta o dólar digital: qué cambia para un comercio | Cripto desde cero
+
+DESCRIPCIÓN
+TARJETA O DÓLAR DIGITAL
+
+Un comercio cobra con tarjeta y recibe la plata días después. Con un dólar digital, en segundos.
+
+EN ESTE VIDEO
+1. Cómo viaja un pago con tarjeta
+2. Cómo viaja un dólar digital
+3. Qué se gana y qué no
+
+LA IDEA CLAVE
+Menos intermediarios, menos espera.
+
+GLOSARIO
+- Liquidación: momento en que la plata llega de verdad.
+- Intermediario: empresa que participa en el medio de un pago.
+
+OJO CON
+Un pago en blockchain no tiene contracargo: si te equivocás, no se deshace.
+
+SERIE LAS GRANDES REDES · Video completo: Tempo: la red de pagos de Stripe (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Tempo #Pagos #Stripe #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+pagos con stablecoins, tarjeta vs cripto, stripe, tempo, liquidación, comercios cripto, criptomonedas en español, cripto desde cero, las grandes redes

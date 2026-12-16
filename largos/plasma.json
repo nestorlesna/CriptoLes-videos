@@ -1,0 +1,757 @@
+{
+  "slug": "plasma",
+  "titulo": "Plasma: una red hecha para dólares digitales",
+  "red": "Plasma",
+  "color": "#1FBF8F",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Aptos: la otra hija de Diem",
+  "miniatura": {
+    "ticker": "XPL",
+    "titulo": [
+      "Plasma",
+      "**una red hecha para**",
+      "**dólares digitales**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Plasma explicada: una red hecha para dólares digitales | Cripto desde cero",
+    "descripcion": "Plasma — Una red pensada para mandar el dólar digital de Tether sin pagar comisión. Un lanzamiento con miles de millones en depósitos, una caída fuerte de actividad y un giro hacia ser un banco digital.\n\nVigésima séptima entrega de la serie sobre las grandes redes. Con ejemplos claros: quién paga cuando un envío es gratis, cómo funciona una capa 1 dedicada a monedas estables, cómo está armado XPL, qué pasa con la actividad cuando terminan los premios y qué significa que una red quiera ser banco.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Envío subsidiado: operación cuya comisión paga otro, no el usuario.\n• Liberación: momento en que monedas bloqueadas se pueden vender.\n• Campaña de depósitos: premios por dejar dinero en una red o aplicación.\n• Banco digital: app que ofrece cuenta y tarjeta sin sucursales.\n\nOJO CON\nGratis no es gratis: alguien paga, y las reglas del subsidio pueden cambiar. Y la actividad inflada por premios suele bajar cuando los premios terminan. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Plasma #XPL #USDT #MonedasEstables #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "plasma",
+      "plasma xpl",
+      "qué es plasma",
+      "xpl token",
+      "usdt sin comisión",
+      "tether",
+      "stablechain",
+      "monedas estables",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 27",
+        "titulo": [
+          "Plasma",
+          "**una red hecha para**",
+          "**dólares digitales**"
+        ],
+        "sub": "Mandar dólares sin comisión",
+        "ticker": "XPL",
+        "vo": "USDT, el dólar digital de Tether, es la cripto más usada del mundo para pagos. Pero mandarlo casi siempre cuesta algo, y en muchas redes tenés que tener otra moneda solo para pagar la comisión. En 2025 nació Plasma, una red pensada para que mandar USDT sea gratis. Su lanzamiento fue uno de los más ruidosos del año: miles de millones de dólares depositados antes de empezar. Después, la actividad bajó fuerte, y la empresa giró hacia algo distinto: una aplicación con cuenta y tarjeta, como un banco digital. En este video vamos a ver quién paga cuando algo es gratis, cómo funciona la red, cómo está armado su token y qué enseña la distancia entre un gran lanzamiento y el uso real. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Quién paga si es gratis?",
+              "cue": "quién paga"
+            },
+            {
+              "text": "¿Qué pasa cuando terminan los premios?",
+              "cue": "terminan los premios"
+            },
+            {
+              "text": "¿Por qué una red quiere ser banco?",
+              "cue": "banco"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: si mandar dólares es gratis, quién paga, porque alguien siempre paga. Segunda: qué pasa con una red cuando terminan los premios que atrajeron a la gente. Tercera: por qué una red que nació para ser infraestructura termina queriendo ser un banco digital. Las tres respuestas sirven para mirar cualquier red nueva con otros ojos."
+        }
+      ]
+    },
+    {
+      "titulo": "Un nombre repetido",
+      "sub": "No confundir con la idea de 2017",
+      "icono": "libro",
+      "vo": "Capítulo dos. Antes de seguir, una aclaración de nombres.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos cosas llamadas Plasma",
+          "cols": [
+            {
+              "titulo": "Plasma de 2017",
+              "icono": "libro",
+              "items": [
+                {
+                  "text": "Una idea para escalar Ethereum",
+                  "cue": "escalar Ethereum"
+                },
+                {
+                  "text": "Abandonada por los rollups",
+                  "cue": "abandonada"
+                }
+              ]
+            },
+            {
+              "titulo": "Plasma de 2025",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Una red propia",
+                  "cue": "red propia"
+                },
+                {
+                  "text": "Para dólares digitales",
+                  "cue": "para dólares digitales"
+                }
+              ]
+            }
+          ],
+          "vo": "En cripto hay dos cosas llamadas Plasma. La primera es una idea de 2017 para escalar Ethereum, propuesta por Vitalik Buterin y Joseph Poon, que después fue abandonada en favor de los rollups; la vimos en otro video del canal. La segunda, la de este video, es una red propia, lanzada en 2025, pensada para dólares digitales. No tienen nada que ver más allá del nombre. Si buscás información, fijate de cuál habla cada fuente."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Moneda estable",
+              "definicion": "Cripto que busca valer un dólar",
+              "cue": "Moneda estable"
+            },
+            {
+              "termino": "Red para monedas estables",
+              "definicion": "Red diseñada para mover dólares digitales",
+              "cue": "Red para monedas estables"
+            },
+            {
+              "termino": "Capa 1",
+              "definicion": "Red propia, con su propia seguridad",
+              "cue": "Capa 1"
+            }
+          ],
+          "vo": "Tres palabras. Moneda estable: una cripto que busca valer siempre un dólar, como USDT o USDC. Red para monedas estables: una red diseñada desde cero para mover dólares digitales, no para todo tipo de aplicaciones; en inglés las llaman stablechains, y en este tramo de la serie ya vimos Tempo y Arc. Capa 1: una red propia, que no depende de otra para su seguridad. Plasma es las tres cosas."
+        }
+      ]
+    },
+    {
+      "titulo": "De dónde sale",
+      "sub": "Cerca de Tether",
+      "icono": "cohete",
+      "vo": "Capítulo tres. Plasma nació muy cerca del emisor del dólar digital más usado.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Un lanzamiento ruidoso",
+          "eventos": [
+            {
+              "fecha": "2024",
+              "titulo": "Nace el proyecto",
+              "detalle": "Con inversores cercanos a Tether",
+              "cue": "En 2024"
+            },
+            {
+              "fecha": "jun 2025",
+              "titulo": "Campaña de depósitos",
+              "detalle": "Se llena en minutos",
+              "cue": "En junio de 2025"
+            },
+            {
+              "fecha": "sep 2025",
+              "titulo": "Red principal y XPL",
+              "detalle": "Miles de millones depositados",
+              "cue": "En septiembre de 2025"
+            },
+            {
+              "fecha": "2026",
+              "titulo": "Baja la actividad",
+              "detalle": "Y giro al banco digital",
+              "cue": "En 2026"
+            }
+          ],
+          "vo": "El proyecto nació en 2024, con inversores cercanos a Tether y a la casa de cambio vinculada con Tether, incluido el director de Tether a título personal. En junio de 2025 abrió una campaña de depósitos: prometía premios a quienes depositaran dólares digitales antes del lanzamiento, y el cupo se llenó en minutos. En septiembre de 2025 abrió la red principal y lanzó su token, XPL, con unos 2.000 millones de dólares en monedas estables desde el primer día. En 2026, la actividad bajó, y la empresa giró hacia un banco digital."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Un lanzamiento no es uso",
+          "items": [
+            {
+              "text": "Depósitos atraídos por premios",
+              "cue": "atraídos por premios"
+            },
+            {
+              "text": "El dinero puede irse rápido",
+              "cue": "rápido"
+            },
+            {
+              "text": "Las cifras del día uno engañan",
+              "cue": "día uno"
+            }
+          ],
+          "consejo": {
+            "text": "Mirá cuánto se usa la red meses después, no el día del lanzamiento.",
+            "cue": "meses después"
+          },
+          "vo": "Conviene leer esos números con cuidado. Los depósitos fueron atraídos por premios: mucha gente puso dólares esperando recibir XPL, no porque necesitara la red. Ese dinero puede irse tan rápido como llegó. Y las cifras del día uno engañan: son las más altas, y casi siempre bajan. Mirá cuánto se usa la red meses después, no el día del lanzamiento."
+        }
+      ]
+    },
+    {
+      "titulo": "Envíos sin comisión",
+      "sub": "Quién paga cuando es gratis",
+      "icono": "regalo",
+      "vo": "Capítulo cuatro. La propuesta central de Plasma: mandar USDT sin pagar.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Un envío gratis",
+          "nodos": [
+            {
+              "icono": "billetera",
+              "label": "Mandás USDT",
+              "detalle": "Un envío simple",
+              "cue": "mandás USDT"
+            },
+            {
+              "icono": "edificio",
+              "label": "La red paga la comisión",
+              "detalle": "Con un fondo propio",
+              "cue": "paga"
+            },
+            {
+              "icono": "persona",
+              "label": "Llega completo",
+              "cue": "completo"
+            }
+          ],
+          "token": {
+            "ticker": "USDT",
+            "until": "end"
+          },
+          "vo": "Así funciona. Mandás USDT con un envío simple, de una billetera a otra. La comisión existe, porque los validadores tienen que cobrar, pero la paga la red, con un fondo propio destinado a eso. Tu destinatario recibe el monto completo, y vos no necesitás tener ninguna otra moneda. Para alguien que solo quiere mandar dólares, es mucho más simple que la mayoría de las redes."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Gratis no es gratis",
+          "items": [
+            {
+              "text": "Solo envíos simples",
+              "cue": "simples"
+            },
+            {
+              "text": "Hay límites por usuario",
+              "cue": "límites por usuario"
+            },
+            {
+              "text": "El subsidio puede cambiar",
+              "cue": "puede cambiar"
+            }
+          ],
+          "consejo": {
+            "text": "Alguien siempre paga: preguntate quién y hasta cuándo.",
+            "cue": "hasta cuándo"
+          },
+          "vo": "Pero gratis no es gratis. Solo los envíos simples de USDT son gratuitos: cualquier otra cosa, como usar una aplicación, se paga, en XPL o en otras monedas aceptadas. Hay límites por usuario, para que nadie abuse llenando la red de envíos. Y el subsidio puede cambiar, porque depende de un fondo que se gasta. Alguien siempre paga: preguntate quién y hasta cuándo."
+        },
+        {
+          "kind": "glosario",
+          "head": "Dos palabras",
+          "terminos": [
+            {
+              "termino": "Subsidio",
+              "definicion": "Cuando otro paga parte de tu costo",
+              "cue": "Subsidio"
+            },
+            {
+              "termino": "Patrocinador de comisiones",
+              "definicion": "Sistema que paga la comisión por vos",
+              "cue": "Patrocinador de comisiones"
+            }
+          ],
+          "vo": "Dos palabras. Subsidio: cuando otro paga parte de tu costo; en Plasma, la red paga la comisión de los envíos simples. Patrocinador de comisiones: el sistema técnico que lo hace posible, un contrato que paga la comisión por vos si tu operación cumple ciertas reglas. Otras redes tienen sistemas parecidos, pero Plasma lo puso en el centro de su propuesta. La pregunta de fondo es si ese subsidio se puede sostener con el tiempo."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona",
+      "sub": "Una capa 1 con un ojo en Bitcoin",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Qué hay debajo de Plasma.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cuatro piezas",
+          "capas": [
+            {
+              "titulo": "Consenso rápido",
+              "detalle": "Confirmación en segundos",
+              "icono": "rayo",
+              "cue": "consenso rápido"
+            },
+            {
+              "titulo": "Compatible con Ethereum",
+              "detalle": "Mismas herramientas",
+              "icono": "codigo",
+              "cue": "Ethereum"
+            },
+            {
+              "titulo": "Fondo de comisiones",
+              "detalle": "Paga los envíos simples",
+              "icono": "alcancia",
+              "cue": "fondo de comisiones"
+            },
+            {
+              "titulo": "Puente con Bitcoin",
+              "detalle": "Planificado",
+              "icono": "bitcoin",
+              "cue": "puente con Bitcoin"
+            }
+          ],
+          "vo": "Por dentro hay cuatro piezas. Un consenso rápido, de la familia de los que usan pocos validadores que votan en rondas, con confirmaciones en segundos. Compatibilidad con Ethereum, para que las mismas herramientas y aplicaciones funcionen. El fondo de comisiones, que paga los envíos simples. Y un puente con Bitcoin, planificado, para traer bitcoin a la red y anotar periódicamente el estado de Plasma en Bitcoin, como una constancia extra."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Consenso por rondas",
+              "definicion": "Validadores que votan cada bloque en pocas rondas",
+              "cue": "Consenso por rondas"
+            },
+            {
+              "termino": "Anclar en Bitcoin",
+              "definicion": "Guardar periódicamente una huella del estado de la red en Bitcoin",
+              "cue": "Anclar en Bitcoin"
+            },
+            {
+              "termino": "Bitcoin puenteado",
+              "definicion": "Ficha que representa un bitcoin guardado por un puente",
+              "cue": "Bitcoin puenteado"
+            }
+          ],
+          "vo": "Tres palabras técnicas. Consenso por rondas: validadores que votan cada bloque en pocas rondas de mensajes, y cuando suficientes están de acuerdo, el bloque queda final; es rápido, pero funciona mejor con pocos validadores. Anclar en Bitcoin: guardar cada tanto una huella del estado de la red dentro de un bloque de Bitcoin, como una constancia difícil de borrar. Bitcoin puenteado: una ficha que representa un bitcoin guardado por un puente, con los riesgos que vimos en Starknet."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Plasma frente a Tron",
+          "cols": [
+            {
+              "titulo": "Tron",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Donde más USDT circula",
+                  "cue": "más USDT circula"
+                },
+                {
+                  "text": "Comisión con energía o TRX",
+                  "cue": "energía"
+                }
+              ]
+            },
+            {
+              "titulo": "Plasma",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Hecha solo para USDT",
+                  "cue": "solo"
+                },
+                {
+                  "text": "Envíos simples gratis",
+                  "cue": "envíos simples gratis"
+                }
+              ]
+            }
+          ],
+          "vo": "Su competidor natural es Tron, que vimos en otro video: es la red por donde más USDT circula, sobre todo en pagos entre personas y en países con monedas débiles. En Tron, la comisión se paga con energía o con TRX. Plasma quiere quedarse con ese uso ofreciendo envíos simples gratis y una red hecha solo para eso. Cambiar la costumbre de millones de personas no es fácil: Tron tiene años de ventaja y está en todas las casas de cambio."
+        }
+      ]
+    },
+    {
+      "titulo": "El token XPL",
+      "sub": "Cantidad, liberaciones y recompensas",
+      "icono": "moneda",
+      "vo": "Capítulo seis. Si los envíos son gratis, ¿para qué sirve XPL?",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "XPL en números",
+          "datos": [
+            {
+              "valor": "10.000 M",
+              "etiqueta": "XPL en total",
+              "cue": "10.000 millones"
+            },
+            {
+              "valor": "1.000 M",
+              "etiqueta": "liberados en julio de 2026",
+              "cue": "1.000 millones"
+            },
+            {
+              "valor": "mensual",
+              "etiqueta": "liberación de equipo e inversores desde octubre de 2026",
+              "cue": "cada mes"
+            }
+          ],
+          "vo": "XPL tiene un total de 10.000 millones de unidades. Sirve para pagar comisiones de lo que no está subsidiado, para la seguridad de la red y como recompensa. Su calendario es importante: en julio de 2026 se liberaron 1.000 millones, el diez por ciento del total, que eran de compradores de la venta en Estados Unidos. Y desde octubre de 2026, cada mes se liberan monedas de equipo e inversores. Eso suma oferta de forma constante."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que pesa sobre XPL",
+          "items": [
+            {
+              "text": "Liberaciones todos los meses",
+              "cue": "todos los meses"
+            },
+            {
+              "text": "Recompensas que agregan oferta",
+              "cue": "agregan oferta"
+            },
+            {
+              "text": "Poco uso propio del token",
+              "cue": "poco uso"
+            }
+          ],
+          "consejo": {
+            "text": "Si el producto es gratis, el token tiene que encontrar otro motivo de uso.",
+            "cue": "otro motivo"
+          },
+          "vo": "Hay tres cosas que pesan. Las liberaciones de todos los meses. Las recompensas, que se pagan en XPL y agregan oferta. Y el poco uso propio del token: si la función estrella de la red es mandar USDT gratis, la mayoría de los usuarios nunca necesita XPL. Si el producto es gratis, el token tiene que encontrar otro motivo de uso. Ese es el gran desafío de Plasma."
+        }
+      ]
+    },
+    {
+      "titulo": "Del lanzamiento a la realidad",
+      "sub": "Cuando terminan los premios",
+      "icono": "grafico",
+      "vo": "Capítulo siete. Lo que pasó después del lanzamiento es una lección que se repite.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Un patrón conocido",
+          "icono": "grafico",
+          "items": [
+            {
+              "text": "Premios atraen depósitos",
+              "detalle": "Mucha gente llega por el reparto",
+              "cue": "premios atraen"
+            },
+            {
+              "text": "Llega el token",
+              "detalle": "Muchos venden lo que recibieron",
+              "cue": "muchos venden"
+            },
+            {
+              "text": "Baja la actividad",
+              "detalle": "Queda el uso real",
+              "cue": "queda el uso real"
+            }
+          ],
+          "vo": "Lo que pasó sigue un patrón conocido. Los premios atraen depósitos: mucha gente llega por el reparto esperado, no por necesidad. Llega el token, y muchos venden lo que recibieron, presionando el valor. Y baja la actividad: se van los que vinieron por los premios, y queda el uso real, que suele ser mucho menor. Analistas cuestionaron cuánto se usaba la red de verdad, y el valor del token cayó fuerte durante 2026."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Para leer cualquier lanzamiento",
+          "items": [
+            {
+              "text": "Separá premios de uso",
+              "cue": "premios de uso"
+            },
+            {
+              "text": "Mirá a los seis meses",
+              "cue": "seis meses"
+            },
+            {
+              "text": "Desconfiá de cifras récord",
+              "cue": "cifras récord"
+            }
+          ],
+          "consejo": {
+            "text": "El dinero atraído por premios no es demanda real.",
+            "cue": "demanda real"
+          },
+          "vo": "La lección sirve para cualquier lanzamiento. Separá premios de uso: preguntate cuánta gente usaría la red si no hubiera recompensas. Mirá a los seis meses, no el primer día. Y desconfiá de las cifras récord, que suelen ser las primeras en caer. El dinero atraído por premios no es demanda real. Lo vimos con los puntos de Linea y lo vemos acá."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Depósitos por premio o por uso",
+          "cols": [
+            {
+              "titulo": "Por premio",
+              "icono": "regalo",
+              "items": [
+                {
+                  "text": "Llegan rápido",
+                  "cue": "llegan rápido"
+                },
+                {
+                  "text": "Se van cuando termina",
+                  "cue": "se van"
+                }
+              ]
+            },
+            {
+              "titulo": "Por uso",
+              "icono": "persona",
+              "items": [
+                {
+                  "text": "Llegan despacio",
+                  "cue": "llegan despacio"
+                },
+                {
+                  "text": "Se quedan",
+                  "cue": "se quedan"
+                }
+              ]
+            }
+          ],
+          "vo": "Una forma simple de verlo. Los depósitos por premio llegan rápido, en minutos, y se van cuando termina el premio o cuando aparece uno mejor en otra red. Los depósitos por uso llegan despacio, porque dependen de que la gente encuentre algo útil, pero se quedan. Casi todas las redes nuevas usan premios para arrancar; la pregunta es si, cuando se terminan, queda algo. En Plasma, la respuesta fue: bastante menos de lo que parecía."
+        }
+      ]
+    },
+    {
+      "titulo": "El giro hacia el banco digital",
+      "sub": "Cuenta, tarjeta y recompras",
+      "icono": "billetera",
+      "vo": "Capítulo ocho. Ante la baja de actividad, Plasma cambió de foco.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "De red a banco digital",
+          "nodos": [
+            {
+              "icono": "celular",
+              "label": "Una app con cuenta",
+              "detalle": "En dólares digitales",
+              "cue": "una app"
+            },
+            {
+              "icono": "billetera",
+              "label": "Tarjeta para gastar",
+              "detalle": "En comercios comunes",
+              "cue": "tarjeta"
+            },
+            {
+              "icono": "edificio",
+              "label": "Cuentas para empresas",
+              "detalle": "Desde diciembre de 2026",
+              "cue": "empresas"
+            }
+          ],
+          "vo": "El giro fue hacia un banco digital: una app con cuenta en dólares digitales, que usa la red por debajo sin que el usuario la vea. Una tarjeta para gastar esos dólares en comercios comunes, y según los anuncios, en alianza con una gran empresa de pagos para más de 30 países. Y, desde diciembre de 2026, cuentas en dólares para empresas. La idea es que la red se use porque hay un producto que la gente quiere, no por los premios."
+        },
+        {
+          "kind": "ideas",
+          "head": "Lo que anunció en diciembre de 2026",
+          "icono": "moneda",
+          "items": [
+            {
+              "text": "Membresías pagadas en dólares",
+              "detalle": "Para beneficios en la app",
+              "cue": "membresía"
+            },
+            {
+              "text": "Esos ingresos recompran XPL",
+              "detalle": "En la red",
+              "cue": "recomprar XPL"
+            },
+            {
+              "text": "Fin de las recompensas en XPL",
+              "detalle": "Previsto para 2027",
+              "cue": "terminar las recompensas"
+            }
+          ],
+          "vo": "En diciembre de 2026, la empresa anunció dos cambios. Las cuotas de membresía que los usuarios pagan en dólares para tener beneficios en la app se van a usar para recomprar XPL en la red. Y planea terminar las recompensas en XPL a principios de 2027. Las dos medidas apuntan a lo mismo: dejar de agregar oferta y empezar a quitarla. Si funciona o no, depende de cuántas personas paguen esas membresías."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Un banco que no es banco",
+          "items": [
+            {
+              "text": "Sin la protección de un banco",
+              "cue": "protección"
+            },
+            {
+              "text": "Tus dólares dependen de Tether",
+              "cue": "dependen de Tether"
+            },
+            {
+              "text": "La app puede cambiar sus reglas",
+              "cue": "cambiar sus reglas"
+            }
+          ],
+          "consejo": {
+            "text": "Leé quién guarda tu dinero antes de usar una app así.",
+            "cue": "quién guarda tu dinero"
+          },
+          "vo": "Un banco digital cripto no es un banco. No tiene la protección de los depósitos que tiene un banco regulado. Tus dólares dependen de Tether y de sus reservas. Y la app puede cambiar sus reglas, comisiones o beneficios. Puede ser útil, sobre todo en países donde es difícil tener dólares, pero leé quién guarda tu dinero antes de usar una app así."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo nueve. Las monedas que más vas a ver en Plasma.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Tres nombres",
+          "monedas": [
+            {
+              "ticker": "USDT",
+              "color": "#26A17B",
+              "nombre": "USDT",
+              "rol": "El protagonista, con envíos gratis",
+              "cue": "USDT"
+            },
+            {
+              "ticker": "XPL",
+              "color": "#1FBF8F",
+              "nombre": "XPL",
+              "rol": "Comisiones, seguridad y recompensas",
+              "cue": "XPL"
+            },
+            {
+              "ticker": "BTC",
+              "color": "#F7931A",
+              "nombre": "Bitcoin puenteado",
+              "rol": "Planificado",
+              "cue": "bitcoin"
+            }
+          ],
+          "vo": "USDT es el protagonista: es el que se manda gratis, y en Plasma circula en una versión pensada para moverse entre redes. XPL paga las comisiones de lo que no está subsidiado, sostiene la seguridad y se usa en recompensas. Y el bitcoin puenteado, que la red tiene planificado, apunta a traer bitcoin para préstamos y otros usos. Como en Arc con USDC, acá la red gira alrededor de un solo dólar digital."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo diez. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Envíos simples de USDT gratis",
+                  "cue": "gratis"
+                },
+                {
+                  "text": "No necesitás otra moneda",
+                  "cue": "otra moneda"
+                },
+                {
+                  "text": "Una app fácil de usar",
+                  "cue": "app fácil"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Subsidio que puede cambiar",
+                  "cue": "puede cambiar"
+                },
+                {
+                  "text": "Mucha dependencia de Tether",
+                  "cue": "dependencia de Tether"
+                },
+                {
+                  "text": "Uso real menor al prometido",
+                  "cue": "menor"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: envíos simples de USDT gratis, sin necesitar otra moneda, y una app fácil de usar para quien solo quiere guardar y gastar dólares. En contra: el subsidio puede cambiar; hay mucha dependencia de Tether y de su entorno; y el uso real fue menor al que prometía el lanzamiento. Es un experimento interesante sobre cómo atraer usuarios comunes, que todavía tiene que demostrar que se sostiene."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Mandar USDT seguido",
+                  "cue": "mandar USDT"
+                },
+                {
+                  "text": "Probar con montos chicos",
+                  "cue": "montos chicos"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Para guardar ahorros grandes",
+                  "cue": "ahorros grandes"
+                },
+                {
+                  "text": "Si es solo por los premios",
+                  "cue": "por los premios"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para mandar USDT seguido, por ejemplo entre familiares o pagos chicos, y para probar con montos chicos. Pensalo dos veces para guardar ahorros grandes, porque se suman los riesgos de la red, de la app y del emisor, o si la usás solo por los premios: ya viste qué pasa cuando terminan."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo once. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "No es el Plasma de 2017",
+              "cue": "de 2017"
+            },
+            {
+              "text": "Envíos de USDT gratis, que alguien paga",
+              "cue": "alguien paga"
+            },
+            {
+              "text": "Un lanzamiento no es uso",
+              "cue": "no es uso"
+            },
+            {
+              "text": "XPL tiene que encontrar su motivo",
+              "cue": "su motivo"
+            },
+            {
+              "text": "El giro: un banco digital",
+              "cue": "banco digital"
+            }
+          ],
+          "proximoCue": "Aptos",
+          "vo": "Recapitulando: este Plasma no es el de 2017, es una red de 2025 para dólares digitales. Ofrece envíos de USDT gratis, que alguien paga con un fondo que se gasta. Su lanzamiento mostró que un lanzamiento no es uso: los premios atraen dinero que después se va. XPL tiene que encontrar su motivo de uso, en una red donde lo principal es gratis. Y el giro fue hacia un banco digital, con app, tarjeta y recompras. En el próximo video vamos a ver Aptos, una de las dos redes que nacieron del proyecto de moneda de Facebook. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

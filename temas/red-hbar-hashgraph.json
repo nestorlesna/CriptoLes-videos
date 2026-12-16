@@ -1,0 +1,152 @@
+{
+  "slug": "red-hbar-hashgraph",
+  "titulo": "Una red sin bloques",
+  "nivel": "Redes",
+  "descripcion": "Hedera no usa una cadena de bloques: usa un hashgraph, donde las computadoras se cuentan todo, como un chisme. Cómo llegan a un acuerdo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hedera.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Hashgraph: una red sin bloques que funciona como un chisme | Cripto desde cero",
+    "descripcion": "UNA RED SIN BLOQUES\n\nEl hashgraph de Hedera registra quién le contó qué a quién. Con eso, cada nodo calcula el mismo orden de operaciones.\n\nEN ESTE VIDEO\n1. El chisme sobre el chisme\n2. La votación virtual\n3. Qué logra\n\nLA IDEA CLAVE\nSi sabés lo que sabe cada uno, sabés cómo votaría.\n\nGLOSARIO\n- Hashgraph: grafo de quién le contó qué a quién.\n- Votación virtual: calcular el voto de otros sin preguntarles.\n\nOJO CON\nUn buen algoritmo no resuelve quién controla los nodos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hedera #Hashgraph #Consenso #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "hashgraph",
+      "hedera",
+      "consenso",
+      "gossip about gossip",
+      "hbar",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin",
+        "bloques"
+      ],
+      "sub": "El hashgraph",
+      "icono": "red",
+      "orbita": [
+        "mensaje",
+        "computadora",
+        "check",
+        "reloj"
+      ],
+      "vo": "Casi todas las redes guardan operaciones en bloques. Hedera no. Funciona como un chisme. Te explico."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "chisme"
+      ],
+      "icono": "mensaje",
+      "etiquetas": [
+        {
+          "text": "Un nodo al azar",
+          "cue": "al azar"
+        },
+        {
+          "text": "Le cuenta todo",
+          "cue": "le cuenta"
+        }
+      ],
+      "vo": "Cada nodo elige otro al azar y le cuenta todo lo que sabe."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sobre el",
+        "chisme"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Quién se lo contó",
+          "cue": "quién se lo contó"
+        },
+        {
+          "text": "Y cuándo",
+          "cue": "cuándo"
+        }
+      ],
+      "vo": "Y además le cuenta quién se lo contó a él, y cuándo. Así todos arman el mismo mapa."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Votación",
+        "virtual"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Sin mandar votos",
+          "cue": "sin mandar votos"
+        }
+      ],
+      "vo": "Con el mapa, cada nodo calcula cómo votaría el resto, sin mandar votos. Todos llegan al mismo orden."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Lo que",
+        "logra"
+      ],
+      "items": [
+        {
+          "text": "Final en segundos",
+          "cue": "segundos"
+        },
+        {
+          "text": "Sin ramas",
+          "cue": "sin ramas"
+        }
+      ],
+      "vo": "Logra operaciones finales en pocos segundos, y sin ramas que se descartan."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Algoritmo no es todo",
+      "items": [
+        {
+          "text": "¿Quién corre los nodos?",
+          "cue": "quién corre"
+        }
+      ],
+      "consejo": "Esa es la otra pregunta.",
+      "vo": "Pero un buen algoritmo no lo es todo. ¿Quién corre los nodos? En Hedera, un consejo de empresas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Chisme sobre chisme",
+          "cue": "chisme"
+        },
+        {
+          "text": "Votación virtual",
+          "cue": "votación"
+        },
+        {
+          "text": "¿Quién corre los nodos?",
+          "cue": "nodos"
+        }
+      ],
+      "vo": "Chisme sobre chisme, votación virtual, y la pregunta de quién corre los nodos. El video completo de Hedera está en el canal.",
+      "proximo": "Hedera: una red gobernada por empresas (video completo)"
+    }
+  ]
+}

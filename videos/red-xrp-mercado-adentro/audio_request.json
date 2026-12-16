@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "El equis erre pe léyer tiene un mercado de cambio incorporado desde dos mil doce. Podés cambiar una moneda por otra sin salir de la red."
+    },
+    {
+      "id": "02",
+      "text": "Una línea de confianza es el permiso para recibir un tóquen de otro. Sin esa línea, el tóquen no aparece en tu cuenta."
+    },
+    {
+      "id": "03",
+      "text": "Abrís una línea, ponés una orden, entra al libro y se cruza. Cuando hay coincidencia, el pago se liquida en la red."
+    },
+    {
+      "id": "04",
+      "text": "Es como una feria: gente que compra y vende en el mismo lugar. Acá, el lugar es la red."
+    },
+    {
+      "id": "05",
+      "text": "El libro de órdenes existe desde dos mil doce. El a eme eme llegó en dos mil veinticuatro con puls automáticos que compiten por el mejor precio."
+    },
+    {
+      "id": "06",
+      "text": "Línea de confianza es permiso, libro de órdenes abiertas y a eme eme es precio automático. Tres piezas, un solo mercado."
+    },
+    {
+      "id": "07",
+      "text": "Exchéinch incorporado desde dos mil doce, con líneas, libro y a eme eme. Todo dentro de la red. Mirá el video completo en el canal."
+    }
+  ]
+}

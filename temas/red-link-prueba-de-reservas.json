@@ -1,0 +1,170 @@
+{
+  "slug": "red-link-prueba-de-reservas",
+  "titulo": "Comprobar que el respaldo existe",
+  "nivel": "Redes",
+  "descripcion": "Un dólar digital dice tener un dólar guardado por cada moneda. La prueba de reservas lo publica y lo vigila en la blockchain. Qué muestra y qué no.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Chainlink.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Prueba de reservas: comprobar que el respaldo existe | Cripto desde cero",
+    "descripcion": "COMPROBAR QUE EL RESPALDO EXISTE\n\nMuchas monedas dicen estar respaldadas. Una prueba de reservas publica ese respaldo en la red y lo vigila.\n\nEN ESTE VIDEO\n1. Qué promete un respaldo\n2. Cómo se publica\n3. Qué no muestra\n\nLA IDEA CLAVE\nMejor que una promesa, pero no es una auditoría completa.\n\nGLOSARIO\n- Prueba de reservas: verificación automática de que un respaldo existe.\n- Respaldo: lo que sostiene el valor de una moneda.\n\nOJO CON\nLa prueba muestra lo que hay, no necesariamente lo que se debe.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Chainlink #ProofOfReserve #Stablecoins #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "prueba de reservas",
+      "proof of reserve",
+      "chainlink",
+      "stablecoins",
+      "respaldo",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Está el",
+        "respaldo?"
+      ],
+      "sub": "Prueba de reservas",
+      "icono": "banco",
+      "orbita": [
+        "billetes",
+        "lupa",
+        "check",
+        "candado"
+      ],
+      "vo": "Un dólar digital dice que guarda un dólar por cada moneda. ¿Cómo lo comprobás? Así funciona la prueba de reservas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una",
+        "promesa"
+      ],
+      "icono": "billetes",
+      "etiquetas": [
+        {
+          "text": "Un dólar guardado",
+          "cue": "un dólar guardado"
+        },
+        {
+          "text": "Por cada moneda",
+          "cue": "por cada moneda"
+        }
+      ],
+      "vo": "La promesa es simple: un dólar guardado por cada moneda emitida. Pero hasta hace poco, había que creerla."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo se",
+        "comprueba"
+      ],
+      "nodos": [
+        {
+          "icono": "banco",
+          "label": "Se mide el respaldo",
+          "cue": "mide"
+        },
+        {
+          "icono": "grupo",
+          "label": "Varios nodos lo informan",
+          "cue": "nodos"
+        },
+        {
+          "icono": "red",
+          "label": "Queda en la red",
+          "cue": "en la red"
+        }
+      ],
+      "vo": "Se mide el respaldo, varios nodos lo informan y el dato queda en la red, a la vista de todos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Freno",
+        "automático"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Si falta respaldo",
+          "cue": "falta respaldo"
+        },
+        {
+          "text": "Se frena la emisión",
+          "cue": "se frena"
+        }
+      ],
+      "vo": "Algunas monedas lo usan como freno: si falta respaldo, se frena la emisión de monedas nuevas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que no muestra",
+      "items": [
+        {
+          "text": "Deudas",
+          "cue": "deudas"
+        },
+        {
+          "text": "La calidad del respaldo",
+          "cue": "calidad"
+        }
+      ],
+      "consejo": "No es una auditoría completa.",
+      "vo": "Pero no muestra deudas ni la calidad del respaldo. Es mejor que una promesa, pero no es una auditoría completa."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Qué",
+        "mirar"
+      ],
+      "items": [
+        {
+          "text": "Si se publica",
+          "cue": "se publica"
+        },
+        {
+          "text": "Cada cuánto",
+          "cue": "cada cuánto"
+        },
+        {
+          "text": "Quién lo mide",
+          "cue": "quién lo mide"
+        }
+      ],
+      "vo": "Mirá si se publica, cada cuánto se actualiza y quién lo mide."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Respaldo a la vista",
+          "cue": "respaldo"
+        },
+        {
+          "text": "Puede frenar la emisión",
+          "cue": "frenar"
+        },
+        {
+          "text": "No es una auditoría",
+          "cue": "auditoría"
+        }
+      ],
+      "vo": "Respaldo a la vista, que puede frenar la emisión, pero no es una auditoría. El video completo de Chainlink está en el canal.",
+      "proximo": "Chainlink: el puente entre las blockchains y el mundo (video completo)"
+    }
+  ]
+}

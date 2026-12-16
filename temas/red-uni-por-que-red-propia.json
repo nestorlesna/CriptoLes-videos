@@ -1,0 +1,163 @@
+{
+  "slug": "red-uni-por-que-red-propia",
+  "titulo": "Una aplicación con su propia red",
+  "nivel": "Redes",
+  "descripcion": "Uniswap funcionaba en muchas redes, pero otros cobraban sus comisiones y ordenaban sus operaciones. Por eso armó Unichain.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Unichain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Por qué Uniswap armó su propia red | Cripto desde cero",
+    "descripcion": "UNA APLICACIÓN CON RED PROPIA\n\nUniswap generaba muchísima actividad en redes ajenas. Las comisiones se las quedaban otros.\n\nEN ESTE VIDEO\n1. Qué se iba a otros\n2. Qué gana con su red\n3. Una tendencia\n\nLA IDEA CLAVE\nComo un local que trae toda la gente al shopping, pero el alquiler lo cobra otro.\n\nGLOSARIO\n- Secuenciador: quien ordena las operaciones.\n- Superchain: redes que comparten el código de Optimism.\n\nOJO CON\nUna red de una aplicación depende mucho de esa aplicación.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Unichain #Uniswap #CapasDos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "unichain",
+      "por qué unichain",
+      "uniswap red propia",
+      "appchain",
+      "capa 2",
+      "superchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Su propia",
+        "red"
+      ],
+      "sub": "Por qué existe Unichain",
+      "icono": "red",
+      "orbita": [
+        "intercambio",
+        "edificio",
+        "moneda",
+        "cadena"
+      ],
+      "vo": "Uniswap funcionaba en muchas redes y le iba muy bien. ¿Para qué armó una red propia?"
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "El local",
+        "estrella"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "carrito",
+        "label": "Local que atrae gente",
+        "cue": "atrae"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "edificio",
+        "label": "Shopping que cobra",
+        "cue": "cobra"
+      },
+      "vo": "Es como el local estrella de un shopping: atrae a toda la gente, pero el alquiler lo cobra el shopping."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo que se",
+        "iba"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Comisiones de la red",
+          "cue": "comisiones"
+        },
+        {
+          "text": "El orden de las operaciones",
+          "cue": "orden"
+        }
+      ],
+      "vo": "En redes ajenas, otros cobraban las comisiones de la red y otros decidían el orden de las operaciones."
+    },
+    {
+      "kind": "claves",
+      "badge": "QUÉ GANA",
+      "head": [
+        "Con su",
+        "red"
+      ],
+      "items": [
+        {
+          "text": "Cobra para su comunidad",
+          "cue": "comunidad"
+        },
+        {
+          "text": "Bloques más rápidos",
+          "cue": "rápidos"
+        },
+        {
+          "text": "Reglas de orden propias",
+          "cue": "reglas"
+        }
+      ],
+      "vo": "Con su red, cobra para su comunidad, tiene bloques más rápidos y pone sus propias reglas de orden."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Con código",
+        "de Optimism"
+      ],
+      "icono": "cadena",
+      "etiquetas": [
+        {
+          "text": "En la Superchain",
+          "cue": "Superchain"
+        }
+      ],
+      "vo": "No empezó de cero: usa el código de Optimism y es parte de la Superchain, la familia de esas redes."
+    },
+    {
+      "kind": "concepto",
+      "badge": "TENDENCIA",
+      "head": [
+        "Cada vez",
+        "más"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Empresas y aplicaciones",
+          "cue": "aplicaciones"
+        }
+      ],
+      "vo": "Es una tendencia: cada vez más empresas y aplicaciones grandes prefieren tener su propia cadena."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Otros cobraban",
+          "cue": "cobraban"
+        },
+        {
+          "text": "Ahora cobra su red",
+          "cue": "red"
+        },
+        {
+          "text": "Una tendencia",
+          "cue": "tendencia"
+        }
+      ],
+      "vo": "Otros cobraban, ahora cobra su propia red, y es parte de una tendencia. El video completo de Unichain está en el canal.",
+      "proximo": "Unichain: la red de un exchange descentralizado (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+TÍTULO
+El reparto de ZK: por qué hubo tanto enojo | Cripto desde cero
+
+DESCRIPCIÓN
+UN REPARTO POLÉMICO
+
+Miles de personas usaron zkSync esperando un premio. Cuando llegó, muchos quedaron afuera.
+
+EN ESTE VIDEO
+1. Qué es un reparto
+2. Por qué hubo filtros
+3. Qué aprender
+
+LA IDEA CLAVE
+Usar una red esperando un reparto es una apuesta, no un ingreso.
+
+GLOSARIO
+- Reparto o airdrop: entrega de monedas a usuarios, sin pago directo.
+- Cuentas falsas: muchas cuentas de una misma persona para cobrar varias veces.
+
+OJO CON
+Los falsos repartos son una de las estafas más comunes: nunca conectes tu billetera a un sitio que no sea el oficial.
+
+SERIE LAS GRANDES REDES · Video completo: zkSync: pruebas matemáticas en vez de confianza (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#zkSync #Airdrop #ZK #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+zksync airdrop, zk token, airdrop polémica, cuentas falsas, sybil, zksync, criptomonedas en español, cripto desde cero, las grandes redes

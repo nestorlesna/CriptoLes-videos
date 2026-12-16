@@ -1,0 +1,148 @@
+{
+  "slug": "red-mega-token-con-metas",
+  "titulo": "Un token que se libera con metas",
+  "nivel": "Redes",
+  "descripcion": "Más de la mitad de MEGA se libera solo si la red cumple metas de uso. Qué es un KPI y por qué no es una garantía.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · MegaETH.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "MEGA: un token que se libera con metas | Cripto desde cero",
+    "descripcion": "UN TOKEN CON METAS\n\nCasi todos los tokens se liberan con el paso del tiempo. MEGA, en buena parte, con metas de uso.\n\nEN ESTE VIDEO\n1. Qué es un calendario de liberación\n2. Qué cambia con metas\n3. Qué límites tiene\n\nLA IDEA CLAVE\nEl reparto acompaña al crecimiento, si las metas son honestas.\n\nGLOSARIO\n- KPI: meta medible de uso.\n- Liberación: momento en que unas monedas bloqueadas se pueden vender.\n\nOJO CON\nLas metas de uso se pueden inflar con actividad artificial.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#MegaETH #MEGA #Tokenomics #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "mega token",
+      "megaeth",
+      "kpi",
+      "tokenomics",
+      "liberación de tokens",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un token",
+        "con metas"
+      ],
+      "sub": "El reparto de MEGA",
+      "icono": "moneda",
+      "orbita": [
+        "grafico",
+        "reloj",
+        "check",
+        "candado"
+      ],
+      "vo": "Casi todos los tokens se liberan con el paso del tiempo. El de MegaETH, en buena parte, con metas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo",
+        "habitual"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Pasa el tiempo, se libera",
+          "cue": "tiempo"
+        }
+      ],
+      "vo": "Lo habitual: hay un calendario, pasa el tiempo y se liberan monedas que estaban bloqueadas."
+    },
+    {
+      "kind": "concepto",
+      "badge": "53,3 %",
+      "head": [
+        "En",
+        "MEGA"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Recompensas atadas a metas",
+          "cue": "metas"
+        }
+      ],
+      "vo": "En MEGA, el 53,3 % del total quedó para recompensas que solo se liberan si la red cumple metas de uso."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "KPI"
+      ],
+      "terminos": [
+        {
+          "termino": "KPI",
+          "definicion": "Una **meta medible**, como usuarios u operaciones.",
+          "icono": "check"
+        }
+      ],
+      "vo": "Esas metas se llaman KPI: indicadores medibles, como cantidad de usuarios o de operaciones."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Primera",
+        "meta"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Diez aplicaciones",
+          "cue": "Diez"
+        }
+      ],
+      "vo": "El token recién se lanzó en abril de 2026, cuando diez aplicaciones cumplieron la primera meta."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Los límites",
+      "items": [
+        {
+          "text": "Las metas se pueden inflar",
+          "cue": "inflar"
+        },
+        {
+          "text": "Hay otras monedas",
+          "cue": "otras"
+        }
+      ],
+      "consejo": {
+        "text": "Buena idea no es garantía."
+      },
+      "vo": "Los límites: las metas se pueden inflar con actividad artificial, y hay otras monedas con su calendario."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Liberación con metas",
+          "cue": "metas"
+        },
+        {
+          "text": "Más de la mitad",
+          "cue": "mitad"
+        },
+        {
+          "text": "No es garantía",
+          "cue": "garantía"
+        }
+      ],
+      "vo": "Liberación con metas, más de la mitad del total y ninguna garantía. El video completo de MegaETH está en el canal.",
+      "proximo": "MegaETH: la apuesta por el tiempo real (video completo)"
+    }
+  ]
+}

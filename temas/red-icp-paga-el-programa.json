@@ -1,0 +1,151 @@
+{
+  "slug": "red-icp-paga-el-programa",
+  "titulo": "Una red donde el usuario no paga",
+  "nivel": "Redes",
+  "descripcion": "En Ethereum, cada operación la paga el usuario. En Internet Computer, paga el programa con ciclos. Cómo funciona el gas al revés.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Internet Computer.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Internet Computer: el gas al revés, donde paga el programa | Cripto desde cero",
+    "descripcion": "UNA RED DONDE EL USUARIO NO PAGA\n\nEn Internet Computer, los programas pagan su uso con ciclos. El usuario entra gratis, como en cualquier página.\n\nEN ESTE VIDEO\n1. Quién paga en Ethereum\n2. Quién paga acá\n3. Qué pasa si se acaba\n\nLA IDEA CLAVE\nGratis para el usuario, no para el creador.\n\nGLOSARIO\n- Ciclos: el combustible de los programas.\n- Gas al revés: modelo donde paga el programa.\n\nOJO CON\nUna app gratis depende de que alguien siga pagando. Preguntá quién la mantiene.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#InternetComputer #ICP #Ciclos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "internet computer",
+      "reverse gas",
+      "ciclos icp",
+      "icp",
+      "comisiones",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Gratis",
+        "para vos"
+      ],
+      "sub": "Gas al revés",
+      "icono": "regalo",
+      "orbita": [
+        "moneda",
+        "computadora",
+        "persona",
+        "alcancia"
+      ],
+      "vo": "En casi todas las redes, cada clic te cuesta una comisión. En Internet Computer, no. ¿Quién paga?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Ethereum"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Paga el usuario",
+          "cue": "paga el usuario"
+        }
+      ],
+      "vo": "En Ethereum paga el usuario: necesitás la moneda de la red para hacer cualquier cosa."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Acá",
+        "paga el programa"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Con ciclos",
+          "cue": "ciclos"
+        }
+      ],
+      "vo": "En Internet Computer paga el programa, con un combustible llamado ciclos."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "De dónde",
+        "salen"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "ICP",
+          "cue": "ICP"
+        },
+        {
+          "icono": "cruz",
+          "label": "Se queman",
+          "cue": "quema"
+        },
+        {
+          "icono": "alcancia",
+          "label": "Ciclos",
+          "cue": "ciclos"
+        }
+      ],
+      "vo": "El creador quema ICP y recibe ciclos a precio estable, para cargar su programa."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Si se",
+        "acaban"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Se congela",
+          "cue": "se congela"
+        }
+      ],
+      "vo": "Si los ciclos se acaban, el programa se congela hasta que alguien lo recargue."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "¿Quién la mantiene?",
+      "items": [
+        {
+          "text": "Alguien paga",
+          "cue": "alguien paga"
+        }
+      ],
+      "consejo": "Preguntá antes de guardar datos.",
+      "vo": "Gratis para vos, pero alguien paga. Preguntá quién mantiene la app antes de guardar datos importantes."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Paga el programa",
+          "cue": "programa"
+        },
+        {
+          "text": "Ciclos",
+          "cue": "ciclos"
+        },
+        {
+          "text": "Alguien paga",
+          "cue": "paga"
+        }
+      ],
+      "vo": "Paga el programa, con ciclos, y alguien siempre paga. El video completo de Internet Computer está en el canal.",
+      "proximo": "Internet Computer: una nube en la blockchain (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+TÍTULO
+El mercado de votos de Berachain | Cripto desde cero
+
+DESCRIPCIÓN
+MERCADO DE VOTOS
+
+Las aplicaciones pagaban para que los premios fueran a sus pozos.
+
+EN ESTE VIDEO
+1. Quién pagaba
+2. Quién elegía
+3. Qué generó
+
+LA IDEA CLAVE
+Los premios iban a quien más pagaba.
+
+GLOSARIO
+- Incentivo: pago para que alguien haga algo.
+- Validador: quien confirma los bloques.
+
+OJO CON
+Si para entender cómo ganás hace falta un diagrama, desconfiá.
+
+SERIE LAS GRANDES REDES · Video completo: Berachain: liquidez como garantía (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Berachain #DeFi #Incentivos #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+berachain, bribes, mercado de votos, incentivos defi, proof of liquidity, bera, criptomonedas en español, cripto desde cero, las grandes redes

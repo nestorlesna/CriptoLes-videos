@@ -1,0 +1,148 @@
+{
+  "slug": "red-mon-una-sola-caja",
+  "titulo": "Ethereum tiene una sola caja",
+  "nivel": "Redes",
+  "descripcion": "Ethereum procesa las operaciones de a una, como un súper con una sola caja. Monad quiere abrir muchas. El problema: que dos no cobren lo mismo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Monad.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Monad: Ethereum con muchas cajas | Cripto desde cero",
+    "descripcion": "UNA SOLA CAJA\n\nEthereum procesa todo de a una. Monad quiere hacerlo todo a la vez.\n\nEN ESTE VIDEO\n1. Por qué de a una\n2. Qué cambia en paralelo\n3. Cuál es el problema\n\nLA IDEA CLAVE\nAbrir cajas es fácil; que dos no cobren lo mismo, no.\n\nGLOSARIO\n- Ejecución en serie: procesar de a una.\n- Ejecución en paralelo: procesar muchas a la vez.\n\nOJO CON\nUna red más rápida no es automáticamente más segura.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monad #Ethereum #Paralelo #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "monad",
+      "ejecución paralela",
+      "ethereum velocidad",
+      "evm paralela",
+      "mon",
+      "escalabilidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una sola",
+        "caja"
+      ],
+      "sub": "Ethereum y Monad",
+      "icono": "carrito",
+      "orbita": [
+        "grupo",
+        "reloj",
+        "computadora",
+        "cohete"
+      ],
+      "vo": "Ethereum procesa sus operaciones como un supermercado con una sola caja. Todos hacen la fila."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "De",
+        "a una"
+      ],
+      "terminos": [
+        {
+          "termino": "Ejecución en serie",
+          "definicion": "Procesar las operaciones **de a una**.",
+          "icono": "reloj"
+        }
+      ],
+      "vo": "Se llama ejecución en serie: de a una, en orden. Es simple y todos llegan al mismo resultado."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Muchas",
+        "cajas"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Monad ejecuta en paralelo",
+          "cue": "ejecuta"
+        }
+      ],
+      "vo": "Monad quiere abrir muchas cajas: ejecutar muchas operaciones a la vez, en una red compatible con Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "problema"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Dos cobran lo mismo",
+          "cue": "mismo"
+        }
+      ],
+      "vo": "El problema: si dos cajeros descuentan del mismo saldo al mismo tiempo, la cuenta se rompe."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "solución"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Revisa y rehace",
+          "cue": "rehace"
+        }
+      ],
+      "vo": "La solución de Monad: ejecuta todo a la vez, revisa los choques y rehace solo esos, en orden."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Rápida no es segura",
+      "items": [
+        {
+          "text": "Seguridad propia",
+          "cue": "propia"
+        },
+        {
+          "text": "No es Ethereum",
+          "cue": "Ethereum"
+        }
+      ],
+      "consejo": {
+        "text": "Confirmá en qué red estás."
+      },
+      "vo": "Ojo: rápida no es automáticamente segura. Monad tiene su propia seguridad, no la de Ethereum."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Una caja",
+          "cue": "caja"
+        },
+        {
+          "text": "Muchas cajas",
+          "cue": "Muchas"
+        },
+        {
+          "text": "Cuidado con los choques",
+          "cue": "choques"
+        }
+      ],
+      "vo": "Una caja, muchas cajas y cuidado con los choques. El video completo de Monad está en el canal.",
+      "proximo": "Monad: Ethereum en paralelo (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+TÍTULO
+Sei: una cuenta con dos direcciones | Cripto desde cero
+
+DESCRIPCIÓN
+DOS DIRECCIONES
+
+Tenías una cuenta, pero dos direcciones distintas. ¿Cuál dabas para cobrar?
+
+EN ESTE VIDEO
+1. Cómo eran
+2. Por qué confundían
+3. Cómo se resolvió
+
+LA IDEA CLAVE
+Cada formato extra es una oportunidad de equivocarse.
+
+GLOSARIO
+- Dirección: el número de tu cuenta en una red.
+- Vincular: conectar dos direcciones como de la misma cuenta.
+
+OJO CON
+Antes de cobrar o enviar, confirmá el formato de dirección que acepta la otra parte.
+
+SERIE LAS GRANDES REDES · Video completo: Sei: de red de trading a red compatible con Ethereum (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Sei #Direcciones #Seguridad #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+sei, direcciones cripto, sei evm, 0x, billetera, errores al enviar, criptomonedas en español, cripto desde cero, las grandes redes

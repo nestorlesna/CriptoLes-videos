@@ -1,0 +1,169 @@
+{
+  "slug": "red-ltc-campo-de-pruebas",
+  "titulo": "La red que probó primero",
+  "nivel": "Redes",
+  "descripcion": "SegWit se activó en Litecoin meses antes que en Bitcoin, y los primeros pagos con Lightning se probaron ahí. Por qué una red chica sirve de laboratorio.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Litecoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Litecoin, el campo de pruebas de Bitcoin | Cripto desde cero",
+    "descripcion": "LA RED QUE PROBÓ PRIMERO\n\nLitecoin activó SegWit en mayo de 2017, meses antes que Bitcoin, y sirvió para probar pagos con Lightning.\n\nEN ESTE VIDEO\n1. Qué es SegWit\n2. Por qué primero en Litecoin\n3. Qué se aprendió\n\nLA IDEA CLAVE\nUna red con menos en juego puede probar lo que otra no se anima.\n\nGLOSARIO\n- SegWit: mejora que separa las firmas de las operaciones.\n- Lightning: red de pagos rápidos por encima de la cadena.\n\nOJO CON\nQue algo funcione en una red chica no garantiza que funcione igual en una grande.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Litecoin #SegWit #Lightning #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "litecoin",
+      "segwit",
+      "lightning network",
+      "bitcoin",
+      "ltc",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Probó",
+        "primero"
+      ],
+      "sub": "Litecoin y Bitcoin",
+      "icono": "foco",
+      "orbita": [
+        "bitcoin",
+        "red",
+        "check",
+        "reloj"
+      ],
+      "vo": "Hay mejoras de Bitcoin que primero se probaron en otra red. ¿Cuál, y por qué? Te cuento."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "SegWit"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "Separa las firmas",
+          "cue": "separa las firmas"
+        },
+        {
+          "text": "Abre la puerta a Lightning",
+          "cue": "Lightning"
+        }
+      ],
+      "vo": "SegWit es una mejora que separa las firmas de las operaciones y abre la puerta a la red Lightning."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Quién",
+        "primero"
+      ],
+      "a": {
+        "titulo": "Litecoin",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "Mayo de 2017",
+            "cue": "mayo de 2017"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Agosto, tras una pelea",
+            "cue": "agosto"
+          }
+        ]
+      },
+      "vo": "Litecoin la activó en mayo de 2017. Bitcoin, recién en agosto, tras una pelea que partió la red."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Pagos",
+        "Lightning"
+      ],
+      "icono": "intercambio",
+      "etiquetas": [
+        {
+          "text": "Pagos de prueba",
+          "cue": "de prueba"
+        },
+        {
+          "text": "Entre dos redes",
+          "cue": "entre"
+        }
+      ],
+      "vo": "Ese año también se hicieron pagos Lightning de prueba, incluso intercambios entre Bitcoin y Litecoin."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Por qué",
+        "sirve"
+      ],
+      "items": [
+        {
+          "text": "Menos en juego",
+          "cue": "menos en juego"
+        },
+        {
+          "text": "Mismo código",
+          "cue": "el código"
+        },
+        {
+          "text": "Dinero real",
+          "cue": "dinero real"
+        }
+      ],
+      "vo": "Sirve porque hay menos en juego, el código es casi el mismo y se prueba con dinero real."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Un límite",
+      "items": [
+        {
+          "text": "Red chica no es red grande",
+          "cue": "red chica"
+        }
+      ],
+      "consejo": "Probado no es garantizado.",
+      "vo": "Un límite: lo que funciona en una red chica no siempre funciona igual en una grande. Probado no es garantizado."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "SegWit primero",
+          "cue": "SegWit"
+        },
+        {
+          "text": "Lightning de prueba",
+          "cue": "Lightning"
+        },
+        {
+          "text": "Laboratorio real",
+          "cue": "laboratorio"
+        }
+      ],
+      "vo": "SegWit primero, Lightning de prueba: Litecoin como laboratorio real. El video completo de Litecoin está en el canal.",
+      "proximo": "Litecoin: la plata digital (video completo)"
+    }
+  ]
+}

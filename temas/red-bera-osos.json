@@ -1,0 +1,149 @@
+{
+  "slug": "red-bera-osos",
+  "titulo": "Una red que nació de dibujos de osos",
+  "nivel": "Redes",
+  "descripcion": "Berachain empezó como una broma de una colección de dibujos de osos y terminó siendo una red con 100 millones de inversión.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Berachain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Berachain: de dibujos de osos a una red | Cripto desde cero",
+    "descripcion": "DE OSOS A UNA RED\n\nUna colección de dibujos, una broma y, años después, una red con inversores grandes.\n\nEN ESTE VIDEO\n1. De dónde viene\n2. Quiénes la hicieron\n3. Qué conviene saber\n\nLA IDEA CLAVE\nUna broma puede volverse un proyecto serio, con riesgos serios.\n\nGLOSARIO\n- Colección digital: dibujos únicos registrados en una blockchain.\n- Seudónimo: nombre inventado para no mostrar la identidad.\n\nOJO CON\nCon fundadores anónimos, confiás en un sistema sin caras.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Berachain #Historia #BERA #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "berachain",
+      "bong bears",
+      "historia berachain",
+      "nft",
+      "bera",
+      "fundadores anónimos",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una red",
+        "de osos"
+      ],
+      "sub": "El origen de Berachain",
+      "icono": "regalo",
+      "orbita": [
+        "persona",
+        "moneda",
+        "cohete",
+        "pregunta"
+      ],
+      "vo": "Hay redes que nacen en universidades. Esta nació de una colección de dibujos de osos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2021",
+      "head": [
+        "Una",
+        "colección"
+      ],
+      "icono": "regalo",
+      "etiquetas": [
+        {
+          "text": "Dibujos de osos",
+          "cue": "osos"
+        }
+      ],
+      "vo": "En 2021 se vendió una colección de dibujos de osos, como tantas de esa época del mundo cripto."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "broma"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Una red para osos",
+          "cue": "red"
+        }
+      ],
+      "vo": "Sus creadores empezaron a bromear con una red para osos. La broma se volvió un proyecto."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2024",
+      "head": [
+        "Inversores",
+        "grandes"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "100 millones",
+          "cue": "100"
+        }
+      ],
+      "vo": "En 2024 consiguieron una ronda de 100 millones de dólares. Y en 2025 abrió la red principal."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Fundadores",
+        "con seudónimo"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Sin caras públicas"
+        }
+      ],
+      "vo": "Sus fundadores usan seudónimos: no se sabe públicamente quiénes son."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Qué conviene saber",
+      "items": [
+        {
+          "text": "Confiás sin caras",
+          "cue": "caras"
+        },
+        {
+          "text": "Mirá quién controla"
+        }
+      ],
+      "consejo": {
+        "text": "Un dato, no una condena.",
+        "cue": "dato"
+      },
+      "vo": "Conviene saberlo: confiás en un sistema sin caras. No es una condena, pero es un dato a tener en cuenta."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Dibujos de osos",
+          "cue": "osos"
+        },
+        {
+          "text": "Una broma seria",
+          "cue": "broma"
+        },
+        {
+          "text": "Sin caras",
+          "cue": "caras"
+        }
+      ],
+      "vo": "Dibujos de osos, una broma que se puso seria y fundadores sin caras. El video completo de Berachain está en el canal.",
+      "proximo": "Berachain: liquidez como garantía (video completo)"
+    }
+  ]
+}

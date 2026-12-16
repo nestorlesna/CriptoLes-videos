@@ -1,0 +1,36 @@
+TÍTULO
+Cómo funciona Uniswap: un pozo de dos monedas | Cripto desde cero
+
+DESCRIPCIÓN
+UN POZO DE DOS MONEDAS
+
+En Uniswap no hay nadie que te compre: hay un pozo de dos monedas y una fórmula.
+
+EN ESTE VIDEO
+1. El pozo
+2. La fórmula del precio
+3. Quién pone las monedas
+
+LA IDEA CLAVE
+Cuanto más sacás de una moneda, más cara se pone.
+
+GLOSARIO
+- Fondo de liquidez: pozo de dos monedas que permite cambiar.
+- Proveedor de liquidez: quien pone monedas en el pozo a cambio de comisiones.
+
+OJO CON
+Poner monedas en un pozo tiene riesgo: si los precios se mueven mucho, podés terminar con menos valor.
+
+SERIE LAS GRANDES REDES · Video completo: Unichain: la red de un exchange descentralizado (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Uniswap #Unichain #DeFi #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+uniswap, cómo funciona uniswap, fondo de liquidez, amm, defi, unichain, criptomonedas en español, cripto desde cero, las grandes redes

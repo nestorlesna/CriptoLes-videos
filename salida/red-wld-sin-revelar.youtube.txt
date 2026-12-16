@@ -1,0 +1,36 @@
+TÍTULO
+World ID: probar que sos humano sin decir quién sos | Cripto desde cero
+
+DESCRIPCIÓN
+PROBAR QUE SOS HUMANO SIN DECIR QUIÉN SOS
+
+El World ID usa pruebas de conocimiento cero: la app comprueba que sos una persona única sin saber cuál.
+
+EN ESTE VIDEO
+1. La prueba
+2. Un código por app
+3. Lo que no resuelve
+
+LA IDEA CLAVE
+Cada app ve un código distinto: no pueden cruzar datos.
+
+GLOSARIO
+- Conocimiento cero: probar algo sin revelar datos.
+- Nulificador: código que impide usar la prueba dos veces.
+
+OJO CON
+La matemática protege la prueba, no al aparato que te escaneó.
+
+SERIE LAS GRANDES REDES · Video completo: World Chain: probar que sos humano (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#World #WorldID #ConocimientoCero #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+world id, conocimiento cero, privacidad, worldcoin, zero knowledge, criptomonedas en español, cripto desde cero, las grandes redes

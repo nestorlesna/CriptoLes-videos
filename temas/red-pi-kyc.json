@@ -1,0 +1,144 @@
+{
+  "slug": "red-pi-kyc",
+  "titulo": "Por qué Pi te pide el documento",
+  "nivel": "Redes",
+  "descripcion": "Para pasar tu saldo de Pi a la red principal, tenés que verificar tu identidad. Qué es el KYC, quién revisa tus datos y qué cuidar.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Pi Network.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Pi Network y el KYC: por qué te pide el documento | Cripto desde cero",
+    "descripcion": "POR QUÉ PI TE PIDE EL DOCUMENTO\n\nSin verificar la identidad, el saldo de Pi no se puede migrar. Otros pioneros participan en esa revisión.\n\nEN ESTE VIDEO\n1. Qué es el KYC\n2. Quién revisa\n3. Qué cuidar\n\nLA IDEA CLAVE\nSin KYC no hay migración.\n\nGLOSARIO\n- KYC: verificación de identidad con documentos.\n- Migración: pasar el saldo de la app a la red.\n\nOJO CON\nNunca pagues a nadie por acelerar tu verificación.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#PiNetwork #KYC #Pi #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "pi network kyc",
+      "pi kyc",
+      "verificación pi",
+      "pi network",
+      "migración pi",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tu",
+        "documento"
+      ],
+      "sub": "El KYC de Pi",
+      "icono": "persona",
+      "orbita": [
+        "celular",
+        "lupa",
+        "candado",
+        "grupo"
+      ],
+      "vo": "Tocaste el botón durante años y ahora Pi te pide el documento. ¿Por qué? Y, ¿quién lo ve?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "KYC"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Verificar identidad",
+          "cue": "identidad"
+        }
+      ],
+      "vo": "KYC es verificar tu identidad, como hacen bancos y casas de cambio."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin KYC",
+        "no migrás"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "El saldo queda en la app",
+          "cue": "en la app"
+        }
+      ],
+      "vo": "Sin KYC no migrás: tu saldo queda en la app, que es solo un número de la empresa."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Quién",
+        "revisa"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Otros pioneros",
+          "cue": "otros pioneros"
+        }
+      ],
+      "vo": "Tus datos los revisan otros pioneros, junto con sistemas automáticos."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Las",
+        "quejas"
+      ],
+      "items": [
+        {
+          "text": "Demoras",
+          "cue": "demoras"
+        },
+        {
+          "text": "Datos expuestos",
+          "cue": "datos"
+        }
+      ],
+      "vo": "Las quejas: demoras de meses y la duda sobre quién ve tus datos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Nunca pagues",
+      "items": [
+        {
+          "text": "Por acelerar",
+          "cue": "acelerar"
+        }
+      ],
+      "consejo": "Es una estafa.",
+      "vo": "Y nunca pagues a nadie por acelerar tu verificación: es una estafa conocida."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Verificar identidad",
+          "cue": "identidad"
+        },
+        {
+          "text": "Para migrar",
+          "cue": "migrar"
+        },
+        {
+          "text": "Nunca pagues",
+          "cue": "pagues"
+        }
+      ],
+      "vo": "Verificar identidad para migrar, y nunca pagues por eso. El video completo de Pi Network está en el canal.",
+      "proximo": "Pi Network: minar desde el celular (video completo)"
+    }
+  ]
+}

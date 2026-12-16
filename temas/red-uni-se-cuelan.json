@@ -1,0 +1,158 @@
+{
+  "slug": "red-uni-se-cuelan",
+  "titulo": "Alguien se cuela antes que vos",
+  "nivel": "Redes",
+  "descripcion": "El orden de las operaciones vale plata: alguien ve tu cambio y se cuela antes. Qué es el MEV y cómo te puede costar dinero.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Unichain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "MEV: cuando alguien se cuela antes que vos | Cripto desde cero",
+    "descripcion": "EL QUE SE CUELA\n\nPedís un cambio, alguien lo ve, se cuela antes y vos pagás un poco más.\n\nEN ESTE VIDEO\n1. Qué es el MEV\n2. Cómo te afecta\n3. Cómo protegerte\n\nLA IDEA CLAVE\nEn la fila de un bloque, ir antes que otro puede valer plata.\n\nGLOSARIO\n- MEV: ganancia por elegir el orden de las operaciones.\n- Deslizamiento: diferencia entre el precio que viste y el que te tocó.\n\nOJO CON\nPoné siempre un deslizamiento máximo bajo en tus cambios.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#MEV #Unichain #DeFi #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "mev",
+      "qué es mev",
+      "sandwich attack",
+      "deslizamiento",
+      "uniswap",
+      "unichain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Alguien se",
+        "cuela"
+      ],
+      "sub": "El orden vale plata",
+      "icono": "reloj",
+      "orbita": [
+        "persona",
+        "alerta",
+        "moneda",
+        "grupo"
+      ],
+      "vo": "Pedís cambiar monedas. Alguien ve tu pedido, se cuela antes y vos terminás pagando más. ¿Cómo?"
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "pasa"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Pedís un cambio",
+          "cue": "Pedís"
+        },
+        {
+          "icono": "alerta",
+          "label": "Alguien compra antes",
+          "cue": "compra antes"
+        },
+        {
+          "icono": "moneda",
+          "label": "Vende después",
+          "cue": "vende"
+        }
+      ],
+      "vo": "Pedís un cambio grande. Alguien compra antes y sube el precio. Vos pagás más, y esa persona vende después."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "MEV"
+      ],
+      "terminos": [
+        {
+          "termino": "MEV",
+          "definicion": "Ganancia por **elegir el orden** de las operaciones.",
+          "icono": "reloj"
+        }
+      ],
+      "vo": "Esa ganancia por elegir el orden de las operaciones tiene nombre: MEV. Mueve mucho dinero."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Quién",
+        "pierde?"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Usuarios comunes"
+        }
+      ],
+      "vo": "Casi siempre pierde un usuario común, que ni se entera: solo ve un precio un poco peor."
+    },
+    {
+      "kind": "concepto",
+      "badge": "UNICHAIN",
+      "head": [
+        "Bloques",
+        "a ciegas"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Armado en hardware seguro",
+          "cue": "hardware"
+        }
+      ],
+      "vo": "Unichain intenta frenarlo armando los bloques a ciegas, en hardware seguro que no deja espiar."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Para protegerte",
+      "items": [
+        {
+          "text": "Deslizamiento máximo bajo",
+          "cue": "deslizamiento"
+        },
+        {
+          "text": "Cambios grandes en partes",
+          "cue": "Cambios"
+        }
+      ],
+      "consejo": {
+        "text": "Revisá el deslizamiento antes de firmar.",
+        "cue": "Revisá"
+      },
+      "vo": "Para protegerte: poné un deslizamiento máximo bajo y dividí los cambios grandes. Revisalo antes de firmar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "El orden vale plata",
+          "cue": "orden"
+        },
+        {
+          "text": "Alguien se cuela",
+          "cue": "cuela"
+        },
+        {
+          "text": "Poné un límite",
+          "cue": "límite"
+        }
+      ],
+      "vo": "El orden vale plata, alguien se cuela y vos podés poner un límite. El video completo de Unichain está en el canal.",
+      "proximo": "Unichain: la red de un exchange descentralizado (video completo)"
+    }
+  ]
+}

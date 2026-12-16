@@ -1,0 +1,173 @@
+{
+  "slug": "red-ltc-mineria-de-dos",
+  "titulo": "Minar dos monedas con el mismo trabajo",
+  "nivel": "Redes",
+  "descripcion": "La mayoría de los mineros de Litecoin mina también Dogecoin al mismo tiempo, sin trabajo extra. Cómo funciona el minado conjunto.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Litecoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Minado conjunto: cómo Litecoin y Dogecoin se minan a la vez | Cripto desde cero",
+    "descripcion": "MINAR DOS MONEDAS CON EL MISMO TRABAJO\n\nLitecoin y Dogecoin usan la misma fórmula de minado. Desde 2014, un mismo trabajo sirve para las dos.\n\nEN ESTE VIDEO\n1. La misma fórmula\n2. Un trabajo, dos premios\n3. Por qué le sirvió a Dogecoin\n\nLA IDEA CLAVE\nUna red chica toma prestada la seguridad de los mineros de otra.\n\nGLOSARIO\n- Scrypt: la fórmula de minado que comparten.\n- Minado conjunto: minar dos redes con un solo trabajo.\n\nOJO CON\nSi los mismos mineros aseguran dos redes, las dos dependen de ese grupo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Litecoin #Dogecoin #Mineria #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "minado conjunto",
+      "merged mining",
+      "litecoin",
+      "dogecoin",
+      "scrypt",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Dos",
+        "monedas"
+      ],
+      "sub": "Con el mismo trabajo",
+      "icono": "intercambio",
+      "orbita": [
+        "moneda",
+        "computadora",
+        "bloques",
+        "regalo"
+      ],
+      "vo": "Hay mineros que cobran en dos monedas haciendo el trabajo una sola vez. ¿Cómo? Te cuento."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La misma",
+        "fórmula"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Scrypt",
+          "cue": "Scrypt"
+        },
+        {
+          "text": "Litecoin y Dogecoin",
+          "cue": "Litecoin y Dogecoin"
+        }
+      ],
+      "vo": "Litecoin y Dogecoin usan la misma fórmula de minado, llamada Scrypt."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Un trabajo,",
+        "dos premios"
+      ],
+      "nodos": [
+        {
+          "icono": "computadora",
+          "label": "Mina una vez",
+          "cue": "una vez"
+        },
+        {
+          "icono": "bloques",
+          "label": "Vale para las dos",
+          "cue": "las dos"
+        },
+        {
+          "icono": "moneda",
+          "label": "Cobra doble",
+          "cue": "cobra"
+        }
+      ],
+      "vo": "El minero trabaja una vez, ese trabajo vale para las dos redes y cobra en ambas monedas."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Un",
+        "viaje"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Un repartidor",
+        "cue": "repartidor"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "regalo",
+        "label": "Dos paquetes",
+        "cue": "dos paquetes"
+      },
+      "nota": {
+        "text": "Mismo viaje, dos cobros.",
+        "cue": "mismo viaje"
+      },
+      "vo": "Es como un repartidor que lleva dos paquetes al mismo edificio: mismo viaje, dos cobros."
+    },
+    {
+      "kind": "concepto",
+      "badge": "DESDE 2014",
+      "head": [
+        "Le sirvió",
+        "a Dogecoin"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Más mineros",
+          "cue": "más mineros"
+        },
+        {
+          "text": "Más seguridad",
+          "cue": "seguridad"
+        }
+      ],
+      "vo": "Desde 2014, eso le dio a Dogecoin más mineros y más seguridad de la que tendría sola."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "La otra cara",
+      "items": [
+        {
+          "text": "Los mismos mineros",
+          "cue": "los mismos"
+        },
+        {
+          "text": "Asegurando dos redes",
+          "cue": "dos redes"
+        }
+      ],
+      "consejo": "Las dos dependen del mismo grupo.",
+      "vo": "La otra cara: los mismos mineros asegurando dos redes. Las dos dependen del mismo grupo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Misma fórmula",
+          "cue": "fórmula"
+        },
+        {
+          "text": "Un trabajo, dos premios",
+          "cue": "premios"
+        },
+        {
+          "text": "Mismo grupo de mineros",
+          "cue": "mineros"
+        }
+      ],
+      "vo": "Misma fórmula, un trabajo, dos premios y el mismo grupo de mineros. El video completo de Litecoin está en el canal.",
+      "proximo": "Litecoin: la plata digital (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "slug": "red-mega-dolar-propio",
+  "titulo": "Una red con su propio dólar",
+  "nivel": "Redes",
+  "descripcion": "MegaETH tiene USDm, un dólar digital cuyas ganancias se usan para recomprar su token. Cómo funciona y qué mirar.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · MegaETH.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "USDm: el dólar digital de MegaETH | Cripto desde cero",
+    "descripcion": "UN DÓLAR PROPIO\n\nLas reservas de un dólar digital generan ganancias. En MegaETH, esas ganancias vuelven al token.\n\nEN ESTE VIDEO\n1. Cómo gana un emisor\n2. Qué hace USDm\n3. Qué mirar\n\nLA IDEA CLAVE\nNormalmente la ganancia se la queda el emisor; acá se usa para recomprar.\n\nGLOSARIO\n- Moneda estable: cripto que busca valer un dólar.\n- Reservas: lo que respalda cada moneda estable.\n\nOJO CON\nAntes de usar un dólar digital, mirá quién lo emite y qué lo respalda.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#MegaETH #USDm #MonedasEstables #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "usdm",
+      "megaeth",
+      "stablecoin",
+      "moneda estable",
+      "dólar digital",
+      "recompra",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Su propio",
+        "dólar"
+      ],
+      "sub": "USDm en MegaETH",
+      "icono": "billete",
+      "orbita": [
+        "moneda",
+        "edificio",
+        "red",
+        "alcancia"
+      ],
+      "vo": "Cuando usás un dólar digital, alguien gana plata con sus reservas. En MegaETH, eso va a otro lado."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cómo gana",
+        "un emisor"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Las reservas rinden",
+          "cue": "rinden"
+        }
+      ],
+      "vo": "Las reservas que respaldan un dólar digital se invierten, por ejemplo en bonos, y rinden intereses."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Lo",
+        "habitual"
+      ],
+      "icono": "alcancia",
+      "etiquetas": [
+        {
+          "text": "Gana la empresa",
+          "cue": "empresa"
+        }
+      ],
+      "vo": "Lo habitual es que esa ganancia se la quede la empresa que emite el dólar digital."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "En",
+        "MegaETH"
+      ],
+      "nodos": [
+        {
+          "icono": "billete",
+          "label": "USDm se usa",
+          "cue": "USDm"
+        },
+        {
+          "icono": "edificio",
+          "label": "Las reservas rinden",
+          "cue": "reservas"
+        },
+        {
+          "icono": "moneda",
+          "label": "Se recompra MEGA",
+          "cue": "recompra"
+        }
+      ],
+      "vo": "En MegaETH, USDm se usa en la red, sus reservas rinden y la fundación usa esos ingresos para recomprar MEGA."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Qué mirar",
+      "items": [
+        {
+          "text": "Quién lo emite",
+          "cue": "emite"
+        },
+        {
+          "text": "Qué lo respalda",
+          "cue": "respalda"
+        }
+      ],
+      "consejo": {
+        "text": "La recompra puede cambiar.",
+        "cue": "cambiar"
+      },
+      "vo": "Qué mirar: quién lo emite y qué lo respalda. Y recordá que la recompra no es una promesa: puede cambiar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "No es",
+        "USDC"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "Dólares distintos",
+          "cue": "distintos"
+        }
+      ],
+      "vo": "Ojo: USDm no es USDC ni USDT. Son dólares digitales distintos, con emisores y riesgos distintos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un dólar propio",
+          "cue": "propio"
+        },
+        {
+          "text": "Ganancias que recompran",
+          "cue": "recompran"
+        },
+        {
+          "text": "Mirá el respaldo",
+          "cue": "respaldo"
+        }
+      ],
+      "vo": "Un dólar propio, ganancias que recompran y un respaldo que hay que mirar. El video completo de MegaETH está en el canal.",
+      "proximo": "MegaETH: la apuesta por el tiempo real (video completo)"
+    }
+  ]
+}

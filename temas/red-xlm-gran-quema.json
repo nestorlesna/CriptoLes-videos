@@ -1,0 +1,154 @@
+{
+  "slug": "red-xlm-gran-quema",
+  "titulo": "La mitad de las monedas, quemadas",
+  "nivel": "Redes",
+  "descripcion": "En 2019 la fundación de Stellar quemó 55.000 millones de XLM, casi la mitad del total. Qué dice eso de quién tenía las monedas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Stellar.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Stellar quemó la mitad de sus monedas | Cripto desde cero",
+    "descripcion": "LA GRAN QUEMA\n\nEn 2019, una fundación quemó casi la mitad de todas las monedas de su red en un solo día.\n\nEN ESTE VIDEO\n1. Qué se quemó\n2. Por qué la fundación tenía tanto\n3. Qué no cambia\n\nLA IDEA CLAVE\nQuemar no cambia quién decide.\n\nGLOSARIO\n- Quemar: destruir monedas enviándolas a un lugar sin salida.\n- Inflación: creación de monedas nuevas con el tiempo.\n\nOJO CON\nSi una sola organización puede quemar la mitad, es porque tenía la mitad.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Stellar #XLM #Quema #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "stellar",
+      "xlm quema",
+      "stellar burn 2019",
+      "xlm",
+      "tokenomics",
+      "fundación stellar",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La mitad,",
+        "quemada"
+      ],
+      "sub": "Stellar, 2019",
+      "icono": "moneda",
+      "orbita": [
+        "alerta",
+        "edificio",
+        "grafico",
+        "candado"
+      ],
+      "vo": "En 2019, una fundación quemó casi la mitad de todas las monedas de su red. En un solo día."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2019",
+      "head": [
+        "55.000",
+        "millones"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "De unos 105.000 millones",
+          "cue": "105.000"
+        }
+      ],
+      "vo": "Se quemaron 55.000 millones de XLM, de unos 105.000 millones que existían en ese momento."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿De quién",
+        "eran?"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "De la fundación",
+          "cue": "fundación"
+        }
+      ],
+      "vo": "Eran de la fundación, que los guardaba para regalos y programas que nunca usaron todo eso."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Fin de la",
+        "inflación"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Ya no se crean nuevas",
+          "cue": "nuevas"
+        }
+      ],
+      "vo": "Ese mismo año también terminó la inflación: ya no se crean monedas nuevas. Hoy hay unos 50.000 millones."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que muestra",
+      "items": [
+        {
+          "text": "Una sola organización tenía la mitad",
+          "cue": "mitad"
+        },
+        {
+          "text": "Igual conserva mucho",
+          "cue": "conserva"
+        }
+      ],
+      "consejo": {
+        "text": "Quemar no cambia quién decide.",
+        "cue": "decide"
+      },
+      "vo": "Lo que muestra: una sola organización tenía la mitad y todavía conserva mucho. Quemar no cambia quién decide."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Qué",
+        "mirar"
+      ],
+      "items": [
+        {
+          "text": "Quién tiene cuánto",
+          "cue": "Quién"
+        },
+        {
+          "text": "Quién puede decidir",
+          "cue": "Quién"
+        }
+      ],
+      "vo": "Para vos: en cualquier red, mirá quién tiene cuántas monedas y quién puede tomar decisiones así."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Media red quemada",
+          "cue": "quemada"
+        },
+        {
+          "text": "Sin inflación",
+          "cue": "inflación"
+        },
+        {
+          "text": "Mucho poder concentrado",
+          "cue": "poder"
+        }
+      ],
+      "vo": "Media red quemada, fin de la inflación y mucho poder concentrado. El video completo de Stellar está en el canal.",
+      "proximo": "Stellar: pagos baratos entre países (video completo)"
+    }
+  ]
+}

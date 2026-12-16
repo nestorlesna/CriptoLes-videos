@@ -1,0 +1,159 @@
+{
+  "slug": "red-zks-etapa-cero",
+  "titulo": "Mucha matemática, poca independencia",
+  "nivel": "Redes",
+  "descripcion": "zkSync usa pruebas matemáticas y aun así estaba en la etapa cero a fines de 2026. Por qué la seguridad no es solo matemática.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · zkSync.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Por qué zkSync está en la etapa cero? | Cripto desde cero",
+    "descripcion": "ETAPA CERO\n\nUna red con pruebas matemáticas puede estar por debajo de una red optimista en independencia. Te explico por qué.\n\nEN ESTE VIDEO\n1. Qué son las etapas\n2. Por qué zkSync está en cero\n3. Qué es la ventana de salida\n\nLA IDEA CLAVE\nSi el que cambia las reglas puede hacerlo de un día para otro, la matemática no alcanza.\n\nGLOSARIO\n- Etapa: nivel de independencia de una capa 2 frente a su equipo.\n- Ventana de salida: tiempo para irte antes de un cambio de código.\n\nOJO CON\nUna red en etapa cero depende de que el equipo actúe bien.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#zkSync #CapasDos #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "zksync etapa 0",
+      "etapas capa 2",
+      "l2beat",
+      "seguridad capa 2",
+      "zksync",
+      "rollup zk",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Etapa",
+        "cero"
+      ],
+      "sub": "Matemática y gobierno",
+      "icono": "pregunta",
+      "orbita": [
+        "check",
+        "escudo",
+        "llave",
+        "grupo"
+      ],
+      "vo": "zkSync usa pruebas matemáticas. Y aun así, a fines de 2026 estaba en la etapa más baja de independencia."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Las",
+        "etapas"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Cero, uno y dos",
+          "cue": "Cero"
+        },
+        {
+          "text": "Cuánto depende del equipo",
+          "cue": "depende"
+        }
+      ],
+      "vo": "Las etapas van de cero a dos y miden cuánto depende una capa 2 de su equipo. Cero es la que más depende."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El código",
+        "se cambia"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Rápido",
+          "cue": "rápido"
+        },
+        {
+          "text": "Sin tiempo para salir",
+          "cue": "salir"
+        }
+      ],
+      "vo": "En zkSync, el equipo puede cambiar el código rápido, sin darte tiempo suficiente para salir antes."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "El árbitro",
+        "y el reglamento"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "check",
+        "label": "Árbitro perfecto",
+        "cue": "árbitro"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "libro",
+        "label": "Reglamento cambiante",
+        "cue": "reglamento"
+      },
+      "vo": "Es como un árbitro perfecto con un reglamento que alguien puede cambiar en el entretiempo."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Ventana de",
+        "salida"
+      ],
+      "terminos": [
+        {
+          "termino": "Ventana de salida",
+          "definicion": "Tiempo para **irte** antes de un cambio.",
+          "icono": "reloj"
+        }
+      ],
+      "vo": "La ventana de salida es el tiempo para irte antes de que un cambio entre en vigor. Más larga, más protección."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA CLAVE",
+      "head": [
+        "No solo",
+        "matemática"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Quién cambia las reglas",
+          "cue": "reglas"
+        }
+      ],
+      "vo": "La seguridad no es solo matemática: también importa quién puede cambiar las reglas y con cuánto aviso."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Pruebas fuertes",
+          "cue": "fuertes"
+        },
+        {
+          "text": "Código que se cambia rápido",
+          "cue": "rápido"
+        },
+        {
+          "text": "Etapa cero",
+          "cue": "cero"
+        }
+      ],
+      "vo": "Pruebas fuertes, código que se cambia rápido y, por eso, etapa cero. El video completo de zkSync está en el canal.",
+      "proximo": "zkSync: pruebas matemáticas en vez de confianza (video completo)"
+    }
+  ]
+}

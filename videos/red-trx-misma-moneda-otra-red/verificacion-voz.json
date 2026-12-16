@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "6c8ef3f1b246cdf6496544d96db39b3c943b43de",
+  "esperado": "El mismo dólar digital existe en Tron, en Ethereum y en otras redes. Mandarlo por la equivocada puede hacerte perder todo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El mismo dólar digital existe en Tron, en Ethereum y en otras redes. Mandarlo por la equivocada puede hacerte perder todo."
+ },
+ "02": {
+  "sha": "c8c9392ef8745e79b26bba02604c5ad0b5d6fb97",
+  "esperado": "USDT no vive en un solo lugar: hay una versión en cada red, con su propio formato y su propio estándar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "USDT no vive en un solo lugar, hay una versión en cada red, con su propio formato y su propio estándar."
+ },
+ "03": {
+  "sha": "0e235de26394089b70e552bf6ac2c0d6729d4484",
+  "esperado": "Elegís la red. Revisás el estándar. Copiás la dirección. Enviás.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Elegís la red, revisás el estándar, copías la dirección, envías."
+ },
+ "04": {
+  "sha": "222cf57e3d3a46e114d34acd4cec6ce093ae4e92",
+  "esperado": "La red Tron usa direcciones TRC-20, con comisiones bajas. Ethereum usa ERC-20, otra red y otro formato.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La red Tron usa direcciones TRC-20 con comisiones bajas. Ethereum usa ERC-20, otra red y otro formato."
+ },
+ "05": {
+  "sha": "c638b1720e1d1fb5b6b8a7ed46a2fa856887298e",
+  "esperado": "El error clásico: misma moneda, otra red. La billetera no siempre frena y lo perdido no vuelve.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El error clásico, misma moneda, otra red. La billetera no siempre frena y lo perdido no vuelve."
+ },
+ "06": {
+  "sha": "f68a478b9fe0501bab14eef8537f068e1c4e1e6b",
+  "esperado": "Antes de enviar, chequeá tres cosas: red correcta, estándar correcto y dirección completa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Antes de enviar, chequea tres cosas, red correcta, estándar correcto y dirección completa."
+ },
+ "07": {
+  "sha": "400fcbeac0016bb4e9d27e39ba79eb587d160d85",
+  "esperado": "La misma moneda puede vivir en varias redes. Revisá siempre. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La misma moneda puede vivir en varias redes, revisa siempre. Mira el video completo en el canal."
+ }
+}

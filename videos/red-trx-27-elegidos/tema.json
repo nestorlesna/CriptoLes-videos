@@ -1,0 +1,187 @@
+{
+  "slug": "red-trx-27-elegidos",
+  "titulo": "Los 27 que producen los bloques",
+  "nivel": "Redes",
+  "descripcion": "Participación delegada: votás a quién produce bloques. Rápido, pero en pocas manos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Tron.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Los 27 que producen los bloques en Tron | Cripto desde cero",
+    "descripcion": "LOS 27 ELEGIDOS DE TRON\n\nEn Tron no compiten miles de mineros: veintisiete elegidos producen todos los bloques. Es rápido y barato, pero concentra el poder.\n\nEN ESTE VIDEO\n1. Qué es la participación delegada\n2. Cómo se eligen los 27\n3. El riesgo de que pocos decidan\n\nLA IDEA CLAVE\nMenos validadores, más velocidad. Más validadores, más resistencia a la censura.\n\nGLOSARIO\n- Superrepresentante: uno de los 27 validadores de Tron.\n- Participación delegada: votás con monedas congeladas.\n\nOJO CON\nRápido no es lo mismo que descentralizado: pocos validadores pueden censurar o pausar la red.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tron #Validadores #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "validadores tron",
+      "superrepresentantes",
+      "participación delegada",
+      "cómo funciona tron",
+      "27 validadores",
+      "dpos",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "27",
+        "elegidos"
+      ],
+      "sub": "Votás quién produce bloques",
+      "icono": "grupo",
+      "orbita": [
+        "grupo",
+        "check",
+        "bloque",
+        "reloj"
+      ],
+      "vo": "En Tron no compiten miles de mineros. Veintisiete elegidos producen todos los bloques."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Participación",
+        "delegada"
+      ],
+      "sub": "Votás con TRX congelado",
+      "icono": "grupo",
+      "orbita": [
+        "moneda",
+        "check",
+        "grupo",
+        "bloque"
+      ],
+      "vo": "Se llama participación delegada: congelás TRX, votás y elegís a los que producen bloques."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "se elige"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "Congelás TRX",
+          "cue": "Congelás TRX"
+        },
+        {
+          "icono": "check",
+          "label": "Votás",
+          "cue": "Votás"
+        },
+        {
+          "icono": "grafico",
+          "label": "Los 27 más votados",
+          "cue": "veintisiete más votados"
+        },
+        {
+          "icono": "bloque",
+          "label": "Producen bloques",
+          "cue": "producen los bloques"
+        }
+      ],
+      "vo": "Congelás TRX. Votás. Quedan los veintisiete más votados. Ellos producen los bloques."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Rápido",
+        "o repartido"
+      ],
+      "a": {
+        "titulo": "Tron",
+        "icono": "red",
+        "items": [
+          {
+            "text": "27 validadores",
+            "cue": "veintisiete validadores"
+          },
+          {
+            "text": "Bloques de 3 s",
+            "cue": "tres segundos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Ethereum",
+        "icono": "cadena",
+        "items": [
+          {
+            "text": "Cientos de miles",
+            "cue": "cientos de miles"
+          },
+          {
+            "text": "Más lento",
+            "cue": "más lento"
+          }
+        ]
+      },
+      "vo": "Tron tiene veintisiete validadores y bloques de tres segundos. Ethereum tiene cientos de miles y es más lento."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Junta",
+        "chica"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grupo",
+        "label": "Junta de 27",
+        "cue": "junta de veintisiete"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "edificio",
+        "label": "Asamblea enorme",
+        "cue": "asamblea enorme"
+      },
+      "nota": {
+        "text": "Decide rápido, pero **pocos** pueden parar todo.",
+        "cue": "pocos pueden parar"
+      },
+      "vo": "Es como una junta de veintisiete contra una asamblea enorme. Decide rápido, pero pocos pueden parar todo."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "El",
+        "riesgo"
+      ],
+      "titulo": "Pocas manos",
+      "items": [
+        {
+          "text": "Pueden censurar",
+          "cue": "pueden censurar"
+        },
+        {
+          "text": "Pueden pausar la red",
+          "cue": "pausar la red"
+        }
+      ],
+      "consejo": "Rápido no es lo mismo que descentralizado.",
+      "vo": "El riesgo: pocos validadores pueden censurar o pausar la red. Rápido no es lo mismo que descentralizado."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "27 superrepresentantes",
+        "Votás con TRX congelado",
+        "Rápido, pero concentrado"
+      ],
+      "proximo": "Tron: la ruta del dólar digital (video completo)",
+      "vo": "Tron elige veintisiete validadores por voto. Mirá el video completo en el canal."
+    }
+  ]
+}

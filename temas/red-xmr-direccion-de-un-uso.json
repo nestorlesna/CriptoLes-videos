@@ -1,0 +1,151 @@
+{
+  "slug": "red-xmr-direccion-de-un-uso",
+  "titulo": "Una dirección nueva para cada pago",
+  "nivel": "Redes",
+  "descripcion": "En Monero publicás una sola dirección, pero cada pago llega a una dirección distinta que nadie puede unir con la tuya. Cómo funciona.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Monero.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Direcciones de un solo uso: cómo Monero esconde quién recibe | Cripto desde cero",
+    "descripcion": "UNA DIRECCIÓN NUEVA PARA CADA PAGO\n\nEn Monero, quien te paga calcula una dirección nueva para ese pago. En la cadena no aparece la tuya.\n\nEN ESTE VIDEO\n1. La dirección publicada\n2. La dirección de un uso\n3. Cómo la reconocés\n\nLA IDEA CLAVE\nPublicás una, recibís en miles distintas.\n\nGLOSARIO\n- Dirección de un solo uso: dirección nueva por cada pago.\n- Clave privada: lo que te permite reconocer y gastar.\n\nOJO CON\nEn Bitcoin, reusar una dirección facilita que te rastreen. Usá una nueva para cada pago.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monero #Direcciones #Privacidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "stealth address",
+      "dirección de un solo uso",
+      "monero",
+      "privacidad",
+      "xmr",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una",
+        "por pago"
+      ],
+      "sub": "Direcciones de un uso",
+      "icono": "etiqueta",
+      "orbita": [
+        "llave",
+        "lupa",
+        "persona",
+        "candado"
+      ],
+      "vo": "En Monero publicás una sola dirección, pero nunca recibís ahí. ¿Cómo puede ser? Te explico."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Publicás",
+        "una"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Siempre la misma",
+          "cue": "la misma"
+        }
+      ],
+      "vo": "Vos publicás una dirección, siempre la misma, por ejemplo en tu perfil o en una factura."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Te pagan",
+          "cue": "te paga"
+        },
+        {
+          "icono": "computadora",
+          "label": "Calcula una nueva",
+          "cue": "calcula"
+        },
+        {
+          "icono": "bloques",
+          "label": "Va a la cadena",
+          "cue": "cadena"
+        }
+      ],
+      "vo": "Quien te paga calcula una dirección nueva a partir de la tuya, y esa es la que va a la cadena."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Nadie",
+        "la une"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "No se parece a la tuya",
+          "cue": "no se parece"
+        }
+      ],
+      "vo": "Esa dirección nueva no se parece a la tuya: nadie puede unirlas mirando la cadena."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Solo",
+        "vos"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Con tu clave",
+          "cue": "tu clave"
+        }
+      ],
+      "vo": "Solo vos, con tu clave, reconocés que ese pago es tuyo."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "En Bitcoin",
+      "items": [
+        {
+          "text": "Reusar direcciones",
+          "cue": "reusar"
+        }
+      ],
+      "consejo": "Usá una nueva por pago.",
+      "vo": "En Bitcoin, reusar direcciones facilita el rastreo. Allá, usá una nueva para cada pago."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Publicás una",
+          "cue": "publicás"
+        },
+        {
+          "text": "Recibís en otra",
+          "cue": "recibís"
+        },
+        {
+          "text": "Solo vos la reconocés",
+          "cue": "reconocés"
+        }
+      ],
+      "vo": "Publicás una, recibís en otra, y solo vos la reconocés. El video completo de Monero está en el canal.",
+      "proximo": "Monero: la moneda que esconde todo (video completo)"
+    }
+  ]
+}

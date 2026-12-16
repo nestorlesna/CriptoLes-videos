@@ -1,0 +1,36 @@
+TÍTULO
+Sub-bloques: confirmaciones en una fracción de segundo | Cripto desde cero
+
+DESCRIPCIÓN
+BLOQUES DENTRO DE BLOQUES
+
+En Unichain, tu cambio se confirma antes de que se cierre el bloque. Son los sub-bloques.
+
+EN ESTE VIDEO
+1. Qué es un sub-bloque
+2. Por qué importa en un cambio
+3. Qué no garantiza
+
+LA IDEA CLAVE
+Como los resultados parciales de una elección: llegan antes que el conteo final.
+
+GLOSARIO
+- Sub-bloque: confirmación parcial antes del bloque completo.
+- Finalidad: cuando una operación ya no se puede deshacer.
+
+OJO CON
+Una confirmación rápida no es lo mismo que una operación final en Ethereum.
+
+SERIE LAS GRANDES REDES · Video completo: Unichain: la red de un exchange descentralizado (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Unichain #Bloques #CapasDos #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+unichain, flashblocks, sub bloques, velocidad blockchain, capa 2, uniswap, criptomonedas en español, cripto desde cero, las grandes redes

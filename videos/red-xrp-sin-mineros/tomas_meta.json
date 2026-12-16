@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 7.507,
+    "score": 0.955,
+    "faltan": [],
+    "oido": "El XRP Layer no tiene mineros, se pone de acuerdo con listas de validadores de confianza. Te lo explico en un minuto."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.574,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un validador es un nodo que revisa transacciones y vota por el próximo libro. No compite, compara y confirma."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.523,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como una mesa de jurados, cada uno revisa y compara, y al final necesitan un acuerdo amplio, no unanimidad."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.998,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cada validador propone, comparan en rondas. Cuando más del 80% coincide, el libro nuevo queda cerrado."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.741,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Bitcoin usa mineros y energía. XRP usa listas de validadores casi sin energía y cierra en segundos."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.537,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El riesgo está en la lista. Con más del 20% caído, la red se frena. La confianza no es gratis."
+  },
+  {
+    "id": "07",
+    "duration_s": 7.139,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Sin mineros, con listas de confianza y un acuerdo de más del 80%. Mira el video completo en el canal."
+  }
+]

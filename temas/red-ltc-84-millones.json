@@ -1,0 +1,162 @@
+{
+  "slug": "red-ltc-84-millones",
+  "titulo": "84 millones y un halving cada cuatro años",
+  "nivel": "Redes",
+  "descripcion": "Litecoin tiene un tope de 84 millones de monedas y corta su emisión a la mitad cada cuatro años. El próximo halving es en 2027.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Litecoin.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El halving de Litecoin: 84 millones y el próximo en 2027 | Cripto desde cero",
+    "descripcion": "84 MILLONES Y UN HALVING CADA CUATRO AÑOS\n\nLitecoin emite monedas nuevas en cada bloque, y esa cantidad se corta a la mitad cada 840.000 bloques.\n\nEN ESTE VIDEO\n1. Por qué 84 millones\n2. Cómo baja la emisión\n3. El próximo halving\n\nLA IDEA CLAVE\nCuatro veces más bloques, cuatro veces más monedas.\n\nGLOSARIO\n- Halving: corte a la mitad de la emisión.\n- Emisión: monedas nuevas que crea la red.\n\nOJO CON\nUn halving no garantiza que suba el precio: es un cambio conocido de antemano.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Litecoin #Halving #LTC #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "halving litecoin",
+      "litecoin 2027",
+      "litecoin",
+      "84 millones",
+      "ltc",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "84",
+        "millones"
+      ],
+      "sub": "El halving de Litecoin",
+      "icono": "reloj",
+      "orbita": [
+        "moneda",
+        "bloques",
+        "grafico",
+        "bitcoin"
+      ],
+      "vo": "Bitcoin tendrá 21 millones de monedas. Litecoin, 84 millones. ¿Por qué justo cuatro veces más?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cuatro veces",
+        "más"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "Bloques cada 2,5 minutos",
+          "cue": "bloques"
+        },
+        {
+          "text": "Monedas por cuatro",
+          "cue": "cuatro"
+        }
+      ],
+      "vo": "Porque hace bloques cuatro veces más seguido, y cada bloque crea monedas: cuatro veces más monedas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "halving"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Cada 840.000 bloques",
+          "cue": "840.000"
+        },
+        {
+          "text": "Unos cuatro años",
+          "cue": "cuatro años"
+        }
+      ],
+      "vo": "Cada 840.000 bloques, unos cuatro años, la emisión por bloque se corta a la mitad."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "bajó"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "50 al principio",
+          "cue": "50"
+        },
+        {
+          "icono": "moneda",
+          "label": "6,25 desde 2023",
+          "cue": "2023"
+        },
+        {
+          "icono": "moneda",
+          "label": "3,125 en 2027",
+          "cue": "2027"
+        }
+      ],
+      "vo": "Empezó en 50 por bloque. Desde 2023 son 6,25, y el próximo halving, en 2027, la deja en 3,125."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Lo que",
+        "importa"
+      ],
+      "items": [
+        {
+          "text": "Se sabe de antemano",
+          "cue": "de antemano"
+        },
+        {
+          "text": "Nadie lo decide en el momento",
+          "cue": "nadie"
+        }
+      ],
+      "vo": "Lo que importa: se sabe de antemano, porque está en el código, y nadie lo decide en el momento."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Halving y precio",
+      "items": [
+        {
+          "text": "No garantiza nada",
+          "cue": "no garantiza"
+        }
+      ],
+      "consejo": "Desconfiá de quien lo vende como seguro.",
+      "vo": "Un halving no garantiza nada sobre el precio. Desconfiá de quien lo vende como ganancia segura."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "84 millones",
+          "cue": "84 millones"
+        },
+        {
+          "text": "Mitad cada cuatro años",
+          "cue": "mitad"
+        },
+        {
+          "text": "Próximo en 2027",
+          "cue": "2027"
+        }
+      ],
+      "vo": "84 millones de tope, emisión a la mitad cada cuatro años y halving en 2027. El video completo de Litecoin está en el canal.",
+      "proximo": "Litecoin: la plata digital (video completo)"
+    }
+  ]
+}

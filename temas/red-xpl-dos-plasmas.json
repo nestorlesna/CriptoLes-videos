@@ -1,0 +1,150 @@
+{
+  "slug": "red-xpl-dos-plasmas",
+  "titulo": "Dos cosas llamadas Plasma",
+  "nivel": "Redes",
+  "descripcion": "En cripto, Plasma es una idea de 2017 para escalar Ethereum y también una red de 2025 para dólares digitales. No son lo mismo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Plasma.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Plasma: dos cosas con el mismo nombre | Cripto desde cero",
+    "descripcion": "DOS PLASMAS\n\nSi buscás Plasma, vas a encontrar dos cosas distintas. Conviene no mezclarlas.\n\nEN ESTE VIDEO\n1. El Plasma de 2017\n2. El Plasma de 2025\n3. Cómo no confundirlas\n\nLA IDEA CLAVE\nMismo nombre, nada en común.\n\nGLOSARIO\n- Rollup: capa 2 que publica sus datos en Ethereum.\n- Capa 1: red propia, con su propia seguridad.\n\nOJO CON\nUn nombre conocido puede hacerte creer que un proyecto tiene una historia que no tiene.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Plasma #Ethereum #CapasDos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "plasma",
+      "plasma ethereum",
+      "plasma xpl",
+      "escalabilidad",
+      "rollups",
+      "nombres cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Dos",
+        "Plasmas"
+      ],
+      "sub": "Un nombre repetido",
+      "icono": "pregunta",
+      "orbita": [
+        "libro",
+        "red",
+        "lupa",
+        "cadena"
+      ],
+      "vo": "En cripto hay dos cosas llamadas Plasma. Y no tienen nada que ver entre sí."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2017",
+      "head": [
+        "Una",
+        "idea"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Para escalar Ethereum",
+          "cue": "escalar"
+        }
+      ],
+      "vo": "La primera es una idea de 2017 para escalar Ethereum, propuesta por Vitalik Buterin y otro investigador."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Quedó",
+        "atrás"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Ganaron los rollups",
+          "cue": "rollups"
+        }
+      ],
+      "vo": "Esa idea quedó atrás: ganaron los rollups, las capas 2 que hoy usan casi todas las redes de Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2025",
+      "head": [
+        "Una",
+        "red"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Para dólares digitales",
+          "cue": "dólares"
+        }
+      ],
+      "vo": "La segunda es una red de 2025, hecha para mandar dólares digitales sin comisión. Es otra cosa."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Cuidado al buscar",
+      "items": [
+        {
+          "text": "Fijate la fecha",
+          "cue": "fecha"
+        },
+        {
+          "text": "Fijate de qué habla",
+          "cue": "habla"
+        }
+      ],
+      "consejo": {
+        "text": "Mismo nombre, otra historia.",
+        "cue": "historia"
+      },
+      "vo": "Cuidado al buscar: fijate la fecha y de cuál habla cada fuente. Mismo nombre, otra historia."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Nombres",
+        "repetidos"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Pasa seguido",
+          "cue": "seguido"
+        }
+      ],
+      "vo": "Pasa seguido en cripto: nombres reciclados que hacen creer que un proyecto tiene más historia."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Una idea de 2017",
+          "cue": "idea"
+        },
+        {
+          "text": "Una red de 2025",
+          "cue": "red"
+        },
+        {
+          "text": "No mezclarlas"
+        }
+      ],
+      "vo": "Una idea de 2017, una red de 2025 y nada que mezclar. El video completo de Plasma está en el canal.",
+      "proximo": "Plasma: una red hecha para dólares digitales (video completo)"
+    }
+  ]
+}

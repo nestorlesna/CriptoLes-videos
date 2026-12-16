@@ -1,0 +1,36 @@
+TÍTULO
+Pruebas de conocimiento cero explicadas con una cueva | Cripto desde cero
+
+DESCRIPCIÓN
+PROBAR ALGO SIN MOSTRARLO
+
+Las pruebas de conocimiento cero permiten demostrar que algo es cierto sin revelar nada más. Zcash las usa para esconder operaciones.
+
+EN ESTE VIDEO
+1. El ejemplo de la cueva
+2. Cómo se usa en Zcash
+3. Dónde más se usa
+
+LA IDEA CLAVE
+Se prueba que es cierto, y nada más.
+
+GLOSARIO
+- Conocimiento cero: probar algo sin revelar datos.
+- zk-SNARK: un tipo de prueba corta y rápida.
+
+OJO CON
+Que una red use estas pruebas no la hace privada por sí sola: depende de cómo se usen.
+
+SERIE LAS GRANDES REDES · Video completo: Zcash: privacidad con pruebas matemáticas (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Zcash #ConocimientoCero #ZK #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+conocimiento cero, zero knowledge, zk snarks, zcash, pruebas zk, criptomonedas en español, cripto desde cero, las grandes redes

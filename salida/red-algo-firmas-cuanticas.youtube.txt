@@ -1,0 +1,36 @@
+TÍTULO
+Algorand y las firmas poscuánticas | Cripto desde cero
+
+DESCRIPCIÓN
+FIRMAS PENSADAS PARA LAS COMPUTADORAS CUÁNTICAS
+
+Algorand firma resúmenes de su estado con firmas poscuánticas, pensadas para resistir a computadoras cuánticas futuras.
+
+EN ESTE VIDEO
+1. El riesgo cuántico
+2. Las pruebas de estado
+3. Qué cubre y qué no
+
+LA IDEA CLAVE
+Una parte de la red ya usa firmas del futuro.
+
+GLOSARIO
+- Computadora cuántica: máquina que podría romper muchas firmas actuales.
+- Firma poscuántica: firma pensada para resistirlas.
+
+OJO CON
+Las cuentas comunes todavía usan firmas clásicas: «poscuántico» no aplica a toda la red.
+
+SERIE LAS GRANDES REDES · Video completo: Algorand: la red del sorteo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Algorand #Cuantica #Criptografia #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+algorand, firmas poscuánticas, computación cuántica, falcon, state proofs, criptomonedas en español, cripto desde cero, las grandes redes

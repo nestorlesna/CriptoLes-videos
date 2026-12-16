@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil veintiséis, la moneda de TON cambió de nombre. Y volvió a llamarse Gram."
+    },
+    {
+      "id": "02",
+      "text": "En dos mil dieciocho, Telegram la llamó Gram. En dos mil veinte abandonó el proyecto y la comunidad la rebautizó Toncoin."
+    },
+    {
+      "id": "03",
+      "text": "En junio de dos mil veintiséis se votó el cambio, con un ochenta y uno por ciento a favor. Volvió el nombre Gram."
+    },
+    {
+      "id": "04",
+      "text": "Cambia el nombre y cómo se muestra. Tus monedas siguen siendo las mismas, en la misma red."
+    },
+    {
+      "id": "05",
+      "text": "Es una señal de cercanía: en dos mil veintiséis, Telegram ya figuraba como el mayor validador de la red."
+    },
+    {
+      "id": "06",
+      "text": "Los cambios de nombre atraen estafas. Si alguien te pide canjear tus monedas por un enlace, desconfiá."
+    },
+    {
+      "id": "07",
+      "text": "Un nombre con historia. Mirá el video completo en el canal."
+    }
+  ]
+}

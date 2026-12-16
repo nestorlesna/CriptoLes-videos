@@ -1,0 +1,161 @@
+{
+  "slug": "red-link-no-es-blockchain",
+  "titulo": "Chainlink no es una blockchain",
+  "nivel": "Redes",
+  "descripcion": "LINK es una moneda dentro de Ethereum y Chainlink es una red de nodos que trabaja para muchas blockchains. Qué es y para qué sirve LINK.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Chainlink.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Chainlink no es una blockchain: qué es y para qué sirve LINK | Cripto desde cero",
+    "descripcion": "CHAINLINK NO ES UNA BLOCKCHAIN\n\nChainlink no tiene una blockchain propia: es una red de nodos que trabaja para muchas redes. LINK es una moneda dentro de Ethereum.\n\nEN ESTE VIDEO\n1. Qué es Chainlink\n2. Dónde vive LINK\n3. Para qué sirve\n\nLA IDEA CLAVE\nUna red de servicios, no una cadena de bloques.\n\nGLOSARIO\n- LINK: la moneda de Chainlink, emitida en Ethereum.\n- Reserva: contrato que acumula LINK comprado con ingresos.\n\nOJO CON\nLINK vive en varias redes: si lo mandás, fijate en cuál está.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Chainlink #LINK #Ethereum #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "chainlink",
+      "link",
+      "para qué sirve link",
+      "oráculos",
+      "ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "No es una",
+        "blockchain"
+      ],
+      "sub": "Qué es Chainlink",
+      "icono": "red",
+      "orbita": [
+        "grupo",
+        "moneda",
+        "cadena",
+        "pregunta"
+      ],
+      "vo": "Mucha gente cree que Chainlink es una blockchain, como Ethereum. No lo es. Te explico qué es."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una red",
+        "de nodos"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Trabaja para otras redes",
+          "cue": "otras redes"
+        },
+        {
+          "text": "Sin cadena propia",
+          "cue": "sin cadena propia"
+        }
+      ],
+      "vo": "Chainlink es una red de nodos que trabaja para otras redes, sin cadena propia: les lleva datos y mensajes."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Dónde vive",
+        "LINK"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "En Ethereum",
+          "cue": "en Ethereum"
+        },
+        {
+          "text": "Con copias en otras",
+          "cue": "copias"
+        }
+      ],
+      "vo": "LINK es una moneda que vive en Ethereum, con copias en otras redes. Hay mil millones en total."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Para qué",
+        "sirve"
+      ],
+      "items": [
+        {
+          "text": "Pagar a los nodos",
+          "cue": "pagar"
+        },
+        {
+          "text": "Garantía",
+          "cue": "garantía"
+        },
+        {
+          "text": "La reserva",
+          "cue": "reserva"
+        }
+      ],
+      "vo": "Sirve para pagar a los nodos, como garantía de los operadores y se acumula en una reserva."
+    },
+    {
+      "kind": "concepto",
+      "badge": "DESDE 2025",
+      "head": [
+        "La",
+        "Reserva"
+      ],
+      "icono": "alcancia",
+      "etiquetas": [
+        {
+          "text": "Compra con ingresos",
+          "cue": "ingresos"
+        },
+        {
+          "text": "Más de 7 millones",
+          "cue": "7 millones"
+        }
+      ],
+      "vo": "Desde 2025, una reserva compra LINK con los ingresos de la red. A fines de 2026 tenía más de 7 millones."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Ojo al enviar",
+      "items": [
+        {
+          "text": "Misma moneda, varias redes",
+          "cue": "varias redes"
+        }
+      ],
+      "consejo": "Fijate en qué red está.",
+      "vo": "Ojo al enviar: la misma moneda vive en varias redes. Fijate en qué red está antes de mandarla."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Red de nodos",
+          "cue": "red de nodos"
+        },
+        {
+          "text": "LINK vive en Ethereum",
+          "cue": "Ethereum"
+        },
+        {
+          "text": "Paga y respalda",
+          "cue": "respalda"
+        }
+      ],
+      "vo": "Una red de nodos, con LINK viviendo en Ethereum, que paga y respalda. El video completo de Chainlink está en el canal.",
+      "proximo": "Chainlink: el puente entre las blockchains y el mundo (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "slug": "red-sonic-cambio-de-nombre",
+  "titulo": "Una red que cambió de nombre",
+  "nivel": "Redes",
+  "descripcion": "Fantom pasó a llamarse Sonic, con tecnología nueva y una moneda que se cambió uno a uno. Qué cambia con un nombre nuevo y qué no.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sonic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "De Fantom a Sonic: qué cambia con un nombre nuevo | Cripto desde cero",
+    "descripcion": "CAMBIO DE NOMBRE\n\nUna red popular pasó un mal momento y volvió con otro nombre.\n\nEN ESTE VIDEO\n1. Qué cambió\n2. Qué siguió igual\n3. Cómo se cambió la moneda\n\nLA IDEA CLAVE\nUn nombre nuevo no borra la historia.\n\nGLOSARIO\n- Cambio de marca: cambiar el nombre para empezar de nuevo.\n- Cambio uno a uno: una moneda vieja por una nueva.\n\nOJO CON\nEn cada cambio de moneda aparecen sitios falsos que piden tus palabras secretas.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sonic #Fantom #CriptoDesdeCero #LasGrandesRedes #Criptomonedas",
+    "tags": [
+      "sonic",
+      "fantom",
+      "ftm a s",
+      "rebrand cripto",
+      "sonic labs",
+      "cambio de moneda",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Otro",
+        "nombre"
+      ],
+      "sub": "De Fantom a Sonic",
+      "icono": "etiqueta",
+      "orbita": [
+        "cohete",
+        "moneda",
+        "intercambio",
+        "pregunta"
+      ],
+      "vo": "Una red muy popular pasó un mal momento. Volvió con tecnología nueva y otro nombre. ¿Qué cambió?"
+    },
+    {
+      "kind": "concepto",
+      "badge": "2021",
+      "head": [
+        "Fantom"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Rápida y barata",
+          "cue": "barata"
+        }
+      ],
+      "vo": "Fantom fue muy popular en 2021: una red rápida y barata, con muchas aplicaciones financieras."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2023",
+      "head": [
+        "El",
+        "golpe"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Colapsó un puente",
+          "cue": "puente"
+        }
+      ],
+      "vo": "En 2023, colapsó el puente del que dependía, y muchas monedas de la red perdieron su respaldo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "cambio"
+      ],
+      "nodos": [
+        {
+          "icono": "moneda",
+          "label": "FTM",
+          "cue": "FTM"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Uno a uno",
+          "cue": "uno a uno"
+        },
+        {
+          "icono": "moneda",
+          "label": "S",
+          "cue": "Sonic"
+        }
+      ],
+      "vo": "A fines de 2024 llegó Sonic. Quienes tenían FTM pudieron cambiarlo por S, la moneda nueva, uno a uno."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Qué cambió",
+        "y qué no"
+      ],
+      "a": {
+        "titulo": "Cambió",
+        "icono": "cohete",
+        "items": [
+          {
+            "text": "Nombre y tecnología",
+            "cue": "tecnología"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Siguió",
+        "icono": "grupo",
+        "items": [
+          {
+            "text": "El mismo equipo",
+            "cue": "equipo"
+          }
+        ]
+      },
+      "vo": "Cambió el nombre y la tecnología. Siguió el mismo equipo y buena parte de la comunidad."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Ojo con los cambios",
+      "items": [
+        {
+          "text": "Sitios falsos",
+          "cue": "falsos"
+        },
+        {
+          "text": "Piden tus palabras",
+          "cue": "palabras"
+        }
+      ],
+      "consejo": {
+        "text": "Solo canales oficiales.",
+        "cue": "oficiales"
+      },
+      "vo": "Ojo: en cada cambio de moneda aparecen sitios falsos que piden tus palabras secretas. Solo canales oficiales."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un golpe",
+          "cue": "golpe"
+        },
+        {
+          "text": "Un nombre nuevo",
+          "cue": "nuevo"
+        },
+        {
+          "text": "La misma historia",
+          "cue": "historia"
+        }
+      ],
+      "vo": "Un golpe, un nombre nuevo y la misma historia detrás. El video completo de Sonic está en el canal.",
+      "proximo": "Sonic: Fantom con otro nombre (video completo)"
+    }
+  ]
+}

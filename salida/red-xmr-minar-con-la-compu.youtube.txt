@@ -1,0 +1,36 @@
+TÍTULO
+Minar Monero con una computadora común: lo bueno y lo malo | Cripto desde cero
+
+DESCRIPCIÓN
+UNA MONEDA QUE SE MINA CON LA COMPU
+
+Desde 2019, Monero usa RandomX, una fórmula de minado pensada para procesadores comunes.
+
+EN ESTE VIDEO
+1. Por qué no máquinas especiales
+2. Minado repartido
+3. Programas que minan a escondidas
+
+LA IDEA CLAVE
+Más gente puede minar, y también más gente puede abusar.
+
+GLOSARIO
+- RandomX: la fórmula de minado de Monero.
+- Minado oculto: programas que usan tu computadora para minar sin permiso.
+
+OJO CON
+Si tu computadora anda lenta y caliente sin motivo, puede haber un programa minando a escondidas.
+
+SERIE LAS GRANDES REDES · Video completo: Monero: la moneda que esconde todo (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Monero #RandomX #Mineria #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+minar monero, randomx, cryptojacking, monero, minería, criptomonedas en español, cripto desde cero, las grandes redes

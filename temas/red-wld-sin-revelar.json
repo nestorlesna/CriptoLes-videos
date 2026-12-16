@@ -1,0 +1,141 @@
+{
+  "slug": "red-wld-sin-revelar",
+  "titulo": "Probar que sos humano sin decir quién sos",
+  "nivel": "Redes",
+  "descripcion": "Cuando usás tu World ID, el celular genera una prueba de conocimiento cero: la app sabe que sos humano, pero no quién sos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · World Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "World ID: probar que sos humano sin decir quién sos | Cripto desde cero",
+    "descripcion": "PROBAR QUE SOS HUMANO SIN DECIR QUIÉN SOS\n\nEl World ID usa pruebas de conocimiento cero: la app comprueba que sos una persona única sin saber cuál.\n\nEN ESTE VIDEO\n1. La prueba\n2. Un código por app\n3. Lo que no resuelve\n\nLA IDEA CLAVE\nCada app ve un código distinto: no pueden cruzar datos.\n\nGLOSARIO\n- Conocimiento cero: probar algo sin revelar datos.\n- Nulificador: código que impide usar la prueba dos veces.\n\nOJO CON\nLa matemática protege la prueba, no al aparato que te escaneó.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#World #WorldID #ConocimientoCero #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "world id",
+      "conocimiento cero",
+      "privacidad",
+      "worldcoin",
+      "zero knowledge",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin decir",
+        "quién"
+      ],
+      "sub": "World ID",
+      "icono": "candado",
+      "orbita": [
+        "celular",
+        "check",
+        "persona",
+        "lupa"
+      ],
+      "vo": "¿Se puede probar que sos humano sin que la app sepa quién sos? Con el World ID, sí. Así funciona."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una app",
+        "te pide"
+      ],
+      "icono": "celular",
+      "etiquetas": [
+        {
+          "text": "Probar que sos humano",
+          "cue": "probar"
+        }
+      ],
+      "vo": "Una aplicación te pide probar que sos humano, por ejemplo para votar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Tu celular",
+        "prueba"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Conocimiento cero",
+          "cue": "conocimiento cero"
+        }
+      ],
+      "vo": "Tu celular genera una prueba de conocimiento cero, como las de Zcash."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La app",
+        "verifica"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Sin saber quién",
+          "cue": "sin saber"
+        }
+      ],
+      "vo": "La app la verifica sin saber quién sos ni qué iris tenés."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Un código",
+        "por app"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "No cruzan datos",
+          "cue": "cruzar"
+        }
+      ],
+      "vo": "Cada app ve un código distinto, así no pueden cruzar datos para seguirte."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que no resuelve",
+      "items": [
+        {
+          "text": "Hay que creerle al orbe",
+          "cue": "orbe"
+        }
+      ],
+      "consejo": "La prueba no protege al aparato.",
+      "vo": "Lo que no resuelve: igual hay que creerle al orbe que te escaneó."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Prueba sin revelar",
+          "cue": "revelar"
+        },
+        {
+          "text": "Un código por app",
+          "cue": "código"
+        },
+        {
+          "text": "Hay que creerle al orbe",
+          "cue": "orbe"
+        }
+      ],
+      "vo": "Una prueba sin revelar, un código por app, y hay que creerle al orbe. El video completo de World Chain está en el canal.",
+      "proximo": "World Chain: probar que sos humano (video completo)"
+    }
+  ]
+}

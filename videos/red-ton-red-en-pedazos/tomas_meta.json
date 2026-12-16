@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.078,
+    "score": 0.944,
+    "faltan": [],
+    "oido": "Esto no es una sola cadena, se parte en pedazos para aguantar más carga. Te explico la fragmentación."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.84,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un shard es una parte de la red que procesa un grupo de cuentas. La red lo crea cuando hay mucha carga."
+  },
+  {
+    "id": "03",
+    "duration_s": 7.718,
+    "score": 0.757,
+    "faltan": [],
+    "oido": "Arriba está la master chain, abajo la base chain y dentro las shard chains que se dividen según la carga."
+  },
+  {
+    "id": "04",
+    "duration_s": 7.059,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cuando la carga sube, la red se parte en dos, gana capacidad, y cuando baja, las partes se vuelven a unir."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.759,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como una autopista, con mucho tráfico se agregan carriles y después se cierran. Más carriles, más autos a la vez."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.721,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La red limita los shards, y en 2026 hubo un incidente de rendimiento. La teoría no es la práctica."
+  },
+  {
+    "id": "07",
+    "duration_s": 10.173,
+    "score": 0.864,
+    "faltan": [],
+    "oido": "Master Chain, Base Chain y Shards que se dividen con la carga. La escala tiene límites. Mira el video completo en el canal."
+  }
+]

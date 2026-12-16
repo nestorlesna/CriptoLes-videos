@@ -1,0 +1,170 @@
+{
+  "slug": "red-linea-frenaron-la-red",
+  "titulo": "Frenaron la red para frenar un robo",
+  "nivel": "Redes",
+  "descripcion": "En junio de 2024, Linea detuvo su secuenciador para que un atacante no sacara el dinero robado. ¿Protección o censura?",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Linea.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Linea frenó su red para frenar un robo | Cripto desde cero",
+    "descripcion": "PROTECCIÓN O CENSURA\n\nEn 2024, una capa 2 detuvo sus bloques para que un ladrón no pudiera escapar con el dinero.\n\nEN ESTE VIDEO\n1. Qué pasó\n2. Por qué se pudo\n3. El debate\n\nLA IDEA CLAVE\nSi pueden frenar a un ladrón, pueden frenar a cualquiera.\n\nGLOSARIO\n- Secuenciador: quien ordena las operaciones de una capa 2.\n- Censura: impedir que alguien opere.\n\nOJO CON\nUna red que puede frenarse depende de la buena fe de quien tiene el botón.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Linea #Seguridad #Censura #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "linea pausa",
+      "linea velocore",
+      "secuenciador",
+      "censura blockchain",
+      "capa 2",
+      "hackeo",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Frenaron",
+        "la red"
+      ],
+      "sub": "Linea, junio de 2024",
+      "icono": "alerta",
+      "orbita": [
+        "candado",
+        "persona",
+        "reloj",
+        "balanza"
+      ],
+      "vo": "En junio de 2024, una capa 2 dejó de producir bloques a propósito. Lo hizo para frenar a un ladrón."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "robo"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Un intercambio en Linea",
+          "cue": "intercambio"
+        },
+        {
+          "text": "Varios millones",
+          "cue": "millones"
+        }
+      ],
+      "vo": "Alguien robó varios millones de dólares de un intercambio que funcionaba sobre Linea."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Detuvieron el",
+        "secuenciador"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Sin bloques un rato",
+          "cue": "rato"
+        },
+        {
+          "text": "Atacante bloqueado",
+          "cue": "Atacante"
+        }
+      ],
+      "vo": "El equipo detuvo el secuenciador un rato y, al volver, dejó bloqueadas las direcciones del atacante."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "miradas"
+      ],
+      "a": {
+        "titulo": "Protección",
+        "icono": "escudo",
+        "items": [
+          {
+            "text": "Frenaron al ladrón",
+            "cue": "ladrón"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Censura",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Podrían frenar a otros",
+            "cue": "Podrían"
+          }
+        ]
+      },
+      "vo": "Una mirada: frenaron a un ladrón. La otra: si pueden hacerlo, también podrían frenar a cualquier otro."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Ethereum"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Nadie puede pararla",
+          "cue": "Nadie"
+        }
+      ],
+      "vo": "En Ethereum, algo así no pasaría: nadie tiene un botón para detener la red ni elegir quién opera."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Qué",
+        "mirar"
+      ],
+      "items": [
+        {
+          "text": "Quién tiene el botón",
+          "cue": "botón"
+        },
+        {
+          "text": "Para qué lo usó",
+          "cue": "usó"
+        }
+      ],
+      "vo": "Para vos: en cada red, mirá quién tiene el botón para frenarla y para qué lo usó en el pasado."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Hubo un robo",
+          "cue": "robo"
+        },
+        {
+          "text": "Frenaron la red",
+          "cue": "frenaron"
+        },
+        {
+          "text": "Protección o censura",
+          "cue": "censura"
+        }
+      ],
+      "vo": "Hubo un robo, frenaron la red y quedó la pregunta: protección o censura. El video completo de Linea está en el canal.",
+      "proximo": "Linea: la capa 2 de los creadores de MetaMask (video completo)"
+    }
+  ]
+}

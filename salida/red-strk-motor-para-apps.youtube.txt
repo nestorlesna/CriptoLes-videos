@@ -1,0 +1,36 @@
+TÍTULO
+StarkEx: el motor antes de Starknet | Cripto desde cero
+
+DESCRIPCIÓN
+PRIMERO EL MOTOR
+
+Antes de su red, StarkWare vendió un motor que usaron aplicaciones grandes para escalar.
+
+EN ESTE VIDEO
+1. Qué es StarkEx
+2. Quiénes lo usaron
+3. Motor contra red
+
+LA IDEA CLAVE
+Primero vender el motor a otros autos; después armar la ruta.
+
+GLOSARIO
+- Motor de escalado: sistema que procesa operaciones de una aplicación afuera de Ethereum.
+- Red general: donde cualquiera puede programar.
+
+OJO CON
+En un motor de una sola empresa, esa empresa controla mucho más que en una red abierta.
+
+SERIE LAS GRANDES REDES · Video completo: Starknet: la red de las pruebas STARK (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Starknet #StarkEx #Escalado #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+starkex, starkware, starknet historia, escalado ethereum, dydx, pruebas stark, criptomonedas en español, cripto desde cero, las grandes redes

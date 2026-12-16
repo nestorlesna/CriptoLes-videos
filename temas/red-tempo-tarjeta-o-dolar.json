@@ -1,0 +1,158 @@
+{
+  "slug": "red-tempo-tarjeta-o-dolar",
+  "titulo": "Pagar con tarjeta o con dólar digital",
+  "nivel": "Redes",
+  "descripcion": "Un pago con tarjeta pasa por varios intermediarios y se liquida en días. Uno con dólar digital, en segundos. Qué cambia para un comercio.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Tempo.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Tarjeta o dólar digital: qué cambia para un comercio | Cripto desde cero",
+    "descripcion": "TARJETA O DÓLAR DIGITAL\n\nUn comercio cobra con tarjeta y recibe la plata días después. Con un dólar digital, en segundos.\n\nEN ESTE VIDEO\n1. Cómo viaja un pago con tarjeta\n2. Cómo viaja un dólar digital\n3. Qué se gana y qué no\n\nLA IDEA CLAVE\nMenos intermediarios, menos espera.\n\nGLOSARIO\n- Liquidación: momento en que la plata llega de verdad.\n- Intermediario: empresa que participa en el medio de un pago.\n\nOJO CON\nUn pago en blockchain no tiene contracargo: si te equivocás, no se deshace.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tempo #Pagos #Stripe #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "pagos con stablecoins",
+      "tarjeta vs cripto",
+      "stripe",
+      "tempo",
+      "liquidación",
+      "comercios cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tarjeta o",
+        "dólar digital"
+      ],
+      "sub": "Por qué Stripe armó Tempo",
+      "icono": "billetera",
+      "orbita": [
+        "banco",
+        "billete",
+        "reloj",
+        "moneda"
+      ],
+      "vo": "Cuando pagás con tarjeta, el comercio recibe la plata días después. ¿Por qué tarda tanto?"
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Con",
+        "tarjeta"
+      ],
+      "nodos": [
+        {
+          "icono": "banco",
+          "label": "Tu banco",
+          "cue": "banco"
+        },
+        {
+          "icono": "red",
+          "label": "Red de tarjeta",
+          "cue": "tarjeta"
+        },
+        {
+          "icono": "edificio",
+          "label": "Banco del comercio",
+          "cue": "comercio"
+        }
+      ],
+      "vo": "El pago pasa por tu banco, la red de la tarjeta y el banco del comercio. Cada uno cobra y suma días."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Con dólar",
+        "digital"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "De billetera a billetera",
+          "cue": "billetera"
+        }
+      ],
+      "vo": "Con un dólar digital, el pago va de billetera a billetera y queda final en segundos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Entre",
+        "países"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "La gran diferencia",
+          "cue": "diferencia"
+        }
+      ],
+      "vo": "Entre países la diferencia es enorme: una transferencia internacional puede tardar días y costar mucho."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que se pierde",
+      "items": [
+        {
+          "text": "Sin contracargo",
+          "cue": "contracargo"
+        },
+        {
+          "text": "Errores sin vuelta"
+        }
+      ],
+      "consejo": {
+        "text": "Revisá antes de pagar.",
+        "cue": "Revisá"
+      },
+      "vo": "Lo que se pierde: no hay contracargo. Si pagás mal, no se deshace. Revisá siempre antes de pagar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Las dos",
+        "opciones"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Stripe quiere ofrecer ambas",
+          "cue": "ofrecer"
+        }
+      ],
+      "vo": "Stripe no quiere reemplazar las tarjetas: quiere ofrecer las dos opciones a sus comercios."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Tarjeta: días",
+          "cue": "días"
+        },
+        {
+          "text": "Dólar digital: segundos",
+          "cue": "segundos"
+        },
+        {
+          "text": "Sin contracargo",
+          "cue": "contracargo"
+        }
+      ],
+      "vo": "Tarjeta, días; dólar digital, segundos; y sin contracargo. El video completo de Tempo está en el canal.",
+      "proximo": "Tempo: la red de pagos de Stripe (video completo)"
+    }
+  ]
+}

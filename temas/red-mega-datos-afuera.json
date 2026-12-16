@@ -1,0 +1,166 @@
+{
+  "slug": "red-mega-datos-afuera",
+  "titulo": "Una capa 2 que no guarda sus datos en Ethereum",
+  "nivel": "Redes",
+  "descripcion": "MegaETH publica los datos de sus bloques en otro servicio, no en Ethereum. Por qué lo hace y qué confianza suma.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · MegaETH.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "MegaETH: datos fuera de Ethereum | Cripto desde cero",
+    "descripcion": "DATOS AFUERA\n\nLa mayoría de las capas 2 guardan sus datos en Ethereum. MegaETH, en otro servicio.\n\nEN ESTE VIDEO\n1. Qué son los datos de una red\n2. Por qué afuera\n3. Qué confianza suma\n\nLA IDEA CLAVE\nMás espacio, a cambio de confiar en alguien más.\n\nGLOSARIO\n- Disponibilidad de datos: garantía de que cualquiera puede descargar los datos.\n- Rollup: capa 2 que guarda sus datos en Ethereum.\n\nOJO CON\nSi los datos no están disponibles, reconstruir los saldos puede ser muy difícil.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#MegaETH #Datos #CapasDos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "megaeth",
+      "disponibilidad de datos",
+      "eigenda",
+      "rollup",
+      "capa 2",
+      "ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Los datos,",
+        "afuera"
+      ],
+      "sub": "MegaETH y sus datos",
+      "icono": "nube",
+      "orbita": [
+        "libro",
+        "red",
+        "candado",
+        "alerta"
+      ],
+      "vo": "Casi todas las capas 2 guardan sus datos en Ethereum. MegaETH los guarda en otro lado. ¿Importa?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Los datos",
+        "de una red"
+      ],
+      "terminos": [
+        {
+          "termino": "Disponibilidad de datos",
+          "definicion": "Que cualquiera pueda **descargar** los datos.",
+          "icono": "libro"
+        }
+      ],
+      "vo": "Disponibilidad de datos es la garantía de que cualquiera puede descargarlos y reconstruir los saldos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Por qué",
+        "afuera"
+      ],
+      "icono": "nube",
+      "etiquetas": [
+        {
+          "text": "Mucho volumen",
+          "cue": "volumen"
+        },
+        {
+          "text": "Poco espacio en Ethereum",
+          "cue": "espacio"
+        }
+      ],
+      "vo": "MegaETH genera tanto volumen que en Ethereum no hay espacio. Por eso los publica en otro servicio."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "lugares"
+      ],
+      "a": {
+        "titulo": "En Ethereum",
+        "icono": "libro",
+        "items": [
+          {
+            "text": "Misma seguridad",
+            "cue": "seguridad"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Otro servicio",
+        "icono": "nube",
+        "items": [
+          {
+            "text": "Más espacio",
+            "cue": "espacio"
+          }
+        ]
+      },
+      "vo": "En Ethereum, los datos tienen su misma seguridad. En otro servicio hay mucho más espacio, pero otra confianza."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Qué pasa",
+        "si falla?"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Más difícil reconstruir",
+          "cue": "reconstruir"
+        }
+      ],
+      "vo": "Si ese servicio fallara, reconstruir quién tiene qué sería mucho más difícil que con Ethereum."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Qué",
+        "preguntar"
+      ],
+      "items": [
+        {
+          "text": "¿Dónde van los datos?",
+          "cue": "datos"
+        },
+        {
+          "text": "¿Puedo salir solo?",
+          "cue": "salir"
+        }
+      ],
+      "vo": "En cualquier capa 2, preguntá: dónde van los datos y si podés salir sin pedirle permiso a nadie."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Datos afuera",
+          "cue": "afuera"
+        },
+        {
+          "text": "Más espacio",
+          "cue": "espacio"
+        },
+        {
+          "text": "Otra confianza",
+          "cue": "confianza"
+        }
+      ],
+      "vo": "Datos afuera, más espacio y otra confianza. El video completo de MegaETH está en el canal.",
+      "proximo": "MegaETH: la apuesta por el tiempo real (video completo)"
+    }
+  ]
+}

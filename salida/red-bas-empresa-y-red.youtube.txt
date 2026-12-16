@@ -1,0 +1,36 @@
+TÍTULO
+Coinbase y Base no son lo mismo | Cripto desde cero
+
+DESCRIPCIÓN
+EMPRESA Y RED
+
+Coinbase es la casa de cambio; Base es una red pública. Usar una no significa usar la otra.
+
+EN ESTE VIDEO
+1. Qué hace la casa de cambio
+2. Qué hace la red
+3. Dónde están tus claves
+
+LA IDEA CLAVE
+La casa de cambio es como un banco que guarda tu plata; la red es la calle por donde la movés vos.
+
+GLOSARIO
+- Custodia: quién guarda las claves de tus monedas.
+- Red pública: red que cualquiera puede usar sin pedir permiso.
+
+OJO CON
+Enviar a la red equivocada desde una casa de cambio puede hacerte perder fondos: revisá siempre la red antes.
+
+SERIE LAS GRANDES REDES · Video completo: Base: la red de una casa de cambio (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Base #Coinbase #Custodia #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+coinbase y base, base red, custodia, casa de cambio, billetera propia, capa 2, criptomonedas en español, cripto desde cero, las grandes redes

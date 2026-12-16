@@ -1,0 +1,159 @@
+{
+  "slug": "red-arb-red-de-redes",
+  "titulo": "Una casa de bolsa con cadena propia",
+  "nivel": "Redes",
+  "descripcion": "Con el código de Arbitrum, empresas y proyectos arman sus propias cadenas. La más llamativa: la de una casa de bolsa, desde julio de 2026.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Arbitrum.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cadenas Orbit: armar tu propia red con Arbitrum | Cripto desde cero",
+    "descripcion": "UNA RED DE REDES\n\nArbitrum no es una sola red: su código permite que otros armen las suyas, hasta una casa de bolsa.\n\nEN ESTE VIDEO\n1. Qué es una cadena Orbit\n2. El caso de la casa de bolsa\n3. Qué gana la DAO\n\nLA IDEA CLAVE\nComo una franquicia: el código es el mismo, pero cada local tiene su dueño.\n\nGLOSARIO\n- Cadena Orbit: red propia hecha con el código de Arbitrum.\n- Capa 3: red que publica sus resultados en una capa 2.\n- Acción tokenizada: ficha en una red que representa una acción.\n\nOJO CON\nUna acción tokenizada depende de quien la emite y de las reglas de cada país.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Arbitrum #Orbit #Tokenizacion #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "arbitrum orbit",
+      "robinhood chain",
+      "acciones tokenizadas",
+      "capa 3",
+      "arbitrum",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una cadena",
+        "propia"
+      ],
+      "sub": "La red de redes de Arbitrum",
+      "icono": "red",
+      "orbita": [
+        "edificio",
+        "bloques",
+        "cadena",
+        "grafico"
+      ],
+      "vo": "En julio de 2026, una casa de bolsa de Estados Unidos abrió su propia blockchain. La armó con el código de Arbitrum."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Cadena",
+        "Orbit"
+      ],
+      "terminos": [
+        {
+          "termino": "Cadena Orbit",
+          "definicion": "Una red propia hecha con **el código de Arbitrum**.",
+          "icono": "bloques"
+        }
+      ],
+      "vo": "Una cadena Orbit es una red propia hecha con el código de Arbitrum. Cualquier empresa o proyecto puede armar una."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Una",
+        "franquicia"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "El mismo código",
+        "cue": "mismo código"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "edificio",
+        "label": "Otro dueño",
+        "cue": "otro dueño"
+      },
+      "vo": "Es como una franquicia: el mismo código, pero cada local tiene otro dueño, sus reglas y su propio público."
+    },
+    {
+      "kind": "concepto",
+      "badge": "JULIO 2026",
+      "head": [
+        "Acciones",
+        "en la red"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Acciones tokenizadas",
+          "cue": "tokenizadas"
+        },
+        {
+          "text": "Abierta todo el día",
+          "cue": "todo el día"
+        }
+      ],
+      "vo": "La casa de bolsa usa su cadena para acciones tokenizadas: fichas que representan acciones, abiertas todo el día."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La DAO",
+        "cobra"
+      ],
+      "icono": "alcancia",
+      "etiquetas": [
+        {
+          "text": "Licencias de las cadenas",
+          "cue": "licencias"
+        }
+      ],
+      "vo": "La DAO de Arbitrum cobra licencias a varias de estas cadenas. En pocos meses, esa pasó a ser una fuente importante."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Una acción tokenizada",
+      "items": [
+        {
+          "text": "Depende de quien la emite",
+          "cue": "emite"
+        },
+        {
+          "text": "Cambia según el país",
+          "cue": "país"
+        }
+      ],
+      "consejo": {
+        "text": "Leé qué derechos te da.",
+        "cue": "derechos"
+      },
+      "vo": "Ojo: una acción tokenizada depende de quien la emite y cambia según el país. Leé qué derechos te da."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un código, muchas cadenas",
+          "cue": "muchas cadenas"
+        },
+        {
+          "text": "Una casa de bolsa se sumó",
+          "cue": "casa de bolsa"
+        },
+        {
+          "text": "La DAO cobra licencias",
+          "cue": "cobrando"
+        }
+      ],
+      "vo": "Un código, muchas cadenas, una casa de bolsa adentro y la DAO cobrando. El video completo de Arbitrum está en el canal.",
+      "proximo": "Arbitrum: el rollup que nació en Princeton (video completo)"
+    }
+  ]
+}

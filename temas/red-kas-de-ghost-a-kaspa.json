@@ -1,0 +1,142 @@
+{
+  "slug": "red-kas-de-ghost-a-kaspa",
+  "titulo": "Una idea de 2013 que llegó a Ethereum y a Kaspa",
+  "nivel": "Redes",
+  "descripcion": "En 2013, dos investigadores propusieron aprovechar los bloques descartados. Una versión llegó al primer Ethereum; años después, a Kaspa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Kaspa.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "GHOST: la idea de 2013 detrás de Kaspa | Cripto desde cero",
+    "descripcion": "UNA IDEA DE 2013\n\nGHOST, de Yonatan Sompolinsky y Aviv Zohar, propuso contar los bloques descartados. De ahí salió Kaspa.\n\nEN ESTE VIDEO\n1. El paper de 2013\n2. Su paso por Ethereum\n3. La versión de Kaspa\n\nLA IDEA CLAVE\nQue el trabajo de todos los mineros cuente.\n\nGLOSARIO\n- Paper: trabajo de investigación publicado.\n- GHOST: idea para contar bloques descartados.\n\nOJO CON\nQue una idea venga de la academia no garantiza que la red funcione igual en la práctica.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Kaspa #GHOST #Investigacion #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "ghost protocol",
+      "ghostdag",
+      "kaspa",
+      "sompolinsky",
+      "ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una idea",
+        "de 2013"
+      ],
+      "sub": "De GHOST a Kaspa",
+      "icono": "foco",
+      "orbita": [
+        "libro",
+        "bloques",
+        "red",
+        "persona"
+      ],
+      "vo": "Una idea de 2013 pasó por Ethereum y terminó dando origen a otra red. Te cuento la historia."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2013",
+      "head": [
+        "GHOST"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Sompolinsky y Zohar",
+          "cue": "Sompolinsky"
+        }
+      ],
+      "vo": "En 2013, Yonatan Sompolinsky y Aviv Zohar publicaron GHOST, un paper sobre bloques descartados."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "idea"
+      ],
+      "icono": "bloques",
+      "etiquetas": [
+        {
+          "text": "Que cuenten",
+          "cue": "cuenten"
+        }
+      ],
+      "vo": "La idea: que los bloques descartados también cuenten para decidir cuál es la cadena correcta."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Ethereum"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Primer diseño",
+          "cue": "primer diseño"
+        }
+      ],
+      "vo": "Una versión se usó en el primer diseño de Ethereum, cuando todavía se minaba."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2021",
+      "head": [
+        "En",
+        "Kaspa"
+      ],
+      "icono": "cohete",
+      "etiquetas": [
+        {
+          "text": "GHOSTDAG",
+          "cue": "GHOSTDAG"
+        }
+      ],
+      "vo": "Años después, Sompolinsky llevó la idea más lejos con GHOSTDAG, el corazón de Kaspa."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Paper no es red",
+      "items": [
+        {
+          "text": "La práctica es otra",
+          "cue": "práctica"
+        }
+      ],
+      "consejo": "Mirá cómo funciona hoy.",
+      "vo": "Pero un paper no es una red: la práctica siempre es otra. Mirá cómo funciona hoy."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "GHOST, 2013",
+          "cue": "2013"
+        },
+        {
+          "text": "Pasó por Ethereum",
+          "cue": "Ethereum"
+        },
+        {
+          "text": "Llegó a Kaspa",
+          "cue": "Kaspa"
+        }
+      ],
+      "vo": "GHOST en 2013, pasó por Ethereum y llegó a Kaspa. El video completo de Kaspa está en el canal.",
+      "proximo": "Kaspa: muchos bloques a la vez (video completo)"
+    }
+  ]
+}

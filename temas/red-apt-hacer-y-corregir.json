@@ -1,0 +1,162 @@
+{
+  "slug": "red-apt-hacer-y-corregir",
+  "titulo": "Hacer todo a la vez y corregir después",
+  "nivel": "Redes",
+  "descripcion": "Aptos ejecuta todas las operaciones de un bloque al mismo tiempo y rehace solo las que chocan. Cómo funciona.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Aptos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Aptos: ejecutar todo a la vez y corregir | Cripto desde cero",
+    "descripcion": "HACER Y CORREGIR\n\nEn vez de ejecutar de a una, Aptos ejecuta todo junto y después revisa qué chocó.\n\nEN ESTE VIDEO\n1. Qué es ejecutar en paralelo\n2. Qué es un choque\n3. Cuándo se complica\n\nLA IDEA CLAVE\nLa mayoría de las operaciones no tienen nada que ver entre sí.\n\nGLOSARIO\n- Ejecución en paralelo: procesar muchas operaciones a la vez.\n- Choque: dos operaciones que tocan el mismo saldo.\n\nOJO CON\nCuando todos quieren lo mismo a la vez, la red pierde velocidad.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Aptos #Paralelo #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "aptos",
+      "block-stm",
+      "ejecución paralela",
+      "velocidad blockchain",
+      "move",
+      "apt",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Todo",
+        "a la vez"
+      ],
+      "sub": "Cómo ejecuta Aptos",
+      "icono": "computadora",
+      "orbita": [
+        "bloques",
+        "reloj",
+        "lupa",
+        "check"
+      ],
+      "vo": "Ethereum ejecuta las operaciones de a una. Aptos hace otra cosa: las ejecuta todas juntas."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "método"
+      ],
+      "nodos": [
+        {
+          "icono": "bloques",
+          "label": "Ejecuta todo junto",
+          "cue": "todas juntas"
+        },
+        {
+          "icono": "lupa",
+          "label": "Revisa choques",
+          "cue": "Revisa"
+        },
+        {
+          "icono": "check",
+          "label": "Rehace lo que chocó",
+          "cue": "Rehace"
+        }
+      ],
+      "vo": "Ejecuta todas juntas en muchos procesadores, revisa si alguna chocó y rehace solo las que chocaron."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Choque"
+      ],
+      "terminos": [
+        {
+          "termino": "Choque",
+          "definicion": "Dos operaciones que tocan **el mismo saldo**.",
+          "icono": "alerta"
+        }
+      ],
+      "vo": "Un choque es cuando dos operaciones tocan el mismo saldo, por ejemplo dos pagos desde la misma cuenta."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Casi siempre",
+        "sale bien"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Pocas chocan"
+        }
+      ],
+      "vo": "Casi siempre sale bien: la mayoría de las operaciones no tienen nada que ver entre sí."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Una cocina",
+        "grande"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grupo",
+        "label": "Muchos cocineros",
+        "cue": "cocineros"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "alerta",
+        "label": "Si dos usan la misma olla",
+        "cue": "olla"
+      },
+      "vo": "Es como una cocina con muchos cocineros: todo va rápido, salvo cuando dos quieren usar la misma olla."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Cuando se complica",
+      "items": [
+        {
+          "text": "Todos quieren lo mismo",
+          "cue": "mismo"
+        },
+        {
+          "text": "Muchos reintentos",
+          "cue": "reintentos"
+        }
+      ],
+      "consejo": {
+        "text": "Más choques, menos velocidad.",
+        "cue": "velocidad"
+      },
+      "vo": "Se complica cuando todos quieren lo mismo a la vez: hay muchos reintentos. Más choques, menos velocidad."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Todo junto",
+          "cue": "junto"
+        },
+        {
+          "text": "Revisa choques",
+          "cue": "choques"
+        },
+        {
+          "text": "Rehace lo necesario",
+          "cue": "necesario"
+        }
+      ],
+      "vo": "Todo junto, revisión de choques y solo se rehace lo necesario. El video completo de Aptos está en el canal.",
+      "proximo": "Aptos: la otra hija de Diem (video completo)"
+    }
+  ]
+}

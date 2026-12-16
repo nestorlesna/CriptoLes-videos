@@ -1,0 +1,168 @@
+{
+  "slug": "red-trx-usdd",
+  "titulo": "Una estable que perdió el dólar",
+  "nivel": "Redes",
+  "descripcion": "USDD nació en 2022 en Tron como estable algorítmica, perdió su paridad ese mismo año y cambió su respaldo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Tron. Tanda 2 (2026-12-06). Voz a vigilar: USDD.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "USDD 💧 La estable de Tron que perdió el dólar | Cripto desde cero",
+    "descripcion": "💧 UNA ESTABLE QUE PERDIÓ EL DÓLAR\n\nUna estable promete valer un dólar. En 2022, la estable propia de Tron dejó de valerlo por un tiempo.\n\n📚 EN ESTE VIDEO\n1️⃣ Nace USDD\n2️⃣ Se suelta del dólar\n3️⃣ Más respaldo\n4️⃣ Dos tipos\n\n💡 LA IDEA CLAVE\nToda estable depende de algo: dólares guardados, otras criptomonedas o solo reglas.\n\n📖 GLOSARIO\n• Estable algorítmica: busca valer un dólar con reglas, sin dólares guardados.\n• Paridad: que la moneda valga lo que promete.\n\n⚠️ OJO CON\nEstable no significa sin riesgo: preguntá qué la respalda y quién controla las reservas.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tron #USDD #Stablecoins #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "usdd",
+      "stablecoin algorítmica",
+      "tron",
+      "paridad con el dólar",
+      "stablecoins",
+      "tron en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una estable",
+        "que se soltó"
+      ],
+      "sub": "USDD en 2022",
+      "icono": "alerta",
+      "orbita": [
+        "moneda",
+        "balanza",
+        "grafico",
+        "alerta"
+      ],
+      "vo": "Una estable promete valer un dólar. En 2022, la estable propia de Tron dejó de valerlo por un tiempo."
+    },
+    {
+      "kind": "concepto",
+      "badge": "MAYO DE 2022",
+      "head": [
+        "Nace",
+        "USDD"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Algorítmica",
+          "cue": "algorítmica"
+        },
+        {
+          "text": "Sin dólares guardados",
+          "cue": "dólares guardados"
+        }
+      ],
+      "vo": "USDD nació en mayo de 2022 como estable algorítmica: no tenía dólares guardados, sino reglas de un programa."
+    },
+    {
+      "kind": "concepto",
+      "badge": "JUNIO DE 2022",
+      "head": [
+        "Se suelta",
+        "del dólar"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Cae otra estable",
+          "cue": "otra estable"
+        },
+        {
+          "text": "Pierde la paridad",
+          "cue": "paridad"
+        }
+      ],
+      "vo": "Un mes después cayó otra estable algorítmica muy grande, y USDD perdió la paridad con el dólar."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL CAMBIO",
+      "head": [
+        "Más",
+        "respaldo"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Respaldo mayor",
+          "cue": "más valor"
+        },
+        {
+          "text": "En otras criptos",
+          "cue": "criptomonedas"
+        }
+      ],
+      "vo": "Después cambió: pasó a respaldarse con más valor en otras criptomonedas que el que emite."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "tipos"
+      ],
+      "a": {
+        "titulo": "Con reservas",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Dólares o bonos",
+            "cue": "dólares o bonos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Algorítmica",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Reglas y confianza",
+            "cue": "reglas"
+          }
+        ]
+      },
+      "vo": "Unas guardan dólares o bonos. Otras dependen de reglas y de que la gente confíe. No son lo mismo."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Estable no",
+        "es seguro"
+      ],
+      "titulo": "Preguntá qué la respalda",
+      "items": [
+        {
+          "text": "¿Qué hay detrás?",
+          "cue": "detrás"
+        },
+        {
+          "text": "¿Quién controla?",
+          "cue": "controla"
+        }
+      ],
+      "consejo": "Estable **no significa** sin riesgo.",
+      "vo": "Estable no significa sin riesgo. Preguntá qué hay detrás y quién controla las reservas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Nació algorítmica",
+        "Perdió la paridad",
+        "Cambió el respaldo"
+      ],
+      "proximo": "Tron: la ruta del dólar digital (video completo)",
+      "vo": "Cada stablecoin depende de algo. Mirá el video completo de Tron en el canal."
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "slug": "red-wld-red-para-humanos",
+  "titulo": "Una red donde los humanos pasan primero",
+  "nivel": "Redes",
+  "descripcion": "World Chain es una capa 2 de Ethereum que da prioridad y operaciones gratis a humanos verificados. Qué cambia frente a los bots.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · World Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "World Chain: una red donde los humanos pasan primero | Cripto desde cero",
+    "descripcion": "UNA RED DONDE LOS HUMANOS PASAN PRIMERO\n\nWorld Chain es una capa 2 de Ethereum con el OP Stack que da prioridad a las personas verificadas.\n\nEN ESTE VIDEO\n1. Qué es World Chain\n2. Prioridad para humanos\n3. Lo que hereda\n\nLA IDEA CLAVE\nUn lugar que el bot no puede comprar.\n\nGLOSARIO\n- Capa 2: red que funciona encima de Ethereum.\n- Secuenciador: quien ordena las operaciones.\n\nOJO CON\nComo toda capa 2, depende de su secuenciador y sus contratos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#WorldChain #Ethereum #Capa2 #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "world chain",
+      "capa 2",
+      "op stack",
+      "worldcoin",
+      "ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Humanos",
+        "primero"
+      ],
+      "sub": "World Chain",
+      "icono": "persona",
+      "orbita": [
+        "red",
+        "computadora",
+        "check",
+        "moneda"
+      ],
+      "vo": "En casi todas las redes, los bots compiten con ventaja. En World Chain, las personas pasan primero."
+    },
+    {
+      "kind": "concepto",
+      "badge": "OCT 2024",
+      "head": [
+        "Una",
+        "capa 2"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "Sobre Ethereum",
+          "cue": "Ethereum"
+        },
+        {
+          "text": "OP Stack",
+          "cue": "OP Stack"
+        }
+      ],
+      "vo": "World Chain es una capa 2 de Ethereum, hecha con el OP Stack, el mismo código de Base."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Quién",
+        "pasa"
+      ],
+      "a": {
+        "titulo": "Otras redes",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Quien paga más",
+            "cue": "paga más"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "World Chain",
+        "icono": "persona",
+        "items": [
+          {
+            "text": "Humanos verificados",
+            "cue": "verificados"
+          }
+        ]
+      },
+      "vo": "En otras redes pasa quien paga más. En World Chain, los humanos verificados tienen prioridad."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Algunas",
+        "gratis"
+      ],
+      "icono": "regalo",
+      "etiquetas": [
+        {
+          "text": "Para verificados",
+          "cue": "gratis"
+        }
+      ],
+      "vo": "Además, los verificados tienen algunas operaciones gratis."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "World App"
+      ],
+      "icono": "celular",
+      "etiquetas": [
+        {
+          "text": "La billetera",
+          "cue": "billetera"
+        }
+      ],
+      "vo": "Se usa a través de World App, la billetera del proyecto."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que hereda",
+      "items": [
+        {
+          "text": "Secuenciador central",
+          "cue": "secuenciador"
+        }
+      ],
+      "consejo": "Mirá su etapa.",
+      "vo": "Pero hereda lo de toda capa 2: un secuenciador central. Mirá en qué etapa está."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Capa 2",
+          "cue": "capa 2"
+        },
+        {
+          "text": "Humanos primero",
+          "cue": "humanos"
+        },
+        {
+          "text": "Secuenciador central",
+          "cue": "secuenciador"
+        }
+      ],
+      "vo": "Una capa 2, con humanos primero, y un secuenciador central. El video completo de World Chain está en el canal.",
+      "proximo": "World Chain: probar que sos humano (video completo)"
+    }
+  ]
+}

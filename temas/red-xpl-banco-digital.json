@@ -1,0 +1,153 @@
+{
+  "slug": "red-xpl-banco-digital",
+  "titulo": "Una red que quiere ser banco",
+  "nivel": "Redes",
+  "descripcion": "Plasma giró hacia una app con cuenta en dólares digitales, tarjeta y cuentas para empresas. Qué ofrece y qué no.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Plasma.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Plasma: de red a banco digital | Cripto desde cero",
+    "descripcion": "UNA RED QUE QUIERE SER BANCO\n\nUna red para dólares digitales lanzó una app con cuenta y tarjeta.\n\nEN ESTE VIDEO\n1. Qué ofrece la app\n2. Por qué el giro\n3. Qué no es\n\nLA IDEA CLAVE\nUn banco digital cripto no es un banco.\n\nGLOSARIO\n- Banco digital: app con cuenta y tarjeta sin sucursales.\n- Membresía: pago periódico por beneficios.\n\nOJO CON\nLeé quién guarda tu dinero antes de usar una app así.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Plasma #BancoDigital #USDT #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "plasma one",
+      "banco digital cripto",
+      "neobanco",
+      "plasma",
+      "usdt",
+      "tarjeta cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Quiere ser",
+        "banco"
+      ],
+      "sub": "El giro de Plasma",
+      "icono": "celular",
+      "orbita": [
+        "billetera",
+        "banco",
+        "edificio",
+        "moneda"
+      ],
+      "vo": "Una red que nació para mandar dólares digitales ahora quiere ser otra cosa: un banco digital."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La",
+        "app"
+      ],
+      "icono": "celular",
+      "etiquetas": [
+        {
+          "text": "Cuenta en dólares digitales",
+          "cue": "cuenta"
+        }
+      ],
+      "vo": "Lanzó una app con cuenta en dólares digitales, que usa la red por debajo sin que la veas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Tarjeta y",
+        "empresas"
+      ],
+      "icono": "billetera",
+      "etiquetas": [
+        {
+          "text": "Gastar en comercios",
+          "cue": "comercios"
+        },
+        {
+          "text": "Cuentas para empresas",
+          "cue": "empresas"
+        }
+      ],
+      "vo": "Suma una tarjeta para gastar en comercios comunes y, desde diciembre de 2026, cuentas para empresas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Por qué",
+        "el giro?"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Uso real",
+          "cue": "real"
+        }
+      ],
+      "vo": "El giro busca uso real: que la gente use la red porque le sirve un producto, no por los premios."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No es un banco",
+      "items": [
+        {
+          "text": "Sin protección de depósitos",
+          "cue": "protección"
+        },
+        {
+          "text": "Depende de Tether",
+          "cue": "Tether"
+        }
+      ],
+      "consejo": {
+        "text": "Leé quién guarda tu dinero.",
+        "cue": "guarda"
+      },
+      "vo": "No es un banco: no tiene la protección de depósitos de uno regulado, y depende de Tether. Leé quién guarda tu dinero."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Membresías y",
+        "recompras"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Ingresos para recomprar",
+          "cue": "recomprar"
+        }
+      ],
+      "vo": "Además, anunció que las membresías pagadas en dólares van a servir para recomprar su token."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "App con cuenta",
+          "cue": "App"
+        },
+        {
+          "text": "Tarjeta y empresas",
+          "cue": "Tarjeta"
+        },
+        {
+          "text": "No es un banco",
+          "cue": "banco"
+        }
+      ],
+      "vo": "Una app con cuenta, tarjeta y cuentas para empresas, pero no un banco. El video completo de Plasma está en el canal.",
+      "proximo": "Plasma: una red hecha para dólares digitales (video completo)"
+    }
+  ]
+}

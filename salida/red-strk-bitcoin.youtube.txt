@@ -1,0 +1,36 @@
+TÍTULO
+Bitcoin en Starknet: qué es el bitcoin envuelto | Cripto desde cero
+
+DESCRIPCIÓN
+BITCOIN EN OTRA RED
+
+Un bitcoin no puede viajar a otra red. Lo que viaja es una ficha que lo representa.
+
+EN ESTE VIDEO
+1. Qué es un bitcoin envuelto
+2. Cómo se usa en Starknet
+3. Qué riesgos suma
+
+LA IDEA CLAVE
+Un bitcoin envuelto es bitcoin más la confianza en quien lo guarda.
+
+GLOSARIO
+- Bitcoin envuelto: ficha que representa un bitcoin guardado por alguien.
+- Puente: sistema que conecta dos redes.
+
+OJO CON
+Los puentes y custodios son de lo más atacado en cripto.
+
+SERIE LAS GRANDES REDES · Video completo: Starknet: la red de las pruebas STARK (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Starknet #Bitcoin #BitcoinEnvuelto #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+bitcoin envuelto, btc starknet, staking bitcoin, puentes cripto, starknet, wrapped bitcoin, criptomonedas en español, cripto desde cero, las grandes redes

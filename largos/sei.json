@@ -1,0 +1,739 @@
+{
+  "slug": "sei",
+  "titulo": "Sei: de red de trading a red compatible con Ethereum",
+  "red": "Sei",
+  "color": "#9E1F19",
+  "revisado": false,
+  "musicVolume": 0.09,
+  "proximo": "Near: una red pensada para ser fácil",
+  "miniatura": {
+    "ticker": "SEI",
+    "titulo": [
+      "Sei",
+      "**de red de trading**",
+      "**a red compatible con Ethereum**"
+    ],
+    "sello": "Historia y cómo funciona"
+  },
+  "youtube": {
+    "titulo": "Sei explicada: de red de trading a red compatible con Ethereum | Cripto desde cero",
+    "descripcion": "Sei — Una red que nació para operar en bolsa dentro del mundo Cosmos, sumó compatibilidad con Ethereum y después votó apagar su mitad original. Una historia de cambio de rumbo.\n\nTrigésima entrega de la serie sobre las grandes redes. Con ejemplos claros: qué era un libro de órdenes incorporado, cómo convivían dos tipos de direcciones en una misma red, por qué la comunidad votó quedarse solo con Ethereum, cómo funciona la red y qué promete el plan Giga.\n\nCAPÍTULOS\n{{CAPITULOS}}\n\nGLOSARIO\n• Libro de órdenes: lista de ofertas de compra y venta a distintos precios.\n• Cosmos: conjunto de herramientas para crear blockchains propias.\n• Dirección doble: una misma cuenta con dos formatos de dirección.\n• Finalidad: cuándo una operación ya no se puede deshacer.\n\nOJO CON\nCuando una red cambia de rumbo, algunas aplicaciones y direcciones antiguas pueden dejar de funcionar: hay que seguir los avisos oficiales. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.\n\nSIGUIENTE VIDEO: {{SIGUIENTE}}\n\nSi te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.\n\n{{DESLINDE}}\n\n#Sei #SEI #Ethereum #Cosmos #CriptoDesdeCero #Criptomonedas",
+    "tags": [
+      "sei",
+      "sei network",
+      "qué es sei",
+      "sei token",
+      "sei evm",
+      "sei giga",
+      "sip-3",
+      "cosmos",
+      "evm paralela",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "capitulos": [
+    {
+      "titulo": "Introducción",
+      "portada": {
+        "kicker": "LAS GRANDES REDES · 30",
+        "titulo": [
+          "Sei",
+          "**de red de trading**",
+          "**a red compatible con Ethereum**"
+        ],
+        "sub": "Una red que cambió de identidad",
+        "ticker": "SEI",
+        "vo": "Hay redes que nacen con una idea y la sostienen durante años. Sei no es una de ellas. Nació en 2022 como una red pensada para operar en bolsa, construida con las herramientas de Cosmos, otro mundo de blockchains que vamos a ver más adelante en la serie. En 2024 sumó compatibilidad con Ethereum, y durante un tiempo tuvo dos mundos funcionando a la vez. En 2025, su comunidad votó apagar la mitad original y quedarse solo con Ethereum. En este video vamos a ver por qué una red cambia tanto de rumbo, qué pasa con los usuarios cuando lo hace, cómo funciona hoy y qué promete su plan para ser todavía más rápida. Como siempre, sin precios y sin recomendaciones."
+      },
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Tres preguntas",
+          "icono": "lupa",
+          "items": [
+            {
+              "text": "¿Para qué una red solo para operar?",
+              "cue": "solo para operar"
+            },
+            {
+              "text": "¿Cómo conviven dos mundos?",
+              "cue": "dos mundos"
+            },
+            {
+              "text": "¿Por qué apagar la mitad?",
+              "cue": "apagar la mitad"
+            }
+          ],
+          "vo": "Vamos con tres preguntas. Primera: para qué hacer una red solo para operar en bolsa, si ya existían redes generales. Segunda: cómo conviven dos mundos distintos, con dos tipos de direcciones, en una misma red. Tercera: por qué una comunidad votaría apagar la mitad de su propia red. La última es la más interesante, porque muestra una tendencia de toda la industria: casi todos terminan acercándose a Ethereum."
+        }
+      ]
+    },
+    {
+      "titulo": "Una red para operar",
+      "sub": "El primer Sei",
+      "icono": "grafico",
+      "vo": "Capítulo dos. El primer Sei estaba pensado para un público muy concreto.",
+      "escenas": [
+        {
+          "kind": "linea",
+          "head": "Los cambios de Sei",
+          "eventos": [
+            {
+              "fecha": "2022",
+              "titulo": "Nace Sei",
+              "detalle": "Una red para operar",
+              "cue": "En 2022"
+            },
+            {
+              "fecha": "ago 2023",
+              "titulo": "Red principal",
+              "detalle": "Con herramientas de Cosmos",
+              "cue": "En agosto de 2023"
+            },
+            {
+              "fecha": "2024",
+              "titulo": "Sei V2",
+              "detalle": "Suma compatibilidad con Ethereum",
+              "cue": "En 2024"
+            },
+            {
+              "fecha": "may 2025",
+              "titulo": "Votación",
+              "detalle": "Quedarse solo con Ethereum",
+              "cue": "En mayo de 2025"
+            },
+            {
+              "fecha": "2026",
+              "titulo": "Transición y Giga",
+              "detalle": "Más velocidad",
+              "cue": "En 2026"
+            }
+          ],
+          "vo": "Sei nació en 2022, fundada por Jeff Feng y Jayendra Jog. La red principal abrió en agosto de 2023, construida con las herramientas de Cosmos, y con una idea fija: ser la mejor red para operar, con un libro de órdenes incorporado. En 2024 llegó Sei V2, que sumó compatibilidad con Ethereum. En mayo de 2025, la comunidad votó quedarse solo con esa parte. Y en 2026 llegaron la transición y un plan de velocidad llamado Giga."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Libro de órdenes",
+              "definicion": "Lista de ofertas de compra y venta a distintos precios",
+              "cue": "Libro de órdenes"
+            },
+            {
+              "termino": "Cosmos",
+              "definicion": "Herramientas para crear blockchains propias que se comunican",
+              "cue": "Cosmos"
+            },
+            {
+              "termino": "Red especializada",
+              "definicion": "Red pensada para un solo tipo de uso",
+              "cue": "Red especializada"
+            }
+          ],
+          "vo": "Tres palabras. Libro de órdenes: una lista de ofertas de compra y venta a distintos precios, como en una bolsa; en el primer Sei venía dentro de la propia red. Cosmos: un conjunto de herramientas para crear blockchains propias que pueden comunicarse entre sí; lo vamos a ver en su propio video. Red especializada: una red pensada para un solo tipo de uso, como operar o pagar. Sei empezó especializada y terminó siendo general."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Especializada o general",
+          "cols": [
+            {
+              "titulo": "Red especializada",
+              "icono": "grafico",
+              "items": [
+                {
+                  "text": "Muy buena en una cosa",
+                  "cue": "una cosa"
+                },
+                {
+                  "text": "Pocas aplicaciones",
+                  "cue": "pocas aplicaciones"
+                }
+              ]
+            },
+            {
+              "titulo": "Red general",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Sirve para todo",
+                  "cue": "sirve para todo"
+                },
+                {
+                  "text": "Más competencia"
+                }
+              ]
+            }
+          ],
+          "vo": "¿Por qué cambiar? Una red especializada es muy buena en una cosa, pero atrae pocas aplicaciones: si tu único público son los operadores, dependés de ellos. Una red general sirve para todo, pero compite con Ethereum, Solana y muchas más. Sei apostó primero a lo especializado, vio que no alcanzaba, y se movió hacia lo general. Otras redes que vimos, como Hyperliquid, hicieron el camino contrario y les fue bien quedándose especializadas."
+        }
+      ]
+    },
+    {
+      "titulo": "Dos mundos en una red",
+      "sub": "Cosmos y Ethereum a la vez",
+      "icono": "intercambio",
+      "vo": "Capítulo tres. Durante un tiempo, Sei fue dos redes en una.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "Dos tipos de cuentas",
+          "cols": [
+            {
+              "titulo": "Mundo Cosmos",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Dirección que empieza con sei",
+                  "cue": "Dirección"
+                },
+                {
+                  "text": "Contratos de Cosmos",
+                  "cue": "contratos"
+                }
+              ]
+            },
+            {
+              "titulo": "Mundo Ethereum",
+              "icono": "billetera",
+              "items": [
+                {
+                  "text": "Dirección que empieza con 0x",
+                  "cue": "0x"
+                },
+                {
+                  "text": "Contratos de Ethereum",
+                  "cue": "contratos de Ethereum"
+                }
+              ]
+            }
+          ],
+          "vo": "Con Sei V2, la red tenía dos mundos. En el mundo Cosmos, las direcciones empezaban con las letras sei, y había contratos escritos para Cosmos. En el mundo Ethereum, las direcciones empezaban con 0x, como en Ethereum, y había contratos de Ethereum. Una misma persona podía tener las dos direcciones, vinculadas entre sí. Técnicamente era muy ingenioso, pero para un usuario común era confuso."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "El problema de dos mundos",
+          "items": [
+            {
+              "text": "Dos direcciones para lo mismo",
+              "cue": "dos direcciones"
+            },
+            {
+              "text": "Billeteras distintas",
+              "cue": "billeteras distintas"
+            },
+            {
+              "text": "Errores al enviar",
+              "cue": "errores al enviar"
+            }
+          ],
+          "consejo": {
+            "text": "Cada formato de dirección extra es una oportunidad de equivocarse.",
+            "cue": "oportunidad de equivocarse"
+          },
+          "vo": "El problema era práctico. Dos direcciones para lo mismo: no sabías cuál darle a quien te pagaba. Billeteras distintas para cada mundo, o billeteras que tenían que entender los dos. Y errores al enviar: algunas casas de cambio aceptaban solo un formato, y mandar al otro podía complicar la recuperación. Cada formato de dirección extra es una oportunidad de equivocarse. Los programadores, además, tenían que elegir para qué mundo escribir."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué se hizo así",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "No perder lo construido",
+              "detalle": "Las apps de Cosmos seguían",
+              "cue": "no perder"
+            },
+            {
+              "text": "Sumar a Ethereum",
+              "detalle": "Sin empezar de cero",
+              "cue": "sumar a Ethereum"
+            },
+            {
+              "text": "Un puente interno",
+              "detalle": "Las dos partes se hablaban",
+              "cue": "puente interno"
+            }
+          ],
+          "vo": "¿Por qué se armó así, con dos mundos? Para no perder lo construido: las aplicaciones y usuarios del mundo Cosmos seguían funcionando. Para sumar a Ethereum sin empezar de cero, con una red nueva y otro token. Y con un puente interno: las dos partes se hablaban, y una moneda podía pasar de un mundo al otro dentro de la misma red. Era una solución de transición. Con el tiempo, mantener las dos partes resultó más caro que útil, y la comunidad decidió simplificar."
+        }
+      ]
+    },
+    {
+      "titulo": "El giro: solo Ethereum",
+      "sub": "La votación de 2025",
+      "icono": "balanza",
+      "vo": "Capítulo cuatro. La comunidad decidió simplificar.",
+      "escenas": [
+        {
+          "kind": "flujo",
+          "head": "Del voto a la transición",
+          "nodos": [
+            {
+              "icono": "grupo",
+              "label": "Votación",
+              "detalle": "Mayo de 2025",
+              "cue": "votó"
+            },
+            {
+              "icono": "reloj",
+              "label": "Pasos graduales",
+              "detalle": "Red de prueba en 2026",
+              "cue": "pasos graduales"
+            },
+            {
+              "icono": "billetera",
+              "label": "Solo direcciones 0x",
+              "detalle": "Para enviar operaciones",
+              "cue": "direcciones"
+            }
+          ],
+          "vo": "En mayo de 2025, la comunidad votó una propuesta para retirar los contratos de Cosmos y las operaciones nativas de ese mundo. Se hizo con pasos graduales: primero en la red de prueba, a comienzos de 2026, y después en la red principal, con la meta de terminar a mediados de 2026. El objetivo final: que solo las direcciones de estilo Ethereum puedan enviar operaciones. El resto de la red, los saldos y la historia, se mantienen."
+        },
+        {
+          "kind": "ideas",
+          "head": "Por qué quedarse con Ethereum",
+          "icono": "foco",
+          "items": [
+            {
+              "text": "Ahí están los programadores",
+              "detalle": "La mayoría escribe para Ethereum",
+              "cue": "programadores"
+            },
+            {
+              "text": "Billeteras y herramientas",
+              "detalle": "Las que todos usan",
+              "cue": "billeteras y herramientas"
+            },
+            {
+              "text": "Más simple para el usuario",
+              "detalle": "Una sola dirección",
+              "cue": "más simple"
+            }
+          ],
+          "vo": "¿Por qué Ethereum? Porque ahí están los programadores: la mayoría de los que escriben contratos lo hacen para la máquina de Ethereum. Porque las billeteras y herramientas que todos usan ya funcionan con ese formato. Y porque es más simple para el usuario: una sola dirección, como en cualquier otra red compatible. Es la misma lógica que vimos en Monad: no pelear contra Ethereum, sino ofrecer sus aplicaciones, pero más rápido."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Si tenías algo en el mundo viejo",
+          "items": [
+            {
+              "text": "Seguí los avisos oficiales",
+              "cue": "avisos oficiales"
+            },
+            {
+              "text": "Vinculá tus direcciones",
+              "cue": "vinculá"
+            },
+            {
+              "text": "Desconfiá de ayudas por mensaje",
+              "cue": "mensaje"
+            }
+          ],
+          "consejo": {
+            "text": "En cada cambio así aparecen estafas que ofrecen ayuda.",
+            "cue": "hacerlo por vos"
+          },
+          "vo": "Si alguna vez tuviste fondos con una dirección del mundo viejo, conviene actuar con calma. Seguí los avisos oficiales de la red y de tu billetera. Vinculá tus direcciones si te lo piden, desde la herramienta oficial. Y desconfiá de cualquier ayuda que llegue por mensaje: en cada cambio de este tipo aparecen estafas que ofrecen hacerlo por vos a cambio de tus palabras secretas."
+        }
+      ]
+    },
+    {
+      "titulo": "Cómo funciona",
+      "sub": "Rápida y en paralelo",
+      "icono": "chip",
+      "nerd": true,
+      "vo": "Capítulo cinco, modo técnico. Cómo es Sei por dentro.",
+      "escenas": [
+        {
+          "kind": "capas",
+          "head": "Cuatro piezas",
+          "capas": [
+            {
+              "titulo": "Consenso rápido",
+              "detalle": "Bloques de menos de medio segundo",
+              "icono": "rayo",
+              "cue": "consenso rápido"
+            },
+            {
+              "titulo": "Ejecución en paralelo",
+              "detalle": "Optimista, como Monad",
+              "icono": "chip",
+              "cue": "ejecución en paralelo"
+            },
+            {
+              "titulo": "Máquina de Ethereum",
+              "detalle": "Contratos y billeteras conocidas",
+              "icono": "codigo",
+              "cue": "máquina de Ethereum"
+            },
+            {
+              "titulo": "Validadores con participación",
+              "detalle": "Con SEI bloqueado",
+              "icono": "grupo",
+              "cue": "validadores"
+            }
+          ],
+          "vo": "Por dentro hay cuatro piezas. Un consenso rápido, heredado del mundo Cosmos y mejorado, con bloques de menos de medio segundo y finalidad casi inmediata. Ejecución en paralelo optimista: igual que Monad y Aptos, ejecuta muchas operaciones a la vez y rehace las que chocan. La máquina de Ethereum, para que contratos y billeteras conocidas funcionen. Y validadores con participación, que bloquean SEI para asegurar la red."
+        },
+        {
+          "kind": "glosario",
+          "head": "Tres palabras",
+          "terminos": [
+            {
+              "termino": "Finalidad instantánea",
+              "definicion": "La operación no se deshace apenas entra en un bloque",
+              "cue": "Finalidad instantánea"
+            },
+            {
+              "termino": "Participación delegada",
+              "definicion": "Prestarle tus monedas a un validador para que vote",
+              "cue": "Participación delegada"
+            },
+            {
+              "termino": "Transición",
+              "definicion": "Pasar de un sistema viejo a uno nuevo",
+              "cue": "Transición"
+            }
+          ],
+          "vo": "Tres palabras. Finalidad instantánea: en las redes de la familia de Cosmos, una operación no se puede deshacer apenas entra en un bloque, sin esperar confirmaciones extra. Participación delegada: prestarle tus monedas a un validador para que vote con ellas, y recibir parte de sus recompensas, sin entregarle la propiedad. Transición: pasar de un sistema viejo a uno nuevo; en Sei, del mundo doble al mundo de Ethereum."
+        }
+      ]
+    },
+    {
+      "titulo": "Giga",
+      "sub": "El plan para ir más rápido",
+      "icono": "cohete",
+      "vo": "Capítulo seis. Una vez simplificada la red, Sei presentó su plan de velocidad.",
+      "escenas": [
+        {
+          "kind": "dato",
+          "head": "Las metas de Giga",
+          "datos": [
+            {
+              "valor": "200.000",
+              "etiqueta": "operaciones por segundo como meta",
+              "cue": "200.000"
+            },
+            {
+              "valor": "400 ms",
+              "etiqueta": "de finalidad como meta",
+              "cue": "400 milisegundos"
+            },
+            {
+              "valor": "3",
+              "etiqueta": "piezas nuevas",
+              "cue": "tres piezas"
+            }
+          ],
+          "vo": "En mayo de 2026, Sei presentó Giga, un plan con metas muy ambiciosas: 200.000 operaciones por segundo y una finalidad de 400 milisegundos. Para lograrlo, reemplaza tres piezas: un nuevo motor de ejecución, un nuevo sistema de almacenamiento de datos y un nuevo consenso, que permite que varios validadores propongan bloques al mismo tiempo. Según una fuente, las dos primeras piezas ya llegaron a la red principal en 2026."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Metas no son resultados",
+          "items": [
+            {
+              "text": "Números de laboratorio",
+              "cue": "laboratorio"
+            },
+            {
+              "text": "Más velocidad pide más hardware",
+              "cue": "más hardware"
+            },
+            {
+              "text": "Los planes se atrasan",
+              "cue": "se atrasan"
+            }
+          ],
+          "consejo": {
+            "text": "Evaluá una red por lo que hace hoy, no por su plan.",
+            "cue": "lo que hace hoy"
+          },
+          "vo": "Conviene leer esas metas con cuidado. Los números de laboratorio no son uso real con millones de personas operando. Más velocidad suele pedir más hardware, y eso deja menos validadores, como vimos en Monad. Y los planes se atrasan: la propia transición a Ethereum tenía fecha para mediados de 2026. Evaluá una red por lo que hace hoy, no por su plan."
+        },
+        {
+          "kind": "comparacion",
+          "head": "Sei y Monad",
+          "cols": [
+            {
+              "titulo": "Monad",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Nació compatible con Ethereum",
+                  "cue": "nació compatible"
+                },
+                {
+                  "text": "Red nueva de 2025",
+                  "cue": "red nueva"
+                }
+              ]
+            },
+            {
+              "titulo": "Sei",
+              "icono": "red",
+              "items": [
+                {
+                  "text": "Llegó a Ethereum después",
+                  "cue": "después"
+                },
+                {
+                  "text": "Red funcionando desde 2023",
+                  "cue": "desde 2023"
+                }
+              ]
+            }
+          ],
+          "vo": "Sei y Monad compiten por lo mismo: ser la versión rápida y en paralelo de Ethereum. Monad nació compatible con Ethereum, como red nueva en 2025. Sei llegó a Ethereum después, pero tiene una red funcionando desde 2023, con historia y aplicaciones. Una tiene diseño limpio y mucha expectativa; la otra, experiencia y una transición que todavía se está terminando. Para el usuario, lo que importa es dónde están las aplicaciones que quiere usar."
+        }
+      ]
+    },
+    {
+      "titulo": "El token SEI",
+      "sub": "Participación y comisiones",
+      "icono": "moneda",
+      "vo": "Capítulo siete. Qué hace la moneda de la red.",
+      "escenas": [
+        {
+          "kind": "ideas",
+          "head": "Para qué sirve SEI",
+          "icono": "moneda",
+          "items": [
+            {
+              "text": "Pagar comisiones",
+              "detalle": "Muy bajas",
+              "cue": "pagar comisiones"
+            },
+            {
+              "text": "Participación",
+              "detalle": "Bloquear para asegurar la red"
+            },
+            {
+              "text": "Votar",
+              "detalle": "Como en la votación de 2025",
+              "cue": "votar"
+            }
+          ],
+          "vo": "SEI sirve para tres cosas. Pagar comisiones, que son muy bajas. Participar: bloquearlo, directamente o delegándolo a un validador, para asegurar la red a cambio de recompensas. Y votar cambios, como la votación de 2025 que decidió apagar el mundo Cosmos. Como en casi todas las redes de esta generación, una parte grande del suministro fue para el equipo, los inversores y la fundación, con liberaciones durante años."
+        },
+        {
+          "kind": "alerta",
+          "titulo": "Lo que conviene saber",
+          "items": [
+            {
+              "text": "Recompensas en SEI, valor variable",
+              "cue": "valor"
+            },
+            {
+              "text": "Bloquear tiene plazo de salida",
+              "cue": "plazo de salida"
+            },
+            {
+              "text": "Liberaciones durante años",
+              "cue": "liberaciones"
+            }
+          ],
+          "consejo": {
+            "text": "Delegar no es un plazo fijo.",
+            "cue": "no es un plazo fijo"
+          },
+          "vo": "Tres cosas para saber. Las recompensas se pagan en SEI, y su valor varía. Bloquear tiene un plazo de salida: si querés retirar, tenés que esperar varios días sin poder moverlo. Y hubo liberaciones de monedas durante años, que suman oferta. Delegar no es un plazo fijo: elegí un validador confiable, y si un validador se porta mal, parte de lo delegado puede perderse."
+        }
+      ]
+    },
+    {
+      "titulo": "Monedas importantes",
+      "sub": "Qué circula por esta red",
+      "icono": "moneda",
+      "vo": "Capítulo ocho. Las monedas que más vas a ver en Sei.",
+      "escenas": [
+        {
+          "kind": "monedas",
+          "head": "Cuatro nombres",
+          "monedas": [
+            {
+              "ticker": "SEI",
+              "color": "#9E1F19",
+              "nombre": "SEI",
+              "rol": "Comisiones, participación y votos",
+              "cue": "SEI"
+            },
+            {
+              "ticker": "USDC",
+              "color": "#2775CA",
+              "nombre": "USDC",
+              "rol": "Dólar digital",
+              "cue": "USDC"
+            },
+            {
+              "ticker": "ETH",
+              "color": "#627EEA",
+              "nombre": "Ether puenteado",
+              "rol": "Llega desde Ethereum",
+              "cue": "ether"
+            },
+            {
+              "ticker": "BTC",
+              "color": "#F7931A",
+              "nombre": "Bitcoin envuelto",
+              "rol": "Para préstamos",
+              "cue": "bitcoin envuelto"
+            }
+          ],
+          "vo": "SEI paga comisiones, se usa en la participación y para votar. USDC es el dólar digital principal, emitido directamente en la red. El ether puenteado llega desde Ethereum, y el bitcoin envuelto se usa en préstamos. Con la transición, todas estas monedas se manejan con direcciones de estilo Ethereum, así que cualquier billetera compatible con Ethereum sirve, agregando la red Sei."
+        },
+        {
+          "kind": "ideas",
+          "head": "Qué se hace en Sei",
+          "icono": "celular",
+          "items": [
+            {
+              "text": "Intercambios y préstamos",
+              "detalle": "Las apps de siempre",
+              "cue": "intercambios"
+            },
+            {
+              "text": "Operar con derivados",
+              "detalle": "Su origen",
+              "cue": "derivados"
+            },
+            {
+              "text": "Juegos y pagos",
+              "detalle": "Muchas operaciones baratas",
+              "cue": "juegos"
+            }
+          ],
+          "vo": "¿Qué se hace en Sei? Intercambios y préstamos, con muchas de las aplicaciones de Ethereum. Operar con derivados, que es su origen y sigue siendo uno de sus usos fuertes. Y juegos y pagos, que aprovechan las comisiones bajas y la velocidad. Como en Monad, la ventaja es la combinación de aplicaciones conocidas con bloques muy rápidos."
+        }
+      ]
+    },
+    {
+      "titulo": "Ventajas, desventajas y cuándo elegirla",
+      "sub": "Lo bueno, lo malo y para quién",
+      "icono": "balanza",
+      "vo": "Capítulo nueve. El balance.",
+      "escenas": [
+        {
+          "kind": "comparacion",
+          "head": "A favor y en contra",
+          "cols": [
+            {
+              "titulo": "A favor",
+              "icono": "check",
+              "marca": "si",
+              "items": [
+                {
+                  "text": "Rápida y con finalidad inmediata",
+                  "cue": "finalidad inmediata"
+                },
+                {
+                  "text": "Compatible con Ethereum",
+                  "cue": "compatible"
+                },
+                {
+                  "text": "Red con historia desde 2023",
+                  "cue": "desde 2023"
+                }
+              ]
+            },
+            {
+              "titulo": "En contra",
+              "icono": "alerta",
+              "marca": "no",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Muchos cambios de rumbo",
+                  "cue": "cambios de rumbo"
+                },
+                {
+                  "text": "Transición todavía en curso",
+                  "cue": "Transición"
+                },
+                {
+                  "text": "Mucha competencia",
+                  "cue": "mucha competencia"
+                }
+              ]
+            }
+          ],
+          "vo": "A favor: es rápida, con finalidad inmediata, compatible con Ethereum y con una red funcionando desde 2023. En contra: tuvo muchos cambios de rumbo, que obligan a usuarios y programadores a adaptarse; una transición que todavía se está terminando; y mucha competencia de redes que ofrecen lo mismo. Es una red que se reinventó dos veces, y eso tiene lados buenos y malos."
+        },
+        {
+          "kind": "comparacion",
+          "head": "¿Cuándo elegirla?",
+          "cols": [
+            {
+              "titulo": "Tiene sentido",
+              "icono": "check",
+              "tono": "si",
+              "items": [
+                {
+                  "text": "Apps de Ethereum con más velocidad",
+                  "cue": "más velocidad"
+                },
+                {
+                  "text": "Operar con comisiones bajas",
+                  "cue": "comisiones bajas"
+                }
+              ]
+            },
+            {
+              "titulo": "Pensalo dos veces",
+              "icono": "alerta",
+              "tono": "no",
+              "items": [
+                {
+                  "text": "Si tenés fondos en el formato viejo",
+                  "cue": "formato viejo"
+                },
+                {
+                  "text": "Si buscás estabilidad de reglas",
+                  "cue": "estabilidad"
+                }
+              ]
+            }
+          ],
+          "vo": "Tiene sentido para usar aplicaciones de Ethereum con más velocidad y para operar con comisiones bajas. Pensalo dos veces si todavía tenés fondos en el formato viejo, que conviene resolver primero con las herramientas oficiales, o si buscás estabilidad de reglas: esta red ya cambió mucho y puede seguir cambiando."
+        }
+      ]
+    },
+    {
+      "titulo": "Lo que aprendiste",
+      "sub": "Resumen y próximo video",
+      "icono": "check",
+      "vo": "Capítulo diez. Cerramos.",
+      "escenas": [
+        {
+          "kind": "cierre",
+          "head": "Cinco ideas",
+          "resumen": [
+            {
+              "text": "Nació para operar en bolsa",
+              "cue": "operar en bolsa"
+            },
+            {
+              "text": "Tuvo dos mundos a la vez",
+              "cue": "dos mundos"
+            },
+            {
+              "text": "Votó quedarse solo con Ethereum",
+              "cue": "solo con Ethereum"
+            },
+            {
+              "text": "Ejecuta en paralelo",
+              "cue": "en paralelo"
+            },
+            {
+              "text": "Giga: metas, no resultados",
+              "cue": "metas"
+            }
+          ],
+          "proximoCue": "Near",
+          "vo": "Recapitulando: Sei nació para operar en bolsa, con un libro de órdenes incorporado. Tuvo dos mundos a la vez, Cosmos y Ethereum, con dos tipos de direcciones. Votó quedarse solo con Ethereum, en una transición gradual. Ejecuta en paralelo y confirma casi al instante. Y su plan Giga tiene metas muy ambiciosas, que todavía son metas. En el próximo video vamos a ver Near, una red que desde el principio se propuso ser fácil de usar, con nombres de cuenta legibles en vez de largas direcciones. Nos vemos ahí."
+        }
+      ]
+    }
+  ]
+}

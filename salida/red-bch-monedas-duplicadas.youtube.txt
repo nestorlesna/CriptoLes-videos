@@ -1,0 +1,36 @@
+TÍTULO
+Qué pasa con tus monedas cuando una red se parte | Cripto desde cero
+
+DESCRIPCIÓN
+TENÍAS UN BITCOIN Y AMANECISTE CON DOS MONEDAS
+
+En una división de red, la historia anterior se copia: quien tenía monedas queda con monedas en las dos redes.
+
+EN ESTE VIDEO
+1. Por qué se duplican
+2. Quién las recibió
+3. Las trampas
+
+LA IDEA CLAVE
+Las mismas claves abren las dos redes.
+
+GLOSARIO
+- División de red: cuando una cadena se parte en dos.
+- Frase semilla: palabras que permiten recuperar tus claves.
+
+OJO CON
+Nadie legítimo te pide la frase semilla para reclamar monedas de una división.
+
+SERIE LAS GRANDES REDES · Video completo: Bitcoin Cash: la pelea por el tamaño del bloque (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#BitcoinCash #Fork #Bitcoin #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+bitcoin cash, hard fork, airdrop fork, bitcoin, frase semilla, criptomonedas en español, cripto desde cero, las grandes redes

@@ -1,0 +1,156 @@
+{
+  "slug": "red-zec-la-ceremonia",
+  "titulo": "El secreto que había que destruir",
+  "nivel": "Redes",
+  "descripcion": "En 2016, seis personas generaron un secreto para lanzar Zcash y después tuvieron que destruirlo. Si alguien lo guardaba, podía crear monedas falsas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Zcash.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La ceremonia de Zcash: el secreto que había que destruir | Cripto desde cero",
+    "descripcion": "EL SECRETO QUE HABÍA QUE DESTRUIR\n\nLas primeras pruebas de Zcash necesitaban una preparación secreta. Seis personas la generaron y destruyeron sus partes.\n\nEN ESTE VIDEO\n1. Por qué hacía falta\n2. Cómo fue\n3. Cómo se resolvió\n\nLA IDEA CLAVE\nCon que uno solo destruyera bien su parte, alcanzaba.\n\nGLOSARIO\n- Configuración de confianza: preparación inicial secreta de algunas pruebas.\n- Parámetros: los datos que usan las pruebas.\n\nOJO CON\nCuando una red pide confiar en un paso inicial, preguntá cómo se hizo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Zcash #Ceremonia #Criptografia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "zcash ceremonia",
+      "trusted setup",
+      "zcash",
+      "criptografía",
+      "zk snarks",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un secreto",
+        "peligroso"
+      ],
+      "sub": "La ceremonia de Zcash",
+      "icono": "llave",
+      "orbita": [
+        "grupo",
+        "computadora",
+        "cruz",
+        "candado"
+      ],
+      "vo": "Para lanzar Zcash, seis personas crearon un secreto y después tuvieron que destruirlo. ¿Por qué?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El",
+        "problema"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Monedas falsas",
+          "cue": "monedas falsas"
+        },
+        {
+          "text": "Invisibles",
+          "cue": "invisibles"
+        }
+      ],
+      "vo": "Quien guardara ese secreto podía crear monedas falsas, invisibles en el pozo blindado."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "ceremonia"
+      ],
+      "nodos": [
+        {
+          "icono": "grupo",
+          "label": "Seis personas",
+          "cue": "seis"
+        },
+        {
+          "icono": "llave",
+          "label": "Un pedazo cada una",
+          "cue": "pedazo"
+        },
+        {
+          "icono": "cruz",
+          "label": "Destruirlo",
+          "cue": "destruir"
+        }
+      ],
+      "vo": "La solución: seis personas, un pedazo del secreto cada una, y después destruirlo, computadoras incluidas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Uno",
+        "alcanza"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Con uno honesto",
+          "cue": "uno solo"
+        }
+      ],
+      "vo": "Con que uno solo destruyera bien su pedazo, el secreto completo no se podía reconstruir."
+    },
+    {
+      "kind": "concepto",
+      "badge": "DESDE 2022",
+      "head": [
+        "Sin",
+        "ceremonia"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Halo 2",
+          "cue": "Halo 2"
+        }
+      ],
+      "vo": "Desde 2022, con pruebas llamadas Halo 2, Zcash ya no necesita ninguna ceremonia."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Confianza inicial",
+      "items": [
+        {
+          "text": "Un paso que hay que creer",
+          "cue": "creer"
+        }
+      ],
+      "consejo": "Preguntá cómo se hizo.",
+      "vo": "Si una red te pide creer en un paso inicial, preguntá cómo se hizo y si ya se puede evitar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Seis personas",
+          "cue": "seis"
+        },
+        {
+          "text": "Un secreto destruido",
+          "cue": "destruido"
+        },
+        {
+          "text": "Hoy sin ceremonia",
+          "cue": "sin ceremonia"
+        }
+      ],
+      "vo": "Seis personas, un secreto destruido, y hoy sin ceremonia. El video completo de Zcash está en el canal.",
+      "proximo": "Zcash: privacidad con pruebas matemáticas (video completo)"
+    }
+  ]
+}

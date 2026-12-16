@@ -1,0 +1,36 @@
+TÍTULO
+Near: llaves con permisos limitados | Cripto desde cero
+
+DESCRIPCIÓN
+LLAVES CON PERMISO
+
+Imaginá darle a un juego una llave que solo abre su puerta, y no tu caja fuerte.
+
+EN ESTE VIDEO
+1. Llave total y limitada
+2. Para qué sirve
+3. Qué cuidar
+
+LA IDEA CLAVE
+Cada aplicación, solo lo que necesita.
+
+GLOSARIO
+- Llave de acceso total: puede hacer cualquier cosa con tu cuenta.
+- Llave limitada: solo puede usar una aplicación y gastar poco.
+
+OJO CON
+La llave de acceso total es la que hay que guardar como oro.
+
+SERIE LAS GRANDES REDES · Video completo: Near: una red pensada para ser fácil (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Near #Seguridad #Billeteras #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+near, access keys, llaves near, seguridad billetera, permisos, near protocol, criptomonedas en español, cripto desde cero, las grandes redes

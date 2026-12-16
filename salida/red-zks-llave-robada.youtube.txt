@@ -1,0 +1,36 @@
+TÍTULO
+La llave del administrador: el incidente de zkSync | Cripto desde cero
+
+DESCRIPCIÓN
+UNA LLAVE COMPROMETIDA
+
+En 2025, alguien tomó una cuenta de administración y emitió tokens que nadie había reclamado.
+
+EN ESTE VIDEO
+1. Qué pasó
+2. Por qué la red no falló
+3. Qué aprender
+
+LA IDEA CLAVE
+La matemática protege las cuentas, no las llaves de las personas.
+
+GLOSARIO
+- Cuenta de administración: cuenta con permisos especiales sobre un contrato.
+- Tokens no reclamados: los que quedaron sin dueño en un reparto.
+
+OJO CON
+Mirá siempre quién tiene permisos especiales en una red o aplicación.
+
+SERIE LAS GRANDES REDES · Video completo: zkSync: pruebas matemáticas en vez de confianza (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#zkSync #Seguridad #Hackeo #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+zksync hack, zksync incidente, llave administrador, seguridad cripto, zk token, zksync, criptomonedas en español, cripto desde cero, las grandes redes

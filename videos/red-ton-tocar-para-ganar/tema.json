@@ -1,0 +1,193 @@
+{
+  "slug": "red-ton-tocar-para-ganar",
+  "titulo": "Tocar la pantalla para ganar",
+  "nivel": "Redes",
+  "descripcion": "Notcoin, Hamster Kombat y el ciclo de los juegos tap-to-earn: millones de jugadores, premios chicos y una caída rápida.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · TON.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Tocar la pantalla para ganar: el fenómeno tap-to-earn de TON | Cripto desde cero",
+    "descripcion": "TOCAR LA PANTALLA PARA GANAR\n\nNotcoin, Hamster Kombat y el ciclo de los juegos tap-to-earn: millones de jugadores, premios chicos y una caída rápida.\n\nEN ESTE VIDEO\n1. Cómo funcionaban los juegos\n2. Los números de Notcoin y Hamster\n3. Por qué la actividad cayó\n\nLA IDEA CLAVE\nAtraer con recompensas es fácil; retener es difícil.\n\nGLOSARIO\n- Tap-to-earn: juegos donde tocás para acumular puntos.\n- Airdrop: reparto de tokens a los participantes.\n\nOJO CON\nUn juego puede traer gente sin construir un hábito de uso.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#TON #Notcoin #HamsterKombat #TapToEarn #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "ton tap to earn",
+      "notcoin",
+      "hamster kombat",
+      "juegos cripto telegram",
+      "airdrop ton",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tocar",
+        "para ganar"
+      ],
+      "sub": "El fenómeno de 2024",
+      "icono": "manzana",
+      "orbita": [
+        "manzana",
+        "moneda",
+        "grupo",
+        "alerta"
+      ],
+      "vo": "En 2024, millones de personas entraron a TON por juegos que consistían en tocar la pantalla. Te cuento qué pasó."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué era",
+        "el juego"
+      ],
+      "sub": "Tocar y acumular",
+      "icono": "celular",
+      "orbita": [
+        "celular",
+        "manzana",
+        "moneda",
+        "reloj"
+      ],
+      "vo": "Eran juegos simples: tocabas para acumular puntos y esos puntos prometían convertirse en tokens."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Los",
+        "números"
+      ],
+      "items": [
+        {
+          "text": "Notcoin: 40 M",
+          "cue": "cuarenta millones"
+        },
+        {
+          "text": "Hamster Kombat: 300 M",
+          "cue": "Kombat, trescientos"
+        },
+        {
+          "text": "131 M habilitados para cobrar",
+          "cue": "quedaron habilitados"
+        }
+      ],
+      "vo": "Notcoin tuvo cuarenta millones de jugadores y Hamster Kombat, trescientos. Ciento treinta y un millones quedaron habilitados."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "ciclo"
+      ],
+      "nodos": [
+        {
+          "icono": "cohete",
+          "label": "Crecimiento",
+          "cue": "crecimiento"
+        },
+        {
+          "icono": "moneda",
+          "label": "Reparto",
+          "cue": "reparto"
+        },
+        {
+          "icono": "cruz",
+          "label": "Decepción",
+          "cue": "decepción"
+        },
+        {
+          "icono": "alerta",
+          "label": "Caída",
+          "cue": "caída"
+        }
+      ],
+      "vo": "El ciclo fue siempre el mismo: crecimiento explosivo, reparto de tokens, decepción y caída de la actividad."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Antes y",
+        "después"
+      ],
+      "a": {
+        "titulo": "Antes",
+        "icono": "grupo",
+        "items": [
+          {
+            "text": "Millones de jugadores",
+            "cue": "millones de jugadores"
+          },
+          {
+            "text": "Expectativa alta",
+            "cue": "expectativa"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Después",
+        "icono": "cruz",
+        "items": [
+          {
+            "text": "Muchos se fueron",
+            "cue": "se fueron"
+          },
+          {
+            "text": "Premios chicos",
+            "cue": "premios fueron chicos"
+          }
+        ]
+      },
+      "vo": "Antes: millones de jugadores y expectativa alta. Después: muchos se fueron y los premios fueron chicos."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "Jugar no es usar",
+      "items": [
+        {
+          "text": "La retención cayó",
+          "cue": "retención"
+        },
+        {
+          "text": "Los tokens perdieron valor",
+          "cue": "perdieron valor"
+        }
+      ],
+      "consejo": "Tocar no es lo mismo que usar.",
+      "vo": "La retención cayó y los tokens perdieron valor. Tocar no es lo mismo que usar: un juego puede traer gente sin retenerla."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Notcoin: 40 M",
+          "cue": "cuarenta millones"
+        },
+        {
+          "text": "Hamster: 300 M",
+          "cue": "trescientos millones"
+        },
+        {
+          "text": "La actividad cayó",
+          "cue": "actividad cayó"
+        }
+      ],
+      "proximo": "TON: la red dentro del chat (video completo)",
+      "vo": "Notcoin cuarenta millones, Hamster trescientos millones y después la actividad cayó. Mirá el video completo en el canal."
+    }
+  ]
+}

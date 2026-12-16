@@ -1,0 +1,36 @@
+TÍTULO
+Litecoin, la «plata digital»: qué cambió de Bitcoin | Cripto desde cero
+
+DESCRIPCIÓN
+LITECOIN: LA PLATA DIGITAL
+
+Litecoin es una copia de Bitcoin de 2011 con tres cambios. Su creador la presentó como la plata, si Bitcoin era el oro.
+
+EN ESTE VIDEO
+1. De dónde salió
+2. Los tres cambios
+3. Qué no significa
+
+LA IDEA CLAVE
+Casi el mismo diseño, pensado para pagos más rápidos.
+
+GLOSARIO
+- Copia del código: usar el mismo programa para empezar una red nueva.
+- Bloque: paquete de operaciones que se suma a la cadena.
+
+OJO CON
+Que una moneda tenga un precio unitario más bajo no la hace «más barata»: depende de cuántas haya.
+
+SERIE LAS GRANDES REDES · Video completo: Litecoin: la plata digital (video completo), en el canal.
+
+Si te sirvió, dejá tu like, guardalo y compartilo.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Litecoin #LTC #Bitcoin #CriptoDesdeCero #LasGrandesRedes
+
+TAGS
+litecoin, ltc, qué es litecoin, charlie lee, bitcoin, criptomonedas en español, cripto desde cero, las grandes redes

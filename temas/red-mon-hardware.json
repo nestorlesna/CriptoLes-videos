@@ -1,0 +1,156 @@
+{
+  "slug": "red-mon-hardware",
+  "titulo": "Más velocidad, menos validadores",
+  "nivel": "Redes",
+  "descripcion": "Monad exige computadoras más potentes que Ethereum para validar. Por qué la velocidad suele reducir la cantidad de participantes.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Monad.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Velocidad o descentralización: el caso Monad | Cripto desde cero",
+    "descripcion": "MÁS VELOCIDAD, MENOS VALIDADORES\n\nPara ir más rápido, Monad pide computadoras más potentes. Eso deja menos gente validando.\n\nEN ESTE VIDEO\n1. Qué pide Ethereum\n2. Qué pide Monad\n3. Por qué importa\n\nLA IDEA CLAVE\nMás velocidad suele significar menos participantes.\n\nGLOSARIO\n- Validador: quien confirma los bloques.\n- Descentralización: que el control esté repartido entre muchos.\n\nOJO CON\nCon pocos validadores, ponerse de acuerdo para frenar o censurar es más fácil.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Monad #Validadores #Descentralizacion #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "monad",
+      "validadores",
+      "descentralización",
+      "hardware nodos",
+      "trilema",
+      "mon",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Más rápido,",
+        "menos gente"
+      ],
+      "sub": "Validar en Monad",
+      "icono": "computadora",
+      "orbita": [
+        "grupo",
+        "balanza",
+        "reloj",
+        "candado"
+      ],
+      "vo": "Para que una red vaya más rápido, sus validadores necesitan mejores computadoras. Y eso tiene un efecto."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Ethereum"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Una computadora común",
+          "cue": "común"
+        },
+        {
+          "text": "Cientos de miles",
+          "cue": "miles"
+        }
+      ],
+      "vo": "En Ethereum se puede validar con una computadora común, y hay cientos de miles de validadores."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "En",
+        "Monad"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Más potente",
+          "cue": "potente"
+        },
+        {
+          "text": "Pocos cientos",
+          "cue": "cientos"
+        }
+      ],
+      "vo": "En Monad hace falta una computadora más potente, y los validadores son pocos cientos."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Descentralización"
+      ],
+      "terminos": [
+        {
+          "termino": "Descentralización",
+          "definicion": "Control **repartido** entre muchos.",
+          "icono": "grupo"
+        }
+      ],
+      "vo": "La descentralización es que el control esté repartido entre muchos. Menos validadores, menos reparto."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Un",
+        "equilibrio"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Velocidad o reparto",
+          "cue": "reparto"
+        }
+      ],
+      "vo": "Toda red elige un equilibrio entre velocidad y reparto. Monad eligió más velocidad que Ethereum."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Por qué importa",
+      "items": [
+        {
+          "text": "Menos para ponerse de acuerdo",
+          "cue": "acuerdo"
+        },
+        {
+          "text": "Más fácil frenar",
+          "cue": "frenar"
+        }
+      ],
+      "consejo": {
+        "text": "Mirá cuántos validadores hay.",
+        "cue": "validadores"
+      },
+      "vo": "Importa porque, con menos validadores, es más fácil ponerse de acuerdo para frenar o censurar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Más potencia",
+          "cue": "potencia"
+        },
+        {
+          "text": "Menos validadores",
+          "cue": "validadores"
+        },
+        {
+          "text": "Un equilibrio",
+          "cue": "equilibrio"
+        }
+      ],
+      "vo": "Más potencia, menos validadores y un equilibrio que cada red elige. El video completo de Monad está en el canal.",
+      "proximo": "Monad: Ethereum en paralelo (video completo)"
+    }
+  ]
+}

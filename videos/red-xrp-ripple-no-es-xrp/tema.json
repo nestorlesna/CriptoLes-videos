@@ -1,0 +1,192 @@
+{
+  "slug": "red-xrp-ripple-no-es-xrp",
+  "titulo": "Ripple no es XRP",
+  "nivel": "Redes",
+  "descripcion": "Una empresa, una moneda y una red: tres cosas que se confunden siempre. Qué es cada una y por qué importa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · XRP Ledger.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Ripple no es XRP: empresa, moneda y red | Cripto desde cero",
+    "descripcion": "RIPPLE NO ES XRP\n\nUna empresa, una moneda y una red: tres cosas que se confunden siempre. Qué es cada una y por qué importa.\n\nEN ESTE VIDEO\n1. Ripple, la empresa\n2. XRP, la moneda\n3. XRP Ledger, la red\n\nLA IDEA CLAVE\nRipple no es dueña de la red ni XRP es una acción.\n\nGLOSARIO\n- Ripple: empresa de software y servicios.\n- XRP: moneda nativa de la red.\n- XRP Ledger: red pública de código abierto.\n\nOJO CON\nSi creés que XRP es una acción de Ripple, vas a esperar derechos que no existen.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#XRP #Ripple #XRPLedger #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "ripple no es xrp",
+      "diferencia ripple xrp",
+      "xrp ripple",
+      "xrp ledger",
+      "empresa ripple",
+      "moneda xrp",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Ripple",
+        "no es XRP"
+      ],
+      "sub": "Tres nombres, tres cosas",
+      "icono": "edificio",
+      "orbita": [
+        "edificio",
+        "moneda",
+        "red",
+        "balanza"
+      ],
+      "vo": "La empresa Ripple, la moneda XRP y la red se confunden. Son tres cosas distintas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Tres",
+        "nombres"
+      ],
+      "sub": "Empresa, moneda y red",
+      "icono": "libro",
+      "orbita": [
+        "edificio",
+        "moneda",
+        "red",
+        "lupa"
+      ],
+      "vo": "La empresa es Ripple. La moneda es XRP. La red es XRP Ledger. Tres nombres, tres funciones."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Empresa",
+        "y moneda"
+      ],
+      "a": {
+        "titulo": "Ripple",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Vende software",
+            "cue": "software"
+          },
+          {
+            "text": "Recibió 80 mil M",
+            "cue": "ochenta mil millones"
+          },
+          {
+            "text": "No controla la red",
+            "cue": "no controla"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "XRP",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "Moneda nativa",
+            "cue": "es la moneda"
+          },
+          {
+            "text": "No es una acción",
+            "cue": "no una acción"
+          }
+        ]
+      },
+      "vo": "Ripple vende software y recibió ochenta mil millones de XRP, pero no controla la red. XRP es la moneda, no una acción."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "banco"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "banco",
+        "label": "Banco",
+        "cue": "banco"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "billete",
+        "label": "Dinero",
+        "cue": "dinero"
+      },
+      "nota": {
+        "text": "El banco no es el billete.",
+        "cue": "banco no es el billete"
+      },
+      "vo": "Es como un banco y el dinero que guarda: el banco no es el billete. La empresa Ripple no es la moneda XRP."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Lo que",
+        "importa"
+      ],
+      "items": [
+        {
+          "text": "Ripple es una empresa",
+          "cue": "empresa"
+        },
+        {
+          "text": "XRP es una moneda",
+          "cue": "moneda"
+        },
+        {
+          "text": "La red no pertenece a Ripple",
+          "cue": "no pertenece"
+        }
+      ],
+      "vo": "Ripple es una empresa, XRP es una moneda y la red no pertenece a Ripple. Si mezclás los tres, te vas a confundir."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "No es una acción",
+      "items": [
+        {
+          "text": "XRP no da derechos societarios",
+          "cue": "derechos societarios"
+        },
+        {
+          "text": "La red no paga dividendos",
+          "cue": "dividendos"
+        }
+      ],
+      "consejo": "No confundas empresa con moneda.",
+      "vo": "XRP no da derechos societarios ni la red paga dividendos. No confundas empresa con moneda: son cosas distintas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Ripple: la empresa",
+          "cue": "empresa"
+        },
+        {
+          "text": "XRP: la moneda",
+          "cue": "moneda"
+        },
+        {
+          "text": "XRP Ledger: la red",
+          "cue": "red"
+        }
+      ],
+      "proximo": "XRP Ledger: pagos sin minería (video completo)",
+      "vo": "La empresa es Ripple, la moneda es XRP y la red no es de la empresa. Mirá el video de XRP Ledger en el canal."
+    }
+  ]
+}

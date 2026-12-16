@@ -1,0 +1,150 @@
+{
+  "slug": "red-sonic-puente-que-cayo",
+  "titulo": "El día que un puente dejó sin valor a una red",
+  "nivel": "Redes",
+  "descripcion": "En 2023 colapsó el puente más usado de Fantom y muchas monedas perdieron su respaldo. Qué es una ficha puenteada.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sonic.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cuando un puente colapsa: el caso Fantom | Cripto desde cero",
+    "descripcion": "UN PUENTE QUE CAYÓ\n\nMuchas monedas de una red venían por un puente. El puente colapsó.\n\nEN ESTE VIDEO\n1. Qué es una ficha puenteada\n2. Qué pasó en 2023\n3. Cómo protegerte\n\nLA IDEA CLAVE\nUna ficha puenteada vale lo que vale el puente.\n\nGLOSARIO\n- Puente: sistema para pasar fondos entre redes.\n- Ficha puenteada: representa una moneda guardada en otra red.\n\nOJO CON\nPreferí monedas emitidas directamente en la red, no traídas por terceros.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sonic #Fantom #Puentes #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "multichain",
+      "puente cripto",
+      "fantom",
+      "hackeo puente",
+      "fichas puenteadas",
+      "sonic",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un puente",
+        "que cayó"
+      ],
+      "sub": "Fantom, 2023",
+      "icono": "cadena",
+      "orbita": [
+        "alerta",
+        "moneda",
+        "candado",
+        "cruz"
+      ],
+      "vo": "En 2023, un solo puente cayó y muchas monedas de una red perdieron casi todo su valor. ¿Cómo?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Ficha",
+        "puenteada"
+      ],
+      "terminos": [
+        {
+          "termino": "Ficha puenteada",
+          "definicion": "Representa una moneda **guardada en otra red**.",
+          "icono": "cadena"
+        }
+      ],
+      "vo": "Una ficha puenteada representa una moneda guardada en otra red, por ejemplo un dólar digital de Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Todo por",
+        "un puente"
+      ],
+      "icono": "cadena",
+      "etiquetas": [
+        {
+          "text": "Dólares, bitcoin y más",
+          "cue": "bitcoin"
+        }
+      ],
+      "vo": "En Fantom, muchas monedas, como dólares digitales y bitcoin, llegaban por el mismo puente."
+    },
+    {
+      "kind": "concepto",
+      "badge": "JULIO 2023",
+      "head": [
+        "El puente",
+        "colapsó"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Fondos movidos",
+          "cue": "Fondos"
+        }
+      ],
+      "vo": "En julio de 2023, ese puente colapsó: su director fue detenido y los fondos se movieron de forma irregular."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Fichas sin",
+        "respaldo"
+      ],
+      "icono": "cruz",
+      "etiquetas": [
+        {
+          "text": "Casi sin valor",
+          "cue": "valor"
+        }
+      ],
+      "vo": "Las fichas siguieron existiendo, pero sin respaldo. Perdieron casi todo su valor."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Cómo protegerte",
+      "items": [
+        {
+          "text": "Monedas emitidas en la red",
+          "cue": "emitidas"
+        },
+        {
+          "text": "Mirá quién trae cada una",
+          "cue": "trae"
+        }
+      ],
+      "consejo": {
+        "text": "Vale lo que vale el puente.",
+        "cue": "puente"
+      },
+      "vo": "Para protegerte: preferí monedas emitidas directamente en la red y mirá quién trae cada una. Vale lo que vale el puente."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un solo puente",
+          "cue": "puente"
+        },
+        {
+          "text": "Fichas sin respaldo",
+          "cue": "respaldo"
+        },
+        {
+          "text": "Mirá el origen",
+          "cue": "origen"
+        }
+      ],
+      "vo": "Un solo puente, fichas sin respaldo y la lección de mirar el origen. El video completo de Sonic está en el canal.",
+      "proximo": "Sonic: Fantom con otro nombre (video completo)"
+    }
+  ]
+}
