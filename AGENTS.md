@@ -11,6 +11,7 @@ orden y qué controlar**. El detalle está en los documentos enlazados; ante una
 | `PLAN-REDES.md` | serie «Las grandes redes»: temario, datos verificados y reglas de contenido de largos y Shorts de redes |
 | `PLAN-PRODUCCION.md`, `PLAN-NUEVOS-VIDEOS.md` | planes de los Shorts de la serie básica |
 | `SUBIR-A-YOUTUBE.md` | cómo se suben y programan los videos |
+| `NOTICIAS/NOTICIAS.md` | sección de noticias diarias (Shorts 9/12/18 h): criterios, fuentes, flujo, diseño y `make-noticia.mjs` |
 | `CHECKLIST.md`, `CHECKLIST-LARGOS.md` | estado de cada video (autogenerados, no editar a mano) |
 
 Los `videos/<slug>/AGENTS.md` y `CLAUDE.md` son genéricos de HyperFrames: **no hace falta escribir composiciones a mano**,

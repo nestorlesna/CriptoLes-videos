@@ -1,0 +1,17 @@
+/* fonts: https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@500;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap */
+/* Propuesta A — «Terminal»: negro grafito tipo terminal financiera, ámbar como acento, datos en monoespaciada.
+   Formal y seco, la estética de las pantallas de mercado. */
+:root {
+  --bg: #0B0D10; --bg-deco: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px) 0 0 / 100% 64px, linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px) 0 0 / 64px 100%;
+  --surface: #14181D; --card-border: 2px solid #2A3038; --radius: 6px; --card-shadow: none;
+  --ink: #F2F2EE; --muted: #8B939E; --rule: #2A3038;
+  --accent: #FFB000; --accent-2: #FFB000; --live: #FF3B30;
+  --up: #2FD07A; --down: #FF5A4E;
+  --alert: #FF3B30; --alert-on: #FFFFFF;
+  --chip-bg: #FFB000; --chip-ink: #0B0D10; --chip-radius: 4px;
+  --tape-bg: #111418; --tape-border: 2px solid #2A3038; --tape-radius: 4px;
+  --ring: 2px dashed #3A424C; --ring-fill: radial-gradient(circle, rgba(255,176,0,.10), transparent 65%);
+  --sub-bg: #000000; --sub-ink: #FFFFFF; --sub-accent: #FFB000; --sub-radius: 4px;
+  --font-display: "IBM Plex Sans Condensed", sans-serif; --display-weight: 700; --display-track: -1px;
+  --font-body: "IBM Plex Sans", sans-serif; --font-data: "IBM Plex Mono", monospace; --font-figure: "IBM Plex Mono", monospace;
+}

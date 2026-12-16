@@ -1,0 +1,44 @@
+{
+  "_nota": "FICHA DE EJEMPLO con una noticia INVENTADA: sirve para probar el generador y como modelo del formato. NUNCA se publica.",
+  "fecha": "2026-12-13",
+  "horario": "12:00",
+  "categoria": "hack",
+  "estado": "confirmado",
+  "resumen": "EJEMPLO (noticia inventada para probar el generador). Un exchange confirmó el robo de unos 40 millones de dólares en criptomonedas desde una de sus billeteras calientes. Pausó los retiros y dice que va a cubrir a los usuarios.",
+  "fuentes": [
+    { "nombre": "CoinDesk", "url": "https://www.coindesk.com/" },
+    { "nombre": "The Block", "url": "https://www.theblock.co/" }
+  ],
+  "mercado": { "hora": "11:30", "fuente": "CoinGecko", "activos": [["BTC", -2.1], ["ETH", -3.4], ["SOL", 0.8], ["S&P 500", 0.3]] },
+  "relacionados": ["billetera-caliente-y-fria"],
+  "revisado": false,
+  "youtube": {
+    "titulo": "Roban USD 40 millones de un exchange 🚨 | Noticias cripto",
+    "tags": ["hackeo exchange", "robo de criptomonedas", "billetera caliente"],
+    "hashtags": ["#Hackeo"]
+  },
+  "frames": [
+    {
+      "kind": "portada",
+      "head": ["Roban **USD 40**", "**millones** de", "un exchange"],
+      "vo": "Un exchange de criptomonedas confirmó que le robaron unos 40 millones de dólares. Te cuento qué se sabe."
+    },
+    {
+      "kind": "datos",
+      "head": ["Lo que se sabe"],
+      "cifra": { "k": "MONTO ROBADO", "v": "USD 40 M", "s": "en ETH y USDT, desde una **billetera caliente**", "cue": "billetera caliente" },
+      "hechos": [
+        { "text": "Los retiros están **pausados**.", "cue": "pausados" },
+        { "text": "La empresa dice que va a **cubrir** a los usuarios.", "cue": "cubrir" },
+        { "text": "Las billeteras frías **no se tocaron**.", "cue": "frías" }
+      ],
+      "vo": "El robo salió de una billetera caliente. Los retiros están pausados, la empresa dice que va a cubrir a los usuarios y las billeteras frías no se tocaron."
+    },
+    {
+      "kind": "significa",
+      "head": ["Por qué importa"],
+      "texto": "Lo que dejás en un exchange **no está en tu billetera**: dependés de cómo lo cuide la empresa.",
+      "vo": "Lo que dejás en un exchange no está en tu billetera. En el canal tenés un video que explica la billetera caliente y la fría. Esto es información, no una recomendación de inversión."
+    }
+  ]
+}

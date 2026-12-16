@@ -47,3 +47,9 @@ plantilla/voces-chatterbox/.venv/
 # Prueba descartada de Kokoro (modelos de 300 MB)
 plantilla/voces-kokoro/
 __pycache__/
+
+# Noticias: mp4 y carpetas de trabajo (ver NOTICIAS/NOTICIAS.md)
+NOTICIAS/salida/**/*.mp4
+NOTICIAS/trabajo/
+NOTICIAS/salida/_*
+NOTICIAS/*.log

@@ -1,0 +1,141 @@
+<!doctype html><html lang="es"><head><meta charset="UTF-8"><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@500;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap" rel="stylesheet"><style>/* fonts: https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@500;700;800&family=IBM+Plex+Mono:wght@500;600;700&display=swap */
+/* Propuesta A — «Terminal»: negro grafito tipo terminal financiera, ámbar como acento, datos en monoespaciada.
+   Formal y seco, la estética de las pantallas de mercado. */
+:root {
+  --bg: #0B0D10; --bg-deco: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px) 0 0 / 100% 64px, linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px) 0 0 / 64px 100%;
+  --surface: #14181D; --card-border: 2px solid #2A3038; --radius: 6px; --card-shadow: none;
+  --ink: #F2F2EE; --muted: #8B939E; --rule: #2A3038;
+  --accent: #FFB000; --accent-2: #FFB000; --live: #FF3B30;
+  --up: #2FD07A; --down: #FF5A4E;
+  --alert: #FF3B30; --alert-on: #FFFFFF;
+  --chip-bg: #FFB000; --chip-ink: #0B0D10; --chip-radius: 4px;
+  --tape-bg: #111418; --tape-border: 2px solid #2A3038; --tape-radius: 4px;
+  --ring: 2px dashed #3A424C; --ring-fill: radial-gradient(circle, rgba(255,176,0,.10), transparent 65%);
+  --sub-bg: #000000; --sub-ink: #FFFFFF; --sub-accent: #FFB000; --sub-radius: 4px;
+  --font-display: "IBM Plex Sans Condensed", sans-serif; --display-weight: 700; --display-track: -1px;
+  --font-body: "IBM Plex Sans", sans-serif; --font-data: "IBM Plex Mono", monospace; --font-figure: "IBM Plex Mono", monospace;
+}
+
+/* Layout común de las maquetas. Zona segura multiplataforma (YouTube Shorts, TikTok, Reels): lo importante va entre
+   y 300 y y 1480 y a la izquierda de x 940. Arriba (y<220) y abajo (y>1480) las apps ponen pestañas, descripción y
+   botones; a la derecha, los botones de like/comentar. Ahí solo va decoración. Colores, fuentes y estilo de cada propuesta: <id>.css (variables + ajustes). */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { background: #777; }
+body { display: flex; gap: 30px; width: 3300px; height: 1920px; overflow: hidden; }
+.frame { position: relative; flex: none; width: 1080px; height: 1920px; overflow: hidden; padding: 330px 140px 0 70px;
+  background: var(--bg); color: var(--ink); font-family: var(--font-body); display: flex; flex-direction: column; gap: 34px; }
+.frame > * { position: relative; z-index: 1; }
+.bg { position: absolute !important; inset: 0; z-index: 0 !important; background: var(--bg-deco, none); }
+
+.topbar { position: absolute !important; left: 70px; right: 70px; top: 62px; height: 52px; display: flex; align-items: center; justify-content: space-between;
+  font-weight: 800; font-size: 26px; letter-spacing: 3px; }
+.topbar .brand { display: flex; align-items: center; gap: 14px; }
+.topbar .brand i { font-style: normal; color: var(--muted); }
+.topbar .brand b { color: var(--accent); }
+.topbar .dot { width: 16px; height: 16px; border-radius: 50%; background: var(--live); box-shadow: 0 0 0 6px color-mix(in srgb, var(--live) 25%, transparent); }
+.topbar .when { font-family: var(--font-data); color: var(--muted); font-size: 24px; letter-spacing: 1px; }
+
+.tape { position: absolute !important; left: 70px; right: 140px; top: 232px; height: 62px; display: flex; align-items: center; gap: 22px; padding: 0 22px; white-space: nowrap;
+  font-family: var(--font-data); font-size: 23px; font-weight: 600; color: var(--ink); background: var(--tape-bg); border: var(--tape-border); border-radius: var(--tape-radius); }
+.tape em { font-style: normal; margin-left: 6px; }
+.tape .up { color: var(--up); } .tape .dn { color: var(--down); }
+.tape .tape-lbl { margin-left: auto; color: var(--muted); font-size: 22px; }
+
+.sample { position: absolute !important; left: 0; right: 0; top: 1868px; text-align: center; font-size: 20px; letter-spacing: 4px; color: var(--muted); opacity: .6; font-weight: 700; }
+
+.chips { display: flex; gap: 16px; }
+.chip { display: inline-block; font-weight: 900; font-size: 28px; letter-spacing: 4px; padding: 12px 26px; background: var(--chip-bg); color: var(--chip-ink); border-radius: var(--chip-radius); }
+.chip.alert { background: var(--alert); color: var(--alert-on); }
+.chip.ghost { background: transparent; color: var(--muted); box-shadow: inset 0 0 0 3px var(--rule); }
+h1 { margin-top: 30px; font-family: var(--font-display); font-weight: var(--display-weight); font-size: 100px; line-height: 1.02; letter-spacing: var(--display-track); }
+h2 { margin-top: 26px; font-family: var(--font-display); font-weight: var(--display-weight); font-size: 82px; line-height: 1.04; letter-spacing: var(--display-track); }
+.acc { color: var(--accent); }
+.meta { margin-top: 30px; font-size: 32px; font-weight: 700; color: var(--muted); padding-top: 22px; border-top: 3px solid var(--rule); }
+
+.card { background: var(--surface); border: var(--card-border); border-radius: var(--radius); box-shadow: var(--card-shadow); }
+
+.hero { flex: 1; max-height: 380px; display: flex; align-items: center; justify-content: center; position: relative; }
+.hero-ring { position: absolute; width: 360px; height: 360px; border-radius: 50%; border: var(--ring); background: var(--ring-fill); }
+.hero-ico { position: relative; width: 210px; height: 210px; color: var(--ink); }
+.hero-ico svg { width: 100%; height: 100%; }
+
+.stat { padding: 30px 40px; }
+.stat-k { font-weight: 900; font-size: 28px; letter-spacing: 4px; color: var(--muted); }
+.stat-v { margin-top: 10px; font-family: var(--font-figure); font-weight: 700; font-size: 120px; line-height: 1; color: var(--accent); letter-spacing: -2px; }
+.stat-s { margin-top: 16px; font-size: 36px; font-weight: 700; color: var(--ink); }
+.facts { list-style: none; display: flex; flex-direction: column; gap: 16px; }
+.facts li { display: flex; align-items: center; gap: 26px; padding: 20px 28px; font-size: 36px; font-weight: 700; line-height: 1.2; }
+.facts li b { font-family: var(--font-data); font-size: 34px; color: var(--accent); flex: none; }
+.facts strong { color: var(--accent-2); font-weight: 900; }
+
+.why { padding: 34px 40px; font-size: 44px; font-weight: 700; line-height: 1.25; }
+.why strong { color: var(--accent); }
+.rel { padding: 30px 40px; border-left: 14px solid var(--accent) !important; }
+.rel-k { display: flex; align-items: center; gap: 14px; font-weight: 900; font-size: 28px; letter-spacing: 4px; color: var(--accent); }
+.rel-k svg { width: 34px; height: 34px; }
+.rel-t { margin-top: 14px; font-family: var(--font-display); font-weight: var(--display-weight); font-size: 58px; line-height: 1.05; }
+.rel-s { margin-top: 12px; font-size: 30px; font-weight: 700; color: var(--muted); }
+.disc { font-size: 30px; font-weight: 700; color: var(--muted); }
+
+.subtitle { position: absolute !important; left: 40px; right: 140px; bottom: 446px; background: var(--sub-bg); border-left: 12px solid var(--sub-accent);
+  border-radius: var(--sub-radius); padding: 22px 30px; }
+.subtitle p { color: var(--sub-ink); font-size: 38px; font-weight: 800; line-height: 1.3; }
+.progress { position: absolute !important; left: 40px; right: 140px; top: 1494px; height: 12px; border-radius: 6px; background: var(--rule); overflow: hidden; }
+.progress div { height: 100%; background: var(--accent); }
+
+/* debajo de la zona segura: solo decoración (en TikTok/Reels lo tapa la descripción) */
+.wm { position: absolute !important; left: 70px; right: 70px; top: 1560px; font-family: var(--font-display); font-weight: 700; font-size: 150px;
+  line-height: .9; letter-spacing: -4px; color: var(--accent); opacity: .07; }
+/* --zonas: lo que tapan las apps */
+.zonas { position: absolute !important; inset: 0; z-index: 50 !important; }
+.zonas div { position: absolute; background: rgba(255,40,40,.28); outline: 2px dashed #ff4040; z-index: 50; }
+.zonas span { position: absolute; z-index: 51; font: 800 26px Inter, sans-serif; color: #fff; background: #c00; padding: 4px 10px; }
+</style></head>
+<body><section class="frame f1"><div class="bg"></div>
+  <div class="topbar"><div class="brand"><span class="dot"></span>CRIPTO DESDE CERO <i>·</i> <b>NOTICIAS</b></div><div class="when">13 DIC 2026 · 12:00 ART</div></div>
+  <div class="tape"><span>BTC <em class="dn">▼&nbsp;2,1&nbsp;%</em></span><span>ETH <em class="dn">▼&nbsp;3,4&nbsp;%</em></span><span>SOL <em class="up">▲&nbsp;0,8&nbsp;%</em></span><span>S&amp;P 500 <em class="up">▲&nbsp;0,3&nbsp;%</em></span><span class="tape-lbl">24&nbsp;H</span></div>
+  <div class="sample">MAQUETA · NOTICIA DE EJEMPLO</div>
+  <div class="progress"><div style="width:18%"></div></div>
+  <div class="wm">NOTICIAS<br>CRIPTO</div><div class="zonas"><div style="left:0;top:0;width:1080px;height:220px"></div><div style="left:0;top:1480px;width:1080px;height:440px"></div><div style="left:940px;top:220px;width:140px;height:1260px"></div><span style="left:20px;top:20px">PESTAÑAS</span><span style="left:20px;top:1500px">DESCRIPCIÓN / MÚSICA</span><span style="left:830px;top:240px">BOTONES</span></div>
+  <div class="txt">
+    <div class="chips"><span class="chip alert">HACK</span><span class="chip ghost">ÚLTIMAS 24 H</span></div>
+    <h1>Roban <span class="acc">USD 40 millones</span> de un exchange</h1>
+    <div class="meta">Fuentes: CoinDesk · The Block · confirmado por la empresa</div>
+  </div>
+  <div class="hero"><div class="hero-ring"></div><div class="hero-ico"><svg viewBox="0 0 120 120"><path d="M60 10 L100 24 V56 C100 82 82 100 60 110 C38 100 20 82 20 56 V24 Z" fill="none" stroke="currentColor" stroke-width="7" stroke-linejoin="round"/><path d="M64 30 L50 58 H68 L54 88" fill="none" stroke="var(--alert)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+  <div class="subtitle"><p>Un exchange confirmó un robo de unos cuarenta millones de dólares en criptomonedas.</p></div></section>
+<section class="frame f2"><div class="bg"></div>
+  <div class="topbar"><div class="brand"><span class="dot"></span>CRIPTO DESDE CERO <i>·</i> <b>NOTICIAS</b></div><div class="when">13 DIC 2026 · 12:00 ART</div></div>
+  <div class="tape"><span>BTC <em class="dn">▼&nbsp;2,1&nbsp;%</em></span><span>ETH <em class="dn">▼&nbsp;3,4&nbsp;%</em></span><span>SOL <em class="up">▲&nbsp;0,8&nbsp;%</em></span><span>S&amp;P 500 <em class="up">▲&nbsp;0,3&nbsp;%</em></span><span class="tape-lbl">24&nbsp;H</span></div>
+  <div class="sample">MAQUETA · NOTICIA DE EJEMPLO</div>
+  <div class="progress"><div style="width:55%"></div></div>
+  <div class="wm">NOTICIAS<br>CRIPTO</div><div class="zonas"><div style="left:0;top:0;width:1080px;height:220px"></div><div style="left:0;top:1480px;width:1080px;height:440px"></div><div style="left:940px;top:220px;width:140px;height:1260px"></div><span style="left:20px;top:20px">PESTAÑAS</span><span style="left:20px;top:1500px">DESCRIPCIÓN / MÚSICA</span><span style="left:830px;top:240px">BOTONES</span></div>
+  <div class="txt">
+    <div class="chips"><span class="chip">LOS DATOS</span></div>
+    <h2>Lo que se sabe</h2>
+  </div>
+  <div class="stat card"><div class="stat-k">MONTO ROBADO</div><div class="stat-v">USD 40 M</div><div class="stat-s">en ETH y USDT, desde una billetera caliente</div></div>
+  <ul class="facts">
+    <li class="card"><b>01</b><span>Los retiros están <strong>pausados</strong> mientras investigan.</span></li>
+    <li class="card"><b>02</b><span>La empresa dice que va a <strong>cubrir</strong> a los usuarios.</span></li>
+    <li class="card"><b>03</b><span>Los fondos en billeteras frías <strong>no se tocaron</strong>.</span></li>
+  </ul>
+  <div class="subtitle"><p>Los retiros están pausados y la empresa dice que va a cubrir a los usuarios.</p></div></section>
+<section class="frame f3"><div class="bg"></div>
+  <div class="topbar"><div class="brand"><span class="dot"></span>CRIPTO DESDE CERO <i>·</i> <b>NOTICIAS</b></div><div class="when">13 DIC 2026 · 12:00 ART</div></div>
+  <div class="tape"><span>BTC <em class="dn">▼&nbsp;2,1&nbsp;%</em></span><span>ETH <em class="dn">▼&nbsp;3,4&nbsp;%</em></span><span>SOL <em class="up">▲&nbsp;0,8&nbsp;%</em></span><span>S&amp;P 500 <em class="up">▲&nbsp;0,3&nbsp;%</em></span><span class="tape-lbl">24&nbsp;H</span></div>
+  <div class="sample">MAQUETA · NOTICIA DE EJEMPLO</div>
+  <div class="progress"><div style="width:92%"></div></div>
+  <div class="wm">NOTICIAS<br>CRIPTO</div><div class="zonas"><div style="left:0;top:0;width:1080px;height:220px"></div><div style="left:0;top:1480px;width:1080px;height:440px"></div><div style="left:940px;top:220px;width:140px;height:1260px"></div><span style="left:20px;top:20px">PESTAÑAS</span><span style="left:20px;top:1500px">DESCRIPCIÓN / MÚSICA</span><span style="left:830px;top:240px">BOTONES</span></div>
+  <div class="txt">
+    <div class="chips"><span class="chip">QUÉ SIGNIFICA</span></div>
+    <h2>Por qué importa</h2>
+  </div>
+  <div class="why card"><p>Lo que dejás en un exchange <strong>no está en tu billetera</strong>: dependés de cómo lo cuide la empresa.</p></div>
+  <div class="rel card">
+    <div class="rel-k"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>PARA ENTENDERLO MEJOR</div>
+    <div class="rel-t">Billetera caliente y fría</div>
+    <div class="rel-s">Short · Cripto desde cero · Básico 4</div>
+  </div>
+  <div class="disc">Información, no recomendación de inversión.</div>
+  <div class="subtitle"><p>Para entender la diferencia entre billetera caliente y fría, en el canal tenés un video que lo explica.</p></div></section></body></html>
