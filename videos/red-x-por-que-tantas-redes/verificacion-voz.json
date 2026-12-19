@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "13ebdc91b081df055ac55b06347f44403c00e4c2",
+  "esperado": "Bitcoin, Ethereum, Solana, Tron... ¿Por qué hay tantas redes si todas parecen hacer lo mismo?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Bitcoin, Ethereum, Solana, Tron. ¿Por qué hay tantas redes si todas parecen hacer lo mismo?"
+ },
+ "02": {
+  "sha": "10f7247f06a0b402528da04e79aa344a63fec01f",
+  "esperado": "Es difícil que una red sea rápida, segura y muy repartida a la vez. Cada una elige qué priorizar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es difícil que una red sea rápida, segura y muy repartida a la vez. Cada uno elige qué priorizar."
+ },
+ "03": {
+  "sha": "41af77cd91e33d79760cdd8d593671092facce2f",
+  "esperado": "Bitcoin elige ser lenta y muy repartida. Solana elige velocidad, con máquinas más exigentes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Bitcoin elige ser lenta y muy repartida. Solana elige velocidad, con máquinas más exigentes."
+ },
+ "04": {
+  "sha": "5c988522670d91dbe363baf5d1ad7777e60451a0",
+  "esperado": "Otras suman capas arriba, otras apuestan a la comodidad de una empresa, y otras a un solo uso, como pagos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Otras suman capas arriba, otras apuestan a la comodidad de una empresa y otras a un solo uso, como pagos."
+ },
+ "05": {
+  "sha": "3e7a03ff9fb804589723f7d54e466f7939cc9707",
+  "esperado": "Es como elegir entre auto, ómnibus y camión: ninguno sirve para todo, cada uno resuelve algo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como elegir entre auto, omnibus y camión. Ninguno sirve para todo. Cada uno resuelve algo."
+ },
+ "06": {
+  "sha": "0c8d26c0b7bd6549ac723192e523acb7d42a5dfd",
+  "esperado": "Desconfiá de la red que promete ganar en todo. Preguntá siempre qué resigna a cambio.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Desconfía de la red que promete ganar en todo. Pregunta siempre que resigna a cambio."
+ },
+ "07": {
+  "sha": "032f282a464216f88f1b260f632eb1d03e63a1f3",
+  "esperado": "Por eso hay un video completo para cada red. Buscalos en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Por eso hay un video completo para cada red, búscalos en el canal."
+ }
+}

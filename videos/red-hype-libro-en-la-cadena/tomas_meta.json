@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.84,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Hyperliquid no esconde el libro de órdenes, cada compra y cada venta vive en la cadena y cualquiera puede auditarla."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.16,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es una lista de órdenes de compra y venta. El motor las cruza por precio y por orden de llegada."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.683,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como una subasta con el libro abierto, todos ven las órdenes, aunque no siempre ven quien está detrás de cada uno."
+  },
+  {
+    "id": "04",
+    "duration_s": 7.121,
+    "score": 0.958,
+    "faltan": [],
+    "oido": "Firmás la orden, entra el consenso, el motor la cruza y queda final en un bloque. No hay un libro escondido en un servidor."
+  },
+  {
+    "id": "05",
+    "duration_s": 10.191,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En un exchange central el libro es privado y confiás en la empresa, en Hyperliquid está en la cadena y es auditable."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.31,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La transparencia no elimina el riesgo. La velocidad cuesta infraestructura y los validadores pueden intervenir en una crisis."
+  },
+  {
+    "id": "07",
+    "duration_s": 7.255,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El libro es público y el motor vive en la cadena. Pero el riesgo y la gobernanza siguen ahí, mira el video completo."
+  }
+]

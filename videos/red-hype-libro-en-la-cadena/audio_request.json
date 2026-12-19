@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Jáiperlicuid no esconde el libro de órdenes: cada compra y cada venta vive en la cadena y cualquiera puede auditarla."
+    },
+    {
+      "id": "02",
+      "text": "Es una lista de órdenes de compra y venta. El motor las cruza por precio y por orden de llegada."
+    },
+    {
+      "id": "03",
+      "text": "Es como una subasta con el libro abierto: todos ven las órdenes, aunque no siempre ven quién está detrás de cada una."
+    },
+    {
+      "id": "04",
+      "text": "Firmás la orden, entra al consenso, el motor la cruza y queda final en un bloque. No hay un libro escondido en un servidor."
+    },
+    {
+      "id": "05",
+      "text": "En un exchéinch central el libro es privado y confiás en la empresa. En Jáiperlicuid está en la cadena y es auditable."
+    },
+    {
+      "id": "06",
+      "text": "La transparencia no elimina el riesgo. La velocidad cuesta infraestructura y los validadores pueden intervenir en una crisis."
+    },
+    {
+      "id": "07",
+      "text": "El libro es público y el motor vive en la cadena, pero el riesgo y la gobernanza siguen ahí. Mirá el video completo."
+    }
+  ]
+}

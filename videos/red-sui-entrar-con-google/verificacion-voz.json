@@ -1,0 +1,53 @@
+{
+ "01": {
+  "sha": "df7f24c1074bb84b95e0024377931ed2f037175f",
+  "esperado": "En Sui podés tener una billetera entrando con tu cuenta de Google. Sin anotar doce palabras.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Sui podés tener una billetera entrando con tu cuenta de Google, sin anotar 12 palabras."
+ },
+ "02": {
+  "sha": "d4dfeb98d4861803afeecdeb3ee44ab6ce2db18b",
+  "esperado": "La frase semilla asusta: doce palabras que, si las perdés, te dejan sin fondos para siempre.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La frase semilla asusta, doce palabras que si las perdés te dejan sin fondos para siempre."
+ },
+ "03": {
+  "sha": "542611b8481179731f06d042df5e3b7573966fe0",
+  "esperado": "Iniciás sesión, una prueba matemática confirma que sos vos sin mostrar tus datos, y se abre tu billetera.",
+  "score": 0.944,
+  "faltan": [
+   "inicias"
+  ],
+  "oido": "Inicia sesión. Una prueba matemática confirma que sos vos sin mostrar tus datos y se abre tu billetera."
+ },
+ "04": {
+  "sha": "4ef476ad97bd603bbb0eedf9ab87222cf555c7cb",
+  "esperado": "Con frase, dependés de vos. Con una cuenta conocida, dependés también de que esa cuenta siga siendo tuya.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Con frase, dependés de vos. Con una cuenta conocida, dependés también de que esa cuenta siga siendo tuya."
+ },
+ "05": {
+  "sha": "f64f1d349c782926eb3dff08a4b5b0739b62ddb0",
+  "esperado": "Es como entrar a cualquier app: más fácil para empezar y para que llegue gente nueva a una billetera.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como entrar a cualquier app, más fácil para empezar y para que llegue gente nueva a una billetera."
+ },
+ "06": {
+  "sha": "31188354425774982e2336937c14fb9c6ce3ea98",
+  "esperado": "Si alguien te roba la cuenta, puede llegar a tu billetera. Activá el doble factor y no la compartas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si alguien te roba la cuenta, puede llegar a tu billetera. Activa el doble factor y no la compartas."
+ },
+ "07": {
+  "sha": "0e5529ef73fed866d17574e49e32de19ec34ce2e",
+  "esperado": "Más fácil, otro riesgo. Mirá el video completo de Sui en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Más fácil, otro riesgo. Mira el video completo de Sui en el canal."
+ }
+}

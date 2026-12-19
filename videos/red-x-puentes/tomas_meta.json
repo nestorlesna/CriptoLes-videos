@@ -1,0 +1,53 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.358,
+    "score": 0.957,
+    "faltan": [
+      "robos"
+    ],
+    "oido": "Las monedas no pueden saltar de una red a otra, lo que existe son puentes y son el blanco favorito de los robots."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.79,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Tu moneda se bloquea en una red y se emite una copia en la otra. Para volver, se hace al revés."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.441,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como dejar algo en un depósito y recibir un recibo, el recibo vale mientras lo guardado siga ahí."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.057,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El problema, todo lo bloqueado queda junto en un lugar, con un solo error se lo pueden llevar entero."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.968,
+    "score": 0.952,
+    "faltan": [],
+    "oido": "Solo en 2022, más de 600 millones en Ronin, unos 320 en Wartmool y 2 millones de BNB."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.94,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "cruza solo lo necesario y no dejes la copia guardada para siempre, depende de que el puente siga sano."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.652,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Los puentes conectan pero cuestan. Cada red tiene su video completo en el canal."
+  }
+]

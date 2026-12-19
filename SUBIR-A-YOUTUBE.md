@@ -97,7 +97,9 @@ orden automático de YouTube («fecha de publicación») no ordena bien los vide
 | Tron a fondo: el video largo y todos los Shorts | `PLc32H99QnWCI` | `tron` y los `red-trx-*` |
 | XRP Ledger a fondo: el video largo y todos los Shorts | `PLW9umAuPJcYE` | `xrp-ledger` y los `red-xrp-*` |
 | TON a fondo: el video largo y todos los Shorts | `PLX3K0U1MD5Fk` | `ton` y los `red-ton-*` |
-| Cardano a fondo: el video largo y todos los Shorts | `PLIiaZZnLmCVU` | `cardano` (los `red-ada-*` todavía no están subidos: van al final) |
+| Cardano a fondo: el video largo y todos los Shorts | `PLIiaZZnLmCVU` | `cardano` y los `red-ada-*` |
+| Polkadot a fondo: el video largo y todos los Shorts | `PLMY3kMM33If0` | `polkadot` y los `red-dot-*` |
+| Avalanche a fondo: el video largo y todos los Shorts | `PLFB4Yn1AAtgg` | `avalanche` y los `red-avax-*` |
 
 Link de cada una: `https://www.youtube.com/playlist?list=<Id>`.
 
@@ -107,7 +109,11 @@ Link de cada una: `https://www.youtube.com/playlist?list=<Id>`.
 **Cómo se hizo (y cómo sumar videos):**
 - **Crear** (Studio → Contenido → Listas de reproducción → Nueva): título, descripción, Pública, «Añadir vídeos». El buscador
   de ese selector muestra 30 resultados y no encuentra todo (no encontró «El primer envío»): buscar por una palabra larga del
-  título y, si no aparece, agregarlo después.
+  título y, si no aparece, agregarlo después. En «Orden predeterminado de vídeos» elegir **«Ordenados manualmente en YouTube»**
+  (así la lista nace en orden manual, como las anteriores). Descripción de las listas de red: «Serie «Las grandes redes»:
+  <Red>. Primero el video largo y después los Shorts, en orden. Contenido educativo, no es consejo financiero.». También se
+  puede crear desde el diálogo «Añadir a la lista de reproducción» → «Nueva lista de reproducción» (crea la lista con el video
+  seleccionado ya adentro).
 - **Agregar un video ya subido:** Contenido → Shorts (o Vídeos) → tildar el video → «Añadir a la lista de reproducción» →
   tildar la lista → Guardar. Queda **al final** de la lista.
 - **Ordenar:** en youtube.com, la página de la lista (`/playlist?list=<Id>`), con «Ordenar: Manual». Menú ⋮ de cada video →
@@ -141,9 +147,15 @@ Un video por día: **Shorts 18:00, largos 12:00** (Uruguay), como dice `PLAN-RED
 | 17/2/2027 | largo `ton` (12:00) | programado el 16/12 |
 | 18 al 23/2/2027 | 6 Shorts de TON | programados el 16/12 |
 | 24/2/2027 | largo `cardano` (12:00) | programado el 16/12 |
+| 25/2 al 3/3/2027 | 7 Shorts de Cardano (`red-ada-*`) | programados el 19/12 |
+| 4/3/2027 | largo `polkadot` (12:00) | programado el 19/12 |
+| 5 al 11/3/2027 | 7 Shorts de Polkadot (`red-dot-*`) | programados el 19/12 |
+| 12/3/2027 | largo `avalanche` (12:00) | programado el 19/12 |
+| 13 al 19/3/2027 | 7 Shorts de Avalanche (`red-avax-*`) | programados el 19/12 |
 
-El próximo video libre es el **25/2/2027** (para los Shorts de Cardano, cuando estén renderizados). Los 40 Shorts de la tanda
-del 13/12 tienen voz Chatterbox y los 3 largos, Piper. Los 22 videos del 16/12 tienen todos voz Chatterbox.
+El próximo video libre es el **20/3/2027**. Los 40 Shorts de la tanda del 13/12 tienen voz Chatterbox y los 3 largos, Piper.
+Los 22 videos del 16/12 tienen todos voz Chatterbox. Los 23 videos del 19/12 (7 Shorts de Cardano, largo y 7 Shorts de
+Polkadot, largo y 7 Shorts de Avalanche) también tienen voz Chatterbox.
 
 ---
 

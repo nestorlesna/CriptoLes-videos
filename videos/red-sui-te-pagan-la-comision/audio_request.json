@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "El primer obstáculo en cripto: para hacer algo, primero tenés que comprar la moneda de la red. En Sui, no siempre."
+    },
+    {
+      "id": "02",
+      "text": "Una aplicación puede pagar la comisión de tu operación. Vos solo firmás lo que querés hacer."
+    },
+    {
+      "id": "03",
+      "text": "Lo común es comprar moneda primero. Con una operación patrocinada, probás sin comprar nada."
+    },
+    {
+      "id": "04",
+      "text": "Además, podés juntar varias acciones en una sola operación y firmar una sola vez."
+    },
+    {
+      "id": "05",
+      "text": "Es como el envío gratis de una tienda: no lo pagás vos, pero alguien lo paga, y por algo lo hace."
+    },
+    {
+      "id": "06",
+      "text": "Gratis tiene motivo. Leé siempre qué firmás y preguntate qué gana la aplicación con tu operación."
+    },
+    {
+      "id": "07",
+      "text": "Menos barreras, mismo cuidado. Mirá el video completo de Sui en el canal."
+    }
+  ]
+}

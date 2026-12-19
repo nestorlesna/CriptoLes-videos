@@ -1,0 +1,55 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.94,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En 2018 apareció un documento sobre consenso firmado por Team Rocket. Sí, como los villanos de los dibujitos."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.686,
+    "score": 0.941,
+    "faltan": [
+      "seudonimo"
+    ],
+    "oido": "El documento proponía una familia nueva de consensos. No tenía autor a la vista, solo el pseudónimo."
+  },
+  {
+    "id": "03",
+    "duration_s": 7.306,
+    "score": 0.943,
+    "faltan": [],
+    "oido": "Del paper de 2018, un profesor de Cornell, Emingun Sirer, tomó la idea, fundó una empresa y en 2020 lanzó la red."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.501,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La idea central, preguntar a muestras chicas y al azar, repetidas muchas veces hasta que todos coinciden."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.985,
+    "score": 0.947,
+    "faltan": [
+      "seudonimo"
+    ],
+    "oido": "Como con Satoshi, la idea vino con pseudónimo. La diferencia, acá alguien con nombre la llevó a una red."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.876,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El autor no prueba nada, lo que importa es si la idea funciona en la práctica, no el nombre que la firma."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.245,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Una red que nació de un documento. Mira el video completo de Avalanche en el canal."
+  }
+]

@@ -1,0 +1,173 @@
+{
+  "slug": "red-avax-team-rocket",
+  "titulo": "Un paper firmado por Team Rocket",
+  "nivel": "Redes",
+  "descripcion": "El consenso de Avalanche nació en 2018 en un documento firmado con seudónimo. Después un profesor de Cornell lo llevó a una red.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Avalanche. Tanda 2 (2026-12-06). Voz a vigilar: Team Rocket, Cornell, Emin Gün Sirer.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Un paper firmado por Team Rocket 🚀 El origen de Avalanche | Cripto desde cero",
+    "descripcion": "🚀 UN PAPER FIRMADO POR TEAM ROCKET\n\nEn 2018 apareció un documento sobre consenso firmado por Team Rocket. Sí, como los villanos de los dibujitos.\n\n📚 EN ESTE VIDEO\n1️⃣ Un documento\n2️⃣ De paper a red\n3️⃣ Preguntar al azar\n4️⃣ Dos seudónimos\n\n💡 LA IDEA CLAVE\nLa idea vino con seudónimo; lo que importa es si funciona, no quién la firma.\n\n📖 GLOSARIO\n• Paper: documento técnico que propone una idea.\n• Seudónimo: nombre inventado para firmar sin revelar quién es.\n\n⚠️ OJO CON\nEl autor no prueba nada: juzgá la idea por cómo funciona, no por la firma.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Avalanche #AVAX #Historia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "team rocket avalanche",
+      "historia de avalanche",
+      "emin gün sirer",
+      "consenso snow",
+      "avax",
+      "avalanche en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Firmado con",
+        "seudónimo"
+      ],
+      "sub": "El paper de 2018",
+      "icono": "libro",
+      "orbita": [
+        "libro",
+        "persona",
+        "foco",
+        "cohete"
+      ],
+      "vo": "En 2018 apareció un documento sobre consenso firmado por Team Rocket. Sí, como los villanos de los dibujitos."
+    },
+    {
+      "kind": "concepto",
+      "badge": "MAYO DE 2018",
+      "head": [
+        "Un",
+        "documento"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Una familia nueva",
+          "cue": "familia"
+        },
+        {
+          "text": "Sin autor a la vista",
+          "cue": "autor"
+        }
+      ],
+      "vo": "El documento proponía una familia nueva de consensos. No tenía autor a la vista: solo el seudónimo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "De paper",
+        "a red"
+      ],
+      "nodos": [
+        {
+          "icono": "libro",
+          "label": "2018: el paper",
+          "cue": "2018"
+        },
+        {
+          "icono": "persona",
+          "label": "Un profesor",
+          "cue": "profesor"
+        },
+        {
+          "icono": "cohete",
+          "label": "2020: la red",
+          "cue": "2020"
+        }
+      ],
+      "vo": "Del paper de 2018, un profesor de Cornell, Emin Gün Sirer, tomó la idea, fundó una empresa y en 2020 lanzó la red."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA IDEA",
+      "head": [
+        "Preguntar",
+        "al azar"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Muestras chicas",
+          "cue": "muestras"
+        },
+        {
+          "text": "Repetidas",
+          "cue": "repetidas"
+        }
+      ],
+      "vo": "La idea central: preguntar a muestras chicas y al azar, repetidas muchas veces, hasta que todos coinciden."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "seudónimos"
+      ],
+      "a": {
+        "titulo": "Satoshi",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Nunca apareció",
+            "cue": "Satoshi"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Team Rocket",
+        "icono": "libro",
+        "items": [
+          {
+            "text": "Alguien la llevó a red",
+            "cue": "llevó"
+          }
+        ]
+      },
+      "vo": "Como con Satoshi, la idea vino con seudónimo. La diferencia: acá alguien con nombre la llevó a una red."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Lo que",
+        "importa"
+      ],
+      "titulo": "El autor no es la prueba",
+      "items": [
+        {
+          "text": "Mirá si funciona",
+          "cue": "funciona"
+        },
+        {
+          "text": "No el nombre",
+          "cue": "nombre"
+        }
+      ],
+      "consejo": "Juzgá la idea, **no la firma**.",
+      "vo": "El autor no prueba nada. Lo que importa es si la idea funciona en la práctica, no el nombre que la firma."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Paper con seudónimo",
+        "Un profesor la lanzó",
+        "Muestras al azar"
+      ],
+      "proximo": "Avalanche: una red para cada uno (video completo)",
+      "vo": "Una red que nació de un documento. Mirá el video completo de Avalanche en el canal."
+    }
+  ]
+}

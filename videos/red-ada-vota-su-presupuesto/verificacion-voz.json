@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "b276a41296e57ce4c62a2447a7c7b34a8b307737",
+  "esperado": "En Cardano, los tenedores votan las reglas y el presupuesto de la red. Te explico cómo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Cardano, los tenedores votan las reglas y el presupuesto de la red. Te explico cómo."
+ },
+ "02": {
+  "sha": "2adb2ed64a90ef697571c259c956b212d554a913",
+  "esperado": "Un DRep es un representante al que delegás tu poder de voto. No es lo mismo que delegar participación.",
+  "score": 0.872,
+  "faltan": [],
+  "oido": "Un D-Dolep es un representante al que delegas tu poder de voto. No es yo mismo que delegar participación."
+ },
+ "03": {
+  "sha": "ebba17ec61e3787fc710ec6c8363f66f3efbe39f",
+  "esperado": "Alguien presenta una propuesta. Votan los DRep. El comité revisa que respete la constitución. Y si se aprueba, se ejecuta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Alguien presenta una propuesta, votan los DREP, el comité revisa que respete la Constitución y si se aprueba se ejecuta."
+ },
+ "04": {
+  "sha": "8e585c58c76d8d28f7b13bbb852390692aafd709",
+  "esperado": "Hay tres cuerpos: los DRep, los operadores de pools y el comité constitucional. Ninguno manda solo.",
+  "score": 0.938,
+  "faltan": [],
+  "oido": "Hay tres cuerpos, los DREP, los operadores de PULS y el comité constitucional. Ninguno manda solo."
+ },
+ "05": {
+  "sha": "f5aec12bc693635fb90cb419c69c836fc45d9bd5",
+  "esperado": "El tesoro ronda los mil cuatrocientos millones de ADA y se reparte con votos. Antes, eso pasaba por las empresas fundadoras.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El tesoro ronda los 1.400 millones de ADA y se reparte con votos. Antes, eso pasaba por las empresas fundadoras."
+ },
+ "06": {
+  "sha": "6b1be0852d799da23256a76ad3fcd1d6928bf9a8",
+  "esperado": "Gobernar es lento: hay disputas y muchos representantes no votan. Participar no es lo mismo que decidir.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Gobernar es lento, hay disputas y muchos representantes no votan. Participar no es lo mismo que decidir."
+ },
+ "07": {
+  "sha": "a40f57a4ad712847aa1d22ed11afa16646bb8685",
+  "esperado": "DRep, operadores y comité. El tesoro se vota y la constitución manda. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "DREP, Operadores y Comité. El Tesoro se vota y la Constitución manda. Mira el video completo en el canal."
+ }
+}

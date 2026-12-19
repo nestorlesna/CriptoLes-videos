@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Tu empresa puede tener su propia blocchéin en Ávalanch, con sus reglas y sus validadores."
+    },
+    {
+      "id": "02",
+      "text": "Una ele uno es una red propia conectada a Ávalanch. Define sus reglas, sus fees y quién puede validar."
+    },
+    {
+      "id": "03",
+      "text": "Es como un local propio: podés poner tus reglas, pero el alquiler y el mantenimiento corren por tu cuenta."
+    },
+    {
+      "id": "04",
+      "text": "Un proyecto define sus reglas, consigue validadores y la registra en Ávalanch para hablar con otras redes."
+    },
+    {
+      "id": "05",
+      "text": "Una ele uno te da reglas y validadores propios. La ci chein te da la seguridad de la red y toda la liquidez junta."
+    },
+    {
+      "id": "06",
+      "text": "Etna eliminó la apuesta de dos mil AVAX. Hoy una ele uno cuesta uno coma treinta y tres AVAX al mes. La seguridad no se hereda."
+    },
+    {
+      "id": "07",
+      "text": "Reglas propias, validadores propios y conexión con Ávalanch. Esa es la promesa. Mirá el video completo en el canal."
+    }
+  ]
+}

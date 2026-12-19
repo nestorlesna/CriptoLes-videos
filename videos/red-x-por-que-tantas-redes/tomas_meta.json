@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.427,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Bitcoin, Ethereum, Solana, Tron. ¿Por qué hay tantas redes si todas parecen hacer lo mismo?"
+  },
+  {
+    "id": "02",
+    "duration_s": 5.587,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es difícil que una red sea rápida, segura y muy repartida a la vez. Cada uno elige qué priorizar."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.159,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Bitcoin elige ser lenta y muy repartida. Solana elige velocidad, con máquinas más exigentes."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.723,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Otras suman capas arriba, otras apuestan a la comodidad de una empresa y otras a un solo uso, como pagos."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.373,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como elegir entre auto, omnibus y camión. Ninguno sirve para todo. Cada uno resuelve algo."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.229,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Desconfía de la red que promete ganar en todo. Pregunta siempre que resigna a cambio."
+  },
+  {
+    "id": "07",
+    "duration_s": 3.619,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Por eso hay un video completo para cada red, búscalos en el canal."
+  }
+]

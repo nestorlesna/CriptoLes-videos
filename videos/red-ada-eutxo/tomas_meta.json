@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 7.11,
+    "score": 0.933,
+    "faltan": [],
+    "oido": "Cardano usa un modelo de billetes con datos extra llamado EIC7XO, te explico como funciona."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.467,
+    "score": 0.909,
+    "faltan": [],
+    "oido": "¿Un chute X o es una moneda con dueño y estado? No es un saldo, son billetes que se gastan y se crean."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.878,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Entran billetes, el contrato los consume, salen billetes nuevos y el vuelto vuelve a tu billetera."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.59,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como pagar en efectivo, entregas billetes y recibís vuelto. El vuelto es un billete nuevo, a tu nombre."
+  },
+  {
+    "id": "05",
+    "duration_s": 7.164,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Ethereum usa cuentas con saldo y estado compartido. Cardano usa billetes separados y es más predecible antes de firmar."
+  },
+  {
+    "id": "06",
+    "duration_s": 9.346,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Si dos contratos quieren el mismo billete, pueden chocar y una transacción falla. Previsible no es lo mismo que paralelo."
+  },
+  {
+    "id": "07",
+    "duration_s": 6.522,
+    "score": 0.95,
+    "faltan": [],
+    "oido": "Billetes con dueño y datos, entradas, salidas y vuelto. Cuidado con la concurrencia, mira el video completo en mi canal."
+  }
+]

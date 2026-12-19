@@ -1,0 +1,196 @@
+{
+  "slug": "red-hype-sin-inversores",
+  "titulo": "Una red lanzada sin inversores",
+  "nivel": "Redes",
+  "descripcion": "Por qué repartir las monedas a los usuarios llamó tanto la atención y qué buscaba el equipo con eso.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hyperliquid.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Una red lanzada sin inversores: el caso Hyperliquid | Cripto desde cero",
+    "descripcion": "SIN CAPITAL DE RIESGO\n\nHyperliquid se lanzó sin capital de riesgo y repartió el treinta y uno por ciento de sus monedas entre usuarios tempranos.\n\nEN ESTE VIDEO\n1. Quién recibió las monedas\n2. Por qué fue distinto\n3. Qué buscaba el equipo\n\nLA IDEA CLAVE\nRepartir a los usuarios fue también una estrategia para no deberle el proyecto a los fondos.\n\nGLOSARIO\n- Capital de riesgo: dinero de fondos que invierten a cambio de participación.\n- Airdrop: reparto de monedas a usuarios, normalmente sin pago directo.\n- Bloqueo: período durante el cual las monedas no se pueden vender.\n\nOJO CON\nUn buen reparto no elimina el riesgo de mercado ni la concentración de poder.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hyperliquid #HYPE #Airdrop #CapitalDeRiesgo #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "hyperliquid sin inversores",
+      "airdrop hype",
+      "hype token",
+      "capital de riesgo",
+      "lanzamiento hyperliquid",
+      "hyperliquid explicado",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin",
+        "inversores"
+      ],
+      "sub": "Un lanzamiento distinto",
+      "icono": "regalo",
+      "orbita": [
+        "regalo",
+        "moneda",
+        "grupo",
+        "persona"
+      ],
+      "vo": "Hyperliquid se lanzó sin capital de riesgo y repartió el treinta y uno por ciento de sus monedas entre usuarios tempranos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Quién",
+        "recibió"
+      ],
+      "sub": "Los que ya lo usaban",
+      "icono": "grupo",
+      "orbita": [
+        "grupo",
+        "moneda",
+        "manzana",
+        "check"
+      ],
+      "vo": "No fue una venta privada: quienes habían usado la plataforma recibieron HYPE gratis, sin bloqueo."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Premiar",
+        "a los usuarios"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "Vender a fondos",
+        "cue": "vender a fondos"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "grupo",
+        "label": "Los primeros clientes",
+        "cue": "primeros clientes"
+      },
+      "nota": {
+        "text": "El equipo también tuvo su parte, con bloqueo.",
+        "cue": "bloqueo"
+      },
+      "vo": "Es como premiar a los primeros clientes en vez de vender a fondos. El equipo también tuvo su parte, con bloqueo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "llegó"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Usás",
+          "cue": "Usás"
+        },
+        {
+          "icono": "reloj",
+          "label": "Puntos",
+          "cue": "puntos"
+        },
+        {
+          "icono": "regalo",
+          "label": "Airdrop",
+          "cue": "reparto"
+        },
+        {
+          "icono": "moneda",
+          "label": "Monedas",
+          "cue": "monedas"
+        }
+      ],
+      "vo": "Usás la plataforma, sumás puntos y llega el reparto. El día del génesis, las monedas aparecen en tu billetera."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "lanzamientos"
+      ],
+      "a": {
+        "titulo": "Lanzamiento típico",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Venta a fondos",
+            "cue": "fondos"
+          },
+          {
+            "text": "Tokens baratos",
+            "cue": "barato"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Hyperliquid",
+        "icono": "regalo",
+        "items": [
+          {
+            "text": "31 % a usuarios",
+            "cue": "treinta y uno"
+          },
+          {
+            "text": "Sin capital externo",
+            "cue": "capital externo"
+          }
+        ]
+      },
+      "vo": "Un lanzamiento típico vende barato a fondos. Hyperliquid dio el treinta y uno por ciento a usuarios, sin capital externo."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No todo fue regalo",
+      "items": [
+        {
+          "text": "El equipo recibió 23,8 %",
+          "cue": "veintitrés coma ocho"
+        },
+        {
+          "text": "Con un año de bloqueo",
+          "cue": "año de bloqueo"
+        },
+        {
+          "text": "La reputación también es estrategia",
+          "cue": "reputación"
+        }
+      ],
+      "consejo": "Un buen reparto no elimina el riesgo.",
+      "vo": "El equipo recibió el veintitrés coma ocho por ciento, con un año de bloqueo. La reputación también cuenta."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Repartió monedas a usuarios",
+          "cue": "usuarios"
+        },
+        {
+          "text": "Rechazó capital de riesgo",
+          "cue": "capital de riesgo"
+        },
+        {
+          "text": "La reputación fue parte del diseño",
+          "cue": "reputación"
+        }
+      ],
+      "proximo": "Hyperliquid: una red para derivados (video completo)",
+      "vo": "Repartió monedas a usuarios, rechazó capital de riesgo y convirtió la reputación en parte del diseño. Mirá el video completo."
+    }
+  ]
+}

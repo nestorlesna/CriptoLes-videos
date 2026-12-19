@@ -1,0 +1,55 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.964,
+    "score": 0.95,
+    "faltan": [
+      "perpetuo"
+    ],
+    "oido": "un perpetua no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.404,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Como no hay fecha de cierre, el precio del perpetuo se puede alejar del precio real del activo."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.143,
+    "score": 0.939,
+    "faltan": [
+      "acercar"
+    ],
+    "oido": "Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros, y el precio se vuelve a ser caro."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.843,
+    "score": 0.952,
+    "faltan": [],
+    "oido": "Si está más caro, paga el que apuesta la suba. Si está más barato, paga el que apuesta la baja."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.89,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "es como un alquiler periódico, mientras la posición está abierta puede costarte plata todo el tiempo."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.553,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Esa tasa puede ir comiéndote el margen y con apalancamiento más rápido. Esto es para entender, no para operar."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.676,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un costo que muchos no ven, mira el video completo de Hyperliquid en el canal."
+  }
+]

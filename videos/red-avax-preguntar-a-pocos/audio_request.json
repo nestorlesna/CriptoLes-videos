@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Ávalanch decide sin minería: cada nodo pregunta a unos pocos al azar y repite hasta coincidir."
+    },
+    {
+      "id": "02",
+      "text": "Cada ronda, un nodo elige veinte pares al azar y les pregunta qué bloque prefieren."
+    },
+    {
+      "id": "03",
+      "text": "Es como votar en un grupo chico: nadie pregunta a todos, pero si repetís la muestra, la mayoría toma una decisión evidente."
+    },
+    {
+      "id": "04",
+      "text": "Un nodo propone. Muestrea veinte pares. Repite la ronda. Y cuando la mayoría coincide, se confirma en segundos."
+    },
+    {
+      "id": "05",
+      "text": "Ávalanch usa muestreo aleatorio y finalidad en segundos. Bitcoin usa prueba de trabajo y espera seis bloques."
+    },
+    {
+      "id": "06",
+      "text": "Los nodos preguntan al azar, la ronda se repite y la finalidad es probabilística. Simple y rápido."
+    },
+    {
+      "id": "07",
+      "text": "Preguntas al azar, rondas repetidas y finalidad rápida. Así decide Ávalanch. Mirá el video completo en el canal."
+    }
+  ]
+}

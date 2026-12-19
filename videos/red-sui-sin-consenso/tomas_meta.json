@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 3.648,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Si nadie más toca tu objeto, Sui no necesita que toda la red vote el orden."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.077,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Las transacciones de un solo dueño van por un camino rápido, sin consenso general."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.114,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como transferir un auto, si el título está a tu nombre y nadie lo disputa, no hace falta una asamblea."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.638,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Firmás, se verifica que la versión sea la última. Los validadores confirman y listo, menos de medio segundo."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.347,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un objeto propio va sin votación global y muy rápido. Un objeto compartido necesita consenso y tarda más."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.883,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Eso solo vale si nadie más toca el objeto. Lo compartido si pasa por consenso. La velocidad tiene límites."
+  },
+  {
+    "id": "07",
+    "duration_s": 7.011,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un solo dueño, camino rápido y sin votación global. Lo compartido, en cambio, necesita consenso. Mira el video completo."
+  }
+]

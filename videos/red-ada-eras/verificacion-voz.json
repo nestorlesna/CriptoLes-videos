@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "68000c37cb6931fd510fdafd50840aaf8ebfe9b2",
+  "esperado": "Cardano bautiza cada etapa con el nombre de un poeta, un científico o un matemático. Y cada nombre trae un cambio.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cardano bautiza cada etapa con el nombre de un poeta, un científico o un matemático, y cada nombre trae un cambio."
+ },
+ "02": {
+  "sha": "bbf998375a3318b27408e84b7934e24d82b0a74b",
+  "esperado": "Con Byron, en 2017, nació la red. Con Shelley, en 2020, se repartió entre miles. Con Alonzo llegaron los contratos.",
+  "score": 0.917,
+  "faltan": [],
+  "oido": "Con Byron en 2017 nació la red, con Shelly en 2020 se repartió entre miles, con Alonso llegaron los contratos."
+ },
+ "03": {
+  "sha": "9a1a25129dfa07509555e485ca262e799e80dcfd",
+  "esperado": "Vasil mejoró la velocidad en 2022. Chang, en 2024, trajo el gobierno en cadena, y Plomin lo completó en 2025.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Vasil mejoró la velocidad en 2022. Chang, en 2024, trajo el gobierno en cadena y Plomin lo completó en 2025."
+ },
+ "04": {
+  "sha": "01ca070b7b606313061c6656163f155789225b11",
+  "esperado": "En 2026 llegó van Rossem, la primera actualización votada por representantes, operadores y comité.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2026 llegó Van Rossem, la primera actualización votada por representantes, operadores y comité."
+ },
+ "05": {
+  "sha": "74f7715c795b04e4e5cd507a24fabb7fce763c4b",
+  "esperado": "Es como un libro con capítulos con nombre: cada uno agrega algo y no se salta el anterior.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un libro con capítulos con nombre, cada uno agrega algo y no se salta el anterior."
+ },
+ "06": {
+  "sha": "9e1490c90cdcd387edaa3a8fc7f39089b22e291d",
+  "esperado": "Ojo: las fechas de lo que viene se mueven. Mirá lo que ya está funcionando, no lo anunciado.",
+  "score": 0.973,
+  "faltan": [],
+  "oido": "Ojo, las fechas de lo que viene se mueven. Mirá lo que ya está funcionando, no lo ha anunciado."
+ },
+ "07": {
+  "sha": "edd76edcfea41e97576bcd5002bb8063320a9148",
+  "esperado": "Una red con calendario de libro. Mirá el video completo de Cardano en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una red con calendario de libro. Mira el video completo de Cardano en el canal."
+ }
+}

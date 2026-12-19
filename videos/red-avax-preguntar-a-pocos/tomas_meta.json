@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.887,
+    "score": 0.968,
+    "faltan": [],
+    "oido": "Avalanche decide sin minería. Cada nodo pregunta unos pocos al azar y repite hasta coincidir."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.236,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "cada ronda. Un nodo elige 20 pares al azar y les pregunta qué bloque prefieren."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.786,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como votar en un grupo chico, nadie pregunta a todos, pero si repetís la muestra, la mayoría toma una decisión evidente."
+  },
+  {
+    "id": "04",
+    "duration_s": 9.033,
+    "score": 0.919,
+    "faltan": [],
+    "oido": "Un nodo propone, muestre a 20 pares, repite la ronda y cuando la mayoría coincide se confirma en segundos."
+  },
+  {
+    "id": "05",
+    "duration_s": 7.089,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Avalanche usa muestreo aleatorio y finalidad en segundos. Bitcoin usa prueba de trabajo y espera 6 bloques."
+  },
+  {
+    "id": "06",
+    "duration_s": 8.664,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Los nodos preguntan al azar, la ronda se repite y la finalidad es probabilística, simple y rápido."
+  },
+  {
+    "id": "07",
+    "duration_s": 8.143,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Preguntas al azar, rondas repetidas y finalidad rápida. Así decide Avalanche. Mira el video completo en el canal."
+  }
+]

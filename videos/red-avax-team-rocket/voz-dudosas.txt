@@ -1,0 +1,7 @@
+assets/voice/02.wav · no se entiende: seudonimo
+  texto: El documento proponía una familia nueva de consensos. No tenía autor a la vista: solo el seudónimo.
+  oído:  El documento proponía una familia nueva de consensos. No tenía autor a la vista, solo el pseudónimo.
+
+assets/voice/05.wav · no se entiende: seudonimo
+  texto: Como con Satoshi, la idea vino con seudónimo. La diferencia: acá alguien con nombre la llevó a una red.
+  oído:  Como con Satoshi, la idea vino con pseudónimo. La diferencia, acá alguien con nombre la llevó a una red.

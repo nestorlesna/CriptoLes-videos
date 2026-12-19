@@ -1,0 +1,168 @@
+{
+  "slug": "red-x-puentes",
+  "titulo": "Puentes entre redes",
+  "nivel": "Redes",
+  "descripcion": "Una moneda no puede viajar de una red a otra: se bloquea en una y se emite una copia en la otra. Por eso los puentes son blanco de robos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Varias redes. Tanda 2 (2026-12-06). Voz a vigilar: Ronin, Wormhole.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Puentes entre redes 🌉 Cómo viaja una moneda y por qué los roban | Cripto desde cero",
+    "descripcion": "🌉 PUENTES ENTRE REDES\n\nLas monedas no pueden saltar de una red a otra. Lo que existe son puentes, y son el blanco favorito de los robos.\n\n📚 EN ESTE VIDEO\n1️⃣ Cómo funciona\n2️⃣ Como un depósito\n3️⃣ Mucho junto\n4️⃣ Un mal año\n\n💡 LA IDEA CLAVE\nUn puente bloquea la moneda de un lado y emite una copia del otro: todo lo bloqueado junto es un gran blanco.\n\n📖 GLOSARIO\n• Puente: sistema que pasa valor de una red a otra.\n• Copia envuelta: la ficha que representa a la moneda bloqueada.\n\n⚠️ OJO CON\nCruzá solo lo necesario y no dejes la copia guardada para siempre.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Blockchain #Puentes #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "puentes blockchain",
+      "bridge cripto",
+      "hackeo de puentes",
+      "ronin",
+      "wormhole",
+      "blockchain en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Puentes",
+        "entre redes"
+      ],
+      "sub": "Cómo viaja una moneda",
+      "icono": "intercambio",
+      "orbita": [
+        "cadena",
+        "candado",
+        "moneda",
+        "alerta"
+      ],
+      "vo": "Las monedas no pueden saltar de una red a otra. Lo que existe son puentes, y son el blanco favorito de los robos."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "candado",
+          "label": "Se bloquea acá",
+          "cue": "bloquea"
+        },
+        {
+          "icono": "etiqueta",
+          "label": "Se emite allá",
+          "cue": "copia"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Volver, al revés",
+          "cue": "al revés"
+        }
+      ],
+      "vo": "Tu moneda se bloquea en una red y se emite una copia en la otra. Para volver, se hace al revés."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "depósito"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "Dejás algo"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "etiqueta",
+        "label": "Te dan un recibo",
+        "cue": "recibo"
+      },
+      "nota": "El recibo vale **si lo guardado sigue ahí**.",
+      "vo": "Es como dejar algo en un depósito y recibir un recibo: el recibo vale mientras lo guardado siga ahí."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL RIESGO",
+      "head": [
+        "Mucho",
+        "junto"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Todo en un lugar",
+          "cue": "un lugar"
+        },
+        {
+          "text": "Un error, todo afuera",
+          "cue": "un solo error"
+        }
+      ],
+      "vo": "El problema: todo lo bloqueado queda junto en un lugar. Con un solo error, se lo pueden llevar entero."
+    },
+    {
+      "kind": "claves",
+      "badge": "2022",
+      "head": [
+        "Un mal",
+        "año"
+      ],
+      "items": [
+        {
+          "text": "**Ronin:** más de 600 millones",
+          "cue": "seiscientos"
+        },
+        {
+          "text": "**Wormhole:** unos 320",
+          "cue": "trescientos veinte"
+        },
+        {
+          "text": "**BNB Chain:** 2 millones de BNB",
+          "cue": "dos millones"
+        }
+      ],
+      "vo": "Solo en 2022: más de seiscientos millones en Ronin, unos trescientos veinte en Wormhole y dos millones de BNB."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Antes de",
+        "cruzar"
+      ],
+      "titulo": "Usá puentes con cuidado",
+      "items": [
+        {
+          "text": "Solo lo necesario",
+          "cue": "necesario"
+        },
+        {
+          "text": "No para siempre",
+          "cue": "para siempre"
+        }
+      ],
+      "consejo": "Copia **no es** original.",
+      "vo": "Cruzá solo lo necesario y no dejes la copia guardada para siempre: depende de que el puente siga sano."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Bloquear y emitir",
+        "Todo junto, mucho riesgo",
+        "Cruzá lo justo"
+      ],
+      "proximo": "Las grandes redes: un video completo por cada red",
+      "vo": "Los puentes conectan, pero cuestan. Cada red tiene su video completo en el canal."
+    }
+  ]
+}

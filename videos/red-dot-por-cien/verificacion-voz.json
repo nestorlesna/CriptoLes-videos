@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "b859e55062744cbd6dedcf2ff5eb0669dd278abe",
+  "esperado": "Un día de 2020, quien tenía un DOT pasó a tener cien. No se hizo más rico. Te explico por qué.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un día de 2020, quien tenía un DOT pasó a tener 100, no se hizo más rico. Te explico por qué."
+ },
+ "02": {
+  "sha": "50a2f0a1bc11d971ff78351fc6a804da393be4fc",
+  "esperado": "Había diez millones de DOT y pasaron a ser mil millones. Cada uno se partió en cien.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Había 10 millones de DOT y pasaron a ser 1000 millones, cada uno se partió en 100."
+ },
+ "03": {
+  "sha": "5348d4abc85cc19e756b8bb573ebbc52392acbcf",
+  "esperado": "Es como cortar la misma pizza en más porciones: tenés más pedazos, pero no más pizza.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como cortar la misma pizza en más porciones. Tenés más pedazos, pero no más pizza."
+ },
+ "04": {
+  "sha": "e0a8655029fe12ff22b7cdca5ccb4a4bc0002ed9",
+  "esperado": "Se hizo para tener unidades más cómodas y no andar con tantos decimales. Fue un cambio de cuentas, no de valor.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Se hizo para tener unidades más cómodas y no andar con tantos decimales. Fue un cambio de cuentas, no de valor."
+ },
+ "05": {
+  "sha": "3bbd804d28eb712e3390a7f0b4324c8109c8c318",
+  "esperado": "Antes tenías un DOT. Después, cien DOT. Tu parte del total era exactamente la misma.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Antes tenías un dot, después 100 dot. Tu parte del total era exactamente la misma."
+ },
+ "06": {
+  "sha": "d5e48fdbe9d5ebabdeecd8220aaad912eb9e3b2b",
+  "esperado": "Si ves cantidades de antes de 2020, dividilas por cien antes de comparar. Mirá siempre la unidad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si ves cantidades de antes de 2020, dividílas por 100 antes de comparar. Mira siempre la unidad."
+ },
+ "07": {
+  "sha": "35fa716aea330545e4de5330f957f6aa1bc7b5d3",
+  "esperado": "Más monedas no es más valor. Mirá el video completo de Polkadot en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "más monedas no es más valor. Mirá el video completo de Polkadot en el canal."
+ }
+}

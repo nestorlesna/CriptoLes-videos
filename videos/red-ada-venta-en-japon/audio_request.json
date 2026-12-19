@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Casi toda la venta inicial de Cardano se hizo en un solo país: Japón. Te cuento cómo fue."
+    },
+    {
+      "id": "02",
+      "text": "No se vendían monedas: se vendían cupones que se canjeaban por ADA cuando naciera la red."
+    },
+    {
+      "id": "03",
+      "text": "Fue de dos mil quince a dos mil diecisiete. El noventa y cuatro por ciento se vendió en Japón y se juntaron unos sesenta y dos millones."
+    },
+    {
+      "id": "04",
+      "text": "Al nacer, la mayoría fue a los compradores y una parte a las tres entidades que impulsaban el proyecto."
+    },
+    {
+      "id": "05",
+      "text": "Al nacer había unos treinta y un mil millones de ADA. El tope es de cuarenta y cinco mil millones."
+    },
+    {
+      "id": "06",
+      "text": "En cualquier venta inicial, mirá quién se queda con qué parte y en qué plazo. El reparto dice mucho."
+    },
+    {
+      "id": "07",
+      "text": "Así empezó Cardano. Mirá el video completo en el canal."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Un perpetuo es una apuesta al precio sin fecha de vencimiento. Podés ganar o perder mientras la posición siga abierta."
+    },
+    {
+      "id": "02",
+      "text": "No comprás el activo: apostás a si su precio sube o baja. La posición queda abierta hasta que la cerrás o te liquidan."
+    },
+    {
+      "id": "03",
+      "text": "Es como un contrato abierto: no vence, pero se paga una tasa de financiamiento para mantenerlo cerca del precio real."
+    },
+    {
+      "id": "04",
+      "text": "Depositás colateral, abrís la posición y cada tanto se paga la tasa. Cerrás cuando querés o cuando el mercado te liquida."
+    },
+    {
+      "id": "05",
+      "text": "Un futuro vence y se liquida en una fecha. Un perpetuo no vence: sigue abierto mientras tengas margen suficiente."
+    },
+    {
+      "id": "06",
+      "text": "Con apalancamiento, una caída pequeña puede borrar tu margen. La liquidación no avisa y podés perder todo."
+    },
+    {
+      "id": "07",
+      "text": "Una apuesta sin vencimiento que se mantiene con financiamiento. El riesgo de liquidación es real. Mirá el video completo."
+    }
+  ]
+}

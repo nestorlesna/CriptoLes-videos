@@ -1,0 +1,53 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.834,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En Sui podés tener una billetera entrando con tu cuenta de Google, sin anotar 12 palabras."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.916,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La frase semilla asusta, doce palabras que si las perdés te dejan sin fondos para siempre."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.315,
+    "score": 0.944,
+    "faltan": [
+      "inicias"
+    ],
+    "oido": "Inicia sesión. Una prueba matemática confirma que sos vos sin mostrar tus datos y se abre tu billetera."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.681,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Con frase, dependés de vos. Con una cuenta conocida, dependés también de que esa cuenta siga siendo tuya."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.849,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como entrar a cualquier app, más fácil para empezar y para que llegue gente nueva a una billetera."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.743,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Si alguien te roba la cuenta, puede llegar a tu billetera. Activa el doble factor y no la compartas."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.786,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Más fácil, otro riesgo. Mira el video completo de Sui en el canal."
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil diecisiete, un error congeló medio millón de e te ache. Y no se pudo deshacer."
+    },
+    {
+      "id": "02",
+      "text": "La billetera era multifirma: varias llaves aprobaban cada salida. Sonaba más seguro."
+    },
+    {
+      "id": "03",
+      "text": "Es como una caja fuerte con varias llaves: si se rompe la cerradura, nadie entra."
+    },
+    {
+      "id": "04",
+      "text": "La venta de dos mil diecisiete juntó los fondos. Un error en la biblioteca compartida los dejó bloqueados."
+    },
+    {
+      "id": "05",
+      "text": "Un usuario se hizo dueño de la biblioteca compartida y la borró. No hizo falta robar ninguna llave."
+    },
+    {
+      "id": "06",
+      "text": "Sin esa biblioteca, los fondos quedaron congelados y nadie pudo recuperarlos. La inmutabilidad también atrapa errores."
+    },
+    {
+      "id": "07",
+      "text": "Medio millón de e te ache, buena parte de la venta de Pólcadot y un error, no un robo. Eso fue lo de dos mil diecisiete."
+    },
+    {
+      "id": "08",
+      "text": "Un error de biblioteca, fondos congelados para siempre y una lección de diseño. Mirá el video completo en el canal."
+    }
+  ]
+}

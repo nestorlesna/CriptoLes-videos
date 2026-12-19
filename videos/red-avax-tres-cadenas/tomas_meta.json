@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.687,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Avalanche no es una sola cadena, tiene tres y cada una hace una tarea distinta."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.434,
+    "score": 0.667,
+    "faltan": [],
+    "oido": "La Xchain mueve activos, la Pchain coordina validadores, la Cchain ejecuta contratos."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.619,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como un hospital, tres áreas trabajan separadas, pero comparten el mismo edificio."
+  },
+  {
+    "id": "04",
+    "duration_s": 7.108,
+    "score": 0.769,
+    "faltan": [],
+    "oido": "La XChain mueve activos, la PChain registra validadores, la CChain ejecuta contratos. El resultado llega a la aplicación."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.699,
+    "score": 0.958,
+    "faltan": [],
+    "oido": "Con 3 cadenas, cada una se especializa y la C-chain es compatible con EBM, con una sola todo compite, pero es más simple."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.966,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un solo AVAX las conecta, mover valor cuesta pasos y conviene entender la cadena antes de operar."
+  },
+  {
+    "id": "07",
+    "duration_s": 10.364,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "activos en la X-chain, validadores en la P-chain y contratos en la C-chain. Tres tareas, una red, mira el video completo."
+  }
+]

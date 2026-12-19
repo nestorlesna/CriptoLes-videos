@@ -1,0 +1,53 @@
+{
+ "01": {
+  "sha": "fcd04e005cd2c3522d47459333884530052b01b8",
+  "esperado": "En Sui no guardás un saldo: cada moneda, entrada o personaje es un objeto con dueño y versión.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Sui no guardas un saldo, cada moneda, entrada o personaje es un objeto con dueño y versión."
+ },
+ "02": {
+  "sha": "704143eb1d0cf02e7d95bb02829b62452181f38f",
+  "esperado": "Cada objeto tiene un identificador, un dueño y una versión que cambia cuando se modifica.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cada objeto tiene un identificador, un dueño y una versión que cambia cuando se modifica."
+ },
+ "03": {
+  "sha": "ea03c83e9d77a72576b61ea289c5fcf3f5993dfa",
+  "esperado": "Es como una ficha que se mueve de mano en mano: no se resta de un saldo, cambia de dueño.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una ficha que se mueve de mano en mano, no se resta de un saldo, cambia de dueño."
+ },
+ "04": {
+  "sha": "1b8b8cc529698d497ca8b1e2a5980bb74df4d131",
+  "esperado": "Ethereum guarda saldos en cuentas y contratos. Sui guarda cada activo como objeto, y dos objetos distintos van en paralelo.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "Ethereum guarda saldos en cuentas y contratos, suy guarda cada activo como objeto y dos objetos distintos van en paralelo."
+ },
+ "05": {
+  "sha": "6b0a61745d48556d4474af2485d1c0bcecfec5ec",
+  "esperado": "Firmás la operación, el objeto cambia de dueño y su versión avanza. La red sabe exactamente qué ficha se movió.",
+  "score": 0.95,
+  "faltan": [
+   "red"
+  ],
+  "oido": "Firmas la operación, el objeto cambia de dueño y su versión avanza. La vet sabe exactamente que ficha se movió."
+ },
+ "06": {
+  "sha": "2923a8528f10beaa44984ddad6f45864dba6fcd2",
+  "esperado": "Cada activo es una ficha con dueño y versión. Se mueve sin un saldo global que todos compartan.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cada activo es una ficha con dueño y versión, se mueve sin un saldo global que todos compartan."
+ },
+ "07": {
+  "sha": "0cde2ca4e5c856bb07564d7f27afd83e48ea7921",
+  "esperado": "Objetos en lugar de cuentas, con dueño y versión. Eso permite paralelismo. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "objetos en lugar de cuentas con dueño y versión. Eso permite paralelismo. Mira el video completo en el canal."
+ }
+}

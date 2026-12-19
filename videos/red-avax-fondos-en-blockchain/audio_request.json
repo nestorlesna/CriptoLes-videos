@@ -1,0 +1,39 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Los fondos de inversión llegaron a Ávalanch: bonos y fondos tokenizados en una blocchéin."
+    },
+    {
+      "id": "02",
+      "text": "Toquenizar es representar un activo del mundo real con un tóquen en una cadena. El tóquen no es el activo: lo representa."
+    },
+    {
+      "id": "03",
+      "text": "Es como un recibo digital: el tóquen representa el bono, pero el bono sigue existiendo fuera de la cadena."
+    },
+    {
+      "id": "04",
+      "text": "Un emisor crea un fondo, lo tokeniza en una ele uno y lo ofrece a inversores que cumplen los requisitos."
+    },
+    {
+      "id": "05",
+      "text": "Un fondo tokenizado como BUIDL pide permisos y tiene restricciones. Una moneda nativa vive en su red, con liquidez abierta."
+    },
+    {
+      "id": "06",
+      "text": "BUIDL, de Blac Roc; Progmat, en Japón; y la ene uai ese i, que eligió Ávalanch para su plataforma de valores tokenizados."
+    },
+    {
+      "id": "07",
+      "text": "Pero hay letra chica: puede tener pocos tenedores, requiere permiso y no garantiza liquidez. Un tóquen no es un activo libre."
+    },
+    {
+      "id": "08",
+      "text": "El tóquen representa al fondo, pide permisos y no garantiza liquidez. Mirá el video completo en el canal."
+    }
+  ]
+}

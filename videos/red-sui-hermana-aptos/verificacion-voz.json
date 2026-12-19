@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "1fbcbaf12cc26a7a94fafaca0770de9bae30b330",
+  "esperado": "Facebook quiso crear su propia moneda y fracasó. De ese fracaso nacieron dos blockchains distintas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Facebook quiso crear su propia moneda y fracaso, de ese fracaso nacieron dos blockchains distintas."
+ },
+ "02": {
+  "sha": "2c59f134747c47c798319cca996b40d6bc16e701",
+  "esperado": "En 2019 se anunció Libra. Después se llamó Diem. Y a principios de 2022, el proyecto se cerró y se vendió.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2019 se anunció Libra, después se llamó Diem, y a principios de 2022 el proyecto se cerró y se vendió."
+ },
+ "03": {
+  "sha": "7fc0bfb22f228aeede8213c4f5eb54b946f4c449",
+  "esperado": "Quedaron ingenieros con experiencia y un lenguaje de programación, Move, pensado para activos.",
+  "score": 0.923,
+  "faltan": [],
+  "oido": "quedaron ingenieros con experiencia y un lenguaje de programación, MOOF, pensado para activos."
+ },
+ "04": {
+  "sha": "c585950890f3dc9496a74218238cca81510494c4",
+  "esperado": "Sui apostó a que todo sea un objeto. Aptos se quedó más cerca del diseño original de Diem.",
+  "score": 0.944,
+  "faltan": [],
+  "oido": "Suya apostó a que todo sea un objeto. Aptos se quedó más cerca del diseño original de Diem."
+ },
+ "05": {
+  "sha": "088f0a21e373341fc11bb5b15b38c37edb0e7f31",
+  "esperado": "Es como una banda que se separa y sus músicos arman dos bandas nuevas, con otro sonido.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una banda que se separa y sus músicos arman dos bandas nuevas con otro sonido."
+ },
+ "06": {
+  "sha": "c3955cd6cfbfb69adfa8152e90975da81fbdb517",
+  "esperado": "Que venga de una gran empresa no la vuelve segura. Mirá cómo funciona hoy, no de dónde viene.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Que venga de una gran empresa no la vuelve segura. Mirá cómo funciona hoy, no de dónde viene."
+ },
+ "07": {
+  "sha": "0af0083809b5eea6457bf5a468d399b804d2e6e9",
+  "esperado": "Un fracaso que dejó dos redes. Mirá el video completo de Sui en el canal.",
+  "score": 0.903,
+  "faltan": [],
+  "oido": "Un fracaso que dejó dos redes. Mira el video completo de su y en el canal."
+ }
+}

@@ -1,0 +1,193 @@
+{
+  "slug": "red-ada-revisado-por-pares",
+  "titulo": "Una blockchain revisada por pares",
+  "nivel": "Redes",
+  "descripcion": "Cardano publica el paper, lo revisa la comunidad científica y recién después escribe el código: el costo y la ventaja de ir despacio.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cardano.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Una blockchain revisada por pares: por qué Cardano va despacio | Cripto desde cero",
+    "descripcion": "UNA BLOCKCHAIN REVISADA POR PARES\n\nCardano publica el paper, lo revisa la comunidad científica y recién después escribe el código: el costo y la ventaja de ir despacio.\n\nEN ESTE VIDEO\n1. Qué es la revisión por pares\n2. El método de Cardano\n3. El precio de la paciencia\n\nLA IDEA CLAVE\nPrimero el paper, después el código.\n\nGLOSARIO\n- Revisión por pares: otros expertos leen el diseño antes de programarlo.\n- Paper: el documento técnico que describe el protocolo.\n\nOJO CON\nEl rigor da estabilidad, pero también retrasa los lanzamientos.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Cardano #ADA #RevisiónPorPares #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cardano revisado por pares",
+      "cardano papers",
+      "investigación cardano",
+      "ouroboros",
+      "charles hoskinson",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Ciencia",
+        "primero"
+      ],
+      "sub": "El paper antes que el código",
+      "icono": "libro",
+      "orbita": [
+        "libro",
+        "lupa",
+        "check",
+        "reloj"
+      ],
+      "vo": "Cardano publica el paper, lo revisa la comunidad científica y recién después escribe el código. Te explico por qué."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "significa"
+      ],
+      "sub": "Revisión por pares",
+      "icono": "lupa",
+      "orbita": [
+        "lupa",
+        "libro",
+        "grupo",
+        "check"
+      ],
+      "vo": "Revisión por pares significa que otros expertos leen el diseño y buscan errores antes de que se programe."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "método"
+      ],
+      "nodos": [
+        {
+          "icono": "libro",
+          "label": "Paper",
+          "cue": "paper"
+        },
+        {
+          "icono": "lupa",
+          "label": "Revisión",
+          "cue": "revisión"
+        },
+        {
+          "icono": "computadora",
+          "label": "Código",
+          "cue": "código"
+        },
+        {
+          "icono": "red",
+          "label": "Red",
+          "cue": "la red"
+        }
+      ],
+      "vo": "Primero el paper. Después la revisión. Después el código. Y al final la red. En ese orden."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "ritmos"
+      ],
+      "a": {
+        "titulo": "Otras redes",
+        "icono": "cohete",
+        "items": [
+          {
+            "text": "Lanzan rápido",
+            "cue": "lanzan rápido"
+          },
+          {
+            "text": "Arreglan después",
+            "cue": "arreglan después"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Cardano",
+        "icono": "libro",
+        "items": [
+          {
+            "text": "Investiga primero",
+            "cue": "investiga primero"
+          },
+          {
+            "text": "Lanza después",
+            "cue": "lanza después"
+          }
+        ]
+      },
+      "vo": "Otras redes lanzan rápido y arreglan después. Cardano investiga primero y lanza después. Cada ritmo tiene un costo."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Qué",
+        "gana"
+      ],
+      "items": [
+        {
+          "text": "Menos errores de diseño",
+          "cue": "menos errores"
+        },
+        {
+          "text": "Reglas más estables",
+          "cue": "reglas más estables"
+        },
+        {
+          "text": "Auditoría pública",
+          "cue": "auditoría pública"
+        }
+      ],
+      "vo": "Gana menos errores de diseño, reglas más estables y auditoría pública. Eso da confianza a quien necesita previsibilidad."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "El costo de la paciencia",
+      "items": [
+        {
+          "text": "Llega tarde al mercado",
+          "cue": "llega tarde"
+        },
+        {
+          "text": "Atrae menos desarrolladores",
+          "cue": "menos desarrolladores"
+        }
+      ],
+      "consejo": "Rigor no es lo mismo que velocidad.",
+      "vo": "El costo: llega tarde al mercado y atrae menos desarrolladores. Rigor no es lo mismo que velocidad."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Paper, revisión y código",
+          "cue": "paper"
+        },
+        {
+          "text": "Seguridad y estabilidad",
+          "cue": "seguridad"
+        },
+        {
+          "text": "El costo es la lentitud",
+          "cue": "lentitud"
+        }
+      ],
+      "proximo": "Cardano: despacio y con papers (video completo)",
+      "vo": "Paper, revisión y código: seguridad y estabilidad. El costo es la lentitud. Mirá el video completo en el canal."
+    }
+  ]
+}

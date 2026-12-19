@@ -1,0 +1,53 @@
+{
+ "01": {
+  "sha": "1fc9390d95ead30f24e9a66fb6c314bb46fe062e",
+  "esperado": "Muchas redes dicen ser compatibles con Ethereum. Suena técnico, pero te afecta cada vez que enviás.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Muchas redes dicen ser compatibles con Ethereum. Suena técnico, pero te afecta cada vez que envías."
+ },
+ "02": {
+  "sha": "aaf41d8707d0f49941c174ca1a1022c1b179c300",
+  "esperado": "Usan la misma máquina virtual que Ethereum, así que los mismos programas funcionan casi sin cambios.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "usan la misma máquina virtual que Ethereum, así que los mismos programas funcionan casi sin cambios."
+ },
+ "03": {
+  "sha": "d4db4c9001d570605d087e1532ff88c00afa3f0e",
+  "esperado": "Por ejemplo, BNB Chain, Polygon, la cadena de contratos de Avalanche y las capas 2 de Ethereum.",
+  "score": 0.97,
+  "faltan": [],
+  "oido": "por ejemplo, BNB Chain, Polygon, la cadena de contratos de Avalanche y las capas 2 Ethereum."
+ },
+ "04": {
+  "sha": "19d59dfd04b9795419ff9db115fce32a7402a4d5",
+  "esperado": "La trampa: tu dirección se ve idéntica en todas. Pero cada una es otra red, con su propio saldo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La trampa, tu dirección se ve idéntica en todas, pero cada una es otra red, con su propio saldo."
+ },
+ "05": {
+  "sha": "29e55b5cc551db6f28197f85b96697c17d158aac",
+  "esperado": "Igual: programas y direcciones. Distinto: quién valida, la seguridad y las reglas de cada red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Igual, programas y direcciones, distinto quien valida la seguridad y las reglas de cada red."
+ },
+ "06": {
+  "sha": "4a760d100f437e7e303b180e8957f42fc32c0a17",
+  "esperado": "Al enviar, revisá la red elegida. Con la misma dirección podés mandar a la red equivocada.",
+  "score": 0.875,
+  "faltan": [
+   "revisa"
+  ],
+  "oido": "al enviar. Revisar la red elegida. Con la misma dirección, puedes mandar a la red equivocada."
+ },
+ "07": {
+  "sha": "38aa6cd331e932f3d42555a9d407df16bed0862d",
+  "esperado": "Compatible no es lo mismo. Cada red tiene su video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "compatible no es lo mismo. Cada red tiene su vídeo completo en el canal."
+ }
+}

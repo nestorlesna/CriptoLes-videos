@@ -1,0 +1,171 @@
+{
+  "slug": "red-x-compatible-con-ethereum",
+  "titulo": "¿Qué significa compatible con Ethereum?",
+  "nivel": "Redes",
+  "descripcion": "Muchas redes usan la misma máquina virtual que Ethereum: mismos programas y mismas direcciones, pero otras reglas y otra seguridad.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Varias redes. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Compatible con Ethereum 🔌 Misma dirección, otra red | Cripto desde cero",
+    "descripcion": "🔌 ¿QUÉ SIGNIFICA COMPATIBLE CON ETHEREUM?\n\nMuchas redes dicen ser compatibles con Ethereum. Suena técnico, pero te afecta cada vez que enviás.\n\n📚 EN ESTE VIDEO\n1️⃣ La misma máquina\n2️⃣ Algunas de ellas\n3️⃣ Misma dirección\n4️⃣ Igual y distinto\n\n💡 LA IDEA CLAVE\nMisma máquina y misma dirección no significan misma red: cambian la seguridad y las reglas.\n\n📖 GLOSARIO\n• Máquina virtual: el programa que ejecuta los contratos de una red.\n• Dirección: el código público para recibir fondos.\n\n⚠️ OJO CON\nCon la misma dirección podés mandar a la red equivocada: revisá la red elegida.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Ethereum #EVM #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "compatible con ethereum",
+      "evm",
+      "misma dirección distintas redes",
+      "bnb chain",
+      "polygon",
+      "blockchain en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Compatible",
+        "con Ethereum"
+      ],
+      "sub": "Qué significa",
+      "icono": "computadora",
+      "orbita": [
+        "computadora",
+        "red",
+        "llave",
+        "alerta"
+      ],
+      "vo": "Muchas redes dicen ser compatibles con Ethereum. Suena técnico, pero te afecta cada vez que enviás."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA IDEA",
+      "head": [
+        "La misma",
+        "máquina"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "Misma máquina virtual",
+          "cue": "máquina virtual"
+        },
+        {
+          "text": "Mismos programas",
+          "cue": "programas"
+        }
+      ],
+      "vo": "Usan la misma máquina virtual que Ethereum, así que los mismos programas funcionan casi sin cambios."
+    },
+    {
+      "kind": "claves",
+      "badge": "QUIÉNES",
+      "head": [
+        "Algunas",
+        "de ellas"
+      ],
+      "items": [
+        {
+          "text": "BNB Chain",
+          "cue": "BNB"
+        },
+        {
+          "text": "Polygon",
+          "cue": "Polygon"
+        },
+        {
+          "text": "Avalanche y las capas 2",
+          "cue": "capas 2"
+        }
+      ],
+      "vo": "Por ejemplo, BNB Chain, Polygon, la cadena de contratos de Avalanche y las capas 2 de Ethereum."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LA TRAMPA",
+      "head": [
+        "Misma",
+        "dirección"
+      ],
+      "icono": "llave",
+      "etiquetas": [
+        {
+          "text": "Se ve idéntica",
+          "cue": "idéntica"
+        },
+        {
+          "text": "Es otra red",
+          "cue": "otra red"
+        }
+      ],
+      "vo": "La trampa: tu dirección se ve idéntica en todas. Pero cada una es otra red, con su propio saldo."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Igual",
+        "y distinto"
+      ],
+      "a": {
+        "titulo": "Igual",
+        "icono": "check",
+        "items": [
+          {
+            "text": "Programas y direcciones",
+            "cue": "direcciones"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Distinto",
+        "icono": "alerta",
+        "items": [
+          {
+            "text": "Seguridad y reglas",
+            "cue": "reglas"
+          }
+        ]
+      },
+      "vo": "Igual: programas y direcciones. Distinto: quién valida, la seguridad y las reglas de cada red."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Al",
+        "enviar"
+      ],
+      "titulo": "Elegí la red correcta",
+      "items": [
+        {
+          "text": "Revisá la red",
+          "cue": "revisá"
+        },
+        {
+          "text": "Misma dirección, otra red",
+          "cue": "misma dirección"
+        }
+      ],
+      "consejo": "Dirección igual **no es** misma red.",
+      "vo": "Al enviar, revisá la red elegida. Con la misma dirección podés mandar a la red equivocada."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Misma máquina",
+        "Misma dirección",
+        "Otra red, otras reglas"
+      ],
+      "proximo": "Las grandes redes: un video completo por cada red",
+      "vo": "Compatible no es lo mismo. Cada red tiene su video completo en el canal."
+    }
+  ]
+}

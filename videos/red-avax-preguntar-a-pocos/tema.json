@@ -1,0 +1,198 @@
+{
+  "slug": "red-avax-preguntar-a-pocos",
+  "titulo": "Decidir preguntando a unos pocos",
+  "nivel": "Redes",
+  "descripcion": "Avalanche no mina ni elige un líder: cada nodo pregunta a un grupito al azar y repite hasta que la mayoría coincide.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Avalanche.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Decidir preguntando a unos pocos: el consenso de Avalanche | Cripto desde cero",
+    "descripcion": "DECIDIR PREGUNTANDO A UNOS POCOS\n\nAvalanche no mina ni elige un líder: cada nodo pregunta a un grupito al azar y repite hasta que la mayoría coincide.\n\nEN ESTE VIDEO\n1. La encuesta que se repite\n2. La ronda de veinte pares\n3. La finalidad en segundos\n\nLA IDEA CLAVE\nNo se pregunta a todos: se pregunta a pocos, muchas veces.\n\nGLOSARIO\n- Muestreo: elegir unos pocos nodos al azar para preguntarles.\n- Finalidad: el momento en que una transacción se considera confirmada.\n\nOJO CON\nLa finalidad es probabilística: cuantas más rondas, más difícil de revertir.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Avalanche #AVAX #Consenso #Snow #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "consenso avalanche",
+      "cómo decide avalanche",
+      "protocolo snow",
+      "muestreo aleatorio",
+      "finalidad avalanche",
+      "avalanche explicado",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Preguntar",
+        "a pocos"
+      ],
+      "sub": "Hasta coincidir",
+      "icono": "red",
+      "orbita": [
+        "persona",
+        "pregunta",
+        "check",
+        "red"
+      ],
+      "vo": "Avalanche decide sin minería: cada nodo pregunta a unos pocos al azar y repite hasta coincidir."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una",
+        "encuesta"
+      ],
+      "sub": "Que se repite",
+      "icono": "pregunta",
+      "orbita": [
+        "grupo",
+        "pregunta",
+        "reloj",
+        "check"
+      ],
+      "vo": "Cada ronda, un nodo elige veinte pares al azar y les pregunta qué bloque prefieren."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como",
+        "votar"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grupo",
+        "label": "Un grupo",
+        "cue": "grupo"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "check",
+        "label": "Una decisión",
+        "cue": "decisión"
+      },
+      "nota": {
+        "text": "La mayoría manda.",
+        "cue": "mayoría"
+      },
+      "vo": "Es como votar en un grupo chico: nadie pregunta a todos, pero si repetís la muestra, la mayoría toma una decisión evidente."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "ronda"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Propone",
+          "cue": "propone"
+        },
+        {
+          "icono": "grupo",
+          "label": "Muestrea 20",
+          "cue": "Muestrea"
+        },
+        {
+          "icono": "reloj",
+          "label": "Repite",
+          "cue": "Repite"
+        },
+        {
+          "icono": "check",
+          "label": "Confirma",
+          "cue": "confirma"
+        }
+      ],
+      "vo": "Un nodo propone. Muestrea veinte pares. Repite la ronda. Y cuando la mayoría coincide, se confirma en segundos."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "caminos"
+      ],
+      "a": {
+        "titulo": "Avalanche",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Muestreo aleatorio",
+            "cue": "muestreo"
+          },
+          {
+            "text": "Finalidad en segundos",
+            "cue": "segundos"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Bitcoin",
+        "icono": "bitcoin",
+        "items": [
+          {
+            "text": "Prueba de trabajo",
+            "cue": "trabajo"
+          },
+          {
+            "text": "Seis bloques",
+            "cue": "seis bloques"
+          }
+        ]
+      },
+      "vo": "Avalanche usa muestreo aleatorio y finalidad en segundos. Bitcoin usa prueba de trabajo y espera seis bloques."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "La idea",
+        "en tres"
+      ],
+      "items": [
+        {
+          "text": "Nodos preguntan al azar",
+          "cue": "al azar"
+        },
+        {
+          "text": "La ronda se repite",
+          "cue": "se repite"
+        },
+        {
+          "text": "La finalidad es probabilística",
+          "cue": "probabilística"
+        }
+      ],
+      "vo": "Los nodos preguntan al azar, la ronda se repite y la finalidad es probabilística. Simple y rápido."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Preguntas al azar",
+          "cue": "preguntas al azar"
+        },
+        {
+          "text": "Rondas repetidas",
+          "cue": "rondas repetidas"
+        },
+        {
+          "text": "Finalidad rápida",
+          "cue": "finalidad rápida"
+        }
+      ],
+      "proximo": "Avalanche: una red para cada uno (video completo)",
+      "vo": "Preguntas al azar, rondas repetidas y finalidad rápida. Así decide Avalanche. Mirá el video completo en el canal."
+    }
+  ]
+}

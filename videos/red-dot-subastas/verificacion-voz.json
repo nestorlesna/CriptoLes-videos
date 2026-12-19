@@ -1,0 +1,58 @@
+{
+ "01": {
+  "sha": "f1d078a7b8f37a5338c018d40c192adfaae9b42c",
+  "esperado": "Para tener una parachain había que ganar una subasta. Te explico cómo funcionaba.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Para tener una parachain había que ganar una subasta. Te explico cómo funcionaba."
+ },
+ "02": {
+  "sha": "8ea49589b9eb1f1a382dfdad662df30cfe10b129",
+  "esperado": "Un proyecto pedía DOT prestados a la comunidad. No los regalaba: los bloqueaba por un plazo.",
+  "score": 0.938,
+  "faltan": [],
+  "oido": "Un proyecto pedía dos prestados a la comunidad, no los regalaba, los bloqueaba por un plazo."
+ },
+ "03": {
+  "sha": "fe57a880ab6202be6a0b85060d05640f4948afdc",
+  "esperado": "El proyecto abría la colecta, la comunidad prestaba y la subasta la ganaba el que más juntaba. Al final, devolución.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El proyecto abría la colecta, la comunidad prestaba y la subasta la ganaba el que más juntaba. Al final, devolución."
+ },
+ "04": {
+  "sha": "1dadb2236e29b836c380f9eb6f6e4d18ffa1a336",
+  "esperado": "Es como una entrada que se paga con un préstamo: el costo real es tener el dinero quieto.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una entrada que se paga con un préstamo, el costo real es tener el dinero quieto."
+ },
+ "05": {
+  "sha": "201101e839ee34f5a64725680d83401463a875fc",
+  "esperado": "Antes había pocos lugares y dos años bloqueado. Ahora se alquila cómputo por 28 días.",
+  "score": 0.968,
+  "faltan": [],
+  "oido": "Antes había pocos lugares y dos años bloqueado, ahora se alquila a cómputo por 28 días."
+ },
+ "06": {
+  "sha": "6d4b70c1010033a4533de1b6274fde9c66e12b0d",
+  "esperado": "Competir encarecía el lugar y el capital quedaba quieto. Un mecanismo justo puede ser caro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Competir encarecía el lugar y el capital quedaba quieto. Un mecanismo justo puede ser caro."
+ },
+ "07": {
+  "sha": "d8cf9d19dee95e93cff96d8411bdb25507d178d5",
+  "esperado": "Antes las parachains se ganaban con subastas y préstamos; hoy el cómputo se alquila como coretime.",
+  "score": 0.909,
+  "faltan": [],
+  "oido": "Antes las parachains se ganaban con subastas y préstamos. Hoy el cómputo se alquila como core time."
+ },
+ "08": {
+  "sha": "92c005aedd30062cade0c0ce3aa4d9376043b2d4",
+  "esperado": "Préstamos, subastas y un giro al alquiler de cómputo. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "préstamos, subastas y un giro al alquiler de cómputo. Mira el video completo en el canal."
+ }
+}

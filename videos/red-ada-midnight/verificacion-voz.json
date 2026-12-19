@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "344f40daa59024905c905a900da9b544b08a8215",
+  "esperado": "En 2026 abrió Midnight, una red del mundo Cardano para usar datos sin mostrarlos.",
+  "score": 0.938,
+  "faltan": [],
+  "oido": "En 2026 abrió MiNight, una red del mundo cardano para usar datos sin mostrarlos."
+ },
+ "02": {
+  "sha": "28b25e796c41b30610c1a33ad8c6c463de3c5b22",
+  "esperado": "En una blockchain pública todo queda a la vista. Para una empresa o un médico, eso es un problema.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En una blockchain pública todo queda a la vista. Para una empresa o un médico eso es un problema."
+ },
+ "03": {
+  "sha": "519bc084b79a397a84a65ec4ac4e840f4bf3b914",
+  "esperado": "La idea es demostrar que algo es cierto sin revelar el dato. Por ejemplo, ser mayor de edad sin dar tu fecha.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La idea es demostrar que algo es cierto sin revelar el dato, por ejemplo, ser mayor de edad sin dar tu fecha."
+ },
+ "04": {
+  "sha": "473054050d5a3726f8d5628b2cc4e8ca44c30ccf",
+  "esperado": "Su moneda salió a fines de 2025. La red arrancó en marzo de 2026 y abrió al público ese mismo mes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Su moneda salió a fines de 2025. La red arrancó en marzo de 2026 y abrió al público ese mismo mes."
+ },
+ "05": {
+  "sha": "6f5f494d930a4a70ba38a5bd85f3ae3b9eaaf87e",
+  "esperado": "Privado no es anónimo: mostrás lo que elegís, y a veces a un regulador. Es otro equilibrio.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Privado no es anónimo, mostrás lo que elegís y a veces a un regulador. Es otro equilibrio."
+ },
+ "06": {
+  "sha": "8d64a17bddbad7cdd2aefcc92ee428eebc2c3fb8",
+  "esperado": "Es una red muy joven, con poco historial. Mirá cómo funciona antes de confiarle nada.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es una red muy joven, con poco historial. Mirá cómo funciona antes de confiarle nada."
+ },
+ "07": {
+  "sha": "e4a131bbedb2b0e02d27413d87c54a8e8dc47914",
+  "esperado": "La privacidad es un tema que crece. Mirá el video completo de Cardano en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La privacidad es un tema que crece. Mira el video completo de Cardano en el canal."
+ }
+}

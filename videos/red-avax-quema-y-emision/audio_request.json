@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En Ávalanch las comisiones se queman. Aun así, la cantidad de AVAX sigue creciendo. ¿Cómo puede ser?"
+    },
+    {
+      "id": "02",
+      "text": "Cada vez que pagás una comisión en la cadena de contratos, ese AVAX se destruye. Eso baja la oferta."
+    },
+    {
+      "id": "03",
+      "text": "Al mismo tiempo, los validadores reciben AVAX nuevo como premio. Eso sube la oferta."
+    },
+    {
+      "id": "04",
+      "text": "En el tercer trimestre de dos mil veintiséis entró más de lo que salió: unos dos millones y medio de AVAX netos."
+    },
+    {
+      "id": "05",
+      "text": "Es como una bañera con la canilla abierta y el desagüe destapado: importa cuál corre más."
+    },
+    {
+      "id": "06",
+      "text": "Una quema sola no dice nada. Mirá cuánto se quema y cuánto se emite: lo que cuenta es el balance."
+    },
+    {
+      "id": "07",
+      "text": "Quema no es escasez. Mirá el video completo de Ávalanch en el canal."
+    }
+  ]
+}

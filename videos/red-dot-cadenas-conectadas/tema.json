@@ -1,0 +1,198 @@
+{
+  "slug": "red-dot-cadenas-conectadas",
+  "titulo": "Muchas cadenas, una sola seguridad",
+  "nivel": "Redes",
+  "descripcion": "Cada cadena hace lo suyo y la cadena central las protege a todas. Seguridad compartida y mensajes entre cadenas.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polkadot.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Muchas cadenas, una sola seguridad: cómo funciona Polkadot | Cripto desde cero",
+    "descripcion": "MUCHAS CADENAS, UNA SOLA SEGURIDAD\n\nCada cadena hace lo suyo y la cadena central las protege a todas. Seguridad compartida y mensajes entre cadenas.\n\nEN ESTE VIDEO\n1. La cadena central\n2. Las parachains\n3. XCM, el idioma común\n\nLA IDEA CLAVE\nUna parachain no construye su propia seguridad: la hereda.\n\nGLOSARIO\n- Parachain: una cadena conectada que comparte la seguridad de Polkadot.\n- XCM: el formato de mensajes entre cadenas.\n\nOJO CON\nSi la cadena central se detiene, se detiene todo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polkadot #DOT #Parachains #XCM #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "polkadot parachains",
+      "qué es una parachain",
+      "seguridad compartida",
+      "xcm polkadot",
+      "relay chain",
+      "polkadot explicado",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Muchas",
+        "cadenas"
+      ],
+      "sub": "Una seguridad",
+      "icono": "red",
+      "orbita": [
+        "bloques",
+        "escudo",
+        "mensaje",
+        "cadena"
+      ],
+      "vo": "Polkadot conecta muchas cadenas con una sola seguridad. Te explico cómo funciona."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una",
+        "central"
+      ],
+      "sub": "Y muchas conectadas",
+      "icono": "escudo",
+      "orbita": [
+        "red",
+        "bloques",
+        "cadena",
+        "llave"
+      ],
+      "vo": "Una cadena central coordina y protege. Las parachains hacen lo suyo y heredan esa seguridad."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "edificio"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "Un edificio",
+        "cue": "edificio"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "bloques",
+        "label": "Muchas oficinas",
+        "cue": "oficina"
+      },
+      "nota": {
+        "text": "La seguridad es de todos.",
+        "cue": "todos"
+      },
+      "vo": "Es como un edificio: la seguridad es de todos y cada oficina tiene su negocio."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "recorrido"
+      ],
+      "nodos": [
+        {
+          "icono": "persona",
+          "label": "Usuario",
+          "cue": "usuario"
+        },
+        {
+          "icono": "bloques",
+          "label": "Parachain",
+          "cue": "parachain"
+        },
+        {
+          "icono": "escudo",
+          "label": "Central",
+          "cue": "central"
+        },
+        {
+          "icono": "mensaje",
+          "label": "Otra cadena",
+          "cue": "otra cadena"
+        }
+      ],
+      "vo": "Un usuario envía una operación en su parachain. La central la valida. Y un mensaje XCM la lleva a otra cadena."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "formas"
+      ],
+      "a": {
+        "titulo": "Con Polkadot",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Seguridad compartida",
+            "cue": "compartida"
+          },
+          {
+            "text": "Cadenas especializadas",
+            "cue": "especializa"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Sin Polkadot",
+        "icono": "cohete",
+        "items": [
+          {
+            "text": "Cada red paga la suya",
+            "cue": "paga la suya"
+          },
+          {
+            "text": "Puentes para hablar",
+            "cue": "puentes"
+          }
+        ]
+      },
+          "vo": "Con Polkadot, la seguridad es compartida y cada cadena se especializa. Sin Polkadot, cada red paga la suya y usa puentes."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "La idea",
+        "en tres"
+      ],
+      "items": [
+        {
+          "text": "Cada cadena hace lo suyo",
+          "cue": "hace lo suyo"
+        },
+        {
+          "text": "La central protege a todas",
+          "cue": "protege a todas"
+        },
+        {
+          "text": "XCM las comunica",
+          "cue": "XCM"
+        }
+      ],
+      "vo": "Cada cadena hace lo suyo, la central las protege a todas y XCM las comunica. Esa es la idea."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Muchas cadenas conectadas",
+          "cue": "Muchas cadenas"
+        },
+        {
+          "text": "Una seguridad compartida",
+          "cue": "seguridad"
+        },
+        {
+          "text": "Mensajes entre cadenas",
+          "cue": "mensajes"
+        }
+      ],
+      "proximo": "Polkadot: muchas cadenas, una seguridad (video completo)",
+      "vo": "Muchas cadenas con una seguridad, una central que coordina y mensajes entre cadenas. Mirá el video completo en el canal."
+    }
+  ]
+}

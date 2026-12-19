@@ -1,0 +1,58 @@
+{
+ "01": {
+  "sha": "63ef2112c41921213a469d7aeed65b3742f17ecd",
+  "esperado": "Kusama es la red hermana de Polkadot. No es una prueba gratis: tiene dinero real.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Kusama es la red hermana de Polkadot. No es una prueba gratis, tiene dinero real."
+ },
+ "02": {
+  "sha": "7f565856dec44abab038e5e85d55659dd3067dd1",
+  "esperado": "Kusama tiene su propio token, KSM, y su propio valor en juego. Y cambia mucho más rápido.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Kusama tiene su propio token, KSM y su propio valor en juego, y cambia mucho más rápido."
+ },
+ "03": {
+  "sha": "752b8f85d615c31dd2ff7740e9cdaad927689866",
+  "esperado": "Polkadot es producción estable y reglas lentas. Kusama es cambios rápidos y decisiones en días.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Polkadot es producción estable y reglas lentas. Kusama es cambios rápidos y decisiones en días."
+ },
+ "04": {
+  "sha": "fb41ce181785524ba19d8470d91de9d016ab0f07",
+  "esperado": "Kusama es el laboratorio y Polkadot la fábrica: probar primero donde el error cuesta menos.",
+  "score": 0.903,
+  "faltan": [],
+  "oido": "Kusama es el laboratorio y polcado de la fábrica, probar primero donde el error cuesta menos."
+ },
+ "05": {
+  "sha": "88c47eafe644a4f676b805579fe547deeae2e4c7",
+  "esperado": "Es una red hermana, no una testnet. Tiene token propio, KSM, y un caos controlado que sirve de aviso.",
+  "score": 0.974,
+  "faltan": [],
+  "oido": "es una red de hermana, no una testnet, tiene token propio, KSM y un caos controlado que sirve de aviso."
+ },
+ "06": {
+  "sha": "4a9a4880516f443ed7627e4a3ba06042d51c93b0",
+  "esperado": "Tiene menos valor en juego, pero los errores se pagan. Barato no significa gratis.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tiene menos valor en juego, pero los errores se pagan. Barato no significa gratis."
+ },
+ "07": {
+  "sha": "42766c264f71ef01e2e02d7178f68f9de726e7f8",
+  "esperado": "Lo que se rompe en Kusama se corrige antes de llegar a Polkadot. Por eso existe.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Lo que se rompe en Kusama se corrige antes de llegar a Polkadot, por eso existe."
+ },
+ "08": {
+  "sha": "1edf75129f5860c47b11471a80e01b785c1329ac",
+  "esperado": "Kusama es la hermana que prueba primero; Polkadot consolida después. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Kusama es la hermana que prueba primero, Polkadot consolida después. Mira el video completo en el canal."
+ }
+}

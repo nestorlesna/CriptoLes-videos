@@ -1,0 +1,179 @@
+{
+  "slug": "red-ada-vota-su-presupuesto",
+  "titulo": "Una red que vota su presupuesto",
+  "nivel": "Redes",
+  "descripcion": "DRep, operadores y comité: cómo Cardano decide sus reglas, su constitución y el uso de un tesoro de más de mil millones de ADA.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cardano.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Una red que vota su presupuesto: la gobernanza de Cardano | Cripto desde cero",
+    "descripcion": "UNA RED QUE VOTA SU PRESUPUESTO\n\nDRep, operadores y comité: cómo Cardano decide sus reglas, su constitución y el uso de un tesoro de más de mil millones de ADA.\n\nEN ESTE VIDEO\n1. Qué es un DRep\n2. Cómo se decide una propuesta\n3. El tesoro y la constitución\n\nLA IDEA CLAVE\nCardano no solo ejecuta contratos: también vota sus reglas.\n\nGLOSARIO\n- DRep: el representante al que delegás tu voto.\n- Tesoro: los ADA que la red destina a financiar proyectos.\n\nOJO CON\nGobernar es lento: hay disputas y muchos representantes no votan.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Cardano #Gobernanza #DRep #ADA #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cardano gobernanza",
+      "drep cardano",
+      "constitución cardano",
+      "tesoro cardano",
+      "votación cardano",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La red",
+        "vota"
+      ],
+      "sub": "Reglas y presupuesto",
+      "icono": "grupo",
+      "orbita": [
+        "grupo",
+        "moneda",
+        "escudo",
+        "check"
+      ],
+      "vo": "En Cardano, los tenedores votan las reglas y el presupuesto de la red. Te explico cómo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "un DRep"
+      ],
+      "sub": "Tu representante",
+      "icono": "persona",
+      "orbita": [
+        "persona",
+        "grupo",
+        "check",
+        "escudo"
+      ],
+      "vo": "Un DRep es un representante al que delegás tu poder de voto. No es lo mismo que delegar participación."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "se decide"
+      ],
+      "nodos": [
+        {
+          "icono": "libro",
+          "label": "Propuesta",
+          "cue": "propuesta"
+        },
+        {
+          "icono": "grupo",
+          "label": "Votan los DRep",
+          "cue": "Votan los DRep"
+        },
+        {
+          "icono": "escudo",
+          "label": "Revisa el comité",
+          "cue": "comité"
+        },
+        {
+          "icono": "check",
+          "label": "Se ejecuta",
+          "cue": "se ejecuta"
+        }
+      ],
+      "vo": "Alguien presenta una propuesta. Votan los DRep. El comité revisa que respete la constitución. Y si se aprueba, se ejecuta."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Tres",
+        "cuerpos"
+      ],
+      "items": [
+        {
+          "text": "DRep",
+          "cue": "DRep"
+        },
+        {
+          "text": "Operadores de pools",
+          "cue": "operadores de pools"
+        },
+        {
+          "text": "Comité constitucional",
+          "cue": "comité constitucional"
+        }
+      ],
+      "vo": "Hay tres cuerpos: los DRep, los operadores de pools y el comité constitucional. Ninguno manda solo."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "El",
+        "tesoro"
+      ],
+      "items": [
+        {
+          "text": "Ronda 1.400 M ADA",
+          "cue": "mil cuatrocientos"
+        },
+        {
+          "text": "Se reparte con votos",
+          "cue": "votos"
+        },
+        {
+          "text": "Antes pasaba por las fundadoras",
+          "cue": "empresas fundadoras"
+        }
+      ],
+      "vo": "El tesoro ronda los mil cuatrocientos millones de ADA y se reparte con votos. Antes, eso pasaba por las empresas fundadoras."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "Gobernar es lento",
+      "items": [
+        {
+          "text": "Hay disputas",
+          "cue": "disputas"
+        },
+        {
+          "text": "Muchos no votan",
+          "cue": "no votan"
+        }
+      ],
+      "consejo": "Participar no es lo mismo que decidir.",
+      "vo": "Gobernar es lento: hay disputas y muchos representantes no votan. Participar no es lo mismo que decidir."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "DRep, operadores y comité",
+          "cue": "DRep"
+        },
+        {
+          "text": "El tesoro se vota",
+          "cue": "tesoro"
+        },
+        {
+          "text": "La constitución manda",
+          "cue": "constitución"
+        }
+      ],
+      "proximo": "Cardano: despacio y con papers (video completo)",
+      "vo": "DRep, operadores y comité. El tesoro se vota y la constitución manda. Mirá el video completo en el canal."
+    }
+  ]
+}

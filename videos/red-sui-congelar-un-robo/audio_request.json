@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil veinticinco, los validadores de Sui congelaron ciento sesenta y dos millones de dólares de un robo."
+    },
+    {
+      "id": "02",
+      "text": "Un fallo en Sétus permitió robar doscientos veintitrés millones. La red frenó parte del dinero."
+    },
+    {
+      "id": "03",
+      "text": "Es como congelar una cuenta bancaria: alguien tiene que decidir quién puede mover el dinero y con qué reglas."
+    },
+    {
+      "id": "04",
+      "text": "Robo, congelamiento, votación y devolución. El noventa coma nueve por ciento del steik aprobó mover los fondos."
+    },
+    {
+      "id": "05",
+      "text": "A favor: los usuarios recuperaron su dinero rápido. En contra: los validadores intervinieron y queda un precedente."
+    },
+    {
+      "id": "06",
+      "text": "Proteger a los usuarios o no tocar nada nunca. Elegir es el problema: una red que congela también decide por vos."
+    },
+    {
+      "id": "07",
+      "text": "Sétus fue atacado, ciento sesenta y dos millones quedaron congelados y el debate sigue. Mirá el video completo."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "4549b18d062d476e705529f72d59f656fb73f1e2",
+  "esperado": "Mandaste un pago. ¿En qué momento ya no se puede deshacer? Eso se llama finalidad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "¿Mandaste un pago? ¿En qué momento ya no se puede deshacer? Eso se llama finalidad."
+ },
+ "02": {
+  "sha": "286c13ea9231932a33b5f5f8bb11e1d71fe75c51",
+  "esperado": "Finalidad es el momento en que un pago ya no se puede deshacer. Es lo que espera quien cobra.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Finalidad es el momento en que un pago ya no se puede deshacer, es lo que espera quien cobra."
+ },
+ "03": {
+  "sha": "fdfab5b01062a4708b2c41c6e258b2d6109165d2",
+  "esperado": "En Bitcoin se suele esperar cerca de una hora. En Avalanche, la finalidad llega en uno o dos segundos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Bitcoin se suele esperar cerca de una hora, en Avalanche la finalidad llega en 1 o 2 segundos."
+ },
+ "04": {
+  "sha": "37d83a8d1ea61dc3dc3d85a5e3bd2d12faaf1604",
+  "esperado": "Ojo: en las dos es probabilística. Revertir un pago es posible, pero tan improbable que se considera final.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ojo, en las dos es probabilística, revertir un pago es posible pero tan improbable que se considera final."
+ },
+ "05": {
+  "sha": "8a095c65530095c70e778629203af3af086af430",
+  "esperado": "Es como la diferencia entre efectivo y un cheque: hasta que se acredita, puede rebotar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como la diferencia entre efectivo y un cheque, hasta que se acredita, puede rebotar."
+ },
+ "06": {
+  "sha": "6bc6cab8f85aae5dd3cd04f7f8297772753a41ca",
+  "esperado": "Al cobrar montos grandes, esperá la finalidad de esa red. Cada red tiene su tiempo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Al cobrar montos grandes, espera la finalidad de esa red. Cada red tiene su tiempo."
+ },
+ "07": {
+  "sha": "cb2d84e613ea882baf1ce514ab38ee3ee44f8398",
+  "esperado": "Rápido sirve si es final. Mirá el video completo de Avalanche en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "rápido sirve si es final. Mira el video completo de Avalanche en el canal."
+ }
+}

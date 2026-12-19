@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "9dfc2ee5d626b9603d44748d80e40564eae7f255",
+  "esperado": "Polkadot conecta muchas cadenas con una sola seguridad. Te explico cómo funciona.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Polkadot conecta muchas cadenas con una sola seguridad. Te explico cómo funciona."
+ },
+ "02": {
+  "sha": "88b4b6f0ef27e29a31a7faa27caabe5090fdc42f",
+  "esperado": "Una cadena central coordina y protege. Las parachains hacen lo suyo y heredan esa seguridad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una cadena central coordina y protege. Las parachains hacen lo suyo y heredan esa seguridad."
+ },
+ "03": {
+  "sha": "c132031e5790ac4924b4742300068daae2422bab",
+  "esperado": "Es como un edificio: la seguridad es de todos y cada oficina tiene su negocio.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un edificio, la seguridad es de todos y cada oficina tiene su negocio."
+ },
+ "04": {
+  "sha": "dc2eb25834309b4fb553b628eb782e1447e9588f",
+  "esperado": "Un usuario envía una operación en su parachain. La central la valida. Y un mensaje XCM la lleva a otra cadena.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un usuario envía una operación en su parachain, la central la valida y un mensaje XCM la lleva a otra cadena."
+ },
+ "05": {
+  "sha": "421a00c7eb09d53a40b145d6c30cc5cd79819773",
+  "esperado": "Con Polkadot, la seguridad es compartida y cada cadena se especializa. Sin Polkadot, cada red paga la suya y usa puentes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Con Polkadot, la seguridad es compartida y cada cadena se especializa. Sin Polkadot, cada red paga la suya y usa puentes."
+ },
+ "06": {
+  "sha": "65893de6325b5e3da3561ba0e55a1b582362d47c",
+  "esperado": "Cada cadena hace lo suyo, la central las protege a todas y XCM las comunica. Esa es la idea.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "Cada cadena hace lo suyo. La central las protege a todas y XCM las comunica. Esa es la idea, ¿de a?"
+ },
+ "07": {
+  "sha": "714b32290c4a4d7f9856e988edeb0a86084f0b80",
+  "esperado": "Muchas cadenas con una seguridad, una central que coordina y mensajes entre cadenas. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Muchas cadenas con una seguridad, una central que coordina y mensajes entre cadenas. Mirá el video completo en el canal."
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "f4dc7188aef6155dbab5f0ab001602735bbf8b2e",
+  "esperado": "Cardano publica el paper, lo revisa la comunidad científica y recién después escribe el código. Te explico por qué.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cardano publica el paper, lo revisa la comunidad científica y recién después escribe el código. Te explico por qué."
+ },
+ "02": {
+  "sha": "85615bc452a79d17547cbf30679827d484aa81a7",
+  "esperado": "Revisión por pares significa que otros expertos leen el diseño y buscan errores antes de que se programe.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Revisión por pares significa que otros expertos leen el diseño y buscan errores antes de que se programe."
+ },
+ "03": {
+  "sha": "546fdb2d069cb7f792ad6cbe60aea1949cd983f4",
+  "esperado": "Primero el paper. Después la revisión. Después el código. Y al final la red. En ese orden.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Primero el paper, después la revisión, después el código, y al final la red, en ese orden."
+ },
+ "04": {
+  "sha": "5e2a8d1aab2da90f3745454a84ca72541d82fa44",
+  "esperado": "Otras redes lanzan rápido y arreglan después. Cardano investiga primero y lanza después. Cada ritmo tiene un costo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Otras redes lanzan rápido y arreglan después. Cardano investiga primero y lanza después. Cada ritmo tiene un costo."
+ },
+ "05": {
+  "sha": "48fc9ed36163b7026e5719dae3bbeeaa9519a7a6",
+  "esperado": "Gana menos errores de diseño, reglas más estables y auditoría pública. Eso da confianza a quien necesita previsibilidad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "gana menos errores de diseño, reglas más estables y auditoría pública. Eso da confianza a quien necesita previsibilidad."
+ },
+ "06": {
+  "sha": "f650390f19c96ccbb005af49273b4b32e89cfb0b",
+  "esperado": "El costo: llega tarde al mercado y atrae menos desarrolladores. Rigor no es lo mismo que velocidad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El costo llega tarde al mercado y atrae menos desarrolladores. Rigor no es lo mismo que velocidad."
+ },
+ "07": {
+  "sha": "3d803ea037ec5bcf1d4f6426f72b5e1dc8547534",
+  "esperado": "Paper, revisión y código: seguridad y estabilidad. El costo es la lentitud. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "paper, revisión y código, seguridad y estabilidad. El costo es la lentitud. Mira el video completo en el canal."
+ }
+}

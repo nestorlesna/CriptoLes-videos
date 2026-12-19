@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Cardano bautiza cada etapa con el nombre de un poeta, un científico o un matemático. Y cada nombre trae un cambio."
+    },
+    {
+      "id": "02",
+      "text": "Con Báiron, en dos mil diecisiete, nació la red. Con Shelley, en dos mil veinte, se repartió entre miles. Con Alonso llegaron los contratos."
+    },
+    {
+      "id": "03",
+      "text": "Vasil mejoró la velocidad en dos mil veintidós. Chang, en dos mil veinticuatro, trajo el gobierno en cadena, y Plomin lo completó en dos mil veinticinco."
+    },
+    {
+      "id": "04",
+      "text": "En dos mil veintiséis llegó van Rossem, la primera actualización votada por representantes, operadores y comité."
+    },
+    {
+      "id": "05",
+      "text": "Es como un libro con capítulos con nombre: cada uno agrega algo y no se salta el anterior."
+    },
+    {
+      "id": "06",
+      "text": "Ojo: las fechas de lo que viene se mueven. Mirá lo que ya está funcionando, no lo anunciado."
+    },
+    {
+      "id": "07",
+      "text": "Una red con calendario de libro. Mirá el video completo de Cardano en el canal."
+    }
+  ]
+}

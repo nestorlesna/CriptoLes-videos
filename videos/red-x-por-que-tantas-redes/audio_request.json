@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Bitcoin, Etérium, Solana, Tron... ¿Por qué hay tantas redes si todas parecen hacer lo mismo?"
+    },
+    {
+      "id": "02",
+      "text": "Es difícil que una red sea rápida, segura y muy repartida a la vez. Cada una elige qué priorizar."
+    },
+    {
+      "id": "03",
+      "text": "Bitcoin elige ser lenta y muy repartida. Solana elige velocidad, con máquinas más exigentes."
+    },
+    {
+      "id": "04",
+      "text": "Otras suman capas arriba, otras apuestan a la comodidad de una empresa, y otras a un solo uso, como pagos."
+    },
+    {
+      "id": "05",
+      "text": "Es como elegir entre auto, ómnibus y camión: ninguno sirve para todo, cada uno resuelve algo."
+    },
+    {
+      "id": "06",
+      "text": "Desconfiá de la red que promete ganar en todo. Preguntá siempre qué resigna a cambio."
+    },
+    {
+      "id": "07",
+      "text": "Por eso hay un video completo para cada red. Buscalos en el canal."
+    }
+  ]
+}

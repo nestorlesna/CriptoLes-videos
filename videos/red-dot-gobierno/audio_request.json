@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil veinticinco, Pólcadot hizo cuatrocientas setenta y cuatro votaciones en su propia cadena. ¿Cómo se decide así?"
+    },
+    {
+      "id": "02",
+      "text": "Cualquiera propone un cambio, votan los poseedores de DOT y, si gana, el cambio se aplica solo."
+    },
+    {
+      "id": "03",
+      "text": "El voto se hace con monedas. Si aceptás bloquearlas más tiempo, tu voto pesa más."
+    },
+    {
+      "id": "04",
+      "text": "En dos mil veinticinco hubo cuatrocientos setenta y cuatro referéndums, con mucho DOT en juego en cada votación."
+    },
+    {
+      "id": "05",
+      "text": "A favor: todo queda a la vista. En contra: los que tienen más monedas pesan más, y pocos votan."
+    },
+    {
+      "id": "06",
+      "text": "Si votás, leé la propuesta y mirá quién la presenta. Votar sin leer es decidir a ciegas."
+    },
+    {
+      "id": "07",
+      "text": "Gobernar con votos no es simple. Mirá el video completo de Pólcadot en el canal."
+    }
+  ]
+}

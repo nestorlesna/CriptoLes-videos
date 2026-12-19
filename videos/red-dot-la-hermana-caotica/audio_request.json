@@ -1,0 +1,39 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Kusama es la red hermana de Pólcadot. No es una prueba gratis: tiene dinero real."
+    },
+    {
+      "id": "02",
+      "text": "Kusama tiene su propio tóquen, ka ese eme, y su propio valor en juego. Y cambia mucho más rápido."
+    },
+    {
+      "id": "03",
+      "text": "Pólcadot es producción estable y reglas lentas. Kusama es cambios rápidos y decisiones en días."
+    },
+    {
+      "id": "04",
+      "text": "Kusama es el laboratorio y Pólcadot la fábrica: probar primero donde el error cuesta menos."
+    },
+    {
+      "id": "05",
+      "text": "Es una red hermana, no una testnet. Tiene tóquen propio, ka ese eme, y un caos controlado que sirve de aviso."
+    },
+    {
+      "id": "06",
+      "text": "Tiene menos valor en juego, pero los errores se pagan. Barato no significa gratis."
+    },
+    {
+      "id": "07",
+      "text": "Lo que se rompe en Kusama se corrige antes de llegar a Pólcadot. Por eso existe."
+    },
+    {
+      "id": "08",
+      "text": "Kusama es la hermana que prueba primero; Pólcadot consolida después. Mirá el video completo en el canal."
+    }
+  ]
+}

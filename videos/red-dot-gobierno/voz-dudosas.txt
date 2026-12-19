@@ -1,0 +1,3 @@
+assets/voice/01.wav · no se entiende: cuatrocientas
+  texto: En 2025, Polkadot hizo cuatrocientas setenta y cuatro votaciones en su propia cadena. ¿Cómo se decide así?
+  oído:  En 2025, Polkadot hizo 474 votaciones en su propia cadena. ¿Cómo se decide así?

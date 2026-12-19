@@ -1,0 +1,3 @@
+assets/voice/05.wav · no se entiende: tengas
+  texto: Un futuro vence y se liquida en una fecha. Un perpetuo no vence: sigue abierto mientras tengas margen suficiente.
+  oído:  Un futuro vence y se liquida en una fecha, un perpetuo no vence, sigue abierto mientras tengan margen suficiente.

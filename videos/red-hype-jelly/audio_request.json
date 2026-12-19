@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En marzo de dos mil veinticinco, los validadores de Jáiperlicuid votaron cerrar un mercado en medio de un ataque."
+    },
+    {
+      "id": "02",
+      "text": "Alguien eligió un tóquen chico, fácil de mover, y armó posiciones para forzarle pérdidas al fondo de la comunidad."
+    },
+    {
+      "id": "03",
+      "text": "Los validadores votaron, sacaron ese mercado y la fundación les devolvió el dinero a los usuarios afectados."
+    },
+    {
+      "id": "04",
+      "text": "Para unos fue protección: frenó el ataque. Para otros, prueba de que pocos pueden decidir por todos."
+    },
+    {
+      "id": "05",
+      "text": "Es como un árbitro que suspende el partido: puede ser justo, pero las reglas ya no son solo el código."
+    },
+    {
+      "id": "06",
+      "text": "Antes de usar una red, preguntá quién puede intervenir y cuándo. Las reglas pueden cambiar en plena crisis."
+    },
+    {
+      "id": "07",
+      "text": "Velocidad y control vienen juntos. Mirá el video completo de Jáiperlicuid en el canal."
+    }
+  ]
+}

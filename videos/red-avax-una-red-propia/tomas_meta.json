@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.021,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Tu empresa puede tener su propia blockchain en Avalanche con sus reglas y sus validadores."
+  },
+  {
+    "id": "02",
+    "duration_s": 8.698,
+    "score": 0.914,
+    "faltan": [],
+    "oido": "UnoL1 es una red propia conectada a Avalanche. Define sus reglas, sus fees y quién puede validar."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.087,
+    "score": 0.947,
+    "faltan": [],
+    "oido": "Es como un local propio, puedes poner tus reglas, pero el alquiler y el mantenimiento corren por tu cuenta."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.449,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un proyecto define sus reglas, consigue validadores y la registra en Avalanche para hablar con otras redes."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.645,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Una L1 te da reglas y validadores propios, la C-chain te da la seguridad de la red y toda la liquidez junta."
+  },
+  {
+    "id": "06",
+    "duration_s": 8.446,
+    "score": 0.92,
+    "faltan": [],
+    "oido": "ETNA eliminó la apuesta de 2.000 AWACS, hoy una L1 cuesta 1,33 AWACS al mes, la seguridad no se hereda."
+  },
+  {
+    "id": "07",
+    "duration_s": 6.82,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "reglas propias, validadores propios y conexión con Avalanche. Esa es la promesa. Mirá el video completo en el canal."
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Para tener una parachein había que ganar una subasta. Te explico cómo funcionaba."
+    },
+    {
+      "id": "02",
+      "text": "Un proyecto pedía DOT prestados a la comunidad. No los regalaba: los bloqueaba por un plazo."
+    },
+    {
+      "id": "03",
+      "text": "El proyecto abría la colecta, la comunidad prestaba y la subasta la ganaba el que más juntaba. Al final, devolución."
+    },
+    {
+      "id": "04",
+      "text": "Es como una entrada que se paga con un préstamo: el costo real es tener el dinero quieto."
+    },
+    {
+      "id": "05",
+      "text": "Antes había pocos lugares y dos años bloqueado. Ahora se alquila cómputo por veintiocho días."
+    },
+    {
+      "id": "06",
+      "text": "Competir encarecía el lugar y el capital quedaba quieto. Un mecanismo justo puede ser caro."
+    },
+    {
+      "id": "07",
+      "text": "Antes las paracheins se ganaban con subastas y préstamos; hoy el cómputo se alquila como cortáim."
+    },
+    {
+      "id": "08",
+      "text": "Préstamos, subastas y un giro al alquiler de cómputo. Mirá el video completo en el canal."
+    }
+  ]
+}

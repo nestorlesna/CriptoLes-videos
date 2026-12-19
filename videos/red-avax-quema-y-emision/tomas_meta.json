@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.229,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En Avalanche, las comisiones se queman. Aún así, la cantidad de avax sigue creciendo. ¿Cómo puede ser?"
+  },
+  {
+    "id": "02",
+    "duration_s": 6.279,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cada vez que pagas una comisión en la cadena de contratos, ese avax se destruye. Eso baja la oferta."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.895,
+    "score": 0.897,
+    "faltan": [],
+    "oido": "Al mismo tiempo, los validadores reciben a vax nuevo como premio. Eso sube la oferta."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.387,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En el tercer trimestre de 2026 entró más de lo que salió, unos 2 millones y medio de avax netos."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.031,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como una bañera con la canilla abierta y el desagüe destapado, importa cual corre más."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.198,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Una quema sola no dice nada. Mirá cuánto se quema y cuánto se emite. Lo que cuenta es el balance."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.487,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Quema no es escasez, mira el video completo de Avalanche en el canal."
+  }
+]

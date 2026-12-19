@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "718f0f1451c0e571b4fc9e930052b64c08c78717",
+  "esperado": "Casi toda la venta inicial de Cardano se hizo en un solo país: Japón. Te cuento cómo fue.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Casi toda la venta inicial de Cardano se hizo en un solo país, Japón. Te cuento cómo fue."
+ },
+ "02": {
+  "sha": "16feea9772626c71b6a5f268c547c94c052babed",
+  "esperado": "No se vendían monedas: se vendían cupones que se canjeaban por ADA cuando naciera la red.",
+  "score": 0.938,
+  "faltan": [],
+  "oido": "No se vendían monedas, se vendían cupones que se canjeaban por hada cuando naciera la red."
+ },
+ "03": {
+  "sha": "40a9260efbf440cea6ca591cfe178939e81a180c",
+  "esperado": "Fue de 2015 a 2017. El noventa y cuatro por ciento se vendió en Japón y se juntaron unos sesenta y dos millones.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Fue de 2015 a 2017, el 94% se vendió en Japón y se juntaron unos 62 millones."
+ },
+ "04": {
+  "sha": "bfefae11c4c43c7109a7900f95d89e43140ef1d9",
+  "esperado": "Al nacer, la mayoría fue a los compradores y una parte a las tres entidades que impulsaban el proyecto.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "Al nacer, la mayoría fue a los compradores y una parte de las tres entidades que impulsaban el proyecto."
+ },
+ "05": {
+  "sha": "26e9351f4297223e3671e12016534e98bcd812f1",
+  "esperado": "Al nacer había unos treinta y un mil millones de ADA. El tope es de cuarenta y cinco mil millones.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "Al nacer había unos 30 y un mil millones de hadas. El tope es de 45 mil millones."
+ },
+ "06": {
+  "sha": "a2a50a6c5bd22452ef0acfd327b83f98d425dc33",
+  "esperado": "En cualquier venta inicial, mirá quién se queda con qué parte y en qué plazo. El reparto dice mucho.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En cualquier venta inicial, mira quién se queda, con qué parte y en qué plazo. El reparto dice mucho."
+ },
+ "07": {
+  "sha": "ec0ce0da44466508eeaa4a9f65c3edccfd967676",
+  "esperado": "Así empezó Cardano. Mirá el video completo en el canal.",
+  "score": 0.9,
+  "faltan": [],
+  "oido": "Así empezó Carodano, mira el video completo en el canal."
+ }
+}

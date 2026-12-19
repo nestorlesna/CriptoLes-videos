@@ -1,0 +1,173 @@
+{
+  "slug": "red-sui-hermana-aptos",
+  "titulo": "Dos redes de un mismo proyecto fallido",
+  "nivel": "Redes",
+  "descripcion": "El proyecto de moneda de Facebook se cerró en 2022, pero de su equipo salieron dos redes: Sui y Aptos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sui. Tanda 2 (2026-12-06). Voz a vigilar: Libra, Diem, Aptos.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Sui y Aptos 👯 Dos redes nacidas del proyecto de Facebook | Cripto desde cero",
+    "descripcion": "👯 DOS REDES DE UN MISMO PROYECTO FALLIDO\n\nFacebook quiso crear su propia moneda y fracasó. De ese fracaso nacieron dos blockchains distintas.\n\n📚 EN ESTE VIDEO\n1️⃣ La historia\n2️⃣ Gente y un lenguaje\n3️⃣ Las hermanas\n4️⃣ Como una banda\n\n💡 LA IDEA CLAVE\nDel fracaso de Diem quedaron ingenieros y un lenguaje, Move, que dieron lugar a dos redes distintas.\n\n📖 GLOSARIO\n• Diem: el proyecto de moneda de Facebook, antes llamado Libra.\n• Move: lenguaje de programación pensado para activos.\n\n⚠️ OJO CON\nQue una red venga de una gran empresa no la vuelve segura: mirá cómo funciona hoy.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sui #Aptos #Move #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "sui y aptos",
+      "diem",
+      "libra facebook",
+      "lenguaje move",
+      "mysten labs",
+      "sui en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Dos",
+        "hermanas"
+      ],
+      "sub": "Hijas de un proyecto",
+      "icono": "grupo",
+      "orbita": [
+        "red",
+        "persona",
+        "libro",
+        "cohete"
+      ],
+      "vo": "Facebook quiso crear su propia moneda y fracasó. De ese fracaso nacieron dos blockchains distintas."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "historia"
+      ],
+      "nodos": [
+        {
+          "icono": "mensaje",
+          "label": "2019: Libra",
+          "cue": "Libra"
+        },
+        {
+          "icono": "etiqueta",
+          "label": "Cambia a Diem",
+          "cue": "Diem"
+        },
+        {
+          "icono": "cruz",
+          "label": "2022: se cierra",
+          "cue": "se cerró"
+        }
+      ],
+      "vo": "En 2019 se anunció Libra. Después se llamó Diem. Y a principios de 2022, el proyecto se cerró y se vendió."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LO QUE QUEDÓ",
+      "head": [
+        "Gente y",
+        "un lenguaje"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Ingenieros",
+          "cue": "ingenieros"
+        },
+        {
+          "text": "El lenguaje Move",
+          "cue": "Move"
+        }
+      ],
+      "vo": "Quedaron ingenieros con experiencia y un lenguaje de programación, Move, pensado para activos."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Las",
+        "hermanas"
+      ],
+      "a": {
+        "titulo": "Sui",
+        "icono": "cohete",
+        "items": [
+          {
+            "text": "Todo es un objeto",
+            "cue": "objeto"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Aptos",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Cerca del original",
+            "cue": "original"
+          }
+        ]
+      },
+      "vo": "Sui apostó a que todo sea un objeto. Aptos se quedó más cerca del diseño original de Diem."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como una",
+        "banda"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "grupo",
+        "label": "Una banda"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "persona",
+        "label": "Dos bandas nuevas",
+        "cue": "dos bandas"
+      },
+      "nota": "Mismo origen, **otro sonido**.",
+      "vo": "Es como una banda que se separa y sus músicos arman dos bandas nuevas, con otro sonido."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Origen no",
+        "es garantía"
+      ],
+      "titulo": "Venir de una gran empresa",
+      "items": [
+        {
+          "text": "No la vuelve segura",
+          "cue": "segura"
+        },
+        {
+          "text": "Mirá cómo funciona",
+          "cue": "hoy"
+        }
+      ],
+      "consejo": "Juzgá **la red**, no el currículum.",
+      "vo": "Que venga de una gran empresa no la vuelve segura. Mirá cómo funciona hoy, no de dónde viene."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Libra, Diem y cierre",
+        "Quedó Move",
+        "Dos redes hermanas"
+      ],
+      "proximo": "Sui: todo es un objeto (video completo)",
+      "vo": "Un fracaso que dejó dos redes. Mirá el video completo de Sui en el canal."
+    }
+  ]
+}

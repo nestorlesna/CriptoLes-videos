@@ -1,0 +1,58 @@
+{
+ "01": {
+  "sha": "aa4226bb2b734d71b6485488a906132e0e985f6d",
+  "esperado": "En 2017, un error congeló medio millón de ETH. Y no se pudo deshacer.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2017, un error congeló medio millón de ETH y no se pudo deshacer."
+ },
+ "02": {
+  "sha": "ab032f1b060e2eb123502fc12c68422c496f3803",
+  "esperado": "La billetera era multifirma: varias llaves aprobaban cada salida. Sonaba más seguro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La billetera era multifirma, varias llaves aprobaban cada salida, sonaba más seguro."
+ },
+ "03": {
+  "sha": "84ae97c7c972cb4e5a07032f9488b050773f193d",
+  "esperado": "Es como una caja fuerte con varias llaves: si se rompe la cerradura, nadie entra.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una caja fuerte con varias llaves, si se rompe la cerradura nadie entra."
+ },
+ "04": {
+  "sha": "0cf75d930f49f17aedba0ddfe7dd74da1b7e5daa",
+  "esperado": "La venta de 2017 juntó los fondos. Un error en la biblioteca compartida los dejó bloqueados.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La venta de 2017 juntó los fondos, un error en la biblioteca compartida los dejó bloqueados."
+ },
+ "05": {
+  "sha": "c3d560f5eab147850aa4754cc119c2f4dd01e285",
+  "esperado": "Un usuario se hizo dueño de la biblioteca compartida y la borró. No hizo falta robar ninguna llave.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un usuario se hizo dueño de la biblioteca compartida y la borró. No hizo falta robar ninguna llave."
+ },
+ "06": {
+  "sha": "58b37b05c95c78c0a6118b29ddbf8e7decc40ee3",
+  "esperado": "Sin esa biblioteca, los fondos quedaron congelados y nadie pudo recuperarlos. La inmutabilidad también atrapa errores.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Sin esa biblioteca, los fondos quedaron congelados y nadie pudo recuperarlos. La inmutabilidad también atrapa errores."
+ },
+ "07": {
+  "sha": "2358985db93b612fe5ef4ed154b02e88a8e2bf57",
+  "esperado": "Medio millón de ETH, buena parte de la venta de Polkadot y un error, no un robo. Eso fue lo de 2017.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Medio millón de ETH, buena parte de la venta de Polkadot y un error, no un robo. Eso fue lo de 2017."
+ },
+ "08": {
+  "sha": "9c859df955fd704e3dfbd3345cf2c655f0012d58",
+  "esperado": "Un error de biblioteca, fondos congelados para siempre y una lección de diseño. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "un error de biblioteca, fondos congelados para siempre y una lección de diseño. Mira el video completo en el canal."
+ }
+}

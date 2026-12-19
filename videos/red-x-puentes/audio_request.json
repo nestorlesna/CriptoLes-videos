@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Las monedas no pueden saltar de una red a otra. Lo que existe son puentes, y son el blanco favorito de los robos."
+    },
+    {
+      "id": "02",
+      "text": "Tu moneda se bloquea en una red y se emite una copia en la otra. Para volver, se hace al revés."
+    },
+    {
+      "id": "03",
+      "text": "Es como dejar algo en un depósito y recibir un recibo: el recibo vale mientras lo guardado siga ahí."
+    },
+    {
+      "id": "04",
+      "text": "El problema: todo lo bloqueado queda junto en un lugar. Con un solo error, se lo pueden llevar entero."
+    },
+    {
+      "id": "05",
+      "text": "Solo en dos mil veintidós: más de seiscientos millones en Ronin, unos trescientos veinte en Uórmjoul y dos millones de be ene be."
+    },
+    {
+      "id": "06",
+      "text": "Cruzá solo lo necesario y no dejes la copia guardada para siempre: depende de que el puente siga sano."
+    },
+    {
+      "id": "07",
+      "text": "Los puentes conectan, pero cuestan. Cada red tiene su video completo en el canal."
+    }
+  ]
+}

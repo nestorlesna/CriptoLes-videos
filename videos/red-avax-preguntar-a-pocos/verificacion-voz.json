@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "c53c7386ccd7cc679e141c875de94139d488bd99",
+  "esperado": "Avalanche decide sin minería: cada nodo pregunta a unos pocos al azar y repite hasta coincidir.",
+  "score": 0.968,
+  "faltan": [],
+  "oido": "Avalanche decide sin minería. Cada nodo pregunta unos pocos al azar y repite hasta coincidir."
+ },
+ "02": {
+  "sha": "af4b3a07baba0df6037066f8d14a23677c6e046a",
+  "esperado": "Cada ronda, un nodo elige veinte pares al azar y les pregunta qué bloque prefieren.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "cada ronda. Un nodo elige 20 pares al azar y les pregunta qué bloque prefieren."
+ },
+ "03": {
+  "sha": "c036cce1f5acf224677c2771abfc6b4205da89e3",
+  "esperado": "Es como votar en un grupo chico: nadie pregunta a todos, pero si repetís la muestra, la mayoría toma una decisión evidente.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como votar en un grupo chico, nadie pregunta a todos, pero si repetís la muestra, la mayoría toma una decisión evidente."
+ },
+ "04": {
+  "sha": "b7e323609aa523db6146745803a78c28117800e6",
+  "esperado": "Un nodo propone. Muestrea veinte pares. Repite la ronda. Y cuando la mayoría coincide, se confirma en segundos.",
+  "score": 0.919,
+  "faltan": [],
+  "oido": "Un nodo propone, muestre a 20 pares, repite la ronda y cuando la mayoría coincide se confirma en segundos."
+ },
+ "05": {
+  "sha": "8c16673c157f901d11a614abf69d5e0996f1bd66",
+  "esperado": "Avalanche usa muestreo aleatorio y finalidad en segundos. Bitcoin usa prueba de trabajo y espera seis bloques.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Avalanche usa muestreo aleatorio y finalidad en segundos. Bitcoin usa prueba de trabajo y espera 6 bloques."
+ },
+ "06": {
+  "sha": "5d139fa75219af4265221012fa0e5b56899efee4",
+  "esperado": "Los nodos preguntan al azar, la ronda se repite y la finalidad es probabilística. Simple y rápido.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Los nodos preguntan al azar, la ronda se repite y la finalidad es probabilística, simple y rápido."
+ },
+ "07": {
+  "sha": "6502ddc5cbe53a9b579a33dcfa1823d8810a3088",
+  "esperado": "Preguntas al azar, rondas repetidas y finalidad rápida. Así decide Avalanche. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Preguntas al azar, rondas repetidas y finalidad rápida. Así decide Avalanche. Mira el video completo en el canal."
+ }
+}

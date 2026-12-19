@@ -1,0 +1,53 @@
+{
+ "01": {
+  "sha": "7cadea2f79cf53ef8c8f5ee5fa2d5147a97f188f",
+  "esperado": "Las monedas no pueden saltar de una red a otra. Lo que existe son puentes, y son el blanco favorito de los robos.",
+  "score": 0.957,
+  "faltan": [
+   "robos"
+  ],
+  "oido": "Las monedas no pueden saltar de una red a otra, lo que existe son puentes y son el blanco favorito de los robots."
+ },
+ "02": {
+  "sha": "4a47cda6ecfc47b6202938ab08929b8e6dc46adf",
+  "esperado": "Tu moneda se bloquea en una red y se emite una copia en la otra. Para volver, se hace al revés.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tu moneda se bloquea en una red y se emite una copia en la otra. Para volver, se hace al revés."
+ },
+ "03": {
+  "sha": "71c81101163768d4d01e1501773c0d3172d74958",
+  "esperado": "Es como dejar algo en un depósito y recibir un recibo: el recibo vale mientras lo guardado siga ahí.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como dejar algo en un depósito y recibir un recibo, el recibo vale mientras lo guardado siga ahí."
+ },
+ "04": {
+  "sha": "8f3cc9350def1890bc0934d73a143e4e5f5e1df1",
+  "esperado": "El problema: todo lo bloqueado queda junto en un lugar. Con un solo error, se lo pueden llevar entero.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El problema, todo lo bloqueado queda junto en un lugar, con un solo error se lo pueden llevar entero."
+ },
+ "05": {
+  "sha": "521d469c023e25e067ea682287761a46bf9248df",
+  "esperado": "Solo en 2022: más de seiscientos millones en Ronin, unos trescientos veinte en Wormhole y dos millones de BNB.",
+  "score": 0.952,
+  "faltan": [],
+  "oido": "Solo en 2022, más de 600 millones en Ronin, unos 320 en Wartmool y 2 millones de BNB."
+ },
+ "06": {
+  "sha": "07d76a13dd1089dfa8c638a89ad8cc445ef5e504",
+  "esperado": "Cruzá solo lo necesario y no dejes la copia guardada para siempre: depende de que el puente siga sano.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "cruza solo lo necesario y no dejes la copia guardada para siempre, depende de que el puente siga sano."
+ },
+ "07": {
+  "sha": "5d11ea8db122453fb392ebc92dde57003a2d219a",
+  "esperado": "Los puentes conectan, pero cuestan. Cada red tiene su video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Los puentes conectan pero cuestan. Cada red tiene su video completo en el canal."
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Con apalancamiento, cien dólares pueden mover mil. Una caída del diez por ciento puede borrar todo tu margen."
+    },
+    {
+      "id": "02",
+      "text": "El apalancamiento multiplica el tamaño de la posición y también la pérdida. No cambia la dirección del mercado."
+    },
+    {
+      "id": "03",
+      "text": "Cien dólares de garantía mueven una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien."
+    },
+    {
+      "id": "04",
+      "text": "Depositás cien, abrís una posición de mil y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida."
+    },
+    {
+      "id": "05",
+      "text": "Sin apalancamiento, una caída del diez por ciento te deja noventa. Con diez veces, esa misma caída borra los cien."
+    },
+    {
+      "id": "06",
+      "text": "La liquidación puede pasar en segundos. Las comisiones y el margen de mantenimiento cuentan. No hay botón de deshacer."
+    },
+    {
+      "id": "07",
+      "text": "El apalancamiento multiplica y una caída borra el margen. La liquidación no avisa. Mirá el video completo."
+    }
+  ]
+}

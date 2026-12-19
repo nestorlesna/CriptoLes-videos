@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "f99be9123a2a8c3cad2972c6672c496bd99368c5",
+  "esperado": "Avalanche no es una sola cadena: tiene tres, y cada una hace una tarea distinta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Avalanche no es una sola cadena, tiene tres y cada una hace una tarea distinta."
+ },
+ "02": {
+  "sha": "ca9ff1e84f155d144a492b326d13297222037cfb",
+  "esperado": "La X-Chain mueve activos. La P-Chain coordina validadores. La C-Chain ejecuta contratos.",
+  "score": 0.667,
+  "faltan": [],
+  "oido": "La Xchain mueve activos, la Pchain coordina validadores, la Cchain ejecuta contratos."
+ },
+ "03": {
+  "sha": "b99efc90a90f21febf9f597a4bc45fb33746dd12",
+  "esperado": "Es como un hospital: tres áreas trabajan separadas, pero comparten el mismo edificio.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un hospital, tres áreas trabajan separadas, pero comparten el mismo edificio."
+ },
+ "04": {
+  "sha": "4838a23445de9e786880c5202298dd8ec9228a33",
+  "esperado": "La X-Chain mueve activos. La P-Chain registra validadores. La C-Chain ejecuta contratos. El resultado llega a la aplicación.",
+  "score": 0.769,
+  "faltan": [],
+  "oido": "La XChain mueve activos, la PChain registra validadores, la CChain ejecuta contratos. El resultado llega a la aplicación."
+ },
+ "05": {
+  "sha": "a3d04c6237d794f1dbafb309386216a79183ec39",
+  "esperado": "Con tres cadenas, cada una se especializa y la C-Chain es compatible con EVM. Con una sola, todo compite, pero es más simple.",
+  "score": 0.958,
+  "faltan": [],
+  "oido": "Con 3 cadenas, cada una se especializa y la C-chain es compatible con EBM, con una sola todo compite, pero es más simple."
+ },
+ "06": {
+  "sha": "e69ae8ab0280665e6e0692c00d55d00bf46c5bec",
+  "esperado": "Un solo AVAX las conecta, mover valor cuesta pasos y conviene entender la cadena antes de operar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un solo AVAX las conecta, mover valor cuesta pasos y conviene entender la cadena antes de operar."
+ },
+ "07": {
+  "sha": "82b5c95e47c1ce9f0ba5f290a87c7e54b771aa93",
+  "esperado": "Activos en la X-Chain, validadores en la P-Chain y contratos en la C-Chain. Tres tareas, una red. Mirá el video completo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "activos en la X-chain, validadores en la P-chain y contratos en la C-chain. Tres tareas, una red, mira el video completo."
+ }
+}

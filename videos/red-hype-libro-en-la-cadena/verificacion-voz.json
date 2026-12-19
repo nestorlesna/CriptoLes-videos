@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "3563727008aae09c8b937e14b75a806c11842d5b",
+  "esperado": "Hyperliquid no esconde el libro de órdenes: cada compra y cada venta vive en la cadena y cualquiera puede auditarla.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hyperliquid no esconde el libro de órdenes, cada compra y cada venta vive en la cadena y cualquiera puede auditarla."
+ },
+ "02": {
+  "sha": "c4bd369bbb74c4ac46508464f3ef53c9b2895e24",
+  "esperado": "Es una lista de órdenes de compra y venta. El motor las cruza por precio y por orden de llegada.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es una lista de órdenes de compra y venta. El motor las cruza por precio y por orden de llegada."
+ },
+ "03": {
+  "sha": "4cabb42193592626a3bdc13807a70bf8a5937308",
+  "esperado": "Es como una subasta con el libro abierto: todos ven las órdenes, aunque no siempre ven quién está detrás de cada una.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una subasta con el libro abierto, todos ven las órdenes, aunque no siempre ven quien está detrás de cada uno."
+ },
+ "04": {
+  "sha": "6dde04402e4a4425b826255e20d7e371a91b5e35",
+  "esperado": "Firmás la orden, entra al consenso, el motor la cruza y queda final en un bloque. No hay un libro escondido en un servidor.",
+  "score": 0.958,
+  "faltan": [],
+  "oido": "Firmás la orden, entra el consenso, el motor la cruza y queda final en un bloque. No hay un libro escondido en un servidor."
+ },
+ "05": {
+  "sha": "c4cf28d141d54fefa89d84e7e960aad56d039cdd",
+  "esperado": "En un exchange central el libro es privado y confiás en la empresa. En Hyperliquid está en la cadena y es auditable.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En un exchange central el libro es privado y confiás en la empresa, en Hyperliquid está en la cadena y es auditable."
+ },
+ "06": {
+  "sha": "f440afdcce62d2ece55f81cd8062e6c3a77e40fb",
+  "esperado": "La transparencia no elimina el riesgo. La velocidad cuesta infraestructura y los validadores pueden intervenir en una crisis.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La transparencia no elimina el riesgo. La velocidad cuesta infraestructura y los validadores pueden intervenir en una crisis."
+ },
+ "07": {
+  "sha": "45677dece14c38a91e78f0ef9806c913ca7afa31",
+  "esperado": "El libro es público y el motor vive en la cadena, pero el riesgo y la gobernanza siguen ahí. Mirá el video completo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El libro es público y el motor vive en la cadena. Pero el riesgo y la gobernanza siguen ahí, mira el video completo."
+ }
+}

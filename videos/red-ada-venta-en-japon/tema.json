@@ -1,0 +1,171 @@
+{
+  "slug": "red-ada-venta-en-japon",
+  "titulo": "Una venta hecha en Japón",
+  "nivel": "Redes",
+  "descripcion": "Entre 2015 y 2017 Cardano vendió cupones canjeables por ADA, casi todos en Japón. Cómo se repartieron las monedas al nacer.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cardano. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La venta de Cardano en Japón 🗾 Cómo se repartió ADA al nacer | Cripto desde cero",
+    "descripcion": "🗾 UNA VENTA HECHA EN JAPÓN\n\nCasi toda la venta inicial de Cardano se hizo en un solo país: Japón. Te cuento cómo fue.\n\n📚 EN ESTE VIDEO\n1️⃣ Cupones para después\n2️⃣ La venta\n3️⃣ Al nacer\n4️⃣ Al nacer y el tope\n\n💡 LA IDEA CLAVE\nSe vendieron cupones, casi todos en Japón, y el reparto inicial dice mucho de una red.\n\n📖 GLOSARIO\n• Voucher: cupón que se canjeaba por monedas al lanzarse la red.\n• Génesis: el primer bloque y el reparto inicial.\n\n⚠️ OJO CON\nEn cualquier venta inicial, mirá quién se queda con qué parte y en qué plazo.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Cardano #ADA #Historia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "venta de cardano",
+      "ada japón",
+      "ico cardano",
+      "reparto inicial",
+      "historia de cardano",
+      "cardano en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Hecha",
+        "en Japón"
+      ],
+      "sub": "La venta de Cardano",
+      "icono": "mundo",
+      "orbita": [
+        "mundo",
+        "moneda",
+        "etiqueta",
+        "grupo"
+      ],
+      "vo": "Casi toda la venta inicial de Cardano se hizo en un solo país: Japón. Te cuento cómo fue."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LOS VOUCHERS",
+      "head": [
+        "Cupones para",
+        "después"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Se compraba un cupón",
+          "cue": "cupones"
+        },
+        {
+          "text": "Se canjeaba al nacer",
+          "cue": "canjeaban"
+        }
+      ],
+      "vo": "No se vendían monedas: se vendían cupones que se canjeaban por ADA cuando naciera la red."
+    },
+    {
+      "kind": "claves",
+      "badge": "LAS CIFRAS",
+      "head": [
+        "La",
+        "venta"
+      ],
+      "items": [
+        {
+          "text": "De **2015 a 2017**",
+          "cue": "2015"
+        },
+        {
+          "text": "**94 %** en Japón",
+          "cue": "noventa y cuatro"
+        },
+        {
+          "text": "Unos **62 millones**",
+          "cue": "sesenta y dos"
+        }
+      ],
+      "vo": "Fue de 2015 a 2017. El noventa y cuatro por ciento se vendió en Japón y se juntaron unos sesenta y dos millones."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL REPARTO",
+      "head": [
+        "Al",
+        "nacer"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Mayoría a compradores",
+          "cue": "compradores"
+        },
+        {
+          "text": "Parte a tres entidades",
+          "cue": "tres entidades"
+        }
+      ],
+      "vo": "Al nacer, la mayoría fue a los compradores y una parte a las tres entidades que impulsaban el proyecto."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Al nacer",
+        "y el tope"
+      ],
+      "a": {
+        "titulo": "Al nacer",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "Unos 31 mil millones",
+            "cue": "treinta y un mil"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Tope",
+        "icono": "candado",
+        "items": [
+          {
+            "text": "45 mil millones",
+            "cue": "cuarenta y cinco mil"
+          }
+        ]
+      },
+      "vo": "Al nacer había unos treinta y un mil millones de ADA. El tope es de cuarenta y cinco mil millones."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "las ventas"
+      ],
+      "titulo": "Ventas iniciales",
+      "items": [
+        {
+          "text": "Quién se queda qué",
+          "cue": "quién se queda"
+        },
+        {
+          "text": "Y en qué plazo",
+          "cue": "plazo"
+        }
+      ],
+      "consejo": "El reparto **dice mucho**.",
+      "vo": "En cualquier venta inicial, mirá quién se queda con qué parte y en qué plazo. El reparto dice mucho."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Cupones, no monedas",
+        "Casi todo en Japón",
+        "Tope de 45 mil millones"
+      ],
+      "proximo": "Cardano: despacio y con papers (video completo)",
+      "vo": "Así empezó Cardano. Mirá el video completo en el canal."
+    }
+  ]
+}

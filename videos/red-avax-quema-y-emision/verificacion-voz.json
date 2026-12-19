@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "176c628e5072b8d494fcd6711818875066386b01",
+  "esperado": "En Avalanche las comisiones se queman. Aun así, la cantidad de AVAX sigue creciendo. ¿Cómo puede ser?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Avalanche, las comisiones se queman. Aún así, la cantidad de avax sigue creciendo. ¿Cómo puede ser?"
+ },
+ "02": {
+  "sha": "14417091a568601430234efe1722e9c4a4a9234a",
+  "esperado": "Cada vez que pagás una comisión en la cadena de contratos, ese AVAX se destruye. Eso baja la oferta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cada vez que pagas una comisión en la cadena de contratos, ese avax se destruye. Eso baja la oferta."
+ },
+ "03": {
+  "sha": "4007e60d21efab407288696ec14e2d2526087f78",
+  "esperado": "Al mismo tiempo, los validadores reciben AVAX nuevo como premio. Eso sube la oferta.",
+  "score": 0.897,
+  "faltan": [],
+  "oido": "Al mismo tiempo, los validadores reciben a vax nuevo como premio. Eso sube la oferta."
+ },
+ "04": {
+  "sha": "5cafa268a5c4e9834a7dfcf09be491be782cdbaf",
+  "esperado": "En el tercer trimestre de 2026 entró más de lo que salió: unos dos millones y medio de AVAX netos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En el tercer trimestre de 2026 entró más de lo que salió, unos 2 millones y medio de avax netos."
+ },
+ "05": {
+  "sha": "a654e4a874199b71ccde1473f2ed32f5c6c9c890",
+  "esperado": "Es como una bañera con la canilla abierta y el desagüe destapado: importa cuál corre más.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una bañera con la canilla abierta y el desagüe destapado, importa cual corre más."
+ },
+ "06": {
+  "sha": "7bc7d59b55ec43bcb9cfd441a29620abc18720fc",
+  "esperado": "Una quema sola no dice nada. Mirá cuánto se quema y cuánto se emite: lo que cuenta es el balance.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una quema sola no dice nada. Mirá cuánto se quema y cuánto se emite. Lo que cuenta es el balance."
+ },
+ "07": {
+  "sha": "857e7f5cd588f7f615d6b0bcf132ce394c1b33ba",
+  "esperado": "Quema no es escasez. Mirá el video completo de Avalanche en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Quema no es escasez, mira el video completo de Avalanche en el canal."
+ }
+}

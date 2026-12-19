@@ -1,0 +1,196 @@
+{
+  "slug": "red-sui-sin-consenso",
+  "titulo": "Transacciones que no necesitan consenso",
+  "nivel": "Redes",
+  "descripcion": "Si nadie más toca tu objeto, Sui no necesita que toda la red vote el orden: ese es su camino rápido.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sui.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Transacciones sin consenso: el camino rápido de Sui | Cripto desde cero",
+    "descripcion": "TRANSACCIONES SIN CONSENSO\n\nSi nadie más toca tu objeto, Sui no necesita que toda la red vote el orden: ese es su camino rápido.\n\nEN ESTE VIDEO\n1. Un dueño, ninguna votación\n2. La transferencia paso a paso\n3. Cuándo no aplica\n\nLA IDEA CLAVE\nLo que tiene un solo dueño se ordena fuera del consenso general.\n\nGLOSARIO\n- Camino rápido: procesamiento sin consenso para objetos de un solo dueño.\n- Objeto compartido: un objeto que varios usuarios pueden modificar.\n\nOJO CON\nEl camino rápido no aplica a contratos o estados que todos comparten.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sui #SUI #Consenso #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "sui consenso",
+      "camino rápido sui",
+      "transacciones sui",
+      "objetos sui",
+      "sui explicado",
+      "blockchain sui",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Sin",
+        "consenso"
+      ],
+      "sub": "El camino rápido",
+      "icono": "cohete",
+      "orbita": [
+        "llave",
+        "moneda",
+        "reloj",
+        "check"
+      ],
+      "vo": "Si nadie más toca tu objeto, Sui no necesita que toda la red vote el orden."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Un solo",
+        "dueño"
+      ],
+      "sub": "Nadie más lo toca",
+      "icono": "llave",
+      "orbita": [
+        "llave",
+        "persona",
+        "moneda",
+        "check"
+      ],
+      "vo": "Las transacciones de un solo dueño van por un camino rápido, sin consenso general."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como",
+        "un auto"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "Título a tu nombre",
+        "cue": "título"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "llave",
+        "label": "Nadie la disputa",
+        "cue": "nadie"
+      },
+      "nota": {
+        "text": "No hace falta asamblea.",
+        "cue": "asamblea"
+      },
+      "vo": "Es como transferir un auto: si el título está a tu nombre y nadie lo disputa, no hace falta una asamblea."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "operación"
+      ],
+      "nodos": [
+        {
+          "icono": "llave",
+          "label": "Firma",
+          "cue": "firmás"
+        },
+        {
+          "icono": "check",
+          "label": "Verifica",
+          "cue": "se verifica"
+        },
+        {
+          "icono": "reloj",
+          "label": "Versión",
+          "cue": "versión"
+        },
+        {
+          "icono": "cohete",
+          "label": "Confirma",
+          "cue": "confirman"
+        }
+      ],
+      "vo": "Firmás, se verifica que la versión sea la última, los validadores confirman y listo: menos de medio segundo."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "caminos"
+      ],
+      "a": {
+        "titulo": "Objeto propio",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "Sin votación global",
+            "cue": "sin votación global"
+          },
+          {
+            "text": "Muy rápido",
+            "cue": "muy rápido"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Objeto compartido",
+        "icono": "grupo",
+        "items": [
+          {
+            "text": "Necesita consenso",
+            "cue": "necesita consenso"
+          },
+          {
+            "text": "Tarda más",
+            "cue": "tarda más"
+          }
+        ]
+      },
+      "vo": "Un objeto propio va sin votación global y muy rápido. Un objeto compartido necesita consenso y tarda más."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "No todo es rápido",
+      "items": [
+        {
+          "text": "Solo si nadie más lo toca",
+          "cue": "nadie más"
+        },
+        {
+          "text": "Lo compartido sí vota",
+          "cue": "compartido"
+        },
+        {
+          "text": "La velocidad tiene límites",
+          "cue": "límites"
+        }
+      ],
+      "consejo": "El camino rápido no aplica a todo.",
+      "vo": "Eso solo vale si nadie más toca el objeto. Lo compartido sí pasa por consenso. La velocidad tiene límites."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Un dueño, camino rápido",
+          "cue": "camino rápido"
+        },
+        {
+          "text": "Sin votación global",
+          "cue": "votación global"
+        },
+        {
+          "text": "Lo compartido vota",
+          "cue": "compartido"
+        }
+      ],
+      "proximo": "Sui: todo es un objeto (video completo)",
+      "vo": "Un solo dueño, camino rápido y sin votación global. Lo compartido, en cambio, necesita consenso. Mirá el video completo."
+    }
+  ]
+}

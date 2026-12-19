@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En Cardano, los tenedores votan las reglas y el presupuesto de la red. Te explico cómo."
+    },
+    {
+      "id": "02",
+      "text": "Un di rep es un representante al que delegás tu poder de voto. No es lo mismo que delegar participación."
+    },
+    {
+      "id": "03",
+      "text": "Alguien presenta una propuesta. Votan los di rep. El comité revisa que respete la constitución. Y si se aprueba, se ejecuta."
+    },
+    {
+      "id": "04",
+      "text": "Hay tres cuerpos: los di rep, los operadores de puls y el comité constitucional. Ninguno manda solo."
+    },
+    {
+      "id": "05",
+      "text": "El tesoro ronda los mil cuatrocientos millones de ADA y se reparte con votos. Antes, eso pasaba por las empresas fundadoras."
+    },
+    {
+      "id": "06",
+      "text": "Gobernar es lento: hay disputas y muchos representantes no votan. Participar no es lo mismo que decidir."
+    },
+    {
+      "id": "07",
+      "text": "di rep, operadores y comité. El tesoro se vota y la constitución manda. Mirá el video completo en el canal."
+    }
+  ]
+}

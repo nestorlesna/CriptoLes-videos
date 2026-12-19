@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "551cadb414a518adc691ec3d4e3589d9555f6e31",
+  "esperado": "Cardano usa un modelo de billetes con datos extra, llamado eUTXO. Te explico cómo funciona.",
+  "score": 0.933,
+  "faltan": [],
+  "oido": "Cardano usa un modelo de billetes con datos extra llamado EIC7XO, te explico como funciona."
+ },
+ "02": {
+  "sha": "286f113f33cc92e77228a1cd84062bb26e2f6fdf",
+  "esperado": "Un UTXO es una moneda con dueño y estado. No es un saldo: son billetes que se gastan y se crean.",
+  "score": 0.909,
+  "faltan": [],
+  "oido": "¿Un chute X o es una moneda con dueño y estado? No es un saldo, son billetes que se gastan y se crean."
+ },
+ "03": {
+  "sha": "b874ab667b380fb7674c3fda47a8dd7690384b0a",
+  "esperado": "Entran billetes. El contrato los consume. Salen billetes nuevos. Y el vuelto vuelve a tu billetera.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Entran billetes, el contrato los consume, salen billetes nuevos y el vuelto vuelve a tu billetera."
+ },
+ "04": {
+  "sha": "9cef43d077fcc0b8c80d7544f719ea97772e9553",
+  "esperado": "Es como pagar en efectivo: entregás billetes y recibís vuelto. El vuelto es un billete nuevo, a tu nombre.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como pagar en efectivo, entregas billetes y recibís vuelto. El vuelto es un billete nuevo, a tu nombre."
+ },
+ "05": {
+  "sha": "f1b8c66240e6cc0fab4f8d2e3113ec4113fa1a7f",
+  "esperado": "Ethereum usa cuentas con saldo y estado compartido. Cardano usa billetes separados y es más predecible antes de firmar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ethereum usa cuentas con saldo y estado compartido. Cardano usa billetes separados y es más predecible antes de firmar."
+ },
+ "06": {
+  "sha": "de84a7e6b081f778d0cce49aebc4fe9ee8f395c2",
+  "esperado": "Si dos contratos quieren el mismo billete, pueden chocar y una transacción falla. Previsible no es lo mismo que paralelo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si dos contratos quieren el mismo billete, pueden chocar y una transacción falla. Previsible no es lo mismo que paralelo."
+ },
+ "07": {
+  "sha": "e43cc649a52054fbda564e47171177a07aaf61fc",
+  "esperado": "Billetes con dueño y datos, entradas, salidas y vuelto. Cuidado con la concurrencia. Mirá el video completo en el canal.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "Billetes con dueño y datos, entradas, salidas y vuelto. Cuidado con la concurrencia, mira el video completo en mi canal."
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "01": {
+  "sha": "ecdf3c4d5498d5a89bd9bb89563e80b5ef3f14a4",
+  "esperado": "Los fondos de inversión llegaron a Avalanche: bonos y fondos tokenizados en una blockchain.",
+  "score": 0.929,
+  "faltan": [],
+  "oido": "Los fondos de inversión llegaron a Avalanche, bonos y fondos tokenizados en una biochain."
+ },
+ "02": {
+  "sha": "d2ee6944251296467264c062a1ed9e4d9a621d4d",
+  "esperado": "Tokenizar es representar un activo del mundo real con un token en una cadena. El token no es el activo: lo representa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tokenizar es representar un activo del mundo real con un token en una cadena. El token no es el activo, lo representa."
+ },
+ "03": {
+  "sha": "6f6ce30b45d9f48e51e9652214aaeda02634e366",
+  "esperado": "Es como un recibo digital: el token representa el bono, pero el bono sigue existiendo fuera de la cadena.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un recibo digital, el token representa el bono, pero el bono sigue existiendo fuera de la cadena."
+ },
+ "04": {
+  "sha": "5e2bfc281773624586517b1216d362426d426c8f",
+  "esperado": "Un emisor crea un fondo, lo tokeniza en una L1 y lo ofrece a inversores que cumplen los requisitos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un emisor crea un fondo, lo tokeniza en una L1 y lo ofrece a inversores que cumplen los requisitos."
+ },
+ "05": {
+  "sha": "9dbaa4daae2a4352ab4e48cdf1a4dd9fb2160f4d",
+  "esperado": "Un fondo tokenizado como BUIDL pide permisos y tiene restricciones. Una moneda nativa vive en su red, con liquidez abierta.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "Un fondo tokenizado como WID pide permisos y tiene restricciones. Una moneda nativa vive en su red con liquidez abierta."
+ },
+ "06": {
+  "sha": "97e59fc13586e9526dde109b4c85854016d3e797",
+  "esperado": "BUIDL, de BlackRock; Progmat, en Japón; y la NYSE, que eligió Avalanche para su plataforma de valores tokenizados.",
+  "score": 0.737,
+  "faltan": [],
+  "oido": "Weedle, The Black Rock, Progmat en Japón y la NYSE que eligió a Balanch para su plataforma de valores tokenizados."
+ },
+ "07": {
+  "sha": "dfcaf5cf6e52d53151e74c9f20776cd96b0361cf",
+  "esperado": "Pero hay letra chica: puede tener pocos tenedores, requiere permiso y no garantiza liquidez. Un token no es un activo libre.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "pero hay letra chica, puede tener pocos tenedores, requiere permiso y no garantiza liquidez. Un token no es un activo libre."
+ },
+ "08": {
+  "sha": "8b5a0f1c7ad0f64d4fc7f8ef9ca404dc7a79b151",
+  "esperado": "El token representa al fondo, pide permisos y no garantiza liquidez. Mirá el video completo en el canal.",
+  "score": 0.944,
+  "faltan": [],
+  "oido": "El token representa el fondo, pide permisos y no garantiza liquidez. Mira el video completo en el canal."
+ }
+}

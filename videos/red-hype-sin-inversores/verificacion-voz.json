@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "61bed4d8a7f651ed1416141fbfe34d66ff824495",
+  "esperado": "Hyperliquid se lanzó sin capital de riesgo y repartió el treinta y uno por ciento de sus monedas entre usuarios tempranos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hyperliquid se lanzó sin capital de riesgo y repartió el 31% de sus monedas entre usuarios tempranos."
+ },
+ "02": {
+  "sha": "628e22a46e028784341d87b5797cc3626d258634",
+  "esperado": "No fue una venta privada: quienes habían usado la plataforma recibieron HYPE gratis, sin bloqueo.",
+  "score": 0.933,
+  "faltan": [],
+  "oido": "No fue una venta privada. Quienes habían usado la plataforma recibieron height gratis, sin bloqueo."
+ },
+ "03": {
+  "sha": "71bd96df0356e6dd0d7e041bbc8c42e3c193e63d",
+  "esperado": "Es como premiar a los primeros clientes en vez de vender a fondos. El equipo también tuvo su parte, con bloqueo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como premiar a los primeros clientes en vez de vender a fondos. El equipo también tuvo su parte con bloqueo."
+ },
+ "04": {
+  "sha": "25ef0435561095e260322bc4239f1d5d3d61fe17",
+  "esperado": "Usás la plataforma, sumás puntos y llega el reparto. El día del génesis, las monedas aparecen en tu billetera.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Usas la plataforma, sumas puntos y llega el reparto. El día del génesis, las monedas aparecen en tu billetera."
+ },
+ "05": {
+  "sha": "a5abe646dec2dd854b4a039b1c39b587d9b3bb84",
+  "esperado": "Un lanzamiento típico vende barato a fondos. Hyperliquid dio el treinta y uno por ciento a usuarios, sin capital externo.",
+  "score": 0.923,
+  "faltan": [],
+  "oido": "Un lanzamiento típico vende barato a fondos. Hyperliquid dio 31% de usuarios sin capital externo."
+ },
+ "06": {
+  "sha": "146c72a9e67d8d958b25715afeaef28363c54390",
+  "esperado": "El equipo recibió el veintitrés coma ocho por ciento, con un año de bloqueo. La reputación también cuenta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El equipo recibió el 23,8% con un año de bloqueo. La reputación también cuenta."
+ },
+ "07": {
+  "sha": "3c953820e28ab669031e2755e2c1edb202d3faff",
+  "esperado": "Repartió monedas a usuarios, rechazó capital de riesgo y convirtió la reputación en parte del diseño. Mirá el video completo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Repartió monedas a usuarios, rechazó capital de riesgo y convirtió la reputación en parte del diseño. Mira el video completo."
+ }
+}

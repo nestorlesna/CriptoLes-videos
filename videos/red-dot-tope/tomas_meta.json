@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.492,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Polkadot no tenía límite de monedas. En 2026 sus poseedores votaron ponerle uno."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.792,
+    "score": 0.941,
+    "faltan": [],
+    "oido": "Antes se emitían dos nuevos cada año para pagar a quienes aseguran la red sin ningún máximo."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.016,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En enero de 2026, con un 81% a favor, se fijó un tope de 2.100 millones."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.394,
+    "score": 0.927,
+    "faltan": [],
+    "oido": "En marzo llegó el primer recorte de emisión, después baja cada dos años y se acerca el topé a poco."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.868,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Bitcoin tuvo tope desde el inicio. Polkadot lo votó después, una red que cambia sus reglas por votación."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.977,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un tope no decide el precio y lo que se vota también se puede volver a votar."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.744,
+    "score": 0.909,
+    "faltan": [],
+    "oido": "Una red que se gobierna con votos. Mira el video completo de Paul Cadot en el canal."
+  }
+]

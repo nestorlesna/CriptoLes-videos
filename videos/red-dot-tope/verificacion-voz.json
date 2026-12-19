@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "489ae03955231dad70b5d21363a71de2b8f8ec80",
+  "esperado": "Polkadot no tenía límite de monedas. En 2026, sus poseedores votaron ponerle uno.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Polkadot no tenía límite de monedas. En 2026 sus poseedores votaron ponerle uno."
+ },
+ "02": {
+  "sha": "2e3efe4b444342a23a47de5037baf2b1b9e11404",
+  "esperado": "Antes se emitían DOT nuevos cada año para pagar a quienes aseguran la red, sin ningún máximo.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "Antes se emitían dos nuevos cada año para pagar a quienes aseguran la red sin ningún máximo."
+ },
+ "03": {
+  "sha": "223acb283dbb6cb32da0633d5c2c1789fb1ff3d2",
+  "esperado": "En enero de 2026, con un ochenta y uno por ciento a favor, se fijó un tope de dos mil cien millones.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En enero de 2026, con un 81% a favor, se fijó un tope de 2.100 millones."
+ },
+ "04": {
+  "sha": "65c282d776c7f84a640bcc3fe2d9edf89bfd816d",
+  "esperado": "En marzo llegó el primer recorte de emisión. Después baja cada dos años y se acerca al tope de a poco.",
+  "score": 0.927,
+  "faltan": [],
+  "oido": "En marzo llegó el primer recorte de emisión, después baja cada dos años y se acerca el topé a poco."
+ },
+ "05": {
+  "sha": "2902e8678c9f6d7bd196674c7814467256f1e024",
+  "esperado": "Bitcoin tuvo tope desde el inicio. Polkadot lo votó después: una red que cambia sus reglas por votación.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Bitcoin tuvo tope desde el inicio. Polkadot lo votó después, una red que cambia sus reglas por votación."
+ },
+ "06": {
+  "sha": "9a38b958791905844526b93fc5c16f5e051fc372",
+  "esperado": "Un tope no decide el precio. Y lo que se vota también se puede volver a votar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un tope no decide el precio y lo que se vota también se puede volver a votar."
+ },
+ "07": {
+  "sha": "39207aee00d44162e9cdd550bcc852ca75f41ca7",
+  "esperado": "Una red que se gobierna con votos. Mirá el video completo de Polkadot en el canal.",
+  "score": 0.909,
+  "faltan": [],
+  "oido": "Una red que se gobierna con votos. Mira el video completo de Paul Cadot en el canal."
+ }
+}

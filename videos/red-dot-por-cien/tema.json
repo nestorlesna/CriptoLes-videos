@@ -1,0 +1,168 @@
+{
+  "slug": "red-dot-por-cien",
+  "titulo": "El día que los DOT se multiplicaron por cien",
+  "nivel": "Redes",
+  "descripcion": "En agosto de 2020 cada DOT pasó a ser cien. No apareció valor nuevo: cambió la unidad. Por qué se hizo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Polkadot. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Los DOT se multiplicaron por cien 🍕 La redenominación de 2020 | Cripto desde cero",
+    "descripcion": "🍕 EL DÍA QUE LOS DOT SE MULTIPLICARON POR CIEN\n\nUn día de 2020, quien tenía un DOT pasó a tener cien. No se hizo más rico. Te explico por qué.\n\n📚 EN ESTE VIDEO\n1️⃣ Cambió la unidad\n2️⃣ Como una pizza\n3️⃣ Números cómodos\n4️⃣ Antes y después\n\n💡 LA IDEA CLAVE\nMás monedas no es más valor: cambió la unidad y tu parte del total siguió igual.\n\n📖 GLOSARIO\n• Redenominación: cambiar la unidad de una moneda sin cambiar su valor total.\n• Unidad: cuánto representa una moneda.\n\n⚠️ OJO CON\nSi ves cantidades de antes de 2020, dividilas por cien antes de comparar.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Polkadot #DOT #Historia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "redenominación dot",
+      "polkadot 2020",
+      "historia de polkadot",
+      "dot",
+      "unidades",
+      "polkadot en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Por",
+        "cien"
+      ],
+      "sub": "Agosto de 2020",
+      "icono": "moneda",
+      "orbita": [
+        "moneda",
+        "grafico",
+        "pregunta",
+        "check"
+      ],
+      "vo": "Un día de 2020, quien tenía un DOT pasó a tener cien. No se hizo más rico. Te explico por qué."
+    },
+    {
+      "kind": "concepto",
+      "badge": "QUÉ PASÓ",
+      "head": [
+        "Cambió",
+        "la unidad"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Diez millones",
+          "cue": "diez millones"
+        },
+        {
+          "text": "Mil millones",
+          "cue": "mil millones"
+        }
+      ],
+      "vo": "Había diez millones de DOT y pasaron a ser mil millones. Cada uno se partió en cien."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como una",
+        "pizza"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "pizza",
+        "label": "Una pizza"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "pizza",
+        "label": "Más porciones",
+        "cue": "porciones"
+      },
+      "nota": "Más porciones, **misma pizza**.",
+      "vo": "Es como cortar la misma pizza en más porciones: tenés más pedazos, pero no más pizza."
+    },
+    {
+      "kind": "concepto",
+      "badge": "POR QUÉ",
+      "head": [
+        "Números",
+        "cómodos"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Unidades más chicas",
+          "cue": "cómodas"
+        },
+        {
+          "text": "Menos decimales",
+          "cue": "decimales"
+        }
+      ],
+      "vo": "Se hizo para tener unidades más cómodas y no andar con tantos decimales. Fue un cambio de cuentas, no de valor."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Antes",
+        "y después"
+      ],
+      "a": {
+        "titulo": "Antes",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "1 DOT",
+            "cue": "un DOT"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Después",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "100 DOT",
+            "cue": "cien DOT"
+          }
+        ]
+      },
+      "vo": "Antes tenías un DOT. Después, cien DOT. Tu parte del total era exactamente la misma."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "las cifras viejas"
+      ],
+      "titulo": "Comparar mal",
+      "items": [
+        {
+          "text": "Cantidades de antes de 2020",
+          "cue": "antes de 2020"
+        },
+        {
+          "text": "Dividilas por cien",
+          "cue": "dividilas"
+        }
+      ],
+      "consejo": "Siempre mirá **la unidad**.",
+      "vo": "Si ves cantidades de antes de 2020, dividilas por cien antes de comparar. Mirá siempre la unidad."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Cada DOT, cien",
+        "Misma parte del total",
+        "Mirá la unidad"
+      ],
+      "proximo": "Polkadot: muchas cadenas, una seguridad (video completo)",
+      "vo": "Más monedas no es más valor. Mirá el video completo de Polkadot en el canal."
+    }
+  ]
+}

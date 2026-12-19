@@ -1,0 +1,53 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.348,
+    "score": 0.947,
+    "faltan": [
+      "cuatrocientas"
+    ],
+    "oido": "En 2025, Polkadot hizo 474 votaciones en su propia cadena. ¿Cómo se decide así?"
+  },
+  {
+    "id": "02",
+    "duration_s": 4.859,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cualquiera propone un cambio, votan los poseedores de DOT y si gana el cambio se aplica solo."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.916,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El voto se hace con monedas, si aceptas bloquearlas más tiempo, tu voto pesa más."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.41,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En 2025 hubo 474 referéndums, con mucho DOT en juego en cada votación."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.121,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "A favor, todo queda a la vista, en contra los que tienen más monedas pesan más y pocos votan."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.314,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Si votás, lee la propuesta y mira quién la presenta. Votar sin leer es decidir a ciegas."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.499,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Gobernar con votos no es simple. Mira el video completo de Polkadot en el canal."
+  }
+]

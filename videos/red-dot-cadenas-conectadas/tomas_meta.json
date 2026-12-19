@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.345,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Polkadot conecta muchas cadenas con una sola seguridad. Te explico cómo funciona."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.274,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Una cadena central coordina y protege. Las parachains hacen lo suyo y heredan esa seguridad."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.639,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como un edificio, la seguridad es de todos y cada oficina tiene su negocio."
+  },
+  {
+    "id": "04",
+    "duration_s": 7.86,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un usuario envía una operación en su parachain, la central la valida y un mensaje XCM la lleva a otra cadena."
+  },
+  {
+    "id": "05",
+    "duration_s": 7.279,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Con Polkadot, la seguridad es compartida y cada cadena se especializa. Sin Polkadot, cada red paga la suya y usa puentes."
+  },
+  {
+    "id": "06",
+    "duration_s": 7.617,
+    "score": 0.95,
+    "faltan": [],
+    "oido": "Cada cadena hace lo suyo. La central las protege a todas y XCM las comunica. Esa es la idea, ¿de a?"
+  },
+  {
+    "id": "07",
+    "duration_s": 5.934,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Muchas cadenas con una seguridad, una central que coordina y mensajes entre cadenas. Mirá el video completo en el canal."
+  }
+]

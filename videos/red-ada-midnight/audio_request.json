@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil veintiséis abrió Midnait, una red del mundo Cardano para usar datos sin mostrarlos."
+    },
+    {
+      "id": "02",
+      "text": "En una blocchéin pública todo queda a la vista. Para una empresa o un médico, eso es un problema."
+    },
+    {
+      "id": "03",
+      "text": "La idea es demostrar que algo es cierto sin revelar el dato. Por ejemplo, ser mayor de edad sin dar tu fecha."
+    },
+    {
+      "id": "04",
+      "text": "Su moneda salió a fines de dos mil veinticinco. La red arrancó en marzo de dos mil veintiséis y abrió al público ese mismo mes."
+    },
+    {
+      "id": "05",
+      "text": "Privado no es anónimo: mostrás lo que elegís, y a veces a un regulador. Es otro equilibrio."
+    },
+    {
+      "id": "06",
+      "text": "Es una red muy joven, con poco historial. Mirá cómo funciona antes de confiarle nada."
+    },
+    {
+      "id": "07",
+      "text": "La privacidad es un tema que crece. Mirá el video completo de Cardano en el canal."
+    }
+  ]
+}

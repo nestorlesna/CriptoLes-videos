@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.915,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cardano publica el paper, lo revisa la comunidad científica y recién después escribe el código. Te explico por qué."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.272,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Revisión por pares significa que otros expertos leen el diseño y buscan errores antes de que se programe."
+  },
+  {
+    "id": "03",
+    "duration_s": 12.354,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Primero el paper, después la revisión, después el código, y al final la red, en ese orden."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.413,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Otras redes lanzan rápido y arreglan después. Cardano investiga primero y lanza después. Cada ritmo tiene un costo."
+  },
+  {
+    "id": "05",
+    "duration_s": 8.291,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "gana menos errores de diseño, reglas más estables y auditoría pública. Eso da confianza a quien necesita previsibilidad."
+  },
+  {
+    "id": "06",
+    "duration_s": 7.187,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El costo llega tarde al mercado y atrae menos desarrolladores. Rigor no es lo mismo que velocidad."
+  },
+  {
+    "id": "07",
+    "duration_s": 6.136,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "paper, revisión y código, seguridad y estabilidad. El costo es la lentitud. Mira el video completo en el canal."
+  }
+]

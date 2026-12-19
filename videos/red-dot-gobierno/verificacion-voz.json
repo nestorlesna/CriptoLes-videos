@@ -1,0 +1,53 @@
+{
+ "01": {
+  "sha": "f980bb5cfb781f52dc451a565861972f386746d2",
+  "esperado": "En 2025, Polkadot hizo cuatrocientas setenta y cuatro votaciones en su propia cadena. ¿Cómo se decide así?",
+  "score": 0.947,
+  "faltan": [
+   "cuatrocientas"
+  ],
+  "oido": "En 2025, Polkadot hizo 474 votaciones en su propia cadena. ¿Cómo se decide así?"
+ },
+ "02": {
+  "sha": "21feb36d11617369d5887aa3c81d18d6288817f5",
+  "esperado": "Cualquiera propone un cambio, votan los poseedores de DOT y, si gana, el cambio se aplica solo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cualquiera propone un cambio, votan los poseedores de DOT y si gana el cambio se aplica solo."
+ },
+ "03": {
+  "sha": "5732cb72a1be07975bcdc2ef2a4a2c170c1500f3",
+  "esperado": "El voto se hace con monedas. Si aceptás bloquearlas más tiempo, tu voto pesa más.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El voto se hace con monedas, si aceptas bloquearlas más tiempo, tu voto pesa más."
+ },
+ "04": {
+  "sha": "c1b1c5a06d32794f31e55dcdd22071b3f9247870",
+  "esperado": "En 2025 hubo cuatrocientos setenta y cuatro referéndums, con mucho DOT en juego en cada votación.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2025 hubo 474 referéndums, con mucho DOT en juego en cada votación."
+ },
+ "05": {
+  "sha": "3df5bcff42d32d517c5b1d813374ef60a856f346",
+  "esperado": "A favor: todo queda a la vista. En contra: los que tienen más monedas pesan más, y pocos votan.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "A favor, todo queda a la vista, en contra los que tienen más monedas pesan más y pocos votan."
+ },
+ "06": {
+  "sha": "3f3597b6e0592a010e23de08559a5380de0e7041",
+  "esperado": "Si votás, leé la propuesta y mirá quién la presenta. Votar sin leer es decidir a ciegas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si votás, lee la propuesta y mira quién la presenta. Votar sin leer es decidir a ciegas."
+ },
+ "07": {
+  "sha": "47e5e2a6783bda87ef2bd0952eb880bce6ef2f94",
+  "esperado": "Gobernar con votos no es simple. Mirá el video completo de Polkadot en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Gobernar con votos no es simple. Mira el video completo de Polkadot en el canal."
+ }
+}

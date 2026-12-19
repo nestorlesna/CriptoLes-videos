@@ -1,0 +1,181 @@
+{
+  "slug": "red-ada-delegar-sin-entregar",
+  "titulo": "Delegar sin entregar tus monedas",
+  "nivel": "Redes",
+  "descripcion": "En Cardano delegás tu voto de participación a un pool, pero tus ADA no se mueven ni se bloquean. Cómo funciona y qué riesgos tiene.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cardano.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Delegar sin entregar tus monedas: el staking de Cardano | Cripto desde cero",
+    "descripcion": "DELEGAR SIN ENTREGAR TUS MONEDAS\n\nEn Cardano delegás tu voto de participación a un pool, pero tus ADA no se mueven ni se bloquean. Cómo funciona y qué riesgos tiene.\n\nEN ESTE VIDEO\n1. Qué es delegar\n2. El recorrido de una delegación\n3. Qué riesgos tiene\n\nLA IDEA CLAVE\nDelegar no es entregar: es dar tu voto.\n\nGLOSARIO\n- Pool: un operador que produce bloques por la red.\n- Delegación: asignar tu participación sin mover tus monedas.\n\nOJO CON\nLas recompensas varían y un pool puede fallar o retirarse.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Cardano #ADA #Staking #Delegación #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "cardano staking",
+      "delegar ada",
+      "delegación cardano",
+      "stake pools cardano",
+      "ouroboros",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Delegar",
+        "sin entregar"
+      ],
+      "sub": "Tus ADA no se mueven",
+      "icono": "billetera",
+      "orbita": [
+        "billetera",
+        "grupo",
+        "candado",
+        "check"
+      ],
+      "vo": "En Cardano podés delegar tu participación sin mover ni bloquear tus ADA. Te explico cómo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué es",
+        "delegar"
+      ],
+      "sub": "Dar tu voto, no tus monedas",
+      "icono": "grupo",
+      "orbita": [
+        "grupo",
+        "billetera",
+        "check",
+        "escudo"
+      ],
+      "vo": "Delegar es sumar tu participación a un pool que produce bloques. Tus monedas quedan en tu billetera."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "recorrido"
+      ],
+      "nodos": [
+        {
+          "icono": "billetera",
+          "label": "Elegís un pool",
+          "cue": "Elegís un pool"
+        },
+        {
+          "icono": "check",
+          "label": "Asignás tu voto",
+          "cue": "Asignás tu voto"
+        },
+        {
+          "icono": "computadora",
+          "label": "El pool produce",
+          "cue": "produce bloques"
+        },
+        {
+          "icono": "moneda",
+          "label": "Reparto",
+          "cue": "se reparten"
+        }
+      ],
+      "vo": "Elegís un pool. Asignás tu voto. El pool produce bloques. Y las recompensas se reparten."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como",
+        "un voto"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "check",
+        "label": "Votar",
+        "cue": "votar"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "persona",
+        "label": "Prestar la voz",
+        "cue": "prestás la voz"
+      },
+      "nota": {
+        "text": "Las monedas siguen siendo tuyas.",
+        "cue": "siguen siendo tuyas"
+      },
+      "vo": "Es como votar por un representante: prestás la voz, pero las monedas siguen siendo tuyas y podés cambiar cuando quieras."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "Tres",
+        "ventajas"
+      ],
+      "items": [
+        {
+          "text": "No bloqueás monedas",
+          "cue": "no bloqueás"
+        },
+        {
+          "text": "Podés cambiar de pool",
+          "cue": "cambiar de pool"
+        },
+        {
+          "text": "Recibís recompensas",
+          "cue": "recompensas"
+        }
+      ],
+      "vo": "Tres ventajas: no bloqueás monedas, podés cambiar de pool y recibís recompensas sin entregar la custodia."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo",
+        "con esto"
+      ],
+      "titulo": "Delegar tiene riesgos",
+      "items": [
+        {
+          "text": "Un pool puede fallar",
+          "cue": "puede fallar"
+        },
+        {
+          "text": "La recompensa no es fija",
+          "cue": "no es fija"
+        }
+      ],
+      "consejo": "Delegar no es invertir sin riesgo.",
+      "vo": "Un pool puede fallar y la recompensa no es fija. Delegar no es invertir sin riesgo."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Delegás tu voto, no tus ADA",
+          "cue": "tu voto"
+        },
+        {
+          "text": "Sin bloquear monedas",
+          "cue": "sin bloquear"
+        },
+        {
+          "text": "Las recompensas varían",
+          "cue": "varían"
+        }
+      ],
+      "proximo": "Cardano: despacio y con papers (video completo)",
+      "vo": "Delegás tu voto, no tus ADA. Sin bloquear monedas, aunque las recompensas varían. Mirá el video completo en el canal."
+    }
+  ]
+}

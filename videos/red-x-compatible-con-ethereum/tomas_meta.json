@@ -1,0 +1,53 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.254,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Muchas redes dicen ser compatibles con Ethereum. Suena técnico, pero te afecta cada vez que envías."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.94,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "usan la misma máquina virtual que Ethereum, así que los mismos programas funcionan casi sin cambios."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.194,
+    "score": 0.97,
+    "faltan": [],
+    "oido": "por ejemplo, BNB Chain, Polygon, la cadena de contratos de Avalanche y las capas 2 Ethereum."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.192,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La trampa, tu dirección se ve idéntica en todas, pero cada una es otra red, con su propio saldo."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.079,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Igual, programas y direcciones, distinto quien valida la seguridad y las reglas de cada red."
+  },
+  {
+    "id": "06",
+    "duration_s": 7.073,
+    "score": 0.875,
+    "faltan": [
+      "revisa"
+    ],
+    "oido": "al enviar. Revisar la red elegida. Con la misma dirección, puedes mandar a la red equivocada."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.503,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "compatible no es lo mismo. Cada red tiene su vídeo completo en el canal."
+  }
+]

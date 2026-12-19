@@ -1,0 +1,198 @@
+{
+  "slug": "red-avax-tres-cadenas",
+  "titulo": "Una red, tres cadenas",
+  "nivel": "Redes",
+  "descripcion": "Activos, validadores y contratos: por qué Avalanche separa el trabajo en tres cadenas y cómo se conectan.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Avalanche.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Una red, tres cadenas: X, P y C en Avalanche | Cripto desde cero",
+    "descripcion": "UNA RED, TRES CADENAS\n\nActivos, validadores y contratos: por qué Avalanche separa el trabajo en tres cadenas y cómo se conectan.\n\nEN ESTE VIDEO\n1. La X-Chain\n2. La P-Chain\n3. La C-Chain\n\nLA IDEA CLAVE\nCada cadena hace una tarea y todas comparten el mismo AVAX.\n\nGLOSARIO\n- X-Chain: la cadena para mover activos.\n- P-Chain: validadores, staking y registro de L1.\n- C-Chain: contratos compatibles con Ethereum.\n\nOJO CON\nMover valor entre cadenas agrega pasos y errores posibles.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Avalanche #AVAX #XChain #PChain #CChain #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "avalanche tres cadenas",
+      "x-chain p-chain c-chain",
+      "qué es la c-chain",
+      "cadenas de avalanche",
+      "avalanche explicado",
+      "avax",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Tres",
+        "cadenas"
+      ],
+      "sub": "Un solo AVAX",
+      "icono": "bloques",
+      "orbita": [
+        "billete",
+        "escudo",
+        "computadora",
+        "red"
+      ],
+      "vo": "Avalanche no es una sola cadena: tiene tres, y cada una hace una tarea distinta."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cada",
+        "tarea"
+      ],
+      "sub": "Su cadena",
+      "icono": "bloques",
+      "orbita": [
+        "intercambio",
+        "escudo",
+        "computadora",
+        "cadena"
+      ],
+      "vo": "La X-Chain mueve activos. La P-Chain coordina validadores. La C-Chain ejecuta contratos."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "hospital"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "Un hospital",
+        "cue": "hospital"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "bloques",
+        "label": "Tres áreas",
+        "cue": "tres áreas"
+      },
+      "nota": {
+        "text": "Comparten el edificio.",
+        "cue": "mismo edificio"
+      },
+      "vo": "Es como un hospital: tres áreas trabajan separadas, pero comparten el mismo edificio."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Mover",
+        "valor"
+      ],
+      "nodos": [
+        {
+          "icono": "intercambio",
+          "label": "Activos",
+          "cue": "Activos"
+        },
+        {
+          "icono": "escudo",
+          "label": "Validadores",
+          "cue": "Validadores"
+        },
+        {
+          "icono": "computadora",
+          "label": "Contratos",
+          "cue": "Contratos"
+        },
+        {
+          "icono": "check",
+          "label": "Resultado",
+          "cue": "Resultado"
+        }
+      ],
+      "vo": "La X-Chain mueve activos. La P-Chain registra validadores. La C-Chain ejecuta contratos. El resultado llega a la aplicación."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Una",
+        "o tres"
+      ],
+      "a": {
+        "titulo": "Avalanche",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Cada cadena se especializa",
+            "cue": "se especializa"
+          },
+          {
+            "text": "C-Chain compatible con EVM",
+            "cue": "compatible con EVM"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Una sola cadena",
+        "icono": "bloque",
+        "items": [
+          {
+            "text": "Todo compite por espacio",
+            "cue": "compite"
+          },
+          {
+            "text": "Más simple de usar",
+            "cue": "más simple"
+          }
+        ]
+      },
+      "vo": "Con tres cadenas, cada una se especializa y la C-Chain es compatible con EVM. Con una sola, todo compite, pero es más simple."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "La idea",
+        "en tres"
+      ],
+      "items": [
+        {
+          "text": "Un solo AVAX las conecta",
+          "cue": "un solo AVAX"
+        },
+        {
+          "text": "Mover valor cuesta pasos",
+          "cue": "mover valor"
+        },
+        {
+          "text": "Hay que entender la cadena",
+          "cue": "entender la cadena"
+        }
+      ],
+      "vo": "Un solo AVAX las conecta, mover valor cuesta pasos y conviene entender la cadena antes de operar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Activos en la X-Chain",
+          "cue": "Activos"
+        },
+        {
+          "text": "Validadores en la P-Chain",
+          "cue": "Validadores"
+        },
+        {
+          "text": "Contratos en la C-Chain",
+          "cue": "Contratos"
+        }
+      ],
+      "proximo": "Avalanche: una red para cada uno (video completo)",
+      "vo": "Activos en la X-Chain, validadores en la P-Chain y contratos en la C-Chain. Tres tareas, una red. Mirá el video completo."
+    }
+  ]
+}

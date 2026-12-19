@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En Sui no guardás un saldo: cada moneda, entrada o personaje es un objeto con dueño y versión."
+    },
+    {
+      "id": "02",
+      "text": "Cada objeto tiene un identificador, un dueño y una versión que cambia cuando se modifica."
+    },
+    {
+      "id": "03",
+      "text": "Es como una ficha que se mueve de mano en mano: no se resta de un saldo, cambia de dueño."
+    },
+    {
+      "id": "04",
+      "text": "Etérium guarda saldos en cuentas y contratos. Sui guarda cada activo como objeto, y dos objetos distintos van en paralelo."
+    },
+    {
+      "id": "05",
+      "text": "Firmás la operación, el objeto cambia de dueño y su versión avanza. La red sabe exactamente qué ficha se movió."
+    },
+    {
+      "id": "06",
+      "text": "Cada activo es una ficha con dueño y versión. Se mueve sin un saldo global que todos compartan."
+    },
+    {
+      "id": "07",
+      "text": "Objetos en lugar de cuentas, con dueño y versión. Eso permite paralelismo. Mirá el video completo en el canal."
+    }
+  ]
+}

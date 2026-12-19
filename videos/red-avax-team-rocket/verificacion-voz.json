@@ -1,0 +1,55 @@
+{
+ "01": {
+  "sha": "afe99f16aa468879b9303fbe96cf30bf76a8d5aa",
+  "esperado": "En 2018 apareció un documento sobre consenso firmado por Team Rocket. Sí, como los villanos de los dibujitos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2018 apareció un documento sobre consenso firmado por Team Rocket. Sí, como los villanos de los dibujitos."
+ },
+ "02": {
+  "sha": "26e2037cbfb7227d372a94939a596e54ee47b1ac",
+  "esperado": "El documento proponía una familia nueva de consensos. No tenía autor a la vista: solo el seudónimo.",
+  "score": 0.941,
+  "faltan": [
+   "seudonimo"
+  ],
+  "oido": "El documento proponía una familia nueva de consensos. No tenía autor a la vista, solo el pseudónimo."
+ },
+ "03": {
+  "sha": "31346dae8ae62e218d67297295b5a3364633faf6",
+  "esperado": "Del paper de 2018, un profesor de Cornell, Emin Gün Sirer, tomó la idea, fundó una empresa y en 2020 lanzó la red.",
+  "score": 0.943,
+  "faltan": [],
+  "oido": "Del paper de 2018, un profesor de Cornell, Emingun Sirer, tomó la idea, fundó una empresa y en 2020 lanzó la red."
+ },
+ "04": {
+  "sha": "0173d6709a2470abc655bd4776f0039121959b9a",
+  "esperado": "La idea central: preguntar a muestras chicas y al azar, repetidas muchas veces, hasta que todos coinciden.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La idea central, preguntar a muestras chicas y al azar, repetidas muchas veces hasta que todos coinciden."
+ },
+ "05": {
+  "sha": "7d31b620349e9b859fbb112ee81365380765058a",
+  "esperado": "Como con Satoshi, la idea vino con seudónimo. La diferencia: acá alguien con nombre la llevó a una red.",
+  "score": 0.947,
+  "faltan": [
+   "seudonimo"
+  ],
+  "oido": "Como con Satoshi, la idea vino con pseudónimo. La diferencia, acá alguien con nombre la llevó a una red."
+ },
+ "06": {
+  "sha": "1304238d11381cb8a227e82951cfb86452a4a5b5",
+  "esperado": "El autor no prueba nada. Lo que importa es si la idea funciona en la práctica, no el nombre que la firma.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El autor no prueba nada, lo que importa es si la idea funciona en la práctica, no el nombre que la firma."
+ },
+ "07": {
+  "sha": "01d17d0cfeda0f074de7db690e16858f5d7e67b7",
+  "esperado": "Una red que nació de un documento. Mirá el video completo de Avalanche en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una red que nació de un documento. Mira el video completo de Avalanche en el canal."
+ }
+}

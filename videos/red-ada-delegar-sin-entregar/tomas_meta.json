@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.748,
+    "score": 0.867,
+    "faltan": [],
+    "oido": "En Cardano podés delegar tu participación sin mover ni bloquear tu sada. Te explico cómo."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.743,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Delegar es sumar tu participación a un pool que produce bloques. Tus monedas quedan en tu billetera."
+  },
+  {
+    "id": "03",
+    "duration_s": 8.008,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Elegís un pool, asignás tu voto, el pool produce bloques y las recompensas se reparten."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.908,
+    "score": 0.95,
+    "faltan": [],
+    "oido": "Es como votar por un representante, prestas la voz, pero las monedas siguen siendo tuyas y puedes cambiar cuando quieras."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.313,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Tres ventajas, no bloqueas monedas, podes cambiar de pool y recibís recompensas sin entregar la custodia."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.415,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un pool puede fallar y la recompensa no es fija. Delegar no es invertir sin riesgo."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.666,
+    "score": 0.9,
+    "faltan": [],
+    "oido": "Delegas tu voto, no tu sada, sin bloquear monedas aunque las recompensas varían. Mirá el video completo en el canal."
+  }
+]

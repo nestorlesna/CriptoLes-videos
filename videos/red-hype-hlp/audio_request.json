@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En Jáiperlicuid hay un fondo al que cualquiera puede aportar. Hace de contraparte de los que operan."
+    },
+    {
+      "id": "02",
+      "text": "El fondo compra y vende para que siempre haya contraparte, y se queda con las posiciones liquidadas."
+    },
+    {
+      "id": "03",
+      "text": "Suele ganar con comisiones y diferencias de precio. Pero si el mercado salta de golpe, pierde."
+    },
+    {
+      "id": "04",
+      "text": "En marzo de dos mil veinticinco, una posición gigante se liquidó y el fondo perdió unos cuatro millones de dólares en un día."
+    },
+    {
+      "id": "05",
+      "text": "Es como ser la banca: casi siempre cobra, pero hay días en que le toca pagar premios grandes."
+    },
+    {
+      "id": "06",
+      "text": "Aportar al fondo no es una cuenta de ahorro: podés perder y no hay garantía. Esto es para entender."
+    },
+    {
+      "id": "07",
+      "text": "Alguien siempre está del otro lado. Mirá el video completo de Jáiperlicuid en el canal."
+    }
+  ]
+}

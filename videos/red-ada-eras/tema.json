@@ -1,0 +1,171 @@
+{
+  "slug": "red-ada-eras",
+  "titulo": "Las eras de Cardano",
+  "nivel": "Redes",
+  "descripcion": "Byron, Shelley, Alonzo, Vasil, Chang: Cardano avanza por eras con nombres de personas. Qué trajo cada una.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Cardano. Tanda 2 (2026-12-06). Voz a vigilar: Byron, Shelley, Alonzo, Vasil, Chang, Plomin, van Rossem.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Las eras de Cardano 📜 De Byron a van Rossem | Cripto desde cero",
+    "descripcion": "📜 LAS ERAS DE CARDANO\n\nCardano bautiza cada etapa con el nombre de un poeta, un científico o un matemático. Y cada nombre trae un cambio.\n\n📚 EN ESTE VIDEO\n1️⃣ Las primeras\n2️⃣ Las siguientes\n3️⃣ Votada por todos\n4️⃣ Como un libro\n\n💡 LA IDEA CLAVE\nCada era con nombre trajo un cambio: la red, el reparto, los contratos y el gobierno.\n\n📖 GLOSARIO\n• Era: etapa del desarrollo de Cardano con un nombre propio.\n• Actualización: cambio de las reglas de la red.\n\n⚠️ OJO CON\nLo anunciado no es lo hecho: mirá lo que ya funciona, no las fechas de lo que viene.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Cardano #ADA #Historia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "eras de cardano",
+      "byron",
+      "shelley",
+      "alonzo",
+      "chang",
+      "historia de cardano",
+      "cardano en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Poetas y",
+        "científicos"
+      ],
+      "sub": "Las eras de Cardano",
+      "icono": "libro",
+      "orbita": [
+        "libro",
+        "reloj",
+        "foco",
+        "persona"
+      ],
+      "vo": "Cardano bautiza cada etapa con el nombre de un poeta, un científico o un matemático. Y cada nombre trae un cambio."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Las",
+        "primeras"
+      ],
+      "nodos": [
+        {
+          "icono": "libro",
+          "label": "Byron, 2017",
+          "cue": "Byron"
+        },
+        {
+          "icono": "grupo",
+          "label": "Shelley, 2020",
+          "cue": "Shelley"
+        },
+        {
+          "icono": "computadora",
+          "label": "Alonzo, 2021",
+          "cue": "Alonzo"
+        }
+      ],
+      "vo": "Con Byron, en 2017, nació la red. Con Shelley, en 2020, se repartió entre miles. Con Alonzo llegaron los contratos."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Las",
+        "siguientes"
+      ],
+      "nodos": [
+        {
+          "icono": "cohete",
+          "label": "Vasil, 2022",
+          "cue": "Vasil"
+        },
+        {
+          "icono": "balanza",
+          "label": "Chang, 2024",
+          "cue": "Chang"
+        },
+        {
+          "icono": "check",
+          "label": "Plomin, 2025",
+          "cue": "Plomin"
+        }
+      ],
+      "vo": "Vasil mejoró la velocidad en 2022. Chang, en 2024, trajo el gobierno en cadena, y Plomin lo completó en 2025."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EN 2026",
+      "head": [
+        "Votada",
+        "por todos"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "van Rossem",
+          "cue": "van Rossem"
+        },
+        {
+          "text": "Primera votada",
+          "cue": "votada"
+        }
+      ],
+      "vo": "En 2026 llegó van Rossem, la primera actualización votada por representantes, operadores y comité."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "libro"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "Un libro"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "etiqueta",
+        "label": "Capítulos con nombre",
+        "cue": "capítulos"
+      },
+      "nota": "Cada **capítulo** suma algo.",
+      "vo": "Es como un libro con capítulos con nombre: cada uno agrega algo y no se salta el anterior."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Ojo con",
+        "el ruido"
+      ],
+      "titulo": "Una era no es una promesa",
+      "items": [
+        {
+          "text": "Las fechas se mueven",
+          "cue": "fechas"
+        },
+        {
+          "text": "Mirá lo que ya está",
+          "cue": "funcionando"
+        }
+      ],
+      "consejo": "Lo anunciado **no es** lo hecho.",
+      "vo": "Ojo: las fechas de lo que viene se mueven. Mirá lo que ya está funcionando, no lo anunciado."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "De Byron a Plomin",
+        "Contratos y gobierno",
+        "Votada en 2026"
+      ],
+      "proximo": "Cardano: despacio y con papers (video completo)",
+      "vo": "Una red con calendario de libro. Mirá el video completo de Cardano en el canal."
+    }
+  ]
+}

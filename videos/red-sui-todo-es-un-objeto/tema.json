@@ -1,0 +1,198 @@
+{
+  "slug": "red-sui-todo-es-un-objeto",
+  "titulo": "Todo es un objeto",
+  "nivel": "Redes",
+  "descripcion": "Sui no guarda un saldo global: cada moneda, entrada o personaje es un objeto con dueño y versión.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Sui.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Todo es un objeto: la idea central de Sui | Cripto desde cero",
+    "descripcion": "TODO ES UN OBJETO\n\nSui no guarda un saldo global: cada moneda, entrada o personaje es un objeto con dueño y versión.\n\nEN ESTE VIDEO\n1. Una ficha, no un saldo\n2. Dueño, ID y versión\n3. Por qué permite paralelismo\n\nLA IDEA CLAVE\nCada activo existe por separado y se mueve de dueño en dueño.\n\nGLOSARIO\n- Objeto: la unidad básica de datos en Sui.\n- Versión: el número que cambia cada vez que el objeto se modifica.\n\nOJO CON\nEl modelo es más difícil de programar que una simple cuenta con saldo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sui #SUI #Objetos #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "sui objetos",
+      "qué es sui",
+      "modelo de objetos sui",
+      "sui explicado",
+      "blockchain sui",
+      "move sui",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Todo es",
+        "un objeto"
+      ],
+      "sub": "La idea de Sui",
+      "icono": "moneda",
+      "orbita": [
+        "moneda",
+        "billetera",
+        "llave",
+        "bloques"
+      ],
+      "vo": "En Sui no guardás un saldo: cada moneda, entrada o personaje es un objeto con dueño y versión."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Una ficha",
+        "con dueño"
+      ],
+      "sub": "No un saldo",
+      "icono": "billetera",
+      "orbita": [
+        "billetera",
+        "moneda",
+        "etiqueta",
+        "llave"
+      ],
+      "vo": "Cada objeto tiene un identificador, un dueño y una versión que cambia cuando se modifica."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como",
+        "fichas"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "moneda",
+        "label": "Una ficha",
+        "cue": "ficha"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "billetera",
+        "label": "Cambia de dueño",
+        "cue": "cambia de dueño"
+      },
+      "nota": {
+        "text": "Se mueve, no se resta.",
+        "cue": "se mueve"
+      },
+      "vo": "Es como una ficha que se mueve de mano en mano: no se resta de un saldo, cambia de dueño."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Cuenta",
+        "u objeto"
+      ],
+      "a": {
+        "titulo": "Ethereum",
+        "icono": "persona",
+        "items": [
+          {
+            "text": "Saldo en una cuenta",
+            "cue": "saldos en cuentas"
+          },
+          {
+            "text": "Un contrato lo actualiza",
+            "cue": "contrato"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Sui",
+        "icono": "moneda",
+        "items": [
+          {
+            "text": "Cada activo es un objeto",
+            "cue": "cada activo"
+          },
+          {
+            "text": "Dos objetos van en paralelo",
+            "cue": "en paralelo"
+          }
+        ]
+      },
+      "vo": "Ethereum guarda saldos en cuentas y contratos. Sui guarda cada activo como objeto, y dos objetos distintos van en paralelo."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Qué",
+        "cambia"
+      ],
+      "nodos": [
+        {
+          "icono": "llave",
+          "label": "Firma",
+          "cue": "firmás"
+        },
+        {
+          "icono": "moneda",
+          "label": "Objeto",
+          "cue": "objeto"
+        },
+        {
+          "icono": "persona",
+          "label": "Dueño",
+          "cue": "dueño"
+        },
+        {
+          "icono": "reloj",
+          "label": "Versión",
+          "cue": "versión"
+        }
+      ],
+      "vo": "Firmás la operación, el objeto cambia de dueño y su versión avanza. La red sabe exactamente qué ficha se movió."
+    },
+    {
+      "kind": "claves",
+      "head": [
+        "La idea",
+        "en tres"
+      ],
+      "items": [
+        {
+          "text": "Cada activo es una ficha",
+          "cue": "cada activo"
+        },
+        {
+          "text": "Tiene dueño y versión",
+          "cue": "dueño y versión"
+        },
+        {
+          "text": "Se mueve sin saldo global",
+          "cue": "saldo global"
+        }
+      ],
+      "vo": "Cada activo es una ficha con dueño y versión. Se mueve sin un saldo global que todos compartan."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Objetos, no cuentas",
+          "cue": "objetos"
+        },
+        {
+          "text": "Dueño y versión",
+          "cue": "dueño y versión"
+        },
+        {
+          "text": "Paralelismo",
+          "cue": "paralelismo"
+        }
+      ],
+      "proximo": "Sui: todo es un objeto (video completo)",
+      "vo": "Objetos en lugar de cuentas, con dueño y versión. Eso permite paralelismo. Mirá el video completo en el canal."
+    }
+  ]
+}

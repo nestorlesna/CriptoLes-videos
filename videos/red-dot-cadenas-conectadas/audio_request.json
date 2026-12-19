@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Pólcadot conecta muchas cadenas con una sola seguridad. Te explico cómo funciona."
+    },
+    {
+      "id": "02",
+      "text": "Una cadena central coordina y protege. Las paracheins hacen lo suyo y heredan esa seguridad."
+    },
+    {
+      "id": "03",
+      "text": "Es como un edificio: la seguridad es de todos y cada oficina tiene su negocio."
+    },
+    {
+      "id": "04",
+      "text": "Un usuario envía una operación en su parachein. La central la valida. Y un mensaje equis ce eme la lleva a otra cadena."
+    },
+    {
+      "id": "05",
+      "text": "Con Pólcadot, la seguridad es compartida y cada cadena se especializa. Sin Pólcadot, cada red paga la suya y usa puentes."
+    },
+    {
+      "id": "06",
+      "text": "Cada cadena hace lo suyo, la central las protege a todas y equis ce eme las comunica. Esa es la idea."
+    },
+    {
+      "id": "07",
+      "text": "Muchas cadenas con una seguridad, una central que coordina y mensajes entre cadenas. Mirá el video completo en el canal."
+    }
+  ]
+}

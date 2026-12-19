@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil dieciocho apareció un documento sobre consenso firmado por Tim Róket. Sí, como los villanos de los dibujitos."
+    },
+    {
+      "id": "02",
+      "text": "El documento proponía una familia nueva de consensos. No tenía autor a la vista: solo el seudónimo."
+    },
+    {
+      "id": "03",
+      "text": "Del paper de dos mil dieciocho, un profesor de Cornél, Emin Gün Sirer, tomó la idea, fundó una empresa y en dos mil veinte lanzó la red."
+    },
+    {
+      "id": "04",
+      "text": "La idea central: preguntar a muestras chicas y al azar, repetidas muchas veces, hasta que todos coinciden."
+    },
+    {
+      "id": "05",
+      "text": "Como con Satoshi, la idea vino con seudónimo. La diferencia: acá alguien con nombre la llevó a una red."
+    },
+    {
+      "id": "06",
+      "text": "El autor no prueba nada. Lo que importa es si la idea funciona en la práctica, no el nombre que la firma."
+    },
+    {
+      "id": "07",
+      "text": "Una red que nació de un documento. Mirá el video completo de Ávalanch en el canal."
+    }
+  ]
+}

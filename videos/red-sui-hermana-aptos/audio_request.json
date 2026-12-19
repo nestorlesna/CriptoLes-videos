@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Féisbuk quiso crear su propia moneda y fracasó. De ese fracaso nacieron dos blockchains distintas."
+    },
+    {
+      "id": "02",
+      "text": "En dos mil diecinueve se anunció Libra. Después se llamó Diem. Y a principios de dos mil veintidós, el proyecto se cerró y se vendió."
+    },
+    {
+      "id": "03",
+      "text": "Quedaron ingenieros con experiencia y un lenguaje de programación, Muv, pensado para activos."
+    },
+    {
+      "id": "04",
+      "text": "Sui apostó a que todo sea un objeto. Aptos se quedó más cerca del diseño original de Diem."
+    },
+    {
+      "id": "05",
+      "text": "Es como una banda que se separa y sus músicos arman dos bandas nuevas, con otro sonido."
+    },
+    {
+      "id": "06",
+      "text": "Que venga de una gran empresa no la vuelve segura. Mirá cómo funciona hoy, no de dónde viene."
+    },
+    {
+      "id": "07",
+      "text": "Un fracaso que dejó dos redes. Mirá el video completo de Sui en el canal."
+    }
+  ]
+}

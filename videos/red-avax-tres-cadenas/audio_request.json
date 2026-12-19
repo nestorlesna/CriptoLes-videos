@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Ávalanch no es una sola cadena: tiene tres, y cada una hace una tarea distinta."
+    },
+    {
+      "id": "02",
+      "text": "La equis chein mueve activos. La pi chein coordina validadores. La ci chein ejecuta contratos."
+    },
+    {
+      "id": "03",
+      "text": "Es como un hospital: tres áreas trabajan separadas, pero comparten el mismo edificio."
+    },
+    {
+      "id": "04",
+      "text": "La equis chein mueve activos. La pi chein registra validadores. La ci chein ejecuta contratos. El resultado llega a la aplicación."
+    },
+    {
+      "id": "05",
+      "text": "Con tres cadenas, cada una se especializa y la ci chein es compatible con e ve eme. Con una sola, todo compite, pero es más simple."
+    },
+    {
+      "id": "06",
+      "text": "Un solo AVAX las conecta, mover valor cuesta pasos y conviene entender la cadena antes de operar."
+    },
+    {
+      "id": "07",
+      "text": "Activos en la equis chein, validadores en la pi chein y contratos en la ci chein. Tres tareas, una red. Mirá el video completo."
+    }
+  ]
+}

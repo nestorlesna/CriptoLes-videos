@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Mandaste un pago. ¿En qué momento ya no se puede deshacer? Eso se llama finalidad."
+    },
+    {
+      "id": "02",
+      "text": "Finalidad es el momento en que un pago ya no se puede deshacer. Es lo que espera quien cobra."
+    },
+    {
+      "id": "03",
+      "text": "En Bitcoin se suele esperar cerca de una hora. En Ávalanch, la finalidad llega en uno o dos segundos."
+    },
+    {
+      "id": "04",
+      "text": "Ojo: en las dos es probabilística. Revertir un pago es posible, pero tan improbable que se considera final."
+    },
+    {
+      "id": "05",
+      "text": "Es como la diferencia entre efectivo y un cheque: hasta que se acredita, puede rebotar."
+    },
+    {
+      "id": "06",
+      "text": "Al cobrar montos grandes, esperá la finalidad de esa red. Cada red tiene su tiempo."
+    },
+    {
+      "id": "07",
+      "text": "Rápido sirve si es final. Mirá el video completo de Ávalanch en el canal."
+    }
+  ]
+}

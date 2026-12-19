@@ -1,0 +1,56 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.214,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Con apalancamiento, 100 dólares pueden mover mil. Una caída del 10% puede borrar todo tu margen."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.474,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El apalancamiento multiplica el tamaño de la posición y también la pérdida. No cambia la dirección del mercado."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.479,
+    "score": 0.905,
+    "faltan": [
+      "dolares",
+      "mueven"
+    ],
+    "oido": "$100 de garantía mueve en una posición de 1000. El mercado se mueve sobre 1000, pero tu riesgo sale de 100."
+  },
+  {
+    "id": "04",
+    "duration_s": 7.394,
+    "score": 0.955,
+    "faltan": [
+      "depositas"
+    ],
+    "oido": "Deposita 100, abris una posición de 1000 y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida."
+  },
+  {
+    "id": "05",
+    "duration_s": 7.679,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Sin apalancamiento, una caída del 10% te deja 90, con 10 veces, esa misma caída borra los 100."
+  },
+  {
+    "id": "06",
+    "duration_s": 7.111,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La liquidación puede pasar en segundos. Las comisiones y el margen de mantenimiento cuentan. No hay botón de deshacer."
+  },
+  {
+    "id": "07",
+    "duration_s": 6.404,
+    "score": 0.941,
+    "faltan": [],
+    "oido": "El apalancamiento multiplica y una caída borra en margen. La liquidación no avisa. Mira el video completo."
+  }
+]

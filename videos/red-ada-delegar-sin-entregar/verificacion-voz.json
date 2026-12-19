@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "f063a579472e2ce0f27b25b4aed92c32769f7871",
+  "esperado": "En Cardano podés delegar tu participación sin mover ni bloquear tus ADA. Te explico cómo.",
+  "score": 0.867,
+  "faltan": [],
+  "oido": "En Cardano podés delegar tu participación sin mover ni bloquear tu sada. Te explico cómo."
+ },
+ "02": {
+  "sha": "d579194d9b65e800f503589e05fc976e49d23bba",
+  "esperado": "Delegar es sumar tu participación a un pool que produce bloques. Tus monedas quedan en tu billetera.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Delegar es sumar tu participación a un pool que produce bloques. Tus monedas quedan en tu billetera."
+ },
+ "03": {
+  "sha": "65365443771e4a2de8885bf523e2bc3053b7e202",
+  "esperado": "Elegís un pool. Asignás tu voto. El pool produce bloques. Y las recompensas se reparten.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Elegís un pool, asignás tu voto, el pool produce bloques y las recompensas se reparten."
+ },
+ "04": {
+  "sha": "39a24e40a761bfaffc4424ea5e4fbd3c5a30a083",
+  "esperado": "Es como votar por un representante: prestás la voz, pero las monedas siguen siendo tuyas y podés cambiar cuando quieras.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "Es como votar por un representante, prestas la voz, pero las monedas siguen siendo tuyas y puedes cambiar cuando quieras."
+ },
+ "05": {
+  "sha": "17af3133d14d7b00f717de2581c1a355a3996698",
+  "esperado": "Tres ventajas: no bloqueás monedas, podés cambiar de pool y recibís recompensas sin entregar la custodia.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tres ventajas, no bloqueas monedas, podes cambiar de pool y recibís recompensas sin entregar la custodia."
+ },
+ "06": {
+  "sha": "e17ff8ccb3d5b20c8d59b45e85df154b8982232c",
+  "esperado": "Un pool puede fallar y la recompensa no es fija. Delegar no es invertir sin riesgo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un pool puede fallar y la recompensa no es fija. Delegar no es invertir sin riesgo."
+ },
+ "07": {
+  "sha": "9aa83116ebed9e2a2130295b1f1740483c9dae16",
+  "esperado": "Delegás tu voto, no tus ADA. Sin bloquear monedas, aunque las recompensas varían. Mirá el video completo en el canal.",
+  "score": 0.9,
+  "faltan": [],
+  "oido": "Delegas tu voto, no tu sada, sin bloquear monedas aunque las recompensas varían. Mirá el video completo en el canal."
+ }
+}

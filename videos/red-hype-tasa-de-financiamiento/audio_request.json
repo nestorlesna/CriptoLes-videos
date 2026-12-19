@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Un perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto."
+    },
+    {
+      "id": "02",
+      "text": "Como no hay fecha de cierre, el precio del perpetuo se puede alejar del precio real del activo."
+    },
+    {
+      "id": "03",
+      "text": "Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros. Y el precio se vuelve a acercar."
+    },
+    {
+      "id": "04",
+      "text": "Si está más caro, paga el que apuesta a la suba. Si está más barato, paga el que apuesta a la baja."
+    },
+    {
+      "id": "05",
+      "text": "Es como un alquiler periódico: mientras la posición está abierta, puede costarte plata todo el tiempo."
+    },
+    {
+      "id": "06",
+      "text": "Esa tasa puede ir comiéndote el margen, y con apalancamiento más rápido. Esto es para entender, no para operar."
+    },
+    {
+      "id": "07",
+      "text": "Un costo que muchos no ven. Mirá el video completo de Jáiperlicuid en el canal."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Un día de dos mil veinte, quien tenía un DOT pasó a tener cien. No se hizo más rico. Te explico por qué."
+    },
+    {
+      "id": "02",
+      "text": "Había diez millones de DOT y pasaron a ser mil millones. Cada uno se partió en cien."
+    },
+    {
+      "id": "03",
+      "text": "Es como cortar la misma pizza en más porciones: tenés más pedazos, pero no más pizza."
+    },
+    {
+      "id": "04",
+      "text": "Se hizo para tener unidades más cómodas y no andar con tantos decimales. Fue un cambio de cuentas, no de valor."
+    },
+    {
+      "id": "05",
+      "text": "Antes tenías un DOT. Después, cien DOT. Tu parte del total era exactamente la misma."
+    },
+    {
+      "id": "06",
+      "text": "Si ves cantidades de antes de dos mil veinte, dividilas por cien antes de comparar. Mirá siempre la unidad."
+    },
+    {
+      "id": "07",
+      "text": "Más monedas no es más valor. Mirá el video completo de Pólcadot en el canal."
+    }
+  ]
+}

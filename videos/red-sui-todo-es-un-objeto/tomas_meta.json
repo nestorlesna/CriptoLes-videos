@@ -1,0 +1,53 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.266,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En Sui no guardas un saldo, cada moneda, entrada o personaje es un objeto con dueño y versión."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.304,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cada objeto tiene un identificador, un dueño y una versión que cambia cuando se modifica."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.379,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como una ficha que se mueve de mano en mano, no se resta de un saldo, cambia de dueño."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.603,
+    "score": 0.95,
+    "faltan": [],
+    "oido": "Ethereum guarda saldos en cuentas y contratos, suy guarda cada activo como objeto y dos objetos distintos van en paralelo."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.886,
+    "score": 0.95,
+    "faltan": [
+      "red"
+    ],
+    "oido": "Firmas la operación, el objeto cambia de dueño y su versión avanza. La vet sabe exactamente que ficha se movió."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.091,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cada activo es una ficha con dueño y versión, se mueve sin un saldo global que todos compartan."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.325,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "objetos en lugar de cuentas con dueño y versión. Eso permite paralelismo. Mira el video completo en el canal."
+  }
+]

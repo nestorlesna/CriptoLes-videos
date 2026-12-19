@@ -1,0 +1,196 @@
+{
+  "slug": "red-hype-libro-en-la-cadena",
+  "titulo": "Un libro de órdenes dentro de la cadena",
+  "nivel": "Redes",
+  "descripcion": "Compradores y vendedores en una lista pública, en vez de un fondo automático. Qué gana y qué arriesga.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Hyperliquid.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Un libro de órdenes dentro de la cadena: cómo funciona Hyperliquid | Cripto desde cero",
+    "descripcion": "EL LIBRO ES PÚBLICO\n\nHyperliquid no esconde el libro de órdenes: cada compra y cada venta vive en la cadena y cualquiera puede auditarla.\n\nEN ESTE VIDEO\n1. Qué es un libro de órdenes\n2. Cómo se cruza una operación\n3. Qué gana y qué arriesga\n\nLA IDEA CLAVE\nEl motor de trading vive dentro de la cadena, no en un servidor privado.\n\nGLOSARIO\n- Libro de órdenes: lista de compras y ventas pendientes.\n- Cruce: encuentro entre una orden de compra y una de venta.\n- Finalidad: momento en que una operación ya no se puede deshacer.\n\nOJO CON\nLa transparencia no elimina el riesgo ni la posibilidad de una intervención de los validadores.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Hyperliquid #LibroDeÓrdenes #HyperCore #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "libro de órdenes",
+      "order book",
+      "hyperliquid",
+      "hypercore",
+      "exchange descentralizado",
+      "trading onchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Libro",
+        "en cadena"
+      ],
+      "sub": "Compras y ventas a la vista",
+      "icono": "libro",
+      "orbita": [
+        "libro",
+        "intercambio",
+        "red",
+        "check"
+      ],
+      "vo": "Hyperliquid no esconde el libro de órdenes: cada compra y cada venta vive en la cadena y cualquiera puede auditarla."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "es"
+      ],
+      "sub": "Una lista pública",
+      "icono": "libro",
+      "orbita": [
+        "libro",
+        "etiqueta",
+        "moneda",
+        "intercambio"
+      ],
+      "vo": "Es una lista de órdenes de compra y venta. El motor las cruza por precio y por orden de llegada."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como",
+        "una subasta"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Una subasta",
+        "cue": "subasta"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "libro",
+        "label": "Un libro abierto",
+        "cue": "libro abierto"
+      },
+      "nota": {
+        "text": "Todos ven las órdenes, no siempre ven quién está detrás.",
+        "cue": "no siempre ven quién"
+      },
+      "vo": "Es como una subasta con el libro abierto: todos ven las órdenes, aunque no siempre ven quién está detrás de cada una."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "se cruza"
+      ],
+      "nodos": [
+        {
+          "icono": "celular",
+          "label": "Firmás",
+          "cue": "Firmás"
+        },
+        {
+          "icono": "red",
+          "label": "Consenso",
+          "cue": "consenso"
+        },
+        {
+          "icono": "intercambio",
+          "label": "Cruce",
+          "cue": "la cruza"
+        },
+        {
+          "icono": "check",
+          "label": "Final",
+          "cue": "final"
+        }
+      ],
+      "vo": "Firmás la orden, entra al consenso, el motor la cruza y queda final en un bloque. No hay un libro escondido en un servidor."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Privado",
+        "o público"
+      ],
+      "a": {
+        "titulo": "Exchange central",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Libro privado",
+            "cue": "privado"
+          },
+          {
+            "text": "Confías en la empresa",
+            "cue": "empresa"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Hyperliquid",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Libro en la cadena",
+            "cue": "en la cadena"
+          },
+          {
+            "text": "Cualquiera lo audita",
+            "cue": "auditable"
+          }
+        ]
+      },
+      "vo": "En un exchange central el libro es privado y confiás en la empresa. En Hyperliquid está en la cadena y es auditable."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Transparente no es gratis",
+      "items": [
+        {
+          "text": "El riesgo sigue existiendo",
+          "cue": "riesgo"
+        },
+        {
+          "text": "La velocidad cuesta infraestructura",
+          "cue": "infraestructura"
+        },
+        {
+          "text": "Los validadores pueden intervenir",
+          "cue": "intervenir"
+        }
+      ],
+      "consejo": "Ver el libro no elimina el riesgo.",
+      "vo": "La transparencia no elimina el riesgo. La velocidad cuesta infraestructura y los validadores pueden intervenir en una crisis."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Libro público",
+          "cue": "libro"
+        },
+        {
+          "text": "Motor dentro de la cadena",
+          "cue": "motor"
+        },
+        {
+          "text": "Riesgo y gobernanza siguen ahí",
+          "cue": "gobernanza"
+        }
+      ],
+      "proximo": "Hyperliquid: una red para derivados (video completo)",
+      "vo": "El libro es público y el motor vive en la cadena, pero el riesgo y la gobernanza siguen ahí. Mirá el video completo."
+    }
+  ]
+}

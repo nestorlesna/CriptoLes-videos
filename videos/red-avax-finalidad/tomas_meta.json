@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.747,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "¿Mandaste un pago? ¿En qué momento ya no se puede deshacer? Eso se llama finalidad."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.077,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Finalidad es el momento en que un pago ya no se puede deshacer, es lo que espera quien cobra."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.35,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En Bitcoin se suele esperar cerca de una hora, en Avalanche la finalidad llega en 1 o 2 segundos."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.581,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Ojo, en las dos es probabilística, revertir un pago es posible pero tan improbable que se considera final."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.359,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como la diferencia entre efectivo y un cheque, hasta que se acredita, puede rebotar."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.649,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Al cobrar montos grandes, espera la finalidad de esa red. Cada red tiene su tiempo."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.35,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "rápido sirve si es final. Mira el video completo de Avalanche en el canal."
+  }
+]

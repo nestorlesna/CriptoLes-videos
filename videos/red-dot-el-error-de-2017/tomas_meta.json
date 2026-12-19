@@ -1,0 +1,58 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.393,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En 2017, un error congeló medio millón de ETH y no se pudo deshacer."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.196,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La billetera era multifirma, varias llaves aprobaban cada salida, sonaba más seguro."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.004,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como una caja fuerte con varias llaves, si se rompe la cerradura nadie entra."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.276,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La venta de 2017 juntó los fondos, un error en la biblioteca compartida los dejó bloqueados."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.42,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un usuario se hizo dueño de la biblioteca compartida y la borró. No hizo falta robar ninguna llave."
+  },
+  {
+    "id": "06",
+    "duration_s": 8.998,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Sin esa biblioteca, los fondos quedaron congelados y nadie pudo recuperarlos. La inmutabilidad también atrapa errores."
+  },
+  {
+    "id": "07",
+    "duration_s": 6.794,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Medio millón de ETH, buena parte de la venta de Polkadot y un error, no un robo. Eso fue lo de 2017."
+  },
+  {
+    "id": "08",
+    "duration_s": 6.648,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "un error de biblioteca, fondos congelados para siempre y una lección de diseño. Mira el video completo en el canal."
+  }
+]

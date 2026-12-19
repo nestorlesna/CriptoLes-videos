@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En Cardano podés delegar tu participación sin mover ni bloquear tus ADA. Te explico cómo."
+    },
+    {
+      "id": "02",
+      "text": "Delegar es sumar tu participación a un pul que produce bloques. Tus monedas quedan en tu billetera."
+    },
+    {
+      "id": "03",
+      "text": "Elegís un pul. Asignás tu voto. El pul produce bloques. Y las recompensas se reparten."
+    },
+    {
+      "id": "04",
+      "text": "Es como votar por un representante: prestás la voz, pero las monedas siguen siendo tuyas y podés cambiar cuando quieras."
+    },
+    {
+      "id": "05",
+      "text": "Tres ventajas: no bloqueás monedas, podés cambiar de pul y recibís recompensas sin entregar la custodia."
+    },
+    {
+      "id": "06",
+      "text": "Un pul puede fallar y la recompensa no es fija. Delegar no es invertir sin riesgo."
+    },
+    {
+      "id": "07",
+      "text": "Delegás tu voto, no tus ADA. Sin bloquear monedas, aunque las recompensas varían. Mirá el video completo en el canal."
+    }
+  ]
+}

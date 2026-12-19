@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "05e9e168dba20f480f43d1a40090fa967005b7fb",
+  "esperado": "En Hyperliquid hay un fondo al que cualquiera puede aportar. Hace de contraparte de los que operan.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Hyperliquid hay un fondo al que cualquiera puede aportar, hace de contraparte de los que operan."
+ },
+ "02": {
+  "sha": "64d43893f4e0d7604fb0192b0c9511571a60a407",
+  "esperado": "El fondo compra y vende para que siempre haya contraparte, y se queda con las posiciones liquidadas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El fondo compra y vende para que siempre haya contraparte y se queda con las posiciones liquidadas."
+ },
+ "03": {
+  "sha": "8371526232f4a62046374ff022babaa5e079de9c",
+  "esperado": "Suele ganar con comisiones y diferencias de precio. Pero si el mercado salta de golpe, pierde.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "suele ganar con comisiones y diferencias de precio, pero si el mercado salta de golpe, pierde."
+ },
+ "04": {
+  "sha": "7ede36ee96ead2e7e02d44903dad601e62c04579",
+  "esperado": "En marzo de 2025, una posición gigante se liquidó y el fondo perdió unos cuatro millones de dólares en un día.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En marzo de 2025, una posición gigante se liquidó y el fondo perdió unos 4 millones de dólares en un día."
+ },
+ "05": {
+  "sha": "2759258de96c8df78e625448d29de4a1f2bf7462",
+  "esperado": "Es como ser la banca: casi siempre cobra, pero hay días en que le toca pagar premios grandes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como ser la banca, casi siempre cobra, pero hay días en que le toca pagar premios grandes."
+ },
+ "06": {
+  "sha": "d3e806042041801d9820732967a735232074e64a",
+  "esperado": "Aportar al fondo no es una cuenta de ahorro: podés perder y no hay garantía. Esto es para entender.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Aportar al fondo no es una cuenta de ahorro. Podés perder y no hay garantía. Esto es para entender."
+ },
+ "07": {
+  "sha": "6b9ed508e35bda472b5a75f3be940170380c4cb5",
+  "esperado": "Alguien siempre está del otro lado. Mirá el video completo de Hyperliquid en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "alguien siempre está del otro lado. Mirá el video completo de Hyperliquid en el canal."
+ }
+}

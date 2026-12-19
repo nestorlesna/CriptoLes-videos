@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Muchas redes dicen ser compatibles con Etérium. Suena técnico, pero te afecta cada vez que enviás."
+    },
+    {
+      "id": "02",
+      "text": "Usan la misma máquina virtual que Etérium, así que los mismos programas funcionan casi sin cambios."
+    },
+    {
+      "id": "03",
+      "text": "Por ejemplo, be ene be Chein, Polygon, la cadena de contratos de Ávalanch y las capas dos de Etérium."
+    },
+    {
+      "id": "04",
+      "text": "La trampa: tu dirección se ve idéntica en todas. Pero cada una es otra red, con su propio saldo."
+    },
+    {
+      "id": "05",
+      "text": "Igual: programas y direcciones. Distinto: quién valida, la seguridad y las reglas de cada red."
+    },
+    {
+      "id": "06",
+      "text": "Al enviar, revisá la red elegida. Con la misma dirección podés mandar a la red equivocada."
+    },
+    {
+      "id": "07",
+      "text": "Compatible no es lo mismo. Cada red tiene su video completo en el canal."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.463,
+    "score": 0.929,
+    "faltan": [],
+    "oido": "Los fondos de inversión llegaron a Avalanche, bonos y fondos tokenizados en una biochain."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.58,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Tokenizar es representar un activo del mundo real con un token en una cadena. El token no es el activo, lo representa."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.774,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como un recibo digital, el token representa el bono, pero el bono sigue existiendo fuera de la cadena."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.308,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un emisor crea un fondo, lo tokeniza en una L1 y lo ofrece a inversores que cumplen los requisitos."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.526,
+    "score": 0.95,
+    "faltan": [],
+    "oido": "Un fondo tokenizado como WID pide permisos y tiene restricciones. Una moneda nativa vive en su red con liquidez abierta."
+  },
+  {
+    "id": "06",
+    "duration_s": 7.332,
+    "score": 0.737,
+    "faltan": [],
+    "oido": "Weedle, The Black Rock, Progmat en Japón y la NYSE que eligió a Balanch para su plataforma de valores tokenizados."
+  },
+  {
+    "id": "07",
+    "duration_s": 7.303,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "pero hay letra chica, puede tener pocos tenedores, requiere permiso y no garantiza liquidez. Un token no es un activo libre."
+  },
+  {
+    "id": "08",
+    "duration_s": 6.094,
+    "score": 0.944,
+    "faltan": [],
+    "oido": "El token representa el fondo, pide permisos y no garantiza liquidez. Mira el video completo en el canal."
+  }
+]

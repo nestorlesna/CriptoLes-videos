@@ -1,0 +1,53 @@
+{
+ "01": {
+  "sha": "50df6aaaf3e561ad5cf5048a6ada9533826681ab",
+  "esperado": "Mandaste a la dirección correcta y el dinero no aparece. Faltaba un dato: el memo o la etiqueta.",
+  "score": 0.914,
+  "faltan": [
+   "faltaba"
+  ],
+  "oido": "Mandaste la dirección correcta y el dinero no aparece. Falta un dato, el memo o la etiqueta."
+ },
+ "02": {
+  "sha": "092bbd3dddca8517b33d624f3efe0b75bd1d04c1",
+  "esperado": "Muchas casas de cambio usan una sola dirección para todos sus clientes en ciertas redes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Muchas casas de cambio usan una sola dirección para todos sus clientes en ciertas redes."
+ },
+ "03": {
+  "sha": "80e43dec73d8effa37c267cbf003352dec011f17",
+  "esperado": "Es como la dirección de un edificio: sin el número de apartamento, el paquete no llega a tu puerta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como la dirección de un edificio, sin el número de apartamento, el paquete no llega a tu puerta."
+ },
+ "04": {
+  "sha": "a4978c61ced6aa359ca9a8e39148f91690489087",
+  "esperado": "Pasa, por ejemplo, en el XRP Ledger, donde se llama etiqueta, y en TON, donde va como comentario.",
+  "score": 0.914,
+  "faltan": [],
+  "oido": "pasa por ejemplo en el xrpelecher, donde se llama etiqueta y en ton donde va como comentario."
+ },
+ "05": {
+  "sha": "ea49613bac3e024ffcab82ac7efdafe908d6b93a",
+  "esperado": "Al enviar, copiá la dirección, copiá el memo o la etiqueta, y revisá los dos antes de confirmar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Al enviar, copia la dirección, copia el memo o la etiqueta y revisa los dos antes de confirmar."
+ },
+ "06": {
+  "sha": "f3922ccc71d9b516b15ed0bf46334ae36139aef6",
+  "esperado": "Si te lo olvidaste, contactá al soporte con el comprobante. Y la próxima, probá primero con poco.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si te lo olvidaste, contactá al soporte con el comprobante. Y la próxima probá primero con poco."
+ },
+ "07": {
+  "sha": "baa79f46ed6bc1ce67beb92186a7aa9d98f35223",
+  "esperado": "Un dato chico que evita un susto grande. Cada red tiene su video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un dato chico que evita un susto grande, cada red tiene su video completo en el canal."
+ }
+}

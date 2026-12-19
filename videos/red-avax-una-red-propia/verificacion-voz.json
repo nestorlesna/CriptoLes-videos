@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "3d2c4a0c28f0bd4dd2629e399574deb04f1c54cc",
+  "esperado": "Tu empresa puede tener su propia blockchain en Avalanche, con sus reglas y sus validadores.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tu empresa puede tener su propia blockchain en Avalanche con sus reglas y sus validadores."
+ },
+ "02": {
+  "sha": "d0f5204800b4e0cfa7a780d3a8a7a09d64dd326f",
+  "esperado": "Una L1 es una red propia conectada a Avalanche. Define sus reglas, sus fees y quién puede validar.",
+  "score": 0.914,
+  "faltan": [],
+  "oido": "UnoL1 es una red propia conectada a Avalanche. Define sus reglas, sus fees y quién puede validar."
+ },
+ "03": {
+  "sha": "a3a8e393d18afa6bad97c9b393e1d63d3fa7f389",
+  "esperado": "Es como un local propio: podés poner tus reglas, pero el alquiler y el mantenimiento corren por tu cuenta.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "Es como un local propio, puedes poner tus reglas, pero el alquiler y el mantenimiento corren por tu cuenta."
+ },
+ "04": {
+  "sha": "ae92a06aa9c651a61bf2d28f181477bc88fd17b5",
+  "esperado": "Un proyecto define sus reglas, consigue validadores y la registra en Avalanche para hablar con otras redes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un proyecto define sus reglas, consigue validadores y la registra en Avalanche para hablar con otras redes."
+ },
+ "05": {
+  "sha": "282b40d661ff767a5574c92159222fd5a93c9e27",
+  "esperado": "Una L1 te da reglas y validadores propios. La C-Chain te da la seguridad de la red y toda la liquidez junta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una L1 te da reglas y validadores propios, la C-chain te da la seguridad de la red y toda la liquidez junta."
+ },
+ "06": {
+  "sha": "e1dc9b2a0f8c001b589df5925ec437f67504da27",
+  "esperado": "Etna eliminó la apuesta de dos mil AVAX. Hoy una L1 cuesta uno coma treinta y tres AVAX al mes. La seguridad no se hereda.",
+  "score": 0.92,
+  "faltan": [],
+  "oido": "ETNA eliminó la apuesta de 2.000 AWACS, hoy una L1 cuesta 1,33 AWACS al mes, la seguridad no se hereda."
+ },
+ "07": {
+  "sha": "34763480b367b4c2afc2cbb53a522b043b14b252",
+  "esperado": "Reglas propias, validadores propios y conexión con Avalanche. Esa es la promesa. Mirá el video completo en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "reglas propias, validadores propios y conexión con Avalanche. Esa es la promesa. Mirá el video completo en el canal."
+ }
+}

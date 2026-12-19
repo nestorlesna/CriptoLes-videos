@@ -1,0 +1,53 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.034,
+    "score": 0.914,
+    "faltan": [
+      "faltaba"
+    ],
+    "oido": "Mandaste la dirección correcta y el dinero no aparece. Falta un dato, el memo o la etiqueta."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.389,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Muchas casas de cambio usan una sola dirección para todos sus clientes en ciertas redes."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.312,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como la dirección de un edificio, sin el número de apartamento, el paquete no llega a tu puerta."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.105,
+    "score": 0.914,
+    "faltan": [],
+    "oido": "pasa por ejemplo en el xrpelecher, donde se llama etiqueta y en ton donde va como comentario."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.165,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Al enviar, copia la dirección, copia el memo o la etiqueta y revisa los dos antes de confirmar."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.606,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Si te lo olvidaste, contactá al soporte con el comprobante. Y la próxima probá primero con poco."
+  },
+  {
+    "id": "07",
+    "duration_s": 4.87,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un dato chico que evita un susto grande, cada red tiene su video completo en el canal."
+  }
+]

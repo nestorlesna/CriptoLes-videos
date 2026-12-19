@@ -1,0 +1,58 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.734,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Kusama es la red hermana de Polkadot. No es una prueba gratis, tiene dinero real."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.238,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Kusama tiene su propio token, KSM y su propio valor en juego, y cambia mucho más rápido."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.423,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Polkadot es producción estable y reglas lentas. Kusama es cambios rápidos y decisiones en días."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.148,
+    "score": 0.903,
+    "faltan": [],
+    "oido": "Kusama es el laboratorio y polcado de la fábrica, probar primero donde el error cuesta menos."
+  },
+  {
+    "id": "05",
+    "duration_s": 8.186,
+    "score": 0.974,
+    "faltan": [],
+    "oido": "es una red de hermana, no una testnet, tiene token propio, KSM y un caos controlado que sirve de aviso."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.247,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Tiene menos valor en juego, pero los errores se pagan. Barato no significa gratis."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.535,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Lo que se rompe en Kusama se corrige antes de llegar a Polkadot, por eso existe."
+  },
+  {
+    "id": "08",
+    "duration_s": 6.729,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Kusama es la hermana que prueba primero, Polkadot consolida después. Mira el video completo en el canal."
+  }
+]

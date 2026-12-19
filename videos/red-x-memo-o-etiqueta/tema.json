@@ -1,0 +1,164 @@
+{
+  "slug": "red-x-memo-o-etiqueta",
+  "titulo": "Memo o etiqueta: el dato que no podés olvidar",
+  "nivel": "Redes",
+  "descripcion": "Algunas redes, como XRP Ledger o TON, usan un memo o una etiqueta para saber de quién es cada depósito en una casa de cambio.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Varias redes. Tanda 2 (2026-12-06).",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Memo o etiqueta 🏷️ El dato que hace que tu depósito llegue | Cripto desde cero",
+    "descripcion": "🏷️ MEMO O ETIQUETA: EL DATO QUE NO PODÉS OLVIDAR\n\nMandaste a la dirección correcta y el dinero no aparece. Faltaba un dato: el memo o la etiqueta.\n\n📚 EN ESTE VIDEO\n1️⃣ Una sola dirección\n2️⃣ Como un edificio\n3️⃣ Redes que lo usan\n4️⃣ Al enviar\n\n💡 LA IDEA CLAVE\nCuando una casa de cambio usa una sola dirección para todos, el memo dice que el depósito es tuyo.\n\n📖 GLOSARIO\n• Memo: dato extra que identifica a quién va un envío.\n• Etiqueta de destino: el memo del XRP Ledger.\n\n⚠️ OJO CON\nSi te olvidaste el memo, contactá al soporte con el comprobante. Y probá primero con poco.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#XRP #TON #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "memo cripto",
+      "etiqueta de destino xrp",
+      "comentario ton",
+      "depósito en exchange",
+      "errores al enviar",
+      "blockchain en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Memo o",
+        "etiqueta"
+      ],
+      "sub": "El dato olvidado",
+      "icono": "etiqueta",
+      "orbita": [
+        "etiqueta",
+        "mensaje",
+        "alerta",
+        "billetera"
+      ],
+      "vo": "Mandaste a la dirección correcta y el dinero no aparece. Faltaba un dato: el memo o la etiqueta."
+    },
+    {
+      "kind": "concepto",
+      "badge": "POR QUÉ",
+      "head": [
+        "Una sola",
+        "dirección"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Una para todos",
+          "cue": "una sola dirección"
+        },
+        {
+          "text": "Muchos clientes",
+          "cue": "clientes"
+        }
+      ],
+      "vo": "Muchas casas de cambio usan una sola dirección para todos sus clientes en ciertas redes."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "edificio"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "edificio",
+        "label": "La dirección"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "etiqueta",
+        "label": "El apartamento",
+        "cue": "apartamento"
+      },
+      "nota": "Sin el número, **no llega a tu puerta**.",
+      "vo": "Es como la dirección de un edificio: sin el número de apartamento, el paquete no llega a tu puerta."
+    },
+    {
+      "kind": "claves",
+      "badge": "DÓNDE",
+      "head": [
+        "Redes que",
+        "lo usan"
+      ],
+      "items": [
+        {
+          "text": "XRP Ledger: etiqueta",
+          "cue": "XRP"
+        },
+        {
+          "text": "TON: comentario",
+          "cue": "TON"
+        }
+      ],
+      "vo": "Pasa, por ejemplo, en el XRP Ledger, donde se llama etiqueta, y en TON, donde va como comentario."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Al",
+        "enviar"
+      ],
+      "nodos": [
+        {
+          "icono": "lupa",
+          "label": "Copiá la dirección",
+          "cue": "dirección"
+        },
+        {
+          "icono": "etiqueta",
+          "label": "Copiá el memo",
+          "cue": "memo"
+        },
+        {
+          "icono": "check",
+          "label": "Revisá los dos",
+          "cue": "los dos"
+        }
+      ],
+      "vo": "Al enviar, copiá la dirección, copiá el memo o la etiqueta, y revisá los dos antes de confirmar."
+    },
+    {
+      "kind": "alerta",
+      "head": [
+        "Si te",
+        "olvidaste"
+      ],
+      "titulo": "No siempre está perdido",
+      "items": [
+        {
+          "text": "Contactá al soporte",
+          "cue": "soporte"
+        },
+        {
+          "text": "Tené el comprobante",
+          "cue": "comprobante"
+        }
+      ],
+      "consejo": "Mejor **probar con poco** primero.",
+      "vo": "Si te lo olvidaste, contactá al soporte con el comprobante. Y la próxima, probá primero con poco."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "Lo que",
+        "aprendiste"
+      ],
+      "resumen": [
+        "Una dirección para todos",
+        "El memo te identifica",
+        "Revisá los dos"
+      ],
+      "proximo": "Las grandes redes: un video completo por cada red",
+      "vo": "Un dato chico que evita un susto grande. Cada red tiene su video completo en el canal."
+    }
+  ]
+}
