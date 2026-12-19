@@ -1,7 +1,1 @@
-assets/voice/03.wav · no se entiende: probas
-  texto: Lo común es comprar moneda primero. Con una operación patrocinada, probás sin comprar nada.
-  oído:  Lo común es comprar moneda primero. Con una operación patrocinada, probá sin comprar nada.
-
-assets/voice/06.wav · no se entiende: lee
-  texto: Gratis tiene motivo. Leé siempre qué firmás y preguntate qué gana la aplicación con tu operación.
-  oído:  Gratis tiene motivo. Lees siempre que firmas y pregúntate qué gana la aplicación con tu operación.
+Todas las palabras se entienden.

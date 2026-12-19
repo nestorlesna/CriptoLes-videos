@@ -1,0 +1,170 @@
+{
+  "slug": "red-arb-bold",
+  "titulo": "Cualquiera puede defender la red",
+  "nivel": "Redes",
+  "descripcion": "Desde febrero de 2025, con BoLD, cualquier persona puede defender el resultado correcto de Arbitrum sin pedir permiso.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Arbitrum.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "BoLD: cualquiera puede defender Arbitrum | Cripto desde cero",
+    "descripcion": "DEFENSA SIN PERMISO\n\nAntes, solo una lista aprobada podía disputar en Arbitrum. Desde 2025, cualquiera.\n\nEN ESTE VIDEO\n1. Cómo era antes\n2. Qué cambió con BoLD\n3. Qué falta\n\nLA IDEA CLAVE\nEs pasar de un guardia contratado a una plaza donde cualquier vecino puede llamar a la policía.\n\nGLOSARIO\n- BoLD: sistema de disputas abierto a cualquiera, con tiempo máximo.\n- Validador: quien revisa resultados y puede impugnar.\n- Etapa: nivel de independencia de una capa 2 frente a su equipo.\n\nOJO CON\nUn consejo de seguridad todavía puede actuar en emergencias: la red no es autónoma del todo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Arbitrum #BoLD #Seguridad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "arbitrum bold",
+      "bold",
+      "validación sin permiso",
+      "arbitrum seguridad",
+      "capa 2",
+      "rollup",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Cualquiera",
+        "la defiende"
+      ],
+      "sub": "El cambio de 2025",
+      "icono": "escudo",
+      "orbita": [
+        "persona",
+        "grupo",
+        "balanza",
+        "candado"
+      ],
+      "vo": "Hasta 2025, solo unos pocos podían defender a Arbitrum de un resultado falso. Hoy puede hacerlo cualquiera."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Antes y",
+        "ahora"
+      ],
+      "a": {
+        "titulo": "Antes",
+        "icono": "candado",
+        "items": [
+          {
+            "text": "Una lista aprobada",
+            "cue": "lista"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Con BoLD",
+        "icono": "grupo",
+        "items": [
+          {
+            "text": "Cualquier persona",
+            "cue": "cualquier persona"
+          }
+        ]
+      },
+      "vo": "Antes, solo una lista aprobada de validadores participaba en las disputas. Con BoLD, cualquier persona puede."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "BoLD"
+      ],
+      "terminos": [
+        {
+          "termino": "BoLD",
+          "definicion": "Disputas **abiertas a todos**, con un tiempo máximo.",
+          "icono": "balanza"
+        }
+      ],
+      "vo": "BoLD es el sistema de disputas que llegó en febrero de 2025: abierto a todos y con un tiempo máximo para terminar."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "La plaza",
+        "del barrio"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Un guardia",
+        "cue": "guardia"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "grupo",
+        "label": "Todo el barrio",
+        "cue": "barrio"
+      },
+      "vo": "Es como pasar de un solo guardia contratado a una plaza donde todo el barrio puede dar aviso si ve algo raro."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin",
+        "demoras"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Un plazo máximo",
+          "cue": "plazo máximo"
+        },
+        {
+          "text": "Nadie traba para siempre",
+          "cue": "traba"
+        }
+      ],
+      "vo": "Además, las disputas tienen un plazo máximo: un tramposo ya no puede trabar los retiros de todos para siempre."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que todavía falta",
+      "items": [
+        {
+          "text": "Un consejo con poder",
+          "cue": "consejo"
+        },
+        {
+          "text": "Un solo secuenciador",
+          "cue": "secuenciador"
+        }
+      ],
+      "consejo": {
+        "text": "Etapa uno, todavía no autónoma.",
+        "cue": "todavía"
+      },
+      "vo": "Todavía falta: hay un consejo con poder en emergencias y un solo secuenciador. Etapa uno, todavía no autónoma."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Antes, una lista",
+          "cue": "lista"
+        },
+        {
+          "text": "Ahora, cualquiera",
+          "cue": "cualquiera"
+        },
+        {
+          "text": "Con plazo máximo",
+          "cue": "plazo"
+        }
+      ],
+      "vo": "Antes una lista, ahora cualquiera, y con plazo máximo. El video completo de Arbitrum está en el canal.",
+      "proximo": "Arbitrum: el rollup que nació en Princeton (video completo)"
+    }
+  ]
+}

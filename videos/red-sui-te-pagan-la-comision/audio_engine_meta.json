@@ -18,13 +18,13 @@
     {
       "id": "03",
       "path": "assets/voice/03.wav",
-      "duration_s": 5.726,
+      "duration_s": 5.516,
       "words": []
     },
     {
       "id": "04",
       "path": "assets/voice/04.wav",
-      "duration_s": 4.349,
+      "duration_s": 4.549,
       "words": []
     },
     {
@@ -36,7 +36,7 @@
     {
       "id": "06",
       "path": "assets/voice/06.wav",
-      "duration_s": 7.447,
+      "duration_s": 6.279,
       "words": []
     },
     {
@@ -47,5 +47,5 @@
     }
   ],
   "sfx": [],
-  "total_duration_s": 40.25
+  "total_duration_s": 39.072
 }

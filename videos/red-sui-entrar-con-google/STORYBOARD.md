@@ -22,7 +22,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4s
-- voiceover: "Iniciás sesión, una prueba matemática confirma que sos vos sin mostrar tus datos, y se abre tu billetera."
+- voiceover: "Entrás con tu cuenta, una prueba matemática confirma que sos vos sin mostrar tus datos, y se abre tu billetera."
 
 ## Frame 4 — comparacion: Qué cambia
 

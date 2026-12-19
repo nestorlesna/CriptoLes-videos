@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En Béis, tu envío aparece confirmado en dos segundos. Pero eso no significa que ya no se pueda deshacer."
+    },
+    {
+      "id": "02",
+      "text": "Primero, el secuenciador acepta tu envío. Después arma un lote con muchos y Etérium lo guarda."
+    },
+    {
+      "id": "03",
+      "text": "Es como el ticket de una caja: te lo dan al instante, pero la cuenta queda cer rada recién en el cierre."
+    },
+    {
+      "id": "04",
+      "text": "Finalidad es el momento en que una operación ya no se puede deshacer. En Béis llega cuando Etérium la respalda."
+    },
+    {
+      "id": "05",
+      "text": "En la práctica, lo confirmado casi siempre queda. Pero depende de que el secuenciador cumpla lo que prometió."
+    },
+    {
+      "id": "06",
+      "text": "Para pagos chicos, la confirmación rápida alcanza. Para montos grandes, conviene esperar a que llegue a Etérium."
+    },
+    {
+      "id": "07",
+      "text": "Confirmación en segundos, finalidad con Etérium y, para montos grandes, esperá. El video completo de Béis está en el canal."
+    }
+  ]
+}

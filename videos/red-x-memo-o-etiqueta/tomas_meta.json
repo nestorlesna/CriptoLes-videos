@@ -1,12 +1,10 @@
 [
   {
     "id": "01",
-    "duration_s": 6.034,
-    "score": 0.914,
-    "faltan": [
-      "faltaba"
-    ],
-    "oido": "Mandaste la dirección correcta y el dinero no aparece. Falta un dato, el memo o la etiqueta."
+    "duration_s": 5.831,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La dirección era la correcta y el dinero no aparece, faltó un dato, el memo o la etiqueta."
   },
   {
     "id": "02",
@@ -31,17 +29,17 @@
   },
   {
     "id": "05",
-    "duration_s": 6.165,
+    "duration_s": 4.582,
     "score": 1.0,
     "faltan": [],
-    "oido": "Al enviar, copia la dirección, copia el memo o la etiqueta y revisa los dos antes de confirmar."
+    "oido": "Al enviar, copia la dirección, copia el memo o la etiqueta y revisá los dos antes de confirmar."
   },
   {
     "id": "06",
     "duration_s": 5.606,
     "score": 1.0,
     "faltan": [],
-    "oido": "Si te lo olvidaste, contactá al soporte con el comprobante. Y la próxima probá primero con poco."
+    "oido": "Si te lo olvidaste, contactá al soporte con el comprobante, y la próxima probá primero con poco."
   },
   {
     "id": "07",

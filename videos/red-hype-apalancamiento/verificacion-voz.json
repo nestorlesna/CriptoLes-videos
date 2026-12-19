@@ -1,53 +1,48 @@
 {
  "01": {
-  "sha": "1fa038e2031e4324e2a0a57414d4f244930fead1",
+  "sha": "94427b5d8caead6512e2a79dec911c5b3ac62ed3",
   "esperado": "Con apalancamiento, cien dólares pueden mover mil. Una caída del diez por ciento puede borrar todo tu margen.",
   "score": 1.0,
   "faltan": [],
   "oido": "Con apalancamiento, 100 dólares pueden mover mil. Una caída del 10% puede borrar todo tu margen."
  },
  "02": {
-  "sha": "0188ab5baa92a0e62dc8534a2b67993202cf19a1",
+  "sha": "5a9ee8e95aecee99373b81bb49742bd21fb6ec27",
   "esperado": "El apalancamiento multiplica el tamaño de la posición y también la pérdida. No cambia la dirección del mercado.",
   "score": 1.0,
   "faltan": [],
   "oido": "El apalancamiento multiplica el tamaño de la posición y también la pérdida. No cambia la dirección del mercado."
  },
  "03": {
-  "sha": "6b1c47f0bbd8d7ced2ad2bd8ba6c267c7ab734b1",
-  "esperado": "Cien dólares de garantía mueven una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien.",
-  "score": 0.905,
-  "faltan": [
-   "dolares",
-   "mueven"
-  ],
-  "oido": "$100 de garantía mueve en una posición de 1000. El mercado se mueve sobre 1000, pero tu riesgo sale de 100."
+  "sha": "066a8dd8f1210a5e1a4f7f58900a42f537d94d30",
+  "esperado": "Cien dólares de garantía respaldan una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "$100 de garantía respaldan una posición de 1000. El mercado se mueve sobre 1000, pero tu riesgo sale de 100."
  },
  "04": {
-  "sha": "15f0e2b463cde81fadc9905ed344071cf571c64d",
-  "esperado": "Depositás cien, abrís una posición de mil y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida.",
-  "score": 0.955,
-  "faltan": [
-   "depositas"
-  ],
-  "oido": "Deposita 100, abris una posición de 1000 y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida."
+  "sha": "6e8e3efff2da73c68d1d84bb4373a19cd61cb7f2",
+  "esperado": "Se depositan cien, se abre una posición de mil y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "se depositan 100, se abre una posición de 1000 y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida."
  },
  "05": {
-  "sha": "eb3fcfe9c6bee054eb0b6ef0f38fd6520d344d46",
+  "sha": "0f3e8473c4c4467588a2150ab068844e2c1f9a45",
   "esperado": "Sin apalancamiento, una caída del diez por ciento te deja noventa. Con diez veces, esa misma caída borra los cien.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Sin apalancamiento, una caída del 10% te deja 90, con 10 veces, esa misma caída borra los 100."
+  "oido": "Sin apalancamiento, una caída del 10% te deja 90. Con 10 veces, esa misma caída borra los 100."
  },
  "06": {
-  "sha": "d53afefe23be295addff9c882898f9c04c53f3d8",
+  "sha": "1decc0a1e0954af853479cab280326ec77415638",
   "esperado": "La liquidación puede pasar en segundos. Las comisiones y el margen de mantenimiento cuentan. No hay botón de deshacer.",
   "score": 1.0,
   "faltan": [],
   "oido": "La liquidación puede pasar en segundos. Las comisiones y el margen de mantenimiento cuentan. No hay botón de deshacer."
  },
  "07": {
-  "sha": "d1f8f43d8b711602c555bc1d7cd7f7a9dd1201b2",
+  "sha": "3c11fdd6a50e6a52ce3c6b1a0c59912fbd85182e",
   "esperado": "El apalancamiento multiplica y una caída borra el margen. La liquidación no avisa. Mirá el video completo.",
   "score": 0.941,
   "faltan": [],

@@ -1,50 +1,48 @@
 {
  "01": {
-  "sha": "50df6aaaf3e561ad5cf5048a6ada9533826681ab",
-  "esperado": "Mandaste a la dirección correcta y el dinero no aparece. Faltaba un dato: el memo o la etiqueta.",
-  "score": 0.914,
-  "faltan": [
-   "faltaba"
-  ],
-  "oido": "Mandaste la dirección correcta y el dinero no aparece. Falta un dato, el memo o la etiqueta."
+  "sha": "b09228943ef0d3089dc01eba4f4806ecbffa985e",
+  "esperado": "La dirección era la correcta y el dinero no aparece. Faltó un dato: el memo o la etiqueta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La dirección era la correcta y el dinero no aparece, faltó un dato, el memo o la etiqueta."
  },
  "02": {
-  "sha": "092bbd3dddca8517b33d624f3efe0b75bd1d04c1",
+  "sha": "a8e4982d3904da35b94f9728714cffcef619eba1",
   "esperado": "Muchas casas de cambio usan una sola dirección para todos sus clientes en ciertas redes.",
   "score": 1.0,
   "faltan": [],
   "oido": "Muchas casas de cambio usan una sola dirección para todos sus clientes en ciertas redes."
  },
  "03": {
-  "sha": "80e43dec73d8effa37c267cbf003352dec011f17",
+  "sha": "a1edf7a78058b0c4c508075db25dd07087669652",
   "esperado": "Es como la dirección de un edificio: sin el número de apartamento, el paquete no llega a tu puerta.",
   "score": 1.0,
   "faltan": [],
   "oido": "Es como la dirección de un edificio, sin el número de apartamento, el paquete no llega a tu puerta."
  },
  "04": {
-  "sha": "a4978c61ced6aa359ca9a8e39148f91690489087",
+  "sha": "a74c2b54511debe9c9c5636146fe108274dd511e",
   "esperado": "Pasa, por ejemplo, en el XRP Ledger, donde se llama etiqueta, y en TON, donde va como comentario.",
   "score": 0.914,
   "faltan": [],
   "oido": "pasa por ejemplo en el xrpelecher, donde se llama etiqueta y en ton donde va como comentario."
  },
  "05": {
-  "sha": "ea49613bac3e024ffcab82ac7efdafe908d6b93a",
+  "sha": "5698069c6c0abcf89f93be2a21f791553e6849b1",
   "esperado": "Al enviar, copiá la dirección, copiá el memo o la etiqueta, y revisá los dos antes de confirmar.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Al enviar, copia la dirección, copia el memo o la etiqueta y revisa los dos antes de confirmar."
+  "oido": "Al enviar, copia la dirección, copia el memo o la etiqueta y revisá los dos antes de confirmar."
  },
  "06": {
-  "sha": "f3922ccc71d9b516b15ed0bf46334ae36139aef6",
+  "sha": "b3f46cf691b6c10d0b74dcd26bdf2fb3565b1b16",
   "esperado": "Si te lo olvidaste, contactá al soporte con el comprobante. Y la próxima, probá primero con poco.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Si te lo olvidaste, contactá al soporte con el comprobante. Y la próxima probá primero con poco."
+  "oido": "Si te lo olvidaste, contactá al soporte con el comprobante, y la próxima probá primero con poco."
  },
  "07": {
-  "sha": "baa79f46ed6bc1ce67beb92186a7aa9d98f35223",
+  "sha": "b787a1b726bde8ee366cdeae0470e4b659e9a36d",
   "esperado": "Un dato chico que evita un susto grande. Cada red tiene su video completo en el canal.",
   "score": 1.0,
   "faltan": [],

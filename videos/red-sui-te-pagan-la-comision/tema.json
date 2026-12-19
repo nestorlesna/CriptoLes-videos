@@ -10,7 +10,7 @@
   "musicVolume": 0.18,
   "youtube": {
     "titulo": "Usar Sui sin tener SUI 🎟️ Las operaciones patrocinadas | Cripto desde cero",
-    "descripcion": "🎟️ USAR UNA RED SIN TENER SU MONEDA\n\nEl primer obstáculo en cripto: para hacer algo, primero tenés que comprar la moneda de la red. En Sui, no siempre.\n\n📚 EN ESTE VIDEO\n1️⃣ La app paga\n2️⃣ Antes y ahora\n3️⃣ Todo junto\n4️⃣ Como el envío gratis\n\n💡 LA IDEA CLAVE\nUna app puede pagar tu comisión y juntar varias acciones en una firma: menos barreras, mismo cuidado.\n\n📖 GLOSARIO\n• Operación patrocinada: la comisión la paga otro.\n• Firma: tu aprobación de una operación con tu clave.\n\n⚠️ OJO CON\nGratis tiene motivo: leé siempre qué firmás.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sui #Comisiones #Billeteras #CriptoDesdeCero #LasGrandesRedes",
+    "descripcion": "🎟️ USAR UNA RED SIN TENER SU MONEDA\n\nEl primer obstáculo en cripto: para hacer algo, primero tenés que comprar la moneda de la red. En Sui, no siempre.\n\n📚 EN ESTE VIDEO\n1️⃣ La app paga\n2️⃣ Antes y ahora\n3️⃣ Todo junto\n4️⃣ Como el envío gratis\n\n💡 LA IDEA CLAVE\nUna app puede pagar tu comisión y juntar varias acciones en una firma: menos barreras, mismo cuidado.\n\n📖 GLOSARIO\n• Operación patrocinada: la comisión la paga otro.\n• Firma: tu aprobación de una operación con tu clave.\n\n⚠️ OJO CON\nGratis tiene motivo: revisá siempre qué firmás.\n\n🎓 SERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Sui #Comisiones #Billeteras #CriptoDesdeCero #LasGrandesRedes",
     "tags": [
       "transacciones patrocinadas",
       "sui",
@@ -88,7 +88,7 @@
           }
         ]
       },
-      "vo": "Lo común es comprar moneda primero. Con una operación patrocinada, probás sin comprar nada."
+      "vo": "Lo común es comprar moneda primero. Con una operación patrocinada, podés probar sin comprar nada."
     },
     {
       "kind": "concepto",
@@ -147,8 +147,8 @@
           "cue": "gana"
         }
       ],
-      "consejo": "Leé **qué firmás**, siempre.",
-      "vo": "Gratis tiene motivo. Leé siempre qué firmás y preguntate qué gana la aplicación con tu operación."
+      "consejo": "Revisá **qué firmás**, siempre.",
+      "vo": "Gratis tiene motivo. Revisá siempre qué firmás y preguntate qué gana la aplicación con tu operación."
     },
     {
       "kind": "cierre",
@@ -159,7 +159,7 @@
       "resumen": [
         "La app paga",
         "Varias acciones juntas",
-        "Leé qué firmás"
+        "Revisá qué firmás"
       ],
       "proximo": "Sui: todo es un objeto (video completo)",
       "vo": "Menos barreras, mismo cuidado. Mirá el video completo de Sui en el canal."

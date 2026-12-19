@@ -90,10 +90,15 @@ def numeros_en_letras(s):
 
 
 # "veintiún millones" / "veintiuno", "0,3" / "0.3": misma palabra para comparar (género, apócope y separador decimal no se controlan)
-CANON_NUM = {"punto": "coma", "veintiun": "veintiuno", "veintiuna": "veintiuno", "un": "uno", "una": "uno"}
+CANON_NUM = {"punto": "coma", "veintiun": "veintiuno", "veintiuna": "veintiuno", "un": "uno", "una": "uno",
+             "doscientas": "doscientos", "trescientas": "trescientos", "cuatrocientas": "cuatrocientos",
+             "quinientas": "quinientos", "seiscientas": "seiscientos", "setecientas": "setecientos",
+             "ochocientas": "ochocientos", "novecientas": "novecientos"}
 
 
 def norm_cmp(s):
+    # Whisper escribe "cien dólares" como "$100": el símbolo ya implica la palabra "dólares".
+    s = re.sub(r"(?:US)?\$\s?(\d(?:[\d.,]*\d)?)", r"\1 dólares", s)
     return [CANON_NUM.get(w, w) for w in norm(numeros_en_letras(s))]
 
 

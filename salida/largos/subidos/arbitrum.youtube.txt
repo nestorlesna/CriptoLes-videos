@@ -1,0 +1,42 @@
+TÍTULO
+Arbitrum explicado: el rollup que nació en Princeton | Cripto desde cero
+
+DESCRIPCIÓN
+Arbitrum — Un trabajo de universidad sobre cómo resolver discusiones se convirtió en la capa 2 que más valor guarda sobre Ethereum. Historia, funcionamiento, la DAO y la red de redes.
+
+Decimosexta entrega de la serie sobre las grandes redes. Con ejemplos claros: cómo se resuelve una impugnación partiendo la cuenta en pedazos, qué vota la DAO con ARB, qué cambió con BoLD, qué es Timeboost y por qué hasta una casa de bolsa armó su propia cadena con este código.
+
+CAPÍTULOS
+00:00 Introducción
+01:09 De Princeton a una empresa
+02:50 Cómo funciona
+05:02 ARB y la DAO
+06:31 BoLD y el consejo de seguridad
+07:43 Por dentro
+09:12 Una red de redes
+10:52 Monedas importantes
+11:29 Ventajas, desventajas y cuándo elegirla
+12:37 Lo que aprendiste
+
+GLOSARIO
+• Rollup optimista: capa 2 que supone que todo está bien y deja un plazo para impugnar.
+• DAO: organización que decide con votos de los poseedores de un token.
+• BoLD: sistema que permite a cualquiera defender el resultado correcto.
+• Orbit: cadenas propias construidas con el código de Arbitrum.
+
+OJO CON
+ARB sirve para votar, no para pagar comisiones. Y un consejo de doce personas todavía puede actuar en una emergencia. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Optimism: el código que comparten muchas redes
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Arbitrum #ARB #CapasDos #Ethereum #CriptoDesdeCero #Criptomonedas
+
+TAGS
+arbitrum, arbitrum explicado, qué es arbitrum, arb token, arbitrum one, rollup optimista, arbitrum dao, bold arbitrum, robinhood chain, capa 2 ethereum, criptomonedas en español, cripto desde cero, las grandes redes

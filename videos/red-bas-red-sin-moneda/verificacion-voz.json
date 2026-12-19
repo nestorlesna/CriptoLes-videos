@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "67fff5cf17de33277e1f6fabe1f9e8664c1c322a",
+  "esperado": "Casi todas las redes tienen su propia moneda. Base, la red de Coinbase, no tiene ninguna. ¿Cómo funciona entonces?",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "Casi todas las redes tienen su propia moneda. ¿Veis la red de Coinbase? No tiene ninguna. ¿Cómo funciona entonces?"
+ },
+ "02": {
+  "sha": "0b798fbef686e307f8ccc4992338115cc6994b92",
+  "esperado": "En Base las comisiones se pagan en ether, la moneda de Ethereum. Con ether alcanza para usar toda la red.",
+  "score": 0.9,
+  "faltan": [],
+  "oido": "En BASE las comisiones se pagan en ITER, la moneda de Ethereum, con ITER alcanza para usar toda la red."
+ },
+ "03": {
+  "sha": "323f04c9a0e4d7d7ba1c62c1de0b8005f8d8f180",
+  "esperado": "Es como un local nuevo que cobra con la moneda de siempre. La red es nueva, la moneda no. Nadie tiene que comprar fichas propias.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un local nuevo que cobra con la moneda de siempre. La red es nueva, la moneda no, nadie tiene que comprar fichas propias."
+ },
+ "04": {
+  "sha": "f287b09472150d0c8bb3d90ad5639ceb708d80e8",
+  "esperado": "En otras redes, los poseedores del token votan cambios. En Base, sin token, decide la empresa, con un consejo para emergencias.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En otras redes, los poseedores del token votan cambios. En Base, sin token, decide la empresa con un consejo para emergencias."
+ },
+ "05": {
+  "sha": "d65326421642e2c00624712037b18b4c246441f8",
+  "esperado": "En 2025, Base dijo que estaba explorando un token propio. A fines de 2026, todavía sin fecha ni reglas.",
+  "score": 0.957,
+  "faltan": [],
+  "oido": "En 2025, Baze dijo que estaba explorando un token propio, a fines de 2026 todavía sin fecha ni reglas."
+ },
+ "06": {
+  "sha": "078f7b34bb7af17d955417eb9a062602c4831dc4",
+  "esperado": "Esa espera atrae estafas: falsos repartos que te piden conectar la billetera o firmar algo. Solo la fuente oficial lo anuncia.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Esa espera atrae estafas, falsos repartos que te piden conectar la billetera o firmar algo. Solo la fuente oficial lo anuncia."
+ },
+ "07": {
+  "sha": "5e89e777b176c151ec6b2b843aed637bd490cac0",
+  "esperado": "Base no tiene moneda propia, cobra en ether y decide la empresa. El video completo de Base está en el canal.",
+  "score": 0.952,
+  "faltan": [],
+  "oido": "Base no tiene moneda propia, cobra en ITER y decide la empresa. El video completo de Base está en el canal."
+ }
+}

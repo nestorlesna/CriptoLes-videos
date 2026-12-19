@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Mucha gente cree que usar Béis es usar Coinbase. No es así: una es una empresa y la otra, una red."
+    },
+    {
+      "id": "02",
+      "text": "La casa de cambio guarda tu cripto por vos. En la red, con tu propia billetera, vos tenés las claves."
+    },
+    {
+      "id": "03",
+      "text": "Es como el banco y la calle: el banco guarda tu plata; la calle es por donde la movés vos, sin pedir permiso."
+    },
+    {
+      "id": "04",
+      "text": "Cualquiera puede usar Béis con una billetera propia, sin tener cuenta en Coinbase ni mostrar su identidad."
+    },
+    {
+      "id": "05",
+      "text": "Lo que las une: la empresa ordena las operaciones de la red y decide sus cambios. Por eso conviene saber quién es."
+    },
+    {
+      "id": "06",
+      "text": "Al enviar desde la casa de cambio, elegí la red correcta y conviene probar con poco. Mirá bien la red antes de enviar."
+    },
+    {
+      "id": "07",
+      "text": "Coinbase guarda, Béis es una red y ahí las claves pueden ser tuyas. El video completo de Béis está en el canal."
+    }
+  ]
+}

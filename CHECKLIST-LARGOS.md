@@ -10,10 +10,10 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 |---|---|---|---|---|---|---|---|
 | Algorand | Algorand: la red del sorteo |  | — | ⬜ | ⬜ | ⬜ | — |
 | Aptos | Aptos: la otra hija de Diem |  | — | ⬜ | ⬜ | ⬜ | — |
-| Arbitrum | Arbitrum: el rollup que nació en Princeton |  | — | ⬜ | ⬜ | ⬜ | — |
+| Arbitrum | Arbitrum: el rollup que nació en Princeton |  | 13:16 | ✅ | ⬜ | ✅ | 2027-04-16 12:00 · [7xxFogwqe7Q](https://www.youtube.com/watch?v=7xxFogwqe7Q) |
 | Arc | Arc: la red de los creadores de USDC |  | — | ⬜ | ⬜ | ⬜ | — |
 | Avalanche | Avalanche: una red para cada uno |  | 14:16 | ✅ | ⬜ | ✅ | 2027-03-12 12:00 · [L6wQTnksUSA](https://www.youtube.com/watch?v=L6wQTnksUSA) |
-| Base | Base: la red de una casa de cambio |  | — | ⬜ | ⬜ | ⬜ | — |
+| Base | Base: la red de una casa de cambio |  | 13:00 | ✅ | ⬜ | ✅ | 2027-04-09 12:00 · [z1Z4GZNZb8s](https://www.youtube.com/watch?v=z1Z4GZNZb8s) |
 | Berachain | Berachain: liquidez como garantía |  | — | ⬜ | ⬜ | ⬜ | — |
 | Bitcoin | Bitcoin: la historia completa y cómo funciona | Parte 1 de 2 | 19:35 | ✅ | ✅ | ✅ | 2026-12-01 12:00 · [CwzjtVm7Rj0](https://www.youtube.com/watch?v=CwzjtVm7Rj0) |
 | Bitcoin | Bitcoin por dentro: el modo técnico | Parte 2 de 2 | 18:23 | ✅ | ✅ | ✅ | 2026-12-02 12:00 · [XkLE_wcPVRo](https://www.youtube.com/watch?v=XkLE_wcPVRo) |
@@ -30,7 +30,7 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | Ethereum | Ethereum por dentro: el modo técnico | Parte 2 de 2 | 15:55 | ✅ | ⬜ | ✅ | 2026-12-04 · [KtPRrv4dsXs](https://www.youtube.com/watch?v=KtPRrv4dsXs) |
 | Ethereum Classic | Ethereum Classic: el Ethereum que no quiso volver atrás |  | — | ⬜ | ⬜ | ⬜ | — |
 | Hedera | Hedera: una red gobernada por empresas |  | — | ⬜ | ⬜ | ⬜ | — |
-| Hyperliquid | Hyperliquid: una red para derivados |  | — | ⬜ | ⬜ | ⬜ | — |
+| Hyperliquid | Hyperliquid: una red para derivados |  | 13:50 | ✅ | ⬜ | ✅ | 2027-03-28 12:00 · [gsn3nSYdb-Q](https://www.youtube.com/watch?v=gsn3nSYdb-Q) |
 | Internet Computer | Internet Computer: una nube en la blockchain |  | — | ⬜ | ⬜ | ⬜ | — |
 | Kaspa | Kaspa: muchos bloques a la vez |  | — | ⬜ | ⬜ | ⬜ | — |
 | Linea | Linea: la capa 2 de los creadores de MetaMask |  | — | ⬜ | ⬜ | ⬜ | — |
@@ -51,7 +51,7 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | Sonic | Sonic: Fantom con otro nombre |  | — | ⬜ | ⬜ | ⬜ | — |
 | Starknet | Starknet: la red de las pruebas STARK |  | — | ⬜ | ⬜ | ⬜ | — |
 | Stellar | Stellar: pagos baratos entre países |  | — | ⬜ | ⬜ | ⬜ | — |
-| Sui | Sui: todo es un objeto |  | — | ⬜ | ⬜ | ⬜ | — |
+| Sui | Sui: todo es un objeto |  | 13:57 | ✅ | ⬜ | ✅ | 2027-03-20 12:00 · [QhSUtWPFvX8](https://www.youtube.com/watch?v=QhSUtWPFvX8) |
 | Tempo | Tempo: la red de pagos de Stripe |  | — | ⬜ | ⬜ | ⬜ | — |
 | TON | TON: la red dentro del chat |  | 14:51 | ✅ | ⬜ | ✅ | 2027-02-17 12:00 · [lsbNFLSflRs](https://www.youtube.com/watch?v=lsbNFLSflRs) |
 | Tron | Tron: la ruta del dólar digital |  | 16:34 | ✅ | ⬜ | ✅ | 2027-02-03 12:00 · [xCQtebaIAo4](https://www.youtube.com/watch?v=xCQtebaIAo4) |

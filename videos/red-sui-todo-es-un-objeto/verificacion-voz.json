@@ -1,50 +1,48 @@
 {
  "01": {
-  "sha": "fcd04e005cd2c3522d47459333884530052b01b8",
+  "sha": "4d1998ebe2b0506ea00ed67dc7fdb9951b3de6c3",
   "esperado": "En Sui no guardás un saldo: cada moneda, entrada o personaje es un objeto con dueño y versión.",
   "score": 1.0,
   "faltan": [],
   "oido": "En Sui no guardas un saldo, cada moneda, entrada o personaje es un objeto con dueño y versión."
  },
  "02": {
-  "sha": "704143eb1d0cf02e7d95bb02829b62452181f38f",
+  "sha": "2ad184ab40ddf09b1d6a6c9f48f314d20cfa7a1c",
   "esperado": "Cada objeto tiene un identificador, un dueño y una versión que cambia cuando se modifica.",
   "score": 1.0,
   "faltan": [],
   "oido": "Cada objeto tiene un identificador, un dueño y una versión que cambia cuando se modifica."
  },
  "03": {
-  "sha": "ea03c83e9d77a72576b61ea289c5fcf3f5993dfa",
+  "sha": "9eb4eea35226884ceb6bc252ae62cb88cfe94486",
   "esperado": "Es como una ficha que se mueve de mano en mano: no se resta de un saldo, cambia de dueño.",
   "score": 1.0,
   "faltan": [],
   "oido": "Es como una ficha que se mueve de mano en mano, no se resta de un saldo, cambia de dueño."
  },
  "04": {
-  "sha": "1b8b8cc529698d497ca8b1e2a5980bb74df4d131",
+  "sha": "deb9204bc84665e143d8ad365868e711b6a7dd77",
   "esperado": "Ethereum guarda saldos en cuentas y contratos. Sui guarda cada activo como objeto, y dos objetos distintos van en paralelo.",
   "score": 0.95,
   "faltan": [],
   "oido": "Ethereum guarda saldos en cuentas y contratos, suy guarda cada activo como objeto y dos objetos distintos van en paralelo."
  },
  "05": {
-  "sha": "6b0a61745d48556d4474af2485d1c0bcecfec5ec",
-  "esperado": "Firmás la operación, el objeto cambia de dueño y su versión avanza. La red sabe exactamente qué ficha se movió.",
-  "score": 0.95,
-  "faltan": [
-   "red"
-  ],
-  "oido": "Firmas la operación, el objeto cambia de dueño y su versión avanza. La vet sabe exactamente que ficha se movió."
+  "sha": "abca647db7d160d0ab6c8f3b7ef4d1619e29ac88",
+  "esperado": "Firmás la operación, el objeto cambia de dueño y su versión avanza. Así se sabe exactamente qué ficha se movió.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Firmás la operación, el objeto cambia de dueño y su versión avanza. Así se sabe exactamente que ficha se movió."
  },
  "06": {
-  "sha": "2923a8528f10beaa44984ddad6f45864dba6fcd2",
+  "sha": "b8630331d74d8cfbd3e5cfaddfa044210dc38536",
   "esperado": "Cada activo es una ficha con dueño y versión. Se mueve sin un saldo global que todos compartan.",
   "score": 1.0,
   "faltan": [],
   "oido": "Cada activo es una ficha con dueño y versión, se mueve sin un saldo global que todos compartan."
  },
  "07": {
-  "sha": "0cde2ca4e5c856bb07564d7f27afd83e48ea7921",
+  "sha": "4b242c34adb3bcb4f7b5b359e80f1c1b84446e29",
   "esperado": "Objetos en lugar de cuentas, con dueño y versión. Eso permite paralelismo. Mirá el video completo en el canal.",
   "score": 1.0,
   "faltan": [],

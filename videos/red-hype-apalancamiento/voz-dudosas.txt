@@ -1,7 +1,1 @@
-assets/voice/03.wav · no se entiende: dolares, mueven
-  texto: Cien dólares de garantía mueven una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien.
-  oído:  $100 de garantía mueve en una posición de 1000. El mercado se mueve sobre 1000, pero tu riesgo sale de 100.
-
-assets/voice/04.wav · no se entiende: depositas
-  texto: Depositás cien, abrís una posición de mil y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida.
-  oído:  Deposita 100, abris una posición de 1000 y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida.
+Todas las palabras se entienden.

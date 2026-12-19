@@ -34,7 +34,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4s
-- voiceover: "Un futuro vence y se liquida en una fecha. Un perpetuo no vence: sigue abierto mientras tengas margen suficiente."
+- voiceover: "Un futuro vence y se liquida en una fecha. Un perpetuo no vence: sigue abierto mientras haya margen suficiente."
 
 ## Frame 6 — alerta: 
 

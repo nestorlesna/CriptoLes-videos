@@ -7,7 +7,7 @@
 
 ## Line 1 — hook (Frame 1)
 
-    Mandaste a la dirección correcta y el dinero no aparece. Faltaba un dato: el memo o la etiqueta.
+    La dirección era la correcta y el dinero no aparece. Faltó un dato: el memo o la etiqueta.
 
 ## Line 2 — concepto (Frame 2)
 

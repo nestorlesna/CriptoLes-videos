@@ -85,7 +85,7 @@
         "cue": "recibo"
       },
       "nota": "El recibo vale **si lo guardado sigue ahí**.",
-      "vo": "Es como dejar algo en un depósito y recibir un recibo: el recibo vale mientras lo guardado siga ahí."
+      "vo": "Es como dejar algo en un depósito y recibir un recibo: el recibo vale solo si lo guardado sigue ahí."
     },
     {
       "kind": "concepto",

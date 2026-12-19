@@ -1,53 +1,51 @@
 {
  "01": {
-  "sha": "7cadea2f79cf53ef8c8f5ee5fa2d5147a97f188f",
-  "esperado": "Las monedas no pueden saltar de una red a otra. Lo que existe son puentes, y son el blanco favorito de los robos.",
-  "score": 0.957,
-  "faltan": [
-   "robos"
-  ],
-  "oido": "Las monedas no pueden saltar de una red a otra, lo que existe son puentes y son el blanco favorito de los robots."
+  "sha": "488bcb938e5a95bc4c4757277df017ef0ffb4cc8",
+  "esperado": "Las monedas no pueden saltar de una red a otra. Lo que existe son puentes, y son el blanco favorito de los ladrones.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las monedas no pueden saltar de una red a otra, lo que existe son puentes y son el blanco favorito de los ladrones."
  },
  "02": {
-  "sha": "4a47cda6ecfc47b6202938ab08929b8e6dc46adf",
+  "sha": "0d639dba23654f9a1b84c00817e3566763c00c35",
   "esperado": "Tu moneda se bloquea en una red y se emite una copia en la otra. Para volver, se hace al revés.",
   "score": 1.0,
   "faltan": [],
   "oido": "Tu moneda se bloquea en una red y se emite una copia en la otra. Para volver, se hace al revés."
  },
  "03": {
-  "sha": "71c81101163768d4d01e1501773c0d3172d74958",
-  "esperado": "Es como dejar algo en un depósito y recibir un recibo: el recibo vale mientras lo guardado siga ahí.",
-  "score": 1.0,
+  "sha": "c75849c1ecae4a068478d411f4374e72dff9203f",
+  "esperado": "Es como dejar algo en un depósito y recibir un recibo: el recibo vale solo si lo guardado sigue ahí.",
+  "score": 0.976,
   "faltan": [],
-  "oido": "Es como dejar algo en un depósito y recibir un recibo, el recibo vale mientras lo guardado siga ahí."
+  "oido": "Es como dejar algo en un depósito y recibir un recibo. El recibo vale solo si lo guardado sigue ahí, ahí."
  },
  "04": {
-  "sha": "8f3cc9350def1890bc0934d73a143e4e5f5e1df1",
+  "sha": "22c0c97052fff81d47a09cf15f38157ab0bae6ea",
   "esperado": "El problema: todo lo bloqueado queda junto en un lugar. Con un solo error, se lo pueden llevar entero.",
   "score": 1.0,
   "faltan": [],
   "oido": "El problema, todo lo bloqueado queda junto en un lugar, con un solo error se lo pueden llevar entero."
  },
  "05": {
-  "sha": "521d469c023e25e067ea682287761a46bf9248df",
+  "sha": "4219c2ea41a8473c418b24a95b8e5011f7eec6b0",
   "esperado": "Solo en 2022: más de seiscientos millones en Ronin, unos trescientos veinte en Wormhole y dos millones de BNB.",
   "score": 0.952,
   "faltan": [],
   "oido": "Solo en 2022, más de 600 millones en Ronin, unos 320 en Wartmool y 2 millones de BNB."
  },
  "06": {
-  "sha": "07d76a13dd1089dfa8c638a89ad8cc445ef5e504",
+  "sha": "75849d67dc46d0ed3fe0332586beb914646e76f1",
   "esperado": "Cruzá solo lo necesario y no dejes la copia guardada para siempre: depende de que el puente siga sano.",
   "score": 1.0,
   "faltan": [],
-  "oido": "cruza solo lo necesario y no dejes la copia guardada para siempre, depende de que el puente siga sano."
+  "oido": "Cruzá solo lo necesario y no dejes la copia guardada para siempre, depende de que el puente siga sano."
  },
  "07": {
-  "sha": "5d11ea8db122453fb392ebc92dde57003a2d219a",
+  "sha": "d160c9466a0c1bb896b7af314f4a3b8a9108c850",
   "esperado": "Los puentes conectan, pero cuestan. Cada red tiene su video completo en el canal.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Los puentes conectan pero cuestan. Cada red tiene su video completo en el canal."
+  "oido": "Los puentes conectan, pero cuestan, cada red tiene su video completo en el canal."
  }
 }

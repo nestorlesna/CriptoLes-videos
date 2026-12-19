@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "06780d513cb507ce41245d6f09b08117e1435eb5",
+  "esperado": "En Arbitrum podés pagar para que tus operaciones entren un poquito antes que las demás. ¿Es justo?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Arbitrum podés pagar para que tus operaciones entren un poquito antes que las demás, ¿es justo?"
+ },
+ "02": {
+  "sha": "4f85d08df1bf42155374ba4c6faf4e13639f4a79",
+  "esperado": "El orden vale plata: llegar primero a un cambio de precio puede dar ganancia. Siempre alguien busca esa ventaja.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El orden vale plata, llegar primero a un cambio de precio puede dar ganancia. Siempre alguien busca esa ventaja."
+ },
+ "03": {
+  "sha": "e01a4a1b00d75af21a96c073875639063ddda617",
+  "esperado": "Es como un parque de diversiones: hay fila común y fila rápida. Pagás y entrás antes, y el parque cobra.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un parque de diversiones, hay fila común y fila rápida, pagás y entras antes y el parque cobra."
+ },
+ "04": {
+  "sha": "cc6d8bf7ef8aac7fa8d5ed59770c0a1b46d5f31c",
+  "esperado": "Se subasta un turno corto, gana quien más paga y sus operaciones entran unas décimas de segundo antes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "se subasta un turno corto, gana quien más paga y sus operaciones entran unas décimas de segundo antes."
+ },
+ "05": {
+  "sha": "1572cc4d2683d46c8d46c2cc245e3aa991248d7d",
+  "esperado": "Lo cobra la DAO de Arbitrum. En 2025 recibió más de seis millones de dólares por esta subasta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "lo cobra la DAO de Arbitrum. En 2025 recibió más de 6 millones de dólares por esta subasta."
+ },
+ "06": {
+  "sha": "6cc67a4a5438692156f22a2700e1d3a99522036e",
+  "esperado": "A favor: las reglas son públicas y cobra la comunidad. En contra: favorece a operadores profesionales.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "a favor, las reglas son públicas y cobra la comunidad. En contra, favorece a operadores profesionales."
+ },
+ "07": {
+  "sha": "12486f98a41cb52c081e6c8d04750d0ae88a6318",
+  "esperado": "El orden vale plata, el turno se subasta y cobra la DAO. El video completo de Arbitrum está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El orden vale plata, el turno se subasta y cobra la dao. El video completo de Arbitrum está en el canal."
+ }
+}

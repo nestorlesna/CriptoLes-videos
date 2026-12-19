@@ -10,7 +10,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4s
-- voiceover: "Mandaste a la dirección correcta y el dinero no aparece. Faltaba un dato: el memo o la etiqueta."
+- voiceover: "La dirección era la correcta y el dinero no aparece. Faltó un dato: el memo o la etiqueta."
 
 ## Frame 2 — concepto: Una sola dirección
 

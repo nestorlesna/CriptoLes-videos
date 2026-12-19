@@ -1,0 +1,172 @@
+{
+  "slug": "red-bas-dejo-optimism",
+  "titulo": "La red que dejó el código de Optimism",
+  "nivel": "Redes",
+  "descripcion": "Base usaba el mismo código que otras redes de la Superchain. En febrero de 2026 anunció que pasaba a uno propio. Qué cambia.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Base.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Base deja el código de Optimism: qué cambia | Cripto desde cero",
+    "descripcion": "BASE SE VA DE LA SUPERCHAIN\n\nEn febrero de 2026, Base anunció que dejaba el código compartido de Optimism para usar uno propio.\n\nEN ESTE VIDEO\n1. Qué es el OP Stack\n2. Por qué se fue Base\n3. Qué cambia para vos\n\nLA IDEA CLAVE\nCompartir código es como una franquicia: cuando el local más grande se va, el resto lo siente.\n\nGLOSARIO\n- OP Stack: el código abierto de Optimism para armar redes.\n- Superchain: redes que comparten ese código.\n\nOJO CON\nLos cambios de código grandes son momentos de riesgo: conviene esperar las versiones oficiales.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Base #Optimism #Superchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "base optimism",
+      "base op stack",
+      "superchain",
+      "base 2026",
+      "optimism",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Se fue de",
+        "la franquicia"
+      ],
+      "sub": "Base y Optimism",
+      "icono": "cadena",
+      "orbita": [
+        "red",
+        "computadora",
+        "edificio",
+        "intercambio"
+      ],
+      "vo": "En febrero de 2026, Base anunció que dejaba el código que compartía con otras redes. ¿Qué significa eso?"
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Un molde",
+        "compartido"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "OP Stack",
+        "cue": "OP Stack"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "edificio",
+        "label": "Una franquicia",
+        "cue": "franquicia"
+      },
+      "vo": "Optimism publicó su código como OP Stack, un molde abierto. Varias redes lo usaban juntas, como una franquicia."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La más",
+        "grande"
+      ],
+      "icono": "red",
+      "etiquetas": [
+        {
+          "text": "La red más usada del grupo",
+          "cue": "más usada"
+        },
+        {
+          "text": "Pagaba una parte",
+          "cue": "parte"
+        }
+      ],
+      "vo": "Base era la red más usada del grupo y pagaba una parte de sus ingresos para sostener ese código compartido."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Antes y",
+        "después"
+      ],
+      "a": {
+        "titulo": "Antes",
+        "icono": "cadena",
+        "items": [
+          {
+            "text": "Código compartido",
+            "cue": "compartido"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Desde 2026",
+        "icono": "computadora",
+        "items": [
+          {
+            "text": "Código propio",
+            "cue": "propio"
+          }
+        ]
+      },
+      "vo": "Antes, código compartido y mejoras al ritmo del grupo. Desde 2026, código propio y el doble de actualizaciones por año."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Para",
+        "vos"
+      ],
+      "icono": "billetera",
+      "etiquetas": [
+        {
+          "text": "Las mismas aplicaciones",
+          "cue": "aplicaciones"
+        },
+        {
+          "text": "La misma billetera",
+          "cue": "billetera"
+        }
+      ],
+      "vo": "Para vos, el primer día casi nada cambió: las mismas aplicaciones y la misma billetera siguen funcionando."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL EFECTO",
+      "head": [
+        "Optimism",
+        "lo sintió"
+      ],
+      "icono": "grafico",
+      "etiquetas": [
+        {
+          "text": "Perdió ingresos",
+          "cue": "perdió"
+        }
+      ],
+      "vo": "Quien más lo sintió fue Optimism: perdió la mayor parte de los ingresos que recibía de la Superchain."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Base usaba el OP Stack",
+          "cue": "OP Stack"
+        },
+        {
+          "text": "En 2026 pasó a código propio",
+          "cue": "código propio"
+        },
+        {
+          "text": "Optimism perdió ingresos",
+          "cue": "perdió"
+        }
+      ],
+      "vo": "Base usaba el OP Stack, pasó a código propio y Optimism perdió ingresos. El video completo de Base está en el canal.",
+      "proximo": "Base: la red de una casa de cambio (video completo)"
+    }
+  ]
+}

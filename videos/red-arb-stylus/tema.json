@@ -1,0 +1,157 @@
+{
+  "slug": "red-arb-stylus",
+  "titulo": "Contratos en otros lenguajes",
+  "nivel": "Redes",
+  "descripcion": "Con Stylus, en Arbitrum se pueden escribir contratos en lenguajes como Rust, no solo en Solidity. Qué gana un programador.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Arbitrum.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Stylus: contratos en Rust sobre Arbitrum | Cripto desde cero",
+    "descripcion": "MÁS LENGUAJES\n\nEthereum usa casi siempre un mismo lenguaje para sus contratos. Arbitrum sumó otros con Stylus.\n\nEN ESTE VIDEO\n1. El lenguaje de siempre\n2. Qué agrega Stylus\n3. Qué cuidar\n\nLA IDEA CLAVE\nEs como una cocina que además de cuchillos acepta otras herramientas: más cocineros pueden entrar.\n\nGLOSARIO\n- Contrato inteligente: programa que corre en la red.\n- Solidity: el lenguaje más usado en Ethereum.\n- Rust: lenguaje de programación conocido por ser seguro y rápido.\n\nOJO CON\nCódigo nuevo trae errores nuevos: una herramienta más joven tiene menos años de revisión.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Arbitrum #Stylus #Rust #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "arbitrum stylus",
+      "stylus",
+      "rust blockchain",
+      "contratos inteligentes",
+      "solidity",
+      "arbitrum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Otros",
+        "lenguajes"
+      ],
+      "sub": "Stylus en Arbitrum",
+      "icono": "computadora",
+      "orbita": [
+        "libro",
+        "red",
+        "persona",
+        "foco"
+      ],
+      "vo": "Casi todos los contratos de Ethereum se escriben en un mismo lenguaje. Arbitrum abrió la puerta a otros."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El de",
+        "siempre"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Solidity",
+          "cue": "Solidity"
+        },
+        {
+          "text": "Hecho para Ethereum",
+          "cue": "hecho para"
+        }
+      ],
+      "vo": "El lenguaje de siempre es Solidity, hecho para Ethereum. Para usarlo, muchos programadores tienen que aprenderlo de cero."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Stylus"
+      ],
+      "terminos": [
+        {
+          "termino": "Stylus",
+          "definicion": "Contratos en **Rust** y otros lenguajes.",
+          "icono": "computadora"
+        }
+      ],
+      "vo": "Stylus permite escribir contratos en Rust y otros lenguajes que millones de programadores ya conocen."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Más",
+        "cocineros"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Una herramienta",
+        "cue": "una herramienta"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "grupo",
+        "label": "Muchas herramientas",
+        "cue": "muchas herramientas"
+      },
+      "vo": "Es como una cocina que pasa de aceptar una herramienta a muchas herramientas: entran más cocineros."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Más",
+        "rápido"
+      ],
+      "icono": "cohete",
+      "etiquetas": [
+        {
+          "text": "Cálculos pesados más baratos",
+          "cue": "más barato"
+        }
+      ],
+      "vo": "Además, para cálculos pesados suele ser más rápido y más barato. Y convive con los contratos de siempre."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Código nuevo",
+      "items": [
+        {
+          "text": "Menos años de revisión",
+          "cue": "revisión"
+        },
+        {
+          "text": "Errores nuevos",
+          "cue": "errores"
+        }
+      ],
+      "consejo": {
+        "text": "Más joven no es peor, pero tiene menos historia.",
+        "cue": "historia"
+      },
+      "vo": "Ojo: una herramienta nueva tiene menos años de revisión y puede traer errores nuevos. Tiene menos historia."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Solidity es el de siempre",
+          "cue": "Solidity"
+        },
+        {
+          "text": "Stylus suma otros",
+          "cue": "Stylus"
+        },
+        {
+          "text": "Más gente puede programar",
+          "cue": "programar"
+        }
+      ],
+      "vo": "Solidity es el de siempre, Stylus suma otros y más gente puede programar. El video completo de Arbitrum está en el canal.",
+      "proximo": "Arbitrum: el rollup que nació en Princeton (video completo)"
+    }
+  ]
+}

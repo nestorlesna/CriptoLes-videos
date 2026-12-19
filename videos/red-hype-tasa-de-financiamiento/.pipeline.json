@@ -1,8 +1,10 @@
 {
   "voz": true,
-  "vozDudas": 2,
+  "vozDudas": 0,
   "composicion": true,
-  "duracion": 44.473,
+  "duracion": 46.634,
   "check": true,
-  "miniatura": true
+  "miniatura": true,
+  "renderizado": "2026-12-19",
+  "renderHash": "58bc499695c3:b-noche-dorada"
 }

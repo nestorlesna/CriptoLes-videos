@@ -15,11 +15,11 @@
 
 ## Line 3 — analogia (Frame 3)
 
-    Cien dólares de garantía mueven una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien.
+    Cien dólares de garantía respaldan una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien.
 
 ## Line 4 — flujo (Frame 4)
 
-    Depositás cien, abrís una posición de mil y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida.
+    Se depositan cien, se abre una posición de mil y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida.
 
 ## Line 5 — comparacion (Frame 5)
 

@@ -30,7 +30,7 @@
     {
       "id": "05",
       "path": "assets/voice/05.wav",
-      "duration_s": 6.886,
+      "duration_s": 6.875,
       "words": []
     },
     {
@@ -47,5 +47,5 @@
     }
   ],
   "sfx": [],
-  "total_duration_s": 38.854
+  "total_duration_s": 38.843
 }

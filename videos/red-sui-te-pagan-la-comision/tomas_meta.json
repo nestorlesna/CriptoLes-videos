@@ -15,16 +15,14 @@
   },
   {
     "id": "03",
-    "duration_s": 5.726,
-    "score": 0.929,
-    "faltan": [
-      "probas"
-    ],
-    "oido": "Lo común es comprar moneda primero. Con una operación patrocinada, probá sin comprar nada."
+    "duration_s": 5.516,
+    "score": 0.933,
+    "faltan": [],
+    "oido": "Lo común es comprar moneda primero. Con una operación patrocinada, puedes probar sin comprar nada."
   },
   {
     "id": "04",
-    "duration_s": 4.349,
+    "duration_s": 4.549,
     "score": 1.0,
     "faltan": [],
     "oido": "Además, podés juntar varias acciones en una sola operación y firmar una sola vez."
@@ -38,12 +36,10 @@
   },
   {
     "id": "06",
-    "duration_s": 7.447,
-    "score": 0.938,
-    "faltan": [
-      "lee"
-    ],
-    "oido": "Gratis tiene motivo. Lees siempre que firmas y pregúntate qué gana la aplicación con tu operación."
+    "duration_s": 6.279,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Gratis tiene motivo, revisa siempre que firmas y pregúntate qué gana la aplicación con tu operación."
   },
   {
     "id": "07",

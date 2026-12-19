@@ -1,0 +1,162 @@
+{
+  "slug": "red-bas-confirmada-no-final",
+  "titulo": "Confirmada, pero todavía no final",
+  "nivel": "Redes",
+  "descripcion": "En Base tu operación aparece confirmada en segundos, pero queda final cuando Ethereum la respalda. Por qué hay dos momentos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Base.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Confirmada pero no final: los dos tiempos de una capa 2 | Cripto desde cero",
+    "descripcion": "DOS MOMENTOS\n\nEn una capa 2 como Base, tu envío se confirma en segundos, pero queda final más tarde.\n\nEN ESTE VIDEO\n1. La confirmación rápida\n2. La publicación en Ethereum\n3. Por qué importa\n\nLA IDEA CLAVE\nEs como el ticket de una caja: te lo dan al instante, pero la cuenta se cierra al final del día.\n\nGLOSARIO\n- Confirmación: aviso de que tu operación fue aceptada.\n- Finalidad: momento en que ya no se puede deshacer.\n\nOJO CON\nPara montos grandes, conviene esperar a que la operación quede publicada en Ethereum.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Base #Finalidad #CapasDos #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "finalidad capa 2",
+      "base confirmación",
+      "rollup",
+      "capa 2",
+      "ethereum",
+      "secuenciador",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Confirmada,",
+        "no final"
+      ],
+      "sub": "Los dos tiempos de Base",
+      "icono": "reloj",
+      "orbita": [
+        "check",
+        "bloque",
+        "red",
+        "libro"
+      ],
+      "vo": "En Base, tu envío aparece confirmado en dos segundos. Pero eso no significa que ya no se pueda deshacer."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Dos",
+        "momentos"
+      ],
+      "nodos": [
+        {
+          "icono": "computadora",
+          "label": "El secuenciador acepta",
+          "cue": "acepta"
+        },
+        {
+          "icono": "bloques",
+          "label": "Arma un lote",
+          "cue": "lote"
+        },
+        {
+          "icono": "libro",
+          "label": "Ethereum lo guarda",
+          "cue": "Ethereum lo guarda"
+        }
+      ],
+      "vo": "Primero, el secuenciador acepta tu envío. Después arma un lote con muchos y Ethereum lo guarda."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "El ticket",
+        "de la caja"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "etiqueta",
+        "label": "El ticket",
+        "cue": "ticket"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "libro",
+        "label": "El cierre de caja",
+        "cue": "cierre"
+      },
+      "vo": "Es como el ticket de una caja: te lo dan al instante, pero la cuenta queda cerrada recién en el cierre."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Finalidad"
+      ],
+      "terminos": [
+        {
+          "termino": "Finalidad",
+          "definicion": "Cuando una operación **ya no se puede deshacer**.",
+          "icono": "candado"
+        }
+      ],
+      "vo": "Finalidad es el momento en que una operación ya no se puede deshacer. En Base llega cuando Ethereum la respalda."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Casi",
+        "siempre igual"
+      ],
+      "icono": "check",
+      "etiquetas": [
+        {
+          "text": "Lo confirmado casi siempre queda",
+          "cue": "casi siempre"
+        }
+      ],
+      "vo": "En la práctica, lo confirmado casi siempre queda. Pero depende de que el secuenciador cumpla lo que prometió."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Cuándo esperar"
+      ],
+      "items": [
+        {
+          "text": "Pagos chicos: alcanza",
+          "cue": "chicos"
+        },
+        {
+          "text": "Montos grandes: esperá",
+          "cue": "grandes"
+        }
+      ],
+      "vo": "Para pagos chicos, la confirmación rápida alcanza. Para montos grandes, conviene esperar a que llegue a Ethereum."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Confirmación en segundos",
+          "cue": "segundos"
+        },
+        {
+          "text": "Finalidad con Ethereum",
+          "cue": "Ethereum"
+        },
+        {
+          "text": "Montos grandes, esperá",
+          "cue": "esperá"
+        }
+      ],
+      "vo": "Confirmación en segundos, finalidad con Ethereum y, para montos grandes, esperá. El video completo de Base está en el canal.",
+      "proximo": "Base: la red de una casa de cambio (video completo)"
+    }
+  ]
+}

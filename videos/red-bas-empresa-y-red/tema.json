@@ -1,0 +1,172 @@
+{
+  "slug": "red-bas-empresa-y-red",
+  "titulo": "Coinbase y Base no son lo mismo",
+  "nivel": "Redes",
+  "descripcion": "Una es una casa de cambio que guarda tu cripto; la otra es una red donde vos tenés tus claves. Están conectadas, pero no son iguales.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Base.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Coinbase y Base no son lo mismo | Cripto desde cero",
+    "descripcion": "EMPRESA Y RED\n\nCoinbase es la casa de cambio; Base es una red pública. Usar una no significa usar la otra.\n\nEN ESTE VIDEO\n1. Qué hace la casa de cambio\n2. Qué hace la red\n3. Dónde están tus claves\n\nLA IDEA CLAVE\nLa casa de cambio es como un banco que guarda tu plata; la red es la calle por donde la movés vos.\n\nGLOSARIO\n- Custodia: quién guarda las claves de tus monedas.\n- Red pública: red que cualquiera puede usar sin pedir permiso.\n\nOJO CON\nEnviar a la red equivocada desde una casa de cambio puede hacerte perder fondos: revisá siempre la red antes.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Base #Coinbase #Custodia #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "coinbase y base",
+      "base red",
+      "custodia",
+      "casa de cambio",
+      "billetera propia",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Empresa",
+        "y red"
+      ],
+      "sub": "Coinbase no es Base",
+      "icono": "edificio",
+      "orbita": [
+        "red",
+        "billetera",
+        "llave",
+        "pregunta"
+      ],
+      "vo": "Mucha gente cree que usar Base es usar Coinbase. No es así: una es una empresa y la otra, una red."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Dos",
+        "cosas"
+      ],
+      "a": {
+        "titulo": "Casa de cambio",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Guarda tu cripto",
+            "cue": "guarda"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "La red",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Vos tenés las claves",
+            "cue": "claves"
+          }
+        ]
+      },
+      "vo": "La casa de cambio guarda tu cripto por vos. En la red, con tu propia billetera, vos tenés las claves."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "El banco",
+        "y la calle"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "banco",
+        "label": "El banco",
+        "cue": "banco"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "mundo",
+        "label": "La calle",
+        "cue": "calle"
+      },
+      "vo": "Es como el banco y la calle: el banco guarda tu plata; la calle es por donde la movés vos, sin pedir permiso."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Sin cuenta",
+        "en Coinbase"
+      ],
+      "icono": "billetera",
+      "etiquetas": [
+        {
+          "text": "Cualquiera puede usar Base",
+          "cue": "cualquiera"
+        }
+      ],
+      "vo": "Cualquiera puede usar Base con una billetera propia, sin tener cuenta en Coinbase ni mostrar su identidad."
+    },
+    {
+      "kind": "concepto",
+      "badge": "LO QUE SÍ",
+      "head": [
+        "Lo que",
+        "las une"
+      ],
+      "icono": "computadora",
+      "etiquetas": [
+        {
+          "text": "La empresa ordena la red",
+          "cue": "ordena"
+        },
+        {
+          "text": "La empresa decide cambios",
+          "cue": "decide"
+        }
+      ],
+      "vo": "Lo que las une: la empresa ordena las operaciones de la red y decide sus cambios. Por eso conviene saber quién es."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Al enviar desde la casa de cambio",
+      "items": [
+        {
+          "text": "Elegí la red correcta",
+          "cue": "red correcta"
+        },
+        {
+          "text": "Probá con poco",
+          "cue": "poco"
+        }
+      ],
+      "consejo": {
+        "text": "Mirá bien la red antes de enviar.",
+        "cue": "mirá bien"
+      },
+      "vo": "Al enviar desde la casa de cambio, elegí la red correcta y conviene probar con poco. Mirá bien la red antes de enviar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Coinbase guarda",
+          "cue": "guarda"
+        },
+        {
+          "text": "Base es una red",
+          "cue": "red"
+        },
+        {
+          "text": "Las claves pueden ser tuyas",
+          "cue": "tuyas"
+        }
+      ],
+      "vo": "Coinbase guarda, Base es una red y ahí las claves pueden ser tuyas. El video completo de Base está en el canal.",
+      "proximo": "Base: la red de una casa de cambio (video completo)"
+    }
+  ]
+}

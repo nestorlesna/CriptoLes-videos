@@ -22,7 +22,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4s
-- voiceover: "Lo común es comprar moneda primero. Con una operación patrocinada, probás sin comprar nada."
+- voiceover: "Lo común es comprar moneda primero. Con una operación patrocinada, podés probar sin comprar nada."
 
 ## Frame 4 — concepto: Todo junto
 
@@ -40,7 +40,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4s
-- voiceover: "Gratis tiene motivo. Leé siempre qué firmás y preguntate qué gana la aplicación con tu operación."
+- voiceover: "Gratis tiene motivo. Revisá siempre qué firmás y preguntate qué gana la aplicación con tu operación."
 
 ## Frame 7 — cierre: Lo que aprendiste
 

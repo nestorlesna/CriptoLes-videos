@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "040e5c40c603517f0dfc19e2e09aa694871e7ee8",
+  "esperado": "En julio de 2026, una casa de bolsa de Estados Unidos abrió su propia blockchain. La armó con el código de Arbitrum.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En julio de 2026, una casa de bolsa de Estados Unidos abrió su propia blockchain, la armó con el código de Arbitrum."
+ },
+ "02": {
+  "sha": "b61d83a9debf9e53eae643402cdf008066d7e3f1",
+  "esperado": "Una cadena Orbit es una red propia hecha con el código de Arbitrum. Cualquier empresa o proyecto puede armar una.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una cadena Orbit es una red propia hecha con el código de Arbitrum. Cualquier empresa o proyecto puede armar una."
+ },
+ "03": {
+  "sha": "ec64bb32e6ecafb63738d1ab777d2ab36692d316",
+  "esperado": "Es como una franquicia: el mismo código, pero cada local tiene otro dueño, sus reglas y su propio público.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una franquicia, el mismo código, pero cada local tiene otro dueño, sus reglas y su propio público."
+ },
+ "04": {
+  "sha": "bd67c983027e856b056ccbc13186a3ba3d0a7f1a",
+  "esperado": "La casa de bolsa usa su cadena para acciones tokenizadas: fichas que representan acciones, abiertas todo el día.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La Casa de Bolsa usa su cadena para acciones tokenizadas, fichas que representan acciones abiertas todo el día."
+ },
+ "05": {
+  "sha": "ed8ab8dd9eaae4b3160ef18a905937d8190fcfc0",
+  "esperado": "La DAO de Arbitrum cobra licencias a varias de estas cadenas. En pocos meses, esa pasó a ser una fuente importante.",
+  "score": 0.952,
+  "faltan": [],
+  "oido": "La Dado de Arbitrum cobra licencias a varias de estas cadenas. En pocos meses, esa pasó a ser una fuente importante."
+ },
+ "06": {
+  "sha": "864eb774d82b799b5aa9335eba49ba64225ab475",
+  "esperado": "Ojo: una acción tokenizada depende de quien la emite y cambia según el país. Mirá bien qué derechos te da.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ojo, una acción tokenizada depende de quien la emite y cambia según el país. Mirá bien qué derechos te da."
+ },
+ "07": {
+  "sha": "19704e934ab0d70454560fa4864f92372ce0c0ec",
+  "esperado": "Un código, muchas cadenas, una casa de bolsa adentro y la DAO cobrando. El video completo de Arbitrum está en el canal.",
+  "score": 0.955,
+  "faltan": [],
+  "oido": "Un código, muchas cadenas, una casa de bolsa adentro y la DAW cobrando. El video completo de Arbitrum está en el canal."
+ }
+}

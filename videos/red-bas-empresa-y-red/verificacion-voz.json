@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "c992ff954f225227d729902a4808e6cf6cac35ce",
+  "esperado": "Mucha gente cree que usar Base es usar Coinbase. No es así: una es una empresa y la otra, una red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Mucha gente cree que usar base es usar coinbase, no es así, una es una empresa y la otra una red."
+ },
+ "02": {
+  "sha": "e9010f8fc4344184969ee71670181108c0a41053",
+  "esperado": "La casa de cambio guarda tu cripto por vos. En la red, con tu propia billetera, vos tenés las claves.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La Casa de Cambio guarda tu cripto por vos. En la red, con tu propia billetera, vos tenés las claves."
+ },
+ "03": {
+  "sha": "ada984ba814c71bb250ad6cb69843ea6014936a6",
+  "esperado": "Es como el banco y la calle: el banco guarda tu plata; la calle es por donde la movés vos, sin pedir permiso.",
+  "score": 0.957,
+  "faltan": [],
+  "oido": "Es como el banco y la calle, el banco guarda tu plata, la calle es por donde la mueves vos sin pedir permiso."
+ },
+ "04": {
+  "sha": "a660d60e7dd310f028d73364e086c913ff2be2d3",
+  "esperado": "Cualquiera puede usar Base con una billetera propia, sin tener cuenta en Coinbase ni mostrar su identidad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cualquiera puede usar Base con una billetera propia, sin tener cuenta en Coinbase ni mostrar su identidad."
+ },
+ "05": {
+  "sha": "6c3bab99724696a688421d469b08608cfe72061a",
+  "esperado": "Lo que las une: la empresa ordena las operaciones de la red y decide sus cambios. Por eso conviene saber quién es.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Lo que las une, la empresa ordena las operaciones de la red y decide sus cambios. Por eso conviene saber quién es."
+ },
+ "06": {
+  "sha": "dbbe7640f777e69dd185c2e73f535b781567b4cf",
+  "esperado": "Al enviar desde la casa de cambio, elegí la red correcta y conviene probar con poco. Mirá bien la red antes de enviar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Al enviar desde la casa de cambio, elegí la red correcta y conviene probar con poco. Mira bien la red antes de enviar."
+ },
+ "07": {
+  "sha": "6b941e9f22f578190ebe0c45c87cfd9ebd319c64",
+  "esperado": "Coinbase guarda, Base es una red y ahí las claves pueden ser tuyas. El video completo de Base está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Coinbase guarda. Base es una red, y ahí las claves pueden ser tuyas. El video completo de Base está en el canal."
+ }
+}

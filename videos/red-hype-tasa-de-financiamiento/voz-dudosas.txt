@@ -1,7 +1,1 @@
-assets/voice/01.wav · no se entiende: perpetuo
-  texto: Un perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto.
-  oído:  un perpetua no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto.
-
-assets/voice/03.wav · no se entiende: acercar
-  texto: Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros. Y el precio se vuelve a acercar.
-  oído:  Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros, y el precio se vuelve a ser caro.
+Todas las palabras se entienden.

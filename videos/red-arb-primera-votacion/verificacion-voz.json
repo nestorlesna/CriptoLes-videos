@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "89168c46f2040f38f39b0514de8d428d081d71f4",
+  "esperado": "A semanas de nacer, la organización de votos de Arbitrum tuvo su primera crisis. ¿Qué pasó?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "A semanas de nacer, la organización de votos de Arbitrum tuvo su primera crisis. ¿Qué pasó?"
+ },
+ "02": {
+  "sha": "eccfba2476a4e1b3f5c7f58861ad6f8c93f19a82",
+  "esperado": "Una DAO es una organización que decide con los votos de quienes tienen su token. En Arbitrum, ese token es ARB.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una DAO es una organización que decide con los votos de quienes tienen su token. En Arbitrum, ese token es ARB."
+ },
+ "03": {
+  "sha": "1f25ed48d04097a764946c5107f123a70969608b",
+  "esperado": "Una propuesta pidió 750 millones de ARB para la fundación. Pero parte de esas monedas ya se había movido.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "Una propuesta pidió 750 millones de árboles para la fundación, pero parte de esas monedas ya se había movido."
+ },
+ "04": {
+  "sha": "4540f6985f39a170f9c3acfcaa1c2603c90f2858",
+  "esperado": "Gastar primero y preguntar después no es votar: es pedir permiso cuando ya no hay nada que decidir.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "gastar primero y preguntar después no es votar, es pedir permiso cuando ya no hay nada que decidir."
+ },
+ "05": {
+  "sha": "4cf1f87d0af1c9eff98904a4749b6edcaeb40eba",
+  "esperado": "La comunidad reaccionó con enojo. La fundación partió la propuesta en partes y aceptó más controles.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La comunidad reaccionó con enojo. La fundación partió la propuesta en partes y aceptó más controles."
+ },
+ "06": {
+  "sha": "77f11f765876146c93f492818629bad2eb781192",
+  "esperado": "La lección: en cualquier DAO, mirá quién puede actuar sin voto y cuánto pesa cada votante grande.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "la lección, en cualquier dado, mira quién puede actuar sin voto y cuánto pesa cada votante grande."
+ },
+ "07": {
+  "sha": "02b144b9325a3d7a66074f1447cebe0f93809ec7",
+  "esperado": "Se pidieron 750 millones, parte ya se había movido y aprendieron que el voto tiene que decidir. El video completo está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Se pidieron 750 millones, parte ya se había movido y aprendieron que el voto tiene que decidir. El video completo está en el canal."
+ }
+}

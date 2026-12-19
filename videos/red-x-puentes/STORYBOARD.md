@@ -10,7 +10,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4s
-- voiceover: "Las monedas no pueden saltar de una red a otra. Lo que existe son puentes, y son el blanco favorito de los robos."
+- voiceover: "Las monedas no pueden saltar de una red a otra. Lo que existe son puentes, y son el blanco favorito de los ladrones."
 
 ## Frame 2 — flujo: Cómo funciona
 
@@ -22,7 +22,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4s
-- voiceover: "Es como dejar algo en un depósito y recibir un recibo: el recibo vale mientras lo guardado siga ahí."
+- voiceover: "Es como dejar algo en un depósito y recibir un recibo: el recibo vale solo si lo guardado sigue ahí."
 
 ## Frame 4 — concepto: Mucho junto
 

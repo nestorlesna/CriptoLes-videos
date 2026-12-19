@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.909,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En Base, tu envío aparece confirmado en dos segundos, pero eso no significa que ya no se pueda deshacer."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.853,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Primero el secuenciador acepta tu envío, después arma un lote con muchos y Ethereum lo guarda."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.006,
+    "score": 0.952,
+    "faltan": [],
+    "oido": "Es como el ticket de una caja, te lo dan al instante, pero la cuenta queda cerrada recién en un cierre."
+  },
+  {
+    "id": "04",
+    "duration_s": 6.391,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Finalidad es el momento en que una operación ya no se puede deshacer. En Base llega cuando Ethereum la respalda."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.544,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En la práctica, lo confirmado casi siempre queda, pero depende de que el secuenciador cumpla lo que prometió."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.07,
+    "score": 0.97,
+    "faltan": [],
+    "oido": "Para pagos chicos, la confirmación rápida alcanza. Para montos grandes, conviene esperar a que llegue Ethereum."
+  },
+  {
+    "id": "07",
+    "duration_s": 6.805,
+    "score": 0.923,
+    "faltan": [],
+    "oido": "Confirmación en segundos, finalidad con Ethereum y paramontos grandes, espera. El video completo de BASE está en el canal."
+  }
+]

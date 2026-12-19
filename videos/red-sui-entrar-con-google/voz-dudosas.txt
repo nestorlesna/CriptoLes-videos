@@ -1,3 +1,1 @@
-assets/voice/03.wav · no se entiende: inicias
-  texto: Iniciás sesión, una prueba matemática confirma que sos vos sin mostrar tus datos, y se abre tu billetera.
-  oído:  Inicia sesión. Una prueba matemática confirma que sos vos sin mostrar tus datos y se abre tu billetera.
+Todas las palabras se entienden.

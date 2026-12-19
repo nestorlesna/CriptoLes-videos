@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "A semanas de nacer, la organización de votos de Arbitrum tuvo su primera crisis. ¿Qué pasó?"
+    },
+    {
+      "id": "02",
+      "text": "Una DAO es una organización que decide con los votos de quienes tienen su tóquen. En Arbitrum, ese tóquen es ARB."
+    },
+    {
+      "id": "03",
+      "text": "Una propuesta pidió setecientos cincuenta millones de ARB para la fundación. Pero parte de esas monedas ya se había movido."
+    },
+    {
+      "id": "04",
+      "text": "Gastar primero y preguntar después no es votar: es pedir permiso cuando ya no hay nada que decidir."
+    },
+    {
+      "id": "05",
+      "text": "La comunidad reaccionó con enojo. La fundación partió la propuesta en partes y aceptó más controles."
+    },
+    {
+      "id": "06",
+      "text": "La lección: en cualquier DAO, mirá quién puede actuar sin voto y cuánto pesa cada votante grande."
+    },
+    {
+      "id": "07",
+      "text": "Se pidieron setecientos cincuenta millones, parte ya se había movido y aprendieron que el voto tiene que decidir. El video completo está en el canal."
+    }
+  ]
+}

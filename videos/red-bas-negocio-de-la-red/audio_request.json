@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Coinbase armó una red pública y no le puso moneda. Entonces, ¿qué gana una empresa con su propia red?"
+    },
+    {
+      "id": "02",
+      "text": "Cada operación en Béis pasa por el secuenciador, el que ordena la fila. Hoy hay uno solo, y lo opera la empresa."
+    },
+    {
+      "id": "03",
+      "text": "Pagás la comisión, la cobra el secuenciador de la empresa y una parte se le paga a Etérium por guardar los datos."
+    },
+    {
+      "id": "04",
+      "text": "Lo que queda es ingreso de la empresa. Hasta dos mil veintiséis, una parte se repartía con Optimism, que mantenía el código."
+    },
+    {
+      "id": "05",
+      "text": "Lo bueno: hay alguien que responde si algo falla. Lo otro: ese mismo alguien decide las reglas de la red."
+    },
+    {
+      "id": "06",
+      "text": "Para vos: tus claves siguen siendo tuyas, la empresa ordena la fila y Etérium hace de juez de las cuentas."
+    },
+    {
+      "id": "07",
+      "text": "La empresa cobra, le paga a Etérium y gana con la diferencia. El video completo de Béis está en el canal."
+    }
+  ]
+}

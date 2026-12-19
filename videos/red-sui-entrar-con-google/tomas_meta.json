@@ -8,19 +8,17 @@
   },
   {
     "id": "02",
-    "duration_s": 4.916,
+    "duration_s": 5.711,
     "score": 1.0,
     "faltan": [],
     "oido": "La frase semilla asusta, doce palabras que si las perdés te dejan sin fondos para siempre."
   },
   {
     "id": "03",
-    "duration_s": 6.315,
-    "score": 0.944,
-    "faltan": [
-      "inicias"
-    ],
-    "oido": "Inicia sesión. Una prueba matemática confirma que sos vos sin mostrar tus datos y se abre tu billetera."
+    "duration_s": 6.665,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Entrás con tu cuenta, una prueba matemática confirma que sos vos sin mostrar tus datos y se abre tu billetera."
   },
   {
     "id": "04",

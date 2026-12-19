@@ -142,8 +142,8 @@
       "titulo": "Elegí la red correcta",
       "items": [
         {
-          "text": "Revisá la red",
-          "cue": "revisá"
+          "text": "Mirá bien la red",
+          "cue": "mirá bien"
         },
         {
           "text": "Misma dirección, otra red",
@@ -151,7 +151,7 @@
         }
       ],
       "consejo": "Dirección igual **no es** misma red.",
-      "vo": "Al enviar, revisá la red elegida. Con la misma dirección podés mandar a la red equivocada."
+      "vo": "Al enviar, mirá bien la red elegida. Con la misma dirección podés mandar a la red equivocada."
     },
     {
       "kind": "cierre",

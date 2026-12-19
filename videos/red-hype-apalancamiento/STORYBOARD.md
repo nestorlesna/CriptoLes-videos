@@ -22,13 +22,13 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4s
-- voiceover: "Cien dólares de garantía mueven una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien."
+- voiceover: "Cien dólares de garantía respaldan una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien."
 
 ## Frame 4 — flujo: Cómo termina
 
 - status: animated
 - min: 4s
-- voiceover: "Depositás cien, abrís una posición de mil y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida."
+- voiceover: "Se depositan cien, se abre una posición de mil y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida."
 
 ## Frame 5 — comparacion: Sin apalancamiento
 

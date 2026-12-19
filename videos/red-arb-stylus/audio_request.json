@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Casi todos los contratos de Etérium se escriben en un mismo lenguaje. Arbitrum abrió la puerta a otros."
+    },
+    {
+      "id": "02",
+      "text": "El lenguaje de siempre es Solidity, hecho para Etérium. Para usarlo, muchos programadores tienen que aprenderlo de cero."
+    },
+    {
+      "id": "03",
+      "text": "Stáilus permite escribir contratos en Rast y otros lenguajes que millones de programadores ya conocen."
+    },
+    {
+      "id": "04",
+      "text": "Es como una cocina que pasa de aceptar una herramienta a muchas herramientas: entran más cocineros."
+    },
+    {
+      "id": "05",
+      "text": "Además, para cálculos pesados suele ser más rápido y más barato. Y convive con los contratos de siempre."
+    },
+    {
+      "id": "06",
+      "text": "Ojo: una herramienta nueva tiene menos años de revisión y puede traer errores nuevos. Tiene menos historia."
+    },
+    {
+      "id": "07",
+      "text": "Solidity es el de siempre, Stáilus suma otros y más gente puede programar. El video completo de Arbitrum está en el canal."
+    }
+  ]
+}

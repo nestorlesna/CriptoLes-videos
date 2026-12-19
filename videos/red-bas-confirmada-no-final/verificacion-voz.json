@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "b85c9c8d9a903b1c2c88a6729f11d07162f5a908",
+  "esperado": "En Base, tu envío aparece confirmado en dos segundos. Pero eso no significa que ya no se pueda deshacer.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En Base, tu envío aparece confirmado en dos segundos, pero eso no significa que ya no se pueda deshacer."
+ },
+ "02": {
+  "sha": "e7a283bf6bf99ca5fcf21a2651ba8cec75df8d7b",
+  "esperado": "Primero, el secuenciador acepta tu envío. Después arma un lote con muchos y Ethereum lo guarda.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Primero el secuenciador acepta tu envío, después arma un lote con muchos y Ethereum lo guarda."
+ },
+ "03": {
+  "sha": "6927a7e79ec3fdcf670d946fd2a18f71a7df4b22",
+  "esperado": "Es como el ticket de una caja: te lo dan al instante, pero la cuenta queda cerrada recién en el cierre.",
+  "score": 0.952,
+  "faltan": [],
+  "oido": "Es como el ticket de una caja, te lo dan al instante, pero la cuenta queda cerrada recién en un cierre."
+ },
+ "04": {
+  "sha": "a3bb39b515c21479ebac42b44ae3b66d8ef757f3",
+  "esperado": "Finalidad es el momento en que una operación ya no se puede deshacer. En Base llega cuando Ethereum la respalda.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Finalidad es el momento en que una operación ya no se puede deshacer. En Base llega cuando Ethereum la respalda."
+ },
+ "05": {
+  "sha": "8a757f6a1807f1bb781cdd9e60005db04852c739",
+  "esperado": "En la práctica, lo confirmado casi siempre queda. Pero depende de que el secuenciador cumpla lo que prometió.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En la práctica, lo confirmado casi siempre queda, pero depende de que el secuenciador cumpla lo que prometió."
+ },
+ "06": {
+  "sha": "2e58ac896a3317bbc97d8e05d8a0fcc4f14fa459",
+  "esperado": "Para pagos chicos, la confirmación rápida alcanza. Para montos grandes, conviene esperar a que llegue a Ethereum.",
+  "score": 0.97,
+  "faltan": [],
+  "oido": "Para pagos chicos, la confirmación rápida alcanza. Para montos grandes, conviene esperar a que llegue Ethereum."
+ },
+ "07": {
+  "sha": "fd15c88748d8a3b8deaa7750f9af016131cb47c3",
+  "esperado": "Confirmación en segundos, finalidad con Ethereum y, para montos grandes, esperá. El video completo de Base está en el canal.",
+  "score": 0.923,
+  "faltan": [],
+  "oido": "Confirmación en segundos, finalidad con Ethereum y paramontos grandes, espera. El video completo de BASE está en el canal."
+ }
+}

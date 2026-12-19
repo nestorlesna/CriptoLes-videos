@@ -6,13 +6,13 @@
     {
       "id": "01",
       "path": "assets/voice/01.wav",
-      "duration_s": 6.511,
+      "duration_s": 5.894,
       "words": []
     },
     {
       "id": "02",
       "path": "assets/voice/02.wav",
-      "duration_s": 7.93,
+      "duration_s": 7.535,
       "words": []
     },
     {
@@ -24,13 +24,13 @@
     {
       "id": "04",
       "path": "assets/voice/04.wav",
-      "duration_s": 9.518,
+      "duration_s": 9.382,
       "words": []
     },
     {
       "id": "05",
       "path": "assets/voice/05.wav",
-      "duration_s": 6.102,
+      "duration_s": 7.055,
       "words": []
     },
     {
@@ -47,5 +47,5 @@
     }
   ],
   "sfx": [],
-  "total_duration_s": 48.861
+  "total_duration_s": 48.666
 }

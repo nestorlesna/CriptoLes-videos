@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "653f3c7d5d64d3ca568e20d1f7ddca17dc2a7561",
+  "esperado": "¿Una billetera cripto sin anotar doce palabras? En Base existen, y se abren con la huella o la cara.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "una billetera cripto sin anotar 12 palabras, en base existen y se abren con la huella o la cara."
+ },
+ "02": {
+  "sha": "eed67bd9b847900d0913290de63ce5ba433a7b15",
+  "esperado": "La llave de acceso es una clave que vive en tu celular y se desbloquea con tu huella, como al entrar a una app.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La llave de acceso es una clave que vive en tu celular y se desbloquea con tu huella, como al entrar a una app."
+ },
+ "03": {
+  "sha": "444927702c122e96acf250f6f1b0196ec64b83c3",
+  "esperado": "Funciona porque la billetera es un contrato en la red, un pequeño programa que acepta esa llave como firma.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Funciona porque la billetera es un contrato en la red, un pequeño programa que acepta esa llave como firma."
+ },
+ "04": {
+  "sha": "610fbfeb2827431fda679033f13bddd78cb4d3fc",
+  "esperado": "Con frase semilla, cuidás un papel. Con llave de acceso, cuidás tu celular y la cuenta donde se copia la llave.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Con frase semilla, cuidas un papel. Con llave de acceso, cuidas tu celular y la cuenta donde se copia la llave."
+ },
+ "05": {
+  "sha": "6a460f8c911d07ebde482e1457c7003fbeb06a0b",
+  "esperado": "El riesgo no desaparece: si perdés el celular y la cuenta, o te la roban, podés perder todo. Prepará una recuperación.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El riesgo no desaparece. Si perdes el celular y la cuenta, o te la roban, podes perder todo. Prepara una recuperación."
+ },
+ "06": {
+  "sha": "8458f0bcaa18dcba057c03bd559712955ccc5b6b",
+  "esperado": "Sirve para empezar más fácil: menos pasos y menos errores al anotar palabras en un papel que después se pierde.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "sirve para empezar más fácil, menos pasos y menos errores al anotar palabras en un papel que después se pierde."
+ },
+ "07": {
+  "sha": "81343dad6a7488bfc10ead39e9e79dc62a9b2e01",
+  "esperado": "La llave vive en tu celular, la billetera es un contrato y el riesgo cambia de lugar. El video completo está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La llave vive en tu celular, la billetera es un contrato y el riesgo cambia de lugar. El video completo está en el canal."
+ }
+}

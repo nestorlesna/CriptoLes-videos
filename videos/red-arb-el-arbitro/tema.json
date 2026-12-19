@@ -1,0 +1,172 @@
+{
+  "slug": "red-arb-el-arbitro",
+  "titulo": "Un árbitro que parte la cuenta",
+  "nivel": "Redes",
+  "descripcion": "Cuando alguien impugna en Arbitrum, la cuenta se parte a la mitad una y otra vez hasta encontrar el único paso en disputa.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Arbitrum.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cómo Arbitrum resuelve una pelea: partir la cuenta | Cripto desde cero",
+    "descripcion": "UN ÁRBITRO QUE PARTE LA CUENTA\n\nArbitrum no rehace todo cuando hay una disputa: parte la cuenta hasta encontrar el error.\n\nEN ESTE VIDEO\n1. Qué es impugnar\n2. Cómo se parte la cuenta\n3. Quién pierde\n\nLA IDEA CLAVE\nEs como buscar una palabra en el diccionario: abrís a la mitad y descartás la mitad que no sirve.\n\nGLOSARIO\n- Impugnar: demostrar que un resultado está mal.\n- Rollup optimista: capa 2 que confía y deja un plazo para reclamar.\n- Depósito: dinero que se pierde si se miente.\n\nOJO CON\nLa protección funciona si al menos una persona honesta revisa los resultados.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Arbitrum #Rollups #Ethereum #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "arbitrum",
+      "cómo funciona arbitrum",
+      "rollup optimista",
+      "prueba de fraude",
+      "impugnación",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Partir",
+        "la cuenta"
+      ],
+      "sub": "Cómo decide Arbitrum",
+      "icono": "balanza",
+      "orbita": [
+        "lupa",
+        "libro",
+        "red",
+        "check"
+      ],
+      "vo": "¿Cómo se resuelve una pelea entre dos desconocidos sin un juez humano? Arbitrum lo hace partiendo la cuenta."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Alguien",
+        "impugna"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Un resultado parece falso",
+          "cue": "falso"
+        },
+        {
+          "text": "Alguien levanta la mano",
+          "cue": "levanta la mano"
+        }
+      ],
+      "vo": "Alguien publica un resultado. Otra persona cree que es falso y levanta la mano: impugna ante Ethereum."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "diccionario"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "Abrir a la mitad",
+        "cue": "abrís a la mitad"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "lupa",
+        "label": "Descartar media",
+        "cue": "descartás"
+      },
+      "vo": "Es como buscar en un diccionario: abrís a la mitad, descartás la mitad que no sirve y repetís."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Hasta un",
+        "solo paso"
+      ],
+      "nodos": [
+        {
+          "icono": "libro",
+          "label": "Un millón de pasos",
+          "cue": "millón"
+        },
+        {
+          "icono": "lupa",
+          "label": "Mitad y mitad",
+          "cue": "mitad"
+        },
+        {
+          "icono": "check",
+          "label": "Un solo paso",
+          "cue": "un solo paso"
+        }
+      ],
+      "vo": "De un millón de pasos, se parte por la mitad una y otra vez hasta quedar un solo paso en disputa."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Ethereum",
+        "decide"
+      ],
+      "icono": "balanza",
+      "etiquetas": [
+        {
+          "text": "Rehace solo ese paso",
+          "cue": "solo ese paso"
+        },
+        {
+          "text": "El que mintió pierde",
+          "cue": "pierde"
+        }
+      ],
+      "vo": "Ethereum rehace solo ese paso, que es barato. El que mintió pierde el dinero que había dejado en garantía."
+    },
+    {
+      "kind": "claves",
+      "badge": "LA CLAVE",
+      "head": [
+        "Por qué",
+        "funciona"
+      ],
+      "items": [
+        {
+          "text": "Mentir sale caro",
+          "cue": "caro"
+        },
+        {
+          "text": "Alcanza un honesto",
+          "cue": "honesta"
+        }
+      ],
+      "vo": "Funciona porque mentir sale caro y porque alcanza con una sola persona honesta mirando para descubrir la trampa."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Alguien impugna",
+          "cue": "impugna"
+        },
+        {
+          "text": "Se parte la cuenta",
+          "cue": "parte"
+        },
+        {
+          "text": "Ethereum decide",
+          "cue": "decide"
+        }
+      ],
+      "vo": "Alguien impugna, se parte la cuenta y Ethereum decide un solo paso. El video completo de Arbitrum está en el canal.",
+      "proximo": "Arbitrum: el rollup que nació en Princeton (video completo)"
+    }
+  ]
+}

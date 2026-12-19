@@ -40,7 +40,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4s
-- voiceover: "Al enviar, revisá la red elegida. Con la misma dirección podés mandar a la red equivocada."
+- voiceover: "Al enviar, mirá bien la red elegida. Con la misma dirección podés mandar a la red equivocada."
 
 ## Frame 7 — cierre: Lo que aprendiste
 

@@ -46,7 +46,7 @@
         ],
         "sub": "Un árbitro que solo aparece si hay pelea",
         "ticker": "ARB",
-        "vo": "Imaginá un árbitro de fútbol que no corre detrás de cada jugada. Se queda sentado, y solo baja a la cancha si un jugador levanta la mano y dice: eso estuvo mal. Entonces mira la jugada, cuadro por cuadro, hasta encontrar el momento exacto de la falta. Esa idea, nacida en una universidad de Estados Unidos, es la base de Arbitrum, la capa 2 que más valor guarda sobre Ethereum. En este video vamos a ver quiénes la crearon, cómo resuelve una discusión partiendo la cuenta en pedazos, qué se vota con su moneda, ARB, y por qué hoy hasta una casa de bolsa armó su propia cadena con este código. Como siempre, sin precios y sin recomendaciones."
+        "vo": "Imaginá un árbitro de fútbol que no corre detrás de cada jugada. Se queda sentado, y solo baja a la cancha si un jugador levanta la mano y dice: eso estuvo mal. Entonces mira la jugada, cuadro por cuadro, hasta encontrar el momento exacto de la falta. Esa idea, nacida en una universidad de Estados Unidos, es la base de Arbitrum, la capa 2 que más valor guarda sobre Ethereum. En este video vamos a ver quiénes la crearon, cómo resuelve una discusión partiendo la cuenta en pedazos, qué se decide con su moneda, ARB, y por qué hoy hasta una casa de bolsa armó su propia cadena con este código. Como siempre, sin precios y sin recomendaciones."
       },
       "escenas": [
         {
@@ -112,7 +112,7 @@
               "cue": "En marzo de 2023"
             }
           ],
-          "vo": "Hacia 2015, un grupo de investigadores en la Universidad de Princeton estudiaba cómo ejecutar contratos sin que todos tengan que repetir cada cálculo. Entre ellos estaban Ed Felten, profesor que había sido asesor de tecnología en la Casa Blanca, y sus estudiantes Steven Goldfeder y Harry Kalodner. En 2018 publicaron el trabajo y fundaron Offchain Labs para llevarlo a la práctica. En agosto de 2021 abrió Arbitrum One, su red principal. Al año siguiente llegó Nitro, una actualización que la hizo más rápida y barata. En marzo de 2023 apareció la moneda ARB, junto con una organización para votar."
+          "vo": "Hacia 2015, un grupo de investigadores en la Universidad de Princeton estudiaba cómo ejecutar contratos sin que todos tengan que repetir cada cálculo. Entre ellos estaba el profesor Ed Felten, que había sido asesor de tecnología en la Casa Blanca, y sus estudiantes Steven Goldfeder y Harry Kalodner. En 2018 publicaron el trabajo y fundaron Offchain Labs para llevarlo a la práctica. En agosto de 2021 abrió Arbitrum One, su red principal. Al año siguiente llegó Nitro, una actualización que la hizo más rápida y barata. En marzo de 2023 apareció la moneda ARB, junto con una organización para votar."
         },
         {
           "kind": "analogia",
@@ -131,10 +131,10 @@
             "cue": "Arbitrum resuelve"
           },
           "nota": {
-            "text": "La red no evita las peleas: las resuelve barato.",
-            "cue": "resuelve barato"
+            "text": "No evita las peleas: resolverlas sale barato",
+            "cue": "sale barato"
           },
-          "vo": "El nombre lo dice. Arbitraje es resolver una disputa entre dos partes con un tercero que decide. Arbitrum resuelve cuentas en disputa, y el tercero que decide es Ethereum. La red no evita las peleas: las resuelve barato. Mientras nadie discuta, todo corre rápido y sin costo extra. Solo cuando alguien dice que un resultado está mal, se arma el arbitraje. Y como hacer trampa sale caro, casi nunca hace falta."
+          "vo": "El nombre lo dice. Arbitraje es resolver una disputa entre dos partes con un tercero que decide. Arbitrum resuelve cuentas en disputa, y el tercero que decide es Ethereum. La red no evita las peleas, pero resolverlas sale barato. Mientras nadie discuta, todo corre rápido y sin costo extra. Solo cuando alguien dice que un resultado está mal, se arma el arbitraje. Y como hacer trampa sale caro, casi nunca hace falta."
         },
         {
           "kind": "comparacion",
@@ -145,8 +145,8 @@
               "icono": "libro",
               "items": [
                 {
-                  "text": "Un paper revisado",
-                  "cue": "paper"
+                  "text": "Un artículo revisado",
+                  "cue": "artículo"
                 },
                 {
                   "text": "Sin moneda ni negocio",
@@ -169,7 +169,7 @@
               ]
             }
           ],
-          "vo": "Pasar de la universidad al mercado cambió las reglas. La idea académica era un paper revisado por otros investigadores, sin moneda ni negocio. La empresa necesitó inversores y un equipo, y una red que tiene que funcionar todos los días, con dinero real adentro. Esa tensión entre rigor y apuro se ve en toda la historia de Arbitrum: lanzaron la red con muchas protecciones a cargo del equipo, y las fueron soltando de a poco."
+          "vo": "Pasar de la universidad al mercado cambió las reglas. La idea académica era un artículo revisado por otros investigadores, sin moneda ni negocio. La empresa necesitó inversores y un equipo, y una red que tiene que funcionar todos los días, con dinero real adentro. Esa tensión entre rigor y apuro se ve en toda la historia de Arbitrum: lanzaron la red con muchas protecciones a cargo del equipo, y las fueron soltando de a poco."
         }
       ]
     },
@@ -306,7 +306,7 @@
               "cue": "se siguen pagando en ether"
             }
           ],
-          "vo": "ARB se creó con un total de 10.000 millones de unidades, y en marzo de 2023 una parte se repartió entre personas que habían usado la red. Las comisiones se siguen pagando en ether, así que ARB no es la nafta de la red. Su función principal es votar: quienes tienen ARB, o quienes reciben votos delegados, deciden cambios en las reglas y cómo se gasta la tesorería. Esa organización se llama DAO, organización autónoma descentralizada."
+          "vo": "ARB se creó con un total de 10.000 millones de unidades, y en marzo de 2023 una parte se repartió entre personas que habían usado la red. Las comisiones se siguen pagando en ether, así que ARB no es la nafta de la red. Su función principal es votar: quienes tienen ARB, o quienes reciben votos delegados, deciden cambios en las reglas y cómo se gasta la tesorería. Esa organización se llama DAO, una organización que decide sin un dueño central."
         },
         {
           "kind": "alerta",
@@ -457,7 +457,7 @@
               "cue": "Timeboost"
             }
           ],
-          "vo": "Primero, Nitro, el motor desde 2022: en vez de imitar a Ethereum, usa directamente el mismo software que corren sus nodos, adaptado. Eso hace que las aplicaciones de Ethereum funcionen casi sin cambios. Segundo, Stylus, desde 2024: permite escribir contratos en otros lenguajes, como Rust, que se traducen a WebAssembly, un formato muy eficiente. Tercero, Timeboost, desde 2025: una subasta en la que alguien paga para que sus operaciones entren un poquito antes que las demás."
+          "vo": "Primero, Nitro, el motor desde 2022: en vez de imitar a Ethereum, usa directamente el mismo software que usan sus nodos, adaptado. Eso hace que las aplicaciones de Ethereum funcionen casi sin cambios. Segundo, Stylus, desde 2024: permite escribir contratos en otros lenguajes, como Rust, que se traducen a WebAssembly, un formato muy eficiente. Tercero, Timeboost, desde 2025: una subasta en la que alguien paga para que sus operaciones entren un poquito antes que las demás."
         },
         {
           "kind": "comparacion",
@@ -792,7 +792,7 @@
             }
           ],
           "proximoCue": "Optimism",
-          "vo": "Recapitulando: Arbitrum nació como investigación en Princeton y hoy es la capa 2 que más valor guarda sobre Ethereum. Resuelve disputas partiendo la cuenta hasta encontrar un solo paso. ARB vota, no paga comisiones. Desde 2025, con BoLD, cualquiera puede defenderla. Y su código sostiene muchas otras redes, hasta una de una casa de bolsa. En el próximo video vamos a ver Optimism, la capa 2 que regaló su código y armó una familia de redes. Nos vemos ahí."
+          "vo": "Recapitulando: Arbitrum nació como investigación en Princeton y hoy es la capa 2 que más valor guarda sobre Ethereum. Resuelve disputas partiendo la cuenta hasta encontrar un solo paso. ARB vota, no paga comisiones. Desde 2025, con BoLD, cualquiera puede defenderla. Y su código sostiene muchas otras redes, hasta una de una casa de bolsa. En el próximo video vamos a ver Optimism, la red que regaló su código y armó una familia de redes. Nos vemos ahí."
         }
       ]
     }

@@ -1,3 +1,1 @@
-assets/voice/06.wav · no se entiende: revisa
-  texto: Al enviar, revisá la red elegida. Con la misma dirección podés mandar a la red equivocada.
-  oído:  al enviar. Revisar la red elegida. Con la misma dirección, puedes mandar a la red equivocada.
+Todas las palabras se entienden.

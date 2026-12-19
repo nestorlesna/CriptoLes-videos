@@ -1,12 +1,10 @@
 [
   {
     "id": "01",
-    "duration_s": 6.358,
-    "score": 0.957,
-    "faltan": [
-      "robos"
-    ],
-    "oido": "Las monedas no pueden saltar de una red a otra, lo que existe son puentes y son el blanco favorito de los robots."
+    "duration_s": 5.92,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Las monedas no pueden saltar de una red a otra, lo que existe son puentes y son el blanco favorito de los ladrones."
   },
   {
     "id": "02",
@@ -17,10 +15,10 @@
   },
   {
     "id": "03",
-    "duration_s": 5.441,
-    "score": 1.0,
+    "duration_s": 5.744,
+    "score": 0.976,
     "faltan": [],
-    "oido": "Es como dejar algo en un depósito y recibir un recibo, el recibo vale mientras lo guardado siga ahí."
+    "oido": "Es como dejar algo en un depósito y recibir un recibo. El recibo vale solo si lo guardado sigue ahí, ahí."
   },
   {
     "id": "04",
@@ -38,16 +36,16 @@
   },
   {
     "id": "06",
-    "duration_s": 4.94,
+    "duration_s": 6.445,
     "score": 1.0,
     "faltan": [],
-    "oido": "cruza solo lo necesario y no dejes la copia guardada para siempre, depende de que el puente siga sano."
+    "oido": "Cruzá solo lo necesario y no dejes la copia guardada para siempre, depende de que el puente siga sano."
   },
   {
     "id": "07",
-    "duration_s": 5.652,
+    "duration_s": 5.587,
     "score": 1.0,
     "faltan": [],
-    "oido": "Los puentes conectan pero cuestan. Cada red tiene su video completo en el canal."
+    "oido": "Los puentes conectan, pero cuestan, cada red tiene su video completo en el canal."
   }
 ]

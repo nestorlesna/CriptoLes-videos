@@ -15,29 +15,24 @@
   },
   {
     "id": "03",
-    "duration_s": 5.479,
-    "score": 0.905,
-    "faltan": [
-      "dolares",
-      "mueven"
-    ],
-    "oido": "$100 de garantía mueve en una posición de 1000. El mercado se mueve sobre 1000, pero tu riesgo sale de 100."
+    "duration_s": 5.808,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "$100 de garantía respaldan una posición de 1000. El mercado se mueve sobre 1000, pero tu riesgo sale de 100."
   },
   {
     "id": "04",
-    "duration_s": 7.394,
-    "score": 0.955,
-    "faltan": [
-      "depositas"
-    ],
-    "oido": "Deposita 100, abris una posición de 1000 y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida."
+    "duration_s": 7.086,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "se depositan 100, se abre una posición de 1000 y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida."
   },
   {
     "id": "05",
-    "duration_s": 7.679,
+    "duration_s": 9.203,
     "score": 1.0,
     "faltan": [],
-    "oido": "Sin apalancamiento, una caída del 10% te deja 90, con 10 veces, esa misma caída borra los 100."
+    "oido": "Sin apalancamiento, una caída del 10% te deja 90. Con 10 veces, esa misma caída borra los 100."
   },
   {
     "id": "06",

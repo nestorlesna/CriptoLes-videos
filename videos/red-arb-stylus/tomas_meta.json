@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.572,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Casi todos los contratos de Ethereum se escriben en un mismo lenguaje. Arbitrum abrió la puerta a otros."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.478,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El lenguaje de siempre es Solidity, hecho para Ethereum. Para usarlo muchos programadores tienen que aprenderlo de cero."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.128,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Stylus permite escribir contratos en Rust y otros lenguajes que millones de programadores ya conocen."
+  },
+  {
+    "id": "04",
+    "duration_s": 4.812,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como una cocina que pasa de aceptar una herramienta a muchas herramientas. Entran más cocineros."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.305,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Además, para cálculos pesados suele ser más rápido y más barato, y convive con los contratos de siempre."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.929,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Ojo, una herramienta nueva tiene menos años de revisión y puede traer errores nuevos. Tiene menos historia."
+  },
+  {
+    "id": "07",
+    "duration_s": 6.867,
+    "score": 0.978,
+    "faltan": [],
+    "oido": "Solidity es el de siempre, Stylus suma a otros y más gente puede programar. El video completo de Arbitrum está en el canal."
+  }
+]

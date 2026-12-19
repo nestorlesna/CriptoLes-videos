@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 7.392,
+    "score": 0.947,
+    "faltan": [],
+    "oido": "Casi todas las redes tienen su propia moneda. ¿Veis la red de Coinbase? No tiene ninguna. ¿Cómo funciona entonces?"
+  },
+  {
+    "id": "02",
+    "duration_s": 5.585,
+    "score": 0.9,
+    "faltan": [],
+    "oido": "En BASE las comisiones se pagan en ITER, la moneda de Ethereum, con ITER alcanza para usar toda la red."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.513,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como un local nuevo que cobra con la moneda de siempre. La red es nueva, la moneda no, nadie tiene que comprar fichas propias."
+  },
+  {
+    "id": "04",
+    "duration_s": 7.234,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En otras redes, los poseedores del token votan cambios. En Base, sin token, decide la empresa con un consejo para emergencias."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.617,
+    "score": 0.957,
+    "faltan": [],
+    "oido": "En 2025, Baze dijo que estaba explorando un token propio, a fines de 2026 todavía sin fecha ni reglas."
+  },
+  {
+    "id": "06",
+    "duration_s": 8.039,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Esa espera atrae estafas, falsos repartos que te piden conectar la billetera o firmar algo. Solo la fuente oficial lo anuncia."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.802,
+    "score": 0.952,
+    "faltan": [],
+    "oido": "Base no tiene moneda propia, cobra en ITER y decide la empresa. El video completo de Base está en el canal."
+  }
+]

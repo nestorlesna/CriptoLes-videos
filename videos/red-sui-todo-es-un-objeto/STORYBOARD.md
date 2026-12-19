@@ -34,7 +34,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4s
-- voiceover: "Firmás la operación, el objeto cambia de dueño y su versión avanza. La red sabe exactamente qué ficha se movió."
+- voiceover: "Firmás la operación, el objeto cambia de dueño y su versión avanza. Así se sabe exactamente qué ficha se movió."
 
 ## Frame 6 — claves: La idea en tres
 

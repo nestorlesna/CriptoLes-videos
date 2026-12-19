@@ -1,0 +1,44 @@
+TÍTULO
+Sui explicado: la red donde todo es un objeto | Cripto desde cero
+
+DESCRIPCIÓN
+Sui — De la moneda de Meta a una blockchain que trata cada activo como un objeto: el lenguaje Move, el camino rápido sin consenso, Mysticeti, zkLogin y el robo de Cetus que abrió un debate sobre el poder de los validadores.
+
+Decimotercera entrega de la serie sobre las grandes redes. Con ejemplos claros: por qué una moneda puede tener dueño y versión, cuándo no hace falta consenso, cómo se entra con Google o Twitch y qué pasó cuando los validadores congelaron ciento sesenta y dos millones de dólares.
+
+CAPÍTULOS
+00:00 Introducción
+01:09 El proyecto que no salió
+02:37 Objetos en lugar de cuentas
+04:18 El camino rápido
+05:26 Consenso
+06:56 Experiencia de usuario
+08:22 El robo de 2025
+10:33 Las monedas del ecosistema
+11:52 Ventajas y desventajas
+13:08 Lo que aprendiste
+
+GLOSARIO
+• SUI: la moneda nativa de la red, usada para comisiones, staking y seguridad.
+• Objeto: la unidad básica de datos en Sui; tiene identificador, dueño y versión.
+• Move: el lenguaje de contratos creado en el proyecto Diem y adaptado por Sui.
+• Mysticeti: el consenso basado en DAG que Sui usa desde julio de 2024.
+• zkLogin: una forma de entrar con Google, Facebook o Twitch sin guardar una frase semilla.
+• PTB: bloque de transacción programable; varias acciones en una sola firma.
+
+OJO CON
+Sui prioriza la velocidad y la comodidad, y eso tiene un costo: los validadores pueden coordinarse para intervenir en casos extremos, como ocurrió tras el robo a Cetus en 2025. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Hyperliquid: una red para derivados
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Sui #SUI #Move #Mysticeti #CriptoDesdeCero #Criptomonedas
+
+TAGS
+sui, sui explicado, qué es sui, sui blockchain, move sui, mysticeti, zklogin, cetus hack, objetos sui, criptomonedas en español, cripto desde cero, layer 1

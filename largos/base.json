@@ -145,8 +145,8 @@
                   "cue": "vos guardás tus claves"
                 },
                 {
-                  "text": "Cualquiera la usa",
-                  "cue": "cualquiera puede usarla"
+                  "text": "Cualquiera puede operar",
+                  "cue": "cualquiera puede operar"
                 },
                 {
                   "text": "Gana con las comisiones",
@@ -155,7 +155,7 @@
               ]
             }
           ],
-          "vo": "Conviene separar dos negocios. La casa de cambio guarda tu cripto, te pide identidad y gana con cada compra o venta. La red es otra cosa: en Base vos guardás tus claves, cualquiera puede usarla sin pedir permiso, y la empresa gana con las comisiones de la red. Una persona puede usar Base sin tener cuenta en Coinbase, y un cliente de Coinbase puede no tocar nunca Base. Están conectadas, pero no son lo mismo."
+          "vo": "Conviene separar dos negocios. La casa de cambio guarda tu cripto, te pide identidad y gana con cada compra o venta. La red es otra cosa: ahí vos guardás tus claves, cualquiera puede operar sin pedir permiso, y la empresa gana con las comisiones de la red. Una persona puede usar Base sin tener cuenta en Coinbase, y un cliente de Coinbase puede no tocar nunca Base. Están conectadas, pero no son lo mismo."
         },
         {
           "kind": "ideas",
@@ -272,7 +272,7 @@
               "cue": "Impugnar es"
             }
           ],
-          "vo": "Antes de seguir, cuatro palabras. Una capa 2 es una red que procesa operaciones afuera de Ethereum y le entrega los resultados, para que sea más barato. El secuenciador es quien recibe y ordena las operaciones, como la persona que da los números en una fila. Un lote es un paquete con muchas operaciones comprimidas, que se envía a Ethereum de una sola vez. Impugnar es demostrar ante Ethereum que un resultado está mal. Con esas cuatro palabras se entiende casi todo lo que sigue."
+          "vo": "Antes de seguir, cuatro palabras. Una segunda capa es una red que procesa operaciones afuera de Ethereum y le entrega los resultados, para que sea más barato. El secuenciador es quien recibe y ordena las operaciones, como la persona que da los números en una fila. Un lote es un paquete con muchas operaciones comprimidas, que se envía a Ethereum de una sola vez. Impugnar es demostrar ante Ethereum que un resultado está mal. Con esas cuatro palabras se entiende casi todo lo que sigue."
         }
       ]
     },
@@ -482,7 +482,7 @@
               "cue": "Unichain"
             }
           ],
-          "vo": "¿Quiénes usaban ese molde? La red original es OP Mainnet, la del propio Optimism. Después venía Base, que se fue en 2026. También World Chain, la red del proyecto que verifica personas con un escaneo del ojo, y Unichain, la red de Uniswap, el intercambio descentralizado más conocido. Hubo otras, más chicas. A varias de estas redes las vamos a ver en sus propios videos. La salida de Base no apagó el grupo, pero le sacó a su miembro más grande y la mayor parte de los ingresos compartidos."
+          "vo": "¿Quiénes usaban ese molde? La red original es OP Mainnet, la del propio Optimism. Después venía Base, que se fue en 2026. También World Chain, la red del proyecto que verifica personas con un escaneo del ojo, y Unichain, la red de Uniswap, el intercambio descentralizado más conocido. Después hubo otras, más chicas. A varias de estas redes las vamos a ver en sus propios videos. La salida de Base no apagó el grupo, pero le sacó a su miembro más grande y la mayor parte de los ingresos compartidos."
         }
       ]
     },
@@ -704,7 +704,7 @@
               "cue": "AERO"
             }
           ],
-          "vo": "Primero, el ether, que paga todas las comisiones. Segundo, USDC, el dólar digital más usado en Base, emitido por Circle, una empresa socia de Coinbase. Tercero, cbBTC: un bitcoin envuelto, es decir, una ficha que representa un bitcoin guardado por Coinbase. Sirve para usar bitcoin en Base, pero depende de que la empresa tenga el bitcoin de verdad. Y cuarto, AERO, la moneda de Aerodrome, el intercambio más grande de la red. No es la moneda de Base: es la de una aplicación."
+          "vo": "Primero, el ether, que paga todas las comisiones. Segundo, USDC, el dólar digital más usado en Base, emitido por Circle, una empresa asociada a Coinbase. Tercero, cbBTC: un bitcoin envuelto, es decir, una ficha que representa un bitcoin guardado por Coinbase. Sirve para usar bitcoin en Base, pero depende de que la empresa tenga el bitcoin de verdad. Y cuarto, AERO, la moneda de Aerodrome, el intercambio más grande de la red. No es la moneda de Base: es la de una aplicación."
         }
       ]
     },

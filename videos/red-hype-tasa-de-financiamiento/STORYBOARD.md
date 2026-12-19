@@ -10,7 +10,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4s
-- voiceover: "Un perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto."
+- voiceover: "Un contrato perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto."
 
 ## Frame 2 — concepto: Se puede despegar
 
@@ -22,7 +22,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4s
-- voiceover: "Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros. Y el precio se vuelve a acercar."
+- voiceover: "Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros. Así los dos precios se juntan de nuevo."
 
 ## Frame 4 — comparacion: Según el lado
 

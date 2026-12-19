@@ -7,7 +7,7 @@
 
 ## Line 1 — hook (Frame 1)
 
-    Un perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto.
+    Un contrato perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto.
 
 ## Line 2 — concepto (Frame 2)
 
@@ -15,7 +15,7 @@
 
 ## Line 3 — flujo (Frame 3)
 
-    Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros. Y el precio se vuelve a acercar.
+    Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros. Así los dos precios se juntan de nuevo.
 
 ## Line 4 — comparacion (Frame 4)
 

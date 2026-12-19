@@ -27,7 +27,7 @@
 
 ## Line 6 — alerta (Frame 6)
 
-    Al enviar, revisá la red elegida. Con la misma dirección podés mandar a la red equivocada.
+    Al enviar, mirá bien la red elegida. Con la misma dirección podés mandar a la red equivocada.
 
 ## Line 7 — cierre (Frame 7)
 

@@ -1,3 +1,1 @@
-assets/voice/01.wav · no se entiende: faltaba
-  texto: Mandaste a la dirección correcta y el dinero no aparece. Faltaba un dato: el memo o la etiqueta.
-  oído:  Mandaste la dirección correcta y el dinero no aparece. Falta un dato, el memo o la etiqueta.
+Todas las palabras se entienden.

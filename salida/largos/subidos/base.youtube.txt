@@ -1,0 +1,42 @@
+TÍTULO
+Base explicada: la red de Coinbase sobre Ethereum | Cripto desde cero
+
+DESCRIPCIÓN
+Base — Una casa de cambio que cotiza en bolsa armó su propia red sobre Ethereum y decidió no ponerle moneda. Cómo funciona, quién la controla y por qué en 2026 dejó el código de Optimism.
+
+Decimoquinta entrega de la serie sobre las grandes redes. Con ejemplos claros: qué hace el secuenciador, por qué tu operación queda confirmada en segundos pero final mucho después, quién cobra las comisiones y qué cambia cuando una empresa conocida es la puerta de entrada a una red.
+
+CAPÍTULOS
+00:00 Introducción
+01:16 Por qué Coinbase armó una red
+02:59 Cómo funciona
+04:32 Una red sin moneda propia
+06:01 De la Superchain a un código propio
+07:36 Por dentro
+09:06 Qué se usa en Base
+10:28 Monedas importantes
+11:07 Ventajas, desventajas y cuándo elegirla
+12:22 Lo que aprendiste
+
+GLOSARIO
+• Capa 2: red que procesa operaciones afuera de Ethereum y le entrega los resultados.
+• Rollup optimista: capa 2 que supone que todo está bien y deja un plazo para impugnar.
+• Secuenciador: el que ordena las operaciones de la capa 2; en Base, Coinbase.
+• OP Stack: el código abierto de Optimism que Base usó hasta 2026.
+
+OJO CON
+Una red de empresa puede frenar o demorar operaciones. Y en Base circulan miles de tokens creados en minutos: que estén en la red no significa que alguien los haya revisado. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Arbitrum: el rollup que nació en Princeton
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Base #Coinbase #CapasDos #Ethereum #CriptoDesdeCero #Criptomonedas
+
+TAGS
+base, base blockchain, base coinbase, qué es base, base red, capa 2 ethereum, rollup optimista, op stack, superchain, base token, criptomonedas en español, cripto desde cero, las grandes redes

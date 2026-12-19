@@ -49,9 +49,60 @@ Listas de reproducción (todas en orden manual, verificadas en youtube.com):
 | Polkadot a fondo: el video largo y todos los Shorts | `PLMY3kMM33If0` | `polkadot` + los 7 `red-dot-*` (8 videos) — **creada esta tanda** |
 | Avalanche a fondo: el video largo y todos los Shorts | `PLFB4Yn1AAtgg` | `avalanche` + los 7 `red-avax-*` (8 videos) — **creada esta tanda** |
 
-Archivos que cambiaron: `publicacion.csv` (23 filas), `salida/subidos/` y `salida/largos/subidos/` (mp4 + `.youtube.txt` +
-`.miniatura.png` de cada video), `CHECKLIST.md`, `CHECKLIST-LARGOS.md`, `informacion.html`, `SUBIR-A-YOUTUBE.md`
-(listas y calendario) y este documento.
+Ese mismo 19/12/2026 se subió después la tanda siguiente (34 videos: 4 largos + 30 Shorts), un video por día desde el
+20/3/2027: largo 12:00 y Shorts 18:00, en el orden de `temas/temas.csv`.
+
+| Fecha (2027) | Hora | Slug | Link / ID |
+|---|---|---|---|
+| 20/3 | 12:00 | **`sui`** (largo) | https://youtu.be/QhSUtWPFvX8 |
+| 21/3 | 18:00 | `red-sui-todo-es-un-objeto` | https://youtube.com/shorts/piJVh-tR4_E |
+| 22/3 | 18:00 | `red-sui-sin-consenso` | https://youtube.com/shorts/cQJggdhhVHI |
+| 23/3 | 18:00 | `red-sui-el-lenguaje-move` | https://youtube.com/shorts/blpOZSZLKUg |
+| 24/3 | 18:00 | `red-sui-congelar-un-robo` | https://youtube.com/shorts/NTfcC5TD-eo |
+| 25/3 | 18:00 | `red-sui-entrar-con-google` | https://youtube.com/shorts/EbLsftfUVd8 |
+| 26/3 | 18:00 | `red-sui-te-pagan-la-comision` | https://youtube.com/shorts/OSOEBohqgl0 |
+| 27/3 | 18:00 | `red-sui-hermana-aptos` | https://youtube.com/shorts/C1AdHFWQaaM |
+| 28/3 | 12:00 | **`hyperliquid`** (largo) | https://youtu.be/gsn3nSYdb-Q |
+| 29/3 | 18:00 | `red-hype-que-es-un-perpetuo` | https://youtube.com/shorts/YaJ9BEyByyY |
+| 30/3 | 18:00 | `red-hype-apalancamiento` | https://youtube.com/shorts/phRY2xNZJOA |
+| 31/3 | 18:00 | `red-hype-sin-inversores` | https://youtube.com/shorts/cOWkMEomlhY |
+| 1/4 | 18:00 | `red-hype-libro-en-la-cadena` | https://youtube.com/shorts/gferPkH2pWc |
+| 2/4 | 18:00 | `red-hype-tasa-de-financiamiento` | https://youtube.com/shorts/qNzM2IA3vU8 |
+| 3/4 | 18:00 | `red-hype-hlp` | https://youtube.com/shorts/5476C71yt8g |
+| 4/4 | 18:00 | `red-hype-jelly` | https://youtube.com/shorts/rzCtixVCIRw |
+| 5/4 | 18:00 | `red-x-por-que-tantas-redes` | https://youtube.com/shorts/48Vz311Xs4k |
+| 6/4 | 18:00 | `red-x-puentes` | https://youtube.com/shorts/mc0NqlkR8sk |
+| 7/4 | 18:00 | `red-x-compatible-con-ethereum` | https://youtube.com/shorts/rWzefyVH5zQ |
+| 8/4 | 18:00 | `red-x-memo-o-etiqueta` | https://youtube.com/shorts/zl9S2XTz4yI |
+| 9/4 | 12:00 | **`base`** (largo) | https://youtu.be/z1Z4GZNZb8s |
+| 10/4 | 18:00 | `red-bas-red-sin-moneda` | https://youtube.com/shorts/kfoecxwq14A |
+| 11/4 | 18:00 | `red-bas-negocio-de-la-red` | https://youtube.com/shorts/bi8-27Hksa0 |
+| 12/4 | 18:00 | `red-bas-dejo-optimism` | https://youtube.com/shorts/N4D70ytQ4fY |
+| 13/4 | 18:00 | `red-bas-sin-frase-semilla` | https://youtube.com/shorts/hN1yv_oH3vM |
+| 14/4 | 18:00 | `red-bas-confirmada-no-final` | https://youtube.com/shorts/lCx0bT3OSew |
+| 15/4 | 18:00 | `red-bas-empresa-y-red` | https://youtube.com/shorts/DklN7Ck0ZsQ |
+| 16/4 | 12:00 | **`arbitrum`** (largo) | https://youtu.be/7xxFogwqe7Q |
+| 17/4 | 18:00 | `red-arb-el-arbitro` | https://youtube.com/shorts/0peDoxDApF8 |
+| 18/4 | 18:00 | `red-arb-bold` | https://youtube.com/shorts/6e2rUSOgBkE |
+| 19/4 | 18:00 | `red-arb-primera-votacion` | https://youtube.com/shorts/1MZwzng7x-s |
+| 20/4 | 18:00 | `red-arb-timeboost` | https://youtube.com/shorts/QjM0REalQlM |
+| 21/4 | 18:00 | `red-arb-red-de-redes` | https://youtube.com/shorts/NW34ouYwl2M |
+| 22/4 | 18:00 | `red-arb-stylus` | https://youtube.com/shorts/-_JRhVcRoxI |
+
+Listas nuevas de esta tanda (públicas, orden manual, verificadas en youtube.com):
+
+| Lista | Id | Contenido |
+|---|---|---|
+| Sui a fondo: el video largo y todos los Shorts | `PLbEiaWdpr42s` | `sui` + los 7 `red-sui-*` (8 videos) — **creada esta tanda** |
+| Hyperliquid a fondo: el video largo y todos los Shorts | `PLU60U-NDTVB8` | `hyperliquid` + los 7 `red-hype-*` (8 videos) — **creada esta tanda** |
+| Base a fondo: el video largo y todos los Shorts | `PLJHY3WvjCV1w` | `base` + los 6 `red-bas-*` (7 videos) — **creada esta tanda** |
+| Arbitrum a fondo: el video largo y todos los Shorts | `PLQn6ygkvr6d0` | `arbitrum` + los 6 `red-arb-*` (7 videos) — **creada esta tanda** |
+
+Los 4 `red-x-*` no van a ninguna lista (Shorts cruzados: no son de una red y su cierre apunta a la serie completa).
+
+Archivos que cambiaron: `publicacion.csv` (57 filas: 23 + 34), `salida/subidos/` y `salida/largos/subidos/` (mp4 +
+`.youtube.txt` + `.miniatura.png` de cada video), `CHECKLIST.md`, `CHECKLIST-LARGOS.md`, `informacion.html`,
+`SUBIR-A-YOUTUBE.md` (listas y calendario) y este documento.
 
 Tiempo total: ~1 hora para las 23 subidas (un Short tarda ~40–60 s; un largo ~3–5 min). La primera vez se perdió tiempo
 descubriendo la inyección de los helpers y los detalles de la UI de Studio; con esta guía se va directo.

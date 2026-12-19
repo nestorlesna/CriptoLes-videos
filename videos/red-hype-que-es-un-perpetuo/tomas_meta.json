@@ -1,14 +1,14 @@
 [
   {
     "id": "01",
-    "duration_s": 6.511,
+    "duration_s": 5.894,
     "score": 1.0,
     "faltan": [],
     "oido": "Un perpetuo es una apuesta al precio sin fecha de vencimiento. Podés ganar o perder mientras la posición siga abierta."
   },
   {
     "id": "02",
-    "duration_s": 7.93,
+    "duration_s": 7.535,
     "score": 1.0,
     "faltan": [],
     "oido": "No compras el activo, apostas a si su precio sube o baja. La posición queda abierta hasta que la cerrás o te liquidan."
@@ -22,26 +22,24 @@
   },
   {
     "id": "04",
-    "duration_s": 9.518,
+    "duration_s": 9.382,
     "score": 1.0,
     "faltan": [],
-    "oido": "Depositas colateral, abrís la posición y cada tanto se paga la tasa. Cerrás cuando querés o cuando el mercado te líquida."
+    "oido": "Depositas colateral, abrís la posición y cada tanto se paga la tasa. Cerrás cuando querés o cuando el mercado te liquida."
   },
   {
     "id": "05",
-    "duration_s": 6.102,
-    "score": 0.947,
-    "faltan": [
-      "tengas"
-    ],
-    "oido": "Un futuro vence y se liquida en una fecha, un perpetuo no vence, sigue abierto mientras tengan margen suficiente."
+    "duration_s": 7.055,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Un futuro vence y se liquida en una fecha. Un perpetuo no vence. Sigue abierto mientras haya margen suficiente."
   },
   {
     "id": "06",
     "duration_s": 5.392,
-    "score": 0.941,
+    "score": 1.0,
     "faltan": [],
-    "oido": "Con apalancamiento, una caída pequeña puede borrar tu margen. La liquidación no avisa y puedes perder todo."
+    "oido": "Con apalancamiento, una caída pequeña puede borrar tu margen. La liquidación no avisa y podés perder todo."
   },
   {
     "id": "07",

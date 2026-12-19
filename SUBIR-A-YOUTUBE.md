@@ -100,8 +100,15 @@ orden automático de YouTube («fecha de publicación») no ordena bien los vide
 | Cardano a fondo: el video largo y todos los Shorts | `PLIiaZZnLmCVU` | `cardano` y los `red-ada-*` |
 | Polkadot a fondo: el video largo y todos los Shorts | `PLMY3kMM33If0` | `polkadot` y los `red-dot-*` |
 | Avalanche a fondo: el video largo y todos los Shorts | `PLFB4Yn1AAtgg` | `avalanche` y los `red-avax-*` |
+| Sui a fondo: el video largo y todos los Shorts | `PLbEiaWdpr42s` | `sui` y los `red-sui-*` |
+| Hyperliquid a fondo: el video largo y todos los Shorts | `PLU60U-NDTVB8` | `hyperliquid` y los `red-hype-*` |
+| Base a fondo: el video largo y todos los Shorts | `PLJHY3WvjCV1w` | `base` y los `red-bas-*` |
+| Arbitrum a fondo: el video largo y todos los Shorts | `PLQn6ygkvr6d0` | `arbitrum` y los `red-arb-*` |
 
 Link de cada una: `https://www.youtube.com/playlist?list=<Id>`.
+
+Los 4 Shorts cruzados `red-x-*` (§15 de `PLAN-REDES.md`) no van a ninguna lista de red: no pertenecen a una red en
+particular y su cierre apunta a la serie completa. Quedaron subidos (5 al 8/4/2027) sin lista.
 
 **Regla de orden:** primero los largos de la red (parte 1, parte 2), después sus Shorts en el orden de `temas/temas.csv`
 (el mismo de `CHECKLIST.md`). Cuando se suma una red nueva se crea su lista con el mismo nombre («<Red> a fondo: …»).
@@ -152,10 +159,21 @@ Un video por día: **Shorts 18:00, largos 12:00** (Uruguay), como dice `PLAN-RED
 | 5 al 11/3/2027 | 7 Shorts de Polkadot (`red-dot-*`) | programados el 19/12 |
 | 12/3/2027 | largo `avalanche` (12:00) | programado el 19/12 |
 | 13 al 19/3/2027 | 7 Shorts de Avalanche (`red-avax-*`) | programados el 19/12 |
+| 20/3/2027 | largo `sui` (12:00) | programado el 19/12 |
+| 21 al 27/3/2027 | 7 Shorts de Sui (`red-sui-*`) | programados el 19/12 |
+| 28/3/2027 | largo `hyperliquid` (12:00) | programado el 19/12 |
+| 29/3 al 4/4/2027 | 7 Shorts de Hyperliquid (`red-hype-*`) | programados el 19/12 |
+| 5 al 8/4/2027 | 4 Shorts cruzados (`red-x-*`) | programados el 19/12 |
+| 9/4/2027 | largo `base` (12:00) | programado el 19/12 |
+| 10 al 15/4/2027 | 6 Shorts de Base (`red-bas-*`) | programados el 19/12 |
+| 16/4/2027 | largo `arbitrum` (12:00) | programado el 19/12 |
+| 17 al 22/4/2027 | 6 Shorts de Arbitrum (`red-arb-*`) | programados el 19/12 |
 
-El próximo video libre es el **20/3/2027**. Los 40 Shorts de la tanda del 13/12 tienen voz Chatterbox y los 3 largos, Piper.
+El próximo video libre es el **23/4/2027**. Los 40 Shorts de la tanda del 13/12 tienen voz Chatterbox y los 3 largos, Piper.
 Los 22 videos del 16/12 tienen todos voz Chatterbox. Los 23 videos del 19/12 (7 Shorts de Cardano, largo y 7 Shorts de
-Polkadot, largo y 7 Shorts de Avalanche) también tienen voz Chatterbox.
+Polkadot, largo y 7 Shorts de Avalanche) también tienen voz Chatterbox. Los 34 videos de la tanda del 19/12/2026 (Sui,
+Hyperliquid, 4 Shorts cruzados, Base y Arbitrum: 4 largos + 30 Shorts) tienen todos voz Chatterbox; las listas nuevas de
+Sui, Hyperliquid, Base y Arbitrum se crearon ese día, en orden manual y verificadas en youtube.com.
 
 ---
 

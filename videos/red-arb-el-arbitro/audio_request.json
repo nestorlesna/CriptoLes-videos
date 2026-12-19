@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "¿Cómo se resuelve una pelea entre dos desconocidos sin un juez humano? Arbitrum lo hace partiendo la cuenta."
+    },
+    {
+      "id": "02",
+      "text": "Alguien publica un resultado. Otra persona cree que es falso y levanta la mano: impugna ante Etérium."
+    },
+    {
+      "id": "03",
+      "text": "Es como buscar en un diccionario: abrís a la mitad, descartás la mitad que no sirve y repetís."
+    },
+    {
+      "id": "04",
+      "text": "De un millón de pasos, se parte por la mitad una y otra vez hasta quedar un solo paso en disputa."
+    },
+    {
+      "id": "05",
+      "text": "Etérium rehace solo ese paso, que es barato. El que mintió pierde el dinero que había dejado en garantía."
+    },
+    {
+      "id": "06",
+      "text": "Funciona porque mentir sale caro y porque alcanza con una sola persona honesta mirando para descubrir la trampa."
+    },
+    {
+      "id": "07",
+      "text": "Alguien impugna, se parte la cuenta y Etérium decide un solo paso. El video completo de Arbitrum está en el canal."
+    }
+  ]
+}

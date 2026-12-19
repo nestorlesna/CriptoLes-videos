@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En julio de dos mil veintiséis, una casa de bolsa de Estados Unidos abrió su propia blocchéin. La armó con el código de Arbitrum."
+    },
+    {
+      "id": "02",
+      "text": "Una cadena Orbit es una red propia hecha con el código de Arbitrum. Cualquier empresa o proyecto puede armar una."
+    },
+    {
+      "id": "03",
+      "text": "Es como una franquicia: el mismo código, pero cada local tiene otro dueño, sus reglas y su propio público."
+    },
+    {
+      "id": "04",
+      "text": "La casa de bolsa usa su cadena para acciones tokenizadas: fichas que representan acciones, abiertas todo el día."
+    },
+    {
+      "id": "05",
+      "text": "La DAO de Arbitrum cobra licencias a varias de estas cadenas. En pocos meses, esa pasó a ser una fuente importante."
+    },
+    {
+      "id": "06",
+      "text": "Ojo: una acción tokenizada depende de quien la emite y cambia según el país. Mirá bien qué derechos te da."
+    },
+    {
+      "id": "07",
+      "text": "Un código, muchas cadenas, una casa de bolsa adentro y la DAO cobrando. El video completo de Arbitrum está en el canal."
+    }
+  ]
+}

@@ -1,50 +1,48 @@
 {
  "01": {
-  "sha": "df7f24c1074bb84b95e0024377931ed2f037175f",
+  "sha": "fb5f59b49c8c86c7efc02bed0c974e89ea8a42e9",
   "esperado": "En Sui podés tener una billetera entrando con tu cuenta de Google. Sin anotar doce palabras.",
   "score": 1.0,
   "faltan": [],
   "oido": "En Sui podés tener una billetera entrando con tu cuenta de Google, sin anotar 12 palabras."
  },
  "02": {
-  "sha": "d4dfeb98d4861803afeecdeb3ee44ab6ce2db18b",
+  "sha": "59cb79f19678d7f2d331da5ad27dedbbcc273ab3",
   "esperado": "La frase semilla asusta: doce palabras que, si las perdés, te dejan sin fondos para siempre.",
   "score": 1.0,
   "faltan": [],
   "oido": "La frase semilla asusta, doce palabras que si las perdés te dejan sin fondos para siempre."
  },
  "03": {
-  "sha": "542611b8481179731f06d042df5e3b7573966fe0",
-  "esperado": "Iniciás sesión, una prueba matemática confirma que sos vos sin mostrar tus datos, y se abre tu billetera.",
-  "score": 0.944,
-  "faltan": [
-   "inicias"
-  ],
-  "oido": "Inicia sesión. Una prueba matemática confirma que sos vos sin mostrar tus datos y se abre tu billetera."
+  "sha": "b23fa2dd2e3c5e3bc0d10d6d2a3d9c410c95b76f",
+  "esperado": "Entrás con tu cuenta, una prueba matemática confirma que sos vos sin mostrar tus datos, y se abre tu billetera.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Entrás con tu cuenta, una prueba matemática confirma que sos vos sin mostrar tus datos y se abre tu billetera."
  },
  "04": {
-  "sha": "4ef476ad97bd603bbb0eedf9ab87222cf555c7cb",
+  "sha": "22d6b8283c640591497e7fc4df3f18070da77c2a",
   "esperado": "Con frase, dependés de vos. Con una cuenta conocida, dependés también de que esa cuenta siga siendo tuya.",
   "score": 1.0,
   "faltan": [],
   "oido": "Con frase, dependés de vos. Con una cuenta conocida, dependés también de que esa cuenta siga siendo tuya."
  },
  "05": {
-  "sha": "f64f1d349c782926eb3dff08a4b5b0739b62ddb0",
+  "sha": "f15fa2dc062875c5d50e22a3a29544aa0cec7518",
   "esperado": "Es como entrar a cualquier app: más fácil para empezar y para que llegue gente nueva a una billetera.",
   "score": 1.0,
   "faltan": [],
   "oido": "Es como entrar a cualquier app, más fácil para empezar y para que llegue gente nueva a una billetera."
  },
  "06": {
-  "sha": "31188354425774982e2336937c14fb9c6ce3ea98",
+  "sha": "07f9cf8b2a2d56d0353a2bb30c99d2b03c41000a",
   "esperado": "Si alguien te roba la cuenta, puede llegar a tu billetera. Activá el doble factor y no la compartas.",
   "score": 1.0,
   "faltan": [],
   "oido": "Si alguien te roba la cuenta, puede llegar a tu billetera. Activa el doble factor y no la compartas."
  },
  "07": {
-  "sha": "0e5529ef73fed866d17574e49e32de19ec34ce2e",
+  "sha": "e1dd5aee591746f01c7c8640a45c88716546ff9b",
   "esperado": "Más fácil, otro riesgo. Mirá el video completo de Sui en el canal.",
   "score": 1.0,
   "faltan": [],

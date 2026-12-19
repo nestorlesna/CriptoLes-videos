@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "¿Una billetera cripto sin anotar doce palabras? En Béis existen, y se abren con la huella o la cara."
+    },
+    {
+      "id": "02",
+      "text": "La llave de acceso es una clave que vive en tu celular y se desbloquea con tu huella, como al entrar a una app."
+    },
+    {
+      "id": "03",
+      "text": "Funciona porque la billetera es un contrato en la red, un pequeño programa que acepta esa llave como firma."
+    },
+    {
+      "id": "04",
+      "text": "Con frase semilla, cuidás un papel. Con llave de acceso, cuidás tu celular y la cuenta donde se copia la llave."
+    },
+    {
+      "id": "05",
+      "text": "El riesgo no desaparece: si perdés el celular y la cuenta, o te la roban, podés perder todo. Prepará una recuperación."
+    },
+    {
+      "id": "06",
+      "text": "Sirve para empezar más fácil: menos pasos y menos errores al anotar palabras en un papel que después se pierde."
+    },
+    {
+      "id": "07",
+      "text": "La llave vive en tu celular, la billetera es un contrato y el riesgo cambia de lugar. El video completo está en el canal."
+    }
+  ]
+}

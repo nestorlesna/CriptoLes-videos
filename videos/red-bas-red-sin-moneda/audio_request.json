@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Casi todas las redes tienen su propia moneda. Béis, la red de Coinbase, no tiene ninguna. ¿Cómo funciona entonces?"
+    },
+    {
+      "id": "02",
+      "text": "En Béis las comisiones se pagan en íter, la moneda de Etérium. Con íter alcanza para usar toda la red."
+    },
+    {
+      "id": "03",
+      "text": "Es como un local nuevo que cobra con la moneda de siempre. La red es nueva, la moneda no. Nadie tiene que comprar fichas propias."
+    },
+    {
+      "id": "04",
+      "text": "En otras redes, los poseedores del tóquen votan cambios. En Béis, sin tóquen, decide la empresa, con un consejo para emergencias."
+    },
+    {
+      "id": "05",
+      "text": "En dos mil veinticinco, Béis dijo que estaba explorando un tóquen propio. A fines de dos mil veintiséis, todavía sin fecha ni reglas."
+    },
+    {
+      "id": "06",
+      "text": "Esa espera atrae estafas: falsos repartos que te piden conectar la billetera o firmar algo. Solo la fuente oficial lo anuncia."
+    },
+    {
+      "id": "07",
+      "text": "Béis no tiene moneda propia, cobra en íter y decide la empresa. El video completo de Béis está en el canal."
+    }
+  ]
+}

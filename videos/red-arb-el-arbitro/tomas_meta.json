@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.8,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "¿Cómo se resuelve una pelea entre dos desconocidos sin un juez humano? Arbitrum lo hace partiendo la cuenta."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.265,
+    "score": 0.97,
+    "faltan": [],
+    "oido": "alguien publica un resultado. Otra persona cree que falso y levanta la mano, impugna ante Ethereum."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.191,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como buscar en un diccionario, abrís a la mitad, descartas la mitad que no sirve y repetís."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.832,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "de un millón de pasos, se parte por la mitad una y otra vez hasta quedar un solo paso en disputa."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.289,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Ethereum rehace solo ese paso, que es barato. El que mintió pierde el dinero que había dejado en garantía."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.256,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Funciona porque mentir sale caro y porque alcanza con una sola persona honesta mirando para descubrir la trampa."
+  },
+  {
+    "id": "07",
+    "duration_s": 6.234,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Alguien impugna. Se parte la cuenta y Ethereum decide un solo paso. El video completo de Arbitrum está en el canal."
+  }
+]

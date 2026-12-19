@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "d70fc67e8761896f8ad1ff17da5fa13de452c52e",
+  "esperado": "Coinbase armó una red pública y no le puso moneda. Entonces, ¿qué gana una empresa con su propia red?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Coinbase armó una red pública y no le puso moneda, entonces, ¿qué gana una empresa con su propia red?"
+ },
+ "02": {
+  "sha": "7874a1588c02c612089a36d9351628d59e6c3a7b",
+  "esperado": "Cada operación en Base pasa por el secuenciador, el que ordena la fila. Hoy hay uno solo, y lo opera la empresa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Cada operación en base pasa por el secuenciador, el que ordena la fila. Hoy hay uno solo y lo opera la empresa."
+ },
+ "03": {
+  "sha": "0954d3a8e38f8a456c78d1ff2a0eb63e1dc24a13",
+  "esperado": "Pagás la comisión, la cobra el secuenciador de la empresa y una parte se le paga a Ethereum por guardar los datos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Pagas la comisión, la cobra el secuenciador de la empresa y una parte se le paga a Ethereum por guardar los datos."
+ },
+ "04": {
+  "sha": "2db4f8ef1d482255ad36b9547247b5c68ed3e0d7",
+  "esperado": "Lo que queda es ingreso de la empresa. Hasta 2026, una parte se repartía con Optimism, que mantenía el código.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "lo que queda es ingreso de la empresa. Hasta 2026, una parte se repartía con Optimism que mantenía el código."
+ },
+ "05": {
+  "sha": "e5fd5a81a80b1adf02a0e5ac6eb7a6712eed756c",
+  "esperado": "Lo bueno: hay alguien que responde si algo falla. Lo otro: ese mismo alguien decide las reglas de la red.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Lo bueno, hay alguien que responde si algo falla, lo otro, ese mismo alguien decide las reglas de la red."
+ },
+ "06": {
+  "sha": "9922c65f8f58519684c873a540c6cded931dbed2",
+  "esperado": "Para vos: tus claves siguen siendo tuyas, la empresa ordena la fila y Ethereum hace de juez de las cuentas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "para vos, tus claves siguen siendo tuyas. La empresa ordena la fila y Ethereum hace de juez de las cuentas."
+ },
+ "07": {
+  "sha": "5c126e33258dbb1d36936d22fd840ee13b243411",
+  "esperado": "La empresa cobra, le paga a Ethereum y gana con la diferencia. El video completo de Base está en el canal.",
+  "score": 0.976,
+  "faltan": [],
+  "oido": "La empresa cobra, le paga Ethereum y gana con la diferencia. El video completo de BASE está en el canal."
+ }
+}

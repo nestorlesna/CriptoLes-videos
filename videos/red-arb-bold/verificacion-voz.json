@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "4c51a3fbfd67211627b166c51e8dd822ee34af36",
+  "esperado": "Hasta 2025, solo unos pocos podían defender a Arbitrum de un resultado falso. Hoy puede hacerlo cualquiera.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hasta 2025, sólo unos pocos podían defender a Arbitrum de un resultado falso. Hoy puede hacerlo cualquiera."
+ },
+ "02": {
+  "sha": "39542cb323f8838a475e38f5e2d1da78fda4f291",
+  "esperado": "Antes, solo una lista aprobada de validadores participaba en las disputas. Con BoLD, cualquier persona puede.",
+  "score": 0.938,
+  "faltan": [],
+  "oido": "Antes, solo una lista aprobada de validadores participaba en las disputas. Con Volt, cualquier persona puede."
+ },
+ "03": {
+  "sha": "290d999abc68b96f63549df8c29ade87dfaa8c1c",
+  "esperado": "BoLD es el sistema de disputas que llegó en febrero de 2025: abierto a todos y con un tiempo máximo para terminar.",
+  "score": 0.936,
+  "faltan": [],
+  "oido": "Boldes, el sistema de disputas que llegó en febrero de 2025 abierto a todos y con un tiempo máximo para terminar."
+ },
+ "04": {
+  "sha": "b041f8f6f8617a4df66756143aa52b1b9fde9959",
+  "esperado": "Es como pasar de un solo guardia contratado a una plaza donde todo el barrio puede dar aviso si ve algo raro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como pasar de un solo guardia contratado a una plaza donde todo el barrio puede dar aviso si ve algo raro."
+ },
+ "05": {
+  "sha": "ee04c0aafc9248b6372f7d0e5ba372c79b1b2f85",
+  "esperado": "Además, las disputas tienen un plazo máximo: un tramposo ya no puede trabar los retiros de todos para siempre.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Además, las disputas tienen un plazo máximo, un tramposo ya no puede trabar los retiros de todos para siempre."
+ },
+ "06": {
+  "sha": "027df98ab623d4671174f8fde05e0dd0dfb6a7db",
+  "esperado": "Todavía falta: hay un consejo con poder en emergencias y un solo secuenciador. Etapa uno, todavía no autónoma.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Todavía falta. Hay un consejo con poder en emergencias y un solo secuenciador. Etapa 1. Todavía no autónoma."
+ },
+ "07": {
+  "sha": "f3a187453152277c9effa3f4beb308a45bb87203",
+  "esperado": "Antes una lista, ahora cualquiera, y con plazo máximo. El video completo de Arbitrum está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Antes una lista, ahora cualquiera y con plazo máximo. El video completo de Arbitrum está en el canal."
+ }
+}

@@ -127,10 +127,10 @@
         }
       ],
       "consejo": {
-        "text": "Leé qué derechos te da.",
+        "text": "Mirá bien qué derechos te da.",
         "cue": "derechos"
       },
-      "vo": "Ojo: una acción tokenizada depende de quien la emite y cambia según el país. Leé qué derechos te da."
+      "vo": "Ojo: una acción tokenizada depende de quien la emite y cambia según el país. Mirá bien qué derechos te da."
     },
     {
       "kind": "cierre",

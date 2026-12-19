@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "40c562b010b86d91727ea71e519aeacd1883709b",
+  "esperado": "Casi todos los contratos de Ethereum se escriben en un mismo lenguaje. Arbitrum abrió la puerta a otros.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Casi todos los contratos de Ethereum se escriben en un mismo lenguaje. Arbitrum abrió la puerta a otros."
+ },
+ "02": {
+  "sha": "5826efcb7e4864b9cec848b43cc427325b792460",
+  "esperado": "El lenguaje de siempre es Solidity, hecho para Ethereum. Para usarlo, muchos programadores tienen que aprenderlo de cero.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El lenguaje de siempre es Solidity, hecho para Ethereum. Para usarlo muchos programadores tienen que aprenderlo de cero."
+ },
+ "03": {
+  "sha": "60828cda6d4431b7fa579ef06fbe74156ee46163",
+  "esperado": "Stylus permite escribir contratos en Rust y otros lenguajes que millones de programadores ya conocen.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Stylus permite escribir contratos en Rust y otros lenguajes que millones de programadores ya conocen."
+ },
+ "04": {
+  "sha": "e420f67b40362e5e8763903e98f736aab1763110",
+  "esperado": "Es como una cocina que pasa de aceptar una herramienta a muchas herramientas: entran más cocineros.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una cocina que pasa de aceptar una herramienta a muchas herramientas. Entran más cocineros."
+ },
+ "05": {
+  "sha": "ae0cde7ae28fa206065071cb133312cc40541d64",
+  "esperado": "Además, para cálculos pesados suele ser más rápido y más barato. Y convive con los contratos de siempre.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Además, para cálculos pesados suele ser más rápido y más barato, y convive con los contratos de siempre."
+ },
+ "06": {
+  "sha": "42f41fc1f60a60fa41b0542016b7e4ac091d0830",
+  "esperado": "Ojo: una herramienta nueva tiene menos años de revisión y puede traer errores nuevos. Tiene menos historia.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ojo, una herramienta nueva tiene menos años de revisión y puede traer errores nuevos. Tiene menos historia."
+ },
+ "07": {
+  "sha": "b95e576bc0431f46299ed046064e57eb5a63a044",
+  "esperado": "Solidity es el de siempre, Stylus suma otros y más gente puede programar. El video completo de Arbitrum está en el canal.",
+  "score": 0.978,
+  "faltan": [],
+  "oido": "Solidity es el de siempre, Stylus suma a otros y más gente puede programar. El video completo de Arbitrum está en el canal."
+ }
+}

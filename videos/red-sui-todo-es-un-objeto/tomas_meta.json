@@ -29,12 +29,10 @@
   },
   {
     "id": "05",
-    "duration_s": 6.886,
-    "score": 0.95,
-    "faltan": [
-      "red"
-    ],
-    "oido": "Firmas la operación, el objeto cambia de dueño y su versión avanza. La vet sabe exactamente que ficha se movió."
+    "duration_s": 6.875,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Firmás la operación, el objeto cambia de dueño y su versión avanza. Así se sabe exactamente que ficha se movió."
   },
   {
     "id": "06",

@@ -23,7 +23,7 @@
 
 ## Line 5 — comparacion (Frame 5)
 
-    Un futuro vence y se liquida en una fecha. Un perpetuo no vence: sigue abierto mientras tengas margen suficiente.
+    Un futuro vence y se liquida en una fecha. Un perpetuo no vence: sigue abierto mientras haya margen suficiente.
 
 ## Line 6 — alerta (Frame 6)
 

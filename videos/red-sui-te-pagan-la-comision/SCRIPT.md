@@ -15,7 +15,7 @@
 
 ## Line 3 — comparacion (Frame 3)
 
-    Lo común es comprar moneda primero. Con una operación patrocinada, probás sin comprar nada.
+    Lo común es comprar moneda primero. Con una operación patrocinada, podés probar sin comprar nada.
 
 ## Line 4 — concepto (Frame 4)
 
@@ -27,7 +27,7 @@
 
 ## Line 6 — alerta (Frame 6)
 
-    Gratis tiene motivo. Leé siempre qué firmás y preguntate qué gana la aplicación con tu operación.
+    Gratis tiene motivo. Revisá siempre qué firmás y preguntate qué gana la aplicación con tu operación.
 
 ## Line 7 — cierre (Frame 7)
 

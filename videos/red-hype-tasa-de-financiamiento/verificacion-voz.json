@@ -1,55 +1,51 @@
 {
  "01": {
-  "sha": "2085695fbf8424d1b604b622f0c1f5b581ccaf58",
-  "esperado": "Un perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto.",
-  "score": 0.95,
-  "faltan": [
-   "perpetuo"
-  ],
-  "oido": "un perpetua no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto."
+  "sha": "9d51009aaeb47aa0b1a20d93fd22acb6e369e972",
+  "esperado": "Un contrato perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un contrato perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto."
  },
  "02": {
-  "sha": "fa46acd135d7ec1b5db5209f76e06573dcee6a39",
+  "sha": "cff1c3601a899872bf582543de54a72caaf758ce",
   "esperado": "Como no hay fecha de cierre, el precio del perpetuo se puede alejar del precio real del activo.",
   "score": 1.0,
   "faltan": [],
   "oido": "Como no hay fecha de cierre, el precio del perpetuo se puede alejar del precio real del activo."
  },
  "03": {
-  "sha": "5bd4678f3a85f750ca16f5a66b46a70c20ea8ea3",
-  "esperado": "Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros. Y el precio se vuelve a acercar.",
-  "score": 0.939,
-  "faltan": [
-   "acercar"
-  ],
-  "oido": "Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros, y el precio se vuelve a ser caro."
+  "sha": "6853d84d91cefb666aec85ea04cc0eeb22c1dbc9",
+  "esperado": "Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros. Así los dos precios se juntan de nuevo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros, así los dos precios se juntan de nuevo."
  },
  "04": {
-  "sha": "4df07a575fe0517fbe5f8ef30da7974b0a7d1423",
+  "sha": "6dc82ded734d412dd9eca1d94b4d52fdd2aeb155",
   "esperado": "Si está más caro, paga el que apuesta a la suba. Si está más barato, paga el que apuesta a la baja.",
   "score": 0.952,
   "faltan": [],
   "oido": "Si está más caro, paga el que apuesta la suba. Si está más barato, paga el que apuesta la baja."
  },
  "05": {
-  "sha": "28d4375d1a386c7ee9bbf0d77199c2e645f39311",
+  "sha": "65bd1c0301ed1b5529dbdd4383fbdb6573b4b1e9",
   "esperado": "Es como un alquiler periódico: mientras la posición está abierta, puede costarte plata todo el tiempo.",
   "score": 1.0,
   "faltan": [],
   "oido": "es como un alquiler periódico, mientras la posición está abierta puede costarte plata todo el tiempo."
  },
  "06": {
-  "sha": "d82f827e92ec4bce1da53f1ee521e4aea60eb519",
+  "sha": "567e0407adf42613fb79988b060f5695eac9a862",
   "esperado": "Esa tasa puede ir comiéndote el margen, y con apalancamiento más rápido. Esto es para entender, no para operar.",
   "score": 1.0,
   "faltan": [],
   "oido": "Esa tasa puede ir comiéndote el margen y con apalancamiento más rápido. Esto es para entender, no para operar."
  },
  "07": {
-  "sha": "23edad583fc80851f5e8708c62fd4ac43b0c8f0b",
+  "sha": "487aa2498074c849002a393681379c3fb1bf065f",
   "esperado": "Un costo que muchos no ven. Mirá el video completo de Hyperliquid en el canal.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Un costo que muchos no ven, mira el video completo de Hyperliquid en el canal."
+  "oido": "un costo que muchos no ven. Mira el video completo de Hyperliquid en el canal."
  }
 }

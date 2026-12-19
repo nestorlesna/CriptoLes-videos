@@ -1,52 +1,48 @@
 {
  "01": {
-  "sha": "71d4a7b7845fef9fc4cd8ce875581cebbf53632d",
+  "sha": "013b6bd5b10a5f3f72db1c33ff5fae251c147ccf",
   "esperado": "El primer obstáculo en cripto: para hacer algo, primero tenés que comprar la moneda de la red. En Sui, no siempre.",
   "score": 1.0,
   "faltan": [],
   "oido": "El primer obstáculo en cripto, para hacer algo, primero tenés que comprar la moneda de la red. En suí, no siempre."
  },
  "02": {
-  "sha": "5fbdf7325273a9a75cf4a83d8a7bb5ffa7bc2336",
+  "sha": "f149e0b9d16681af0b0f2a0597503d55b6ac4ab3",
   "esperado": "Una aplicación puede pagar la comisión de tu operación. Vos solo firmás lo que querés hacer.",
   "score": 1.0,
   "faltan": [],
   "oido": "Una aplicación puede pagar la comisión de tu operación. Vos solo firmas lo que querés hacer."
  },
  "03": {
-  "sha": "e0da8c3b105690bee1a11f6c822e3926171fb810",
-  "esperado": "Lo común es comprar moneda primero. Con una operación patrocinada, probás sin comprar nada.",
-  "score": 0.929,
-  "faltan": [
-   "probas"
-  ],
-  "oido": "Lo común es comprar moneda primero. Con una operación patrocinada, probá sin comprar nada."
+  "sha": "ed508eded234fa600473bb1e8da3c140ba396e62",
+  "esperado": "Lo común es comprar moneda primero. Con una operación patrocinada, podés probar sin comprar nada.",
+  "score": 0.933,
+  "faltan": [],
+  "oido": "Lo común es comprar moneda primero. Con una operación patrocinada, puedes probar sin comprar nada."
  },
  "04": {
-  "sha": "ff82bf252b4f292894d3a763b64b3bb832965bc2",
+  "sha": "2ade21f452b1bb83ff1f3278cb78bc51d260284c",
   "esperado": "Además, podés juntar varias acciones en una sola operación y firmar una sola vez.",
   "score": 1.0,
   "faltan": [],
   "oido": "Además, podés juntar varias acciones en una sola operación y firmar una sola vez."
  },
  "05": {
-  "sha": "4e60da91a49bf77ee16acac33b87f55b00e5c72d",
+  "sha": "a3f88de1fe2168b4b6b0acbd3a506ae254ca26dd",
   "esperado": "Es como el envío gratis de una tienda: no lo pagás vos, pero alguien lo paga, y por algo lo hace.",
   "score": 1.0,
   "faltan": [],
   "oido": "Es como el envío gratis de una tienda, no lo pagas vos, pero alguien lo paga y por algo lo hace."
  },
  "06": {
-  "sha": "8a839b0f297e731d973f9e1127df232fbfebdfdd",
-  "esperado": "Gratis tiene motivo. Leé siempre qué firmás y preguntate qué gana la aplicación con tu operación.",
-  "score": 0.938,
-  "faltan": [
-   "lee"
-  ],
-  "oido": "Gratis tiene motivo. Lees siempre que firmas y pregúntate qué gana la aplicación con tu operación."
+  "sha": "56ec19d71771856e0eb582236b5e921c2bd4c8cc",
+  "esperado": "Gratis tiene motivo. Revisá siempre qué firmás y preguntate qué gana la aplicación con tu operación.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Gratis tiene motivo, revisa siempre que firmas y pregúntate qué gana la aplicación con tu operación."
  },
  "07": {
-  "sha": "a59ec6b1dbe9598d7eb1f7612eea0238d865c519",
+  "sha": "db016ac181ae9e76488ffbbf5b914609ef7d09b8",
   "esperado": "Menos barreras, mismo cuidado. Mirá el video completo de Sui en el canal.",
   "score": 1.0,
   "faltan": [],

@@ -82,7 +82,7 @@
         "text": "Tu riesgo sale de cien.",
         "cue": "riesgo sale de cien"
       },
-      "vo": "Cien dólares de garantía mueven una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien."
+      "vo": "Cien dólares de garantía respaldan una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien."
     },
     {
       "kind": "flujo",
@@ -94,7 +94,7 @@
         {
           "icono": "billetera",
           "label": "Depósito",
-          "cue": "Depositás"
+          "cue": "Se depositan"
         },
         {
           "icono": "grafico",
@@ -112,7 +112,7 @@
           "cue": "liquida"
         }
       ],
-      "vo": "Depositás cien, abrís una posición de mil y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida."
+      "vo": "Se depositan cien, se abre una posición de mil y el precio se mueve en contra. Si el margen no alcanza, el sistema liquida."
     },
     {
       "kind": "comparacion",

@@ -1,4 +1,6 @@
 {
   "_nota": "Solo para la VOZ cuando el motor es Chatterbox. Se suma a pronunciacion.json (y a largos/pronunciacion.json en los largos), sin sus trucos propios de Piper, y gana sobre ellos. Clave = palabra exacta, valor = cómo escribirla. Probar de oído y anotar en la BITACORA.",
-  "b-money": "bi mani"
+  "b-money": "bi mani",
+  "HIP-3": "jip tres",
+  "S&P 500": "ese and pe quinientos"
 }

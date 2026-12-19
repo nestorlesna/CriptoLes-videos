@@ -1,0 +1,162 @@
+{
+  "slug": "red-arb-primera-votacion",
+  "titulo": "La primera votación que salió mal",
+  "nivel": "Redes",
+  "descripcion": "En abril de 2023, la fundación de Arbitrum pidió 750 millones de ARB, pero parte ya se había movido antes del voto.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Arbitrum.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Arbitrum: la primera votación que salió mal | Cripto desde cero",
+    "descripcion": "UNA DAO A PRUEBA\n\nA semanas de nacer la DAO de Arbitrum, una propuesta pidió 750 millones de ARB que en parte ya se habían movido.\n\nEN ESTE VIDEO\n1. Qué es una DAO\n2. Qué pasó en abril de 2023\n3. Qué cambió después\n\nLA IDEA CLAVE\nVotar después de gastar no es votar: es pedir permiso de mentira.\n\nGLOSARIO\n- DAO: organización que decide con votos de los poseedores de un token.\n- Fundación: entidad que administra el proyecto.\n- Tesorería: fondos comunes que la DAO decide cómo gastar.\n\nOJO CON\nQue una red tenga votaciones no garantiza que el voto mande. Mirá quién puede actuar sin esperar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Arbitrum #DAO #Gobernanza #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "arbitrum dao",
+      "aip-1",
+      "arb votación",
+      "gobernanza cripto",
+      "dao",
+      "arbitrum foundation",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "La votación",
+        "que salió mal"
+      ],
+      "sub": "Arbitrum, abril de 2023",
+      "icono": "grupo",
+      "orbita": [
+        "moneda",
+        "alerta",
+        "balanza",
+        "edificio"
+      ],
+      "vo": "A semanas de nacer, la organización de votos de Arbitrum tuvo su primera crisis. ¿Qué pasó?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Una",
+        "DAO"
+      ],
+      "terminos": [
+        {
+          "termino": "DAO",
+          "definicion": "Organización que decide **con votos** de un token.",
+          "icono": "grupo"
+        }
+      ],
+      "vo": "Una DAO es una organización que decide con los votos de quienes tienen su token. En Arbitrum, ese token es ARB."
+    },
+    {
+      "kind": "concepto",
+      "badge": "ABRIL 2023",
+      "head": [
+        "750 millones",
+        "de ARB"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Para la fundación",
+          "cue": "fundación"
+        },
+        {
+          "text": "Parte ya se había movido",
+          "cue": "ya se había movido"
+        }
+      ],
+      "vo": "Una propuesta pidió 750 millones de ARB para la fundación. Pero parte de esas monedas ya se había movido."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Pedir permiso",
+        "de mentira"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "billetes",
+        "label": "Gastar primero",
+        "cue": "Gastar primero"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "pregunta",
+        "label": "Preguntar después",
+        "cue": "preguntar después"
+      },
+      "vo": "Gastar primero y preguntar después no es votar: es pedir permiso cuando ya no hay nada que decidir."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La comunidad",
+        "reaccionó"
+      ],
+      "icono": "mensaje",
+      "etiquetas": [
+        {
+          "text": "Enojo y rechazo",
+          "cue": "enojo"
+        },
+        {
+          "text": "Propuesta partida",
+          "cue": "partió"
+        }
+      ],
+      "vo": "La comunidad reaccionó con enojo. La fundación partió la propuesta en partes y aceptó más controles."
+    },
+    {
+      "kind": "claves",
+      "badge": "LA LECCIÓN",
+      "head": [
+        "Para mirar"
+      ],
+      "items": [
+        {
+          "text": "Quién puede actuar sin voto",
+          "cue": "sin voto"
+        },
+        {
+          "text": "Cuánto pesa cada votante",
+          "cue": "cuánto pesa"
+        }
+      ],
+      "vo": "La lección: en cualquier DAO, mirá quién puede actuar sin voto y cuánto pesa cada votante grande."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Se pidieron 750 millones",
+          "cue": "750 millones"
+        },
+        {
+          "text": "Parte ya se había movido",
+          "cue": "movido"
+        },
+        {
+          "text": "El voto tiene que decidir",
+          "cue": "decidir"
+        }
+      ],
+      "vo": "Se pidieron 750 millones, parte ya se había movido y aprendieron que el voto tiene que decidir. El video completo está en el canal.",
+      "proximo": "Arbitrum: el rollup que nació en Princeton (video completo)"
+    }
+  ]
+}

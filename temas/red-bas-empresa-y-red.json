@@ -140,10 +140,10 @@
         }
       ],
       "consejo": {
-        "text": "Revisá la red antes de enviar.",
-        "cue": "Revisá"
+        "text": "Mirá bien la red antes de enviar.",
+        "cue": "mirá bien"
       },
-      "vo": "Al enviar desde la casa de cambio, elegí la red correcta y probá primero con poco. Revisá la red antes de enviar."
+      "vo": "Al enviar desde la casa de cambio, elegí la red correcta y conviene probar con poco. Mirá bien la red antes de enviar."
     },
     {
       "kind": "cierre",

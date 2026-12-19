@@ -7,7 +7,7 @@
 
 ## Line 1 — hook (Frame 1)
 
-    Las monedas no pueden saltar de una red a otra. Lo que existe son puentes, y son el blanco favorito de los robos.
+    Las monedas no pueden saltar de una red a otra. Lo que existe son puentes, y son el blanco favorito de los ladrones.
 
 ## Line 2 — flujo (Frame 2)
 
@@ -15,7 +15,7 @@
 
 ## Line 3 — analogia (Frame 3)
 
-    Es como dejar algo en un depósito y recibir un recibo: el recibo vale mientras lo guardado siga ahí.
+    Es como dejar algo en un depósito y recibir un recibo: el recibo vale solo si lo guardado sigue ahí.
 
 ## Line 4 — concepto (Frame 4)
 

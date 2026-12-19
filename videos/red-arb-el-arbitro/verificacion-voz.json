@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "6f5e96cf52688a9621d73f1f10343fcf0bae8773",
+  "esperado": "¿Cómo se resuelve una pelea entre dos desconocidos sin un juez humano? Arbitrum lo hace partiendo la cuenta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "¿Cómo se resuelve una pelea entre dos desconocidos sin un juez humano? Arbitrum lo hace partiendo la cuenta."
+ },
+ "02": {
+  "sha": "8048933c201a6d5da65b58f29ea24f1a7d3432e3",
+  "esperado": "Alguien publica un resultado. Otra persona cree que es falso y levanta la mano: impugna ante Ethereum.",
+  "score": 0.97,
+  "faltan": [],
+  "oido": "alguien publica un resultado. Otra persona cree que falso y levanta la mano, impugna ante Ethereum."
+ },
+ "03": {
+  "sha": "ccbb906076c3bfcd3b279aa1910a41026e9dc18d",
+  "esperado": "Es como buscar en un diccionario: abrís a la mitad, descartás la mitad que no sirve y repetís.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como buscar en un diccionario, abrís a la mitad, descartas la mitad que no sirve y repetís."
+ },
+ "04": {
+  "sha": "9652bd3cd82bbc780b69aded0def10450859466f",
+  "esperado": "De un millón de pasos, se parte por la mitad una y otra vez hasta quedar un solo paso en disputa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "de un millón de pasos, se parte por la mitad una y otra vez hasta quedar un solo paso en disputa."
+ },
+ "05": {
+  "sha": "38f2a7dc83104d07a1c91b038e8e44342eb40ad3",
+  "esperado": "Ethereum rehace solo ese paso, que es barato. El que mintió pierde el dinero que había dejado en garantía.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ethereum rehace solo ese paso, que es barato. El que mintió pierde el dinero que había dejado en garantía."
+ },
+ "06": {
+  "sha": "a46ae7302563bc5841cccef83bd924b6d2d9b236",
+  "esperado": "Funciona porque mentir sale caro y porque alcanza con una sola persona honesta mirando para descubrir la trampa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Funciona porque mentir sale caro y porque alcanza con una sola persona honesta mirando para descubrir la trampa."
+ },
+ "07": {
+  "sha": "513d850209e7c6155949bc68191c5c482fb9e2fb",
+  "esperado": "Alguien impugna, se parte la cuenta y Ethereum decide un solo paso. El video completo de Arbitrum está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Alguien impugna. Se parte la cuenta y Ethereum decide un solo paso. El video completo de Arbitrum está en el canal."
+ }
+}

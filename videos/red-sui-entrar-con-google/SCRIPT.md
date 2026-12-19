@@ -15,7 +15,7 @@
 
 ## Line 3 — flujo (Frame 3)
 
-    Iniciás sesión, una prueba matemática confirma que sos vos sin mostrar tus datos, y se abre tu billetera.
+    Entrás con tu cuenta, una prueba matemática confirma que sos vos sin mostrar tus datos, y se abre tu billetera.
 
 ## Line 4 — comparacion (Frame 4)
 

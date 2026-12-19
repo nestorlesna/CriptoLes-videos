@@ -82,7 +82,7 @@
         "text": "Tu riesgo sale de cien.",
         "cue": "riesgo sale de cien"
       },
-      "vo": "Cien dólares de garantía mueven una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien."
+      "vo": "Cien dólares de garantía respaldan una posición de mil. El mercado se mueve sobre mil, pero tu riesgo sale de cien."
     },
     {
       "kind": "flujo",

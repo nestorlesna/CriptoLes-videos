@@ -32,16 +32,14 @@
     "duration_s": 6.079,
     "score": 1.0,
     "faltan": [],
-    "oido": "Igual, programas y direcciones, distinto quien valida la seguridad y las reglas de cada red."
+    "oido": "Igual, programas y direcciones. Distinto quien valida la seguridad y las reglas de cada red."
   },
   {
     "id": "06",
-    "duration_s": 7.073,
-    "score": 0.875,
-    "faltan": [
-      "revisa"
-    ],
-    "oido": "al enviar. Revisar la red elegida. Con la misma dirección, puedes mandar a la red equivocada."
+    "duration_s": 4.683,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Al enviar, mira bien la red elegida, con la misma dirección podés mandar a la red equivocada."
   },
   {
     "id": "07",

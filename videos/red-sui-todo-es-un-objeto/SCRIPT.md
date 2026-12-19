@@ -23,7 +23,7 @@
 
 ## Line 5 — flujo (Frame 5)
 
-    Firmás la operación, el objeto cambia de dueño y su versión avanza. La red sabe exactamente qué ficha se movió.
+    Firmás la operación, el objeto cambia de dueño y su versión avanza. Así se sabe exactamente qué ficha se movió.
 
 ## Line 6 — claves (Frame 6)
 

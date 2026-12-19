@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.718,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Coinbase armó una red pública y no le puso moneda, entonces, ¿qué gana una empresa con su propia red?"
+  },
+  {
+    "id": "02",
+    "duration_s": 5.186,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Cada operación en base pasa por el secuenciador, el que ordena la fila. Hoy hay uno solo y lo opera la empresa."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.936,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Pagas la comisión, la cobra el secuenciador de la empresa y una parte se le paga a Ethereum por guardar los datos."
+  },
+  {
+    "id": "04",
+    "duration_s": 7.275,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "lo que queda es ingreso de la empresa. Hasta 2026, una parte se repartía con Optimism que mantenía el código."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.833,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Lo bueno, hay alguien que responde si algo falla, lo otro, ese mismo alguien decide las reglas de la red."
+  },
+  {
+    "id": "06",
+    "duration_s": 5.958,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "para vos, tus claves siguen siendo tuyas. La empresa ordena la fila y Ethereum hace de juez de las cuentas."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.161,
+    "score": 0.976,
+    "faltan": [],
+    "oido": "La empresa cobra, le paga Ethereum y gana con la diferencia. El video completo de BASE está en el canal."
+  }
+]
