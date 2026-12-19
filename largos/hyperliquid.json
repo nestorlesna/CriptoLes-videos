@@ -233,7 +233,7 @@
             {
               "fecha": "may 2023",
               "titulo": "Nace HLP",
-              "detalle": "Vault comunitario",
+              "detalle": "Fondo comunitario",
               "cue": "En mayo lanzó HLP"
             },
             {
@@ -243,7 +243,7 @@
               "cue": "29 de noviembre de 2024"
             }
           ],
-          "vo": "En noviembre de 2022, FTX colapsó y dejó claro que confiar tus fondos a un intermediario podía terminar muy mal. Jeff Yan, un físico y matemático de Harvard que venía del trading de alta frecuencia, había fundado Chameleon Trading. Cuando FTX cayó, frenó las operaciones y orientó al equipo a construir un exchange donde los usuarios mantuvieran el control. Hyperliquid abrió a fines de febrero de 2023. En mayo lanzó HLP, un vault comunitario que puso liquidez desde el primer día. Y el 29 de noviembre de 2024 distribuyó HYPE entre quienes habían usado la plataforma."
+          "vo": "En noviembre de 2022, FTX colapsó y dejó claro que confiar tus fondos a un intermediario podía terminar muy mal. Jeff Yan, un físico y matemático de Harvard que venía del trading de alta frecuencia, había fundado Chameleon Trading. Cuando FTX cayó, frenó las operaciones y orientó al equipo a construir un exchange donde los usuarios mantuvieran el control. Hyperliquid abrió a fines de febrero de 2023. En mayo lanzó HLP, un fondo comunitario que puso liquidez desde el primer día. Y el 29 de noviembre de 2024 distribuyó HYPE entre quienes habían usado la plataforma."
         },
         {
           "kind": "dato",
@@ -373,7 +373,7 @@
               "cue": "validadores votaron"
             }
           ],
-          "vo": "El 12 de marzo de 2025, una ballena abrió una posición larga de ETH con apalancamiento cincuenta y un tamaño enorme. Después retiró colateral, bajó su margen y el sistema la liquidó. No hubo hackeo: el usuario terminó con unos un millón ochocientos mil dólares de ganancia y HLP perdió unos cuatro millones en un día. Dos semanas después, el 26 de marzo, un operador manipuló el token JELLY y dejó a HLP con una posición corta tóxica. Los validadores votaron delistarlo y la fundación reembolsó a los usuarios no marcados. Fue una respuesta rápida, pero también discrecional."
+          "vo": "El 12 de marzo de 2025, una ballena abrió una posición larga de ETH con apalancamiento cincuenta y un tamaño enorme. Después retiró colateral, bajó su margen y el sistema la liquidó. No hubo un robo: el usuario terminó con cerca de un millón ochocientos mil dólares de ganancia y HLP perdió unos cuatro millones en un día. Dos semanas después, el 26 de marzo, un operador manipuló el token JELLY y dejó a HLP con una posición corta tóxica. Los validadores votaron delistarlo y la fundación reembolsó a los usuarios no marcados. Fue una respuesta rápida, pero también discrecional."
         },
         {
           "kind": "alerta",
@@ -516,7 +516,7 @@
               "cue": "más de cien mercados"
             }
           ],
-          "vo": "En octubre de 2025 llegó HIP-3: cualquiera que bloqueara quinientos mil HYPE podía crear su propio mercado de perpetuos, con su propio libro, sus propias reglas y su propio oráculo. Eso permitió listar acciones, índices, materias primas y hasta empresas privadas. En septiembre de 2025, Hyperliquid también lanzó USDH, su stablecoin nativa, elegida por votación de validadores. Pero en mayo de 2026 USDH entró en sunset: Coinbase pasó a ser el deployer oficial de USDC y USDH quedó en migración. La stablecoin propia duró menos de un año. En 2026, TradeXYZ ya operaba más de cien mercados y el S&P 500 tenía su primer perpetuo licenciado."
+          "vo": "En octubre de 2025 llegó HIP-3: cualquiera que bloqueara quinientos mil HYPE podía crear su propio mercado de perpetuos, con su propio libro, sus propias reglas y su propio oráculo. Eso permitió listar acciones, índices, materias primas y hasta empresas privadas. En septiembre de 2025, Hyperliquid también lanzó USDH, una stablecoin propia, elegida por votación de validadores. Pero en mayo de 2026 USDH empezó a retirarse: Coinbase pasó a emitir el USDC oficial de la red y USDH quedó en migración. La stablecoin propia duró menos de un año. En 2026, TradeXYZ ya operaba más de cien mercados y el S&P 500 tenía su primer perpetuo licenciado."
         }
       ]
     },
@@ -548,11 +548,11 @@
               "ticker": "USDH",
               "color": "#5B6B9A",
               "nombre": "USDH",
-              "rol": "Stablecoin nativa, en sunset desde 2026",
+              "rol": "Stablecoin propia, en retiro desde 2026",
               "cue": "USDH fue la stablecoin nativa"
             }
           ],
-          "vo": "HYPE es la moneda principal. Sirve para staking, paga el gas de HyperEVM, da descuentos en comisiones y dirige la gobernanza a través del stake. USDC es el colateral y la stablecoin más usada: en 2026 tenía unos cinco mil millones de dólares en la red. USDH fue la stablecoin nativa, lanzada en 2025 y en sunset desde mayo de 2026. No son tres monedas que compiten por lo mismo: HYPE asegura la red, USDC mueve el dinero y USDH fue un experimento de gobernanza que quedó a mitad de camino. Entender sus roles es entender qué se puede hacer dentro del ecosistema."
+          "vo": "HYPE es la moneda principal. Sirve para staking, paga el gas de HyperEVM, da descuentos en comisiones y dirige la gobernanza a través del stake. USDC es el colateral y la stablecoin más usada: en 2026 tenía unos cinco mil millones de dólares en la red. USDH fue la stablecoin nativa, lanzada en 2025 y en retiro desde mayo de 2026. No son tres monedas que compiten por lo mismo: HYPE asegura la red, USDC mueve el dinero y USDH fue un experimento de gobernanza que quedó a mitad de camino. Entender sus roles es entender qué se puede hacer dentro del ecosistema."
         },
         {
           "kind": "dato",

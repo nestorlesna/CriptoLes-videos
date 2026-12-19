@@ -38,6 +38,8 @@
     "Sei", "SEI", "CosmWasm", "Giga", "Autobahn", "Jeff", "Feng", "Jayendra", "Jog", "SIP-3", "Cosmos",
     "Near", "NEAR", "Illia", "Polosukhin", "Alexander", "Skidanov", "Nightshade", "Aurora", "NIST",
     "Sonic", "Fantom", "FTM", "Andre", "Cronje", "Multichain", "FeeM", "Gateway",
-    "Berachain", "BERA", "BGT", "WBERA", "sWBERA", "HONEY", "BeaconKit", "Bong", "Bears", "Balancer", "BEX"
+    "Berachain", "BERA", "BGT", "WBERA", "sWBERA", "HONEY", "BeaconKit", "Bong", "Bears", "Balancer", "BEX",
+    "Kusama", "KSM", "DOT", "XCM", "Parity", "Czaban", "Habermeier", "Acala", "ACA", "JAM", "OpenGov", "coretime", "Asset", "Hub", "crowdloan", "crowdloans", "parachain", "parachains", "relay", "ethers", "BNB", "Tron", "stakers", "Ed", "Steven", "Harry", "Collective", "York", "Alex", "Ben", "KPI", "Kim", "Ripple", "SOL", "Apple", "James", "V2", "0x", "Hedera",
+    "Avalanche", "L1", "AVAX", "BUIDL", "Cornell", "Etna", "Team", "Rocket", "Emin", "Gün", "Sirer", "Progmat", "NYSE", "Snowflake", "Ava", "Kevin", "Sekniqi", "Ted", "Yin", "Avalanche9000", "nAVAX", "Helicon", "BENJI", "JOE", "Trader", "Joe", "Sui", "SUI", "Cetus", "Facebook", "Mysticeti", "Narwhal", "Bullshark", "DAG", "zkLogin", "Google", "Meta", "Novi", "Mysten", "Twitch", "OtterSec", "WAL", "Walrus", "DEEP", "DeepBook", "Hyperliquid", "HYPE", "USDH", "JELLY", "HLP", "FTX", "Yan", "HyperCore", "HyperEVM", "Harvard", "Chameleon", "Trading", "HyperBFT", "HotStuff", "HIP", "TradeXYZ", "Assistance", "Fund"
   ]
 }

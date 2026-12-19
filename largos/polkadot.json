@@ -239,14 +239,14 @@
             },
             {
               "text": "Una cadena no necesita su propia seguridad",
-              "cue": "no necesita"
+              "cue": "no construye"
             },
             {
               "text": "El costo se reparte entre todos",
               "cue": "se reparte"
             }
           ],
-          "vo": "Mirá la red. Los validadores no pertenecen a una sola parachain: aseguran el conjunto. Una cadena nueva no necesita construir su propia seguridad desde cero, porque no necesita hacerlo: la toma de la cadena central. El costo se reparte entre todos. Si una cadena falla, la red sigue funcionando. Esa es la promesa y también la dependencia: si la cadena central se detiene, se detiene todo. Por eso Polkadot invierte tanto en su consenso y por eso los cambios de diseño son tan delicados."
+          "vo": "Mirá la red. Los validadores no pertenecen a una sola parachain: aseguran el conjunto. Una cadena nueva no construye su propia seguridad desde cero: la toma de la cadena central. El costo se reparte entre todos. Si una cadena falla, la red sigue funcionando. Esa es la promesa y también la dependencia: si la cadena central se detiene, se detiene todo. Por eso Polkadot invierte tanto en su consenso y por eso los cambios de diseño son tan delicados."
         },
         {
           "kind": "flujo",
@@ -449,7 +449,7 @@
               "cue": "en septiembre de 2026"
             }
           ],
-          "vo": "En septiembre de 2024 llegó el coretime ágil: en lugar de ganar una subasta por dos años, un proyecto compra tiempo de cómputo por veintiocho días y puede dividirlo o revenderlo, o comprar acceso bloque por bloque. En abril de 2024 Gavin Wood publicó el paper de JAM, una máquina de cómputo que quiere reemplazar la lógica de la cadena central y permitir servicios más generales. En noviembre de 2025 los saldos, el staking y la gobernanza se mudaron a Asset Hub, una cadena de sistema. Y en septiembre de 2026 se publicó un plan para migrar las parachains a JAM, todavía sin fecha de activación. La red no cambió de nombre: cambió de arquitectura por partes."
+          "vo": "En septiembre de 2024 llegó un modelo más flexible, el coretime: en lugar de ganar una subasta por dos años, un proyecto compra tiempo de cómputo por veintiocho días y puede dividirlo o revenderlo, o comprar acceso bloque por bloque. En abril de 2024 Gavin Wood publicó el paper de JAM, una máquina de cómputo que quiere reemplazar la lógica de la cadena central y permitir servicios más generales. En noviembre de 2025 los saldos, el staking y la gobernanza se mudaron a Asset Hub, una cadena de sistema. Y en septiembre de 2026 se publicó un plan para migrar las parachains a JAM, todavía sin fecha de activación. La red no cambió de nombre: cambió de arquitectura por partes."
         },
         {
           "kind": "capas",
@@ -581,7 +581,7 @@
               "cue": "El cómputo"
             }
           ],
-          "vo": "La seguridad la da la cadena central: ahí viven los validadores y el consenso. Los saldos, las cuentas y la gobernanza viven en Asset Hub desde la migración de 2025. El cómputo vive en las parachains y, a futuro, en los servicios de JAM. Y arriba de todo está OpenGov: cualquier tenedor puede proponer y votar, con un peso que depende de cuánto DOT tiene y cuánto tiempo lo bloquea. En 2025 hubo cuatrocientas setenta y cuatro referencias y se bloquearon más de trescientos millones de DOT en votación. Gobernar también cuesta atención."
+          "vo": "La seguridad la da la cadena central: ahí viven los validadores y el consenso. Los saldos, las cuentas y la gobernanza viven en Asset Hub desde la migración de 2025. El cómputo vive en las parachains y, a futuro, en los servicios de JAM. Y arriba de todo está OpenGov: cualquier tenedor puede proponer y votar, con un peso que depende de cuánto DOT tiene y cuánto tiempo lo bloquea. En 2025 hubo cuatrocientos setenta y cuatro referendos y se bloquearon más de trescientos millones de DOT en votación. Gobernar también cuesta atención."
         }
       ]
     },
@@ -624,7 +624,7 @@
               "cue": "ACA"
             }
           ],
-          "vo": "DOT es la moneda principal: sirve para asegurar la red, votar y comprar cómputo. Sobre Asset Hub circulan las estables más usadas, USDT y USDC, que llegaron con la migración y permiten pagar comisiones en dólares. Y cada parachain tiene su token: ACA, de Acala, es el ejemplo de una cadena de finanzas descentralizadas. Hay una regla nueva que cambió el cálculo: en enero de 2026 se aprobó un tope de dos mil ciento millones de DOT, con recortes de emisión cada dos años, y el primero se aplicó en marzo. Hoy hay alrededor de mil seiscientos millones en circulación y más de la mitad está en staking. La escasez ahora es una decisión de gobierno, no una promesa."
+          "vo": "DOT es la moneda principal: sirve para asegurar la red, votar y comprar cómputo. Sobre Asset Hub circulan las estables más usadas, USDT y USDC, que llegaron con la migración y permiten pagar comisiones en dólares. Y cada parachain tiene su token: ACA, de Acala, es el ejemplo de una cadena de finanzas descentralizadas. Hay una regla nueva que cambió el cálculo: en enero de 2026 se aprobó un tope de dos mil cien millones de DOT, con recortes de emisión cada dos años, y el primero se aplicó en marzo. Hoy hay alrededor de mil seiscientos millones en circulación y más de la mitad está en staking. La escasez ahora es una decisión de gobierno, no una promesa."
         }
       ]
     },

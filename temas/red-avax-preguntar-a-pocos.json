@@ -179,8 +179,8 @@
       ],
       "resumen": [
         {
-          "text": "Muestreo aleatorio",
-          "cue": "muestreo aleatorio"
+          "text": "Preguntas al azar",
+          "cue": "preguntas al azar"
         },
         {
           "text": "Rondas repetidas",
@@ -192,7 +192,7 @@
         }
       ],
       "proximo": "Avalanche: una red para cada uno (video completo)",
-      "vo": "Muestreo aleatorio, rondas repetidas y finalidad rápida. Así decide Avalanche. Mirá el video completo en el canal."
+      "vo": "Preguntas al azar, rondas repetidas y finalidad rápida. Así decide Avalanche. Mirá el video completo en el canal."
     }
   ]
 }

@@ -1,0 +1,45 @@
+TÍTULO
+Hyperliquid explicado: la red construida para derivados | Cripto desde cero
+
+DESCRIPCIÓN
+Hyperliquid — Una red entera construida para operar derivados: el libro de órdenes vive en la cadena, el consenso prioriza la latencia y el fondo comunitario absorbe las liquidaciones. Detrás hay una historia de trading, una caída de FTX y un lanzamiento sin capital de riesgo.
+
+Decimocuarta entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es un perpetuo, cómo funciona el apalancamiento, por qué una caída del diez por ciento puede borrar todo el margen y qué pasó en los incidentes de marzo de 2025. También miramos la crítica más seria: la concentración de validadores.
+
+CAPÍTULOS
+00:00 Introducción
+01:09 Qué es un perpetuo
+02:27 Por qué una red propia
+03:43 La historia
+05:14 Por dentro
+06:33 HLP y los incidentes
+08:02 Pocos validadores
+09:20 Mercados de terceros
+10:19 Las monedas
+11:39 Ventajas y desventajas
+12:55 Lo que aprendiste
+
+GLOSARIO
+• Perpetuo: contrato para apostar al precio de un activo sin fecha de vencimiento.
+• Tasa de financiamiento: pago periódico entre longs y shorts que mantiene el perpetuo cerca del spot.
+• HyperBFT: el consenso de Hyperliquid, una variante de HotStuff optimizada para baja latencia.
+• HyperCore: el motor financiero con libros de órdenes, margen y liquidaciones.
+• HyperEVM: la capa programable compatible con Ethereum.
+• HLP: vault comunitario que provee liquidez y absorbe posiciones difíciles.
+
+OJO CON
+Hyperliquid está hecha para operar derivados apalancados. Una posición puede liquidarse en segundos y podés perder todo el margen. Este video explica el riesgo; no lo minimiza y no invita a operar. Tampoco habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Base: la red de una casa de cambio
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Hyperliquid #HYPE #Perpetuos #Derivados #CriptoDesdeCero #Criptomonedas
+
+TAGS
+hyperliquid, hyperliquid explicado, qué es hyperliquid, hype token, hypercore, hyperevm, hyperbft, perpetuos, derivados, hlp, jelly hyperliquid, criptomonedas en español, cripto desde cero, layer 1

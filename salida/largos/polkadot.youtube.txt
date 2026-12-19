@@ -1,0 +1,45 @@
+TÍTULO
+Polkadot explicado: muchas cadenas con una sola seguridad | Cripto desde cero
+
+DESCRIPCIÓN
+Polkadot — Del cofundador de Ethereum a una red de redes: la venta de 2017, el error que congeló medio millón de ETH, Kusama, las subastas de parachains, el giro al alquiler de cómputo y el proyecto JAM.
+
+Undécima entrega de la serie sobre las grandes redes. Con ejemplos claros: la cadena central, la seguridad compartida, los mensajes entre cadenas, las subastas que se volvieron coretime y la migración de 2025 a la cadena de activos.
+
+CAPÍTULOS
+00:00 Introducción
+01:17 El cofundador que escribió el manual
+02:03 La venta y el error que congeló todo
+03:26 Muchas cadenas, una seguridad
+05:19 Kusama, la hermana caótica
+06:16 Las subastas de lugares
+07:47 El giro: alquilar cómputo
+09:16 Por dentro
+11:13 Las monedas de un ecosistema
+12:05 Ventajas y desventajas
+13:23 Lo que aprendiste
+
+GLOSARIO
+• DOT: la moneda nativa de Polkadot, usada para seguridad, voto y cómputo.
+• Parachain: una cadena conectada a la cadena central que comparte su seguridad.
+• Relay chain: la cadena central que coordina y protege a las parachains.
+• XCM: el formato de mensajes entre cadenas de Polkadot.
+• Coretime: el derecho a usar cómputo de la red, comprado por bloques o por periodos.
+• JAM: la próxima máquina de cómputo, todavía sin fecha de activación.
+
+OJO CON
+Polkadot es técnicamente ambiciosa y eso tiene un costo: complejidad, liquidez repartida entre cadenas y una hoja de ruta que cambió varias veces. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Avalanche: una red para cada uno
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Polkadot #DOT #Parachains #JAM #CriptoDesdeCero #Criptomonedas
+
+TAGS
+polkadot, dot, qué es polkadot, polkadot explicado, gavin wood, parachains, kusama, jam polkadot, coretime, seguridad compartida, criptomonedas en español, cripto desde cero

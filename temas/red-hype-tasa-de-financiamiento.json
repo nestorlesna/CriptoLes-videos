@@ -40,7 +40,7 @@
         "moneda",
         "alerta"
       ],
-      "vo": "Un perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto."
+      "vo": "Un contrato perpetuo no vence nunca. Entonces, ¿qué lo mantiene pegado al precio real? Una tasa que se paga cada tanto."
     },
     {
       "kind": "concepto",
@@ -82,10 +82,10 @@
         {
           "icono": "balanza",
           "label": "Se acerca",
-          "cue": "acercar"
+          "cue": "se juntan"
         }
       ],
-      "vo": "Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros. Y el precio se vuelve a acercar."
+      "vo": "Si el perpetuo está más caro, los que apostaron a la suba les pagan a los otros. Así los dos precios se juntan de nuevo."
     },
     {
       "kind": "comparacion",

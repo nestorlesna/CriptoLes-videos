@@ -1,0 +1,43 @@
+TÍTULO
+Avalanche explicado: una red para cada proyecto | Cripto desde cero
+
+DESCRIPCIÓN
+Avalanche — Del paper anónimo de 2018 a una red de redes: el consenso Snow, las tres cadenas, las L1 propias, la actualización Etna y el auge de los activos tokenizados.
+
+Duodécima entrega de la serie sobre las grandes redes. Con ejemplos claros: por qué un nodo pregunta a unos pocos, para qué sirven las cadenas X, P y C, cuánto cuesta hoy abrir una L1 y qué están tokenizando BlackRock, Franklin Templeton y Progmat.
+
+CAPÍTULOS
+00:00 Introducción
+01:14 El paper anónimo y el profesor
+02:03 Decidir preguntando a unos pocos
+04:19 Tres cadenas
+06:03 Redes propias
+08:03 Activos reales y empresas
+10:05 Las monedas del ecosistema
+11:25 Ventajas y desventajas
+13:28 Lo que aprendiste
+
+GLOSARIO
+• AVAX: la moneda nativa de Avalanche, usada para fees, staking y seguridad.
+• Snow: la familia de consensos por muestreo aleatorio de Avalanche.
+• X-Chain: la cadena para mover activos.
+• P-Chain: la cadena de validadores, staking y registro de L1s.
+• C-Chain: la cadena compatible con Ethereum para contratos.
+• L1: una red propia con validadores y reglas propias, conectada a Avalanche.
+
+OJO CON
+Avalanche prioriza la velocidad y la personalización, y eso tiene un costo: la liquidez se reparte entre cadenas y cada L1 debe conseguir su propia seguridad. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Sui: todo es un objeto
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Avalanche #AVAX #L1 #Tokenización #CriptoDesdeCero #Criptomonedas
+
+TAGS
+avalanche, avax, qué es avalanche, avalanche explicado, emin gun sirer, consenso snow, subnet, avalanche l1, tokenización, etna avalanche, criptomonedas en español, cripto desde cero

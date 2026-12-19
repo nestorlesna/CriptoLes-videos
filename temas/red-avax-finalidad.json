@@ -100,15 +100,15 @@
       "icono": "balanza",
       "etiquetas": [
         {
-          "text": "No es imposible",
-          "cue": "no es imposible"
+          "text": "Revertir es posible",
+          "cue": "es posible"
         },
         {
           "text": "Es improbable",
           "cue": "improbable"
         }
       ],
-      "vo": "Ojo: en las dos es probabilística. Deshacer no es imposible: es tan improbable que se considera final."
+      "vo": "Ojo: en las dos es probabilística. Revertir un pago es posible, pero tan improbable que se considera final."
     },
     {
       "kind": "analogia",

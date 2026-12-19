@@ -71,8 +71,8 @@
       "nodos": [
         {
           "icono": "persona",
-          "label": "Iniciás sesión",
-          "cue": "sesión"
+          "label": "Entrás con tu cuenta",
+          "cue": "tu cuenta"
         },
         {
           "icono": "candado",
@@ -85,7 +85,7 @@
           "cue": "billetera"
         }
       ],
-      "vo": "Iniciás sesión, una prueba matemática confirma que sos vos sin mostrar tus datos, y se abre tu billetera."
+      "vo": "Entrás con tu cuenta, una prueba matemática confirma que sos vos sin mostrar tus datos, y se abre tu billetera."
     },
     {
       "kind": "comparacion",

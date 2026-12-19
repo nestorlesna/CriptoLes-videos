@@ -147,7 +147,7 @@
           "cue": "versión"
         }
       ],
-      "vo": "Firmás la operación, el objeto cambia de dueño y su versión avanza. La red sabe exactamente qué ficha se movió."
+      "vo": "Firmás la operación, el objeto cambia de dueño y su versión avanza. Así se sabe exactamente qué ficha se movió."
     },
     {
       "kind": "claves",

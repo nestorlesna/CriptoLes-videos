@@ -180,7 +180,7 @@
               "icono": "computadora",
               "label": "Se muestrea",
               "detalle": "Veinte al azar",
-              "cue": "muestrean"
+              "cue": "elige veinte"
             },
             {
               "icono": "intercambio",
@@ -202,7 +202,7 @@
             "text": "No hace falta esperar seis bloques.",
             "cue": "seis bloques"
           },
-          "vo": "El recorrido de una transacción es corto. Se propone un bloque. Los validadores muestrean veinte pares al azar. Se repite la ronda hasta que la mayoría coincide. Y se confirma en segundos. No hace falta esperar seis bloques como en Bitcoin: la decisión es rápida porque la red no busca la cadena más larga, busca el consenso más estable. La contra es que la seguridad es probabilística y depende de que la mayoría de los validadores sea honesta."
+          "vo": "El recorrido de una transacción es corto. Se propone un bloque. Cada validador elige veinte pares al azar. Se repite la ronda hasta que la mayoría coincide. Y se confirma en segundos. No hace falta esperar seis bloques como en Bitcoin: la decisión es rápida porque la red no busca la cadena más larga, busca el consenso más estable. La contra es que la seguridad es probabilística y depende de que la mayoría de los validadores sea honesta."
         },
         {
           "kind": "dato",
@@ -582,7 +582,7 @@
             "text": "La emisión por staking supera la quema.",
             "cue": "supera la quema"
           },
-          "vo": "Tres cifras para entender la economía. El tope es de setecientos veinte millones de AVAX. En circulación hay unos cuatrocientos cuarenta y seis millones. Y en el tercer trimestre de 2026 se quemaron cincuenta y nueve mil ciento veintiséis AVAX en fees. La emisión por staking supera la quema, así que el suministro crece. No hay una escasez fuerte: hay un tope lejano y una inflación moderada. Eso no es bueno ni malo por sí solo; depende de si el uso de la red crece al mismo ritmo que las recompensas."
+          "vo": "Tres cifras para entender la economía. El máximo es de setecientos veinte millones de AVAX. En circulación hay unos cuatrocientos cuarenta y seis millones. Y en el tercer trimestre de 2026 se quemaron cincuenta y nueve mil ciento veintiséis AVAX en comisiones. La emisión por staking supera la quema, así que el suministro crece. No hay una escasez fuerte: hay un tope lejano y una inflación moderada. Eso no es bueno ni malo por sí solo; depende de si el uso de la red crece al mismo ritmo que las recompensas."
         }
       ]
     },

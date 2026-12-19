@@ -160,7 +160,7 @@
             "text": "Cada objeto tiene ID, dueño y versión.",
             "cue": "un identificador, un dueño y una versión"
           },
-          "vo": "Pensá en la diferencia entre una cuenta bancaria y una billetera llena de fichas. En Ethereum, tu dirección tiene un saldo: una cuenta con un número que sube o baja. En Sui, cada moneda, cada entrada y cada personaje es una ficha separada, con un identificador, un dueño y una versión. Si mandás una ficha, cambia de dueño; no se resta de un saldo global. Esa diferencia parece menor, pero cambia todo lo que viene después."
+          "vo": "Compará una cuenta bancaria con una billetera llena de fichas. En Ethereum, tu dirección tiene un saldo: una cuenta con un número que sube o baja. En Sui, cada moneda, cada entrada y cada personaje es una ficha separada, con un identificador, un dueño y una versión. Si mandás una ficha, cambia de dueño; no se resta de un saldo global. Esa diferencia parece menor, pero cambia todo lo que viene después."
         },
         {
           "kind": "comparacion",

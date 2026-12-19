@@ -12,7 +12,7 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | Aptos | Aptos: la otra hija de Diem |  | — | ⬜ | ⬜ | ⬜ | — |
 | Arbitrum | Arbitrum: el rollup que nació en Princeton |  | — | ⬜ | ⬜ | ⬜ | — |
 | Arc | Arc: la red de los creadores de USDC |  | — | ⬜ | ⬜ | ⬜ | — |
-| Avalanche | Avalanche: una red para cada uno |  | — | ⬜ | ⬜ | ⬜ | — |
+| Avalanche | Avalanche: una red para cada uno |  | 14:16 | ✅ | ⬜ | ⬜ | — |
 | Base | Base: la red de una casa de cambio |  | — | ⬜ | ⬜ | ⬜ | — |
 | Berachain | Berachain: liquidez como garantía |  | — | ⬜ | ⬜ | ⬜ | — |
 | Bitcoin | Bitcoin: la historia completa y cómo funciona | Parte 1 de 2 | 19:35 | ✅ | ✅ | ✅ | 2026-12-01 12:00 · [CwzjtVm7Rj0](https://www.youtube.com/watch?v=CwzjtVm7Rj0) |
@@ -42,7 +42,7 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | Optimism | Optimism: el código que comparten muchas redes |  | — | ⬜ | ⬜ | ⬜ | — |
 | Pi Network | Pi Network: minar desde el celular |  | — | ⬜ | ⬜ | ⬜ | — |
 | Plasma | Plasma: una red hecha para dólares digitales |  | — | ⬜ | ⬜ | ⬜ | — |
-| Polkadot | Polkadot: muchas cadenas, una seguridad |  | — | ⬜ | ⬜ | ⬜ | — |
+| Polkadot | Polkadot: muchas cadenas, una seguridad |  | 14:15 | ✅ | ⬜ | ⬜ | — |
 | Polygon | Polygon: de MATIC a POL |  | 15:48 | ✅ | ⬜ | ✅ | 2026-12-18 12:00 · [EXTn_UJ0G7g](https://www.youtube.com/watch?v=EXTn_UJ0G7g) |
 | Robinhood Chain | Robinhood Chain: acciones en una blockchain |  | — | ⬜ | ⬜ | ⬜ | — |
 | Sei | Sei: de red de trading a red compatible con Ethereum |  | — | ⬜ | ⬜ | ⬜ | — |
