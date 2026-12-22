@@ -45,7 +45,7 @@
         ],
         "sub": "La capa 2 que regaló la receta",
         "ticker": "OP",
-        "vo": "Imaginá un restaurante que, en vez de esconder su receta, la publica entera y le dice a los demás: usenla, armen sus locales, y si les va bien, compartan una parte. Eso hizo Optimism. Publicó el código de su capa 2, y con él se armaron muchas redes, entre ellas la de una casa de cambio enorme. A esa familia la llamó Superchain. En este video vamos a ver de dónde salió Optimism, cómo funciona un rollup optimista, cómo vota un colectivo con dos cámaras, por qué su token tiene un número tan raro y qué pasó en 2026, cuando el miembro más grande de la familia decidió irse. Como siempre, sin precios y sin recomendaciones."
+        "vo": "Imaginá un restaurante que, en vez de esconder su receta, la publica entera y le dice a los demás: usenla, armen sus locales, y si les va bien, compartan una parte. Eso hizo Optimism. Publicó el código de su segunda capa, y con él se armaron muchas redes, entre ellas la de una casa de cambio enorme. A esa familia la llamó Superchain. En este video vamos a ver de dónde salió Optimism, cómo funciona un rollup optimista, cómo vota un colectivo con dos cámaras, por qué su token tiene un número tan raro y qué pasó en 2026, cuando el miembro más grande de la familia decidió irse. Como siempre, sin precios y sin recomendaciones."
       },
       "escenas": [
         {
@@ -146,7 +146,7 @@
               ]
             }
           ],
-          "vo": "La diferencia entre las dos ideas es dónde quedan los datos. Con Plasma, los datos quedaban afuera de Ethereum, y si el operador desaparecía, salir era difícil: tenías que tener guardadas tus propias pruebas. Con un rollup, los datos quedan dentro de Ethereum. Cualquiera rehace las cuentas cuando quiera, aunque el operador se esfume. Esa lección, aprendida con Plasma, es la base de todas las capas 2 que vimos en esta serie."
+          "vo": "La diferencia entre las dos ideas es dónde quedan los datos. Con Plasma, los datos quedaban afuera de Ethereum, y si el operador desaparecía, salir era difícil: tenías que tener guardadas tus propias pruebas. Con un rollup, los datos quedan dentro de Ethereum. Cualquiera rehace las cuentas cuando quiera, aunque el operador se esfume. Esa lección, aprendida con Plasma, es la base de todas las redes de segunda capa que vimos en esta serie."
         }
       ]
     },
@@ -409,7 +409,7 @@
             "text": "Cada red de la familia compartía una parte de sus ingresos.",
             "cue": "compartía una parte"
           },
-          "vo": "Optimism publicó el código de su red como OP Stack, un molde abierto para armar capas 2. Cualquiera podía usarlo. Pero las redes que se sumaban a la Superchain, la familia oficial, aceptaban reglas comunes y un trato: cada red de la familia compartía una parte de sus ingresos con el colectivo. El acuerdo era el dos y medio por ciento de lo que cobraba el secuenciador, o el quince por ciento de la ganancia, lo que fuera mayor. Con eso se financiaban los bienes públicos y el desarrollo del código."
+          "vo": "Optimism publicó el código de su red como OP Stack, un molde abierto para armar redes de segunda capa. Cualquiera podía usarlo. Pero las redes que se sumaban a la Superchain, la familia oficial, aceptaban reglas comunes y un trato: cada red de la familia compartía una parte de sus ingresos con el colectivo. El acuerdo era el dos y medio por ciento de lo que cobraba el secuenciador, o el quince por ciento de la ganancia, lo que fuera mayor. Con eso se financiaban los bienes públicos y el desarrollo del código."
         },
         {
           "kind": "tabla",
@@ -579,7 +579,7 @@
             "text": "Ninguna recompra hace segura a una moneda.",
             "cue": "Ninguna recompra"
           },
-          "vo": "Una aclaración importante. Una recompra depende de ingresos que pueden irse, como se vio con Base. No fija ningún valor para el token, y puede cambiar por votación en cualquier momento. Que un proyecto anuncie recompras no dice nada sobre si conviene tener su moneda. Ninguna recompra hace segura a una moneda."
+          "vo": "Una aclaración importante. Una recompra depende de ingresos que pueden irse, como se vio con Base. No fija ningún valor para el token, y puede cambiar por votación en cualquier momento. Un anuncio de recompras no dice nada sobre si conviene tener esa moneda. Ninguna recompra hace segura a una moneda."
         }
       ]
     },
@@ -636,7 +636,7 @@
             "text": "Etapa uno: protegida, todavía no autónoma.",
             "cue": "todavía no autónoma"
           },
-          "vo": "Lo que todavía depende de personas: un solo secuenciador, que puede demorarte o frenarse; un consejo que puede actuar sin esperar el voto general; y actualizaciones que, en la práctica, deciden pocos. Etapa uno significa protegida, todavía no autónoma. Como en las otras capas 2, existe una salida forzada por Ethereum si el secuenciador te ignora."
+          "vo": "Lo que todavía depende de personas: un solo secuenciador, que puede demorarte o frenarse; un consejo que puede actuar sin esperar el voto general; y actualizaciones que, en la práctica, deciden pocos. Etapa uno significa protegida, todavía no autónoma. Como en las otras redes de segunda capa, existe una salida forzada por Ethereum si el secuenciador te ignora."
         }
       ]
     },
@@ -673,13 +673,13 @@
             },
             {
               "ticker": "VELO",
-              "color": "#1B1F3B",
+              "color": "#4ADE80",
               "nombre": "VELO",
               "rol": "El mayor intercambio de la red",
               "cue": "VELO"
             }
           ],
-          "vo": "El ether paga las comisiones, como en casi todas las capas 2. OP sirve para votar en la cámara de tokens y para los repartos del colectivo. USDC es el dólar digital más usado. Y VELO es la moneda de Velodrome, el mayor intercambio de la red: no es de Optimism, es de una aplicación. Sus creadores después armaron Aerodrome, el gran intercambio de Base. Las dos redes compartían más de lo que parece."
+          "vo": "El ether paga las comisiones, como en casi todas las redes de segunda capa. OP sirve para votar en la cámara de tokens y para los repartos del colectivo. USDC es el dólar digital más usado. Y VELO es la moneda de Velodrome, el mayor intercambio de la red: no es de Optimism, es de una aplicación. Sus creadores después armaron Aerodrome, el gran intercambio de Base. Las dos redes compartían más de lo que parece."
         }
       ]
     },

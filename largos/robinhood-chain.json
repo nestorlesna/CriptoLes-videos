@@ -163,7 +163,7 @@
             "text": "La ficha vale lo que vale la promesa de quien guarda la acción.",
             "cue": "promesa"
           },
-          "vo": "Pensá en el guardarropa de un teatro. Dejás tu abrigo y te dan un recibo. El recibo no es el abrigo: es una promesa de que te lo van a devolver. Una acción tokenizada funciona parecido. La ficha es el recibo, que vive en una blockchain y se puede mover. La acción real queda guardada por alguien, en una cuenta de una casa de bolsa o de una sociedad creada para eso. La ficha vale lo que vale la promesa de quien guarda la acción. Si esa promesa falla, el recibo no sirve de mucho."
+          "vo": "Es como el guardarropa de un teatro. Dejás tu abrigo y te dan un recibo. El recibo no es el abrigo: es una promesa de que te lo van a devolver. Una acción tokenizada funciona parecido. La ficha es el recibo, que vive en una blockchain y se puede mover. La acción real queda guardada por alguien, en una cuenta de una casa de bolsa o de una sociedad creada para eso. La ficha vale lo que vale la promesa de quien guarda la acción. Si esa promesa falla, el recibo no sirve de mucho."
         },
         {
           "kind": "flujo",
@@ -239,7 +239,7 @@
               "cue": "oro"
             }
           ],
-          "vo": "Las acciones no son lo único que se tokeniza. Antes que ellas llegaron los bonos del Estado: fichas que representan deuda de Estados Unidos y pagan un interés, muy usadas por empresas cripto para guardar reservas. También hay fondos de inversión, con cuotas en forma de ficha, como vimos en el video de Avalanche. Y hay oro y otras materias primas, con una ficha por cada cantidad guardada en una bóveda. En todos los casos la pregunta es la misma: quién guarda lo de verdad y qué derecho te da la ficha."
+          "vo": "Las acciones no son lo único que se convierte en ficha. Antes que ellas llegaron los bonos del Estado: fichas que representan deuda de Estados Unidos y pagan un interés, muy usadas por empresas cripto para guardar reservas. También hay fondos de inversión, con cuotas en forma de ficha, como vimos en el video de Avalanche. Y hay oro y otras materias primas, con una ficha por cada cantidad guardada en una bóveda. En todos los casos la pregunta es la misma: quién guarda lo de verdad y qué derecho te da la ficha."
         }
       ]
     },
@@ -267,10 +267,10 @@
             }
           ],
           "consejo": {
-            "text": "Leé qué te da la ficha, no solo qué nombre lleva.",
+            "text": "Conviene leer qué te da la ficha, no solo qué nombre lleva.",
             "cue": "qué nombre lleva"
           },
-          "vo": "A fines de junio de 2025, junto con las fichas de acciones, Robinhood ofreció en Europa fichas de empresas privadas, que no cotizan en bolsa, como OpenAI y SpaceX. A los pocos días, OpenAI dijo públicamente que esas fichas no eran sus acciones, que no había participado y que no lo aprobaba. El director de Robinhood admitió que técnicamente no eran acciones: eran contratos que daban exposición a través de una sociedad vehículo. Leé qué te da la ficha, no solo qué nombre lleva."
+          "vo": "A fines de junio de 2025, junto con las fichas de acciones, Robinhood ofreció en Europa fichas de empresas privadas, que no cotizan en bolsa, como OpenAI y SpaceX. A los pocos días, OpenAI dijo públicamente que esas fichas no eran sus acciones, que no había participado y que no lo aprobaba. El director de Robinhood admitió que técnicamente no eran acciones: eran contratos que daban exposición a través de una sociedad vehículo. Conviene leer qué te da la ficha, no solo qué nombre lleva."
         },
         {
           "kind": "comparacion",
@@ -379,7 +379,7 @@
       "sub": "Una cadena Orbit sobre Ethereum",
       "icono": "chip",
       "nerd": true,
-      "vo": "Capítulo seis, modo técnico. Cómo está armada la red.",
+      "vo": "Capítulo seis, modo técnico. Cómo está armada esta red.",
       "escenas": [
         {
           "kind": "capas",
@@ -410,7 +410,7 @@
               "cue": "las fichas"
             }
           ],
-          "vo": "Desde abajo: Ethereum guarda los datos y hace de juez, como en todas las capas 2 que vimos. Arriba corre el código de Arbitrum, en forma de cadena Orbit, con el mismo esquema de rollup optimista. El secuenciador, que ordena las operaciones, lo opera la empresa. Y arriba de todo, las fichas: acciones tokenizadas, dólares digitales y cualquier moneda que alguien cree. Las comisiones se pagan en ether, no en una moneda propia de la red."
+          "vo": "Desde abajo: Ethereum guarda los datos y hace de juez, como en todas las redes de segunda capa que vimos. Arriba corre el código de Arbitrum, en forma de cadena Orbit, con el mismo esquema de rollup optimista. El secuenciador, que ordena las operaciones, lo opera la empresa. Y arriba de todo, las fichas: acciones tokenizadas, dólares digitales y cualquier moneda que alguien cree. Las comisiones se pagan en ether, no en una moneda propia de la red."
         },
         {
           "kind": "alerta",
@@ -612,10 +612,10 @@
             }
           ],
           "consejo": {
-            "text": "Comprobá quién emite cada ficha antes de comprarla.",
-            "cue": "Comprobá quién emite"
+            "text": "Conviene comprobar quién emite cada ficha antes de comprarla.",
+            "cue": "quién emite cada ficha"
           },
-          "vo": "Ojo con esto. Que la red sea de una empresa conocida no significa que la empresa revise todo lo que circula. Cualquiera crea una moneda en minutos, y una marca conocida no la respalda por estar en su red. También aparecen copias con nombres parecidos a fichas de acciones reales, para confundir. Comprobá quién emite cada ficha antes de comprarla, mirando la dirección oficial y no solo el nombre."
+          "vo": "Ojo con esto. Que la red sea de una empresa conocida no significa que la empresa revise todo lo que circula. Cualquiera crea una moneda en minutos, y una marca conocida no la respalda por estar en su red. También aparecen copias con nombres parecidos a fichas de acciones reales, para confundir. Conviene comprobar quién emite cada ficha antes de comprarla, mirando la dirección oficial y no solo el nombre."
         }
       ]
     },
@@ -691,7 +691,7 @@
               ]
             },
             {
-              "titulo": "Pensalo dos veces",
+              "titulo": "Pensarlo dos veces",
               "icono": "alerta",
               "tono": "no",
               "items": [
@@ -706,7 +706,7 @@
               ]
             }
           ],
-          "vo": "Tiene sentido para seguir el precio de una acción desde otro país, donde no hay acceso fácil a la bolsa, y para entender en la práctica cómo funciona la tokenización. Pensalo dos veces si querés ser dueño de verdad de una parte de la empresa, con voto, o si te ofrecen fichas de empresas privadas, donde la relación con la empresa puede no existir. Y siempre revisá si en tu país está permitido."
+          "vo": "Tiene sentido para seguir el precio de una acción desde otro país, donde no hay acceso fácil a la bolsa, y para entender en la práctica cómo funciona la tokenización. Conviene pensarlo dos veces si querés ser dueño de verdad de una parte de la empresa, con voto, o si te ofrecen fichas de empresas privadas, donde la relación con la empresa puede no existir. Y siempre conviene revisar si en tu país está permitido."
         }
       ]
     },
@@ -742,7 +742,7 @@
             }
           ],
           "proximoCue": "zkSync",
-          "vo": "Recapitulando: una casa de bolsa armó su red con el código de Arbitrum y la abrió en julio de 2026. Una ficha de acción es un recibo: sigue el precio, pero no siempre es la acción. Alguien guarda la acción real, y de esa promesa depende todo. En general no da voto. Y el mercado no cierra nunca, con lo bueno y lo malo que eso tiene. En el próximo video vamos a ver zkSync, la capa 2 que reemplaza la confianza por pruebas matemáticas. Nos vemos ahí."
+          "vo": "Recapitulando: una casa de bolsa armó su red con el código de Arbitrum y la abrió en julio de 2026. Una ficha de acción es un recibo: sigue el precio, pero no siempre es la acción. Alguien guarda la acción real, y de esa promesa depende todo. En general no da voto. Y el mercado no cierra nunca, con lo bueno y lo malo que eso tiene. En el próximo video vamos a ver zkSync, la red de segunda capa que reemplaza la confianza por pruebas matemáticas. Nos vemos ahí."
         }
       ]
     }

@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En casi todas las redes, el que tiene más monedas tiene más votos. Optimism probó otra cosa: dos cámaras."
+    },
+    {
+      "id": "02",
+      "text": "La cámara de tóquens vota con OP: quien tiene más monedas, o recibe más votos prestados, tiene más peso."
+    },
+    {
+      "id": "03",
+      "text": "La cámara de ciudadanos da un voto por persona. Sus miembros son elegidos por su aporte, no por su dinero."
+    },
+    {
+      "id": "04",
+      "text": "Es como un congreso con dos casas: una mide el peso de cada uno y la otra cuenta personas."
+    },
+    {
+      "id": "05",
+      "text": "La idea es que el dinero no decida todo, sobre todo al repartir fondos para bienes públicos."
+    },
+    {
+      "id": "06",
+      "text": "En la práctica, la fundación pesa mucho y pocos votan. Conviene mirar quién propone, no solo quién vota."
+    },
+    {
+      "id": "07",
+      "text": "Una cámara de tóquens, otra de ciudadanos, para que el dinero no decida todo. El video completo de Optimism está en el canal."
+    }
+  ]
+}

@@ -19,7 +19,7 @@ GLOSARIO
 - Dirección: el número de una cuenta en la red.
 
 OJO CON
-Si mandás a un contrato, confirmá que exista en esa red. Y probá con poco.
+Si mandás a un contrato, conviene confirmar que exista en esa red. Y probar con poco.
 
 SERIE LAS GRANDES REDES · Video completo: Optimism: el código que comparten muchas redes (video completo), en el canal.
 

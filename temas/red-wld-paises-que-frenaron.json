@@ -10,7 +10,7 @@
   "musicVolume": 0.18,
   "youtube": {
     "titulo": "World y los reguladores: los países que frenaron el escaneo de iris | Cripto desde cero",
-    "descripcion": "LOS PAÍSES QUE FRENARON EL ESCANEO\n\nVarios países suspendieron, limitaron u ordenaron borrar datos de World por temas de protección de datos.\n\nEN ESTE VIDEO\n1. Quiénes lo frenaron\n2. Por qué\n3. Qué mirar antes\n\nLA IDEA CLAVE\nEl consentimiento y el pago por datos del cuerpo están en el centro.\n\nGLOSARIO\n- Regulador: organismo que controla que se cumplan las leyes.\n- Consentimiento: aceptar algo sabiendo qué implica.\n\nOJO CON\nQue te paguen por un dato del cuerpo no es un detalle: pensalo dos veces.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#World #Regulacion #Privacidad #CriptoDesdeCero #LasGrandesRedes",
+    "descripcion": "LOS PAÍSES QUE FRENARON EL ESCANEO\n\nVarios países suspendieron, limitaron u ordenaron borrar datos de World por temas de protección de datos.\n\nEN ESTE VIDEO\n1. Quiénes lo frenaron\n2. Por qué\n3. Qué mirar antes\n\nLA IDEA CLAVE\nEl consentimiento y el pago por datos del cuerpo están en el centro.\n\nGLOSARIO\n- Regulador: organismo que controla que se cumplan las leyes.\n- Consentimiento: aceptar algo sabiendo qué implica.\n\nOJO CON\nQue te paguen por un dato del cuerpo no es un detalle: conviene pensarlo dos veces.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#World #Regulacion #Privacidad #CriptoDesdeCero #LasGrandesRedes",
     "tags": [
       "worldcoin prohibido",
       "world reguladores",
@@ -117,7 +117,7 @@
     },
     {
       "kind": "alerta",
-      "titulo": "Pensalo dos veces",
+      "titulo": "Pensarlo dos veces",
       "items": [
         {
           "text": "Datos del cuerpo",
@@ -125,7 +125,7 @@
         }
       ],
       "consejo": "No es un detalle.",
-      "vo": "Que te paguen por un dato de tu cuerpo no es un detalle. Pensalo dos veces."
+      "vo": "Que te paguen por un dato de tu cuerpo no es un detalle. Conviene pensarlo dos veces."
     },
     {
       "kind": "cierre",
@@ -143,11 +143,11 @@
           "cue": "datos"
         },
         {
-          "text": "Pensalo dos veces",
-          "cue": "pensalo"
+          "text": "Conviene pensarlo dos veces",
+          "cue": "pensarlo"
         }
       ],
-      "vo": "Varios países, protección de datos, y pensalo dos veces. El video completo de World Chain está en el canal.",
+      "vo": "Varios países, protección de datos, y conviene pensarlo dos veces. El video completo de World Chain está en el canal.",
       "proximo": "World Chain: probar que sos humano (video completo)"
     }
   ]

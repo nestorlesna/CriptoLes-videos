@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil veintidós, veinte millones de monedas OP fueron a parar a una dirección que, en esa red, todavía no existía."
+    },
+    {
+      "id": "02",
+      "text": "Una empresa iba a recibirlos para dar liquidez al tóquen. Dio una dirección que usaba en Etérium."
+    },
+    {
+      "id": "03",
+      "text": "El problema: esa dirección era un contrato, y no lo habían creado en Optimism. En esa red, estaba vacía."
+    },
+    {
+      "id": "04",
+      "text": "Alguien lo vio, creó ese contrato primero en Optimism y se quedó con las monedas. Después devolvió la mayor parte."
+    },
+    {
+      "id": "05",
+      "text": "Es como dar una dirección que existe en una ciudad y no en otra: alguien puede construir ahí antes que vos."
+    },
+    {
+      "id": "06",
+      "text": "Para no repetirlo: antes de enviar a un contrato, conviene confirmar que exista en esa red y probar primero con poco."
+    },
+    {
+      "id": "07",
+      "text": "Veinte millones enviados, un contrato que no existía y alguien que se adelantó. El video completo de Optimism está en el canal."
+    }
+  ]
+}

@@ -10,7 +10,7 @@
   "musicVolume": 0.18,
   "youtube": {
     "titulo": "Cuando la empresa dice: no son nuestras acciones | Cripto desde cero",
-    "descripcion": "FICHAS DE EMPRESAS PRIVADAS\n\nEn 2025 se ofrecieron fichas de empresas que no cotizan en bolsa. Una de ellas dijo que no eran sus acciones.\n\nEN ESTE VIDEO\n1. Qué se ofreció\n2. Qué dijo la empresa\n3. Qué aprender\n\nLA IDEA CLAVE\nEl nombre de la ficha no dice qué derechos te da.\n\nGLOSARIO\n- Empresa privada: empresa que no cotiza en bolsa.\n- Sociedad vehículo: empresa creada solo para tener un activo.\n\nOJO CON\nAntes de comprar una ficha con el nombre de una empresa, leé qué te da de verdad.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tokenizacion #Acciones #RobinhoodChain #CriptoDesdeCero #LasGrandesRedes",
+    "descripcion": "FICHAS DE EMPRESAS PRIVADAS\n\nEn 2025 se ofrecieron fichas de empresas que no cotizan en bolsa. Una de ellas dijo que no eran sus acciones.\n\nEN ESTE VIDEO\n1. Qué se ofreció\n2. Qué dijo la empresa\n3. Qué aprender\n\nLA IDEA CLAVE\nEl nombre de la ficha no dice qué derechos te da.\n\nGLOSARIO\n- Empresa privada: empresa que no cotiza en bolsa.\n- Sociedad vehículo: empresa creada solo para tener un activo.\n\nOJO CON\nAntes de comprar una ficha con el nombre de una empresa, conviene leer qué te da de verdad.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tokenizacion #Acciones #RobinhoodChain #CriptoDesdeCero #LasGrandesRedes",
     "tags": [
       "acciones tokenizadas",
       "openai tokens",
@@ -145,7 +145,7 @@
         "text": "El nombre no es el derecho.",
         "cue": "nombre"
       },
-      "vo": "Antes de comprar una ficha con nombre de empresa, mirá quién la emite y qué te da. El nombre no es el derecho."
+      "vo": "Antes de comprar una ficha con nombre de empresa, conviene mirar quién la emite y qué te da. El nombre no es el derecho."
     },
     {
       "kind": "cierre",
@@ -163,11 +163,11 @@
           "cue": "dijo"
         },
         {
-          "text": "Leé qué te da",
-          "cue": "Leé"
+          "text": "Conviene leer qué te da",
+          "cue": "leer"
         }
       ],
-      "vo": "Fichas de empresas privadas, una empresa que dijo que no y una lección: leé qué te da. El video completo está en el canal.",
+      "vo": "Fichas de empresas privadas, una empresa que dijo que no y una lección: conviene leer qué te da. El video completo está en el canal.",
       "proximo": "Robinhood Chain: acciones en una blockchain (video completo)"
     }
   ]

@@ -10,7 +10,7 @@
   "musicVolume": 0.18,
   "youtube": {
     "titulo": "Los 20 millones de OP que fueron a una dirección vacía | Cripto desde cero",
-    "descripcion": "UNA DIRECCIÓN QUE NO EXISTÍA\n\nEn 2022, una empresa recibió 20 millones de OP en una dirección que no existía en esa red. Alguien se adelantó.\n\nEN ESTE VIDEO\n1. Qué pasó\n2. Por qué la dirección estaba vacía\n3. Qué aprender\n\nLA IDEA CLAVE\nUna dirección de contrato puede existir en una red y no en otra.\n\nGLOSARIO\n- Contrato: programa en la red; su dirección existe solo donde se creó.\n- Dirección: el número de una cuenta en la red.\n\nOJO CON\nSi mandás a un contrato, confirmá que exista en esa red. Y probá con poco.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Optimism #Seguridad #Errores #CriptoDesdeCero #LasGrandesRedes",
+    "descripcion": "UNA DIRECCIÓN QUE NO EXISTÍA\n\nEn 2022, una empresa recibió 20 millones de OP en una dirección que no existía en esa red. Alguien se adelantó.\n\nEN ESTE VIDEO\n1. Qué pasó\n2. Por qué la dirección estaba vacía\n3. Qué aprender\n\nLA IDEA CLAVE\nUna dirección de contrato puede existir en una red y no en otra.\n\nGLOSARIO\n- Contrato: programa en la red; su dirección existe solo donde se creó.\n- Dirección: el número de una cuenta en la red.\n\nOJO CON\nSi mandás a un contrato, conviene confirmar que exista en esa red. Y probar con poco.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Optimism #Seguridad #Errores #CriptoDesdeCero #LasGrandesRedes",
     "tags": [
       "optimism hack",
       "wintermute op",
@@ -132,18 +132,18 @@
       "titulo": "Para no repetirlo",
       "items": [
         {
-          "text": "Confirmá que exista en esa red",
+          "text": "Confirmar que exista en esa red",
           "cue": "exista"
         },
         {
-          "text": "Probá con poco",
+          "text": "Probar con poco",
           "cue": "poco"
         }
       ],
       "consejo": {
         "text": "La misma dirección no siempre es lo mismo."
       },
-      "vo": "Para no repetirlo: si mandás a un contrato, confirmá que exista en esa red, y probá primero con poco."
+      "vo": "Para no repetirlo: antes de enviar a un contrato, conviene confirmar que exista en esa red y probar primero con poco."
     },
     {
       "kind": "cierre",

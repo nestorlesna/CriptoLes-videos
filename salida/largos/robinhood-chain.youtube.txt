@@ -1,0 +1,42 @@
+TÍTULO
+Robinhood Chain explicada: acciones en una blockchain | Cripto desde cero
+
+DESCRIPCIÓN
+Robinhood Chain — Una casa de bolsa armó su propia blockchain con el código de Arbitrum para que fichas que siguen el precio de acciones se muevan como cripto, todos los días y a toda hora.
+
+Decimoctava entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es una acción tokenizada, quién guarda la acción de verdad, qué derechos te da y cuáles no, por qué una empresa salió a decir que esas fichas no eran sus acciones y qué cambia cuando el mercado no cierra nunca.
+
+CAPÍTULOS
+00:00 Introducción
+01:09 Quién es Robinhood
+02:22 Qué es una acción tokenizada
+04:34 El caso de las empresas privadas
+05:40 Por qué una cadena propia
+06:45 Por dentro
+08:15 Qué derechos tenés
+09:35 Monedas importantes
+10:40 Ventajas, desventajas y cuándo elegirla
+11:32 Lo que aprendiste
+
+GLOSARIO
+• Acción tokenizada: ficha en una blockchain que sigue el precio de una acción.
+• Custodio: quien guarda el activo real que respalda la ficha.
+• Cadena Orbit: red propia construida con el código de Arbitrum.
+• Sociedad vehículo: empresa creada solo para tener un activo y emitir algo sobre él.
+
+OJO CON
+Una ficha que sigue el precio de una acción no siempre es una acción: puede no darte voto, depende de quien la emite y cambia según tu país. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: zkSync: pruebas matemáticas en vez de confianza
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#RobinhoodChain #Tokenizacion #Acciones #Arbitrum #CriptoDesdeCero #Criptomonedas
+
+TAGS
+robinhood chain, robinhood blockchain, acciones tokenizadas, stock tokens, tokenización, arbitrum orbit, capa 2 ethereum, acciones en blockchain, criptomonedas en español, cripto desde cero, las grandes redes

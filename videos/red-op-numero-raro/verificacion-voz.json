@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "0b6fd7048f1d11711905363ffc04fad2c1d3862f",
+  "esperado": "El token OP empezó con 4.294.967.296 unidades. ¿Por qué un número tan raro?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El token op empezó con 4.294.967.296 unidades. ¿Por qué un número tan raro?"
+ },
+ "02": {
+  "sha": "9088d4353ebc47923600f008de0fd84e4946eb7b",
+  "esperado": "Es dos elevado a 32: multiplicar dos por dos, 32 veces seguidas. Un número muy conocido para programadores.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es 2 elevado a 32, multiplicar 2 por 2, 32 veces seguidas, un número muy conocido para programadores."
+ },
+ "03": {
+  "sha": "77c93c3beb5d5924cd288478723a520f1c99be02",
+  "esperado": "Un bit es una casilla que vale uno o cero. Con 32 casillas, entran exactamente esa cantidad de combinaciones.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un bit es una casilla que vale 1 o 0. Con 32 casillas entran exactamente esa cantidad de combinaciones."
+ },
+ "04": {
+  "sha": "2952385253f93299599d2ab5b34b317caf8fd340",
+  "esperado": "Es como un candado de números: cuantas más ruedas, más combinaciones posibles. Con 32 ruedas de dos posiciones, esas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un candado de números. Cuantas más ruedas, más combinaciones posibles. Con 32 ruedas de dos posiciones. Esas."
+ },
+ "05": {
+  "sha": "a48f595928a02336fd1893c1f096f37c91255f73",
+  "esperado": "Fue un guiño: un proyecto hecho por programadores, eligiendo un número que solo ellos reconocen al instante.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Fue un guiño, un proyecto hecho por programadores, eligiendo un número que solo ellos reconocen al instante."
+ },
+ "06": {
+  "sha": "cbdfa5b54c444d12fbfde1a0c4a8541448758e03",
+  "esperado": "OP sirve para votar en el colectivo de Optimism. Las comisiones de la red se pagan en ether.",
+  "score": 0.833,
+  "faltan": [],
+  "oido": "O sirve para votar en el colectivo de optimismo. Las comisiones de la red se pagan en ITER."
+ },
+ "07": {
+  "sha": "77f5b73f80c88f25aa3e5b212649ed737e359ddc",
+  "esperado": "Dos elevado a 32, un guiño para programadores y un token para votar. El video completo de Optimism está en el canal.",
+  "score": 0.958,
+  "faltan": [],
+  "oido": "2 elevado a 32, un guiño para programadores y un token para votar. El video completo de optimisme está en el canal."
+ }
+}

@@ -135,10 +135,10 @@
         }
       ],
       "consejo": {
-        "text": "Leé el documento del emisor.",
+        "text": "Conviene leer el documento del emisor.",
         "cue": "documento"
       },
-      "vo": "Lo que conviene mirar: quién la emite, quién guarda la acción y si te da voto. Leé el documento del emisor."
+      "vo": "Lo que conviene mirar: quién la emite, quién guarda la acción y si te da voto. Conviene leer el documento del emisor."
     },
     {
       "kind": "cierre",

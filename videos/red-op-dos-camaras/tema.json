@@ -1,0 +1,162 @@
+{
+  "slug": "red-op-dos-camaras",
+  "titulo": "Un gobierno con dos cámaras",
+  "nivel": "Redes",
+  "descripcion": "En Optimism votan los que tienen tokens y también ciudadanos elegidos, con un voto por persona. Por qué separar las dos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Optimism.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Optimism: un gobierno con dos cámaras | Cripto desde cero",
+    "descripcion": "DOS CÁMARAS\n\nOptimism no deja que el dinero decida todo: suma una cámara de ciudadanos con un voto por persona.\n\nEN ESTE VIDEO\n1. La cámara de tokens\n2. La cámara de ciudadanos\n3. Por qué separarlas\n\nLA IDEA CLAVE\nComo un congreso con dos casas: una mide el peso y la otra cuenta personas.\n\nGLOSARIO\n- DAO: organización que decide con votos.\n- Voto delegado: prestarle tu voto a otra persona.\n\nOJO CON\nEn la práctica, la fundación sigue teniendo mucho peso en las decisiones.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Optimism #Gobernanza #DAO #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "optimism gobernanza",
+      "optimism collective",
+      "token house",
+      "citizens house",
+      "dao",
+      "votación cripto",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Dos",
+        "cámaras"
+      ],
+      "sub": "Cómo vota Optimism",
+      "icono": "grupo",
+      "orbita": [
+        "moneda",
+        "persona",
+        "balanza",
+        "edificio"
+      ],
+      "vo": "En casi todas las redes, el que tiene más monedas tiene más votos. Optimism probó otra cosa: dos cámaras."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cámara de",
+        "tokens"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Vota con OP",
+          "cue": "con OP"
+        },
+        {
+          "text": "Más monedas, más peso",
+          "cue": "más peso"
+        }
+      ],
+      "vo": "La cámara de tokens vota con OP: quien tiene más monedas, o recibe más votos prestados, tiene más peso."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cámara de",
+        "ciudadanos"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Un voto por persona",
+          "cue": "un voto"
+        },
+        {
+          "text": "Elegidos por su aporte",
+          "cue": "aporte"
+        }
+      ],
+      "vo": "La cámara de ciudadanos da un voto por persona. Sus miembros son elegidos por su aporte, no por su dinero."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Como un",
+        "congreso"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "balanza",
+        "label": "Una mide el peso",
+        "cue": "peso"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "grupo",
+        "label": "Otra cuenta gente",
+        "cue": "cuenta"
+      },
+      "vo": "Es como un congreso con dos casas: una mide el peso de cada uno y la otra cuenta personas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Para",
+        "qué?"
+      ],
+      "icono": "foco",
+      "etiquetas": [
+        {
+          "text": "Que el dinero no decida todo",
+          "cue": "dinero"
+        }
+      ],
+      "vo": "La idea es que el dinero no decida todo, sobre todo al repartir fondos para bienes públicos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "En la práctica",
+      "items": [
+        {
+          "text": "La fundación pesa mucho",
+          "cue": "fundación"
+        },
+        {
+          "text": "Pocos votan",
+          "cue": "pocos"
+        }
+      ],
+      "consejo": {
+        "text": "Conviene mirar quién propone, no solo quién vota.",
+        "cue": "propone"
+      },
+      "vo": "En la práctica, la fundación pesa mucho y pocos votan. Conviene mirar quién propone, no solo quién vota."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Una cámara de tokens",
+          "cue": "tokens"
+        },
+        {
+          "text": "Una de ciudadanos",
+          "cue": "ciudadanos"
+        },
+        {
+          "text": "El dinero no decide todo",
+          "cue": "dinero"
+        }
+      ],
+      "vo": "Una cámara de tokens, otra de ciudadanos, para que el dinero no decida todo. El video completo de Optimism está en el canal.",
+      "proximo": "Optimism: el código que comparten muchas redes (video completo)"
+    }
+  ]
+}

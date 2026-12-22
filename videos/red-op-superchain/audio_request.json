@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "¿Qué pasa si una red regala su código y otras lo usan para armar las suyas? Nace una familia: la Súper chein."
+    },
+    {
+      "id": "02",
+      "text": "Es como una franquicia: una misma receta y muchos locales. Cada local tiene su dueño, pero comparte la receta."
+    },
+    {
+      "id": "03",
+      "text": "La familia comparte mejoras, seguridad y una parte de los ingresos, que vuelve al colectivo de Optimism."
+    },
+    {
+      "id": "04",
+      "text": "Algunos miembros: OP Mainnet, la original; Uérld Chein, del proyecto Uérld; y Iúnichein, la red de Uniswap."
+    },
+    {
+      "id": "05",
+      "text": "Béis, de Coinbase, aportaba casi todos los ingresos. En dos mil veintiséis se fue y pasó a un código propio."
+    },
+    {
+      "id": "06",
+      "text": "La lección: una familia donde un solo miembro aporta casi todo es frágil. Cuando se va, se nota."
+    },
+    {
+      "id": "07",
+      "text": "Un código, muchas redes e ingresos compartidos, hasta que Béis se fue. El video completo de Optimism está en el canal."
+    }
+  ]
+}

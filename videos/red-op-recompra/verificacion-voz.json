@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "fd07fd75db0596ddd4746201beb68b11286db6cc",
+  "esperado": "En enero de 2026, Optimism decidió comprar su propio token. Un mes después se quedó casi sin plata para hacerlo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En enero de 2026 Optimism decidió comprar su propio token, un mes después se quedó casi sin plata para hacerlo."
+ },
+ "02": {
+  "sha": "abacc09b06e7dfd8095301cebe5f5b51a8b33229",
+  "esperado": "Una recompra es usar los ingresos de un proyecto para comprar su propio token en el mercado.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una recompra es usar los ingresos de un proyecto para comprar su propio token en el mercado."
+ },
+ "03": {
+  "sha": "87e7ff1e6d7b0fcf40c2274e027d775da31eba86",
+  "esperado": "Optimism aprobó usar la mitad de los ingresos de la Superchain para comprar OP cada mes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Optimism aprobó usar la mitad de los ingresos de la Superchain para comprar op cada mes."
+ },
+ "04": {
+  "sha": "41570f862f8fe84fc205d1c29a5d77c35b3b2919",
+  "esperado": "En febrero, Base anunció que se iba. Y Base aportaba casi todos esos ingresos compartidos.",
+  "score": 0.867,
+  "faltan": [],
+  "oido": "En febrero, Beis anunció que se iba, y Beis aportaba casi todos esos ingresos compartidos."
+ },
+ "05": {
+  "sha": "f5ffc6b93fa448b800eab688c31138926c727b34",
+  "esperado": "Sale Base, entran menos ingresos y las recompras se vuelven muy chicas, casi en el mismo momento en que empezaban.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "sale base, entran menos ingresos y las recompras se vuelven muy chicas, casi en el mismo momento en que empezaban."
+ },
+ "06": {
+  "sha": "d146169925857a74241aad3adcd3b15733aff8a9",
+  "esperado": "Comprar el propio token no fija ningún valor y puede cambiar por votación. No es una razón para comprar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Comprar el propio token no fija ningún valor y puede cambiar por votación. No es una razón para comprar."
+ },
+ "07": {
+  "sha": "b45ce04eaefdedbe8aba482669d127e85fdd25ca",
+  "esperado": "Recompra con ingresos, Base que se va y ninguna garantía. El video completo de Optimism está en el canal.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "Recompra con ingresos, veis que se va y ninguna garantía. El video completo de Optimism está en el canal."
+ }
+}

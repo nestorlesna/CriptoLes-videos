@@ -115,10 +115,10 @@
         }
       ],
       "consejo": {
-        "text": "Mirá quién guarda antes de comprar.",
+        "text": "Conviene mirar quién guarda antes de comprar.",
         "cue": "quién guarda"
       },
-      "vo": "Si el custodio quiebra o se equivoca en sus cuentas, la ficha puede quedar sin respaldo. Mirá quién guarda antes de comprar."
+      "vo": "Si el custodio quiebra o se equivoca en sus cuentas, la ficha puede quedar sin respaldo. Conviene mirar quién guarda antes de comprar."
     },
     {
       "kind": "concepto",

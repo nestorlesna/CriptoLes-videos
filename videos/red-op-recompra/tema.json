@@ -1,0 +1,164 @@
+{
+  "slug": "red-op-recompra",
+  "titulo": "Una recompra que se quedó sin plata",
+  "nivel": "Redes",
+  "descripcion": "En enero de 2026 Optimism decidió usar la mitad de sus ingresos para comprar OP. En febrero se fue Base, que aportaba casi todo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Optimism.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La recompra de Optimism que se quedó sin plata | Cripto desde cero",
+    "descripcion": "QUÉ ES UNA RECOMPRA\n\nOptimism aprobó comprar su propio token con la mitad de sus ingresos. Un mes después perdió casi todos esos ingresos.\n\nEN ESTE VIDEO\n1. Qué es una recompra\n2. Qué pasó en 2026\n3. Por qué no es garantía\n\nLA IDEA CLAVE\nUna recompra depende de ingresos; si los ingresos se van, la recompra se achica.\n\nGLOSARIO\n- Recompra: usar ingresos para comprar el propio token.\n- Superchain: redes que comparten el código de Optimism.\n\nOJO CON\nUna recompra no fija ningún valor ni hace segura a una moneda. No es una razón para comprar.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Optimism #OP #Recompra #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "optimism recompra",
+      "op buyback",
+      "recompra de tokens",
+      "optimism base",
+      "op token",
+      "superchain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una recompra",
+        "sin plata"
+      ],
+      "sub": "Optimism en 2026",
+      "icono": "alcancia",
+      "orbita": [
+        "moneda",
+        "grafico",
+        "alerta",
+        "edificio"
+      ],
+      "vo": "En enero de 2026, Optimism decidió comprar su propio token. Un mes después se quedó casi sin plata para hacerlo."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Recompra"
+      ],
+      "terminos": [
+        {
+          "termino": "Recompra",
+          "definicion": "Usar ingresos para **comprar el propio token**.",
+          "icono": "moneda"
+        }
+      ],
+      "vo": "Una recompra es usar los ingresos de un proyecto para comprar su propio token en el mercado."
+    },
+    {
+      "kind": "concepto",
+      "badge": "ENERO 2026",
+      "head": [
+        "La",
+        "mitad"
+      ],
+      "icono": "alcancia",
+      "etiquetas": [
+        {
+          "text": "La mitad de los ingresos",
+          "cue": "mitad"
+        },
+        {
+          "text": "Compra OP cada mes",
+          "cue": "cada mes"
+        }
+      ],
+      "vo": "Optimism aprobó usar la mitad de los ingresos de la Superchain para comprar OP cada mes."
+    },
+    {
+      "kind": "concepto",
+      "badge": "FEBRERO 2026",
+      "head": [
+        "Se fue",
+        "Base"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Aportaba casi todo",
+          "cue": "casi todo"
+        }
+      ],
+      "vo": "En febrero, Base anunció que se iba. Y Base aportaba casi todos esos ingresos compartidos."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "El",
+        "efecto"
+      ],
+      "nodos": [
+        {
+          "icono": "red",
+          "label": "Sale Base",
+          "cue": "Sale"
+        },
+        {
+          "icono": "alcancia",
+          "label": "Menos ingresos",
+          "cue": "Menos ingresos"
+        },
+        {
+          "icono": "moneda",
+          "label": "Recompras chicas",
+          "cue": "chicas"
+        }
+      ],
+      "vo": "Sale Base, entran menos ingresos y las recompras se vuelven muy chicas, casi en el mismo momento en que empezaban."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Recompra no es garantía",
+      "items": [
+        {
+          "text": "No fija un valor",
+          "cue": "valor"
+        },
+        {
+          "text": "Puede cambiar",
+          "cue": "cambiar"
+        }
+      ],
+      "consejo": {
+        "text": "No es una razón para comprar.",
+        "cue": "razón"
+      },
+      "vo": "Comprar el propio token no fija ningún valor y puede cambiar por votación. No es una razón para comprar."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Recompra con ingresos",
+          "cue": "ingresos"
+        },
+        {
+          "text": "Base se fue",
+          "cue": "Base"
+        },
+        {
+          "text": "No es garantía",
+          "cue": "garantía"
+        }
+      ],
+      "vo": "Recompra con ingresos, Base que se va y ninguna garantía. El video completo de Optimism está en el canal.",
+      "proximo": "Optimism: el código que comparten muchas redes (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 6.918,
+    "score": 0.955,
+    "faltan": [],
+    "oido": "En 2022, 20 millones de monedas SOP fueron a parar a una dirección que en esa red todavía no existía."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.78,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "una empresa iba a recibirlos para dar liquidez al token. Dio una dirección que usaba en Ethereum."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.447,
+    "score": 0.947,
+    "faltan": [],
+    "oido": "El problema, esa dirección era un contrato y no lo habían creado en optimismo, en esa red estaba vacía."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.771,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Alguien lo vio, creó ese contrato primero en Optimism y se quedó con las monedas, después devolvió la mayor parte."
+  },
+  {
+    "id": "05",
+    "duration_s": 5.361,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como dar una dirección que existe en una ciudad y no en otra. Alguien puede construir ahí antes que vos."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.552,
+    "score": 0.976,
+    "faltan": [],
+    "oido": "para no repetirlo, antes de enviar un contrato, conviene confirmar que exista en esa red y probar primero con poco."
+  },
+  {
+    "id": "07",
+    "duration_s": 7.023,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "20 millones enviados, un contrato que no existía y alguien que se adelantó. El video completo de Optimism está en el canal."
+  }
+]

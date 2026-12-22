@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "f0a5e4806231482bf3ef43b218e6e8a8f31ce17f",
+  "esperado": "¿Y si en vez de pagar por adelantado, pagaras a la gente después de que su trabajo sirvió? Optimism lo probó.",
+  "score": 0.952,
+  "faltan": [],
+  "oido": "Y si en vez de pagar por adelantado, pagaras a la gente después de que su trabajo sirvió, Optimisme lo probó."
+ },
+ "02": {
+  "sha": "dd1fede55c6dd1ae80fc30fd892b73f1b8780dad",
+  "esperado": "Un bien público es algo que usan todos y nadie paga, como una herramienta de código abierto o una guía gratis.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un bien público es algo que usan todos y nadie paga, como una herramienta de código abierto o una guía gratis."
+ },
+ "03": {
+  "sha": "bf69c74af9b68946c852188e8bf14a6757ce18f4",
+  "esperado": "El problema: todos lo usan, pero nadie quiere pagarlo. Por eso muchas herramientas útiles se abandonan.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El problema, todos lo usan, pero nadie quiere pagarlo, por eso muchas herramientas útiles se abandonan."
+ },
+ "04": {
+  "sha": "f1cbd406feb346bf8b398a6e1c819deb19858163",
+  "esperado": "Alguien aporta algo útil, se mide el impacto y, si sirvió, se le paga con fondos del colectivo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "alguien aporta algo útil, se mide el impacto y si sirvió se le paga con fondos del colectivo."
+ },
+ "05": {
+  "sha": "d46e4e0c20dbc7a4da37881a74006d6d8c76ec02",
+  "esperado": "Es la diferencia entre adivinar qué va a servir y comprobar qué ya sirvió. Lo segundo es más fácil.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es la diferencia entre adivinar qué va a servir y comprobar que ya sirvió. Lo segundo es más fácil."
+ },
+ "06": {
+  "sha": "22a0ca9a64634f6814f364799965e9f1a23af6f9",
+  "esperado": "Lo difícil: medir el impacto de verdad y evitar que ganen solo los más conocidos. Es una buena idea, todavía en prueba.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Lo difícil, medir el impacto de verdad y evitar que ganen solo los más conocidos. Es una buena idea, todavía en prueba."
+ },
+ "07": {
+  "sha": "96c3a6526f8eea845aabe0ede6766b057876b092",
+  "esperado": "Bienes públicos, pagados después, aunque medir sea difícil. El video completo de Optimism está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "bienes públicos pagados después, aunque medir sea difícil. El video completo de Optimism está en el canal."
+ }
+}

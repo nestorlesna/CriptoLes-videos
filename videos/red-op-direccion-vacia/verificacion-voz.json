@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "b380ea5cbb82e1109ff421d7de022d0cfe20f984",
+  "esperado": "En 2022, veinte millones de monedas OP fueron a parar a una dirección que, en esa red, todavía no existía.",
+  "score": 0.955,
+  "faltan": [],
+  "oido": "En 2022, 20 millones de monedas SOP fueron a parar a una dirección que en esa red todavía no existía."
+ },
+ "02": {
+  "sha": "5f035ba1bd8064503f7e2ed2ad4108a5749b5966",
+  "esperado": "Una empresa iba a recibirlos para dar liquidez al token. Dio una dirección que usaba en Ethereum.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "una empresa iba a recibirlos para dar liquidez al token. Dio una dirección que usaba en Ethereum."
+ },
+ "03": {
+  "sha": "16698be895439f884751c960bef35b22af913fb5",
+  "esperado": "El problema: esa dirección era un contrato, y no lo habían creado en Optimism. En esa red, estaba vacía.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "El problema, esa dirección era un contrato y no lo habían creado en optimismo, en esa red estaba vacía."
+ },
+ "04": {
+  "sha": "ba776131f2a78d215c1c6eda16f3487342fd53c4",
+  "esperado": "Alguien lo vio, creó ese contrato primero en Optimism y se quedó con las monedas. Después devolvió la mayor parte.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Alguien lo vio, creó ese contrato primero en Optimism y se quedó con las monedas, después devolvió la mayor parte."
+ },
+ "05": {
+  "sha": "1805cbecee1e5514c8d02c7a16726d64e3dbe071",
+  "esperado": "Es como dar una dirección que existe en una ciudad y no en otra: alguien puede construir ahí antes que vos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como dar una dirección que existe en una ciudad y no en otra. Alguien puede construir ahí antes que vos."
+ },
+ "06": {
+  "sha": "620c84d1759a5792465350ecca4eca02c6f2ac9b",
+  "esperado": "Para no repetirlo: antes de enviar a un contrato, conviene confirmar que exista en esa red y probar primero con poco.",
+  "score": 0.976,
+  "faltan": [],
+  "oido": "para no repetirlo, antes de enviar un contrato, conviene confirmar que exista en esa red y probar primero con poco."
+ },
+ "07": {
+  "sha": "8874a0f5eee0fc1005e61919ea3610826d76883a",
+  "esperado": "Veinte millones enviados, un contrato que no existía y alguien que se adelantó. El video completo de Optimism está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "20 millones enviados, un contrato que no existía y alguien que se adelantó. El video completo de Optimism está en el canal."
+ }
+}

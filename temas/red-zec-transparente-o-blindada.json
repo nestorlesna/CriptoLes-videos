@@ -120,8 +120,8 @@
           "cue": "igual que Bitcoin"
         }
       ],
-      "consejo": "Usá una billetera que blinde.",
-      "vo": "Si solo usás transparentes, es igual que Bitcoin. Usá una billetera que soporte direcciones blindadas."
+      "consejo": "Conviene usar una billetera que blinde.",
+      "vo": "Si solo usás transparentes, es igual que Bitcoin. Conviene usar una billetera que soporte direcciones blindadas."
     },
     {
       "kind": "cierre",

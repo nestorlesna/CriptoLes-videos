@@ -130,10 +130,10 @@
         }
       ],
       "consejo": {
-        "text": "Mirá quién propone, no solo quién vota.",
+        "text": "Conviene mirar quién propone, no solo quién vota.",
         "cue": "propone"
       },
-      "vo": "En la práctica, la fundación pesa mucho y pocos votan. Mirá quién propone, no solo quién vota."
+      "vo": "En la práctica, la fundación pesa mucho y pocos votan. Conviene mirar quién propone, no solo quién vota."
     },
     {
       "kind": "cierre",

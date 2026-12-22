@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En enero de dos mil veintiséis, Optimism decidió comprar su propio tóquen. Un mes después se quedó casi sin plata para hacerlo."
+    },
+    {
+      "id": "02",
+      "text": "Una recompra es usar los ingresos de un proyecto para comprar su propio tóquen en el mercado."
+    },
+    {
+      "id": "03",
+      "text": "Optimism aprobó usar la mitad de los ingresos de la Súper chein para comprar OP cada mes."
+    },
+    {
+      "id": "04",
+      "text": "En febrero, Béis anunció que se iba. Y Béis aportaba casi todos esos ingresos compartidos."
+    },
+    {
+      "id": "05",
+      "text": "Sale Béis, entran menos ingresos y las recompras se vuelven muy chicas, casi en el mismo momento en que empezaban."
+    },
+    {
+      "id": "06",
+      "text": "Comprar el propio tóquen no fija ningún valor y puede cambiar por votación. No es una razón para comprar."
+    },
+    {
+      "id": "07",
+      "text": "Recompra con ingresos, Béis que se va y ninguna garantía. El video completo de Optimism está en el canal."
+    }
+  ]
+}

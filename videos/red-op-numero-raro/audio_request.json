@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "El tóquen OP empezó con cuatro mil doscientos noventa y cuatro millones novecientos sesenta y siete mil doscientos noventa y seis unidades. ¿Por qué un número tan raro?"
+    },
+    {
+      "id": "02",
+      "text": "Es dos elevado a treinta y dos: multiplicar dos por dos, treinta y dos veces seguidas. Un número muy conocido para programadores."
+    },
+    {
+      "id": "03",
+      "text": "Un bit es una casilla que vale uno o cero. Con treinta y dos casillas, entran exactamente esa cantidad de combinaciones."
+    },
+    {
+      "id": "04",
+      "text": "Es como un candado de números: cuantas más ruedas, más combinaciones posibles. Con treinta y dos ruedas de dos posiciones, esas."
+    },
+    {
+      "id": "05",
+      "text": "Fue un guiño: un proyecto hecho por programadores, eligiendo un número que solo ellos reconocen al instante."
+    },
+    {
+      "id": "06",
+      "text": "OP sirve para votar en el colectivo de Optimism. Las comisiones de la red se pagan en íter."
+    },
+    {
+      "id": "07",
+      "text": "Dos elevado a treinta y dos, un guiño para programadores y un tóquen para votar. El video completo de Optimism está en el canal."
+    }
+  ]
+}

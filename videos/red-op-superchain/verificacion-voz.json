@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "8b341dc2280891fbd9cf6c7e5250cc7b55948afe",
+  "esperado": "¿Qué pasa si una red regala su código y otras lo usan para armar las suyas? Nace una familia: la Superchain.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "¿Qué pasa si una red regala su código y otras lo usan para armar las suyas? Nace una familia, la Superchain."
+ },
+ "02": {
+  "sha": "95a5226ef78d2a2d4cb9f3e0ab5a98d3a48e07bb",
+  "esperado": "Es como una franquicia: una misma receta y muchos locales. Cada local tiene su dueño, pero comparte la receta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una franquicia, una misma receta y muchos locales. Cada local tiene su dueño, pero comparte la receta."
+ },
+ "03": {
+  "sha": "0e028f202fbb7905b04677801d56c9df8b1fdba4",
+  "esperado": "La familia comparte mejoras, seguridad y una parte de los ingresos, que vuelve al colectivo de Optimism.",
+  "score": 0.882,
+  "faltan": [],
+  "oido": "La familia comparte mejoras, seguridad y una parte de los ingresos que vuelve el colectivo de optimismo."
+ },
+ "04": {
+  "sha": "0c35cc25e4035ea273328eb9500ddc1ec9066e7d",
+  "esperado": "Algunos miembros: OP Mainnet, la original; World Chain, del proyecto World; y Unichain, la red de Uniswap.",
+  "score": 0.667,
+  "faltan": [],
+  "oido": "Algunos miembros of MindNet, la original, Corechain, del proyecto H.O.R.T. y Unichain, la red de Uniswap."
+ },
+ "05": {
+  "sha": "0829532d2d14c60fa729c6f6a4484a368f900548",
+  "esperado": "Base, de Coinbase, aportaba casi todos los ingresos. En 2026 se fue y pasó a un código propio.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Base de Coinbase aportaba casi todos los ingresos. En 2026 se fue y pasó a un código propio."
+ },
+ "06": {
+  "sha": "99659c8cb7f73dfc93fb4406fa70ac1a23809083",
+  "esperado": "La lección: una familia donde un solo miembro aporta casi todo es frágil. Cuando se va, se nota.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La lección. Una familia donde un solo miembro aporta casi todo es frágil. Cuando se va, se nota."
+ },
+ "07": {
+  "sha": "fd1b26c41cb31af82da00374238eee287156adc0",
+  "esperado": "Un código, muchas redes e ingresos compartidos, hasta que Base se fue. El video completo de Optimism está en el canal.",
+  "score": 0.952,
+  "faltan": [],
+  "oido": "un código, muchas redes e ingresos compartidos, hasta que Bay se fue. El video completo de Optimism está en el canal."
+ }
+}

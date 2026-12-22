@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "d832887ee5f7d6a4b6b50a8b16604b07186a3692",
+  "esperado": "En casi todas las redes, el que tiene más monedas tiene más votos. Optimism probó otra cosa: dos cámaras.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "En casi todas las redes, el que tiene más monedas tiene más votos. Optimizen, probó otra cosa, dos cámaras."
+ },
+ "02": {
+  "sha": "e8b9ee5068d2c36424e43658461cf2d279dc4b41",
+  "esperado": "La cámara de tokens vota con OP: quien tiene más monedas, o recibe más votos prestados, tiene más peso.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La cámara de tokens vota con Op. Quien tiene más monedas o recibe más votos prestados tiene más peso."
+ },
+ "03": {
+  "sha": "ecde440441362879837d53dc7d164d2b74b9c9b4",
+  "esperado": "La cámara de ciudadanos da un voto por persona. Sus miembros son elegidos por su aporte, no por su dinero.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La Cámara de Ciudadanos da un voto por persona. Sus miembros son elegidos por su aporte, no por su dinero."
+ },
+ "04": {
+  "sha": "c7d0125e16a87fb0198ad96686b54f4b17eaaf21",
+  "esperado": "Es como un congreso con dos casas: una mide el peso de cada uno y la otra cuenta personas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como un congreso con dos casas, una mide el peso de cada uno y la otra cuenta personas."
+ },
+ "05": {
+  "sha": "136cf600097f4c31dcc65d315398ab3f2c321dd3",
+  "esperado": "La idea es que el dinero no decida todo, sobre todo al repartir fondos para bienes públicos.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "La idea es que el dinero no decida todo, sobre todo a repartir fondos para bienes públicos."
+ },
+ "06": {
+  "sha": "886c110a2b728cbf634d72d2a0e4b48ec8265ec8",
+  "esperado": "En la práctica, la fundación pesa mucho y pocos votan. Conviene mirar quién propone, no solo quién vota.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En la práctica, la fundación pesa mucho y pocos votan. Conviene mirar quién propone, no solo quién vota."
+ },
+ "07": {
+  "sha": "840f0e4c85649c1ed200545ca8c47c4ac6e2df05",
+  "esperado": "Una cámara de tokens, otra de ciudadanos, para que el dinero no decida todo. El video completo de Optimism está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una cámara de tokens, otra de ciudadanos, para que el dinero no decida todo. El video completo de Optimism está en el canal."
+ }
+}

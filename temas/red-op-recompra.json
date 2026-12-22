@@ -135,7 +135,7 @@
         "text": "No es una razón para comprar.",
         "cue": "razón"
       },
-      "vo": "Una recompra no fija ningún valor y puede cambiar por votación. No es una razón para comprar."
+      "vo": "Comprar el propio token no fija ningún valor y puede cambiar por votación. No es una razón para comprar."
     },
     {
       "kind": "cierre",

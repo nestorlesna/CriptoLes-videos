@@ -39,12 +39,12 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | Monad | Monad: Ethereum en paralelo |  | — | ⬜ | ⬜ | ⬜ | — |
 | Monero | Monero: la moneda que esconde todo |  | — | ⬜ | ⬜ | ⬜ | — |
 | Near | Near: una red pensada para ser fácil |  | — | ⬜ | ⬜ | ⬜ | — |
-| Optimism | Optimism: el código que comparten muchas redes |  | — | ⬜ | ⬜ | ⬜ | — |
+| Optimism | Optimism: el código que comparten muchas redes |  | 12:39 | ✅ | ⬜ | ⬜ | — |
 | Pi Network | Pi Network: minar desde el celular |  | — | ⬜ | ⬜ | ⬜ | — |
 | Plasma | Plasma: una red hecha para dólares digitales |  | — | ⬜ | ⬜ | ⬜ | — |
 | Polkadot | Polkadot: muchas cadenas, una seguridad |  | 14:15 | ✅ | ⬜ | ✅ | 2027-03-04 12:00 · [cGAC1Rgj2Wc](https://www.youtube.com/watch?v=cGAC1Rgj2Wc) |
 | Polygon | Polygon: de MATIC a POL |  | 15:48 | ✅ | ⬜ | ✅ | 2026-12-18 12:00 · [EXTn_UJ0G7g](https://www.youtube.com/watch?v=EXTn_UJ0G7g) |
-| Robinhood Chain | Robinhood Chain: acciones en una blockchain |  | — | ⬜ | ⬜ | ⬜ | — |
+| Robinhood Chain | Robinhood Chain: acciones en una blockchain |  | 12:11 | ✅ | ⬜ | ⬜ | — |
 | Sei | Sei: de red de trading a red compatible con Ethereum |  | — | ⬜ | ⬜ | ⬜ | — |
 | Solana | Solana: la apuesta por la velocidad | Parte 1 de 2 | 14:57 | ✅ | ⬜ | ✅ | 2027-01-15 12:00 · [JOKR_mwkwtg](https://www.youtube.com/watch?v=JOKR_mwkwtg) |
 | Solana | Solana por dentro: el modo técnico | Parte 2 de 2 | 14:18 | ✅ | ⬜ | ✅ | 2027-01-16 12:00 · [a2z--rhZMkI](https://www.youtube.com/watch?v=a2z--rhZMkI) |

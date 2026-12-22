@@ -1,0 +1,43 @@
+TÍTULO
+Optimism explicado: el código que comparten muchas redes | Cripto desde cero
+
+DESCRIPCIÓN
+Optimism — La capa 2 que regaló su código, armó una familia de redes llamada Superchain y en 2026 vio irse a su miembro más grande. Historia, gobierno en dos cámaras y cómo funciona.
+
+Decimoséptima entrega de la serie sobre las grandes redes. Con ejemplos claros: qué es un rollup optimista, cómo vota un colectivo con dos cámaras, qué son los fondos retroactivos para bienes públicos, por qué el token OP tiene un número tan raro y qué cambió cuando Base se fue.
+
+CAPÍTULOS
+00:00 Introducción
+01:04 De Plasma a Optimism
+02:15 Cómo funciona
+03:50 El colectivo y sus dos cámaras
+05:00 El token OP
+06:49 La Superchain
+08:21 2026: recompra y salida de Base
+09:43 Por dentro
+10:41 Monedas importantes
+11:18 Ventajas, desventajas y cuándo elegirla
+12:02 Lo que aprendiste
+
+GLOSARIO
+• OP Stack: el código abierto de Optimism para armar redes.
+• Superchain: las redes que comparten ese código.
+• Fondos retroactivos: pagar después a quien ya aportó algo útil.
+• Recompra: usar ingresos para comprar el propio token en el mercado.
+
+OJO CON
+Una recompra de tokens no garantiza nada sobre su valor, y depende de ingresos que pueden irse, como pasó en 2026. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Robinhood Chain: acciones en una blockchain
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Optimism #OP #Superchain #CapasDos #CriptoDesdeCero #Criptomonedas
+
+TAGS
+optimism, optimism explicado, qué es optimism, op token, op mainnet, op stack, superchain, rollup optimista, capa 2 ethereum, criptomonedas en español, cripto desde cero, las grandes redes
