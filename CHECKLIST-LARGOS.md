@@ -39,17 +39,17 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | Monad | Monad: Ethereum en paralelo |  | — | ⬜ | ⬜ | ⬜ | — |
 | Monero | Monero: la moneda que esconde todo |  | — | ⬜ | ⬜ | ⬜ | — |
 | Near | Near: una red pensada para ser fácil |  | — | ⬜ | ⬜ | ⬜ | — |
-| Optimism | Optimism: el código que comparten muchas redes |  | 12:39 | ✅ | ⬜ | ⬜ | — |
+| Optimism | Optimism: el código que comparten muchas redes |  | 12:39 | ✅ | ⬜ | ✅ | 2027-04-23 12:00 · [LDeQMjvUeKk](https://www.youtube.com/watch?v=LDeQMjvUeKk) |
 | Pi Network | Pi Network: minar desde el celular |  | — | ⬜ | ⬜ | ⬜ | — |
 | Plasma | Plasma: una red hecha para dólares digitales |  | — | ⬜ | ⬜ | ⬜ | — |
 | Polkadot | Polkadot: muchas cadenas, una seguridad |  | 14:15 | ✅ | ⬜ | ✅ | 2027-03-04 12:00 · [cGAC1Rgj2Wc](https://www.youtube.com/watch?v=cGAC1Rgj2Wc) |
 | Polygon | Polygon: de MATIC a POL |  | 15:48 | ✅ | ⬜ | ✅ | 2026-12-18 12:00 · [EXTn_UJ0G7g](https://www.youtube.com/watch?v=EXTn_UJ0G7g) |
-| Robinhood Chain | Robinhood Chain: acciones en una blockchain |  | 12:11 | ✅ | ⬜ | ⬜ | — |
+| Robinhood Chain | Robinhood Chain: acciones en una blockchain |  | 12:11 | ✅ | ⬜ | ✅ | 2027-04-30 12:00 · [RE8H4SZlxmU](https://www.youtube.com/watch?v=RE8H4SZlxmU) |
 | Sei | Sei: de red de trading a red compatible con Ethereum |  | — | ⬜ | ⬜ | ⬜ | — |
 | Solana | Solana: la apuesta por la velocidad | Parte 1 de 2 | 14:57 | ✅ | ⬜ | ✅ | 2027-01-15 12:00 · [JOKR_mwkwtg](https://www.youtube.com/watch?v=JOKR_mwkwtg) |
 | Solana | Solana por dentro: el modo técnico | Parte 2 de 2 | 14:18 | ✅ | ⬜ | ✅ | 2027-01-16 12:00 · [a2z--rhZMkI](https://www.youtube.com/watch?v=a2z--rhZMkI) |
 | Sonic | Sonic: Fantom con otro nombre |  | — | ⬜ | ⬜ | ⬜ | — |
-| Starknet | Starknet: la red de las pruebas STARK |  | 12:09 | ✅ | ⬜ | ⬜ | — |
+| Starknet | Starknet: la red de las pruebas STARK |  | 12:09 | ✅ | ⬜ | ✅ | 2027-05-14 12:00 · [NvzWaPgeQJA](https://www.youtube.com/watch?v=NvzWaPgeQJA) |
 | Stellar | Stellar: pagos baratos entre países |  | — | ⬜ | ⬜ | ⬜ | — |
 | Sui | Sui: todo es un objeto |  | 13:57 | ✅ | ⬜ | ✅ | 2027-03-20 12:00 · [QhSUtWPFvX8](https://www.youtube.com/watch?v=QhSUtWPFvX8) |
 | Tempo | Tempo: la red de pagos de Stripe |  | — | ⬜ | ⬜ | ⬜ | — |
@@ -59,4 +59,4 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | World Chain | World Chain: probar que sos humano |  | — | ⬜ | ⬜ | ⬜ | — |
 | XRP Ledger | XRP Ledger: pagos sin minería |  | 14:41 | ✅ | ⬜ | ✅ | 2027-02-10 12:00 · [MhPrDqNBXcM](https://www.youtube.com/watch?v=MhPrDqNBXcM) |
 | Zcash | Zcash: privacidad con pruebas matemáticas |  | — | ⬜ | ⬜ | ⬜ | — |
-| zkSync | zkSync: pruebas matemáticas en vez de confianza |  | 12:01 | ✅ | ⬜ | ⬜ | — |
+| zkSync | zkSync: pruebas matemáticas en vez de confianza |  | 12:01 | ✅ | ⬜ | ✅ | 2027-05-07 12:00 · [7Ws0chtkzLU](https://www.youtube.com/watch?v=7Ws0chtkzLU) |

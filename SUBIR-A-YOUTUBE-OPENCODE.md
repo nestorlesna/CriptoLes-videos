@@ -1,8 +1,6 @@
 # Subir videos a YouTube con OpenCode + Playwright MCP
 
-Guía del proceso que funcionó el **19/12/2026** para programar los **23 videos** pendientes (7 Shorts de Cardano,
-largo y 7 Shorts de Polkadot, largo y 7 Shorts de Avalanche). Complementa a `SUBIR-A-YOUTUBE.md` (que sigue siendo la
-referencia de calendario, listas y reglas) y a `plantilla/studio-helpers.js` (las funciones que se usan tal cual).
+Guía del proceso que funcionó el **19/12/2026** y el **22/12/2026** para programar videos pendientes (Cardano, Polkadot, Avalanche; después Sui, Hyperliquid, cruzados, Base y Arbitrum; y el 22/12 Optimism, Robinhood Chain, zkSync y el largo de Starknet). Complementa a `SUBIR-A-YOUTUBE.md` (que sigue siendo la referencia de calendario, listas y reglas) y a `plantilla/studio-helpers.js` (las funciones que se usan tal cual).
 
 Objetivo: repetir la tanda para las redes que faltan (Sui, Hyperliquid, cruzados, etc.) sin volver a descubrir cómo
 inyectar los helpers ni qué pasos de YouTube Studio funcionan.
@@ -97,6 +95,50 @@ Listas nuevas de esta tanda (públicas, orden manual, verificadas en youtube.com
 | Hyperliquid a fondo: el video largo y todos los Shorts | `PLU60U-NDTVB8` | `hyperliquid` + los 7 `red-hype-*` (8 videos) — **creada esta tanda** |
 | Base a fondo: el video largo y todos los Shorts | `PLJHY3WvjCV1w` | `base` + los 6 `red-bas-*` (7 videos) — **creada esta tanda** |
 | Arbitrum a fondo: el video largo y todos los Shorts | `PLQn6ygkvr6d0` | `arbitrum` + los 6 `red-arb-*` (7 videos) — **creada esta tanda** |
+
+Los 4 `red-x-*` no van a ninguna lista (Shorts cruzados: no son de una red y su cierre apunta a la serie completa).
+
+### Tanda del 22/12/2026 (22 videos: Optimism, Robinhood Chain, zkSync y el largo de Starknet)
+
+Un video por día desde el **23/4/2027** hasta el **14/5/2027**, largo 12:00 y Shorts 18:00, en orden de `temas/temas.csv`:
+
+| Fecha (2027) | Hora | Slug | Link / ID |
+|---|---|---|---|
+| 23/4 | 12:00 | **`optimism`** (largo) | https://youtu.be/LDeQMjvUeKk |
+| 24/4 | 18:00 | `red-op-bienes-publicos` | https://youtube.com/shorts/7uhGOs23o5A |
+| 25/4 | 18:00 | `red-op-superchain` | https://youtube.com/shorts/urFikUTntf0 |
+| 26/4 | 18:00 | `red-op-dos-camaras` | https://youtube.com/shorts/DRYGnpU6w58 |
+| 27/4 | 18:00 | `red-op-direccion-vacia` | https://youtube.com/shorts/Clz3RT9yGus |
+| 28/4 | 18:00 | `red-op-recompra` | https://youtube.com/shorts/vYc35oYF3lU |
+| 29/4 | 18:00 | `red-op-numero-raro` | https://youtube.com/shorts/MY_8AtXH0AA |
+| 30/4 | 12:00 | **`robinhood-chain`** (largo) | https://youtu.be/RE8H4SZlxmU |
+| 1/5 | 18:00 | `red-hood-accion-tokenizada` | https://youtube.com/shorts/bjkLBueuvzo |
+| 2/5 | 18:00 | `red-hood-no-es-la-accion` | https://youtube.com/shorts/3gSsdt5HWeA |
+| 3/5 | 18:00 | `red-hood-bolsa-que-no-cierra` | https://youtube.com/shorts/5X19yoazPp0 |
+| 4/5 | 18:00 | `red-hood-cadena-propia` | https://youtube.com/shorts/Cvq8OSRQHRE |
+| 5/5 | 18:00 | `red-hood-intermediario` | https://youtube.com/shorts/JOwUyQzhvsM |
+| 6/5 | 18:00 | `red-hood-quien-guarda` | https://youtube.com/shorts/o84I0FRKaX8 |
+| 7/5 | 12:00 | **`zksync`** (largo) | https://youtu.be/7Ws0chtkzLU |
+| 8/5 | 18:00 | `red-zks-el-sudoku` | https://youtube.com/shorts/lkrTcyn8ts8 |
+| 9/5 | 18:00 | `red-zks-cuenta-inteligente` | https://youtube.com/shorts/qyoK926QbTw |
+| 10/5 | 18:00 | `red-zks-reparto-polemico` | https://youtube.com/shorts/JotEUma_YU8 |
+| 11/5 | 18:00 | `red-zks-llave-robada` | https://youtube.com/shorts/YxTUz6u-7dM |
+| 12/5 | 18:00 | `red-zks-etapa-cero` | https://youtube.com/shorts/e-DaaPLL1n8 |
+| 13/5 | 18:00 | `red-zks-bancos` | https://youtube.com/shorts/sozIPRVAFbI |
+| 14/5 | 12:00 | **`starknet`** (largo) | https://youtu.be/NvzWaPgeQJA |
+
+Listas nuevas de esta tanda (públicas, orden manual, verificadas en youtube.com):
+
+| Lista | Id | Contenido |
+|---|---|---|
+| Optimism a fondo: el video largo y todos los Shorts | `PLWec4JKJjXzY` | `optimism` + los 6 `red-op-*` (7 videos) — **creada esta tanda** |
+| Robinhood Chain a fondo: el video largo y todos los Shorts | `PLQtL_5VY1YqM` | `robinhood-chain` + los 6 `red-hood-*` (7 videos) — **creada esta tanda** |
+| zkSync a fondo: el video largo y todos los Shorts | `PLAcNaeQTQgzI` | `zksync` + los 6 `red-zks-*` (7 videos) — **creada esta tanda** |
+| Starknet a fondo: el video largo y todos los Shorts | `PLMsMLa_gNwiU` | `starknet` (1 video) — **creada esta tanda**; los `red-strk-*` se suman al generarlos |
+
+Archivos que cambiaron: `publicacion.csv` (22 filas nuevas), `salida/subidos/` y `salida/largos/subidos/` (mp4 +
+`.youtube.txt` + `.miniatura.png` de cada video), `CHECKLIST.md`, `CHECKLIST-LARGOS.md`, `informacion.html`,
+`SUBIR-A-YOUTUBE.md` (listas y calendario) y este documento. Los 22 videos tienen voz Chatterbox.
 
 Los 4 `red-x-*` no van a ninguna lista (Shorts cruzados: no son de una red y su cierre apunta a la serie completa).
 
@@ -418,6 +460,32 @@ En Studio → Contenido → **Shorts** (o Vídeos): uno por uno, en el orden des
 Hacerlo de a uno garantiza el orden (agregar al final en el orden correcto). La lista de Cardano se completó así con los
 7 Shorts en orden, después de `cardano` que ya estaba.
 
+### Crear la lista nueva y poblarla de una vez (usado el 22/12/2026)
+
+Funciona incluso si los IDs/orden de los videos no se ven bien desde la lista de Contenido:
+
+1. Studio → **Contenido → Listas de reproducción** → botón **«Crear»** (`button[aria-label="Crear"]`) →
+   `tp-yt-paper-item[test-id="new-playlist"]`.
+2. En el formulario: `div[role="textbox"][aria-label="Añade el título"]` y `[aria-label="Añade la descripción"]`; abrir
+   el desplegable «Orden predeterminado de vídeos» (`ytcp-dropdown-trigger`) y elegir **«Ordenados manualmente en YouTube»**.
+   La visibilidad ya viene **Pública**.
+3. **«Añadir vídeos»** (`button[aria-label="Añadir vídeos"]`) → menú **«Elegir vídeos subidos»**
+   (`test-id="choose_existing_videos"`) → se abre `ytcp-multi-entity-picker`.
+4. Por cada video en el orden final: escribir una palabra única del título en `#owned-entity-search-query`, esperar ~1,4 s
+   y tildar el `ytcp-checkbox-lit` cuya `aria-label` incluye el término (`Seleccionar <título>`). El orden de clic es el orden
+   en la columna derecha «Vídeos que añadir»; si ya estaba tildado no se vuelve a clicar.
+5. **«Añadir»** (`#add-button`) → vuelve al formulario con todos listados → **«Crear»** (`#create-button`) → toast
+   «Lista de reproducción creada» y redirección a `/playlist/<Id>/videos`.
+6. Comprobar las filas (`ytcp-video-row`) y después `https://www.youtube.com/playlist?list=<Id>` (público + orden).
+
+### Corregir una lista con videos faltantes o fuera de orden
+
+En Studio, `/playlist/<Id>/videos` (editor de la lista): tildar todas las filas (`ytcp-video-row`), **«Más acciones»** →
+`tp-yt-paper-item[test-id="REMOVE_FROM_PLAYLIST"]` → confirmar **«Quitar»** en el diálogo que dice «Se van a quitar … videos».
+Después, con la lista vacía, **«Añadir vídeos»** → **«Elegir vídeos subidos»** y sumar todos en orden con el selector
+`ytcp-multi-entity-picker` (pasos 3–5 de arriba; el botón de confirmar ahora es `#add-button`, no hay que crear la lista).
+Así se arregló Optimism, que había quedado solo con 5 de los 7 videos.
+
 ### Lista nueva (p. ej. Polkadot `PLMY3kMM33If0`, Avalanche `PLFB4Yn1AAtgg`)
 
 1. Pestaña **Vídeos** → tildar el largo de la red (p. ej. «Polkadot explicado…»).
@@ -447,9 +515,9 @@ Select-String -Path temas\temas.csv -Pattern "red-dot|red-ada|red-avax" | % { ($
 
 ## 10. Repetir con la próxima tanda
 
-1. Ver en `PLAN-REDES.md` qué red sigue después de Avalanche (Sui, Hyperliquid, …) y que sus fichas estén renderizadas
-   (`salida/<slug>.mp4`, `.youtube.txt`, `.miniatura.png`; largos en `salida/largos/`).
-2. Tomar la primera fecha libre (después del 19/3/2027 → **20/3/2027**) y asignar un video por día: largo 12:00, después
+1. Ver en `PLAN-REDES.md` qué red sigue (la generación está pausada hasta que el dueño la reanude; lo próximo es generar
+   los 6 Shorts de Starknet, sumarlos a `PLMsMLa_gNwiU`, y después la red que siga).
+2. Tomar la primera fecha libre (después del 14/5/2027 → **15/5/2027**) y asignar un video por día: largo 12:00, después
    sus Shorts 18:00 en orden de `temas/temas.csv`.
 3. Levantar `studio-server.py` con todos los slugs y `serve-helper.py` (puertos 8765 y 8766).
 4. Abrir Studio (verificar canal Criptoles) e inyectar `studio-helpers.js` (§4).

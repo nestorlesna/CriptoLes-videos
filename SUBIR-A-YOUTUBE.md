@@ -104,6 +104,10 @@ orden automático de YouTube («fecha de publicación») no ordena bien los vide
 | Hyperliquid a fondo: el video largo y todos los Shorts | `PLU60U-NDTVB8` | `hyperliquid` y los `red-hype-*` |
 | Base a fondo: el video largo y todos los Shorts | `PLJHY3WvjCV1w` | `base` y los `red-bas-*` |
 | Arbitrum a fondo: el video largo y todos los Shorts | `PLQn6ygkvr6d0` | `arbitrum` y los `red-arb-*` |
+| Optimism a fondo: el video largo y todos los Shorts | `PLWec4JKJjXzY` | `optimism` y los `red-op-*` |
+| Robinhood Chain a fondo: el video largo y todos los Shorts | `PLQtL_5VY1YqM` | `robinhood-chain` y los `red-hood-*` |
+| zkSync a fondo: el video largo y todos los Shorts | `PLAcNaeQTQgzI` | `zksync` y los `red-zks-*` |
+| Starknet a fondo: el video largo y todos los Shorts | `PLMsMLa_gNwiU` | `starknet` (por ahora solo el largo; los `red-strk-*` se suman al generarlos) |
 
 Link de cada una: `https://www.youtube.com/playlist?list=<Id>`.
 
@@ -168,12 +172,23 @@ Un video por día: **Shorts 18:00, largos 12:00** (Uruguay), como dice `PLAN-RED
 | 10 al 15/4/2027 | 6 Shorts de Base (`red-bas-*`) | programados el 19/12 |
 | 16/4/2027 | largo `arbitrum` (12:00) | programado el 19/12 |
 | 17 al 22/4/2027 | 6 Shorts de Arbitrum (`red-arb-*`) | programados el 19/12 |
+| 23/4/2027 | largo `optimism` (12:00) | programado el 22/12 |
+| 24 al 29/4/2027 | 6 Shorts de Optimism (`red-op-*`) | programados el 22/12 |
+| 30/4/2027 | largo `robinhood-chain` (12:00) | programado el 22/12 |
+| 1 al 6/5/2027 | 6 Shorts de Robinhood Chain (`red-hood-*`) | programados el 22/12 |
+| 7/5/2027 | largo `zksync` (12:00) | programado el 22/12 |
+| 8 al 13/5/2027 | 6 Shorts de zkSync (`red-zks-*`) | programados el 22/12 |
+| 14/5/2027 | largo `starknet` (12:00) | programado el 22/12 |
 
-El próximo video libre es el **23/4/2027**. Los 40 Shorts de la tanda del 13/12 tienen voz Chatterbox y los 3 largos, Piper.
+El próximo video libre es el **15/5/2027**. Los 40 Shorts de la tanda del 13/12 tienen voz Chatterbox y los 3 largos, Piper.
 Los 22 videos del 16/12 tienen todos voz Chatterbox. Los 23 videos del 19/12 (7 Shorts de Cardano, largo y 7 Shorts de
 Polkadot, largo y 7 Shorts de Avalanche) también tienen voz Chatterbox. Los 34 videos de la tanda del 19/12/2026 (Sui,
 Hyperliquid, 4 Shorts cruzados, Base y Arbitrum: 4 largos + 30 Shorts) tienen todos voz Chatterbox; las listas nuevas de
 Sui, Hyperliquid, Base y Arbitrum se crearon ese día, en orden manual y verificadas en youtube.com.
+Los 22 videos de la tanda del 22/12/2026 (Optimism, Robinhood Chain y zkSync: 3 largos + 18 Shorts, y el largo de Starknet)
+tienen todos voz Chatterbox; las listas nuevas de Optimism, Robinhood Chain, zkSync y Starknet se crearon ese día, en
+orden manual y verificadas en youtube.com. La de Starknet tiene por ahora solo el largo: se le suman los Shorts cuando se
+generen.
 
 ---
 
