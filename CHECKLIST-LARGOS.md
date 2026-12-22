@@ -49,7 +49,7 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | Solana | Solana: la apuesta por la velocidad | Parte 1 de 2 | 14:57 | ✅ | ⬜ | ✅ | 2027-01-15 12:00 · [JOKR_mwkwtg](https://www.youtube.com/watch?v=JOKR_mwkwtg) |
 | Solana | Solana por dentro: el modo técnico | Parte 2 de 2 | 14:18 | ✅ | ⬜ | ✅ | 2027-01-16 12:00 · [a2z--rhZMkI](https://www.youtube.com/watch?v=a2z--rhZMkI) |
 | Sonic | Sonic: Fantom con otro nombre |  | — | ⬜ | ⬜ | ⬜ | — |
-| Starknet | Starknet: la red de las pruebas STARK |  | — | ⬜ | ⬜ | ⬜ | — |
+| Starknet | Starknet: la red de las pruebas STARK |  | 12:09 | ✅ | ⬜ | ⬜ | — |
 | Stellar | Stellar: pagos baratos entre países |  | — | ⬜ | ⬜ | ⬜ | — |
 | Sui | Sui: todo es un objeto |  | 13:57 | ✅ | ⬜ | ✅ | 2027-03-20 12:00 · [QhSUtWPFvX8](https://www.youtube.com/watch?v=QhSUtWPFvX8) |
 | Tempo | Tempo: la red de pagos de Stripe |  | — | ⬜ | ⬜ | ⬜ | — |

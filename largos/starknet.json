@@ -45,7 +45,7 @@
         ],
         "sub": "Una matemática con nombre de red",
         "ticker": "STRK",
-        "vo": "Pocas redes llevan en el nombre la matemática que las sostiene. Starknet sí: se llama así por las pruebas STARK, un tipo de demostración matemática que coinventó el mismo profesor que después fundó la empresa. Como zkSync, que vimos en el video anterior, Starknet no supone que las cuentas están bien: lo demuestra. Pero tomó un camino más radical. No copia a Ethereum: tiene su propio lenguaje, su propia máquina y su propia forma de pensar las cuentas. En este video vamos a ver quién está detrás, qué tiene de especial una prueba STARK, por qué eligió no ser compatible, qué pasó cuando la red se frenó y cómo llegó el bitcoin a Starknet. Como siempre, sin precios y sin recomendaciones."
+        "vo": "Pocas redes llevan en el nombre la matemática que las sostiene. El nombre viene de las pruebas STARK, un tipo de demostración matemática que coinventó el mismo profesor que después fundó la empresa. Como zkSync, que vimos en el video anterior, Starknet no supone que las cuentas están bien: lo demuestra. Pero tomó un camino más radical. No copia a Ethereum: tiene su propio lenguaje, su propia máquina y su propia forma de pensar las cuentas. En este video vamos a ver quién está detrás, qué tiene de especial una prueba STARK, por qué eligió no ser compatible, qué pasó cuando la red se frenó y cómo llegó el bitcoin a Starknet. Como siempre, sin precios y sin recomendaciones."
       },
       "escenas": [
         {
@@ -561,7 +561,7 @@
             "text": "Un bitcoin envuelto ya no es solo bitcoin.",
             "cue": "ya no es solo bitcoin"
           },
-          "vo": "Los riesgos se suman. Dependés de quien guarda el bitcoin real, que puede ser una empresa o un grupo de firmantes. Dependés del puente que conecta las dos redes, y los puentes son de lo más atacado en cripto. Y la recompensa es en otra moneda, cuyo valor cambia. Un bitcoin envuelto ya no es solo bitcoin: es bitcoin más la confianza en todos los que están en el medio."
+          "vo": "Los riesgos se suman. Hay riesgo en quien guarda el bitcoin real, que puede ser una empresa o un grupo de firmantes. Dependés del puente que conecta las dos redes, y los puentes son de lo más atacado en cripto. Y la recompensa es en otra moneda, cuyo valor cambia. Un bitcoin envuelto ya no es solo bitcoin: es bitcoin más la confianza en todos los que están en el medio."
         }
       ]
     },

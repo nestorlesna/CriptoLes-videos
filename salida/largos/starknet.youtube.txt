@@ -1,0 +1,42 @@
+TÍTULO
+Starknet explicada: la red de las pruebas STARK | Cripto desde cero
+
+DESCRIPCIÓN
+Starknet — Un profesor coinventó un tipo de prueba matemática y armó una capa 2 alrededor de ella. Starknet no copia a Ethereum: tiene su propio lenguaje, su propia máquina y pruebas que no necesitan ceremonias secretas.
+
+Vigésima entrega de la serie sobre las grandes redes. Con ejemplos claros: qué hace distinta a una prueba STARK, por qué Cairo no es compatible con las aplicaciones de Ethereum, cómo se paga con STRK, qué pasó en las caídas de 2025 y 2026, y qué riesgos tiene poner bitcoin a trabajar en otra red.
+
+CAPÍTULOS
+00:00 Introducción
+01:09 StarkWare y Eli Ben-Sasson
+02:22 Qué es una prueba STARK
+04:50 Cairo, un lenguaje propio
+05:58 El token STRK
+07:07 Por dentro
+08:41 Bitcoin en Starknet
+09:40 Monedas importantes
+10:40 Ventajas, desventajas y cuándo elegirla
+11:29 Lo que aprendiste
+
+GLOSARIO
+• Prueba STARK: prueba matemática transparente, sin configuración secreta, basada en funciones hash.
+• Cairo: el lenguaje de programación de Starknet.
+• Secuenciador: quien ordena las operaciones.
+• Bitcoin envuelto: ficha en otra red que representa un bitcoin guardado por alguien.
+
+OJO CON
+Que una red use pruebas no impide que se frene: Starknet tuvo cortes de varias horas. Y el bitcoin envuelto depende de quien guarda el bitcoin real. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Linea: la capa 2 de los creadores de MetaMask
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#Starknet #STRK #ConocimientoCero #CapasDos #CriptoDesdeCero #Criptomonedas
+
+TAGS
+starknet, starknet explicado, qué es starknet, strk token, pruebas stark, cairo lenguaje, starkware, rollup zk, capa 2 ethereum, criptomonedas en español, cripto desde cero, las grandes redes
