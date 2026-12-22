@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "e03ef8cc395d276f661296da07d61fbe294fc443",
+  "esperado": "La bolsa de Nueva York cierra los fines de semana. Pero en una blockchain, las fichas de acciones se mueven igual.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La bolsa de Nueva York cierra los fines de semana, pero en una blockchain las fichas de acciones se mueven igual."
+ },
+ "02": {
+  "sha": "01338fb6773e59716e3105b8c3952f099e105897",
+  "esperado": "La bolsa tiene horario fijo. La red funciona todos los días y a toda hora, sin feriados.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La bolsa tiene horario fijo. La red funciona todos los días y a toda hora, sin feriados."
+ },
+ "03": {
+  "sha": "bde0aa07cdaef1bc418131d69d41ff207a54b0a8",
+  "esperado": "Además, la operación queda saldada en segundos, en vez de esperar un día hábil como en la bolsa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Además, la operación queda saldada en segundos, en vez de esperar un día hábil como en la bolsa."
+ },
+ "04": {
+  "sha": "6dd5a3752550e8613e309e6a2307e527730a2e81",
+  "esperado": "El riesgo: con la bolsa cerrada, el precio de la ficha se forma solo y puede alejarse del precio real.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El riesgo, con la bolsa cerrada, el precio de la ficha se forma solo y puede alejarse del precio real."
+ },
+ "05": {
+  "sha": "ee49ddbf5669575d99f56603d04d32397f0b28bc",
+  "esperado": "Liquidez es cuánta gente compra y vende en un momento. De noche y los fines de semana suele haber menos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Liquidez es cuánta gente compra y vende en un momento. De noche y los fines de semana suele haber menos."
+ },
+ "06": {
+  "sha": "1781900a809a8b2875802f0d92ca9e8707ba0c30",
+  "esperado": "Fuera de horario, hay menos compradores y los precios saltan más. Abierto siempre no significa estable siempre.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Fuera de horario, hay menos compradores y los precios saltan más. Abierto siempre no significa estable siempre."
+ },
+ "07": {
+  "sha": "b57d4a05f90147d97765699f72d92303f17d265e",
+  "esperado": "Abierto todos los días, liquida en segundos y con menos liquidez de noche. El video completo está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Abierto todos los días líquida en segundos y con menos liquidez de noche. El video completo está en el canal."
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En enero de dos mil veintiuno, miles de personas abrieron su app para comprar unas acciones de moda. Y no pudieron."
+    },
+    {
+      "id": "02",
+      "text": "La app limitó las compras. Explicó que la cámara que liquida operaciones le pedía más garantías de golpe."
+    },
+    {
+      "id": "03",
+      "text": "Un intermediario es quien está entre vos y el mercado. Si está en el medio, puede decir que no."
+    },
+    {
+      "id": "04",
+      "text": "Vos querés entrar, pero la puerta tiene una llave que no es tuya. Quien tiene la llave decide."
+    },
+    {
+      "id": "05",
+      "text": "En cripto también pasa: casas de cambio y redes de empresa pueden frenar operaciones en momentos de crisis."
+    },
+    {
+      "id": "06",
+      "text": "Para vos: conviene mirar siempre quién está en el medio y qué puede frenar. Así sabés qué esperar en una crisis."
+    },
+    {
+      "id": "07",
+      "text": "En dos mil veintiuno limitaron compras, un intermediario puede frenar, y en cripto también. El video completo está en el canal."
+    }
+  ]
+}

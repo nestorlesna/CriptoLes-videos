@@ -1,0 +1,174 @@
+{
+  "slug": "red-hood-no-es-la-accion",
+  "titulo": "La empresa dijo: no son nuestras acciones",
+  "nivel": "Redes",
+  "descripcion": "En 2025 se ofrecieron fichas de empresas privadas. Una de ellas salió a decir que no eran sus acciones. Qué aprender de eso.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Robinhood Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cuando la empresa dice: no son nuestras acciones | Cripto desde cero",
+    "descripcion": "FICHAS DE EMPRESAS PRIVADAS\n\nEn 2025 se ofrecieron fichas de empresas que no cotizan en bolsa. Una de ellas dijo que no eran sus acciones.\n\nEN ESTE VIDEO\n1. Qué se ofreció\n2. Qué dijo la empresa\n3. Qué aprender\n\nLA IDEA CLAVE\nEl nombre de la ficha no dice qué derechos te da.\n\nGLOSARIO\n- Empresa privada: empresa que no cotiza en bolsa.\n- Sociedad vehículo: empresa creada solo para tener un activo.\n\nOJO CON\nAntes de comprar una ficha con el nombre de una empresa, conviene leer qué te da de verdad.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tokenizacion #Acciones #RobinhoodChain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "acciones tokenizadas",
+      "openai tokens",
+      "empresas privadas tokens",
+      "tokenización riesgos",
+      "robinhood",
+      "activos tokenizados",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "No son",
+        "nuestras acciones"
+      ],
+      "sub": "Un caso de 2025",
+      "icono": "alerta",
+      "orbita": [
+        "edificio",
+        "etiqueta",
+        "pregunta",
+        "mensaje"
+      ],
+      "vo": "En 2025, una empresa muy conocida salió a decir: esas fichas con nuestro nombre no son nuestras acciones."
+    },
+    {
+      "kind": "concepto",
+      "badge": "JUNIO 2025",
+      "head": [
+        "Fichas de",
+        "privadas"
+      ],
+      "icono": "etiqueta",
+      "etiquetas": [
+        {
+          "text": "Empresas que no cotizan",
+          "cue": "no cotizan"
+        },
+        {
+          "text": "Ofrecidas en Europa",
+          "cue": "Europa"
+        }
+      ],
+      "vo": "Una casa de bolsa ofreció en Europa fichas de empresas privadas, que no cotizan en bolsa, como OpenAI y SpaceX."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La empresa",
+        "respondió"
+      ],
+      "icono": "mensaje",
+      "etiquetas": [
+        {
+          "text": "No son nuestras acciones",
+          "cue": "acciones"
+        },
+        {
+          "text": "No participamos"
+        }
+      ],
+      "vo": "OpenAI respondió que esas fichas no eran sus acciones y que no había participado ni las aprobaba."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "¿Qué",
+        "eran?"
+      ],
+      "icono": "candado",
+      "etiquetas": [
+        {
+          "text": "Contratos",
+          "cue": "contratos"
+        },
+        {
+          "text": "A través de otra sociedad",
+          "cue": "otra sociedad"
+        }
+      ],
+      "vo": "La casa de bolsa admitió que eran contratos que daban exposición a través de otra sociedad, no acciones."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Nombre y",
+        "derechos"
+      ],
+      "a": {
+        "titulo": "El nombre",
+        "icono": "etiqueta",
+        "items": [
+          {
+            "text": "Dice una empresa",
+            "cue": "dice"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "El derecho",
+        "icono": "balanza",
+        "items": [
+          {
+            "text": "Es frente al emisor",
+            "cue": "frente"
+          }
+        ]
+      },
+      "vo": "El nombre dice una empresa, pero tu derecho es frente a quien emitió la ficha, no frente a esa empresa."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Antes de comprar",
+      "items": [
+        {
+          "text": "Quién la emite",
+          "cue": "emite"
+        },
+        {
+          "text": "Qué te da",
+          "cue": "qué te da"
+        }
+      ],
+      "consejo": {
+        "text": "El nombre no es el derecho.",
+        "cue": "nombre"
+      },
+      "vo": "Antes de comprar una ficha con nombre de empresa, conviene mirar quién la emite y qué te da. El nombre no es el derecho."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Fichas de privadas",
+          "cue": "privadas"
+        },
+        {
+          "text": "La empresa dijo que no",
+          "cue": "dijo"
+        },
+        {
+          "text": "Conviene leer qué te da",
+          "cue": "leer"
+        }
+      ],
+      "vo": "Fichas de empresas privadas, una empresa que dijo que no y una lección: conviene leer qué te da. El video completo está en el canal.",
+      "proximo": "Robinhood Chain: acciones en una blockchain (video completo)"
+    }
+  ]
+}

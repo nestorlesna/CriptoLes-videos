@@ -601,7 +601,7 @@
               "cue": "USDC"
             }
           ],
-          "vo": "El ether es la moneda para comisiones por defecto. ZK sirve para votar en el gobierno de la red. Y USDC es el dólar digital más usado; gracias a las cuentas inteligentes, en muchas aplicaciones también puede pagar las comisiones. zkSync no tiene grandes aplicaciones propias tan conocidas como las de otras redes: su apuesta está más en la tecnología y en las cadenas para empresas que en el uso diario."
+          "vo": "Las comisiones se pagan en ether por defecto. ZK sirve para votar en el gobierno de la red. Y USDC es el dólar digital más usado; gracias a las cuentas inteligentes, en muchas aplicaciones también puede pagar las comisiones. zkSync no tiene grandes aplicaciones propias tan conocidas como las de otras redes: su apuesta está más en la tecnología y en las cadenas para empresas que en el uso diario."
         }
       ]
     },

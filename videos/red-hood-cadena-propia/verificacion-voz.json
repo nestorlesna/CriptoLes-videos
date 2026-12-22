@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "fc666a8be30a8bf49efed4efd4f69190c7cd1b4a",
+  "esperado": "Una casa de bolsa de Estados Unidos armó su propia blockchain en 2026. ¿Para qué necesita una red?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Una casa de bolsa de Estados Unidos armó su propia blockchain en 2026. ¿Para qué necesita una red?"
+ },
+ "02": {
+  "sha": "4e126816abc39bca5c59a2164c809295433c413c",
+  "esperado": "Primero emitió sus fichas en Arbitrum One, una red compartida con miles de aplicaciones.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Primero emitió sus fichas en Arbitrum One, una red compartida con miles de aplicaciones."
+ },
+ "03": {
+  "sha": "70ba7d80eeffc9ba40442edcfefd2b5b13e076be",
+  "esperado": "Después pasó a una red propia: como dejar un local alquilado en un shopping y construir un edificio propio.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Después paso a una red propia, como dejar un local alquilado en un shopping y construir un edificio propio."
+ },
+ "04": {
+  "sha": "979f0250139d84941417fc49c83fca1778cb862c",
+  "esperado": "Gana tres cosas: decide el ritmo de los cambios, tiene bloques más rápidos y puede cumplir las reglas de cada país.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Gana tres cosas, decide el ritmo de los cambios, tiene bloques más rápidos y puede cumplir las reglas de cada país."
+ },
+ "05": {
+  "sha": "f675c01a5ca54047a53ced9cf00f183687e5ce58",
+  "esperado": "Usa el mismo código de Arbitrum y le paga una licencia a su comunidad. Las comisiones se pagan en ether.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "Usa el mismo código de Arbitrum y le paga una licencia a su comunidad. Las comisiones se pagan en ITER."
+ },
+ "06": {
+  "sha": "2741bd141e5f433e6d7210baf64c3428fd26fc3f",
+  "esperado": "Lo que se entrega: la empresa ordena todo y puede limitar operaciones. Es una red pública, con dueño visible.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Lo que se entrega, la empresa ordena todo y puede limitar operaciones. Es una red pública, con dueño visible."
+ },
+ "07": {
+  "sha": "a6501dacae4f3fa43141022f7feca7fd6623ea55",
+  "esperado": "De una red de todos a una propia, gana control y queda un dueño visible. El video completo de Robinhood Chain está en el canal.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "de una red de todos a una propia, gana control y queda un dueño visible. El video completo de Robin Hood Chain está en el canal."
+ }
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 4.667,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La bolsa de Nueva York cierra los fines de semana, pero en una blockchain las fichas de acciones se mueven igual."
+  },
+  {
+    "id": "02",
+    "duration_s": 6.153,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La bolsa tiene horario fijo. La red funciona todos los días y a toda hora, sin feriados."
+  },
+  {
+    "id": "03",
+    "duration_s": 4.266,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Además, la operación queda saldada en segundos, en vez de esperar un día hábil como en la bolsa."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.061,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "El riesgo, con la bolsa cerrada, el precio de la ficha se forma solo y puede alejarse del precio real."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.616,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Liquidez es cuánta gente compra y vende en un momento. De noche y los fines de semana suele haber menos."
+  },
+  {
+    "id": "06",
+    "duration_s": 6.457,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Fuera de horario, hay menos compradores y los precios saltan más. Abierto siempre no significa estable siempre."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.869,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Abierto todos los días líquida en segundos y con menos liquidez de noche. El video completo está en el canal."
+  }
+]

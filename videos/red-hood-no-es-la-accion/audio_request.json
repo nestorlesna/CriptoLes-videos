@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "En dos mil veinticinco, una empresa muy conocida salió a decir: esas fichas con nuestro nombre no son nuestras acciones."
+    },
+    {
+      "id": "02",
+      "text": "Una casa de bolsa ofreció en Europa fichas de empresas privadas, que no cotizan en bolsa, como Open ei ai y Speis Equis."
+    },
+    {
+      "id": "03",
+      "text": "Open ei ai respondió que esas fichas no eran sus acciones y que no había participado ni las aprobaba."
+    },
+    {
+      "id": "04",
+      "text": "La casa de bolsa admitió que eran contratos que daban exposición a través de otra sociedad, no acciones."
+    },
+    {
+      "id": "05",
+      "text": "El nombre dice una empresa, pero tu derecho es frente a quien emitió la ficha, no frente a esa empresa."
+    },
+    {
+      "id": "06",
+      "text": "Antes de comprar una ficha con nombre de empresa, conviene mirar quién la emite y qué te da. El nombre no es el derecho."
+    },
+    {
+      "id": "07",
+      "text": "Fichas de empresas privadas, una empresa que dijo que no y una lección: conviene leer qué te da. El video completo está en el canal."
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "slug": "red-hood-bolsa-que-no-cierra",
+  "titulo": "Una bolsa que no cierra nunca",
+  "nivel": "Redes",
+  "descripcion": "Las fichas de acciones se pueden operar un domingo a la noche. Qué ventaja tiene y qué riesgo trae un mercado que no cierra.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Robinhood Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Una bolsa que no cierra: acciones en blockchain | Cripto desde cero",
+    "descripcion": "ABIERTO SIEMPRE\n\nLa bolsa cierra los fines de semana. Las fichas de acciones en una blockchain, no.\n\nEN ESTE VIDEO\n1. Por qué cierra la bolsa\n2. Qué cambia en la red\n3. El riesgo de noche\n\nLA IDEA CLAVE\nSi el mercado de referencia está cerrado, el precio de la ficha se forma solo y puede alejarse.\n\nGLOSARIO\n- Liquidez: cuánta gente compra y vende en un momento.\n- Liquidación: cuando la operación queda saldada.\n\nOJO CON\nDe noche y los fines de semana hay menos liquidez y los precios saltan más.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tokenizacion #Acciones #RobinhoodChain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "acciones 24 horas",
+      "mercado 24/7",
+      "acciones tokenizadas",
+      "robinhood chain",
+      "tokenización",
+      "liquidez",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Abierto",
+        "siempre"
+      ],
+      "sub": "Acciones un domingo",
+      "icono": "reloj",
+      "orbita": [
+        "edificio",
+        "moneda",
+        "mundo",
+        "grafico"
+      ],
+      "vo": "La bolsa de Nueva York cierra los fines de semana. Pero en una blockchain, las fichas de acciones se mueven igual."
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Bolsa y",
+        "red"
+      ],
+      "a": {
+        "titulo": "La bolsa",
+        "icono": "edificio",
+        "items": [
+          {
+            "text": "Horario fijo",
+            "cue": "horario"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "La red",
+        "icono": "red",
+        "items": [
+          {
+            "text": "Todos los días",
+            "cue": "todos los días"
+          }
+        ]
+      },
+      "vo": "La bolsa tiene horario fijo. La red funciona todos los días y a toda hora, sin feriados."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Liquida en",
+        "segundos"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Saldado al instante"
+        }
+      ],
+      "vo": "Además, la operación queda saldada en segundos, en vez de esperar un día hábil como en la bolsa."
+    },
+    {
+      "kind": "concepto",
+      "badge": "EL RIESGO",
+      "head": [
+        "Sin",
+        "referencia"
+      ],
+      "icono": "pregunta",
+      "etiquetas": [
+        {
+          "text": "La bolsa está cerrada",
+          "cue": "cerrada"
+        },
+        {
+          "text": "El precio se forma solo",
+          "cue": "solo"
+        }
+      ],
+      "vo": "El riesgo: con la bolsa cerrada, el precio de la ficha se forma solo y puede alejarse del precio real."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Liquidez"
+      ],
+      "terminos": [
+        {
+          "termino": "Liquidez",
+          "definicion": "Cuánta gente **compra y vende** en ese momento.",
+          "icono": "intercambio"
+        }
+      ],
+      "vo": "Liquidez es cuánta gente compra y vende en un momento. De noche y los fines de semana suele haber menos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Fuera de horario",
+      "items": [
+        {
+          "text": "Precios que saltan",
+          "cue": "saltan"
+        },
+        {
+          "text": "Menos compradores",
+          "cue": "compradores"
+        }
+      ],
+      "consejo": {
+        "text": "Abierto siempre no es estable siempre.",
+        "cue": "estable"
+      },
+      "vo": "Fuera de horario, hay menos compradores y los precios saltan más. Abierto siempre no significa estable siempre."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Abierto todos los días",
+          "cue": "días"
+        },
+        {
+          "text": "Liquida en segundos",
+          "cue": "segundos"
+        },
+        {
+          "text": "Menos liquidez de noche",
+          "cue": "noche"
+        }
+      ],
+      "vo": "Abierto todos los días, liquida en segundos y con menos liquidez de noche. El video completo está en el canal.",
+      "proximo": "Robinhood Chain: acciones en una blockchain (video completo)"
+    }
+  ]
+}

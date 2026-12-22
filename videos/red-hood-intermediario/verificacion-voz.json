@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "9856eddefd2d775982a43afe213f26635ec7b2dc",
+  "esperado": "En enero de 2021, miles de personas abrieron su app para comprar unas acciones de moda. Y no pudieron.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En enero de 2021, miles de personas abrieron su app para comprar unas acciones de moda. Y no pudieron."
+ },
+ "02": {
+  "sha": "58bedbc4a07b4b19a9dccaf79b8bdf71f7bb234b",
+  "esperado": "La app limitó las compras. Explicó que la cámara que liquida operaciones le pedía más garantías de golpe.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La app limitó las compras, explicó que la cámara que liquida operaciones le pedía más garantías de golpe."
+ },
+ "03": {
+  "sha": "f6fd89f6fcf228bfc396363f21191e64f3eb73d0",
+  "esperado": "Un intermediario es quien está entre vos y el mercado. Si está en el medio, puede decir que no.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Un intermediario es quien está entre vos y el mercado. Si está en el medio, puede decir que no."
+ },
+ "04": {
+  "sha": "0fdfb218cf4a312d976f11606d6eed49545f873b",
+  "esperado": "Vos querés entrar, pero la puerta tiene una llave que no es tuya. Quien tiene la llave decide.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Vos querés entrar, pero la puerta tiene una llave que no es tuya, quien tiene la llave decide."
+ },
+ "05": {
+  "sha": "7c837aa2effc563c386157f3e632d762768226f7",
+  "esperado": "En cripto también pasa: casas de cambio y redes de empresa pueden frenar operaciones en momentos de crisis.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En cripto también pasa. Casas de cambio y redes de empresa pueden frenar operaciones en momentos de crisis."
+ },
+ "06": {
+  "sha": "658469489a7af7903894d4d9f7cf2e145fc05810",
+  "esperado": "Para vos: conviene mirar siempre quién está en el medio y qué puede frenar. Así sabés qué esperar en una crisis.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "para vos, conviene mirar siempre quien está en el medio y que puede frenar, así sabes que esperar en una crisis."
+ },
+ "07": {
+  "sha": "e22addf4706ef31630acac68807fd796c0dde7d4",
+  "esperado": "En 2021 limitaron compras, un intermediario puede frenar, y en cripto también. El video completo está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2021 limitaron compras, un intermediario puede frenar y en cripto también, el video completo está en el canal."
+ }
+}

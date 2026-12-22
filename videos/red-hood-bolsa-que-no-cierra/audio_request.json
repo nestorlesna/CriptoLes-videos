@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "La bolsa de Nueva York cierra los fines de semana. Pero en una blocchéin, las fichas de acciones se mueven igual."
+    },
+    {
+      "id": "02",
+      "text": "La bolsa tiene horario fijo. La red funciona todos los días y a toda hora, sin feriados."
+    },
+    {
+      "id": "03",
+      "text": "Además, la operación queda saldada en segundos, en vez de esperar un día hábil como en la bolsa."
+    },
+    {
+      "id": "04",
+      "text": "El riesgo: con la bolsa cer rada, el precio de la ficha se forma solo y puede alejarse del precio real."
+    },
+    {
+      "id": "05",
+      "text": "Liquidez es cuánta gente compra y vende en un momento. De noche y los fines de semana suele haber menos."
+    },
+    {
+      "id": "06",
+      "text": "Fuera de horario, hay menos compradores y los precios saltan más. Abierto siempre no significa estable siempre."
+    },
+    {
+      "id": "07",
+      "text": "Abierto todos los días, liquida en segundos y con menos liquidez de noche. El video completo está en el canal."
+    }
+  ]
+}

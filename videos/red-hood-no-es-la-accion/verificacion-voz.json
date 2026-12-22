@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "b373eb49db616b2c7e695ca1b1dfaf0426309534",
+  "esperado": "En 2025, una empresa muy conocida salió a decir: esas fichas con nuestro nombre no son nuestras acciones.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En 2025, una empresa muy conocida salió a decir esas fichas con nuestro nombre no son nuestras acciones."
+ },
+ "02": {
+  "sha": "d61776ae1c5eca9c37564a79242a389d9b069a22",
+  "esperado": "Una casa de bolsa ofreció en Europa fichas de empresas privadas, que no cotizan en bolsa, como OpenAI y SpaceX.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "Una casa de bolsa ofreció en Europa fichas de empresas privadas que no cotizan en bolsa como OpenAid y SpaceX."
+ },
+ "03": {
+  "sha": "b20415b72f977160cc5685e014640198f3c02299",
+  "esperado": "OpenAI respondió que esas fichas no eran sus acciones y que no había participado ni las aprobaba.",
+  "score": 0.914,
+  "faltan": [],
+  "oido": "Open EI respondió que esas fichas no eran sus acciones y que no había participado ni las aprobaba."
+ },
+ "04": {
+  "sha": "24d0aedd39c0553fab6f3039e7bffd734dbb369b",
+  "esperado": "La casa de bolsa admitió que eran contratos que daban exposición a través de otra sociedad, no acciones.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La Casa de Bolsa admitió que eran contratos que daban exposición a través de otra sociedad, no acciones."
+ },
+ "05": {
+  "sha": "ebff5b537c4d04243d18a2f35dab7152c75d0a9a",
+  "esperado": "El nombre dice una empresa, pero tu derecho es frente a quien emitió la ficha, no frente a esa empresa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El nombre dice una empresa, pero tu derecho es frente a quien emitió la ficha, no frente a esa empresa."
+ },
+ "06": {
+  "sha": "15f09e6b19d1850f1fea9b7e7e2f9c9943661b29",
+  "esperado": "Antes de comprar una ficha con nombre de empresa, conviene mirar quién la emite y qué te da. El nombre no es el derecho.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Antes de comprar una ficha con nombre de empresa, conviene mirar quién la emite y qué te da. El nombre no es el derecho."
+ },
+ "07": {
+  "sha": "060704636410cd21cde0338854cf39f5e5613c86",
+  "esperado": "Fichas de empresas privadas, una empresa que dijo que no y una lección: conviene leer qué te da. El video completo está en el canal.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Fichas de empresas privadas, una empresa que dijo que no y una lección, conviene leer que te da. El video completo está en el canal."
+ }
+}

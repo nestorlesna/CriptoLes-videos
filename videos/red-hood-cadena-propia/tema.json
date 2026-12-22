@@ -1,0 +1,170 @@
+{
+  "slug": "red-hood-cadena-propia",
+  "titulo": "¿Por qué una casa de bolsa arma su red?",
+  "nivel": "Redes",
+  "descripcion": "Robinhood empezó en una red compartida y después armó la suya con el código de Arbitrum. Qué gana y qué entrega a cambio.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Robinhood Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Por qué una casa de bolsa arma su propia blockchain? | Cripto desde cero",
+    "descripcion": "UNA RED PROPIA\n\nRobinhood empezó en una red compartida y en 2026 abrió la suya. No fue por moda.\n\nEN ESTE VIDEO\n1. De red compartida a propia\n2. Qué gana la empresa\n3. Qué cambia para vos\n\nLA IDEA CLAVE\nComo pasar de alquilar un local en un shopping a tener tu propio edificio.\n\nGLOSARIO\n- Cadena Orbit: red propia hecha con el código de Arbitrum.\n- Secuenciador: quien ordena las operaciones.\n\nOJO CON\nEn una red de empresa, la empresa decide cambios y puede limitar operaciones.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#RobinhoodChain #Arbitrum #Blockchain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "robinhood chain",
+      "por qué robinhood chain",
+      "arbitrum orbit",
+      "red propia",
+      "capa 2",
+      "tokenización",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Su propia",
+        "red"
+      ],
+      "sub": "Una casa de bolsa en cripto",
+      "icono": "edificio",
+      "orbita": [
+        "red",
+        "bloques",
+        "computadora",
+        "etiqueta"
+      ],
+      "vo": "Una casa de bolsa de Estados Unidos armó su propia blockchain en 2026. ¿Para qué necesita una red?"
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Primero,",
+        "compartida"
+      ],
+      "icono": "mundo",
+      "etiquetas": [
+        {
+          "text": "Arbitrum One",
+          "cue": "Arbitrum"
+        },
+        {
+          "text": "Miles de aplicaciones",
+          "cue": "miles"
+        }
+      ],
+      "vo": "Primero emitió sus fichas en Arbitrum One, una red compartida con miles de aplicaciones."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Alquilar o",
+        "construir"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "carrito",
+        "label": "Local en un shopping",
+        "cue": "shopping"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "edificio",
+        "label": "Edificio propio",
+        "cue": "edificio propio"
+      },
+      "vo": "Después pasó a una red propia: como dejar un local alquilado en un shopping y construir un edificio propio."
+    },
+    {
+      "kind": "claves",
+      "badge": "QUÉ GANA",
+      "head": [
+        "Tres",
+        "cosas"
+      ],
+      "items": [
+        {
+          "text": "Decide el ritmo",
+          "cue": "ritmo"
+        },
+        {
+          "text": "Bloques rápidos",
+          "cue": "rápidos"
+        },
+        {
+          "text": "Cumple reglas por país",
+          "cue": "reglas"
+        }
+      ],
+      "vo": "Gana tres cosas: decide el ritmo de los cambios, tiene bloques más rápidos y puede cumplir las reglas de cada país."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "El mismo",
+        "código"
+      ],
+      "icono": "libro",
+      "etiquetas": [
+        {
+          "text": "Código de Arbitrum",
+          "cue": "código"
+        },
+        {
+          "text": "Paga una licencia",
+          "cue": "licencia"
+        }
+      ],
+      "vo": "Usa el mismo código de Arbitrum y le paga una licencia a su comunidad. Las comisiones se pagan en ether."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que entrega",
+      "items": [
+        {
+          "text": "La empresa ordena",
+          "cue": "ordena"
+        },
+        {
+          "text": "Puede limitar operaciones",
+          "cue": "limitar"
+        }
+      ],
+      "consejo": {
+        "text": "Red pública, dueño visible.",
+        "cue": "dueño"
+      },
+      "vo": "Lo que se entrega: la empresa ordena todo y puede limitar operaciones. Es una red pública, con dueño visible."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "De compartida a propia",
+          "cue": "propia"
+        },
+        {
+          "text": "Gana control",
+          "cue": "control"
+        },
+        {
+          "text": "Con dueño visible",
+          "cue": "dueño"
+        }
+      ],
+      "vo": "De una red de todos a una propia, gana control y queda un dueño visible. El video completo de Robinhood Chain está en el canal.",
+      "proximo": "Robinhood Chain: acciones en una blockchain (video completo)"
+    }
+  ]
+}

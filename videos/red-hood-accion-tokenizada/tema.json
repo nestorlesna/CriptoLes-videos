@@ -1,0 +1,167 @@
+{
+  "slug": "red-hood-accion-tokenizada",
+  "titulo": "¿Qué es una acción tokenizada?",
+  "nivel": "Redes",
+  "descripcion": "Una ficha en una blockchain que sigue el precio de una acción. Quién guarda la acción real y qué tenés vos en la mano.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Robinhood Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Qué es una acción tokenizada? Explicado fácil | Cripto desde cero",
+    "descripcion": "UNA ACCIÓN EN LA RED\n\nUna acción tokenizada es una ficha que sigue el precio de una acción. Pero la acción real la guarda otro.\n\nEN ESTE VIDEO\n1. Qué es la ficha\n2. Quién guarda la acción\n3. Qué tenés vos\n\nLA IDEA CLAVE\nComo el recibo del guardarropa: no es el abrigo, es la promesa de devolverlo.\n\nGLOSARIO\n- Tokenizar: crear una ficha en una red que representa algo de afuera.\n- Custodio: quien guarda el activo real.\n\nOJO CON\nLa ficha vale lo que vale la promesa de quien guarda la acción.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tokenizacion #Acciones #RobinhoodChain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "acción tokenizada",
+      "qué es una acción tokenizada",
+      "tokenización",
+      "stock tokens",
+      "robinhood chain",
+      "activos tokenizados",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una acción",
+        "en la red"
+      ],
+      "sub": "Acciones tokenizadas",
+      "icono": "etiqueta",
+      "orbita": [
+        "edificio",
+        "moneda",
+        "candado",
+        "grafico"
+      ],
+      "vo": "Hoy podés comprar en una blockchain una ficha que sigue el precio de una acción. Pero, ¿es la acción?"
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "El",
+        "guardarropa"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "etiqueta",
+        "label": "El recibo",
+        "cue": "recibo"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "candado",
+        "label": "El abrigo",
+        "cue": "abrigo"
+      },
+      "vo": "Es como el guardarropa de un teatro: te dan un recibo, pero el recibo no es el abrigo. Es una promesa."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "nace"
+      ],
+      "nodos": [
+        {
+          "icono": "edificio",
+          "label": "Se compra la acción",
+          "cue": "compra"
+        },
+        {
+          "icono": "candado",
+          "label": "Alguien la guarda",
+          "cue": "guarda"
+        },
+        {
+          "icono": "moneda",
+          "label": "Se emite la ficha",
+          "cue": "ficha"
+        }
+      ],
+      "vo": "Se compra la acción real, alguien la guarda bloqueada y contra ella se emite una ficha en la red."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Custodio"
+      ],
+      "terminos": [
+        {
+          "termino": "Custodio",
+          "definicion": "Quien guarda **el activo real**.",
+          "icono": "candado"
+        }
+      ],
+      "vo": "Ese alguien es el custodio: quien guarda el activo real que respalda la ficha. De él depende todo."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Se mueve",
+        "siempre"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Todos los días",
+          "cue": "días"
+        },
+        {
+          "text": "A toda hora",
+          "cue": "hora"
+        }
+      ],
+      "vo": "La ventaja: la ficha se mueve todos los días y a toda hora, aunque la bolsa esté cerrada."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que conviene mirar",
+      "items": [
+        {
+          "text": "Quién la emite",
+          "cue": "emite"
+        },
+        {
+          "text": "Si te da voto",
+          "cue": "voto"
+        }
+      ],
+      "consejo": {
+        "text": "Conviene leer el documento del emisor.",
+        "cue": "documento"
+      },
+      "vo": "Lo que conviene mirar: quién la emite, quién guarda la acción y si te da voto. Conviene leer el documento del emisor."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "La ficha es un recibo",
+          "cue": "recibo"
+        },
+        {
+          "text": "Alguien guarda la acción",
+          "cue": "guarda"
+        },
+        {
+          "text": "Se mueve siempre",
+          "cue": "siempre"
+        }
+      ],
+      "vo": "La ficha es un recibo, alguien guarda la acción y se mueve siempre. El video completo de Robinhood Chain está en el canal.",
+      "proximo": "Robinhood Chain: acciones en una blockchain (video completo)"
+    }
+  ]
+}

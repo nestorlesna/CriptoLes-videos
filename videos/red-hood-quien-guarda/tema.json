@@ -1,0 +1,162 @@
+{
+  "slug": "red-hood-quien-guarda",
+  "titulo": "¿Quién guarda la acción de verdad?",
+  "nivel": "Redes",
+  "descripcion": "Detrás de cada ficha de acción hay una acción real guardada por alguien. Qué es un custodio y qué pasa si falla.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · Robinhood Chain.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "¿Quién guarda la acción detrás de una ficha? | Cripto desde cero",
+    "descripcion": "EL CUSTODIO\n\nCada ficha de acción necesita una acción real guardada por alguien. Ese alguien es la parte más importante.\n\nEN ESTE VIDEO\n1. Qué es un custodio\n2. Qué es una sociedad vehículo\n3. Qué pasa si falla\n\nLA IDEA CLAVE\nUna ficha es tan buena como quien guarda lo que respalda.\n\nGLOSARIO\n- Custodio: quien guarda el activo real.\n- Sociedad vehículo: empresa creada solo para tener un activo.\n\nOJO CON\nSi el custodio quiebra o se equivoca, la ficha puede quedar sin respaldo por un tiempo o para siempre.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#Tokenizacion #Custodia #RobinhoodChain #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "custodio",
+      "acciones tokenizadas",
+      "respaldo token",
+      "sociedad vehículo",
+      "tokenización riesgos",
+      "robinhood chain",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "¿Quién la",
+        "guarda?"
+      ],
+      "sub": "Detrás de cada ficha",
+      "icono": "candado",
+      "orbita": [
+        "etiqueta",
+        "edificio",
+        "pregunta",
+        "escudo"
+      ],
+      "vo": "Detrás de cada ficha de acción hay una acción real. Pero, ¿quién la guarda y dónde está?"
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Custodio"
+      ],
+      "terminos": [
+        {
+          "termino": "Custodio",
+          "definicion": "Quien guarda **el activo real** que respalda la ficha.",
+          "icono": "candado"
+        }
+      ],
+      "vo": "El custodio es quien guarda la acción real que respalda la ficha. Sin él, la ficha no vale nada."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "A veces, otra",
+        "sociedad"
+      ],
+      "icono": "edificio",
+      "etiquetas": [
+        {
+          "text": "Una empresa creada para eso",
+          "cue": "creada"
+        },
+        {
+          "text": "Tu derecho es frente a ella",
+          "cue": "frente a ella"
+        }
+      ],
+      "vo": "A veces la acción la tiene una sociedad creada solo para eso, y tu derecho es frente a ella, no frente a la empresa."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "La",
+        "cadena"
+      ],
+      "nodos": [
+        {
+          "icono": "edificio",
+          "label": "La empresa",
+          "cue": "empresa"
+        },
+        {
+          "icono": "candado",
+          "label": "El custodio",
+          "cue": "custodio"
+        },
+        {
+          "icono": "etiqueta",
+          "label": "Tu ficha",
+          "cue": "ficha"
+        }
+      ],
+      "vo": "La cadena completa: la empresa emite la acción, el custodio la guarda y vos tenés la ficha. Cada eslabón importa."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Si el custodio falla",
+      "items": [
+        {
+          "text": "Quiebra",
+          "cue": "Quiebra"
+        },
+        {
+          "text": "Error en sus cuentas",
+          "cue": "cuentas"
+        }
+      ],
+      "consejo": {
+        "text": "Conviene mirar quién guarda antes de comprar.",
+        "cue": "quién guarda"
+      },
+      "vo": "Si el custodio quiebra o se equivoca en sus cuentas, la ficha puede quedar sin respaldo. Conviene mirar quién guarda antes de comprar."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Igual que",
+        "un dólar digital"
+      ],
+      "icono": "moneda",
+      "etiquetas": [
+        {
+          "text": "Alguien guarda el respaldo",
+          "cue": "respaldo"
+        }
+      ],
+      "vo": "Es igual que con un dólar digital: alguien guarda el respaldo, y de esa persona depende que valga lo que promete."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Hay una acción real",
+          "cue": "acción real"
+        },
+        {
+          "text": "La guarda un custodio",
+          "cue": "custodio"
+        },
+        {
+          "text": "Todo depende de él",
+          "cue": "depende"
+        }
+      ],
+      "vo": "Hay una acción real, la guarda un custodio y todo depende de él. El video completo de Robinhood Chain está en el canal.",
+      "proximo": "Robinhood Chain: acciones en una blockchain (video completo)"
+    }
+  ]
+}

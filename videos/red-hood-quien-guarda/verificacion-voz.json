@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "df3ff0a5c0989526c5d33be61be51e1669e84490",
+  "esperado": "Detrás de cada ficha de acción hay una acción real. Pero, ¿quién la guarda y dónde está?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Detrás de cada ficha de acción hay una acción real, pero ¿quién la guarda y dónde está?"
+ },
+ "02": {
+  "sha": "75fb806f9a53b2bacd8fc512eff77b2df3c10849",
+  "esperado": "El custodio es quien guarda la acción real que respalda la ficha. Sin él, la ficha no vale nada.",
+  "score": 0.974,
+  "faltan": [],
+  "oido": "El custodio es quien guarda la acción real y que respalda la ficha. Sin él, la ficha no vale nada."
+ },
+ "03": {
+  "sha": "b4ce514587c4aa857417cc8173e93c06127be0e6",
+  "esperado": "A veces la acción la tiene una sociedad creada solo para eso, y tu derecho es frente a ella, no frente a la empresa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "A veces la acción la tiene una sociedad creada solo para eso y tu derecho es frente a ella, no frente a la empresa."
+ },
+ "04": {
+  "sha": "c68fad21c6e0c3c937abb861985fe73b5b3eaa4a",
+  "esperado": "La cadena completa: la empresa emite la acción, el custodio la guarda y vos tenés la ficha. Cada eslabón importa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La cadena completa, la empresa emite la acción, el custodio la guarda y vos tenés la ficha. Cada eslabón importa."
+ },
+ "05": {
+  "sha": "cc28d126134cc428191d197e6bd699d3345c5506",
+  "esperado": "Si el custodio quiebra o se equivoca en sus cuentas, la ficha puede quedar sin respaldo. Conviene mirar quién guarda antes de comprar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si el custodio quiebra o se equivoca en sus cuentas, la ficha puede quedar sin respaldo. Conviene mirar quién guarda antes de comprar."
+ },
+ "06": {
+  "sha": "73e82b915c81ad613d524bf5bc9a681404ac66f2",
+  "esperado": "Es igual que con un dólar digital: alguien guarda el respaldo, y de esa persona depende que valga lo que promete.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es igual que con un dólar digital, alguien guarda el respaldo y de esa persona depende que valga lo que promete."
+ },
+ "07": {
+  "sha": "5e03e875b30307e7b020ed20faf36191703fcce1",
+  "esperado": "Hay una acción real, la guarda un custodio y todo depende de él. El video completo de Robinhood Chain está en el canal.",
+  "score": 0.936,
+  "faltan": [],
+  "oido": "Hay una acción real, la guarda un custodio y todo depende de él. El video completo de Robin Hood Chain está en el canal."
+ }
+}

@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Detrás de cada ficha de acción hay una acción real. Pero, ¿quién la guarda y dónde está?"
+    },
+    {
+      "id": "02",
+      "text": "El custodio es quien guarda la acción real que respalda la ficha. Sin él, la ficha no vale nada."
+    },
+    {
+      "id": "03",
+      "text": "A veces la acción la tiene una sociedad creada solo para eso, y tu derecho es frente a ella, no frente a la empresa."
+    },
+    {
+      "id": "04",
+      "text": "La cadena completa: la empresa emite la acción, el custodio la guarda y vos tenés la ficha. Cada eslabón importa."
+    },
+    {
+      "id": "05",
+      "text": "Si el custodio quiebra o se equivoca en sus cuentas, la ficha puede quedar sin respaldo. Conviene mirar quién guarda antes de comprar."
+    },
+    {
+      "id": "06",
+      "text": "Es igual que con un dólar digital: alguien guarda el respaldo, y de esa persona depende que valga lo que promete."
+    },
+    {
+      "id": "07",
+      "text": "Hay una acción real, la guarda un custodio y todo depende de él. El video completo de Róbinjud Chein está en el canal."
+    }
+  ]
+}
