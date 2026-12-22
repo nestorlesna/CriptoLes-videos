@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Un banco quiere usar una blocchéin, pero no quiere mostrar quién le paga a quién. ¿Se puede?"
+    },
+    {
+      "id": "02",
+      "text": "En una red pública, todo queda a la vista. En una cadena privada, solo entran participantes autorizados."
+    },
+    {
+      "id": "03",
+      "text": "La cadena del banco genera una prueba de que todo está bien, y Etérium la verifica sin ver los datos."
+    },
+    {
+      "id": "04",
+      "text": "Es como mostrar un certificado sin mostrar los papeles: se sabe que está todo en orden, pero no los detalles."
+    },
+    {
+      "id": "05",
+      "text": "En dos mil veintiséis, Máter Labs, la empresa detrás de zkSync, firmó acuerdos con bancos para este tipo de cadenas."
+    },
+    {
+      "id": "06",
+      "text": "Las dudas: la cadena depende del banco que la opera, y no está claro qué gana el tóquen ZK. Privada no es abierta."
+    },
+    {
+      "id": "07",
+      "text": "Cadena privada, prueba pública y un banco del que todo depende. El video completo de zkSync está en el canal."
+    }
+  ]
+}

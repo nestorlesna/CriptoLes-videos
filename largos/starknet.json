@@ -372,7 +372,7 @@
       "titulo": "El token STRK",
       "sub": "Comisiones, votos y participación",
       "icono": "moneda",
-      "vo": "Capítulo cinco. A diferencia de otras capas 2, el token de Starknet también paga comisiones.",
+      "vo": "Capítulo cinco. A diferencia de otras redes de segunda capa, el token de Starknet también paga comisiones.",
       "escenas": [
         {
           "kind": "dato",
@@ -627,7 +627,7 @@
               "cue": "pagos"
             }
           ],
-          "vo": "¿Qué se hace en Starknet? Lo más llamativo son los juegos que viven en la red: no solo guardan los objetos del jugador, sino toda la lógica del juego, cada movimiento y cada regla, algo que en otras redes sería carísimo. También hay préstamos y cambios de monedas, como en cualquier red con contratos. Y pagos con cuentas inteligentes, donde una aplicación puede cubrir la comisión. Comparada con las grandes capas 2, tiene menos movimiento, pero un perfil más técnico y experimental."
+          "vo": "¿Qué se hace en Starknet? Lo más llamativo son los juegos que viven en la red: no solo guardan los objetos del jugador, sino toda la lógica del juego, cada movimiento y cada regla, algo que en otras redes sería carísimo. También hay préstamos y cambios de monedas, como en cualquier red con contratos. Y pagos con cuentas inteligentes, donde una aplicación puede cubrir la comisión. Comparada con las grandes redes de segunda capa, tiene menos movimiento, pero un perfil más técnico y experimental."
         }
       ]
     },
@@ -681,7 +681,7 @@
               ]
             }
           ],
-          "vo": "A favor: pruebas sin ceremonia y resistentes a cuánticas, etapa uno, por encima de otras redes de pruebas, y cuentas inteligentes de fábrica. En contra: no es compatible con Ethereum, así que necesitás otra billetera y hay menos aplicaciones; tuvo caídas recientes de varias horas; y un secuenciador todavía en manos del equipo. Es la capa 2 más diferente de todas las que vimos."
+          "vo": "A favor: pruebas sin ceremonia y resistentes a cuánticas, etapa uno, por encima de otras redes de pruebas, y cuentas inteligentes de fábrica. En contra: no es compatible con Ethereum, así que necesitás otra billetera y hay menos aplicaciones; tuvo caídas recientes de varias horas; y un secuenciador todavía en manos del equipo. Es la red de segunda capa más diferente de todas las que vimos."
         },
         {
           "kind": "comparacion",
@@ -754,7 +754,7 @@
             }
           ],
           "proximoCue": "Linea",
-          "vo": "Recapitulando: Starknet lleva el nombre de su prueba, coinventada por su fundador. STARK no necesita ceremonia y se considera resistente a cuánticas. Cairo es un lenguaje propio, hecho para probar, aunque eso aleja a las aplicaciones de Ethereum. Una prueba no evita que la red se frene: lo vimos en 2025 y 2026. Y el bitcoin llega envuelto, con riesgos sumados. En el próximo video vamos a ver Linea, la capa 2 de los creadores de una de las billeteras más usadas del mundo. Nos vemos ahí."
+          "vo": "Recapitulando: Starknet lleva el nombre de su prueba, coinventada por su fundador. STARK no necesita ceremonia y se considera resistente a cuánticas. Cairo es un lenguaje propio, hecho para probar, aunque eso aleja a las aplicaciones de Ethereum. Una prueba no evita que la red se frene: lo vimos en 2025 y 2026. Y el bitcoin llega envuelto, con riesgos sumados. En el próximo video vamos a ver Linea, la red de segunda capa de los creadores de una de las billeteras más usadas del mundo. Nos vemos ahí."
         }
       ]
     }

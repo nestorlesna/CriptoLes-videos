@@ -1,0 +1,178 @@
+{
+  "slug": "red-zks-bancos",
+  "titulo": "Cadenas privadas para bancos",
+  "nivel": "Redes",
+  "descripcion": "Matter Labs ofrece cadenas privadas que mandan sus pruebas a Ethereum. Un banco muestra que sus cuentas están bien sin mostrar los datos.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · zkSync.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cadenas privadas para bancos con pruebas en Ethereum | Cripto desde cero",
+    "descripcion": "PRIVADA PERO PROBADA\n\nUn banco puede usar una cadena privada y probar en Ethereum que sus cuentas están bien, sin mostrar los datos.\n\nEN ESTE VIDEO\n1. Pública contra privada\n2. Qué llega a Ethereum\n3. La crítica\n\nLA IDEA CLAVE\nMostrar el certificado sin mostrar los papeles.\n\nGLOSARIO\n- Cadena privada: red donde solo entran participantes autorizados.\n- Prueba: demostración matemática de que las cuentas están bien.\n\nOJO CON\nUna cadena privada depende del banco que la opera: no es una red abierta.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#zkSync #Bancos #Privacidad #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "zksync bancos",
+      "cadena privada",
+      "prividium",
+      "blockchain bancos",
+      "conocimiento cero",
+      "privacidad",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Privada",
+        "pero probada"
+      ],
+      "sub": "zkSync y los bancos",
+      "icono": "banco",
+      "orbita": [
+        "candado",
+        "check",
+        "red",
+        "edificio"
+      ],
+      "vo": "Un banco quiere usar una blockchain, pero no quiere mostrar quién le paga a quién. ¿Se puede?"
+    },
+    {
+      "kind": "comparacion",
+      "head": [
+        "Pública y",
+        "privada"
+      ],
+      "a": {
+        "titulo": "Pública",
+        "icono": "mundo",
+        "items": [
+          {
+            "text": "Todo a la vista",
+            "cue": "vista"
+          }
+        ]
+      },
+      "b": {
+        "titulo": "Privada",
+        "icono": "candado",
+        "items": [
+          {
+            "text": "Solo autorizados",
+            "cue": "autorizados"
+          }
+        ]
+      },
+      "vo": "En una red pública, todo queda a la vista. En una cadena privada, solo entran participantes autorizados."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Qué llega",
+        "a Ethereum"
+      ],
+      "nodos": [
+        {
+          "icono": "banco",
+          "label": "Cadena del banco",
+          "cue": "cadena del banco"
+        },
+        {
+          "icono": "computadora",
+          "label": "Prueba",
+          "cue": "prueba"
+        },
+        {
+          "icono": "check",
+          "label": "Ethereum la verifica",
+          "cue": "verifica"
+        }
+      ],
+      "vo": "La cadena del banco genera una prueba de que todo está bien, y Ethereum la verifica sin ver los datos."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "El",
+        "certificado"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "libro",
+        "label": "Los papeles",
+        "cue": "papeles"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "check",
+        "label": "El certificado",
+        "cue": "certificado"
+      },
+      "vo": "Es como mostrar un certificado sin mostrar los papeles: se sabe que está todo en orden, pero no los detalles."
+    },
+    {
+      "kind": "concepto",
+      "badge": "2026",
+      "head": [
+        "Acuerdos",
+        "con bancos"
+      ],
+      "icono": "apreton",
+      "etiquetas": [
+        {
+          "text": "Matter Labs firmó acuerdos",
+          "cue": "acuerdos"
+        }
+      ],
+      "vo": "En 2026, Matter Labs, la empresa detrás de zkSync, firmó acuerdos con bancos para este tipo de cadenas."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Las dudas",
+      "items": [
+        {
+          "text": "Depende del banco",
+          "cue": "banco"
+        },
+        {
+          "text": "El token no gana claro",
+          "cue": "token"
+        }
+      ],
+      "consejo": {
+        "text": "Privada no es abierta.",
+        "cue": "abierta"
+      },
+      "vo": "Las dudas: la cadena depende del banco que la opera, y no está claro qué gana el token ZK. Privada no es abierta."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Cadena privada",
+          "cue": "privada"
+        },
+        {
+          "text": "Prueba pública",
+          "cue": "prueba"
+        },
+        {
+          "text": "Depende del banco",
+          "cue": "banco"
+        }
+      ],
+      "vo": "Cadena privada, prueba pública y un banco del que todo depende. El video completo de zkSync está en el canal.",
+      "proximo": "zkSync: pruebas matemáticas en vez de confianza (video completo)"
+    }
+  ]
+}

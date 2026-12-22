@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "zkSync usa pruebas matemáticas. Y aun así, a fines de dos mil veintiséis estaba en la etapa más baja de independencia."
+    },
+    {
+      "id": "02",
+      "text": "Las etapas van de cero a dos y miden cuánto depende una capa dos de su equipo. Cero es la que más depende."
+    },
+    {
+      "id": "03",
+      "text": "En zkSync, el equipo puede cambiar el código rápido, sin darte tiempo suficiente para salir antes."
+    },
+    {
+      "id": "04",
+      "text": "Es como un árbitro perfecto con un reglamento que alguien puede cambiar en el entretiempo."
+    },
+    {
+      "id": "05",
+      "text": "La ventana de salida es el tiempo para irte antes de que un cambio entre en vigor. Más larga, más protección."
+    },
+    {
+      "id": "06",
+      "text": "La seguridad no es solo matemática: también importa quién puede cambiar las reglas y con cuánto aviso."
+    },
+    {
+      "id": "07",
+      "text": "Pruebas fuertes, código que se cambia rápido y, por eso, etapa cero. El video completo de zkSync está en el canal."
+    }
+  ]
+}

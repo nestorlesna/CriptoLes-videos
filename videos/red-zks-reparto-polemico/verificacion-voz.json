@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "6eff5523236651267789ebe5a393c8a9609ec58c",
+  "esperado": "Durante meses, miles de personas usaron zkSync esperando un premio. Cuando llegó, muchos se enojaron.",
+  "score": 0.933,
+  "faltan": [],
+  "oido": "Durante meses, miles de personas usaron SaySync esperando un premio. Cuando llegó, muchos se enojaron."
+ },
+ "02": {
+  "sha": "2bbcd6d532b2160d778bbcc55f47b890d6fcb7af",
+  "esperado": "Un reparto entrega monedas a quienes usaron la red, sin que paguen nada. En zkSync fue con el token ZK.",
+  "score": 0.9,
+  "faltan": [],
+  "oido": "Un reparto entrega monedas a quienes usaron la red sin que paguen nada. En Sixing fue con el token SIC."
+ },
+ "03": {
+  "sha": "4f7081b5a10fd4a75a96aada374b7fd8e12de075",
+  "esperado": "El problema: algunas personas crean cien cuentas para cobrar cien veces. Hay que filtrarlas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "El problema, algunas personas crean 100 cuentas para cobrar 100 veces. Hay que filtrarlas."
+ },
+ "04": {
+  "sha": "39d34183a83ea44fb563e970584017e470087ce9",
+  "esperado": "Los filtros dejaron afuera a usuarios reales, y algunos con poco uso se llevaron bastante.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Los filtros dejaron afuera a usuarios reales, y algunos con poco uso se llevaron bastante."
+ },
+ "05": {
+  "sha": "6efdef5459de25cf8fdc70b0332b34e2db40fe0b",
+  "esperado": "Usar una red solo esperando un premio es una apuesta: no sabés si va a llegar ni cuánto.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Usar una red solo esperando un premio es una apuesta, no sabes si va a llegar ni cuanto."
+ },
+ "06": {
+  "sha": "f641e8a41e48073ece0439558eaa73ff971bbe3c",
+  "esperado": "Además, cada reparto trae copias falsas que piden conectar y firmar. Usá solo el sitio oficial.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Además, cada reparto trae copias falsas que piden conectar y firmar. Usa solo el sitio oficial."
+ },
+ "07": {
+  "sha": "b74c1c623e13186534ee59e0c47c57301491cf34",
+  "esperado": "Hubo filtros, muchos quedaron afuera y la espera fue una apuesta. El video completo de zkSync está en el canal.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "hubo filtros. Muchos quedaron afuera y la espera fue una apuesta. El video completo de Sixing está en el canal."
+ }
+}

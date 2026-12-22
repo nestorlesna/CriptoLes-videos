@@ -59,4 +59,4 @@ Generado por `node plantilla/largos/make-largo.mjs --checklist`. Plan de la seri
 | World Chain | World Chain: probar que sos humano |  | — | ⬜ | ⬜ | ⬜ | — |
 | XRP Ledger | XRP Ledger: pagos sin minería |  | 14:41 | ✅ | ⬜ | ✅ | 2027-02-10 12:00 · [MhPrDqNBXcM](https://www.youtube.com/watch?v=MhPrDqNBXcM) |
 | Zcash | Zcash: privacidad con pruebas matemáticas |  | — | ⬜ | ⬜ | ⬜ | — |
-| zkSync | zkSync: pruebas matemáticas en vez de confianza |  | — | ⬜ | ⬜ | ⬜ | — |
+| zkSync | zkSync: pruebas matemáticas en vez de confianza |  | 12:01 | ✅ | ⬜ | ⬜ | — |

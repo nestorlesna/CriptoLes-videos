@@ -1,0 +1,162 @@
+{
+  "slug": "red-zks-cuenta-inteligente",
+  "titulo": "Una billetera que paga en dólares",
+  "nivel": "Redes",
+  "descripcion": "En zkSync las cuentas son programas: pueden pagar la comisión con un dólar digital o recuperarse con personas de confianza.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · zkSync.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Cuentas inteligentes: pagar comisiones en dólares | Cripto desde cero",
+    "descripcion": "CUENTAS INTELIGENTES\n\nEn zkSync tu cuenta puede pagar la comisión con un dólar digital. Se llama abstracción de cuentas.\n\nEN ESTE VIDEO\n1. Qué es una cuenta inteligente\n2. Qué permite\n3. Qué riesgo suma\n\nLA IDEA CLAVE\nTu cuenta deja de ser una caja con una llave y pasa a ser una caja con reglas.\n\nGLOSARIO\n- Abstracción de cuentas: cuentas que son contratos con reglas propias.\n- Comisión: lo que pagás para que tu operación entre a la red.\n\nOJO CON\nCada regla es código: un error en el código es un riesgo nuevo.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#zkSync #Billeteras #AbstraccionDeCuentas #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "abstracción de cuentas",
+      "cuenta inteligente",
+      "zksync",
+      "billetera inteligente",
+      "pagar comisión en usdc",
+      "capa 2",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Pagar en",
+        "dólares"
+      ],
+      "sub": "Cuentas de zkSync",
+      "icono": "billetera",
+      "orbita": [
+        "moneda",
+        "llave",
+        "computadora",
+        "grupo"
+      ],
+      "vo": "En la mayoría de las redes necesitás la moneda de la red para pagar comisiones. En zkSync, no siempre."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Cuenta",
+        "inteligente"
+      ],
+      "terminos": [
+        {
+          "termino": "Cuenta inteligente",
+          "definicion": "Una cuenta que es **un programa** con reglas.",
+          "icono": "computadora"
+        }
+      ],
+      "vo": "Una cuenta inteligente es una cuenta que es un pequeño programa, con reglas que vos elegís."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Una caja",
+        "con reglas"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "llave",
+        "label": "Una llave",
+        "cue": "llave"
+      },
+      "simbolo": "→",
+      "b": {
+        "icono": "candado",
+        "label": "Reglas a medida",
+        "cue": "reglas"
+      },
+      "vo": "Es pasar de una caja con una sola llave a una caja con reglas a medida, que vos definís."
+    },
+    {
+      "kind": "claves",
+      "badge": "PERMITE",
+      "head": [
+        "Tres",
+        "cosas"
+      ],
+      "items": [
+        {
+          "text": "Comisión en dólares digitales",
+          "cue": "dólares"
+        },
+        {
+          "text": "Recuperar el acceso",
+          "cue": "recuperar"
+        },
+        {
+          "text": "Límites de gasto",
+          "cue": "límites"
+        }
+      ],
+      "vo": "Permite pagar la comisión en dólares digitales, recuperar el acceso con ayuda y poner límites de gasto."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Para",
+        "empezar"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Sin comprar ether antes",
+          "cue": "sin comprar"
+        }
+      ],
+      "vo": "Para alguien nuevo, ayuda mucho: puede empezar a usar la red sin comprar ether antes."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Más funciones, más riesgo",
+      "items": [
+        {
+          "text": "Cada regla es código",
+          "cue": "código"
+        },
+        {
+          "text": "El código puede fallar",
+          "cue": "fallar"
+        }
+      ],
+      "consejo": {
+        "text": "Usá billeteras conocidas y revisadas.",
+        "cue": "revisadas"
+      },
+      "vo": "Ojo: cada regla es código, y el código puede fallar. Usá billeteras conocidas y revisadas."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "La cuenta es un programa",
+          "cue": "programa"
+        },
+        {
+          "text": "Paga con otras monedas",
+          "cue": "otras monedas"
+        },
+        {
+          "text": "Más reglas, más cuidado",
+          "cue": "cuidado"
+        }
+      ],
+      "vo": "La cuenta es un programa, paga con otras monedas y pide más cuidado. El video completo de zkSync está en el canal.",
+      "proximo": "zkSync: pruebas matemáticas en vez de confianza (video completo)"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "d5ee2f9d2f3c33f769cf3c3fbd0ea98b026dbc66",
+  "esperado": "zkSync usa pruebas matemáticas. Y aun así, a fines de 2026 estaba en la etapa más baja de independencia.",
+  "score": 0.952,
+  "faltan": [],
+  "oido": "AskSync usa pruebas matemáticas, y aún así, a fines de 2026 estaba en la etapa más baja de independencia."
+ },
+ "02": {
+  "sha": "409a8477e5af60f9d847ea500e043d999945ece0",
+  "esperado": "Las etapas van de cero a dos y miden cuánto depende una capa 2 de su equipo. Cero es la que más depende.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Las etapas van de 0 a 2 y miden cuanto depende una capa 2 de su equipo, 0 es la que más depende."
+ },
+ "03": {
+  "sha": "147a694a1ae1bdfc2a9aef4af70e856224f60e59",
+  "esperado": "En zkSync, el equipo puede cambiar el código rápido, sin darte tiempo suficiente para salir antes.",
+  "score": 0.938,
+  "faltan": [],
+  "oido": "En Sixsync, el equipo puede cambiar el código rápido, sin darte tiempo suficiente para salir antes."
+ },
+ "04": {
+  "sha": "de22bffa2f9642260b2fdeb74600806be6d7869e",
+  "esperado": "Es como un árbitro perfecto con un reglamento que alguien puede cambiar en el entretiempo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "es como un árbitro perfecto con un reglamento que alguien puede cambiar en el entretiempo."
+ },
+ "05": {
+  "sha": "80e14d5a1029a9a21c205890cd7145a954dc2cff",
+  "esperado": "La ventana de salida es el tiempo para irte antes de que un cambio entre en vigor. Más larga, más protección.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La ventana de salida es el tiempo para irte antes de que un cambio entre en vigor. Más larga, más protección."
+ },
+ "06": {
+  "sha": "432fd2636fabbef99658c99f344ee42b0eea5610",
+  "esperado": "La seguridad no es solo matemática: también importa quién puede cambiar las reglas y con cuánto aviso.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La seguridad no es sólo matemática, también importa quién puede cambiar las reglas y con cuánto aviso."
+ },
+ "07": {
+  "sha": "3b00c0ab375a77752483ecfccbb61859cda6ee87",
+  "esperado": "Pruebas fuertes, código que se cambia rápido y, por eso, etapa cero. El video completo de zkSync está en el canal.",
+  "score": 0.952,
+  "faltan": [],
+  "oido": "pruebas fuertes, código que se cambia rápido y por eso etapa cero. El video completo de Sixsync está en el canal."
+ }
+}

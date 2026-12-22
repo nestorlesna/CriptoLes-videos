@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "d4d4ede788867c18fc5bac0410867b4da63a2854",
+  "esperado": "La red tenía pruebas matemáticas de primer nivel. Pero en abril de 2025 falló otra cosa: una llave.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La red tenía pruebas matemáticas de primer nivel, pero en abril de 2025 falló otra cosa, una llave."
+ },
+ "02": {
+  "sha": "7ece8dee43b79512b17ff82d89f37918303eeb9e",
+  "esperado": "Alguien comprometió una cuenta de administración y emitió tokens del reparto que nadie había reclamado.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Alguien comprometió una cuenta de administración y emitió tokens del reparto que nadie había reclamado."
+ },
+ "03": {
+  "sha": "bc2b29b4eed3d106d3b268408b882d228f49eceb",
+  "esperado": "La red no falló: las cuentas de los usuarios estaban a salvo. Y después se recuperó la mayor parte.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La red no falló, las cuentas de los usuarios estaban a salvo, y después se recuperó la mayor parte."
+ },
+ "04": {
+  "sha": "f328911f49e9d2c8f95a9720d3f8c33a1358a29e",
+  "esperado": "Es como una caja fuerte perfecta con la llave guardada en un mal lugar: la caja no sirve si roban la llave.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como una caja fuerte perfecta con la llave guardada en un mal lugar. La caja no sirve si roban la llave."
+ },
+ "05": {
+  "sha": "be3b10f742654632866c105196679b07e563ed95",
+  "esperado": "Toda red o aplicación tiene permisos especiales. Si la llave de quien los tiene cae, el problema es de todos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Toda red o aplicación tiene permisos especiales. Si la llave de quien los tiene cae, el problema es de todos."
+ },
+ "06": {
+  "sha": "08461967297d6d4272387f052757dfb751b06d1e",
+  "esperado": "Para vos: mirá quién tiene permisos especiales y cuántas firmas hacen falta para usarlos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "para vos, mira quién tiene permisos especiales y cuántas firmas hacen falta para usarlos."
+ },
+ "07": {
+  "sha": "246b62a7880182851c715b7da23ec9a28dc7eb12",
+  "esperado": "Falló una llave, la red resistió y la lección es mirar los permisos. El video completo de zkSync está en el canal.",
+  "score": 0.933,
+  "faltan": [],
+  "oido": "Falló una llave, la red resistió y la lección es mirar los permisos. El video completo de SIG SYNC está en el canal."
+ }
+}

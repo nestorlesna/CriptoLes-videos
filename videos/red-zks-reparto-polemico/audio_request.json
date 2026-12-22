@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Durante meses, miles de personas usaron zkSync esperando un premio. Cuando llegó, muchos se enojaron."
+    },
+    {
+      "id": "02",
+      "text": "Un reparto entrega monedas a quienes usaron la red, sin que paguen nada. En zkSync fue con el tóquen ZK."
+    },
+    {
+      "id": "03",
+      "text": "El problema: algunas personas crean cien cuentas para cobrar cien veces. Hay que filtrarlas."
+    },
+    {
+      "id": "04",
+      "text": "Los filtros dejaron afuera a usuarios reales, y algunos con poco uso se llevaron bastante."
+    },
+    {
+      "id": "05",
+      "text": "Usar una red solo esperando un premio es una apuesta: no sabés si va a llegar ni cuánto."
+    },
+    {
+      "id": "06",
+      "text": "Además, cada reparto trae copias falsas que piden conectar y firmar. Usá solo el sitio oficial."
+    },
+    {
+      "id": "07",
+      "text": "Hubo filtros, muchos quedaron afuera y la espera fue una apuesta. El video completo de zkSync está en el canal."
+    }
+  ]
+}

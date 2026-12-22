@@ -1,0 +1,165 @@
+{
+  "slug": "red-zks-el-sudoku",
+  "titulo": "Demostrar en vez de confiar",
+  "nivel": "Redes",
+  "descripcion": "zkSync manda a Ethereum una prueba de que cada lote está bien. Comprobar es mucho más barato que calcular, como en un sudoku.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · zkSync.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Pruebas de validez explicadas con un sudoku | Cripto desde cero",
+    "descripcion": "DEMOSTRAR EN VEZ DE CONFIAR\n\nzkSync no supone que las cuentas están bien: lo demuestra, y Ethereum lo comprueba en segundos.\n\nEN ESTE VIDEO\n1. Resolver contra comprobar\n2. Qué hace el probador\n3. Qué gana el usuario\n\nLA IDEA CLAVE\nResolver un sudoku lleva una hora; comprobarlo, segundos.\n\nGLOSARIO\n- Prueba de validez: demostración de que un lote es correcto.\n- Probador: computadora que genera la prueba.\n\nOJO CON\nLa prueba protege las cuentas, pero el código de la red todavía se puede cambiar rápido.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#zkSync #ConocimientoCero #Ethereum #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "zksync",
+      "prueba de validez",
+      "rollup zk",
+      "conocimiento cero",
+      "capa 2",
+      "ethereum",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Demostrar,",
+        "no confiar"
+      ],
+      "sub": "Cómo funciona zkSync",
+      "icono": "lupa",
+      "orbita": [
+        "check",
+        "computadora",
+        "libro",
+        "red"
+      ],
+      "vo": "Hay redes que confían y esperan una semana por si alguien reclama. zkSync, en cambio, lo demuestra."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "El",
+        "sudoku"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "reloj",
+        "label": "Resolverlo: una hora",
+        "cue": "Resolverlo"
+      },
+      "simbolo": "≠",
+      "b": {
+        "icono": "check",
+        "label": "Comprobarlo: segundos",
+        "cue": "comprobarlo"
+      },
+      "vo": "Es como un sudoku difícil: resolverlo lleva una hora, pero comprobarlo lleva segundos."
+    },
+    {
+      "kind": "flujo",
+      "head": [
+        "Cómo",
+        "funciona"
+      ],
+      "nodos": [
+        {
+          "icono": "bloques",
+          "label": "Un lote",
+          "cue": "lote"
+        },
+        {
+          "icono": "computadora",
+          "label": "El probador",
+          "cue": "probador"
+        },
+        {
+          "icono": "check",
+          "label": "Ethereum comprueba",
+          "cue": "comprueba"
+        }
+      ],
+      "vo": "Se arma un lote de operaciones, el probador genera una prueba corta y Ethereum la comprueba en segundos."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "No se puede",
+        "hacer trampa"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Una prueba falsa se rechaza",
+          "cue": "rechaza"
+        }
+      ],
+      "vo": "Si alguien intenta pasar una cuenta mal hecha, la prueba no cierra y Ethereum la rechaza."
+    },
+    {
+      "kind": "concepto",
+      "badge": "PARA VOS",
+      "head": [
+        "Retiros más",
+        "rápidos"
+      ],
+      "icono": "reloj",
+      "etiquetas": [
+        {
+          "text": "Horas, no una semana",
+          "cue": "horas"
+        }
+      ],
+      "vo": "Para vos: retirar a Ethereum lleva horas, no una semana, porque no hay que esperar reclamos."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Lo que la prueba no cubre",
+      "items": [
+        {
+          "text": "El código se puede cambiar",
+          "cue": "cambiar"
+        },
+        {
+          "text": "Las llaves del equipo",
+          "cue": "equipo"
+        }
+      ],
+      "consejo": {
+        "text": "Matemática fuerte, equipo con poder.",
+        "cue": "equipo"
+      },
+      "vo": "La prueba no cubre todo: el equipo todavía puede cambiar el código rápido. Matemática fuerte, equipo con poder."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Calcular es caro",
+          "cue": "caro"
+        },
+        {
+          "text": "Comprobar es barato",
+          "cue": "barato"
+        },
+        {
+          "text": "Retiros en horas",
+          "cue": "horas"
+        }
+      ],
+      "vo": "Calcular es caro, comprobar es barato y los retiros llevan horas. El video completo de zkSync está en el canal.",
+      "proximo": "zkSync: pruebas matemáticas en vez de confianza (video completo)"
+    }
+  ]
+}

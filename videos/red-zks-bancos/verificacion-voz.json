@@ -1,0 +1,51 @@
+{
+ "01": {
+  "sha": "358e3b94587ad23ee9dcf927f25759a1df69a40a",
+  "esperado": "Un banco quiere usar una blockchain, pero no quiere mostrar quién le paga a quién. ¿Se puede?",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "un banco quiere usar una blockchain, pero no quiere mostrar quién le paga a quién. ¿Se puede?"
+ },
+ "02": {
+  "sha": "03b133e9ec7d335c021b209382141168d90b14f5",
+  "esperado": "En una red pública, todo queda a la vista. En una cadena privada, solo entran participantes autorizados.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En una red pública, todo queda a la vista. En una cadena privada, solo entran participantes autorizados."
+ },
+ "03": {
+  "sha": "b0cde0107a2f7d4f761adbcd7063846ff5428040",
+  "esperado": "La cadena del banco genera una prueba de que todo está bien, y Ethereum la verifica sin ver los datos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La cadena del banco genera una prueba de que todo está bien y Ethereum la verifica sin ver los datos."
+ },
+ "04": {
+  "sha": "9405898e2d95aec99b6ed13c3cd40d1f799151f9",
+  "esperado": "Es como mostrar un certificado sin mostrar los papeles: se sabe que está todo en orden, pero no los detalles.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Es como mostrar un certificado sin mostrar los papeles, se sabe que está todo en orden, pero no los detalles."
+ },
+ "05": {
+  "sha": "44e4d7c1f3612f5d56b719afa5ff15b89c36edc1",
+  "esperado": "En 2026, Matter Labs, la empresa detrás de zkSync, firmó acuerdos con bancos para este tipo de cadenas.",
+  "score": 0.872,
+  "faltan": [],
+  "oido": "En 2026, Matterlabs, la empresa detrás de SexSync, firmó acuerdos con bancos para este tipo de cadenas."
+ },
+ "06": {
+  "sha": "7ced10e8f8c2c42a12ad8ffddf99a37b3ad208a2",
+  "esperado": "Las dudas: la cadena depende del banco que la opera, y no está claro qué gana el token ZK. Privada no es abierta.",
+  "score": 0.894,
+  "faltan": [],
+  "oido": "Las dudas, la cadena depende del banco que la opera y no está claro que gana el toque en saque privada no es abierta."
+ },
+ "07": {
+  "sha": "ec81a55d3ed04896c2deae0469bce31d4d4911a4",
+  "esperado": "Cadena privada, prueba pública y un banco del que todo depende. El video completo de zkSync está en el canal.",
+  "score": 0.927,
+  "faltan": [],
+  "oido": "cadena privada, prueba pública y un banco del que todo depende. El video completo de Zig Zinc está en el canal."
+ }
+}

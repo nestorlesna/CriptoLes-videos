@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.806,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La red tenía pruebas matemáticas de primer nivel, pero en abril de 2025 falló otra cosa, una llave."
+  },
+  {
+    "id": "02",
+    "duration_s": 4.563,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Alguien comprometió una cuenta de administración y emitió tokens del reparto que nadie había reclamado."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.07,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La red no falló, las cuentas de los usuarios estaban a salvo, y después se recuperó la mayor parte."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.358,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como una caja fuerte perfecta con la llave guardada en un mal lugar. La caja no sirve si roban la llave."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.624,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Toda red o aplicación tiene permisos especiales. Si la llave de quien los tiene cae, el problema es de todos."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.615,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "para vos, mira quién tiene permisos especiales y cuántas firmas hacen falta para usarlos."
+  },
+  {
+    "id": "07",
+    "duration_s": 7.01,
+    "score": 0.933,
+    "faltan": [],
+    "oido": "Falló una llave, la red resistió y la lección es mirar los permisos. El video completo de SIG SYNC está en el canal."
+  }
+]

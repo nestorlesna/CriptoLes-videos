@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 19.965,
+    "score": 0.952,
+    "faltan": [],
+    "oido": "AskSync usa pruebas matemáticas, y aún así, a fines de 2026 estaba en la etapa más baja de independencia."
+  },
+  {
+    "id": "02",
+    "duration_s": 7.75,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Las etapas van de 0 a 2 y miden cuanto depende una capa 2 de su equipo, 0 es la que más depende."
+  },
+  {
+    "id": "03",
+    "duration_s": 6.444,
+    "score": 0.938,
+    "faltan": [],
+    "oido": "En Sixsync, el equipo puede cambiar el código rápido, sin darte tiempo suficiente para salir antes."
+  },
+  {
+    "id": "04",
+    "duration_s": 4.369,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "es como un árbitro perfecto con un reglamento que alguien puede cambiar en el entretiempo."
+  },
+  {
+    "id": "05",
+    "duration_s": 6.548,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La ventana de salida es el tiempo para irte antes de que un cambio entre en vigor. Más larga, más protección."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.948,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La seguridad no es sólo matemática, también importa quién puede cambiar las reglas y con cuánto aviso."
+  },
+  {
+    "id": "07",
+    "duration_s": 5.927,
+    "score": 0.952,
+    "faltan": [],
+    "oido": "pruebas fuertes, código que se cambia rápido y por eso etapa cero. El video completo de Sixsync está en el canal."
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 5.329,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "un banco quiere usar una blockchain, pero no quiere mostrar quién le paga a quién. ¿Se puede?"
+  },
+  {
+    "id": "02",
+    "duration_s": 6.32,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "En una red pública, todo queda a la vista. En una cadena privada, solo entran participantes autorizados."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.362,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "La cadena del banco genera una prueba de que todo está bien y Ethereum la verifica sin ver los datos."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.399,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Es como mostrar un certificado sin mostrar los papeles, se sabe que está todo en orden, pero no los detalles."
+  },
+  {
+    "id": "05",
+    "duration_s": 7.267,
+    "score": 0.872,
+    "faltan": [],
+    "oido": "En 2026, Matterlabs, la empresa detrás de SexSync, firmó acuerdos con bancos para este tipo de cadenas."
+  },
+  {
+    "id": "06",
+    "duration_s": 7.043,
+    "score": 0.894,
+    "faltan": [],
+    "oido": "Las dudas, la cadena depende del banco que la opera y no está claro que gana el toque en saque privada no es abierta."
+  },
+  {
+    "id": "07",
+    "duration_s": 8.289,
+    "score": 0.927,
+    "faltan": [],
+    "oido": "cadena privada, prueba pública y un banco del que todo depende. El video completo de Zig Zinc está en el canal."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "provider": "chatterbox",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "text": "Hay redes que confían y esperan una semana por si alguien reclama. zkSync, en cambio, lo demuestra."
+    },
+    {
+      "id": "02",
+      "text": "Es como un sudoku difícil: resolverlo lleva una hora, pero comprobarlo lleva segundos."
+    },
+    {
+      "id": "03",
+      "text": "Se arma un lote de operaciones, el probador genera una prueba corta y Etérium la comprueba en segundos."
+    },
+    {
+      "id": "04",
+      "text": "Si alguien intenta pasar una cuenta mal hecha, la prueba no cierra y Etérium la rechaza."
+    },
+    {
+      "id": "05",
+      "text": "Para vos: retirar a Etérium lleva horas, no una semana, porque no hay que esperar reclamos."
+    },
+    {
+      "id": "06",
+      "text": "La prueba no cubre todo: el equipo todavía puede cambiar el código rápido. Matemática fuerte, equipo con poder."
+    },
+    {
+      "id": "07",
+      "text": "Calcular es caro, comprobar es barato y los retiros llevan horas. El video completo de zkSync está en el canal."
+    }
+  ]
+}

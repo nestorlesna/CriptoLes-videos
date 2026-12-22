@@ -1,0 +1,51 @@
+[
+  {
+    "id": "01",
+    "duration_s": 7.209,
+    "score": 0.947,
+    "faltan": [],
+    "oido": "En la mayoría de las redes, necesitas la moneda de la red para pagar comisiones. En SyncSync no siempre."
+  },
+  {
+    "id": "02",
+    "duration_s": 5.653,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Una cuenta inteligente es una cuenta que es un pequeño programa con reglas que vos elegís."
+  },
+  {
+    "id": "03",
+    "duration_s": 5.031,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "es pasar de una caja con una sola llave a una caja con reglas a medida que vos definís."
+  },
+  {
+    "id": "04",
+    "duration_s": 5.282,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "permite pagar la comisión en dólares digitales, recuperar el acceso con ayuda y poner límites de gasto."
+  },
+  {
+    "id": "05",
+    "duration_s": 4.277,
+    "score": 0.933,
+    "faltan": [],
+    "oido": "Para alguien nuevo, ayuda mucho. Puede empezar a usar la red sin comprar híter antes."
+  },
+  {
+    "id": "06",
+    "duration_s": 4.793,
+    "score": 1.0,
+    "faltan": [],
+    "oido": "Ojo, cada regla es código, y el código puede fallar. Usa billeteras conocidas y revisadas."
+  },
+  {
+    "id": "07",
+    "duration_s": 6.42,
+    "score": 0.955,
+    "faltan": [],
+    "oido": "La cuenta es un programa. Paga con otras monedas y pide más cuidado. El video completo de SixSync está en el canal."
+  }
+]

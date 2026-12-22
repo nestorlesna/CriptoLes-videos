@@ -1,0 +1,157 @@
+{
+  "slug": "red-zks-reparto-polemico",
+  "titulo": "El reparto que dejó a muchos afuera",
+  "nivel": "Redes",
+  "descripcion": "En junio de 2024 zkSync repartió su token ZK. Los filtros contra cuentas falsas dejaron afuera a usuarios reales y hubo enojo.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · zkSync.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "El reparto de ZK: por qué hubo tanto enojo | Cripto desde cero",
+    "descripcion": "UN REPARTO POLÉMICO\n\nMiles de personas usaron zkSync esperando un premio. Cuando llegó, muchos quedaron afuera.\n\nEN ESTE VIDEO\n1. Qué es un reparto\n2. Por qué hubo filtros\n3. Qué aprender\n\nLA IDEA CLAVE\nUsar una red esperando un reparto es una apuesta, no un ingreso.\n\nGLOSARIO\n- Reparto o airdrop: entrega de monedas a usuarios, sin pago directo.\n- Cuentas falsas: muchas cuentas de una misma persona para cobrar varias veces.\n\nOJO CON\nLos falsos repartos son una de las estafas más comunes: nunca conectes tu billetera a un sitio que no sea el oficial.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#zkSync #Airdrop #ZK #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "zksync airdrop",
+      "zk token",
+      "airdrop polémica",
+      "cuentas falsas",
+      "sybil",
+      "zksync",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Un reparto",
+        "polémico"
+      ],
+      "sub": "zkSync, junio de 2024",
+      "icono": "regalo",
+      "orbita": [
+        "moneda",
+        "grupo",
+        "alerta",
+        "persona"
+      ],
+      "vo": "Durante meses, miles de personas usaron zkSync esperando un premio. Cuando llegó, muchos se enojaron."
+    },
+    {
+      "kind": "glosario",
+      "head": [
+        "Un",
+        "reparto"
+      ],
+      "terminos": [
+        {
+          "termino": "Reparto",
+          "definicion": "Monedas **gratis** para los que usaron la red.",
+          "icono": "regalo"
+        }
+      ],
+      "vo": "Un reparto entrega monedas a quienes usaron la red, sin que paguen nada. En zkSync fue con el token ZK."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Cuentas",
+        "falsas"
+      ],
+      "icono": "grupo",
+      "etiquetas": [
+        {
+          "text": "Una persona, cien cuentas",
+          "cue": "cien cuentas"
+        }
+      ],
+      "vo": "El problema: algunas personas crean cien cuentas para cobrar cien veces. Hay que filtrarlas."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Los",
+        "filtros"
+      ],
+      "icono": "lupa",
+      "etiquetas": [
+        {
+          "text": "Usuarios reales afuera",
+          "cue": "afuera"
+        },
+        {
+          "text": "Poco uso, mucho premio",
+          "cue": "poco uso"
+        }
+      ],
+      "vo": "Los filtros dejaron afuera a usuarios reales, y algunos con poco uso se llevaron bastante."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "Una",
+        "apuesta"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "persona",
+        "label": "Usar por el premio",
+        "cue": "premio"
+      },
+      "simbolo": "=",
+      "b": {
+        "icono": "pregunta",
+        "label": "Una apuesta",
+        "cue": "apuesta"
+      },
+      "vo": "Usar una red solo esperando un premio es una apuesta: no sabés si va a llegar ni cuánto."
+    },
+    {
+      "kind": "alerta",
+      "titulo": "Falsos repartos",
+      "items": [
+        {
+          "text": "Sitios que imitan"
+        },
+        {
+          "text": "Te piden firmar",
+          "cue": "firmar"
+        }
+      ],
+      "consejo": {
+        "text": "Solo el sitio oficial.",
+        "cue": "oficial"
+      },
+      "vo": "Además, cada reparto trae copias falsas que piden conectar y firmar. Usá solo el sitio oficial."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Hubo filtros",
+          "cue": "filtros"
+        },
+        {
+          "text": "Muchos quedaron afuera",
+          "cue": "afuera"
+        },
+        {
+          "text": "Fue una apuesta",
+          "cue": "apuesta"
+        }
+      ],
+      "vo": "Hubo filtros, muchos quedaron afuera y la espera fue una apuesta. El video completo de zkSync está en el canal.",
+      "proximo": "zkSync: pruebas matemáticas en vez de confianza (video completo)"
+    }
+  ]
+}

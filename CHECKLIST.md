@@ -6,7 +6,7 @@ Para aprobar un video: `"revisado": true` en su JSON; las notas salen de `"notas
 Subido = el .mp4 está en `salida/subidos/` (lo mueve el dueño del canal después de publicarlo). Publicación en YouTube = fecha e id, de `publicacion.csv` (al subir un video se agrega ahí su fila con el id). Identidad visual activa: `b-noche-dorada`.
 **Listas de reproducción de YouTube:** los Shorts del curso básico (nivel Bienvenida a Básico) van en la lista «Cripto desde cero: el curso básico, en orden», y los de cada red (`red-…`) en «<Red> a fondo», después de los largos de esa red. Las listas están en orden manual, igual al de esta tabla: al subir un video nuevo hay que sumarlo a su lista en ese lugar. Ids y reglas: `SUBIR-A-YOUTUBE.md` → «Listas de reproducción».
 
-**Renderizados:** 197 / 383 · **Fichas:** 383 · **Descripción YouTube:** 383 · **Subidos:** 185
+**Renderizados:** 203 / 383 · **Fichas:** 383 · **Descripción YouTube:** 383 · **Subidos:** 185
 
 | # | Tema | Nivel | Ficha | Voz | Composición | Check | Render | YouTube | Miniatura | Duración | Archivo | Revisado | Subido | Publicación en YouTube | Notas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -207,12 +207,12 @@ Subido = el .mp4 está en `salida/subidos/` (lo mueve el dueño del canal despu�
 | 195 | ¿Por qué una casa de bolsa arma su red? | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-hood-cadena-propia.youtube.txt) | [✅](salida/red-hood-cadena-propia.miniatura.png) | 49.4 s | [red-hood-cadena-propia.mp4](salida/red-hood-cadena-propia.mp4) | ⬜ | ⬜ | — | Serie Las grandes redes · Robinhood Chain. |
 | 196 | El día que no pudieron comprar | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-hood-intermediario.youtube.txt) | [✅](salida/red-hood-intermediario.miniatura.png) | 53.3 s | [red-hood-intermediario.mp4](salida/red-hood-intermediario.mp4) | ⬜ | ⬜ | — | Serie Las grandes redes · Robinhood Chain. |
 | 197 | ¿Quién guarda la acción de verdad? | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-hood-quien-guarda.youtube.txt) | [✅](salida/red-hood-quien-guarda.miniatura.png) | 50.4 s | [red-hood-quien-guarda.mp4](salida/red-hood-quien-guarda.mp4) | ⬜ | ⬜ | — | Serie Las grandes redes · Robinhood Chain. |
-| 198 | Demostrar en vez de confiar | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-zks-el-sudoku.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | — | Serie Las grandes redes · zkSync. |
-| 199 | Una billetera que paga en dólares | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-zks-cuenta-inteligente.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | — | Serie Las grandes redes · zkSync. |
-| 200 | El reparto que dejó a muchos afuera | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-zks-reparto-polemico.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | — | Serie Las grandes redes · zkSync. |
-| 201 | Cuando roban la llave del administrador | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-zks-llave-robada.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | — | Serie Las grandes redes · zkSync. |
-| 202 | Mucha matemática, poca independencia | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-zks-etapa-cero.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | — | Serie Las grandes redes · zkSync. |
-| 203 | Cadenas privadas para bancos | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-zks-bancos.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | — | Serie Las grandes redes · zkSync. |
+| 198 | Demostrar en vez de confiar | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-zks-el-sudoku.youtube.txt) | [✅](salida/red-zks-el-sudoku.miniatura.png) | 47.3 s | [red-zks-el-sudoku.mp4](salida/red-zks-el-sudoku.mp4) | ⬜ | ⬜ | — | Serie Las grandes redes · zkSync. |
+| 199 | Una billetera que paga en dólares | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-zks-cuenta-inteligente.youtube.txt) | [✅](salida/red-zks-cuenta-inteligente.miniatura.png) | 45.7 s | [red-zks-cuenta-inteligente.mp4](salida/red-zks-cuenta-inteligente.mp4) | ⬜ | ⬜ | — | Serie Las grandes redes · zkSync. |
+| 200 | El reparto que dejó a muchos afuera | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-zks-reparto-polemico.youtube.txt) | [✅](salida/red-zks-reparto-polemico.miniatura.png) | 48.2 s | [red-zks-reparto-polemico.mp4](salida/red-zks-reparto-polemico.mp4) | ⬜ | ⬜ | — | Serie Las grandes redes · zkSync. |
+| 201 | Cuando roban la llave del administrador | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-zks-llave-robada.youtube.txt) | [✅](salida/red-zks-llave-robada.miniatura.png) | 46.1 s | [red-zks-llave-robada.mp4](salida/red-zks-llave-robada.mp4) | ⬜ | ⬜ | — | Serie Las grandes redes · zkSync. |
+| 202 | Mucha matemática, poca independencia | Redes | ✅ | ✅ | ✅ | ❌ | ✅ | [✅](salida/red-zks-etapa-cero.youtube.txt) | [✅](salida/red-zks-etapa-cero.miniatura.png) | 63.0 s | [red-zks-etapa-cero.mp4](salida/red-zks-etapa-cero.mp4) | ⬜ | ⬜ | — | Serie Las grandes redes · zkSync. |
+| 203 | Cadenas privadas para bancos | Redes | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/red-zks-bancos.youtube.txt) | [✅](salida/red-zks-bancos.miniatura.png) | 52.0 s | [red-zks-bancos.mp4](salida/red-zks-bancos.mp4) | ⬜ | ⬜ | — | Serie Las grandes redes · zkSync. |
 | 204 | Una prueba sin ceremonia secreta | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-strk-sin-ceremonia.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | — | Serie Las grandes redes · Starknet. |
 | 205 | Una red que no copió a Ethereum | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-strk-cairo.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | — | Serie Las grandes redes · Starknet. |
 | 206 | Una red con pruebas también se frena | Redes | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/red-strk-se-freno.youtube.txt) | ⬜ | — | — | ⬜ | ⬜ | — | Serie Las grandes redes · Starknet. |

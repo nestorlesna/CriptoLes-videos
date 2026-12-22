@@ -1,0 +1,161 @@
+{
+  "slug": "red-zks-llave-robada",
+  "titulo": "Cuando roban la llave del administrador",
+  "nivel": "Redes",
+  "descripcion": "En abril de 2025, alguien usó una cuenta de administración de zkSync para emitir tokens no reclamados. La red no falló: falló una llave.",
+  "revisado": false,
+  "notas": "Serie Las grandes redes · zkSync.",
+  "voiceSpeed": 1,
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "La llave del administrador: el incidente de zkSync | Cripto desde cero",
+    "descripcion": "UNA LLAVE COMPROMETIDA\n\nEn 2025, alguien tomó una cuenta de administración y emitió tokens que nadie había reclamado.\n\nEN ESTE VIDEO\n1. Qué pasó\n2. Por qué la red no falló\n3. Qué aprender\n\nLA IDEA CLAVE\nLa matemática protege las cuentas, no las llaves de las personas.\n\nGLOSARIO\n- Cuenta de administración: cuenta con permisos especiales sobre un contrato.\n- Tokens no reclamados: los que quedaron sin dueño en un reparto.\n\nOJO CON\nMirá siempre quién tiene permisos especiales en una red o aplicación.\n\nSERIE LAS GRANDES REDES · Video completo: {{SIGUIENTE}}, en el canal.\n\nSi te sirvió, dejá tu like, guardalo y compartilo.\n\n{{DESLINDE}}\n\n#zkSync #Seguridad #Hackeo #CriptoDesdeCero #LasGrandesRedes",
+    "tags": [
+      "zksync hack",
+      "zksync incidente",
+      "llave administrador",
+      "seguridad cripto",
+      "zk token",
+      "zksync",
+      "criptomonedas en español",
+      "cripto desde cero",
+      "las grandes redes"
+    ]
+  },
+  "miniatura": {
+    "escena": "hook"
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "head": [
+        "Una llave",
+        "robada"
+      ],
+      "sub": "zkSync, abril de 2025",
+      "icono": "llave",
+      "orbita": [
+        "candado",
+        "alerta",
+        "moneda",
+        "persona"
+      ],
+      "vo": "La red tenía pruebas matemáticas de primer nivel. Pero en abril de 2025 falló otra cosa: una llave."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Qué",
+        "pasó"
+      ],
+      "icono": "alerta",
+      "etiquetas": [
+        {
+          "text": "Una cuenta de administración",
+          "cue": "administración"
+        },
+        {
+          "text": "Emitió tokens no reclamados",
+          "cue": "Emitió"
+        }
+      ],
+      "vo": "Alguien comprometió una cuenta de administración y emitió tokens del reparto que nadie había reclamado."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "La red",
+        "no falló"
+      ],
+      "icono": "escudo",
+      "etiquetas": [
+        {
+          "text": "Tus fondos, a salvo",
+          "cue": "a salvo"
+        }
+      ],
+      "vo": "La red no falló: las cuentas de los usuarios estaban a salvo. Y después se recuperó la mayor parte."
+    },
+    {
+      "kind": "analogia",
+      "head": [
+        "La caja y",
+        "la llave"
+      ],
+      "conector": "es como",
+      "a": {
+        "icono": "candado",
+        "label": "Caja fuerte perfecta",
+        "cue": "caja fuerte"
+      },
+      "simbolo": "+",
+      "b": {
+        "icono": "llave",
+        "label": "Llave perdida",
+        "cue": "llave"
+      },
+      "vo": "Es como una caja fuerte perfecta con la llave guardada en un mal lugar: la caja no sirve si roban la llave."
+    },
+    {
+      "kind": "concepto",
+      "head": [
+        "Permisos",
+        "especiales"
+      ],
+      "icono": "persona",
+      "etiquetas": [
+        {
+          "text": "Alguien puede actuar"
+        },
+        {
+          "text": "Si su llave cae, cae todo",
+          "cue": "cae"
+        }
+      ],
+      "vo": "Toda red o aplicación tiene permisos especiales. Si la llave de quien los tiene cae, el problema es de todos."
+    },
+    {
+      "kind": "claves",
+      "badge": "PARA VOS",
+      "head": [
+        "Qué",
+        "mirar"
+      ],
+      "items": [
+        {
+          "text": "Quién tiene permisos",
+          "cue": "permisos"
+        },
+        {
+          "text": "Cuántas firmas piden",
+          "cue": "firmas"
+        }
+      ],
+      "vo": "Para vos: mirá quién tiene permisos especiales y cuántas firmas hacen falta para usarlos."
+    },
+    {
+      "kind": "cierre",
+      "head": [
+        "En",
+        "resumen"
+      ],
+      "resumen": [
+        {
+          "text": "Falló una llave",
+          "cue": "llave"
+        },
+        {
+          "text": "La red resistió",
+          "cue": "resistió"
+        },
+        {
+          "text": "Mirá los permisos",
+          "cue": "permisos"
+        }
+      ],
+      "vo": "Falló una llave, la red resistió y la lección es mirar los permisos. El video completo de zkSync está en el canal.",
+      "proximo": "zkSync: pruebas matemáticas en vez de confianza (video completo)"
+    }
+  ]
+}

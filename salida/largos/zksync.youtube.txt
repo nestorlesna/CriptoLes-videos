@@ -1,0 +1,42 @@
+TÍTULO
+zkSync explicado: pruebas matemáticas en vez de confianza | Cripto desde cero
+
+DESCRIPCIÓN
+zkSync — La capa 2 que, en vez de confiar y dejar una semana para reclamar, demuestra con matemática que cada lote de operaciones es correcto. Historia, cuentas inteligentes, el token ZK y los bancos.
+
+Decimonovena entrega de la serie sobre las grandes redes. Con ejemplos claros: cómo se demuestra algo sin rehacer el trabajo, por qué una billetera puede pagar comisiones con dólares digitales, qué salió mal en el reparto del token y por qué, aun con pruebas matemáticas, la red todavía depende mucho de su equipo.
+
+CAPÍTULOS
+00:00 Introducción
+01:10 Matter Labs y los primeros años
+02:18 Cómo funciona una prueba de validez
+04:22 Cuentas inteligentes de fábrica
+05:29 El token ZK y su reparto
+06:54 Por dentro
+08:20 Una red de redes y los bancos
+09:58 Monedas importantes
+10:32 Ventajas, desventajas y cuándo elegirla
+11:19 Lo que aprendiste
+
+GLOSARIO
+• Prueba de validez: demostración matemática de que un lote de operaciones es correcto.
+• Probador: computadora que genera esa prueba.
+• Abstracción de cuentas: billeteras que son contratos con reglas propias.
+• ZK Stack: el código de zkSync para armar otras redes.
+
+OJO CON
+Las pruebas matemáticas protegen las cuentas, no te protegen de un equipo que puede actualizar el código sin aviso largo. zkSync Era sigue en la etapa cero. Este video no habla de precios a propósito: no sirve para decidir si comprar o vender.
+
+SIGUIENTE VIDEO: Starknet: la red de las pruebas STARK
+
+Si te sirvió, dejá tu like, guardalo y compartilo con alguien que quiera entender esto de verdad.
+
+⚠️ IMPORTANTE (leelo, es cortito)
+Este video es solo educativo: NO es asesoramiento financiero ni una recomendación para comprar o vender ninguna criptomoneda. Las criptomonedas son muy volátiles y podés perder todo lo que pongas, así que nunca inviertas plata que necesitás. Nadie de este canal te va a escribir por privado ni te va a pedir dinero: si te pasa, es una estafa. NUNCA compartas tu frase semilla ni tus claves privadas con nadie. Consultá la normativa y los impuestos de tu país, y hacé siempre tu propia investigación (DYOR). 🧠🔐
+
+🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT).
+
+#zkSync #ZK #ConocimientoCero #CapasDos #CriptoDesdeCero #Criptomonedas
+
+TAGS
+zksync, zksync explicado, qué es zksync, zk token, zksync era, rollup zk, conocimiento cero, abstracción de cuentas, capa 2 ethereum, criptomonedas en español, cripto desde cero, las grandes redes

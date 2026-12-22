@@ -41,7 +41,7 @@
         "grupo",
         "escudo"
       ],
-      "vo": "En casi todas las capas 2 de Ethereum, las comisiones se pagan en ether. Starknet es una excepción."
+      "vo": "En casi todas las redes de segunda capa de Ethereum, las comisiones se pagan en ether. Starknet es una excepción."
     },
     {
       "kind": "comparacion",
